@@ -18,6 +18,14 @@ This is the **client translation repository**, separate from [Ni-Zhan-Server-Emu
 
 **Catalog coverage does not mean every in-game button is English.** v53/v55 and later v59–v69 patches localized many Armory controls. For the latest installer and visual-verification status, see the [v59–v69 patch history](translations/armory_v59_v69/README.md).
 
+## JSON translations by game file
+
+The main translation format is now **multiple JSON files grouped by the exact game file to patch**. Browse [the patch index](translations/patches/index.json) or the [layout guide](translations/patches/README.md). Each JSON identifies `target_file`, original/replacement strings, contextual selectors or binary offsets, and patch version.
+
+The earlier Python installers are preserved as **optional tools**, not translation data, at [tools/legacy-installers](tools/legacy-installers). The complete catalog mappings are still divided across five v72 JSON parts, with [per-file routing metadata](translations/patches/catalog-targets.json).
+
+**JSON records do not patch your local game automatically.** Applying changes still requires a compatible tool that understands the UPK/GFX or encrypted F4 structure.
+
 ## Translation data
 
 Use the **v72 JSON translation files** for the latest English mappings. The v31 files are historical drafts in `translations/archive/v31/`, not required for v72 or v39 installation. The v72 installer embeds its own mappings and does not depend on these JSON files.
@@ -47,11 +55,11 @@ print(mapping.get("取消", "取消"))
 
 **Close TGame first. Keep all original backups and recovery manifests.** These scripts perform source-checked changes on a user's *local* client files. They are not the translation data format and are not game assets.
 
-- `translations/catalog_v72/nzqq_chatgpt_catalog_translation_v72.py` — cumulative installer for the six F4-encrypted client INI catalogs. Requires Python 3.12, `cryptography`, and the **original verified v29 recovery/install state** (and any existing subsequent recovery states). Do not use on an arbitrary client version.
-- `translations/defaultui_v39/nzqq_defaultui_english_menus_v39.py` — independent, checksum-guarded installer for v39 Store/Armory/character menus in `Config/DefaultUI.ini`. Only works with the exact original source file it was built for.
-- `translations/armory_v53/nzqq_armory_newui_two_v53.py` — **confirmed in-game**, localized `AvatarRoom` controls in `TGUI_Movies_NewUI_Two.upk`; backs up and verifies the full local UPK.
-- `translations/topnav_v55/nzqq_topnav_background_v55_fixed.py` — **confirmed in-game**, fixed installer for four `Background` main-menu labels in the v53-installed package. Use this **fixed** version; the initial v55 script incorrectly rejected the Background GFX name.
-- `translations/armory_v42/nzqq_armory_buttons_v42.py` — **experimental follow-up** for the Armory screenshot. Translates the same verified v39 menu configurations if still original, or skips them if v39 was already installed. Also targets four exact `labelID` strings (`工程` and three instances of `尾页`) in the verified `AvatarRoom.swf` inside `TGUI_Movies_NewUI.upk`, using fixed-length byte edits and its own checksum-verified backups. `--scan`, `--apply`, `--restore`; requires TGame closed. Actual screen results have **not yet been confirmed**.
+- `tools/legacy-installers/v72/nzqq_chatgpt_catalog_translation_v72.py` — cumulative installer for the six F4-encrypted client INI catalogs. Requires Python 3.12, `cryptography`, and the **original verified v29 recovery/install state** (and any existing subsequent recovery states). Do not use on an arbitrary client version.
+- `tools/legacy-installers/v39/nzqq_defaultui_english_menus_v39.py` — independent, checksum-guarded installer for v39 Store/Armory/character menus in `Config/DefaultUI.ini`. Only works with the exact original source file it was built for.
+- `tools/legacy-installers/v53/nzqq_armory_newui_two_v53.py` — **confirmed in-game**, localized `AvatarRoom` controls in `TGUI_Movies_NewUI_Two.upk`; backs up and verifies the full local UPK.
+- `tools/legacy-installers/v55/nzqq_topnav_background_v55_fixed.py` — **confirmed in-game**, fixed installer for four `Background` main-menu labels in the v53-installed package. Use this **fixed** version; the initial v55 script incorrectly rejected the Background GFX name.
+- `tools/legacy-installers/v42/nzqq_armory_buttons_v42.py` — **experimental follow-up** for the Armory screenshot. Translates the same verified v39 menu configurations if still original, or skips them if v39 was already installed. Also targets four exact `labelID` strings (`工程` and three instances of `尾页`) in the verified `AvatarRoom.swf` inside `TGUI_Movies_NewUI.upk`, using fixed-length byte edits and its own checksum-verified backups. `--scan`, `--apply`, `--restore`; requires TGame closed. Actual screen results have **not yet been confirmed**.
 
 Example commands from repository root in PowerShell:
 
@@ -79,7 +87,7 @@ If the verified source checks pass, close TGame and run `--apply`; to revert, ru
 
 The read-only v44 extraction found three original `尾页` (`Last Page`) `labelID` entries inside `AvatarRoom.swf` of **`TGUI_Movies.upk`**, a separate package from the `TGUI_Movies_NewUI.upk` modified in v42. The live screenshot after v42 remained Chinese even though the v43 report confirmed both the active config files and v42 package were patched.
 
-`translations/armory_v45/nzqq_armory_legacy_labels_v45.py` is a **limited, experimental test**: it modifies exactly those three `尾页` label values to `Last`, preserving the UPK byte count and every other string. It checks the entire source package SHA-256 against the v44 capture, backs up the original, rejects unexpected versions, and supports exact rollback. It does **not** claim to fix the other Armory tabs, filters or the engineering menu.
+`tools/legacy-installers/v45/nzqq_armory_legacy_labels_v45.py` is a **limited, experimental test**: it modifies exactly those three `尾页` label values to `Last`, preserving the UPK byte count and every other string. It checks the entire source package SHA-256 against the v44 capture, backs up the original, rejects unexpected versions, and supports exact rollback. It does **not** claim to fix the other Armory tabs, filters or the engineering menu.
 
 Close TGame, then from the repository root run:
 

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "description": "NZQQ translation patch index; JSON organized by exact client target file and version.",
+  "client_root": "TGame",
+  "patches": [
+    {
+      "manifest": "translations/patches/Config/DefaultCommonDataLibrary.ini/v59.json",
+      "target_file": "Config/DefaultCommonDataLibrary.ini",
+      "version": 59
+    },
+    {
+      "manifest": "translations/patches/Config/DefaultCommonDataLibrary.ini/v60.json",
+      "target_file": "Config/DefaultCommonDataLibrary.ini",
+      "version": 60
+    },
+    {
+      "manifest": "translations/patches/Config/DefaultCommonDataLibrary.ini/v61.json",
+      "target_file": "Config/DefaultCommonDataLibrary.ini",
+      "version": 61
+    },
+    {
+      "manifest": "translations/patches/Config/DefaultCommonDataLibrary.ini/v62.json",
+      "target_file": "Config/DefaultCommonDataLibrary.ini",
+      "version": 62
+    },
+    {
+      "manifest": "translations/patches/Config/DefaultCommonDataLibrary.ini/v64.json",
+      "target_file": "Config/DefaultCommonDataLibrary.ini",
+      "version": 64
+    },
+    {
+      "manifest": "translations/patches/Config/DefaultRankData.ini/v61.json",
+      "target_file": "Config/DefaultRankData.ini",
+      "version": 61
+    },
+    {
+      "manifest": "translations/patches/Config/DefaultUI.ini/v39.json",
+      "target_file": "Config/DefaultUI.ini",
+      "version": 39
+    },
+    {
+      "manifest": "translations/patches/Config/DefaultUI.ini/v42.json",
+      "target_file": "Config/DefaultUI.ini",
+      "version": 42
+    },
+    {
+      "manifest": "translations/patches/Config/DefaultUI.ini/v61.json",
+      "target_file": "Config/DefaultUI.ini",
+      "version": 61
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies.upk/v45.json",
+      "target_file": "CookedPC/UI/TGUI_Movies.upk",
+      "version": 45
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI.upk/v42.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "version": 42
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v53.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 53
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v55.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 55
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v62.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 62
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v63.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 63
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v64.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 64
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v65.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 65
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v66.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 66
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v68.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 68
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v69.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 69
+    },
+    {
+      "manifest": "translations/patches/Localization/CHT/TGameGfxUI.cht/v67.json",
+      "target_file": "Localization/CHT/TGameGfxUI.cht",
+      "version": 67
+    },
+    {
+      "manifest": "translations/patches/Localization/CHT/UTGameUI.cht/v62.json",
+      "target_file": "Localization/CHT/UTGameUI.cht",
+      "version": 62
+    },
+    {
+      "manifest": "translations/patches/Localization/CHT/UTGameUI.cht/v67.json",
+      "target_file": "Localization/CHT/UTGameUI.cht",
+      "version": 67
+    }
+  ],
+  "catalog": "translations/patches/catalog-targets.json",
+  "history": "translations/armory_v59_v69/README.md"
+}

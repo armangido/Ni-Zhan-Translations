@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "description": "Existing v72 catalog translations are distributed across five standalone JSON mapping parts. This is file-target routing metadata, not a blanket replacement rule.",
+  "source_mapping_parts": [
+    "translations/English-Translations-v72-part-01.json",
+    "translations/English-Translations-v72-part-02.json",
+    "translations/English-Translations-v72-part-03.json",
+    "translations/English-Translations-v72-part-04.json",
+    "translations/English-Translations-v72-part-05.json"
+  ],
+  "targets": [
+    {
+      "target_file": "Config/DefaultItemLibrary.ini",
+      "scope": "display names and approved item-description fields"
+    },
+    {
+      "target_file": "Config/DefaultCommodityLibrary.ini",
+      "scope": "approved mall item display fields"
+    },
+    {
+      "target_file": "Config/DefaultCommonDataLibrary.ini",
+      "scope": "approved common gameplay display fields"
+    },
+    {
+      "target_file": "Config/DefaultPetDataLibrary.ini",
+      "scope": "approved pet display fields"
+    },
+    {
+      "target_file": "Config/DefaultTGSystemSettings.ini",
+      "scope": "approved settings display fields"
+    },
+    {
+      "target_file": "Config/DefaultUIControlsName.ini",
+      "scope": "approved UI labels"
+    }
+  ],
+  "source_installer": "tools/legacy-installers/v72/nzqq_chatgpt_catalog_translation_v72.py",
+  "warning": "The five phrase maps are global and do not encode exact per-field eligibility. Consult the archived installer; preserve IDs, strings with placeholders, and F4 format."
+}
