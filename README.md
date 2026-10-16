@@ -70,6 +70,21 @@ py -3.12 .\translations\armory_v42\nzqq_armory_buttons_v42.py --game-dir "D:\WeG
 
 If the verified source checks pass, close TGame and run `--apply`; to revert, run `--restore` with the same `--game-dir` and `--backup-dir` (if specified). Existing v39 labels are never blindly re-translated. **The script deliberately does not modify the still-unlocated Favorites, Skins, Hide Equipped, First, Previous, or Next labels.** An exact source mismatch must be investigated rather than bypassed. For screen review, capture the Armory screen after a fresh game launch.
 
+## v45 Armory legacy-movie A/B test
+
+The read-only v44 extraction found three original `尾页` (`Last Page`) `labelID` entries inside `AvatarRoom.swf` of **`TGUI_Movies.upk`**, a separate package from the `TGUI_Movies_NewUI.upk` modified in v42. The live screenshot after v42 remained Chinese even though the v43 report confirmed both the active config files and v42 package were patched.
+
+`translations/armory_v45/nzqq_armory_legacy_labels_v45.py` is a **limited, experimental test**: it modifies exactly those three `尾页` label values to `Last`, preserving the UPK byte count and every other string. It checks the entire source package SHA-256 against the v44 capture, backs up the original, rejects unexpected versions, and supports exact rollback. It does **not** claim to fix the other Armory tabs, filters or the engineering menu.
+
+Close TGame, then from the repository root run:
+
+```powershell
+py -3.12 .\translations\armory_v45\nzqq_armory_legacy_labels_v45.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
+py -3.12 .\translations\armory_v45\nzqq_armory_legacy_labels_v45.py --game-dir "D:\WeGame\逆战(30)\TGame" --apply
+```
+
+Reopen the Armory once and see whether the bottom-right `尾页` pagination button changes to `Last`. If yes, the legacy package is implicated. If not, don't repeat the install: we need to trace the text source at runtime. To revert, close the game and run `--restore` with the same `--game-dir` and `--backup-dir` (if one was supplied). This patch was checked offline against the extracted v44 movie but has **not yet been verified on screen**.
+
 ## Development status
 
 The item/catalog translation milestone is complete. The next task is **embedded Scaleform navigation labels**, especially the four upper-menu buttons. Do not broadly replace raw occurrences in UPKs: prior diagnostics found unrelated descriptions and unsafe locations.
