@@ -12,10 +12,11 @@ This is the **client translation repository**, separate from [Ni-Zhan-Server-Emu
 | **v39 DefaultUI** | Store and Armory menu categories, character tabs, guide and season menus, window titles | 109 source occurrences / 72 distinct phrases |
 | **v53 Armory** | Verified `AvatarRoom` translation in `TGUI_Movies_NewUI_Two.upk` | Confirmed in-game: Craft, Hide Equipped, paging and other controls |
 | **v55 Top navigation (fixed)** | `Background` movie labels in the same UPK | Confirmed in-game: Epic Sets, Codex, Market, Prep |
+| **v59–v69 Armory** | F4 menu translations and targeted Scaleform button-caption fixes | Many menus confirmed; latest v67–v69 visual results are not fully confirmed |
 | **v72 item name glossary** | Native-to-English item labels used next to icons in the emulator admin website | 18,694 entries |
 | v31 legacy | Earlier machine-assisted translations and manually reviewed UI overrides | Archived (source content unchanged) |
 
-**Catalog coverage does not mean every in-game button is English.** Scaleform/UI labels can come from other runtime sources. In particular, `史诗套`, `图鉴`, `交易行`, and `备战` in the upper navigation are still under investigation.
+**Catalog coverage does not mean every in-game button is English.** v53/v55 and later v59–v69 patches localized many Armory controls. For the latest installer and visual-verification status, see the [v59–v69 patch history](translations/armory_v59_v69/README.md).
 
 ## Translation data
 
@@ -102,10 +103,10 @@ py -3.12 .\translations\armory_v53\nzqq_armory_newui_two_v53.py --game-dir "D:\W
 py -3.12 .\translations\topnav_v55\nzqq_topnav_background_v55_fixed.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
 ```
 
-These are **source-only installers**, not distributable game assets. In-game confirmation covers the visible labels described above, not every string in the scripts. Weapon-category tabs, several Armory tabs, and some small indicators remain Chinese. English overflow/width fixes are deferred until translation coverage is more complete.
+These are **source-only installers**, not distributable game assets. Later v59–v69 work translated the main Armory tabs and nested filters and shortened multiple buttons. The [patch history](translations/armory_v59_v69/README.md) identifies which fixes are verified in-game and which remain experiments.
 
 ## Development status
 
-Catalog translations and the verified v53/v55 Armory and navigation controls are in place. Next: locate the remaining Armory tabs, category filters, and untranslated menu indicators using exact source evidence before patching. Do not broadly replace raw occurrences in UPKs: prior diagnostics found unrelated descriptions and unsafe locations.
+Catalog, v53/v55 and the v59–v69 Armory translation scripts are preserved. Next: verify the later button fixes and address remaining untranslated overlays, tooltips and text clipping. Avoid broad replacements in UPKs: previous attempts hit unrelated strings.
 
 This is a fan/community preservation project, **not affiliated with the game's publisher**. Original game materials remain the property of their respective rights holders.
