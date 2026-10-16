@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "version": 59,
+  "target_file": "Config/DefaultCommonDataLibrary.ini",
+  "source_installer": "tools/legacy-installers/v59/nzqq_armory_config_menus_v59.py",
+  "operations": [
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag1Array",
+      "selector": "Tag1Value = 0",
+      "before": [
+        "武器",
+        "角色",
+        "道具",
+        "百宝箱",
+        "收藏",
+        "礼物",
+        "皮肤"
+      ],
+      "after": [
+        "Weapons",
+        "Characters",
+        "Items",
+        "Crates",
+        "Favorites",
+        "Gifts",
+        "Skins"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag2Array",
+      "selector": "Tag1Value = 1",
+      "before": [
+        "全部",
+        "主武器",
+        "副武器",
+        "近身武器",
+        "投掷武器",
+        "武器零件",
+        "升级武器",
+        "挂件"
+      ],
+      "after": [
+        "All",
+        "Primary",
+        "Secondary",
+        "Melee",
+        "Throwables",
+        "Parts",
+        "Upgrades",
+        "Charms"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarMenuArray",
+      "selector": "nBindType = 0",
+      "before": [
+        "武器",
+        "角色",
+        "道具",
+        "百宝箱",
+        "收藏",
+        "礼物",
+        "皮肤"
+      ],
+      "after": [
+        "Weapons",
+        "Characters",
+        "Items",
+        "Crates",
+        "Favorites",
+        "Gifts",
+        "Skins"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarSubMenuArray",
+      "selector": "nBindType= 1",
+      "before": [
+        "全部",
+        "主武器",
+        "副武器",
+        "近身武器",
+        "投掷武器",
+        "武器零件",
+        "升级武器"
+      ],
+      "after": [
+        "All",
+        "Primary",
+        "Secondary",
+        "Melee",
+        "Throwables",
+        "Parts",
+        "Upgrades"
+      ],
+      "retain_ids": true
+    }
+  ],
+  "format": "F4-AES-INI",
+  "source_sha256": "a4713d6a67ef80635961beaef49de369aca24a480c64d34d599721b07352beeb",
+  "status": "confirmed in-game"
+}

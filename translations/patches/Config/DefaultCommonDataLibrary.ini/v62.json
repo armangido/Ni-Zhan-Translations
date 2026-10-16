@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "version": 62,
+  "target_file": "Config/DefaultCommonDataLibrary.ini",
+  "source_installer": "tools/legacy-installers/v62/nzqq_armory_polish_v62_fixed.py",
+  "operations": [
+    {
+      "type": "scoped_menu",
+      "section": "TGAvatarTag3Array",
+      "selectors": {
+        "Tag1Value": 3,
+        "Tag2Value": 21
+      },
+      "translations": {
+        "Avatar Frame": "Frame",
+        "Lobby BG": "Lobby",
+        "Footsteps": "Steps",
+        "Room Frame": "Room",
+        "Muzzle FX": "Muzzle"
+      }
+    },
+    {
+      "type": "scoped_menu",
+      "section": "TGAvatarTag3Array",
+      "selectors": {
+        "Tag1Value": 3,
+        "Tag2Value": 27
+      },
+      "translations": {
+        "Tower Def": "TD",
+        "Zombie Hunt": "Hunt",
+        "Epic Inlays": "Inlays",
+        "Contracts": "Pacts",
+        "Upgrades": "Upgrade"
+      }
+    }
+  ],
+  "format": "F4-AES-INI",
+  "status": "confirmed in-game"
+}

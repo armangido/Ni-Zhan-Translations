@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "version": 42,
+  "target_file": "Config/DefaultUI.ini",
+  "source_installer": "tools/legacy-installers/v42/nzqq_armory_buttons_v42.py",
+  "operations": [
+    {
+      "type": "inherited",
+      "ref": "translations/patches/Config/DefaultUI.ini/v39.json"
+    }
+  ],
+  "status": "historical"
+}

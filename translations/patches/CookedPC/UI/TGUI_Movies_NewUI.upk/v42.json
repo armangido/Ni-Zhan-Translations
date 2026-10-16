@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "version": 42,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+  "source_installer": "tools/legacy-installers/v42/nzqq_armory_buttons_v42.py",
+  "operations": [
+    {
+      "type": "gfx_labelid",
+      "before": "尾页",
+      "after": "Last",
+      "count": 3,
+      "movie": "AvatarRoom"
+    },
+    {
+      "type": "gfx_labelid",
+      "before": "工程",
+      "after": "Craft",
+      "count": 1,
+      "movie": "AvatarRoom"
+    }
+  ],
+  "status": "historical"
+}

@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "version": 53,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v53/nzqq_armory_newui_two_v53.py",
+  "operations": [
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "批量分解",
+      "after": "Bulk Salvage",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "更多",
+      "after": "More",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "仓库",
+      "after": "Depot",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "卸下",
+      "after": "Remove",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "装备",
+      "after": "Equip",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "确认",
+      "after": "Apply",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "取消比较",
+      "after": "Stop Compare",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "删除",
+      "after": "Delete",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "下一页",
+      "after": "Next",
+      "count": 8
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "返回",
+      "after": "Back",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "隐藏已装备",
+      "after": "Hide Equipped",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "显示已装备",
+      "after": "Show Equipped",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "首页",
+      "after": "First",
+      "count": 3
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "上一页",
+      "after": "Previous",
+      "count": 3
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "尾页",
+      "after": "Last",
+      "count": 3
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "工程",
+      "after": "Craft",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "全选",
+      "after": "All",
+      "count": 2
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "分解（100）",
+      "after": "Salvage (100)",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "退出分解",
+      "after": "Exit Salvage",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "工程制造",
+      "after": "Craft",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "搜索",
+      "after": "Search",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "删除全部物品",
+      "after": "Delete All Items",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "续费全部物品",
+      "after": "Renew All Items",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "天赋重置",
+      "after": "Reset Perks",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "保存",
+      "after": "Save",
+      "count": 2
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "取消",
+      "after": "Cancel",
+      "count": 3
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "陷阱",
+      "after": "Trap",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "英雄",
+      "after": "Hero",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "塔防英雄",
+      "after": "TD Hero",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "英雄部署装置",
+      "after": "Hero Deploy",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "确定",
+      "after": "OK",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "开启比赛语音",
+      "after": "Enable Match Voice",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "确认升级",
+      "after": "Upgrade Now",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "部署",
+      "after": "Deploy",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "换肤",
+      "after": "Skins",
+      "count": 2
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "续费",
+      "after": "Renew",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "恢复默认",
+      "after": "Reset",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "兑换清单",
+      "after": "Redeem List",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "一键还原",
+      "after": "Restore",
+      "count": 1
+    }
+  ],
+  "movie_offset": 795421,
+  "movie_bytes": 935647,
+  "status": "confirmed in-game"
+}

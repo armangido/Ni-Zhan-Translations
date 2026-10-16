@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "version": 62,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v62/nzqq_armory_polish_v62_fixed.py",
+  "operations": [
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "先行信物",
+      "after": "Early Token",
+      "count": 1
+    },
+    {
+      "type": "gfx_labelid",
+      "movie": "AvatarRoom",
+      "before": "Previous ",
+      "after": "Prev     ",
+      "count": 3
+    },
+    {
+      "type": "gfx_relative",
+      "movie": "AvatarRoom",
+      "offset": 315246,
+      "before": "好感度",
+      "after": "Affinity "
+    },
+    {
+      "type": "gfx_labelid_absolute",
+      "movie": "Background",
+      "offset": 2220086,
+      "before": "Epic Sets",
+      "after": "Epic     "
+    }
+  ],
+  "status": "confirmed in-game"
+}

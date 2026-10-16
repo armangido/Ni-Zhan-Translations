@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "version": 39,
+  "target_file": "Config/DefaultUI.ini",
+  "source_installer": "tools/legacy-installers/v39/nzqq_defaultui_english_menus_v39.py",
+  "operations": [
+    {
+      "type": "menu_map",
+      "translations": {
+        "首页": "Home",
+        "武器": "Weapons",
+        "全部": "All",
+        "主武器": "Primary",
+        "步枪": "Rifles",
+        "狙击枪": "Sniper Rifles",
+        "机枪": "Machine Guns",
+        "冲锋枪": "SMGs",
+        "霰弹枪": "Shotguns",
+        "副武器": "Secondary",
+        "近身武器": "Melee",
+        "投掷武器": "Throwables",
+        "武器零件": "Weapon Parts",
+        "网吧": "Internet Cafe",
+        "角色": "Characters",
+        "头部": "Head",
+        "面部": "Face",
+        "腰部": "Waist",
+        "道具": "Items",
+        "喷漆道具": "Sprays",
+        "竞技类": "PvP",
+        "闯关类": "PvE",
+        "弹匣类": "Magazines",
+        "其他": "Other",
+        "技能": "Skills",
+        "陷阱": "Traps",
+        "战队": "Clan",
+        "挂件": "Charms",
+        "非卖品": "Not For Sale",
+        "套装": "Sets",
+        "幸运靶场": "Lucky Range",
+        "碎片合成": "Fragment Crafting",
+        "稀有碎片": "Rare Fragments",
+        "精良碎片": "Fine Fragments",
+        "升级武器": "Upgradeable Weapons",
+        "臂章": "Arm Patches",
+        "活动道具": "Event Items",
+        "宝箱": "Crates",
+        "百宝箱": "Treasure Chest",
+        "闯关": "PvE",
+        "常用": "Favorites",
+        "礼物": "Gifts",
+        "收到": "Received",
+        "发送": "Sent",
+        "工程": "Engineering",
+        "工程分解": "Dismantle",
+        "工程制造": "Crafting",
+        "杀戮": "Slaughter",
+        "装备": "Equipment",
+        "图纸制造": "Blueprint Crafting",
+        "新兵训练": "Recruit Training",
+        "领取福利": "Claim Rewards",
+        "奖励": "Rewards",
+        "任务": "Missions",
+        "排行": "Rankings",
+        "深渊挑战": "Abyss Challenge",
+        "赛季商城": "Season Shop",
+        "赛季典藏": "Season Collection",
+        "排行榜": "Leaderboard",
+        "赛季信息": "Season Info"
+      },
+      "sections": {
+        "[TGameGfxUI_New.TGUI_MenuHelp]": [
+          "ShopMainMenuList",
+          "AvatarMainMenuList"
+        ],
+        "[TGameGfxUI_New.GfxMovie_NewGuide_New]": [
+          "TabList"
+        ],
+        "[UTGame.TGNewGuideData]": [
+          "TabList"
+        ],
+        "[TGameGfxUI.GfxMovie_Season_BackGround]": [
+          "SeasonNormalMainMenuMaps"
+        ],
+        "[TGameGfxUI.GfxMovie_SeasonSystem_Main]": [
+          "SeasonSystemMainMenuMaps"
+        ],
+        "[TGameGfxUI.GfxMovie_WebWindow]": [
+          "NewUITitleArray"
+        ]
+      }
+    },
+    {
+      "type": "web_titles",
+      "translations": {
+        "NZLive直播": "NZLive Streaming",
+        "逆战充值": "NZQQ Top-Up",
+        "版本更新": "Version Update",
+        "使用红包": "Use Red Packet",
+        "天梯信用星级说明": "Ranked Credit Rating",
+        "PVE奖励规则说明": "PvE Reward Rules",
+        "兑换水晶": "Redeem Crystals",
+        "兑换券": "Vouchers",
+        "八周年纪念币×5": "8th Anniversary Coins x5",
+        "免费材料": "Free Materials",
+        "专属礼包": "Exclusive Bundle",
+        "查看教学": "View Tutorial"
+      }
+    }
+  ],
+  "format": "F4-AES-INI",
+  "source_sha256": "74ca43f8e65b15aeea733aeca759055a2a53a518c1a78056408d104255657b5b"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": 62,
+  "target_file": "Localization/CHT/UTGameUI.cht",
+  "source_installer": "tools/legacy-installers/v62/nzqq_armory_polish_v62_fixed.py",
+  "operations": [
+    {
+      "type": "localization_key",
+      "key": "DesGrowLevelTip_0",
+      "before": "1.\t玩家通过【游戏内-商城或游戏内-仓库-百宝箱】购买/续费的闯关百宝箱道具及每日累计闯关游戏时长可获得闯关点，通过闯关点提升百宝箱等级后可解锁更多的闯关收益。",
+      "after": "1. Earn Chest Points by buying or renewing a PvE Treasure Chest in the Store or Armory, or by playing PvE daily. Use points to raise its level and unlock more rewards."
+    },
+    {
+      "type": "localization_key",
+      "key": "DesGrowLevelTip_1",
+      "before": "2.\t百宝箱到期后，闯关点会缓慢下降。",
+      "after": "2. Chest Points slowly decrease after the chest expires."
+    },
+    {
+      "type": "localization_key",
+      "key": "DesGrowLevelTip_2",
+      "before": "3.\t百宝箱可不定期通过活动等渠道免费获得。",
+      "after": "3. PvE Treasure Chests may also be offered free during events."
+    }
+  ],
+  "format": "F4-UTF16-CHT"
+}

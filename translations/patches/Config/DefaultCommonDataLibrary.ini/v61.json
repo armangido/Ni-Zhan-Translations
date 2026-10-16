@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "version": 61,
+  "target_file": "Config/DefaultCommonDataLibrary.ini",
+  "source_installer": "tools/legacy-installers/v61/nzqq_armory_one_run_v61.py",
+  "operations": [
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag1Array",
+      "selectors": {
+        "Tag1Value": 0,
+        "Tag2Value": 0
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        1,
+        2,
+        3,
+        15,
+        11,
+        5,
+        18
+      ],
+      "before": [
+        "Weapons",
+        "Characters",
+        "Items",
+        "Crates",
+        "Favorites",
+        "Gifts",
+        "Skins"
+      ],
+      "after": [
+        "Arms",
+        "Chars",
+        "Items",
+        "Crates",
+        "Favs",
+        "Gifts",
+        "Skins"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag2Array",
+      "selectors": {
+        "Tag1Value": 1,
+        "Tag2Value": 0
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "before": [
+        "All",
+        "Primary",
+        "Secondary",
+        "Melee",
+        "Throwables",
+        "Parts",
+        "Upgrades",
+        "Charms"
+      ],
+      "after": [
+        "All",
+        "Primary",
+        "Sidearm",
+        "Melee",
+        "Throw",
+        "Parts",
+        "Upgrade",
+        "Charms"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarMenuArray",
+      "selectors": {
+        "nBindType": 0
+      },
+      "id_field": "MenuValueArray",
+      "ids": [
+        1,
+        2,
+        3,
+        15,
+        11,
+        5,
+        18
+      ],
+      "before": [
+        "Weapons",
+        "Characters",
+        "Items",
+        "Crates",
+        "Favorites",
+        "Gifts",
+        "Skins"
+      ],
+      "after": [
+        "Arms",
+        "Chars",
+        "Items",
+        "Crates",
+        "Favs",
+        "Gifts",
+        "Skins"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarSubMenuArray",
+      "selectors": {
+        "nBindType": 1
+      },
+      "id_field": "MenuValueArray",
+      "ids": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "before": [
+        "All",
+        "Primary",
+        "Secondary",
+        "Melee",
+        "Throwables",
+        "Parts",
+        "Upgrades"
+      ],
+      "after": [
+        "All",
+        "Primary",
+        "Sidearm",
+        "Melee",
+        "Throw",
+        "Parts",
+        "Upgrade"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag2Array",
+      "selectors": {
+        "Tag1Value": 2,
+        "Tag2Value": 0
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        -1,
+        0,
+        1,
+        13
+      ],
+      "before": [
+        "全部",
+        "角色",
+        "专属",
+        "饰品"
+      ],
+      "after": [
+        "All",
+        "Chars",
+        "Unique",
+        "Gear"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag2Array",
+      "selectors": {
+        "Tag1Value": 3,
+        "Tag2Value": 0
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        -1,
+        21,
+        22,
+        23,
+        24,
+        25,
+        9,
+        27
+      ],
+      "before": [
+        "全部",
+        "个性化",
+        "宠物",
+        "伴生灵",
+        "载具",
+        "守护者",
+        "宝箱",
+        "功能"
+      ],
+      "after": [
+        "All",
+        "Style",
+        "Pets",
+        "Partners",
+        "Rides",
+        "Guard",
+        "Crates",
+        "Utility"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag3Array",
+      "selectors": {
+        "Tag1Value": 1,
+        "Tag2Value": 0
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "before": [
+        "主武器",
+        "步枪",
+        "狙击枪",
+        "机枪",
+        "冲锋枪",
+        "霰弹枪"
+      ],
+      "after": [
+        "Primary",
+        "Rifles",
+        "Snipers",
+        "LMGs",
+        "SMGs",
+        "Shotguns"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag3Array",
+      "selectors": {
+        "Tag1Value": 1,
+        "Tag2Value": 3
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "before": [
+        "投掷武器",
+        "高爆",
+        "闪光",
+        "烟雾"
+      ],
+      "after": [
+        "Throw",
+        "HE",
+        "Flash",
+        "Smoke"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag3Array",
+      "selectors": {
+        "Tag1Value": 2,
+        "Tag2Value": 0
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        -1,
+        10,
+        11,
+        12
+      ],
+      "before": [
+        "角色",
+        "PVE",
+        "守卫者",
+        "突击者"
+      ],
+      "after": [
+        "Chars",
+        "PvE",
+        "Defender",
+        "Attacker"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag3Array",
+      "selectors": {
+        "Tag1Value": 3,
+        "Tag2Value": 21
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        -1,
+        30,
+        31,
+        47,
+        33,
+        34,
+        35,
+        36
+      ],
+      "before": [
+        "个性化",
+        "角色边框",
+        "大厅背景",
+        "脚步特效",
+        "喷漆",
+        "房间边框",
+        "动作舞蹈",
+        "枪口特效"
+      ],
+      "after": [
+        "Style",
+        "Avatar Frame",
+        "Lobby BG",
+        "Footsteps",
+        "Sprays",
+        "Room Frame",
+        "Emotes",
+        "Muzzle FX"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarTag3Array",
+      "selectors": {
+        "Tag1Value": 3,
+        "Tag2Value": 27
+      },
+      "id_field": "TagValueArray",
+      "ids": [
+        -1,
+        41,
+        42,
+        38,
+        37,
+        43,
+        44,
+        45,
+        46,
+        49,
+        50,
+        60
+      ],
+      "before": [
+        "功能",
+        "加成道具",
+        "变异",
+        "塔防",
+        "猎场",
+        "升级道具",
+        "芯片",
+        "契约",
+        "史诗镶嵌",
+        "活动道具",
+        "碎片",
+        "其它"
+      ],
+      "after": [
+        "Utility",
+        "Boosts",
+        "Mutation",
+        "Tower Def",
+        "Zombie Hunt",
+        "Upgrades",
+        "Chips",
+        "Contracts",
+        "Epic Inlays",
+        "Events",
+        "Shards",
+        "Other"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarSubMenuArray",
+      "selectors": {
+        "nBindType": 2
+      },
+      "id_field": "MenuValueArray",
+      "ids": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "before": [
+        "全部",
+        "角色",
+        "专属",
+        "头饰",
+        "背饰",
+        "手环",
+        "戒指"
+      ],
+      "after": [
+        "All",
+        "Chars",
+        "Unique",
+        "Head",
+        "Back",
+        "Wrist",
+        "Rings"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarSubMenuArray",
+      "selectors": {
+        "nBindType": 3
+      },
+      "id_field": "MenuValueArray",
+      "ids": [
+        -1,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12
+      ],
+      "before": [
+        "全部",
+        "喷漆道具",
+        "竞技类",
+        "闯关类",
+        "弹匣类",
+        "其他",
+        "活动道具",
+        "宝箱",
+        "芯片"
+      ],
+      "after": [
+        "All",
+        "Sprays",
+        "PvP",
+        "PvE",
+        "Magazines",
+        "Other",
+        "Events",
+        "Crates",
+        "Chips"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "TGAvatarSubMenuArray",
+      "selectors": {
+        "nBindType": 5
+      },
+      "id_field": "MenuValueArray",
+      "ids": [
+        0,
+        1
+      ],
+      "before": [
+        "收到的礼物",
+        "发送的礼物"
+      ],
+      "after": [
+        "Received",
+        "Sent"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "section": "WeaponThreeMenu",
+      "selectors": {},
+      "id_field": "MenuValueArray",
+      "ids": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "before": [
+        "主武器",
+        "步枪",
+        "狙击枪",
+        "机枪",
+        "冲锋枪",
+        "霰弹枪"
+      ],
+      "after": [
+        "Primary",
+        "Rifles",
+        "Snipers",
+        "LMGs",
+        "SMGs",
+        "Shotguns"
+      ],
+      "retain_ids": true
+    },
+    {
+      "type": "validated_menu_translations",
+      "translations": {
+        "武器": "Arms",
+        "角色": "Chars",
+        "道具": "Items",
+        "百宝箱": "Crates",
+        "收藏": "Favs",
+        "礼物": "Gifts",
+        "皮肤": "Skins",
+        "全部": "All",
+        "主武器": "Primary",
+        "副武器": "Sidearm",
+        "近身武器": "Melee",
+        "投掷武器": "Throw",
+        "武器零件": "Parts",
+        "升级武器": "Upgrade",
+        "挂件": "Charms",
+        "步枪": "Rifles",
+        "狙击枪": "Snipers",
+        "机枪": "LMGs",
+        "冲锋枪": "SMGs",
+        "霰弹枪": "Shotguns",
+        "高爆": "HE",
+        "闪光": "Flash",
+        "烟雾": "Smoke",
+        "专属": "Unique",
+        "饰品": "Gear",
+        "头部": "Head",
+        "面部": "Face",
+        "腰部": "Waist",
+        "头饰": "Headwear",
+        "背饰": "Back",
+        "手环": "Wrist",
+        "戒指": "Rings",
+        "其它": "Other",
+        "其他": "Other",
+        "守卫者": "Defender",
+        "突击者": "Attacker",
+        "正规军": "Soldier",
+        "反抗军": "Rebel",
+        "个性化": "Style",
+        "宠物": "Pets",
+        "伴生灵": "Companion",
+        "载具": "Rides",
+        "守护者": "Guardian",
+        "宝箱": "Crates",
+        "功能": "Utility",
+        "角色边框": "Avatar Frame",
+        "大厅背景": "Lobby BG",
+        "脚步特效": "Footsteps",
+        "喷漆": "Sprays",
+        "房间边框": "Room Frame",
+        "动作舞蹈": "Emotes",
+        "枪口特效": "Muzzle FX",
+        "加成道具": "Boosts",
+        "变异": "Mutation",
+        "塔防": "Tower Def",
+        "猎场": "Zombie Hunt",
+        "升级道具": "Upgrades",
+        "芯片": "Chips",
+        "契约": "Contracts",
+        "史诗镶嵌": "Epic Inlays",
+        "活动道具": "Events",
+        "碎片": "Shards",
+        "喷漆道具": "Sprays",
+        "竞技类": "PvP",
+        "闯关类": "PvE",
+        "弹匣类": "Mags",
+        "收到的礼物": "Received",
+        "发送的礼物": "Sent",
+        "沙鹰": "Desert Eagle",
+        "匕首": "Knife",
+        "蝴蝶刀": "Butterfly Knife",
+        "高爆雷": "HE Grenade",
+        "闪光弹": "Flashbang",
+        "烟雾弹": "Smoke Grenade",
+        "通用": "General",
+        "臂章": "Patch",
+        "腰饰": "Waist",
+        "头饰道具": "Headwear",
+        "背饰道具": "Backwear",
+        "兑换": "Redeem",
+        "过期": "Expired",
+        "天赋": "Perks"
+      }
+    }
+  ],
+  "format": "F4-AES-INI",
+  "status": "confirmed in-game"
+}

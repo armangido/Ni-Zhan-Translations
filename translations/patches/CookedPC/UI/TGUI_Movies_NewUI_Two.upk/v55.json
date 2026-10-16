@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "version": 55,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v55/nzqq_topnav_background_v55_fixed.py",
+  "operations": [
+    {
+      "type": "gfx_labelid_absolute",
+      "movie": "Background",
+      "before": "备战",
+      "after": "Prep",
+      "offset": 2217977
+    },
+    {
+      "type": "gfx_labelid_absolute",
+      "movie": "Background",
+      "before": "图鉴",
+      "after": "Codex",
+      "offset": 2219000
+    },
+    {
+      "type": "gfx_labelid_absolute",
+      "movie": "Background",
+      "before": "交易行",
+      "after": "Market",
+      "offset": 2219543
+    },
+    {
+      "type": "gfx_labelid_absolute",
+      "movie": "Background",
+      "before": "史诗套",
+      "after": "Epic Sets",
+      "offset": 2220086
+    }
+  ],
+  "source_sha256": "fb451d671911a5dbd422ebf42ce22cb58e85a78074d2c4d73e6b3640c7ffaeff",
+  "status": "confirmed in-game"
+}

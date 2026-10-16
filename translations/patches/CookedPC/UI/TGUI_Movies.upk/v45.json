@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "version": 45,
+  "target_file": "CookedPC/UI/TGUI_Movies.upk",
+  "source_installer": "tools/legacy-installers/v45/nzqq_armory_legacy_labels_v45.py",
+  "operations": [
+    {
+      "type": "gfx_labelid_relative",
+      "movie": "AvatarRoom",
+      "before": "尾页",
+      "after": "Last",
+      "offsets": [
+        365898,
+        508945,
+        514447
+      ]
+    }
+  ],
+  "source_sha256": "634a6869959d5d259d9a527d19fa0328e686bcb789e7ff1b358ca379247fb786",
+  "status": "historical"
+}

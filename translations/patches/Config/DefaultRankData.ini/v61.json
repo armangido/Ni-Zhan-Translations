@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "version": 61,
+  "target_file": "Config/DefaultRankData.ini",
+  "source_installer": "tools/legacy-installers/v61/nzqq_armory_one_run_v61.py",
+  "operations": [
+    {
+      "type": "optional_rank",
+      "field": "RankDatas.RankName",
+      "before": "新兵",
+      "after": "Rookie",
+      "level": 1
+    }
+  ],
+  "format": "F4-AES-INI"
+}
