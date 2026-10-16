@@ -11,17 +11,20 @@ This is the **client translation repository**, separate from [Ni-Zhan-Server-Emu
 | **v72 cumulative** | Weapon/Armory/character names and descriptions; equipment, items, pets, skills, mall catalog and client settings | 42,017 tracked catalog display-field occurrences translated |
 | **v39 DefaultUI** | Store and Armory menu categories, character tabs, guide and season menus, window titles | 109 source occurrences / 72 distinct phrases |
 | **v72 item name glossary** | Native-to-English item labels used next to icons in the emulator admin website | 18,694 entries |
-| v31 legacy | Earlier machine-assisted full translation cache and manually reviewed UI overrides | Historical; retained unchanged |
+| v31 legacy | Earlier machine-assisted translations and manually reviewed UI overrides | Archived (source content unchanged) |
 
 **Catalog coverage does not mean every in-game button is English.** Scaleform/UI labels can come from other runtime sources. In particular, `史诗套`, `图鉴`, `交易行`, and `备战` in the upper navigation are still under investigation.
 
 ## Translation data
 
-- `translations/cache-v72-part-01.json` through `cache-v72-part-05.json`: **21,083 distinct Chinese → English exact-phrase mappings**, extracted from the cumulative v72 installer (SEED + REVIEWED dictionaries). These are the up-to-date replacements for the old v31 cache.
+Use the **v72 JSON translation files** for the latest English mappings. The v31 files are historical drafts in `translations/archive/v31/`, not required for v72 or v39 installation. The v72 installer embeds its own mappings and does not depend on these JSON files.
+
+- `translations/English-Translations-v72-part-01.json` through `English-Translations-v72-part-05.json`: **21,083 distinct Chinese → English exact-phrase mappings**, extracted from the cumulative v72 installer (SEED + REVIEWED dictionaries). These are the finished translation data, **not temporary caches**. The five files are split only for convenient source control and review.
 - `translations/item-name-glossary-v72.json`: **18,694 item display names** (JSON object with `version` and `names` keys). The server emulator retains its compressed runtime copy separately.
 - `translations/armory-store-menu-v39.json`: reviewed `menu_labels` and `web_window_titles` from v39.
 - `translations/catalog_v72/NZQQ_v72_final_translations.csv`: only the *final newly reviewed corrections*, not the entire full cache.
-- `translations/cache-v31-part-*.json`, `ui-reviewed-overrides.json`, `armory-reviewed-v24.json`: earlier source material, kept for historical reference.
+- `translations/archive/v31/cache-v31-part-*.json`: original v31 translation drafts, moved into the historical archive without changing their contents.
+- `translations/ui-reviewed-overrides.json` and `translations/armory-reviewed-v24.json`: earlier manual overrides retained at their original paths for reference.
 
 Exact phrase matching matters: retain spaces, punctuation, markup, variables and escaped sequences. Later reviewed translations take priority over earlier drafts.
 
@@ -32,7 +35,7 @@ import json
 from pathlib import Path
 
 mapping = {}
-for path in sorted(Path("translations").glob("cache-v72-part-*.json")):
+for path in sorted(Path("translations").glob("English-Translations-v72-part-*.json")):
     mapping.update(json.loads(path.read_text(encoding="utf-8")))
 print(mapping.get("取消", "取消"))
 ```
