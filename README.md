@@ -46,6 +46,7 @@ print(mapping.get("取消", "取消"))
 
 - `translations/catalog_v72/nzqq_chatgpt_catalog_translation_v72.py` — cumulative installer for the six F4-encrypted client INI catalogs. Requires Python 3.12, `cryptography`, and the **original verified v29 recovery/install state** (and any existing subsequent recovery states). Do not use on an arbitrary client version.
 - `translations/defaultui_v39/nzqq_defaultui_english_menus_v39.py` — independent, checksum-guarded installer for v39 Store/Armory/character menus in `Config/DefaultUI.ini`. Only works with the exact original source file it was built for.
+- `translations/armory_v42/nzqq_armory_buttons_v42.py` — **experimental follow-up** for the Armory screenshot. Translates the same verified v39 menu configurations if still original, or skips them if v39 was already installed. Also targets four exact `labelID` strings (`工程` and three instances of `尾页`) in the verified `AvatarRoom.swf` inside `TGUI_Movies_NewUI.upk`, using fixed-length byte edits and its own checksum-verified backups. `--scan`, `--apply`, `--restore`; requires TGame closed. Actual screen results have **not yet been confirmed**.
 
 Example commands from repository root in PowerShell:
 
@@ -58,6 +59,16 @@ py -3.12 .\translations\defaultui_v39\nzqq_defaultui_english_menus_v39.py --game
 ```
 
 Both installers support verified restoration and refuse unrecognized source versions. **Do not reapply** if the corresponding translation is already installed.
+
+## v42 Armory control patch (experimental)
+
+From the same game directory, first run the read-only scan:
+
+```powershell
+py -3.12 .\translations\armory_v42\nzqq_armory_buttons_v42.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
+```
+
+If the verified source checks pass, close TGame and run `--apply`; to revert, run `--restore` with the same `--game-dir` and `--backup-dir` (if specified). Existing v39 labels are never blindly re-translated. **The script deliberately does not modify the still-unlocated Favorites, Skins, Hide Equipped, First, Previous, or Next labels.** An exact source mismatch must be investigated rather than bypassed. For screen review, capture the Armory screen after a fresh game launch.
 
 ## Development status
 
