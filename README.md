@@ -1,41 +1,63 @@
-# Ni Zhan / NZQQ — English Translations (WIP)
+# Ni Zhan / NZQQ — English Translations
 
-Community-maintained **Chinese → English translation data** for Ni Zhan (逆战 / NZQQ). This repository contains text resources only. It does **not** include game binaries, assets, decryption code, anti-cheat modifications, private-server code, or binary patchers.
+Community-maintained **Chinese → English** translation project for Ni Zhan (逆战 / NZQQ).
 
-## Contents
+This is the **client translation repository**, separate from [Ni-Zhan-Server-Emulator](https://github.com/armangido/Ni-Zhan-Server-Emulator). It stores reviewed translation data, original-to-English phrase mappings and optional source-only installers. It does **not** redistribute original executables, UPKs, GFXs, or entire game configuration files.
 
-- `translations/cache-v31-part-01.json` through `cache-v31-part-04.json`: source-string → English translation mappings from the latest full v31 language cache. **Machine-assisted draft**; translations may be awkward or too long for the game's original UI.
-- `translations/ui-reviewed-overrides.json`: manually refined short UI translations and terminology, intended to take precedence over the base cache.
+## Completed translation releases
 
-The source catalog had approximately **20,346 unique entries**; the v31 cache contained **19,949 nonempty translations** (~98.05% catalog coverage), leaving about **397 unresolved** at that point. **Catalog coverage does not mean 98% of visible UI text is English**: runtime-provided strings, different UI packages and layout constraints still matter. Subsequent on-screen cleanup/Armory work is ongoing and not all of it is represented in the v31 base cache.
+| Release | Contents | Status |
+| --- | --- | --- |
+| **v72 cumulative** | Weapon/Armory/character names and descriptions; equipment, items, pets, skills, mall catalog and client settings | 42,017 tracked catalog display-field occurrences translated |
+| **v39 DefaultUI** | Store and Armory menu categories, character tabs, guide and season menus, window titles | 109 source occurrences / 72 distinct phrases |
+| **v72 item name glossary** | Native-to-English item labels used next to icons in the emulator admin website | 18,694 entries |
+| v31 legacy | Earlier machine-assisted full translation cache and manually reviewed UI overrides | Historical; retained unchanged |
 
-## Data format
+**Catalog coverage does not mean every in-game button is English.** Scaleform/UI labels can come from other runtime sources. In particular, `史诗套`, `图鉴`, `交易行`, and `备战` in the upper navigation are still under investigation.
 
-Each JSON file is a UTF-8 JSON object:
-```json
-{
-  "武器": "Weapons",
-  "取消": "Cancel"
-}
-```
+## Translation data
 
-Keys are the original source strings and should be matched **exactly**, including spaces, tags, escapes, variables and punctuation. The reviewed overrides take precedence when they match exactly. Preserve markup, placeholders and line breaks when integrating translations.
+- `translations/cache-v72-part-01.json` through `cache-v72-part-05.json`: **21,083 distinct Chinese → English exact-phrase mappings**, extracted from the cumulative v72 installer (SEED + REVIEWED dictionaries). These are the up-to-date replacements for the old v31 cache.
+- `translations/item-name-glossary-v72.json`: **18,694 item display names** (JSON object with `version` and `names` keys). The server emulator retains its compressed runtime copy separately.
+- `translations/armory-store-menu-v39.json`: reviewed `menu_labels` and `web_window_titles` from v39.
+- `translations/catalog_v72/NZQQ_v72_final_translations.csv`: only the *final newly reviewed corrections*, not the entire full cache.
+- `translations/cache-v31-part-*.json`, `ui-reviewed-overrides.json`, `armory-reviewed-v24.json`: earlier source material, kept for historical reference.
 
-Example for **reading the data** (not modifying game files):
+Exact phrase matching matters: retain spaces, punctuation, markup, variables and escaped sequences. Later reviewed translations take priority over earlier drafts.
+
+Example: read the full v72 mappings in Python (does not alter game files):
+
 ```python
 import json
 from pathlib import Path
 
-translations = {}
-for path in sorted(Path("translations").glob("cache-v31-part-*.json")):
-    translations.update(json.loads(path.read_text(encoding="utf-8")))
-translations.update(json.loads(Path("translations/ui-reviewed-overrides.json").read_text(encoding="utf-8")))
-
-print(translations.get("取消", "取消"))
+mapping = {}
+for path in sorted(Path("translations").glob("cache-v72-part-*.json")):
+    mapping.update(json.loads(path.read_text(encoding="utf-8")))
+print(mapping.get("取消", "取消"))
 ```
 
-## Status and contributing
+## Optional client installers
 
-Translations are a work in progress, particularly Armory labels, item names, hidden menus, runtime-populated fields, untranslated fragments and text overflow. Corrections should prefer concise natural English suitable for narrow buttons; avoid assigning meanings to isolated glyph fragments. Preserve control codes and variables.
+**Close TGame first. Keep all original backups and recovery manifests.** These scripts perform source-checked changes on a user's *local* client files. They are not the translation data format and are not game assets.
 
-This is a fan/community translation effort, **not affiliated with the game publisher**. All original game content remains with its respective rights holders. No original UPK, GFX, executable, compressed package, or decryption-related files are distributed here.
+- `translations/catalog_v72/nzqq_chatgpt_catalog_translation_v72.py` — cumulative installer for the six F4-encrypted client INI catalogs. Requires Python 3.12, `cryptography`, and the **original verified v29 recovery/install state** (and any existing subsequent recovery states). Do not use on an arbitrary client version.
+- `translations/defaultui_v39/nzqq_defaultui_english_menus_v39.py` — independent, checksum-guarded installer for v39 Store/Armory/character menus in `Config/DefaultUI.ini`. Only works with the exact original source file it was built for.
+
+Example commands from repository root in PowerShell:
+
+```powershell
+py -3.12 .\translations\catalog_v72\nzqq_chatgpt_catalog_translation_v72.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
+py -3.12 .\translations\catalog_v72\nzqq_chatgpt_catalog_translation_v72.py --game-dir "D:\WeGame\逆战(30)\TGame" --apply
+
+py -3.12 .\translations\defaultui_v39\nzqq_defaultui_english_menus_v39.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
+py -3.12 .\translations\defaultui_v39\nzqq_defaultui_english_menus_v39.py --game-dir "D:\WeGame\逆战(30)\TGame" --apply
+```
+
+Both installers support verified restoration and refuse unrecognized source versions. **Do not reapply** if the corresponding translation is already installed.
+
+## Development status
+
+The item/catalog translation milestone is complete. The next task is **embedded Scaleform navigation labels**, especially the four upper-menu buttons. Do not broadly replace raw occurrences in UPKs: prior diagnostics found unrelated descriptions and unsafe locations.
+
+This is a fan/community preservation project, **not affiliated with the game's publisher**. Original game materials remain the property of their respective rights holders.
