@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "version": 65,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v65/nzqq_armory_equip_runtime_v65.py",
+  "operations": [
+    {
+      "type": "gfx_action",
+      "offset": 550350,
+      "before_hex": "457175697000",
+      "after_hex": "4571702e2000",
+      "context": "ATD Hero equipment action"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 909235,
+      "before_hex": "457175697000",
+      "after_hex": "4571702e2000",
+      "context": "hero equipment UI action"
+    }
+  ],
+  "movie": "AvatarRoom",
+  "status": "historical Equip patch; visible button unchanged"
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "version": 64,
+  "target_file": "Config/DefaultCommonDataLibrary.ini",
+  "source_installer": "tools/legacy-installers/v64/nzqq_armory_button_layout_v64.py",
+  "operations": [
+    {
+      "type": "ini_menu_array",
+      "key": "TGAvatarTag2Array",
+      "selector": {
+        "Tag1Value": 1,
+        "Tag2Value": 0
+      },
+      "before": [
+        "All",
+        "Primary",
+        "Sidearm",
+        "Melee",
+        "Throw",
+        "Parts",
+        "Upgrade",
+        "Charms"
+      ],
+      "after": [
+        "All",
+        "Main",
+        "Side",
+        "Melee",
+        "Throw",
+        "Parts",
+        "Upg.",
+        "Charm"
+      ],
+      "preserve_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "key": "TGAvatarSubMenuArray",
+      "selector": {
+        "nBindType": 1
+      },
+      "before": [
+        "All",
+        "Primary",
+        "Sidearm",
+        "Melee",
+        "Throw",
+        "Parts",
+        "Upgrade"
+      ],
+      "after": [
+        "All",
+        "Main",
+        "Side",
+        "Melee",
+        "Throw",
+        "Parts",
+        "Upg."
+      ],
+      "preserve_ids": true
+    },
+    {
+      "type": "ini_menu_array",
+      "key": "TGAvatarTag3Array",
+      "selector": {
+        "Tag1Value": 1,
+        "Tag2Value": 0
+      },
+      "before": [
+        "Primary",
+        "Rifles",
+        "Snipers",
+        "LMGs",
+        "SMGs",
+        "Shotguns"
+      ],
+      "after": [
+        "Main",
+        "Rifles",
+        "Snipers",
+        "LMGs",
+        "SMGs",
+        "Shotguns"
+      ],
+      "preserve_ids": true
+    }
+  ],
+  "encoding": "F4-AES-INI",
+  "status": "confirmed in-game"
+}

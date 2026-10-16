@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "version": 63,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v63/nzqq_armory_button_fit_v63.py",
+  "operations": [
+    {
+      "type": "gfx_labelid_relative",
+      "label": "Equip",
+      "offset": 75485,
+      "before_hex": "457175697020",
+      "after_hex": "4571702e2020"
+    },
+    {
+      "type": "gfx_labelid_relative",
+      "label": "Renew",
+      "offset": 578286,
+      "before_hex": "52656e657720",
+      "after_hex": "52656e2e2020"
+    }
+  ],
+  "movie": "AvatarRoom",
+  "status": "historical; Equip still clipped"
+}

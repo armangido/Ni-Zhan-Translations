@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "version": 64,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v64/nzqq_armory_button_layout_v64.py",
+  "operations": [
+    {
+      "type": "gfx_action",
+      "offset": 789835,
+      "before_hex": "457175697020",
+      "after_hex": "4571702e2020",
+      "context": "item-card equip text"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 844736,
+      "before_hex": "457175697020",
+      "after_hex": "4571702e2020",
+      "context": "button __set__label equip text"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 583096,
+      "before_hex": "52656e657720",
+      "after_hex": "52656e2e2020",
+      "context": "item renderer renew text"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 786091,
+      "before_hex": "52656e657720",
+      "after_hex": "52656e2e2020",
+      "context": "repair/renew button text"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 850908,
+      "before_hex": "52656e657720",
+      "after_hex": "52656e2e2020",
+      "context": "item-card renewal text"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 331565,
+      "before_hex": "486964652045717569707065642020202020202020202020",
+      "after_hex": "4869646520576f726e202020202020202020202020202020",
+      "context": "runtime hide-equipped text"
+    },
+    {
+      "type": "gfx_labelid_relative",
+      "offset": 75485,
+      "before_hex": "457175697020",
+      "after_hex": "4571702e2020",
+      "context": "equip button default"
+    },
+    {
+      "type": "gfx_labelid_relative",
+      "offset": 578286,
+      "before_hex": "52656e657720",
+      "after_hex": "52656e2e2020",
+      "context": "renew button default"
+    },
+    {
+      "type": "gfx_labelid_relative",
+      "offset": 400945,
+      "before_hex": "486964652045717569707065642020",
+      "after_hex": "4869646520576f726e202020202020",
+      "context": "hide-equipped button"
+    },
+    {
+      "type": "gfx_labelid_relative",
+      "offset": 401412,
+      "before_hex": "53686f772045717569707065642020",
+      "after_hex": "53686f7720576f726e202020202020",
+      "context": "show-equipped button"
+    }
+  ],
+  "movie": "AvatarRoom",
+  "status": "category shortening worked; Equip still clipped"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "version": 66,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v66/nzqq_armory_button_source_v66.py",
+  "operations": [
+    {
+      "type": "gfx_action",
+      "offset": 786229,
+      "before_hex": "5265736b696e00",
+      "after_hex": "536b696e202000",
+      "before": "Reskin",
+      "after": "Skin"
+    }
+  ],
+  "movie": "AvatarRoom",
+  "status": "Skin confirmed in screenshot"
+}

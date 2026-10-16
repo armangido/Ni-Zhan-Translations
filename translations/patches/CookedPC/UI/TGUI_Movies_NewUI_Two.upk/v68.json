@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "version": 68,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v68/nzqq_armory_soul_socket_v68.py",
+  "operations": [
+    {
+      "type": "gfx_action",
+      "offset": 788507,
+      "before": "共鸣",
+      "after_padded": "Res.  ",
+      "feature_key": "bCanResonate"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 788696,
+      "before": "Socket",
+      "after_padded": "Slot  ",
+      "feature_key": "bCanEquipWeaponPack"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 788969,
+      "before": "魂匣",
+      "after_padded": "Soul  ",
+      "feature_key": "bCanSoulBox"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 788987,
+      "before": "改装",
+      "after_padded": "Mod   ",
+      "feature_key": "bCanModify"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 789012,
+      "before": "飞升",
+      "after_padded": "Asc.  ",
+      "feature_key": "bCanUpgradePropID"
+    }
+  ],
+  "movie": "AvatarRoom",
+  "status": "file verified, visual result unconfirmed"
+}

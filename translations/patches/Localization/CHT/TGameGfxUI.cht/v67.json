@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "version": 67,
+  "target_file": "Localization/CHT/TGameGfxUI.cht",
+  "source_installer": "tools/legacy-installers/v67/nzqq_armory_equip_labels_v67.py",
+  "operations": [
+    {
+      "type": "localization_key",
+      "key": "EquipBtnLabelText",
+      "before": "Equip",
+      "after": "Eqp.",
+      "expected_count": 2,
+      "quoted": true
+    }
+  ],
+  "encoding": "F4-UTF16-CHT",
+  "status": "source verified; visual Equip state not isolated"
+}

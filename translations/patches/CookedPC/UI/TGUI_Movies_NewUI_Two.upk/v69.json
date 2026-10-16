@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "version": 69,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "source_installer": "tools/legacy-installers/v69/nzqq_armory_enable_show_v69.py",
+  "operations": [
+    {
+      "type": "gfx_action",
+      "offset": 790518,
+      "before_hex": "456e61626c65",
+      "after_hex": "4f6e20202020",
+      "context": "equip_actions"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 786546,
+      "before_hex": "53686f772020",
+      "after_hex": "566965772020",
+      "context": "character_state"
+    },
+    {
+      "type": "gfx_action",
+      "offset": 788187,
+      "before_hex": "53686f772020",
+      "after_hex": "566965772020",
+      "context": "head_state"
+    }
+  ],
+  "movie": "AvatarRoom",
+  "status": "file verified, visual result unconfirmed"
+}
