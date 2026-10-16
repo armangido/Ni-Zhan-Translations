@@ -10,6 +10,8 @@ This is the **client translation repository**, separate from [Ni-Zhan-Server-Emu
 | --- | --- | --- |
 | **v72 cumulative** | Weapon/Armory/character names and descriptions; equipment, items, pets, skills, mall catalog and client settings | 42,017 tracked catalog display-field occurrences translated |
 | **v39 DefaultUI** | Store and Armory menu categories, character tabs, guide and season menus, window titles | 109 source occurrences / 72 distinct phrases |
+| **v53 Armory** | Verified `AvatarRoom` translation in `TGUI_Movies_NewUI_Two.upk` | Confirmed in-game: Craft, Hide Equipped, paging and other controls |
+| **v55 Top navigation (fixed)** | `Background` movie labels in the same UPK | Confirmed in-game: Epic Sets, Codex, Market, Prep |
 | **v72 item name glossary** | Native-to-English item labels used next to icons in the emulator admin website | 18,694 entries |
 | v31 legacy | Earlier machine-assisted translations and manually reviewed UI overrides | Archived (source content unchanged) |
 
@@ -46,6 +48,8 @@ print(mapping.get("取消", "取消"))
 
 - `translations/catalog_v72/nzqq_chatgpt_catalog_translation_v72.py` — cumulative installer for the six F4-encrypted client INI catalogs. Requires Python 3.12, `cryptography`, and the **original verified v29 recovery/install state** (and any existing subsequent recovery states). Do not use on an arbitrary client version.
 - `translations/defaultui_v39/nzqq_defaultui_english_menus_v39.py` — independent, checksum-guarded installer for v39 Store/Armory/character menus in `Config/DefaultUI.ini`. Only works with the exact original source file it was built for.
+- `translations/armory_v53/nzqq_armory_newui_two_v53.py` — **confirmed in-game**, localized `AvatarRoom` controls in `TGUI_Movies_NewUI_Two.upk`; backs up and verifies the full local UPK.
+- `translations/topnav_v55/nzqq_topnav_background_v55_fixed.py` — **confirmed in-game**, fixed installer for four `Background` main-menu labels in the v53-installed package. Use this **fixed** version; the initial v55 script incorrectly rejected the Background GFX name.
 - `translations/armory_v42/nzqq_armory_buttons_v42.py` — **experimental follow-up** for the Armory screenshot. Translates the same verified v39 menu configurations if still original, or skips them if v39 was already installed. Also targets four exact `labelID` strings (`工程` and three instances of `尾页`) in the verified `AvatarRoom.swf` inside `TGUI_Movies_NewUI.upk`, using fixed-length byte edits and its own checksum-verified backups. `--scan`, `--apply`, `--restore`; requires TGame closed. Actual screen results have **not yet been confirmed**.
 
 Example commands from repository root in PowerShell:
@@ -85,8 +89,23 @@ py -3.12 .\translations\armory_v45\nzqq_armory_legacy_labels_v45.py --game-dir "
 
 Reopen the Armory once and see whether the bottom-right `尾页` pagination button changes to `Last`. If yes, the legacy package is implicated. If not, don't repeat the install: we need to trace the text source at runtime. To revert, close the game and run `--restore` with the same `--game-dir` and `--backup-dir` (if one was supplied). This patch was checked offline against the extracted v44 movie but has **not yet been verified on screen**.
 
+## Verified v53/v55 Armory and top navigation (October 2026)
+
+The original v42/v45 experiments targeted older `AvatarRoom` copies and **did not affect the visible buttons**. The v52 runtime capture identified a different, active `AvatarRoom` GFX in `TGUI_Movies_NewUI_Two.upk`. v53 patched that resource; a user screenshot verified that `工程` → `Craft`, `隐藏已装备` → `Hide Equipped`, and `首页`/`上一页`/`下一页`/`尾页` → `First`/`Previous`/`Next`/`Last` appear in-game.
+
+The v54 report identified four `MainMenuGroup` `labelID` fields in the **Background** movie of the same package. The corrected v55 installer subsequently produced a second screenshot showing `史诗套` → `Epic Sets` (visually clipped in the navigation bar), `图鉴` → `Codex`, `交易行` → `Market`, and `备战` → `Prep`.
+
+**Installation order matters:** v53 requires its exact verified source state; v55 requires the checked **v53-installed** package. If already installed successfully, do not reapply. Run each script's read-only `--scan` before any update. Close TGame before `--apply` or `--restore`; preserve the matching backup directories and manifests. Both scripts reject unexpected hashes or source labels. Example from the repository root:
+
+```powershell
+py -3.12 .\translations\armory_v53\nzqq_armory_newui_two_v53.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
+py -3.12 .\translations\topnav_v55\nzqq_topnav_background_v55_fixed.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
+```
+
+These are **source-only installers**, not distributable game assets. In-game confirmation covers the visible labels described above, not every string in the scripts. Weapon-category tabs, several Armory tabs, and some small indicators remain Chinese. English overflow/width fixes are deferred until translation coverage is more complete.
+
 ## Development status
 
-The item/catalog translation milestone is complete. The next task is **embedded Scaleform navigation labels**, especially the four upper-menu buttons. Do not broadly replace raw occurrences in UPKs: prior diagnostics found unrelated descriptions and unsafe locations.
+Catalog translations and the verified v53/v55 Armory and navigation controls are in place. Next: locate the remaining Armory tabs, category filters, and untranslated menu indicators using exact source evidence before patching. Do not broadly replace raw occurrences in UPKs: prior diagnostics found unrelated descriptions and unsafe locations.
 
 This is a fan/community preservation project, **not affiliated with the game's publisher**. Original game materials remain the property of their respective rights holders.
