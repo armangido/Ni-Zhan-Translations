@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "version": 85,
+  "target_file": "Config/DefaultGame.ini",
+  "source": "v85 installed scan",
+  "format": "F4-AES128-ECB-ZLIB",
+  "status": "Confirmed in game",
+  "operations": [
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+GameMapSettings MapId=7",
+      "before": "装配中心",
+      "after": "Assembly Center",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+GameMapSettings MapId=47",
+      "before": "祭坛",
+      "after": "Altar",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+GameMapSettings MapId=156",
+      "before": "天际城",
+      "after": "Sky City",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+GameMapSettings MapId=440",
+      "before": "稚趣童房",
+      "after": "Playroom",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+GameMapSettings MapId=529",
+      "before": "暗月荒镇",
+      "after": "Darkmoon Town",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+GameMapSettings MapId=530",
+      "before": "暗月荒镇",
+      "after": "Darkmoon Town",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+GameMapSettings MapId=540",
+      "before": "影溯·大都会",
+      "after": "Shadow Metro",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+LoadingTexSettings MapId=7",
+      "before": "装配中心",
+      "after": "Assembly Center",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+LoadingTexSettings MapId=47",
+      "before": "祭坛",
+      "after": "Altar",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+LoadingTexSettings MapId=156",
+      "before": "天际城",
+      "after": "Sky City",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+LoadingTexSettings MapId=440",
+      "before": "稚趣童房",
+      "after": "Playroom",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+LoadingTexSettings MapId=529",
+      "before": "暗月荒镇",
+      "after": "Darkmoon Town",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+LoadingTexSettings MapId=530",
+      "before": "暗月荒镇",
+      "after": "Darkmoon Town",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "NickName",
+      "context": "+LoadingTexSettings MapId=540",
+      "before": "影溯·大都会",
+      "after": "Shadow Metro",
+      "status": "translated"
+    }
+  ]
+}

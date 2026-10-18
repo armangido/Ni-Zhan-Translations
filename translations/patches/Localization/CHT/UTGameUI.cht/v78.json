@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "version": 78,
+  "target_file": "Localization/CHT/UTGameUI.cht",
+  "format": "F4-AES128-ECB-ZLIB",
+  "source_encoding": "utf-16-le",
+  "status": "Source checked; visual verification incomplete",
+  "operations": [
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "FragmentExchangeTitle_102432",
+      "line_contains": null,
+      "before": "FragmentExchangeTitle_102432 = Custom item fragment synthesis",
+      "after": "FragmentExchangeTitle_102432 = Custom Shard Pool",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "FragmentExchangeTitle_102111",
+      "line_contains": null,
+      "before": "FragmentExchangeTitle_102111 = Epic item fragment synthesis",
+      "after": "FragmentExchangeTitle_102111 = Epic Shard Pool",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "FragmentExchangeTitle_107802",
+      "line_contains": null,
+      "before": "FragmentExchangeTitle_107802 = Excellent item fragment synthesis",
+      "after": "FragmentExchangeTitle_107802 = Excellence Pool",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "PM_HonourPool_4",
+      "line_contains": null,
+      "before": "<br>4.每周合成10次可获得卓越碎片1个、50次可获得500NZ点购物券和3级冰/风元素卷轴各1个、120次可获得1000NZ点购物券和4级冰/风元素卷轴各1个、250次可获得2500NZ点购物券和5级冰/风元素卷轴各1个。具体点击右下角【本周进度】查看。",
+      "after": "<br>4. Weekly rewards: 10 crafts = 1 Excellence Fragment; 50 = a 500 NZ Point voucher and Lv. 3 Ice/Wind Scrolls; 120 = a 1,000 NZ Point voucher and Lv. 4 scrolls; 250 = a 2,500 NZ Point voucher and Lv. 5 scrolls. Select [Weekly Progress] at the bottom right for details.",
+      "expected_count": 1
+    }
+  ]
+}

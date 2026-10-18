@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": 82,
+  "target_file": "Config/DefaultCommonDataLibrary.ini",
+  "source": "v82 installed scan",
+  "status": "Confirmed in game",
+  "operations": [
+    {
+      "type": "array_names",
+      "config_key": "TGMatchWorldMappings",
+      "field": "ModeTypeNameArray",
+      "linked_values_field": "ModeTypeValueArray",
+      "before": [
+        "竞技模式",
+        "闯关模式",
+        "对抗模式"
+      ],
+      "after": [
+        "PvP",
+        "PvE",
+        "Versus"
+      ],
+      "expected_count": 1
+    }
+  ]
+}

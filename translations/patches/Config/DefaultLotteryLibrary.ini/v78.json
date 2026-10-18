@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "version": 78,
+  "target_file": "Config/DefaultLotteryLibrary.ini",
+  "format": "F4-AES128-ECB-ZLIB",
+  "source_encoding": "gbk",
+  "status": "Source checked; visual verification incomplete",
+  "operations": [
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "ExchangeTypeArray",
+      "line_contains": "FragmentId = 102432",
+      "before": "BtnLabel = \"自选\"",
+      "after": "BtnLabel = \"Select\"",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "ExchangeTypeArray",
+      "line_contains": "FragmentId = 102111",
+      "before": "BtnLabel = \"史诗\"",
+      "after": "BtnLabel = \"Epic\"",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "ExchangeTypeArray",
+      "line_contains": "FragmentId = 107802",
+      "before": "BtnLabel = \"卓越\"",
+      "after": "BtnLabel = \"Excellence\"",
+      "expected_count": 1
+    }
+  ]
+}

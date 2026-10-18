@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "version": 85,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+  "movie": "CreateRoom",
+  "source_movie_offset": 7154027,
+  "status": "Confirmed in game",
+  "operations": [
+    {
+      "type": "gfx_fixed_width",
+      "movie": "CreateRoom",
+      "absolute_offset": 7194376,
+      "relative_offset": 40349,
+      "field": "PvP Type",
+      "before_hex": "202050765020747970652020",
+      "after_hex": "507650205479706520202020",
+      "source_state": "previous_english"
+    },
+    {
+      "type": "gfx_fixed_width",
+      "movie": "CreateRoom",
+      "absolute_offset": 7194389,
+      "relative_offset": 40362,
+      "field": "PvP Map",
+      "before_hex": "e7ab9ee68a80e59cb0e59bbe",
+      "after_hex": "507650204d61702020202020",
+      "source_state": "original_chinese"
+    },
+    {
+      "type": "gfx_fixed_width",
+      "movie": "CreateRoom",
+      "absolute_offset": 7194340,
+      "relative_offset": 40313,
+      "field": "Versus Type",
+      "before_hex": "e5afb9e68a97e7b1bbe59e8b",
+      "after_hex": "566572737573205479706520",
+      "source_state": "original_chinese"
+    },
+    {
+      "type": "gfx_fixed_width",
+      "movie": "CreateRoom",
+      "absolute_offset": 7194363,
+      "relative_offset": 40336,
+      "field": "Versus Map",
+      "before_hex": "436f6e74657374206d617020",
+      "after_hex": "566572737573204d61702020",
+      "source_state": "previous_english"
+    },
+    {
+      "type": "gfx_fixed_width",
+      "movie": "CreateRoom",
+      "absolute_offset": 7210242,
+      "relative_offset": 56215,
+      "field": "Recording",
+      "before_hex": "e5bd95e5838fe58a9fe883bd",
+      "after_hex": "5265636f7264696e67202020",
+      "source_state": "original_chinese"
+    }
+  ]
+}

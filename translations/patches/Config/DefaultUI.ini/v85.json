@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": 85,
+  "target_file": "Config/DefaultUI.ini",
+  "source": "v85 installed scan",
+  "format": "F4-AES128-ECB-ZLIB",
+  "status": "Confirmed in game",
+  "operations": [
+    {
+      "type": "f4_localization",
+      "field": "TGameSys_GuTipTitle",
+      "context": "Create Room guide",
+      "before": "创建房间",
+      "after": "Create Room",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "TGameSys_GuTipContent",
+      "context": "Create Room guide",
+      "before": "点击闯关类型即可切换不同的玩法，点击右侧难度设置即可切换难度，需先通关普通难度后才可选择更高难度",
+      "after": "Choose a PvE mode and set its difficulty on the right. Clear Normal to unlock higher difficulties.",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "version": 82,
+  "target_file": "Config/DefaultEngine.ini",
+  "source": "v82 installed scan",
+  "status": "Confirmed in game; summary operations are documentation, not an installer",
+  "operations": [
+    {
+      "type": "mode_names_indexed",
+      "field": "ModeTypeNames",
+      "expected_count": 64,
+      "items": [
+        {
+          "index": 0,
+          "before": "新爆破",
+          "after": "Bomb (New)"
+        },
+        {
+          "index": 1,
+          "before": "新团竞",
+          "after": "New Team Battle"
+        },
+        {
+          "index": 2,
+          "before": "团队战",
+          "after": "Team Battle"
+        },
+        {
+          "index": 3,
+          "before": "爆破战",
+          "after": "Bomb Defusal"
+        },
+        {
+          "index": 4,
+          "before": "铁甲护卫",
+          "after": "Armored Escort"
+        },
+        {
+          "index": 5,
+          "before": "孤胆英雄",
+          "after": "Lone Hero"
+        },
+        {
+          "index": 6,
+          "before": "普通",
+          "after": "Normal"
+        },
+        {
+          "index": 7,
+          "before": "刀战",
+          "after": "Knife Fight"
+        },
+        {
+          "index": 8,
+          "before": "个人战",
+          "after": "Free-for-All"
+        },
+        {
+          "index": 9,
+          "before": "歼灭战",
+          "after": "Elimination"
+        },
+        {
+          "index": 10,
+          "before": "逃脱战",
+          "after": "Escape"
+        },
+        {
+          "index": 11,
+          "before": "超级团队",
+          "after": "Super Team"
+        },
+        {
+          "index": 12,
+          "before": "刀战",
+          "after": "Knife Fight"
+        },
+        {
+          "index": 13,
+          "before": "狙战",
+          "after": "Sniper Duel"
+        },
+        {
+          "index": 14,
+          "before": "手枪战",
+          "after": "Pistol Duel"
+        },
+        {
+          "index": 15,
+          "before": "手雷战",
+          "after": "Grenade Duel"
+        },
+        {
+          "index": 16,
+          "before": "特殊战",
+          "after": "Special Mode"
+        },
+        {
+          "index": 17,
+          "before": "无限重生",
+          "after": "Infinite Respawn"
+        },
+        {
+          "index": 18,
+          "before": "单挑战",
+          "after": "Duel"
+        },
+        {
+          "index": 19,
+          "before": "僵尸猎场",
+          "after": "Zombie Hunt"
+        },
+        {
+          "index": 20,
+          "before": "塔防战",
+          "after": "Tower Defense"
+        },
+        {
+          "index": 21,
+          "before": "异变猎场",
+          "after": "Mutant Hunt"
+        },
+        {
+          "index": 22,
+          "before": "僵尸秘境",
+          "after": "Zombie Realm"
+        },
+        {
+          "index": 23,
+          "before": "欢乐防线",
+          "after": "Fun Defense"
+        },
+        {
+          "index": 24,
+          "before": "猎场番外篇",
+          "after": "Hunt Side Story"
+        },
+        {
+          "index": 25,
+          "before": "僵尸塔防",
+          "after": "Zombie TD"
+        },
+        {
+          "index": 26,
+          "before": "无尽塔防",
+          "after": "Endless Defense"
+        },
+        {
+          "index": 27,
+          "before": "生存战",
+          "after": "Survival"
+        },
+        {
+          "index": 28,
+          "before": "保卫战",
+          "after": "Base Defense"
+        },
+        {
+          "index": 29,
+          "before": "围剿战",
+          "after": "Extermination"
+        },
+        {
+          "index": 30,
+          "before": "猫鼠大战",
+          "after": "Cats vs. Mice"
+        },
+        {
+          "index": 31,
+          "before": "刀锋乱舞",
+          "after": "Blade Frenzy"
+        },
+        {
+          "index": 32,
+          "before": "绿茵激斗",
+          "after": "Soccer Battle"
+        },
+        {
+          "index": 33,
+          "before": "欢乐水球",
+          "after": "Waterball"
+        },
+        {
+          "index": 34,
+          "before": "狙击打靶",
+          "after": "Target Practice"
+        },
+        {
+          "index": 35,
+          "before": "射箭",
+          "after": "Archery"
+        },
+        {
+          "index": 36,
+          "before": "躲猫猫",
+          "after": "Hide and Seek"
+        },
+        {
+          "index": 37,
+          "before": "暴走模式",
+          "after": "Rampage"
+        },
+        {
+          "index": 38,
+          "before": "经典模式",
+          "after": "Classic"
+        },
+        {
+          "index": 39,
+          "before": "变异狂潮",
+          "after": "Mutation Frenzy"
+        },
+        {
+          "index": 40,
+          "before": "32人变异",
+          "after": "Mutation (32P)"
+        },
+        {
+          "index": 41,
+          "before": "16人变异",
+          "after": "Mutation (16P)"
+        },
+        {
+          "index": 42,
+          "before": "团队战",
+          "after": "Team Battle"
+        },
+        {
+          "index": 43,
+          "before": "个人战",
+          "after": "Free-for-All"
+        },
+        {
+          "index": 44,
+          "before": "钢铁战士",
+          "after": "Steel Warriors"
+        },
+        {
+          "index": 45,
+          "before": "变异战",
+          "after": "Mutation"
+        },
+        {
+          "index": 46,
+          "before": "英雄对决",
+          "after": "Hero Showdown"
+        },
+        {
+          "index": 47,
+          "before": "僵尸猎杀",
+          "after": "Zombie Duel"
+        },
+        {
+          "index": 48,
+          "before": "机甲战",
+          "after": "Mecha Battle"
+        },
+        {
+          "index": 49,
+          "before": "机甲对战",
+          "after": "Mecha Duel"
+        },
+        {
+          "index": 50,
+          "before": "机甲团队战",
+          "after": "Mecha Team"
+        },
+        {
+          "index": 51,
+          "before": "机甲对战",
+          "after": "Mecha Duel"
+        },
+        {
+          "index": 52,
+          "before": "机战风暴",
+          "after": "Mecha Storm"
+        },
+        {
+          "index": 53,
+          "before": "坦克战",
+          "after": "Tank Battle"
+        },
+        {
+          "index": 54,
+          "before": "坦克攻城战",
+          "after": "Tank Siege"
+        },
+        {
+          "index": 55,
+          "before": "坦克战",
+          "after": "Tank Battle"
+        },
+        {
+          "index": 56,
+          "before": "疯狂团队战",
+          "after": "Crazy Team Battle"
+        },
+        {
+          "index": 57,
+          "before": "新猎魔乐园",
+          "after": "Demon Hunt Park"
+        },
+        {
+          "index": 58,
+          "before": "虚空猎魔",
+          "after": "Void Hunt"
+        },
+        {
+          "index": 59,
+          "before": "123木头人",
+          "after": "Red Light"
+        },
+        {
+          "index": 60,
+          "before": "火眼金睛",
+          "after": "Eagle Eye"
+        },
+        {
+          "index": 61,
+          "before": "激斗塔防",
+          "after": "TD Clash"
+        },
+        {
+          "index": 62,
+          "before": "无路可逃",
+          "after": "No Escape"
+        },
+        {
+          "index": 63,
+          "before": "时光流金",
+          "after": "Golden Time"
+        }
+      ]
+    },
+    {
+      "type": "array_translation_summary",
+      "field": "SubModeTypeNames",
+      "count": 42,
+      "note": "Translated in v82 client; detailed source-to-target array remains with original v82 installer"
+    },
+    {
+      "type": "array_translation_summary",
+      "field": "PlayerCounts",
+      "count": 17,
+      "note": "Translated in v82 client; exact array remains with original v82 installer"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "version": 82,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+  "source": "v82 installed scan",
+  "status": "Confirmed in game; use source guard from v82 installer for binary edits",
+  "operations": [
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "竞技模式",
+      "absolute_offset": 7216308,
+      "replacement": "PvP",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7190348,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7190506,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7190573,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7190681,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7190839,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7190906,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7190973,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7191040,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "闯关模式",
+      "absolute_offset": 7216808,
+      "replacement": "PvE",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "对抗模式",
+      "absolute_offset": 7217308,
+      "replacement": "Versus",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "对抗模式",
+      "absolute_offset": 7218329,
+      "replacement": "Versus",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "对抗模式",
+      "absolute_offset": 7219584,
+      "replacement": "Versus",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "对抗模式",
+      "absolute_offset": 7220055,
+      "replacement": "Versus",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "对抗模式",
+      "absolute_offset": 7231118,
+      "replacement": "Versus",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "战斗人数限制",
+      "absolute_offset": 7222259,
+      "replacement": "Player Limit",
+      "source_state": "ORIGINAL_CHINESE"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "观战模式",
+      "absolute_offset": 7223280,
+      "replacement": "Spectators",
+      "source_state": "ORIGINAL_CHINESE"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "房间密码",
+      "absolute_offset": 7222331,
+      "replacement": "Password",
+      "source_state": "ORIGINAL_CHINESE"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "禁用",
+      "absolute_offset": 7194444,
+      "replacement": "Off",
+      "source_state": "ORIGINAL_CHINESE"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "禁用",
+      "absolute_offset": 7213335,
+      "replacement": "Off",
+      "source_state": "ORIGINAL_CHINESE"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "禁止",
+      "absolute_offset": 7212000,
+      "replacement": "Block",
+      "source_state": "ORIGINAL_CHINESE"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "CreateRoom",
+      "field": "禁止",
+      "absolute_offset": 7220517,
+      "replacement": "Block",
+      "source_state": "ORIGINAL_CHINESE"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "RoomSetting",
+      "field": "观战模式：",
+      "absolute_offset": 37826139,
+      "replacement": "Spectators:",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "RoomSetting",
+      "field": "房间密码：",
+      "absolute_offset": 37826070,
+      "replacement": "Room Password:",
+      "source_state": "PREVIOUS_ASCII_TRANSLATION"
+    },
+    {
+      "type": "gfx_field_observation",
+      "movie": "RoomSetting",
+      "field": "禁用",
+      "absolute_offset": 37825264,
+      "replacement": "Off",
+      "source_state": "ORIGINAL_CHINESE"
+    }
+  ]
+}

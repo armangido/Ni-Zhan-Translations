@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": 80,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk",
+  "movie": "Expression",
+  "source_movie_sha256": "14bed939344184331a73cc9784a71f57436793d88370ac647ce094f50c2f35e6",
+  "status": "Experimental: binary/rollback tested; in-game rendering NOT confirmed",
+  "operations": [
+    {
+      "type": "gfx_defineedittext_replace",
+      "symbol_id": 102,
+      "shared_parent_sprite_id": 103,
+      "placed_instances": 6,
+      "offset_in_movie": 7619,
+      "offset_in_upk": 11429123,
+      "before_hex": "bf003300000066005de443967931000241ffffd93fb424fef380416500d940005500014bbc96780020157792cf5d0871d2989d1791d3678000",
+      "after_hex": "7f093300000066006f790439f240aa00ed2163004001ffffffff02000000000000280000456d70747900000000000000000000000000000000",
+      "byte_length": 57,
+      "purpose": "Replace shared raster placeholder with Empty text; arrow not retained"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "version": 85,
+  "target_file": "Config/DefaultEngine.ini",
+  "source": "v85 installed scan",
+  "format": "F4-AES128-ECB-ZLIB",
+  "status": "Confirmed in game",
+  "operations": [
+    {
+      "type": "f4_localization",
+      "field": "MapName",
+      "context": "MapId=7",
+      "before": "装配中心",
+      "after": "Assembly Center",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "MapName",
+      "context": "MapId=47",
+      "before": "祭坛",
+      "after": "Altar",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "MapName",
+      "context": "MapId=156",
+      "before": "天际城",
+      "after": "Sky City",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "MapName",
+      "context": "MapId=440",
+      "before": "稚趣童房",
+      "after": "Playroom",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "MapName",
+      "context": "MapId=529",
+      "before": "暗月荒镇",
+      "after": "Darkmoon Town",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "MapName",
+      "context": "MapId=530",
+      "before": "暗月荒镇",
+      "after": "Darkmoon Town",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "MapName",
+      "context": "MapId=540",
+      "before": "影溯·大都会",
+      "after": "Shadow Metro",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "RuleNames",
+      "context": "TGRuleMappings",
+      "before": [
+        "回合数",
+        "竞赛时间",
+        "杀敌数达到",
+        "杀敌数达到"
+      ],
+      "after": [
+        "Rounds",
+        "Time Limit",
+        "Kill Target",
+        "Kill Target"
+      ],
+      "status": "translated"
+    }
+  ]
+}

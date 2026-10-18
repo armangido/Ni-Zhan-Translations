@@ -1,0 +1,2875 @@
+{
+  "schema_version": 1,
+  "version": 86,
+  "target_file": "Config/DefaultEngine.ini",
+  "format": "F4-AES128-ECB-ZLIB",
+  "map_id_count": 358,
+  "dropdown_label_limit": 18,
+  "status": "Confirmed Create Room map dropdowns",
+  "operations": [
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 2,
+      "field": "MapName",
+      "before": "海滨小镇",
+      "after": "Coast Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 3,
+      "field": "MapName",
+      "before": "航空母舰",
+      "after": "Aircraft Carrier"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 4,
+      "field": "MapName",
+      "before": "货轮",
+      "after": "Cargo Ship"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 5,
+      "field": "MapName",
+      "before": "下水道",
+      "after": "Sewers"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 6,
+      "field": "MapName",
+      "before": "原料站",
+      "after": "Materials Depot"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 7,
+      "field": "MapName",
+      "before": "装配中心",
+      "after": "Assembly Center"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 8,
+      "field": "MapName",
+      "before": "伦敦",
+      "after": "London"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 9,
+      "field": "MapName",
+      "before": "13号工厂",
+      "after": "Factory 13"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 14,
+      "field": "MapName",
+      "before": "神庙",
+      "after": "Temple"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 16,
+      "field": "MapName",
+      "before": "钢铁森林",
+      "after": "Steel Forest"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 17,
+      "field": "MapName",
+      "before": "海滨小镇",
+      "after": "Coast Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 18,
+      "field": "MapName",
+      "before": "油井",
+      "after": "Oil Well"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 19,
+      "field": "MapName",
+      "before": "码头",
+      "after": "Docks"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 21,
+      "field": "MapName",
+      "before": "航空母舰",
+      "after": "Aircraft Carrier"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 22,
+      "field": "MapName",
+      "before": "监狱",
+      "after": "Prison"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 24,
+      "field": "MapName",
+      "before": "液压车间",
+      "after": "Hydraulic Works"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 25,
+      "field": "MapName",
+      "before": "风暴峡谷",
+      "after": "Storm Canyon"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 28,
+      "field": "MapName",
+      "before": "荒漠营地",
+      "after": "Desert Camp"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 30,
+      "field": "MapName",
+      "before": "雪山前哨",
+      "after": "Snow Outpost"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 32,
+      "field": "MapName",
+      "before": "死亡工地",
+      "after": "Death Site"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 33,
+      "field": "MapName",
+      "before": "杀戮都市",
+      "after": "Slaughter City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 34,
+      "field": "MapName",
+      "before": "荒野对战",
+      "after": "Wilderness Clash"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 35,
+      "field": "MapName",
+      "before": "疯狂小镇",
+      "after": "Crazy Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 36,
+      "field": "MapName",
+      "before": "烈日广场",
+      "after": "Sunscorch Plaza"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 37,
+      "field": "MapName",
+      "before": "停车场",
+      "after": "Parking Lot"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 38,
+      "field": "MapName",
+      "before": "寒冰要塞",
+      "after": "Frozen Fortress"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 39,
+      "field": "MapName",
+      "before": "魔都惊魂",
+      "after": "Shanghai Horror"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 40,
+      "field": "MapName",
+      "before": "斗兽场",
+      "after": "Colosseum"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 42,
+      "field": "MapName",
+      "before": "玛雅花园",
+      "after": "Mayan Garden"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 43,
+      "field": "MapName",
+      "before": "跨海大桥",
+      "after": "Cross-Sea Bridge"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 44,
+      "field": "MapName",
+      "before": "荒野攻防",
+      "after": "Wilderness Assault"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 45,
+      "field": "MapName",
+      "before": "火车站",
+      "after": "Train Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 47,
+      "field": "MapName",
+      "before": "祭坛",
+      "after": "Altar"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 49,
+      "field": "MapName",
+      "before": "造船厂",
+      "after": "Shipyard"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 50,
+      "field": "MapName",
+      "before": "重力实验室",
+      "after": "Gravity Lab"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 54,
+      "field": "MapName",
+      "before": "天使城2033",
+      "after": "Angel City 2033"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 55,
+      "field": "MapName",
+      "before": "极地要塞",
+      "after": "Polar Fortress"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 56,
+      "field": "MapName",
+      "before": "矿山",
+      "after": "Mine"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 57,
+      "field": "MapName",
+      "before": "采石场",
+      "after": "Quarry"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 58,
+      "field": "MapName",
+      "before": "炼油厂",
+      "after": "Oil Refinery"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 59,
+      "field": "MapName",
+      "before": "吊桥",
+      "after": "Drawbridge"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 60,
+      "field": "MapName",
+      "before": "考古基地",
+      "after": "Archaeology Base"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 61,
+      "field": "MapName",
+      "before": "末日之眼",
+      "after": "Eye of Doomsday"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 62,
+      "field": "MapName",
+      "before": "21区",
+      "after": "Sector 21"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 63,
+      "field": "MapName",
+      "before": "藏匿之地",
+      "after": "Hideout"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 64,
+      "field": "MapName",
+      "before": "赤色要塞",
+      "after": "Crimson Fortress"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 65,
+      "field": "MapName",
+      "before": "海岛营地",
+      "after": "Island Camp"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 67,
+      "field": "MapName",
+      "before": "飞雪谷",
+      "after": "Snowfall Valley"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 69,
+      "field": "MapName",
+      "before": "希腊",
+      "after": "Greece"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 70,
+      "field": "MapName",
+      "before": "巨石城",
+      "after": "Stone City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 71,
+      "field": "MapName",
+      "before": "伦敦",
+      "after": "London"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 72,
+      "field": "MapName",
+      "before": "老城区",
+      "after": "Old Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 73,
+      "field": "MapName",
+      "before": "13号工厂",
+      "after": "Factory 13"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 74,
+      "field": "MapName",
+      "before": "变异地带",
+      "after": "Mutation Zone"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 75,
+      "field": "MapName",
+      "before": "火车站",
+      "after": "Train Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 80,
+      "field": "MapName",
+      "before": "仓储中心",
+      "after": "Storage Center"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 81,
+      "field": "MapName",
+      "before": "凯旋之地",
+      "after": "Triumph Grounds"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 82,
+      "field": "MapName",
+      "before": "弹药库",
+      "after": "Ammo Depot"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 83,
+      "field": "MapName",
+      "before": "遗忘之桥",
+      "after": "Forgotten Bridge"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 84,
+      "field": "MapName",
+      "before": "800秀",
+      "after": "800 Show"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 86,
+      "field": "MapName",
+      "before": "燃料站",
+      "after": "Fuel Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 87,
+      "field": "MapName",
+      "before": "大马士革",
+      "after": "Damascus"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 88,
+      "field": "MapName",
+      "before": "冰雪乐园",
+      "after": "Snow Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 90,
+      "field": "MapName",
+      "before": "D9研究所",
+      "after": "D9 Institute"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 92,
+      "field": "MapName",
+      "before": "瀑布",
+      "after": "Waterfall"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 93,
+      "field": "MapName",
+      "before": "X基地",
+      "after": "Base X"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 94,
+      "field": "MapName",
+      "before": "港口",
+      "after": "Harbor"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 95,
+      "field": "MapName",
+      "before": "星海虫影",
+      "after": "Starsea Swarm"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 96,
+      "field": "MapName",
+      "before": "联盟大厦",
+      "after": "Alliance Tower"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 102,
+      "field": "MapName",
+      "before": "楼顶",
+      "after": "Rooftop"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 103,
+      "field": "MapName",
+      "before": "浦东小镇",
+      "after": "Pudong Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 104,
+      "field": "MapName",
+      "before": "江南博物馆",
+      "after": "Jiangnan Museum"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 105,
+      "field": "MapName",
+      "before": "艾玛塔城",
+      "after": "Emata City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 107,
+      "field": "MapName",
+      "before": "血腥突击",
+      "after": "Bloody Assault"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 108,
+      "field": "MapName",
+      "before": "工业园",
+      "after": "Industry Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 109,
+      "field": "MapName",
+      "before": "米克城",
+      "after": "Mick City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 110,
+      "field": "MapName",
+      "before": "血腥突击",
+      "after": "Bloody Assault"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 111,
+      "field": "MapName",
+      "before": "集市",
+      "after": "Market"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 113,
+      "field": "MapName",
+      "before": "大都会",
+      "after": "Metropolis"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 114,
+      "field": "MapName",
+      "before": "研究中心",
+      "after": "Research Center"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 115,
+      "field": "MapName",
+      "before": "魔都惊魂",
+      "after": "Shanghai Horror"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 116,
+      "field": "MapName",
+      "before": "变异地带",
+      "after": "Mutation Zone"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 117,
+      "field": "MapName",
+      "before": "考古基地",
+      "after": "Archaeology Base"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 118,
+      "field": "MapName",
+      "before": "老城区",
+      "after": "Old Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 119,
+      "field": "MapName",
+      "before": "高原矿区",
+      "after": "Highland Mine"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 120,
+      "field": "MapName",
+      "before": "沙漠机场",
+      "after": "Desert Airfield"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 121,
+      "field": "MapName",
+      "before": "冰工厂",
+      "after": "Ice Factory"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 122,
+      "field": "MapName",
+      "before": "欢乐海岸",
+      "after": "Fun Coast"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 123,
+      "field": "MapName",
+      "before": "荒漠补给站",
+      "after": "Desert Depot"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 126,
+      "field": "MapName",
+      "before": "活死人城",
+      "after": "Living Dead City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 128,
+      "field": "MapName",
+      "before": "古墓尸变",
+      "after": "Tomb of the Undead"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 131,
+      "field": "MapName",
+      "before": "西部小镇",
+      "after": "Western Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 134,
+      "field": "MapName",
+      "before": "工业园-灰",
+      "after": "Industry (Gray)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 136,
+      "field": "MapName",
+      "before": "冰雪世界",
+      "after": "Ice World"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 137,
+      "field": "MapName",
+      "before": "冰雪世界",
+      "after": "Ice World"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 139,
+      "field": "MapName",
+      "before": "度假村",
+      "after": "Resort"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 140,
+      "field": "MapName",
+      "before": "蔷薇庄园",
+      "after": "Rose Manor"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 141,
+      "field": "MapName",
+      "before": "沙漠神殿",
+      "after": "Desert Temple"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 142,
+      "field": "MapName",
+      "before": "活死人城",
+      "after": "Living Dead City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 143,
+      "field": "MapName",
+      "before": "客运中心",
+      "after": "Transit Terminal"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 144,
+      "field": "MapName",
+      "before": "欢乐海岸",
+      "after": "Fun Coast"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 147,
+      "field": "MapName",
+      "before": "西部魅影",
+      "after": "Western Phantom"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 148,
+      "field": "MapName",
+      "before": "西部魅影",
+      "after": "Western Phantom"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 149,
+      "field": "MapName",
+      "before": "杜比镇",
+      "after": "Dubi Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 150,
+      "field": "MapName",
+      "before": "佛罗伦萨",
+      "after": "Florence"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 151,
+      "field": "MapName",
+      "before": "光电厂",
+      "after": "Optic Plant"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 152,
+      "field": "MapName",
+      "before": "寒风车站",
+      "after": "Coldwind Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 153,
+      "field": "MapName",
+      "before": "寒风车站",
+      "after": "Coldwind Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 155,
+      "field": "MapName",
+      "before": "沙漠神殿",
+      "after": "Desert Temple"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 156,
+      "field": "MapName",
+      "before": "天际城",
+      "after": "Sky City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 157,
+      "field": "MapName",
+      "before": "东方市",
+      "after": "Eastern City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 158,
+      "field": "MapName",
+      "before": "末日数据库",
+      "after": "Doomsday Database"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 160,
+      "field": "MapName",
+      "before": "联盟大厦",
+      "after": "Alliance Tower"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 161,
+      "field": "MapName",
+      "before": "无人区",
+      "after": "No Man's Land"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 162,
+      "field": "MapName",
+      "before": "游乐园",
+      "after": "Amusement Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 163,
+      "field": "MapName",
+      "before": "游乐园",
+      "after": "Amusement Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 164,
+      "field": "MapName",
+      "before": "黑暗复活节",
+      "after": "Dark Easter"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 165,
+      "field": "MapName",
+      "before": "海格之家",
+      "after": "Hagrid's House"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 167,
+      "field": "MapName",
+      "before": "海蓝天苑",
+      "after": "Azure Sky Estate"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 168,
+      "field": "MapName",
+      "before": "空间站",
+      "after": "Space Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 169,
+      "field": "MapName",
+      "before": "猎魔乐园",
+      "after": "Demon Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 178,
+      "field": "MapName",
+      "before": "雾都河畔",
+      "after": "Misty River"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 179,
+      "field": "MapName",
+      "before": "缤纷乐园",
+      "after": "Colorful Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 180,
+      "field": "MapName",
+      "before": "缤纷乐园",
+      "after": "Colorful Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 186,
+      "field": "MapName",
+      "before": "恐惧海湾",
+      "after": "Bay of Fear"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 187,
+      "field": "MapName",
+      "before": "破碎之地",
+      "after": "Shattered Lands"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 189,
+      "field": "MapName",
+      "before": "水电站",
+      "after": "Hydropower Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 191,
+      "field": "MapName",
+      "before": "丛林魅影",
+      "after": "Jungle Phantom"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 192,
+      "field": "MapName",
+      "before": "北站",
+      "after": "North Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 206,
+      "field": "MapName",
+      "before": "千羽峰",
+      "after": "Feather Peak"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 208,
+      "field": "MapName",
+      "before": "工厂",
+      "after": "Factory"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 210,
+      "field": "MapName",
+      "before": "樱之城",
+      "after": "Sakura City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 211,
+      "field": "MapName",
+      "before": "小镇",
+      "after": "Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 213,
+      "field": "MapName",
+      "before": "火之深渊",
+      "after": "Abyss of Fire"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 214,
+      "field": "MapName",
+      "before": "玉龙要塞",
+      "after": "Jade Dragon Fort"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 217,
+      "field": "MapName",
+      "before": "塔防新手关",
+      "after": "TD Training"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 218,
+      "field": "MapName",
+      "before": "海滨长廊",
+      "after": "Seaside Promenade"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 219,
+      "field": "MapName",
+      "before": "空间站",
+      "after": "Space Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 223,
+      "field": "MapName",
+      "before": "考古基地",
+      "after": "Archaeology Base"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 225,
+      "field": "MapName",
+      "before": "钟楼广场",
+      "after": "Clocktower Plaza"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 228,
+      "field": "MapName",
+      "before": "失乐园",
+      "after": "Lost Paradise"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 229,
+      "field": "MapName",
+      "before": "监狱",
+      "after": "Prison"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 230,
+      "field": "MapName",
+      "before": "浦东小镇",
+      "after": "Pudong Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 231,
+      "field": "MapName",
+      "before": "雪域迷踪",
+      "after": "Snow Mystery"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 233,
+      "field": "MapName",
+      "before": "修理厂",
+      "after": "Repair Shop"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 235,
+      "field": "MapName",
+      "before": "变形实验室",
+      "after": "Transformation Lab"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 236,
+      "field": "MapName",
+      "before": "新猎魔乐园A",
+      "after": "Demon Park New A"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 237,
+      "field": "MapName",
+      "before": "新猎魔乐园B",
+      "after": "Demon Park New B"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 238,
+      "field": "MapName",
+      "before": "新猎魔乐园C",
+      "after": "Demon Park New C"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 239,
+      "field": "MapName",
+      "before": "新猎魔乐园D",
+      "after": "Demon Park New D"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 240,
+      "field": "MapName",
+      "before": "新猎魔乐园E",
+      "after": "Demon Park New E"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 241,
+      "field": "MapName",
+      "before": "寒风车站",
+      "after": "Coldwind Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 242,
+      "field": "MapName",
+      "before": "缤纷乐园",
+      "after": "Colorful Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 243,
+      "field": "MapName",
+      "before": "欢乐海岸",
+      "after": "Fun Coast"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 244,
+      "field": "MapName",
+      "before": "古墓魔影",
+      "after": "Tomb Phantom"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 247,
+      "field": "MapName",
+      "before": "新猎魔乐园F",
+      "after": "Demon Park New F"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 249,
+      "field": "MapName",
+      "before": "高架桥",
+      "after": "Overpass"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 253,
+      "field": "MapName",
+      "before": "飞雪谷",
+      "after": "Snowfall Valley"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 254,
+      "field": "MapName",
+      "before": "百变海岸城",
+      "after": "Shifting Coast"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 266,
+      "field": "MapName",
+      "before": "魔都假日",
+      "after": "Shanghai Holiday"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 267,
+      "field": "MapName",
+      "before": "旺角黑夜",
+      "after": "Mong Kok at Night"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 270,
+      "field": "MapName",
+      "before": "英雄路",
+      "after": "Heroes' Road"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 272,
+      "field": "MapName",
+      "before": "研究中心",
+      "after": "Research Center"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 273,
+      "field": "MapName",
+      "before": "狂沙圣殿",
+      "after": "Sandstorm Temple"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 277,
+      "field": "MapName",
+      "before": "逆战高校",
+      "after": "Ni Zhan Academy"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 278,
+      "field": "MapName",
+      "before": "凋零工厂",
+      "after": "Withered Factory"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 279,
+      "field": "MapName",
+      "before": "集市",
+      "after": "Market"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 281,
+      "field": "MapName",
+      "before": "迷情小镇",
+      "after": "Enchanted Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 282,
+      "field": "MapName",
+      "before": "禁魔岛",
+      "after": "Magic Isle"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 283,
+      "field": "MapName",
+      "before": "天府电站",
+      "after": "Tianfu Plant"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 285,
+      "field": "MapName",
+      "before": "嘉华广场",
+      "after": "Jiahua Plaza"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 286,
+      "field": "MapName",
+      "before": "办公室",
+      "after": "Office"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 289,
+      "field": "MapName",
+      "before": "沙漠迷城",
+      "after": "Desert Maze"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 290,
+      "field": "MapName",
+      "before": "南站",
+      "after": "South Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 292,
+      "field": "MapName",
+      "before": "桑巴城旧巷",
+      "after": "Old Samba City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 294,
+      "field": "MapName",
+      "before": "奇幻博物馆",
+      "after": "Fantasy Museum"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 295,
+      "field": "MapName",
+      "before": "遗落星宫",
+      "after": "Lost Star Palace"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 296,
+      "field": "MapName",
+      "before": "秘密工厂",
+      "after": "Secret Factory"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 298,
+      "field": "MapName",
+      "before": "凡纳酒店",
+      "after": "Vanna Hotel"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 303,
+      "field": "MapName",
+      "before": "樱之谷",
+      "after": "Sakura Valley"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 304,
+      "field": "MapName",
+      "before": "隐秘工厂",
+      "after": "Hidden Factory"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 305,
+      "field": "MapName",
+      "before": "生死瞬间",
+      "after": "Life or Death"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 307,
+      "field": "MapName",
+      "before": "突袭前线",
+      "after": "Assault Frontline"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 311,
+      "field": "MapName",
+      "before": "九州龙陵",
+      "after": "Dragon Tomb"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 312,
+      "field": "MapName",
+      "before": "运动馆",
+      "after": "Sports Hall"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 313,
+      "field": "MapName",
+      "before": "射击馆",
+      "after": "Shooting Range"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 314,
+      "field": "MapName",
+      "before": "岭南市郊",
+      "after": "Lingnan Outskirts"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 315,
+      "field": "MapName",
+      "before": "星光球场",
+      "after": "Starlight Stadium"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 319,
+      "field": "MapName",
+      "before": "星门要塞",
+      "after": "Stargate Fort"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 325,
+      "field": "MapName",
+      "before": "竹町阁",
+      "after": "Bamboo Pavilion"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 326,
+      "field": "MapName",
+      "before": "摩天大楼",
+      "after": "Skyscraper"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 333,
+      "field": "MapName",
+      "before": "阎龙冰城",
+      "after": "Ice Dragon City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 339,
+      "field": "MapName",
+      "before": "幻想乐园",
+      "after": "Fantasy Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 340,
+      "field": "MapName",
+      "before": "精绝古城",
+      "after": "Jingjue City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 341,
+      "field": "MapName",
+      "before": "风车小镇",
+      "after": "Windmill Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 342,
+      "field": "MapName",
+      "before": "幽冥古堡",
+      "after": "Nether Castle"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 343,
+      "field": "MapName",
+      "before": "猎场11",
+      "after": "Zombie Hunt 11"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 344,
+      "field": "MapName",
+      "before": "捧月沟",
+      "after": "Moon Valley"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 347,
+      "field": "MapName",
+      "before": "怒海巨轮",
+      "after": "Raging Seas Liner"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 350,
+      "field": "MapName",
+      "before": "暮光古堡",
+      "after": "Twilight Castle"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 351,
+      "field": "MapName",
+      "before": "时光遗迹",
+      "after": "Ruins of Time"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 353,
+      "field": "MapName",
+      "before": "竹町阁",
+      "after": "Bamboo Pavilion"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 361,
+      "field": "MapName",
+      "before": "竹町阁",
+      "after": "Bamboo Pavilion"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 363,
+      "field": "MapName",
+      "before": "铸造厂",
+      "after": "Foundry"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 365,
+      "field": "MapName",
+      "before": "猎场8小地图",
+      "after": "Hunt 8 (Mini)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 366,
+      "field": "MapName",
+      "before": "星门堡垒",
+      "after": "Stargate Bastion"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 373,
+      "field": "MapName",
+      "before": "星门要塞-铁壁",
+      "after": "Stargate (Iron)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 374,
+      "field": "MapName",
+      "before": "万圣节厨房",
+      "after": "Halloween Kitchen"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 378,
+      "field": "MapName",
+      "before": "星空遗迹",
+      "after": "Starry Ruins"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 379,
+      "field": "MapName",
+      "before": "试炼之塔",
+      "after": "Tower of Trials"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 380,
+      "field": "MapName",
+      "before": "再临大都会",
+      "after": "Metro Returns"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 382,
+      "field": "MapName",
+      "before": "冰雪小镇",
+      "after": "Snowy Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 383,
+      "field": "MapName",
+      "before": "繁星都市",
+      "after": "City of Stars"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 387,
+      "field": "MapName",
+      "before": "樱之都",
+      "after": "Sakura Capital"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 388,
+      "field": "MapName",
+      "before": "银河战舰",
+      "after": "Galaxy Warship"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 389,
+      "field": "MapName",
+      "before": "西部乡村",
+      "after": "West Countryside"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 390,
+      "field": "MapName",
+      "before": "日暮车站",
+      "after": "Dusk Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 391,
+      "field": "MapName",
+      "before": "丛林圣殿",
+      "after": "Jungle Sanctuary"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 392,
+      "field": "MapName",
+      "before": "长白天境",
+      "after": "Changbai Realm"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 393,
+      "field": "MapName",
+      "before": "核能电站",
+      "after": "Nuclear Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 394,
+      "field": "MapName",
+      "before": "虚空禁地",
+      "after": "Forbidden Void"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 396,
+      "field": "MapName",
+      "before": "樱都庆典",
+      "after": "Sakura Festival"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 398,
+      "field": "MapName",
+      "before": "雪山传说",
+      "after": "Snow Legend"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 399,
+      "field": "MapName",
+      "before": "古城巷战",
+      "after": "Old City Skirmish"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 400,
+      "field": "MapName",
+      "before": "科林亚斯",
+      "after": "Colinas"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 401,
+      "field": "MapName",
+      "before": "虚空要塞",
+      "after": "Void Fortress"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 403,
+      "field": "MapName",
+      "before": "暮光之境",
+      "after": "Twilight Realm"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 405,
+      "field": "MapName",
+      "before": "命运之城",
+      "after": "City of Fate"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 406,
+      "field": "MapName",
+      "before": "荒废都市",
+      "after": "Abandoned City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 408,
+      "field": "MapName",
+      "before": "夏日游轮",
+      "after": "Summer Cruise"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 409,
+      "field": "MapName",
+      "before": "月之边境",
+      "after": "Lunar Frontier"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 410,
+      "field": "MapName",
+      "before": "星落农场",
+      "after": "Fallen Star Farm"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 411,
+      "field": "MapName",
+      "before": "夜阑之都",
+      "after": "Nightfall City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 412,
+      "field": "MapName",
+      "before": "穿越帷幕",
+      "after": "Beyond the Veil"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 413,
+      "field": "MapName",
+      "before": "月球乱序",
+      "after": "Lunar Disorder"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 414,
+      "field": "MapName",
+      "before": "沃顿大道",
+      "after": "Walton Avenue"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 415,
+      "field": "MapName",
+      "before": "海上平台",
+      "after": "Offshore Platform"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 416,
+      "field": "MapName",
+      "before": "锦绣街",
+      "after": "Splendid Street"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 418,
+      "field": "MapName",
+      "before": "拉斯提岛",
+      "after": "Lasti Island"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 419,
+      "field": "MapName",
+      "before": "爱丽丝学院",
+      "after": "Alice Academy"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 420,
+      "field": "MapName",
+      "before": "凛冬要塞",
+      "after": "Winter Fortress"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 421,
+      "field": "MapName",
+      "before": "星烬:失落小镇",
+      "after": "Star Ash: Lost"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 423,
+      "field": "MapName",
+      "before": "古堡惊魂",
+      "after": "Haunted Castle"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 425,
+      "field": "MapName",
+      "before": "海滨小镇",
+      "after": "Coast Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 426,
+      "field": "MapName",
+      "before": "仓储中心",
+      "after": "Storage Center"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 427,
+      "field": "MapName",
+      "before": "冰雪世界",
+      "after": "Ice World"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 428,
+      "field": "MapName",
+      "before": "冰工厂",
+      "after": "Ice Factory"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 429,
+      "field": "MapName",
+      "before": "凛冽之月",
+      "after": "Bitter Moon"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 430,
+      "field": "MapName",
+      "before": "庆典庄园",
+      "after": "Festival Manor"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 431,
+      "field": "MapName",
+      "before": "伯爵夫人",
+      "after": "Countess"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 432,
+      "field": "MapName",
+      "before": "异变之源",
+      "after": "Source of Mutation"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 433,
+      "field": "MapName",
+      "before": "神秘人",
+      "after": "Mysterious Figure"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 434,
+      "field": "MapName",
+      "before": "雾海防线",
+      "after": "Fogsea Defense"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 435,
+      "field": "MapName",
+      "before": "筑梦之城",
+      "after": "City of Dreams"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 436,
+      "field": "MapName",
+      "before": "星尘研究所",
+      "after": "Stardust Institute"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 437,
+      "field": "MapName",
+      "before": "熔火危机",
+      "after": "Molten Crisis"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 438,
+      "field": "MapName",
+      "before": "雷鸣峡谷",
+      "after": "Thunder Canyon"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 439,
+      "field": "MapName",
+      "before": "蔚蓝迷城",
+      "after": "Azure Labyrinth"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 440,
+      "field": "MapName",
+      "before": "稚趣童房",
+      "after": "Playroom"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 441,
+      "field": "MapName",
+      "before": "泰格拉斯",
+      "after": "Tegeras"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 442,
+      "field": "MapName",
+      "before": "诡境地宫",
+      "after": "Haunted Maze"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 443,
+      "field": "MapName",
+      "before": "黑曜壁垒",
+      "after": "Obsidian Bastion"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 444,
+      "field": "MapName",
+      "before": "水之神殿",
+      "after": "Water Temple"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 445,
+      "field": "MapName",
+      "before": "夜光奇境",
+      "after": "Glowing Wonderland"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 446,
+      "field": "MapName",
+      "before": "智械之叛",
+      "after": "Machine Rebellion"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 447,
+      "field": "MapName",
+      "before": "失序神界",
+      "after": "Disorder Realm"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 448,
+      "field": "MapName",
+      "before": "镜墟之下",
+      "after": "Mirror Ruins"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 449,
+      "field": "MapName",
+      "before": "龙骸圣冢",
+      "after": "Dragonbone Tomb"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 450,
+      "field": "MapName",
+      "before": "无间困兽",
+      "after": "Trapped Beasts"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 452,
+      "field": "MapName",
+      "before": "龙吟雾海",
+      "after": "Dragon Mistsea"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 455,
+      "field": "MapName",
+      "before": "魔都惊魂",
+      "after": "Shanghai Horror"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 457,
+      "field": "MapName",
+      "before": "庆典狂澜",
+      "after": "Festival Frenzy"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 458,
+      "field": "MapName",
+      "before": "科考船",
+      "after": "Research Vessel"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 459,
+      "field": "MapName",
+      "before": "鲸跃沙丘",
+      "after": "Whalecrest Dunes"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 460,
+      "field": "MapName",
+      "before": "新魔都惊魂",
+      "after": "New Shanghai"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 461,
+      "field": "MapName",
+      "before": "龙渊谧殿",
+      "after": "Dragon Sanctuary"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 462,
+      "field": "MapName",
+      "before": "离云惊变",
+      "after": "Cloudfall Upheaval"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 464,
+      "field": "MapName",
+      "before": "极冰秘域",
+      "after": "Arctic Realm"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 465,
+      "field": "MapName",
+      "before": "龙翱天阁",
+      "after": "Sky Dragon Hall"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 466,
+      "field": "MapName",
+      "before": "维京聚落",
+      "after": "Viking Settlement"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 468,
+      "field": "MapName",
+      "before": "新冰雪世界",
+      "after": "New Ice World"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 469,
+      "field": "MapName",
+      "before": "新冰工厂",
+      "after": "New Ice Factory"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 470,
+      "field": "MapName",
+      "before": "沙漠集市",
+      "after": "Desert Market"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 471,
+      "field": "MapName",
+      "before": "瑞雪华都",
+      "after": "Snowfall Capital"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 472,
+      "field": "MapName",
+      "before": "神墟遗岛",
+      "after": "God Ruins Isle"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 473,
+      "field": "MapName",
+      "before": "大都会",
+      "after": "Metropolis"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 474,
+      "field": "MapName",
+      "before": "雪域迷踪",
+      "after": "Snow Mystery"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 475,
+      "field": "MapName",
+      "before": "新海滨小镇",
+      "after": "New Coast Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 476,
+      "field": "MapName",
+      "before": "西部世界",
+      "after": "Western World"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 477,
+      "field": "MapName",
+      "before": "沙渊蜃谋",
+      "after": "Desert Mirage Plot"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 478,
+      "field": "MapName",
+      "before": "噬都紫魇",
+      "after": "Violet Nightmare"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 479,
+      "field": "MapName",
+      "before": "阈界圣殿",
+      "after": "Threshold Temple"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 480,
+      "field": "MapName",
+      "before": "异轨晶途",
+      "after": "Crystal Rails"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 483,
+      "field": "MapName",
+      "before": "变异地带",
+      "after": "Mutation Zone"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 484,
+      "field": "MapName",
+      "before": "裂隙驿站",
+      "after": "Rift Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 485,
+      "field": "MapName",
+      "before": "新变异地带",
+      "after": "New Mutation Zone"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 487,
+      "field": "MapName",
+      "before": "新火车站",
+      "after": "New Train Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 489,
+      "field": "MapName",
+      "before": "圣殿遗迹",
+      "after": "Temple Ruins"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 490,
+      "field": "MapName",
+      "before": "古堡花园",
+      "after": "Castle Garden"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 491,
+      "field": "MapName",
+      "before": "逆神枢纽",
+      "after": "Godslayer Nexus"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 492,
+      "field": "MapName",
+      "before": "训练场",
+      "after": "Training Ground"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 493,
+      "field": "MapName",
+      "before": "新米克城",
+      "after": "New Mick City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 495,
+      "field": "MapName",
+      "before": "钻井平台",
+      "after": "Drilling Platform"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 496,
+      "field": "MapName",
+      "before": "归墟",
+      "after": "Abyss Return"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 497,
+      "field": "MapName",
+      "before": "时隙残响",
+      "after": "Echoes of Time"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 498,
+      "field": "MapName",
+      "before": "核能电站",
+      "after": "Nuclear Station"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 499,
+      "field": "MapName",
+      "before": "核电工厂",
+      "after": "Nuclear Factory"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 500,
+      "field": "MapName",
+      "before": "沙漠集市",
+      "after": "Desert Market"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 501,
+      "field": "MapName",
+      "before": "陨血之渊",
+      "after": "Bloodfall Abyss"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 503,
+      "field": "MapName",
+      "before": "阶下之隔",
+      "after": "The Divide Below"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 504,
+      "field": "MapName",
+      "before": "大都会流金",
+      "after": "Metropolis (Gold)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 505,
+      "field": "MapName",
+      "before": "黑暗复活节流金",
+      "after": "Dark Easter (Gold)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 506,
+      "field": "MapName",
+      "before": "雪域迷踪流金",
+      "after": "Snow Myst. (Gold)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 507,
+      "field": "MapName",
+      "before": "精绝古城流金",
+      "after": "Jingjue (Gold)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 508,
+      "field": "MapName",
+      "before": "精绝古城上",
+      "after": "Jingjue City (U)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 509,
+      "field": "MapName",
+      "before": "精绝古城下",
+      "after": "Jingjue City (L)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 510,
+      "field": "MapName",
+      "before": "樱之城",
+      "after": "Sakura City"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 511,
+      "field": "MapName",
+      "before": "荒废都市上",
+      "after": "Abandoned City (U)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 512,
+      "field": "MapName",
+      "before": "荒废都市下",
+      "after": "Abandoned City (L)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 513,
+      "field": "MapName",
+      "before": "圣山鹿灵",
+      "after": "Sacred Deer Spirit"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 514,
+      "field": "MapName",
+      "before": "雪山传说",
+      "after": "Snow Legend"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 515,
+      "field": "MapName",
+      "before": "诡境地宫上",
+      "after": "Haunted Maze (U)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 516,
+      "field": "MapName",
+      "before": "诡境地宫下",
+      "after": "Haunted Maze (L)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 517,
+      "field": "MapName",
+      "before": "大都会硬核",
+      "after": "Metropolis (HC)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 518,
+      "field": "MapName",
+      "before": "黑暗复活节硬核",
+      "after": "Dark Easter (HC)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 519,
+      "field": "MapName",
+      "before": "雪域迷踪硬核",
+      "after": "Snow Mystery (HC)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 520,
+      "field": "MapName",
+      "before": "精绝古城硬核",
+      "after": "Jingjue City (HC)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 521,
+      "field": "MapName",
+      "before": "榕根古刹",
+      "after": "Banyan Root Temple"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 522,
+      "field": "MapName",
+      "before": "时溯王座",
+      "after": "Timeworn Throne"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 524,
+      "field": "MapName",
+      "before": "新工业园",
+      "after": "New Industry Park"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 525,
+      "field": "MapName",
+      "before": "新西部魅影",
+      "after": "New West Phantom"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 526,
+      "field": "MapName",
+      "before": "圣光教会",
+      "after": "Holy Light Church"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 527,
+      "field": "MapName",
+      "before": "新海滨小镇",
+      "after": "New Coast Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 528,
+      "field": "MapName",
+      "before": "新冰雪世界",
+      "after": "New Ice World"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 529,
+      "field": "MapName",
+      "before": "暗月荒镇",
+      "after": "Darkmoon Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 530,
+      "field": "MapName",
+      "before": "暗月荒镇",
+      "after": "Darkmoon Town"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 531,
+      "field": "MapName",
+      "before": "泣魂古堡",
+      "after": "Weeping Castle"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 532,
+      "field": "MapName",
+      "before": "沙漠迷城流金",
+      "after": "Desert Maze (Gold)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 533,
+      "field": "MapName",
+      "before": "樱之谷流金",
+      "after": "Sakura (Gold)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 534,
+      "field": "MapName",
+      "before": "九州龙陵流金",
+      "after": "Dragon Tomb (Gold)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 535,
+      "field": "MapName",
+      "before": "捧月沟流金",
+      "after": "Moon Valley (Gold)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 536,
+      "field": "MapName",
+      "before": "沙漠迷城硬核",
+      "after": "Desert Maze (HC)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 537,
+      "field": "MapName",
+      "before": "樱之谷硬核",
+      "after": "Sakura Valley (HC)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 538,
+      "field": "MapName",
+      "before": "九州龙陵硬核",
+      "after": "Dragon Tomb (HC)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 539,
+      "field": "MapName",
+      "before": "捧月沟硬核",
+      "after": "Moon Valley (HC)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 540,
+      "field": "MapName",
+      "before": "影溯·大都会",
+      "after": "Shadow Metro"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 542,
+      "field": "MapName",
+      "before": "黑暗天使",
+      "after": "Dark Angel"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 543,
+      "field": "MapName",
+      "before": "妖姬玛丽",
+      "after": "Enchantress Mary"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 544,
+      "field": "MapName",
+      "before": "鸦天狗-冥羽",
+      "after": "Raven Tengu"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 545,
+      "field": "MapName",
+      "before": "尼路曼德森",
+      "after": "Nirumanderson"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 546,
+      "field": "MapName",
+      "before": "庆典舞狮",
+      "after": "Festival Lion"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 547,
+      "field": "MapName",
+      "before": "丛林魅影上",
+      "after": "Jungle Phantom (U)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 548,
+      "field": "MapName",
+      "before": "蔚蓝迷城上",
+      "after": "Azure Maze (U)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 549,
+      "field": "MapName",
+      "before": "禁魔岛上",
+      "after": "Magic Isle (U)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 550,
+      "field": "MapName",
+      "before": "禁魔岛-暗涌",
+      "after": "Magic Isle (Tide)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 551,
+      "field": "MapName",
+      "before": "复活节-暗涌",
+      "after": "Easter (Tide)"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 553,
+      "field": "MapName",
+      "before": "新大马士革",
+      "after": "New Damascus"
+    },
+    {
+      "type": "map_display_name",
+      "record": "TGMapMappings",
+      "map_id": 554,
+      "field": "MapName",
+      "before": "新大马士革",
+      "after": "New Damascus"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "version": 79,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk",
+  "movie": "Expression",
+  "movie_offset": 11421504,
+  "movie_size": 107404,
+  "status": "Confirmed in-game v79",
+  "operations": [
+    {
+      "type": "gfx_fixed_bytes",
+      "movie": "Expression",
+      "offset_in_movie": 45988,
+      "absolute_offset": 11467492,
+      "before": "How to Use",
+      "after": "Help",
+      "byte_length": 12
+    },
+    {
+      "type": "gfx_fixed_bytes",
+      "movie": "Expression",
+      "offset_in_movie": 46054,
+      "absolute_offset": 11467558,
+      "before": "In-Game Hold",
+      "after": "Hold",
+      "byte_length": 12
+    },
+    {
+      "type": "gfx_fixed_bytes",
+      "movie": "Expression",
+      "offset_in_movie": 46120,
+      "absolute_offset": 11467624,
+      "before": "Middle Mouse",
+      "after": "MMB",
+      "byte_length": 12
+    },
+    {
+      "type": "gfx_fixed_bytes",
+      "movie": "Expression",
+      "offset_in_movie": 46188,
+      "absolute_offset": 11467692,
+      "before": "to open the wheel. Release over an emote to play it.",
+      "after": "to open wheel. Release on an emote to play.",
+      "byte_length": 73
+    }
+  ]
+}

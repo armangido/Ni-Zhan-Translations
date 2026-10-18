@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "version": 85,
+  "target_file": "Localization/CHT/UTGameUI.cht",
+  "source": "v85 installed scan",
+  "format": "F4-AES128-ECB-ZLIB",
+  "status": "Confirmed in game",
+  "operations": [
+    {
+      "type": "f4_localization",
+      "field": "544Type",
+      "context": "mode description",
+      "before": "Cat and Mouse@@Players take the roles of Cats and Mice.",
+      "after": "Cat and Mouse:@@ Players take the roles of Cats and Mice.",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "4097Type",
+      "context": "mode description",
+      "before": "Bomb Defusal:@@Attackers must plant and detonate C4",
+      "after": "Bomb Defusal:@@ Attackers must plant and detonate C4",
+      "status": "translated"
+    },
+    {
+      "type": "f4_localization",
+      "field": "4124Type",
+      "context": "mode description",
+      "before": "Bomb Defusal:@@Attackers must plant and detonate C4",
+      "after": "Bomb Defusal:@@ Attackers must plant and detonate C4",
+      "status": "translated"
+    }
+  ]
+}

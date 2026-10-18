@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "version": 79,
+  "target_file": "Config/DefaultUI.ini",
+  "format": "F4-AES128-ECB-ZLIB",
+  "source_encoding": "gbk",
+  "status": "Confirmed in-game v79",
+  "operations": [
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 1,
+      "field": "GroupName",
+      "before": "流氓兔表情包",
+      "after": "Mashimaro",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 2,
+      "field": "GroupName",
+      "before": "贺岁表情包(动态)",
+      "after": "New Year (Anim)",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 3,
+      "field": "GroupName",
+      "before": "贺岁表情包(静态)",
+      "after": "New Year (Still)",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 4,
+      "field": "GroupName",
+      "before": "静态气泡表情包",
+      "after": "Bubble (Still)",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 5,
+      "field": "GroupName",
+      "before": "动态气泡表情包",
+      "after": "Bubble (Anim)",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 6,
+      "field": "GroupName",
+      "before": "周年表情包(动态)",
+      "after": "Anniv. (Anim)",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 7,
+      "field": "GroupName",
+      "before": "周年表情包(静态)",
+      "after": "Anniv. (Still)",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 8,
+      "field": "GroupName",
+      "before": "艳后表情包(动态)",
+      "after": "Empress (Anim)",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_config_field",
+      "section": "TGameGfxUI.GfxMovie_Expression",
+      "record": "GroupBtnConfig",
+      "group_id": 9,
+      "field": "GroupName",
+      "before": "艳后表情包(静态)",
+      "after": "Empress (Still)",
+      "expected_count": 1
+    }
+  ]
+}

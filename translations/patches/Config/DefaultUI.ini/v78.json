@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": 78,
+  "target_file": "Config/DefaultUI.ini",
+  "format": "F4-AES128-ECB-ZLIB",
+  "source_encoding": "gbk",
+  "status": "Source checked; visual verification incomplete",
+  "operations": [
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "EpicPrizePoolName",
+      "line_contains": null,
+      "before": "EpicPrizePoolName = \"碎片兑换\"",
+      "after": "EpicPrizePoolName = \"Shard Exchange\"",
+      "expected_count": 1
+    },
+    {
+      "type": "scoped_text_replacement",
+      "line_prefix": "DescriptionMappings",
+      "line_contains": "DecriptionUIType_Common_HonourPool",
+      "before": "LabelName = \"规则说明\"",
+      "after": "LabelName = \"Rules\"",
+      "expected_count": 1
+    }
+  ]
+}
