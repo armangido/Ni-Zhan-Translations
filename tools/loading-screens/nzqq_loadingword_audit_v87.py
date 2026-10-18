@@ -245,8 +245,8 @@ def parse(data):
         "compressed_chunks": chunks,
         "table_counts": {"names": nc, "imports": ic, "exports": ec},
         "loading_texture_exports": matches,
-        "exact_target_found": any(x["is_requested"] and x["class_name"] == "Texture2D"
-                                  for x in matches),
+        "exact_target_found": sum(x["name"] == "LoadingWord_Maya_3" and
+                                  x["class_name"] == "Texture2D" for x in matches) == 1,
         "safe_to_patch": False,
         "reason": "Texture2D pixel format, mip storage and alpha layout are not validated",
     }
