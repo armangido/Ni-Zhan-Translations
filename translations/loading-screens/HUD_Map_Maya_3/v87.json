@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "version": 87,
+  "package_basename": "HUD_Map_Maya_3.upk",
+  "candidate_target_file": "CookedPC/UI/Maps/HUD_Map_Maya_3.upk",
+  "candidate_path_status": "not verified on user's client",
+  "asset_object": "HUD_Map_Maya_3.LoadingWord_Maya_3",
+  "map_id": 47,
+  "source_evidence": "2026-10-18 Altar loading screenshot and F4-decoded DefaultGame.ini loading texture reference",
+  "validation": {
+    "texture2d_export": "pending read-only package audit",
+    "mip_dimensions": "unknown",
+    "pixel_format": "unknown",
+    "alpha_layout": "unknown",
+    "original_sha256": "unknown",
+    "safe_binary_patch": false
+  },
+  "operations": [
+    {
+      "type": "texture_text_translation_pending",
+      "language": "zh-CN",
+      "source": "祭坛",
+      "translation": "Altar",
+      "component": "map_title",
+      "verified_pixels_replaced": false
+    },
+    {
+      "type": "texture_text_translation_pending",
+      "language": "zh-CN",
+      "source": "生存战：坚守阵地，在敌人疯狂的围攻中生存。",
+      "translation": "Survival: Hold your position and survive relentless enemy attacks.",
+      "component": "mode_description",
+      "verified_pixels_replaced": false
+    }
+  ],
+  "background_asset": "HUD_Map_Maya_3.LoadingBG_Maya_3",
+  "background_instruction": "Preserve; do not alter background image or package references",
+  "distribution": "Translation metadata only; original textures and packages are not included",
+  "source_installer": "none; v87 audit is read-only"
+}
