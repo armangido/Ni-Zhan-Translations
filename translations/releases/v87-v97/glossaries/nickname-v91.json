@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version": 91,
+  "module": "nickname_setup",
+  "target_file": null,
+  "target_status": "unidentified: screenshot confirms UI, not file location",
+  "screen_context": "Pre-lobby Set Nickname dialog, separate from Clan UI",
+  "source_evidence": "User screenshot image(20261019-053822).png",
+  "language_from": "zh-CN",
+  "language_to": "en",
+  "status": "Translation drafted from screenshot; resource location and patch unverified",
+  "operations": [
+    {
+      "type": "ui_caption",
+      "role": "dialog_title",
+      "before": "输入昵称",
+      "after": "Enter Nickname"
+    },
+    {
+      "type": "ui_caption",
+      "role": "confirm_nickname_button",
+      "before": "确认昵称",
+      "after": "Confirm",
+      "note": "Use short caption to fit existing button"
+    },
+    {
+      "type": "ui_caption",
+      "role": "nickname_rules",
+      "before": "8个汉字或16个英文字母 不可使用特殊符号",
+      "after": "8 Chinese / 16 English letters. No symbols.",
+      "note": "Condensed to fit original instruction line. Exact length validation must stay in the game/server logic."
+    }
+  ],
+  "leave_unchanged": [
+    "OK",
+    "Cancel"
+  ],
+  "non_goals": [
+    "Do not change nickname validation, character limits, duplicate-name checks, or login flow",
+    "Do not patch guessed .upk or movie offsets without source verification",
+    "Do not claim this JSON is an installed patch"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "version": 92,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+  "source_file_bytes": 203473453,
+  "source_sha256_from_user_v91_scan": "92446616b6c5b07188f6cdc54e067cef0be1dd93954ad8b52fc52f3fabd62da8",
+  "source_verified_in_user_scan": true,
+  "in_game_tested": false,
+  "patch_method": "SHA256 verified in-place equal byte length, with restore",
+  "installer": "nzqq_nickname_english_v92.py",
+  "max_source_offset": 11516661,
+  "operations": [
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 7103863,
+      "before": "输入昵称",
+      "after": "Set Nickname",
+      "utf8_source_bytes": 12,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 7104078,
+      "before": "8个汉字或16个英文字母",
+      "after": "8 Chinese / 16 letters",
+      "utf8_source_bytes": 30,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 7104109,
+      "before": "不可使用特殊符号",
+      "after": "No special symbols",
+      "utf8_source_bytes": 24,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 7105343,
+      "before": "确认昵称",
+      "after": "Confirm Name",
+      "utf8_source_bytes": 12,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 7313890,
+      "before": "输入昵称",
+      "after": "Set Nickname",
+      "utf8_source_bytes": 12,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 7314105,
+      "before": "8个汉字或16个英文字母",
+      "after": "8 Chinese / 16 letters",
+      "utf8_source_bytes": 30,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 7314136,
+      "before": "不可使用特殊符号",
+      "after": "No special symbols",
+      "utf8_source_bytes": 24,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 7315595,
+      "before": "确认昵称",
+      "after": "Confirm Name",
+      "utf8_source_bytes": 12,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 11516661,
+      "before": "输入昵称",
+      "after": "Set Nickname",
+      "utf8_source_bytes": 12,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    }
+  ],
+  "limitations": [
+    "Exact source package SHA must match the scan; no force apply",
+    "Does not change gameplay or server nickname checks",
+    "No UI width validation from the actual Scaleform movie performed"
+  ]
+}

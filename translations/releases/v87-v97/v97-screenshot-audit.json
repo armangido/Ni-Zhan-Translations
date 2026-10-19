@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "version": 97,
+  "source": "user screenshots dated 2026-10-19",
+  "screenshot_count": 10,
+  "screens": [
+    {
+      "screenshot": "image(20261019-080244).png",
+      "screen": "Clan > Clan Card",
+      "untranslated": {
+        "青铜级": "Bronze",
+        "贫瘠之地": "Barren Land",
+        "战队名会在排行榜中显示，方便其他人更好地了解并加入您的战队。": "Your clan appears in rankings so others can find and join.",
+        "无": "None"
+      },
+      "overflow": [
+        "Clan announcement (up",
+        "Reputation Li"
+      ],
+      "notes": [
+        "Bronze, Barren Land and None may be server-supplied; do not replace globally.",
+        "Use shorter full-field strings for text-field clipping."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080249).png",
+      "screen": "Clan > Rankings",
+      "untranslated": {
+        "主战区": "Region",
+        "搜索战队": "Find Clan",
+        "查看本队排名": "My Rank",
+        "搜索结果": "Results",
+        "积分排行榜每小时更新一次": "Rankings update hourly"
+      },
+      "overflow": [
+        "800–1000Pl",
+        "500–799Pla",
+        "300–499Pla",
+        "100–299Pla",
+        "50–99Playe",
+        "0–49Players",
+        "Reputation Li"
+      ],
+      "notes": [
+        "Tab values are partly English but their containers truncate them; needs Flash text-field width/scale."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080254).png",
+      "screen": "Clan > Events",
+      "untranslated": {},
+      "overflow": [
+        "Clan signature file (up to 50",
+        "Clan history (up to 50",
+        "Clan personnel (up to 50",
+        "Establishment history: overlaps Clan history title"
+      ],
+      "notes": [
+        "Replace complete source phrase, not just visible clipped substring.",
+        "History overlap likely involves two separate text fields."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080257).png",
+      "screen": "Clan > Manage",
+      "untranslated": {
+        "无需审批": "Open Join",
+        "需要审批": "Approval Req",
+        "不招募成员": "Recruit Off"
+      },
+      "overflow": [
+        "Clan announcement (up",
+        "Edit Verify E",
+        "Clan Messag",
+        "Rename Clan",
+        "Reputation Li"
+      ],
+      "notes": [
+        "Clipping is within adjacent management buttons; safe words alone may not suffice."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080359).png",
+      "screen": "Store > Home",
+      "untranslated": {
+        "热门活动": "Hot Deals",
+        "已持有": "Owned"
+      },
+      "overflow": [
+        "Not for S",
+        "Battle Pa",
+        "(1Items)",
+        "Long promotional product names"
+      ],
+      "notes": [
+        "Top category tabs overlap; runtime price and count formatting requires UI or catalog formatting."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080417).png",
+      "screen": "Store > Weapons",
+      "untranslated": {
+        "已持有": "Owned"
+      },
+      "overflow": [
+        "Weapon",
+        "Character",
+        "Not for S",
+        "Battle Pa",
+        "Primary / Sidearm / Melee / Throwables / Ring / Weapon Internet..."
+      ],
+      "notes": [
+        "Category bar needs spacing/short labels or controlled horizontal scrolling, not global translations."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080432-1).png",
+      "screen": "Store > Characters",
+      "untranslated": {},
+      "overflow": [
+        "Character",
+        "Double Agent Character",
+        "Nano Agent Character Pack",
+        "Future Soldier Character",
+        "Angel of Good and Evil",
+        "Sakura Ninja Character"
+      ],
+      "notes": [
+        "Item names are long and overlap portraits. Determine whether they come from server item catalog or client GFX before editing."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080432).png",
+      "screen": "Store > Items",
+      "untranslated": {
+        "已持有": "Owned"
+      },
+      "overflow": [
+        "Spray Item / PvP Cat / PvE Cat / Magazine",
+        "Pharaoh’s Judgment Bur...",
+        "Visitor from Beyond Bun...",
+        "Golden Crow – 1543 Bur...",
+        "100(1Items)"
+      ],
+      "notes": [
+        "Do not truncate source item names in a shared catalog; prefer TextField shrink-to-fit or ellipsis."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080435).png",
+      "screen": "Store > Not for Sale",
+      "untranslated": {
+        "非卖品": "Not for Sale"
+      },
+      "overflow": [
+        "Not for S",
+        "Long non-sale item names"
+      ],
+      "notes": [
+        "If a 9-byte fixed slot is verified, use Unlisted as a byte-length-safe short label."
+      ]
+    },
+    {
+      "screenshot": "image(20261019-080435-1).png",
+      "screen": "Store > Monthly",
+      "untranslated": {
+        "月券可以通过日常签到/日常任务获得": "Earn vouchers from daily logins and tasks",
+        "月券商城中的道具会不定期进行更新": "Monthly Shop items change periodically"
+      },
+      "overflow": [
+        "Battle Pa",
+        "(1Items)",
+        "(3Day)",
+        "1 purchases",
+        "Long monthly-shop item names"
+      ],
+      "notes": [
+        "Purchase count grammar should use plural-aware client/server formatter (1 purchase).",
+        "Currency abbreviation Vchr. is readable but could use consistent Vouchers tooltip."
+      ]
+    }
+  ],
+  "analysis": {
+    "translated_but_clipped": true,
+    "some_strings_are_dynamic": true,
+    "static_utf8_patches_can_fix_layout": false,
+    "main_affected_systems": [
+      "Clan",
+      "Store",
+      "Armory not directly pictured"
+    ],
+    "test_status": "No actual client packages provided for v97 testing"
+  },
+  "implementation": {
+    "python_script": "nzqq_clan_store_armory_v97.py",
+    "first_run": "--plan",
+    "package_patch": "--apply only verified same-byte UTF-8 occurrences",
+    "fallback": "For compressed GFX/dynamic strings, inspect report; change actual Flash text fields or server catalog after provenance established"
+  }
+}

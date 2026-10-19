@@ -202,8 +202,135 @@
       "manifest": "translations/patches/Localization/CHT/UTGameUI.cht/v85.json",
       "target_file": "Localization/CHT/UTGameUI.cht",
       "version": 85
+    },
+    {
+      "manifest": "translations/loading-screens/HUD_Map_Maya_3/v89.json",
+      "target_file": "CookedPC/UI/Maps/HUD_Map_Maya_3.upk",
+      "version": 89,
+      "status": "offline-tested, older artwork"
+    },
+    {
+      "manifest": "translations/loading-screens/HUD_Map_Maya_3/v90.json",
+      "target_file": "CookedPC/UI/Maps/HUD_Map_Maya_3.upk",
+      "version": 90,
+      "status": "offline-tested, current approved artwork"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/Input.upk/v92.json",
+      "target_file": "CookedPC/UI/Input.upk",
+      "version": 92,
+      "status": "source scan verified, in-game unverified"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies.upk/v92.json",
+      "target_file": "CookedPC/UI/TGUI_Movies.upk",
+      "version": 92,
+      "status": "source scan verified, in-game unverified"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI.upk/v92.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "version": 92,
+      "status": "source scan verified, in-game unverified"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies.upk/v94.json",
+      "target_file": "CookedPC/UI/TGUI_Movies.upk",
+      "version": 94,
+      "status": "planned offsets, partially screenshot confirmed"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI.upk/v94.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "version": 94,
+      "status": "planned offsets, partially screenshot confirmed"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v94.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 94,
+      "status": "planned offsets, partially screenshot confirmed"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies.upk/v95.json",
+      "target_file": "CookedPC/UI/TGUI_Movies.upk",
+      "version": 95,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI.upk/v95.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "version": 95,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v95.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 95,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies.upk/v96.json",
+      "target_file": "CookedPC/UI/TGUI_Movies.upk",
+      "version": 96,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI.upk/v96.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "version": 96,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v96.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 96,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_NewMovies.upk/v96.json",
+      "target_file": "CookedPC/UI/TGUI_NewMovies.upk",
+      "version": 96,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Armor.upk/v96.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk",
+      "version": 96,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies.upk/v97.json",
+      "target_file": "CookedPC/UI/TGUI_Movies.upk",
+      "version": 97,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI.upk/v97.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "version": 97,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v97.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 97,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_NewMovies.upk/v97.json",
+      "target_file": "CookedPC/UI/TGUI_NewMovies.upk",
+      "version": 97,
+      "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Armor.upk/v97.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk",
+      "version": 97,
+      "status": "candidate, guarded runtime scan required"
     }
   ],
   "catalog": "translations/patches/catalog-targets.json",
-  "history": "translations/armory_v59_v69/README.md"
+  "history": "translations/armory_v59_v69/README.md",
+  "recent_release": "translations/releases/v87-v97/README.md"
 }

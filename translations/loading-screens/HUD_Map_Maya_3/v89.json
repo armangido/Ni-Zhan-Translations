@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "version": 89,
+  "target_file": "CookedPC/UI/Maps/HUD_Map_Maya_3.upk",
+  "actual_game_subpath_verified": false,
+  "target_basename": "HUD_Map_Maya_3.upk",
+  "target_asset": "LoadingWord_Maya_3",
+  "map_id": 47,
+  "source_file_sha256": "bc2b9f92e50296a1d7c5fe1aec2046019c8bb1f445a238b0847c5a630063c90e",
+  "source_file_bytes": 511133,
+  "source_export_sha256": "6cdb2bbf1b2db7f3a5d4da1ee7c3fa743e8406966cdc718ebbcbba018f9fcacc",
+  "source_export_offset": 457913,
+  "source_export_size": 17251,
+  "payload_format": "UE3 Texture2D/BC3-DXT5; LZO-1X bulk block",
+  "width": 512,
+  "height": 128,
+  "bulk_uncompressed_bytes": 65536,
+  "source_bulk_compressed_bytes": 16713,
+  "replacement_bulk_compressed_bytes": 16713,
+  "replacement_bulk_absolute_offset": 458423,
+  "source_bulk_sha256": "e6df237cf694da7e46a4c5b3678a24e02236e4efbd61d2145929c4a2a352cbb0",
+  "replacement_bulk_sha256": "184db7d2e88697288c9a6663c162d77ed7abd4495cadc4da3b0d00c3d6bbc9e8",
+  "operations": [
+    {
+      "type": "texture_overlay_translation",
+      "before": "祭坛",
+      "after": "Altar",
+      "asset": "LoadingWord_Maya_3"
+    },
+    {
+      "type": "texture_overlay_translation",
+      "before": "生存战：坚守阵地，在敌人疯狂的围攻中生存。",
+      "after": "Survival: Hold your position and survive relentless enemy attacks.",
+      "asset": "LoadingWord_Maya_3"
+    }
+  ],
+  "tests": {
+    "lzo_decode": true,
+    "bc3_preview_decoded": true,
+    "size_preserved": true,
+    "synthetic_apply_restore": true,
+    "real_original_upk_repack": false,
+    "in_game_verified": false
+  },
+  "installer": "nzqq_loadingword_english_v89.py",
+  "distribution": "Local tool only: contains a newly drawn compressed English texture. Not pushed to GitHub."
+}

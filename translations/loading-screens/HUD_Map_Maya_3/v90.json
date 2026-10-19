@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "version": 90,
+  "target_file": "CookedPC/UI/Maps/HUD_Map_Maya_3.upk",
+  "target_asset": "HUD_Map_Maya_3.LoadingWord_Maya_3",
+  "source_language": "zh-CN",
+  "target_language": "en",
+  "title": "ALTAR",
+  "description": "Survival: Hold your position and survive relentless enemy attacks.",
+  "source_file_bytes": 511133,
+  "source_original_sha256": "bc2b9f92e50296a1d7c5fe1aec2046019c8bb1f445a238b0847c5a630063c90e",
+  "v89_installed_sha256": "786a72dd92959126447304ec896f0076b70ac4d98f8d348080aa5726deec6351",
+  "export_bytes": 17251,
+  "export_offset": 457913,
+  "texture": {
+    "width": 512,
+    "height": 128,
+    "format": "BC3/DXT5",
+    "bulk_compression": "LZO-1X",
+    "uncompressed_size": 65536,
+    "compressed_size": 16713,
+    "compressed_offset": 458423
+  },
+  "replacement_bulk_sha256": "251913fa760ac02e9042ddf09be04b8c6d6b7ab12cd890b7dad3b70a08e46338",
+  "status": "approved visual English replacement embedded in source installer; tested offline only; real in-game post-v90 validation pending",
+  "installer": "tools/loading-screens/nzqq_loadingword_english_v90.py",
+  "restores": "state prior to v90 (original or v89), guarded by checksums",
+  "notes": [
+    "Only text-manifest and source installer are distributed; no original UPK/Texture2D export distributed",
+    "Replaces a fixed-length texture payload, no table/header relocation"
+  ]
+}

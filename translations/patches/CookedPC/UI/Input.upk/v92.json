@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": 92,
+  "target_file": "CookedPC/UI/Input.upk",
+  "source_file_bytes": 127291,
+  "source_sha256_from_user_v91_scan": "09f030874ae9973a7a2ba5a20eef643b5da916246b314d686ef52272cae930b3",
+  "source_verified_in_user_scan": true,
+  "in_game_tested": false,
+  "patch_method": "SHA256 verified in-place equal byte length, with restore",
+  "installer": "nzqq_nickname_english_v92.py",
+  "max_source_offset": 26397,
+  "operations": [
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 26397,
+      "before": "输入昵称",
+      "after": "Set Nickname",
+      "utf8_source_bytes": 12,
+      "storage_rule": "Pad ASCII spaces at right to original byte length (the patcher chooses combined phrase when delimiter is one literal space)"
+    }
+  ],
+  "limitations": [
+    "Exact source package SHA must match the scan; no force apply",
+    "Does not change gameplay or server nickname checks",
+    "No UI width validation from the actual Scaleform movie performed"
+  ]
+}

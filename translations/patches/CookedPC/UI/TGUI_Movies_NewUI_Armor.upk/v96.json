@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "version": 96,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk",
+  "status": "candidate and optional guarded runtime patch; offsets generated locally only when source verified",
+  "installer": "tools/legacy-installers/v96/nzqq_clan_shards_english_v96.py",
+  "domain_candidates": [
+    "shards"
+  ],
+  "clan_candidates": [],
+  "shards_candidates": [
+    {
+      "domain": "shards",
+      "source": "碎片清单",
+      "english": "Shard List",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 10,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "查看全部奖励",
+      "english": "View All Rewards",
+      "source_utf8_bytes": 18,
+      "english_utf8_bytes": 16,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "奖励清单",
+      "english": "Rewards",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 7,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "合成一次",
+      "english": "Craft Once",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 10,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "本次免费",
+      "english": "Free Now",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 8,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "合成十次",
+      "english": "Craft x10",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 9,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "消耗9碎片",
+      "english": "9 Shards",
+      "source_utf8_bytes": 13,
+      "english_utf8_bytes": 8,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "跳过动画",
+      "english": "Skip Anim",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 9,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "本周进度",
+      "english": "This Week",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 9,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "规则说明",
+      "english": "Rules",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 5,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "碎片兑换",
+      "english": "Shard Trade",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 11,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "暂未开放",
+      "english": "Coming Soon",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 11,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "本期精品道具",
+      "english": "Featured Items",
+      "source_utf8_bytes": 18,
+      "english_utf8_bytes": 14,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "开始自选",
+      "english": "Choose Items",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 12,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "关闭",
+      "english": "Close",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 5,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "开始合成",
+      "english": "Start Craft",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 11,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "在开始合成之前，您可以对奖池进行重置，重新生成您的抽奖表",
+      "english": "Before crafting, reset the pool to generate a new prize list.",
+      "source_utf8_bytes": 84,
+      "english_utf8_bytes": 61,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "开始合成之后，您将不能重置奖池，直到将本轮道具全部合成完毕",
+      "english": "Once crafting starts, you cannot reset until all items are crafted.",
+      "source_utf8_bytes": 87,
+      "english_utf8_bytes": 67,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "您可以从本期自选道具中任意选择2个道具，生成你本次的抽奖列表",
+      "english": "Choose any 2 items to create your prize pool.",
+      "source_utf8_bytes": 88,
+      "english_utf8_bytes": 45,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "您可以从本期自选道具中任意选择 2 个道具，生成你本次的抽奖列表",
+      "english": "Choose any 2 items to create your prize pool.",
+      "source_utf8_bytes": 90,
+      "english_utf8_bytes": 45,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    }
+  ],
+  "operations": [],
+  "runtime_manifest_path": "NZQQ_Clan_Shards_v96_Manifests/CookedPC/UI/TGUI_Movies_NewUI_Armor.upk/v96.json",
+  "limits": [
+    "Not a GFX text-field size/font fix",
+    "Does not decrypt F4 settings",
+    "Server-supplied clan names/grades may not exist in these UPKs"
+  ],
+  "in_game_verified": false
+}

@@ -1,0 +1,590 @@
+{
+  "schema_version": 1,
+  "version": 96,
+  "target_file": "CookedPC/UI/TGUI_Movies.upk",
+  "status": "candidate and optional guarded runtime patch; offsets generated locally only when source verified",
+  "installer": "tools/legacy-installers/v96/nzqq_clan_shards_english_v96.py",
+  "domain_candidates": [
+    "clan",
+    "shards"
+  ],
+  "clan_candidates": [
+    {
+      "domain": "clan",
+      "source": "移交战队",
+      "english": "Hand Over",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 9,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "重置安全码",
+      "english": "Reset Code",
+      "source_utf8_bytes": 15,
+      "english_utf8_bytes": 10,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "认证邮箱",
+      "english": "Verify Email",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 12,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "战队留言",
+      "english": "Clan Message",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 12,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "战队改名",
+      "english": "Rename Clan",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 11,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "无需审批",
+      "english": "Auto Approve",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 12,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "需要审批",
+      "english": "Approval Req",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 12,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "不招募成员",
+      "english": "Recruit Closed",
+      "source_utf8_bytes": 15,
+      "english_utf8_bytes": 14,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "应用设置",
+      "english": "Apply",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 5,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "申请时间",
+      "english": "Applied At",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 10,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "玩家操作",
+      "english": "Actions",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 7,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "同意",
+      "english": "Accept",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 6,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "拒绝",
+      "english": "Reject",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 6,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "组名(4个字节)",
+      "english": "Group (4B)",
+      "source_utf8_bytes": 18,
+      "english_utf8_bytes": 10,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "组名(4个字符)",
+      "english": "Group (4 chars)",
+      "source_utf8_bytes": 18,
+      "english_utf8_bytes": 15,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "组名(4个字)",
+      "english": "Group (4 chars)",
+      "source_utf8_bytes": 15,
+      "english_utf8_bytes": 15,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "成员数",
+      "english": "Members",
+      "source_utf8_bytes": 9,
+      "english_utf8_bytes": 7,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "操作",
+      "english": "Action",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 6,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "更名",
+      "english": "Rename",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 6,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "新增",
+      "english": "Add",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 3,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "投诉管理说明",
+      "english": "Complaint Guide",
+      "source_utf8_bytes": 18,
+      "english_utf8_bytes": 15,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "辱骂投诉",
+      "english": "Abuse",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 5,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "外挂投诉",
+      "english": "Cheating",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 8,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "其他投诉",
+      "english": "Other",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 5,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "仓库容量",
+      "english": "Capacity",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 8,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "支持四字节",
+      "english": "Up to 4 Bytes",
+      "source_utf8_bytes": 15,
+      "english_utf8_bytes": 13,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "此页面仅队长可以查看和操作",
+      "english": "Leader only: view and manage",
+      "source_utf8_bytes": 39,
+      "english_utf8_bytes": 28,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "Edit 认证邮箱",
+      "english": "Verify Email",
+      "source_utf8_bytes": 17,
+      "english_utf8_bytes": 12,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "改名",
+      "english": "Rename",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 6,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "此页面仅战队队长、荣誉队长和副队长可见",
+      "english": "Leaders and vice captains only",
+      "source_utf8_bytes": 57,
+      "english_utf8_bytes": 30,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "此页面仅战队队长，荣誉队长和副队长可见",
+      "english": "Leaders and vice captains only",
+      "source_utf8_bytes": 57,
+      "english_utf8_bytes": 30,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "显示被投诉成员的昵称及被投诉次数（一月内）",
+      "english": "Shows reported members and monthly complaint counts",
+      "source_utf8_bytes": 63,
+      "english_utf8_bytes": 51,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "战队资金捐献TOP10排行榜（每小时刷新一次）",
+      "english": "Top 10 Donors (hourly update)",
+      "source_utf8_bytes": 59,
+      "english_utf8_bytes": 29,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "战队资金捐献 TOP10 排行榜（每小时刷新一次）",
+      "english": "Top 10 Donors (hourly update)",
+      "source_utf8_bytes": 61,
+      "english_utf8_bytes": 29,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "选择主战区（最多选择两个主战区）",
+      "english": "Choose up to two primary regions",
+      "source_utf8_bytes": 48,
+      "english_utf8_bytes": 32,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "选择主战区（最多选择两个）",
+      "english": "Choose up to two primary regions",
+      "source_utf8_bytes": 39,
+      "english_utf8_bytes": 32,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "仅战队队长和荣誉队长可见",
+      "english": "Leaders only",
+      "source_utf8_bytes": 36,
+      "english_utf8_bytes": 12,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "确认提交",
+      "english": "Submit",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 6,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "选择主战区",
+      "english": "Primary Region",
+      "source_utf8_bytes": 15,
+      "english_utf8_bytes": 14,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "数量",
+      "english": "Count",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 5,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "保存",
+      "english": "Save",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 4,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "青铜级",
+      "english": "Bronze",
+      "source_utf8_bytes": 9,
+      "english_utf8_bytes": 6,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "clan",
+      "source": "贫瘠之地",
+      "english": "Barren Land",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 11,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    }
+  ],
+  "shards_candidates": [
+    {
+      "domain": "shards",
+      "source": "碎片清单",
+      "english": "Shard List",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 10,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "查看全部奖励",
+      "english": "View All Rewards",
+      "source_utf8_bytes": 18,
+      "english_utf8_bytes": 16,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "奖励清单",
+      "english": "Rewards",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 7,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "合成一次",
+      "english": "Craft Once",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 10,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "本次免费",
+      "english": "Free Now",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 8,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "合成十次",
+      "english": "Craft x10",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 9,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "消耗9碎片",
+      "english": "9 Shards",
+      "source_utf8_bytes": 13,
+      "english_utf8_bytes": 8,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "跳过动画",
+      "english": "Skip Anim",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 9,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "本周进度",
+      "english": "This Week",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 9,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "规则说明",
+      "english": "Rules",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 5,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "碎片兑换",
+      "english": "Shard Trade",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 11,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "暂未开放",
+      "english": "Coming Soon",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 11,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "本期精品道具",
+      "english": "Featured Items",
+      "source_utf8_bytes": 18,
+      "english_utf8_bytes": 14,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "开始自选",
+      "english": "Choose Items",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 12,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "关闭",
+      "english": "Close",
+      "source_utf8_bytes": 6,
+      "english_utf8_bytes": 5,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "开始合成",
+      "english": "Start Craft",
+      "source_utf8_bytes": 12,
+      "english_utf8_bytes": 11,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "在开始合成之前，您可以对奖池进行重置，重新生成您的抽奖表",
+      "english": "Before crafting, reset the pool to generate a new prize list.",
+      "source_utf8_bytes": 84,
+      "english_utf8_bytes": 61,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "开始合成之后，您将不能重置奖池，直到将本轮道具全部合成完毕",
+      "english": "Once crafting starts, you cannot reset until all items are crafted.",
+      "source_utf8_bytes": 87,
+      "english_utf8_bytes": 67,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "您可以从本期自选道具中任意选择2个道具，生成你本次的抽奖列表",
+      "english": "Choose any 2 items to create your prize pool.",
+      "source_utf8_bytes": 88,
+      "english_utf8_bytes": 45,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    },
+    {
+      "domain": "shards",
+      "source": "您可以从本期自选道具中任意选择 2 个道具，生成你本次的抽奖列表",
+      "english": "Choose any 2 items to create your prize pool.",
+      "source_utf8_bytes": 90,
+      "english_utf8_bytes": 45,
+      "safe_fixed_byte_length": true,
+      "status": "candidate; requires local source verification"
+    }
+  ],
+  "operations": [],
+  "runtime_manifest_path": "NZQQ_Clan_Shards_v96_Manifests/CookedPC/UI/TGUI_Movies.upk/v96.json",
+  "limits": [
+    "Not a GFX text-field size/font fix",
+    "Does not decrypt F4 settings",
+    "Server-supplied clan names/grades may not exist in these UPKs"
+  ],
+  "in_game_verified": false
+}

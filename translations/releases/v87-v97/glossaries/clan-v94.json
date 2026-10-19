@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "version": 94,
+  "module": "Clan",
+  "language": "zh-CN -> en",
+  "source": "Clan screenshot and previous reviewed translations",
+  "status": "translation ready; source offsets pending v93 scan; binary changes not installed",
+  "implementation": {
+    "scanner": "nzqq_clan_source_scan_v93.py",
+    "patcher": "nzqq_clan_english_v94.py",
+    "patch_conditions": "At least 4 distinct Clan-specific strings in one cluster; original package SHA and UTF8 bytes must match; fixed-byte-width padding; original-bytes recovery journal"
+  },
+  "entries": [
+    {
+      "original": "战队成员",
+      "english": "Members",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 7,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "战队排行",
+      "english": "Rankings",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 8,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "战队事件",
+      "english": "Events",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 6,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "查看仓库",
+      "english": "Storage",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 7,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "战队名片",
+      "english": "Clan Card",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 9,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "资金一览",
+      "english": "Funds",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 5,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "在线人数/总人数",
+      "english": "Online/Total",
+      "utf8_source_bytes": 22,
+      "utf8_replacement_bytes": 12,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "查看自己",
+      "english": "View Self",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 9,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "个人声望",
+      "english": "Reputation",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 10,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "队员昵称",
+      "english": "Nickname",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 8,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "职务",
+      "english": "Role",
+      "utf8_source_bytes": 6,
+      "utf8_replacement_bytes": 4,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "最近一次在线",
+      "english": "Last Online",
+      "utf8_source_bytes": 18,
+      "utf8_replacement_bytes": 11,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "成员分组",
+      "english": "Group",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 5,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "上一页",
+      "english": "Prev",
+      "utf8_source_bytes": 9,
+      "utf8_replacement_bytes": 4,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "下一页",
+      "english": "Next",
+      "utf8_source_bytes": 9,
+      "utf8_replacement_bytes": 4,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "扩建战队",
+      "english": "Expand Clan",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 11,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "退出战队",
+      "english": "Leave Clan",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 10,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "声望攻略",
+      "english": "Rep. Guide",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 10,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "青铜级",
+      "english": "Bronze",
+      "utf8_source_bytes": 9,
+      "utf8_replacement_bytes": 6,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "现任队长",
+      "english": "Leader",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 6,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "今日积分",
+      "english": "Today Pts",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 9,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "战队捐献",
+      "english": "Donate",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 6,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "修改",
+      "english": "Edit",
+      "utf8_source_bytes": 6,
+      "utf8_replacement_bytes": 4,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "贫瘠之地",
+      "english": "Barren Land",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 11,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "战队",
+      "english": "Clan",
+      "utf8_source_bytes": 6,
+      "utf8_replacement_bytes": 4,
+      "patch_policy": "skip_generic",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    },
+    {
+      "original": "战队公告",
+      "english": "Clan Notice",
+      "utf8_source_bytes": 12,
+      "utf8_replacement_bytes": 11,
+      "patch_policy": "guarded_fixed_width_if_source_found",
+      "screen_context": "Clan panel screenshot",
+      "verified_binary_offset": null
+    }
+  ],
+  "diagnostic_only": [
+    {
+      "display": "Clan announcement (up",
+      "desired": "Clan Announcement",
+      "reason": "May be visual truncation; inspect actual Scaleform text field width and complete source before editing"
+    },
+    {
+      "display": "0 [ 0~49Players ]",
+      "desired": "0 [0–49 Players]",
+      "reason": "May be dynamically formatted from server/player count; no blind binary replacement"
+    },
+    {
+      "display": "Reputation Li",
+      "desired": "Reputation List",
+      "reason": "May be clipped by button width; requires source/layout verification"
+    }
+  ]
+}

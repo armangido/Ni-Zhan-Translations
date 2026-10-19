@@ -118,3 +118,15 @@ These are **source-only installers**, not distributable game assets. Later v59�
 Catalog, v53/v55 and the v59–v69 Armory translation scripts are preserved. Next: verify the later button fixes and address remaining untranslated overlays, tooltips and text clipping. Avoid broad replacements in UPKs: previous attempts hit unrelated strings.
 
 This is a fan/community preservation project, **not affiliated with the game's publisher**. Original game materials remain the property of their respective rights holders.
+
+## v87–v97: Altar, nickname, Clan, Shards and Store
+
+The latest consolidated source-only update is documented in the
+[v87–v97 release notes](translations/releases/v87-v97/README.md).
+It adds per-game-file JSON manifests, guarded Python installers and
+screenshot-based UI audits. Clan v94 has 117 *planned* text replacements
+from a verified source scan; later screenshots confirm some English Clan
+labels, not all labels or layout correctness. v97 has not yet been verified
+in the installed game. Some remaining problems need GFX text-field changes,
+not merely translated strings.
+

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "version": 97,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "status": "candidate and guarded source-scanning patch; not verified on user's installed game",
+  "installer": "tools/legacy-installers/v97/nzqq_clan_store_armory_v97.py",
+  "domains": [
+    "clan",
+    "shards",
+    "store"
+  ],
+  "screenshot_translation_candidates": [
+    {
+      "screen": "Clan > Clan Card",
+      "source": "青铜级",
+      "translation": "Bronze"
+    },
+    {
+      "screen": "Clan > Clan Card",
+      "source": "贫瘠之地",
+      "translation": "Barren Land"
+    },
+    {
+      "screen": "Clan > Clan Card",
+      "source": "战队名会在排行榜中显示，方便其他人更好地了解并加入您的战队。",
+      "translation": "Your clan appears in rankings so others can find and join."
+    },
+    {
+      "screen": "Clan > Clan Card",
+      "source": "无",
+      "translation": "None"
+    },
+    {
+      "screen": "Clan > Rankings",
+      "source": "主战区",
+      "translation": "Region"
+    },
+    {
+      "screen": "Clan > Rankings",
+      "source": "搜索战队",
+      "translation": "Find Clan"
+    },
+    {
+      "screen": "Clan > Rankings",
+      "source": "查看本队排名",
+      "translation": "My Rank"
+    },
+    {
+      "screen": "Clan > Rankings",
+      "source": "搜索结果",
+      "translation": "Results"
+    },
+    {
+      "screen": "Clan > Rankings",
+      "source": "积分排行榜每小时更新一次",
+      "translation": "Rankings update hourly"
+    },
+    {
+      "screen": "Clan > Manage",
+      "source": "无需审批",
+      "translation": "Open Join"
+    },
+    {
+      "screen": "Clan > Manage",
+      "source": "需要审批",
+      "translation": "Approval Req"
+    },
+    {
+      "screen": "Clan > Manage",
+      "source": "不招募成员",
+      "translation": "Recruit Off"
+    }
+  ],
+  "layout_issues": [
+    "Clan announcement (up...) is clipped; requires actual GFX text-field change",
+    "Clan Events/Rankings/Management controls still overlap or truncate",
+    "Store tabs, item names and dynamic prices require actual GFX/runtime layout source",
+    "Armory control layout unverified because screenshots show Store, not an opened Armory panel"
+  ],
+  "operations": [],
+  "runtime_manifest_path": "NZQQ_UI_v97_Manifests/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v97.json",
+  "source_audit": "translations/releases/v87-v97/v97-screenshot-audit.json",
+  "guard": "requires multi-anchor source scan and same byte lengths",
+  "in_game_verified": false
+}

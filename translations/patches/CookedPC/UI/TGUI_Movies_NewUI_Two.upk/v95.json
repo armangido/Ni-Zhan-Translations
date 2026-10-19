@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "version": 95,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "status": "candidate translation: per-file source offsets not yet included; requires guarded v95 client scan",
+  "source": "2026-10-19 Clan Management screenshot",
+  "installer": "tools/legacy-installers/v95/nzqq_clan_english_v95.py",
+  "translation_candidates": [
+    {
+      "source": "设置徽章",
+      "translation": "Set Emblem",
+      "source_bytes": 12,
+      "target_bytes": 10,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "战队管理",
+      "translation": "Clan Mgmt",
+      "source_bytes": 12,
+      "target_bytes": 9,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "分组管理",
+      "translation": "Group Mgmt",
+      "source_bytes": 12,
+      "target_bytes": 10,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "投诉管理",
+      "translation": "Complaints",
+      "source_bytes": 12,
+      "target_bytes": 10,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "仓库管理",
+      "translation": "Storage Mgmt",
+      "source_bytes": 12,
+      "target_bytes": 12,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "添加成员",
+      "translation": "Add Member",
+      "source_bytes": 12,
+      "target_bytes": 10,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "任命职位",
+      "translation": "Assign Role",
+      "source_bytes": 12,
+      "target_bytes": 11,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "批量删除",
+      "translation": "Bulk Remove",
+      "source_bytes": 12,
+      "target_bytes": 11,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "批量任命",
+      "translation": "Bulk Assign",
+      "source_bytes": 12,
+      "target_bytes": 11,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "批量分组",
+      "translation": "Bulk Group",
+      "source_bytes": 12,
+      "target_bytes": 10,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "青铜级",
+      "translation": "Bronze",
+      "source_bytes": 9,
+      "target_bytes": 6,
+      "status": "source_scan_pending"
+    },
+    {
+      "source": "贫瘠之地",
+      "translation": "Barren Land",
+      "source_bytes": 12,
+      "target_bytes": 11,
+      "status": "source_scan_pending"
+    }
+  ],
+  "operations": [],
+  "runtime": "Use installer --plan on your installed client; check anchors before editing",
+  "in_game_verified": "multiple labels visible translated in later screenshots; these exact offsets not independently mapped"
+}

@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "version": 94,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+  "origin": "user's v93 scanner and v94 source-verified plan",
+  "source_file_bytes": 203473453,
+  "source_sha256_from_v94_plan": "823fe4a9b936b1713ccf07d1a6dfd32435f67c85995eafd5adecfcdd9d4cc5c2",
+  "status": "v94 planned fixed-width UTF-8 replacements; screenshot confirms multiple v94 Clan labels but not necessarily every operation",
+  "patch_method": "exact offset/source-byte verification, ASCII space padding, no change to package size",
+  "installer": "tools/legacy-installers/v94/nzqq_clan_english_v94.py",
+  "operations": [
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42018653,
+      "source": "在线人数/总人数",
+      "translation": "Online/Total",
+      "before_hex": "e59ca8e7babfe4babae695b02fe680bbe4babae695b0",
+      "after_hex": "4f6e6c696e652f546f74616c20202020202020202020",
+      "byte_length": 22
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42019801,
+      "source": "修改",
+      "translation": "Edit",
+      "before_hex": "e4bfaee694b9",
+      "after_hex": "456469742020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42019816,
+      "source": "修改",
+      "translation": "Edit",
+      "before_hex": "e4bfaee694b9",
+      "after_hex": "456469742020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42020059,
+      "source": "扩建战队",
+      "translation": "Expand Clan",
+      "before_hex": "e689a9e5bbbae68898e9989f",
+      "after_hex": "457870616e6420436c616e20",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42020499,
+      "source": "修改",
+      "translation": "Edit",
+      "before_hex": "e4bfaee694b9",
+      "after_hex": "456469742020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42020583,
+      "source": "扩建战队",
+      "translation": "Expand Clan",
+      "before_hex": "e689a9e5bbbae68898e9989f",
+      "after_hex": "457870616e6420436c616e20",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42029355,
+      "source": "队员昵称",
+      "translation": "Nickname",
+      "before_hex": "e9989fe59198e698b5e7a7b0",
+      "after_hex": "4e69636b6e616d6520202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42029641,
+      "source": "职务",
+      "translation": "Role",
+      "before_hex": "e8818ce58aa1",
+      "after_hex": "526f6c652020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42030213,
+      "source": "成员分组",
+      "translation": "Group",
+      "before_hex": "e68890e59198e58886e7bb84",
+      "after_hex": "47726f757020202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42032495,
+      "source": "查看自己",
+      "translation": "View Self",
+      "before_hex": "e69fa5e79c8be887aae5b7b1",
+      "after_hex": "566965772053656c66202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42068739,
+      "source": "扩建战队",
+      "translation": "Expand Clan",
+      "before_hex": "e689a9e5bbbae68898e9989f",
+      "after_hex": "457870616e6420436c616e20",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42082497,
+      "source": "现任队长",
+      "translation": "Leader",
+      "before_hex": "e78eb0e4bbbbe9989fe995bf",
+      "after_hex": "4c6561646572202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42104839,
+      "source": "修改",
+      "translation": "Edit",
+      "before_hex": "e4bfaee694b9",
+      "after_hex": "456469742020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42114439,
+      "source": "现任队长",
+      "translation": "Leader",
+      "before_hex": "e78eb0e4bbbbe9989fe995bf",
+      "after_hex": "4c6561646572202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42115081,
+      "source": "今日积分",
+      "translation": "Today Pts",
+      "before_hex": "e4bb8ae697a5e7a7afe58886",
+      "after_hex": "546f64617920507473202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42115460,
+      "source": "战队公告",
+      "translation": "Clan Notice",
+      "before_hex": "e68898e9989fe585ace5918a",
+      "after_hex": "436c616e204e6f7469636520",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42115880,
+      "source": "战队捐献",
+      "translation": "Donate",
+      "before_hex": "e68898e9989fe68d90e78cae",
+      "after_hex": "446f6e617465202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42122474,
+      "source": "战队名片",
+      "translation": "Clan Card",
+      "before_hex": "e68898e9989fe5908de78987",
+      "after_hex": "436c616e2043617264202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42122664,
+      "source": "扩建战队",
+      "translation": "Expand Clan",
+      "before_hex": "e689a9e5bbbae68898e9989f",
+      "after_hex": "457870616e6420436c616e20",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42125279,
+      "source": "查看仓库",
+      "translation": "Storage",
+      "before_hex": "e69fa5e79c8be4bb93e5ba93",
+      "after_hex": "53746f726167652020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42125742,
+      "source": "声望攻略",
+      "translation": "Rep. Guide",
+      "before_hex": "e5a3b0e69c9be694bbe795a5",
+      "after_hex": "5265702e2047756964652020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42126241,
+      "source": "资金一览",
+      "translation": "Funds",
+      "before_hex": "e8b584e98791e4b880e8a788",
+      "after_hex": "46756e647320202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42134205,
+      "source": "现任队长",
+      "translation": "Leader",
+      "before_hex": "e78eb0e4bbbbe9989fe995bf",
+      "after_hex": "4c6561646572202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42142650,
+      "source": "个人声望",
+      "translation": "Reputation",
+      "before_hex": "e4b8aae4babae5a3b0e69c9b",
+      "after_hex": "52657075746174696f6e2020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42154074,
+      "source": "个人声望",
+      "translation": "Reputation",
+      "before_hex": "e4b8aae4babae5a3b0e69c9b",
+      "after_hex": "52657075746174696f6e2020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42155099,
+      "source": "退出战队",
+      "translation": "Leave Clan",
+      "before_hex": "e98080e587bae68898e9989f",
+      "after_hex": "4c6561766520436c616e2020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42561525,
+      "source": "扩建战队",
+      "translation": "Expand Clan",
+      "before_hex": "e689a9e5bbbae68898e9989f",
+      "after_hex": "457870616e6420436c616e20",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42574818,
+      "source": "现任队长",
+      "translation": "Leader",
+      "before_hex": "e78eb0e4bbbbe9989fe995bf",
+      "after_hex": "4c6561646572202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42587076,
+      "source": "在线人数/总人数",
+      "translation": "Online/Total",
+      "before_hex": "e59ca8e7babfe4babae695b02fe680bbe4babae695b0",
+      "after_hex": "4f6e6c696e652f546f74616c20202020202020202020",
+      "byte_length": 22
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42588162,
+      "source": "修改",
+      "translation": "Edit",
+      "before_hex": "e4bfaee694b9",
+      "after_hex": "456469742020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42588177,
+      "source": "修改",
+      "translation": "Edit",
+      "before_hex": "e4bfaee694b9",
+      "after_hex": "456469742020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42588420,
+      "source": "扩建战队",
+      "translation": "Expand Clan",
+      "before_hex": "e689a9e5bbbae68898e9989f",
+      "after_hex": "457870616e6420436c616e20",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42588860,
+      "source": "修改",
+      "translation": "Edit",
+      "before_hex": "e4bfaee694b9",
+      "after_hex": "456469742020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42588944,
+      "source": "扩建战队",
+      "translation": "Expand Clan",
+      "before_hex": "e689a9e5bbbae68898e9989f",
+      "after_hex": "457870616e6420436c616e20",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42597711,
+      "source": "队员昵称",
+      "translation": "Nickname",
+      "before_hex": "e9989fe59198e698b5e7a7b0",
+      "after_hex": "4e69636b6e616d6520202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42597997,
+      "source": "职务",
+      "translation": "Role",
+      "before_hex": "e8818ce58aa1",
+      "after_hex": "526f6c652020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42598569,
+      "source": "成员分组",
+      "translation": "Group",
+      "before_hex": "e68890e59198e58886e7bb84",
+      "after_hex": "47726f757020202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42600851,
+      "source": "查看自己",
+      "translation": "View Self",
+      "before_hex": "e69fa5e79c8be887aae5b7b1",
+      "after_hex": "566965772053656c66202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42616600,
+      "source": "修改",
+      "translation": "Edit",
+      "before_hex": "e4bfaee694b9",
+      "after_hex": "456469742020",
+      "byte_length": 6
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42627934,
+      "source": "现任队长",
+      "translation": "Leader",
+      "before_hex": "e78eb0e4bbbbe9989fe995bf",
+      "after_hex": "4c6561646572202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42628955,
+      "source": "战队公告",
+      "translation": "Clan Notice",
+      "before_hex": "e68898e9989fe585ace5918a",
+      "after_hex": "436c616e204e6f7469636520",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42629380,
+      "source": "战队捐献",
+      "translation": "Donate",
+      "before_hex": "e68898e9989fe68d90e78cae",
+      "after_hex": "446f6e617465202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42635188,
+      "source": "战队名片",
+      "translation": "Clan Card",
+      "before_hex": "e68898e9989fe5908de78987",
+      "after_hex": "436c616e2043617264202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42635378,
+      "source": "扩建战队",
+      "translation": "Expand Clan",
+      "before_hex": "e689a9e5bbbae68898e9989f",
+      "after_hex": "457870616e6420436c616e20",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42637993,
+      "source": "查看仓库",
+      "translation": "Storage",
+      "before_hex": "e69fa5e79c8be4bb93e5ba93",
+      "after_hex": "53746f726167652020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42638456,
+      "source": "声望攻略",
+      "translation": "Rep. Guide",
+      "before_hex": "e5a3b0e69c9be694bbe795a5",
+      "after_hex": "5265702e2047756964652020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42638955,
+      "source": "资金一览",
+      "translation": "Funds",
+      "before_hex": "e8b584e98791e4b880e8a788",
+      "after_hex": "46756e647320202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42647679,
+      "source": "现任队长",
+      "translation": "Leader",
+      "before_hex": "e78eb0e4bbbbe9989fe995bf",
+      "after_hex": "4c6561646572202020202020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42656129,
+      "source": "个人声望",
+      "translation": "Reputation",
+      "before_hex": "e4b8aae4babae5a3b0e69c9b",
+      "after_hex": "52657075746174696f6e2020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42667279,
+      "source": "个人声望",
+      "translation": "Reputation",
+      "before_hex": "e4b8aae4babae5a3b0e69c9b",
+      "after_hex": "52657075746174696f6e2020",
+      "byte_length": 12
+    },
+    {
+      "type": "verified_utf8_fixed_width_replace",
+      "absolute_offset": 42668304,
+      "source": "退出战队",
+      "translation": "Leave Clan",
+      "before_hex": "e98080e587bae68898e9989f",
+      "after_hex": "4c6561766520436c616e2020",
+      "byte_length": 12
+    }
+  ],
+  "anchored_clusters": [
+    {
+      "start": 41996125,
+      "end": 42177639,
+      "anchor_labels": [
+        "在线人数/总人数",
+        "声望攻略",
+        "战队名片",
+        "战队捐献",
+        "扩建战队",
+        "查看仓库",
+        "资金一览",
+        "退出战队",
+        "队员昵称"
+      ]
+    },
+    {
+      "start": 42538997,
+      "end": 42690844,
+      "anchor_labels": [
+        "在线人数/总人数",
+        "声望攻略",
+        "战队名片",
+        "战队捐献",
+        "扩建战队",
+        "查看仓库",
+        "资金一览",
+        "退出战队",
+        "队员昵称"
+      ]
+    }
+  ],
+  "restore": "v94 recovery journal",
+  "not_addressed": [
+    "Untranslated server-supplied names/rank/territory",
+    "GFX field widths",
+    "Clipped English and embedded movie strings"
+  ]
+}

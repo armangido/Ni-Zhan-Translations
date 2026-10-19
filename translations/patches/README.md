@@ -24,3 +24,15 @@ Each JSON has `target_file` (game-relative path), `version`, `source_installer`,
 Do not apply all versions in succession. Version 60 is included in v61, and v63/v65 were unsuccessful experiments on the visible Equip button. Later versions may require particular existing checksum-verified states; do not bypass their source guards.
 
 The older v72 catalog mapping is already split into [five JSON parts](../../), not one giant JSON. [catalog-targets.json](catalog-targets.json) lists its source files. That metadata does not assert that every string can be globally replaced.
+
+## Additional versions v92–v97
+
+The [patch index](index.json) now links nickname v92, Clan v94–v97,
+Shard Pool v96–v97 and Store v97 to specific UI packages. For v95–v97,
+JSON is primarily *candidate translation routing* rather than concrete
+offsets: run the corresponding source-only installer with `--plan` to
+generate checked exact offsets locally. Never treat pending candidate
+entries as already-applied package edits.
+
+See [v87–v97 release status](../releases/v87-v97/README.md).
+
