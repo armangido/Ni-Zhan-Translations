@@ -13,7 +13,7 @@ The initial extraction is based on the user's October 22, 2026 old-client archiv
 | `Localization/CHT/TGameGfxUI_New.cht` | 1,908 | F3; text snapshot inspected |
 | `Localization/CHT/TGMatchUI.cht` | 10,180 | F3; text snapshot inspected |
 
-**v1 contains 112 button-label mappings plus 118 exact localization mappings.** It is a first translation pass, not an assertion that all text or UI has been translated.
+**v1 contains 112 button-label mappings plus 182 exact localization mappings.** It is a first translation pass, not an assertion that all text or UI has been translated.
 
 ## Source-only workflow
 
