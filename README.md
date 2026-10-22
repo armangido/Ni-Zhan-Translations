@@ -139,7 +139,7 @@ from the WeGame/x64 client and its F4 patches. See
 [compatibility and coverage notes](translations/old_tgame_32bit/README.md)
 and the [guarded export tool](tools/old-tgame/translate_old_tgame_v1.py).
 
-The first pass provides 112 button labels and 118 localization phrases from four
+The first pass provides 112 button labels and 182 localization phrases from four
 verified old-client F3 files. The export tool generates translated **plaintext staging**
 only; F3 repacking and in-game verification are still pending. Do not install the
 new client's patchers against the old TGame.
