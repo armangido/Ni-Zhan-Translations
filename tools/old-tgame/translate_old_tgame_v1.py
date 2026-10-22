@@ -23,7 +23,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 MAP_FILE = ROOT / "translations" / "old_tgame_32bit" / "v1.json"
 CHINESE = re.compile(r"[\u3400-\u9fff]")
-TOKENS = re.compile(r"\{[^{}\r\n]+\}|\$[A-Za-z0-9_]+\$|%[A-Za-z0-9_]+%|</?[^>\r\n]+>|\\[nr]")
+TOKENS = re.compile(r"\{[^{}\r\n]+\}|\$[A-Za-z0-9_]+\$|%[A-Za-z0-9_]+%|%(?:\d+\$)?[-+#0-9.]*[diuoxXfFeEgGcs]|</?[^>\r\n]+>|\\[nr]")
 F3 = b"\xF3" * 4
 
 
@@ -92,7 +92,7 @@ def translate_text(text: str, mapping: dict, file_name: str) -> tuple[str, list[
             if replacement is None:
                 lines.append(original)
                 continue
-            new_right = pre + '"' + replacement + '"' + tail
+            new_right = pre + '"' + replacement + '"' + tail + right[len(right.rstrip()):]
         else:
             # Only complete, unquoted values are translated. Never rewrite IDs,
             # numerical values, key names, or arbitrary substrings.
