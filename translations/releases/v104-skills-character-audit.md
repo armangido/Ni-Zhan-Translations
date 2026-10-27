@@ -113,3 +113,7 @@ The script only reads four package files and writes a JSON report outside the ga
 ## v105 pages 4–6 addendum
 
 The user provided pages 4/6, 5/6 and 6/6. They confirm more overflowing transformation names and that page 6 only contains one Bullet Time card. Exact existing v72 Chinese mapping keys were identified for 16 distinct visible skill names. See [the v105 follow-up](v105-skills-pages4-6-audit.md) and [card-only short-label proposals](../ui-short-label-candidates-v105.json). No game files were modified.
+
+## v106 page 1–2 completion
+
+Pages 1/6 and 2/6 were supplied and reviewed, completing all six Skills-grid pages. All 20 visible card names on these two pages are English, and 13 exact Chinese-to-English v72 dictionary keys were found. Seven keys are unresolved and must not be invented. See [v106 completion report](v106-skills-pages1-2-completion.md) and [source/key matrix](../ui-skill-pages1-2-audit-v106.json). No installed game file was edited.
