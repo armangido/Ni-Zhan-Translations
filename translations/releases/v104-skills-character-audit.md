@@ -109,3 +109,7 @@ The script only reads four package files and writes a JSON report outside the ga
 - Fix Skills instruction overflow by a shortened string and/or GFX text-field width/size; SWF repacking may be needed.
 - Locate dynamic Skills-card names in catalog data and implement local short display aliases or font sizing, not global renames.
 - Verify each page after a clean game launch; no English rendering changes are claimed in this audit.
+
+## v105 pages 4–6 addendum
+
+The user provided pages 4/6, 5/6 and 6/6. They confirm more overflowing transformation names and that page 6 only contains one Bullet Time card. Exact existing v72 Chinese mapping keys were identified for 16 distinct visible skill names. See [the v105 follow-up](v105-skills-pages4-6-audit.md) and [card-only short-label proposals](../ui-short-label-candidates-v105.json). No game files were modified.
