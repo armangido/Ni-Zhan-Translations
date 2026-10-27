@@ -328,6 +328,26 @@
       "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk",
       "version": 97,
       "status": "candidate, guarded runtime scan required"
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies.upk/v104.json",
+      "target_file": "CookedPC/UI/TGUI_Movies.upk",
+      "version": 104
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI.upk/v104.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "version": 104
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v104.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 104
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_NewMovies.upk/v104.json",
+      "target_file": "CookedPC/UI/TGUI_NewMovies.upk",
+      "version": 104
     }
   ],
   "catalog": "translations/patches/catalog-targets.json",
