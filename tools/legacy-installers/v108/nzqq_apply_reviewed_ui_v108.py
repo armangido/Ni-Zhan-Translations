@@ -6,7 +6,7 @@ THIS IS NOT THE COMPLETE TRANSLATION. It patches fixed-byte-length static text
 seen in the v103–v107 audits. Dynamic Skills-card names, texture lettering,
 missing bindings, and true Flash layout changes remain unpatched.
 
-Requires Python 3.12+, no pip dependencies. Close TGame.exe before --apply or
+Requires Python 3.10+, no pip dependencies. Close TGame.exe before --apply or
 --restore. Default mode (--scan) only validates and never writes game files.
 
   py -3.12 nzqq_apply_reviewed_ui_v108.py --scan
