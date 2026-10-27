@@ -38,7 +38,12 @@ The screenshots are references only. Do not commit original UPK, GFX, TGA, scree
 
 Already readable skill names such as Group Heal, Robust Physique and Enhanced Physique should be retained.
 
-**These are context-specific display aliases, not recommended global item-name changes.** Four selected movie packages do not contain the exact UTF-8 strings All Evils Return to Their Origin, Ghost Princess, Group Heal or Transform into a Hero. This suggests these names originate from catalog/runtime data, but their exact source remains unverified.
+**These are context-specific display aliases, not recommended global item-name changes.** The exact full Ghost Princess / Female Hero names are clipped in the screenshot, so those longer forms are provisional rather than source-extracted facts. Four selected movie packages do not contain the exact UTF-8 strings All Evils Return to Their Origin, Ghost Princess, Group Heal or Transform into a Hero. This suggests these names originate from catalog/runtime data, but their exact source remains unverified.
+
+
+### Catalog routing cross-check
+
+The existing v72 translation mapping confirms 变身女英雄莎拉 → Transforming Heroine Sarah and 变身女英雄丽塔 → Transforming Heroine Rita in English-Translations-v72-part-02.json. That explains two of the observed long skill-card names and provides their exact Chinese lookup keys. It also confirms 强健体魄 → Robust Physique in part 02 and 超强体魄 → Enhanced Physique in part 04; those readable labels should stay as they are. See translations/ui-short-label-candidates-v104.json for context-only display aliases. This does **not** establish which encrypted catalog runtime field is active.
 
 ## Character Information glossary
 
