@@ -66,3 +66,7 @@ py -3.12 .\tools\legacy-installers\v109\nzqq_armory_hover_audit_v109.py `
 ~~~
 
 The scanner has **no apply mode**. This v109 audit is **not included in the v108 installer**, and no change to the running TGame client or repository's original game assets was made.
+
+## v110 source follow-up
+
+A subsequent GFX-aware inspection located candidate `NewLibrary.swf` / `Library_Panel.swf` movies containing common `ItemTip_Library` / `PropItemTip_Library` code, `weaponProperity`, six item-row symbols, and `ShowItemTip_ProgressBar`. See [v110 resource map](v110-armory-hover-gfx-source.md). No active-movie or six-label text assignment is confirmed, so this remains **audit only** and does not change the v108 installer.
