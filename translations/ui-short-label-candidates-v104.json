@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "version": 104,
+  "status": "proposed display-only abbreviations; NO INSTALLER and NO applied game changes",
+  "scope": "Skills card names and short UI controls only; not global item/weapon glossary",
+  "policy": "Only apply within verified Skills cards or a verified dedicated UI text field after screenshot-based fit testing. Preserve long English names elsewhere.",
+  "items": [
+    {
+      "context": "skills_card_and_loadout",
+      "visible_english": "All Evils Return to Their Origin",
+      "short_display": "Evil Returns",
+      "source_chinese": null,
+      "source_status": "visible screenshot; specific original mapping not yet located",
+      "fit_status": "untested"
+    },
+    {
+      "context": "skills_card",
+      "visible_english_prefix": "Ghost Princess – Empress of Judgm",
+      "short_display": "Ghost Princess",
+      "source_chinese": null,
+      "source_status": "screen name clipped; exact full English not yet located",
+      "fit_status": "untested"
+    },
+    {
+      "context": "skills_card",
+      "visible_english": "Transform into a Hero",
+      "short_display": "Hero Form",
+      "source_chinese": null,
+      "source_status": "visible screenshot; dynamic catalog lookup pending",
+      "fit_status": "untested"
+    },
+    {
+      "context": "skills_card",
+      "visible_english_prefix": "Female Hero Transformation (Advanc",
+      "short_display": "Heroine (Adv.)",
+      "source_chinese": null,
+      "source_status": "screen name clipped",
+      "fit_status": "untested"
+    },
+    {
+      "context": "skills_card",
+      "visible_english_prefix": "Transform into Female Hero (Standard",
+      "short_display": "Heroine (Std.)",
+      "source_chinese": null,
+      "source_status": "screen name clipped",
+      "fit_status": "untested"
+    },
+    {
+      "context": "skills_card",
+      "source_chinese": "变身女英雄莎拉",
+      "v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "current_english": "Transforming Heroine Sarah",
+      "short_display": "Heroine Sarah",
+      "source_status": "v72 exact mapping verified; screenshot label matches",
+      "fit_status": "untested"
+    },
+    {
+      "context": "skills_card",
+      "source_chinese": "变身女英雄丽塔",
+      "v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "current_english": "Transforming Heroine Rita",
+      "short_display": "Heroine Rita",
+      "source_status": "v72 exact mapping verified; screenshot label matches",
+      "fit_status": "untested"
+    },
+    {
+      "context": "skills_card",
+      "source_chinese": "强健体魄",
+      "v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "current_english": "Robust Physique",
+      "short_display": "Robust Physique",
+      "source_status": "v72 exact mapping verified; already readable",
+      "fit_status": "keep original"
+    },
+    {
+      "context": "skills_card",
+      "source_chinese": "超强体魄",
+      "v72_mapping_file": "translations/English-Translations-v72-part-04.json",
+      "current_english": "Enhanced Physique",
+      "short_display": "Enhanced Physique",
+      "source_status": "v72 exact mapping verified; already readable",
+      "fit_status": "keep original"
+    },
+    {
+      "context": "skills_equip_button",
+      "visible_english": "Remove",
+      "short_display": "Off",
+      "source_status": "crop observed, semantic verify that the action is Unequip",
+      "fit_status": "untested"
+    },
+    {
+      "context": "skills_help_text",
+      "current_english": "Skills on this page are available only in PvE and Versus modes. Equipped skills cannot exceed your total skill slots.",
+      "short_display": "PvE / Versus only. Stay within your skill-slot limit.",
+      "source_status": "exact UTF-8 source found in three UI packages",
+      "fit_status": "untested"
+    },
+    {
+      "context": "character_info_subtitle",
+      "current_english": "ROLEINRORMATION",
+      "short_display": "ROLEINFORMATION",
+      "source_status": "exact 15-byte typo found in TGUI_Movies_NewUI.upk",
+      "fit_status": "untested",
+      "same_byte_length": true
+    }
+  ]
+}
