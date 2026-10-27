@@ -138,3 +138,15 @@ The [v103 rank-chart audit](translations/releases/v103-rank-chart-audit.md) reco
 ## v107 — Mutation and Imprint UI audit
 
 The [v107 six-screenshot audit](translations/releases/v107-mutation-imprint-screenshot-audit.md) records **31 proposed UI translation entries**, exact source names for four Mutation characters, and missing/overflowing Imprint UI labels. An installed-client **read-only** [v107 scanner](tools/legacy-installers/v107/nzqq_mutation_imprint_audit_v107.py) confirmed **21 Imprint source terms** within `TGUI_Movies_NewUI_Mark.upk` and contextual Mutation terms in two other UI packages. All [English candidate strings](translations/ui-mutation-imprint-candidates-v107.json) remain proposals; **no game files were patched**.
+
+## v104 — Skills and Character Information audit
+
+The [v104 Skills and Character Information audit](translations/releases/v104-skills-character-audit.md) documents visible untranslated menus, stat labels, a literal Character Information subtitle typo, and extensive English skill-name overflow. The [read-only v104 scanner](tools/legacy-installers/v104/nzqq_skills_character_audit_v104.py) located matching strings in installed UI movie packages without changing the running game. **These are proposed per-panel translations and layout work, not an installed game patch.**
+
+### v105 screenshot follow-up — Skills pages 4–6
+
+The [v105 pages 4–6 audit](translations/releases/v105-skills-pages4-6-audit.md) cross-checks 16 distinct visible Skills names with their exact v72 Chinese-to-English entries and proposes 12 card-only abbreviations in [the v105 short-label candidates](translations/ui-short-label-candidates-v105.json). All are documentation/source proposals; **no game patch has been installed**.
+
+### v106 — all six Skills pages audited
+
+The [v106 pages 1–2 completion audit](translations/releases/v106-skills-pages1-2-completion.md) closes the Skills grid screenshot coverage for all six pages. All 20 visible page 1/2 skill names are English; 13 have been matched exactly to v72 Chinese source keys, while seven still need source tracing. Most page 1/2 labels fit; the six Chinese category tabs and shared help-line clipping remain unresolved. The [page 1/2 source review](translations/ui-skill-pages1-2-audit-v106.json) documents the mappings and visual-fit notes. **No game files were changed.**

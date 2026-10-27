@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "version": 104,
+  "status": "read-only source candidates; no game patch or in-game translation verified",
+  "source_audit": "translations/releases/v104-skills-character-audit.md",
+  "source_scanner": "tools/legacy-installers/v104/nzqq_skills_character_audit_v104.py",
+  "observed_screens": [
+    "Skills page 3/6",
+    "Character Information PvP Mode"
+  ],
+  "in_game_verified": false,
+  "operations": [],
+  "safety": "No direct edits authorized. Duplicate strings occur across UI movies; choose active GFX and exact contextual anchors before considering any source-guarded length-preserving patch.",
+  "target_file": "CookedPC/UI/TGUI_Movies.upk",
+  "source_evidence": [
+    {
+      "text": "角色信息",
+      "byte_offset": 15544665
+    },
+    {
+      "text": "竞技模式战绩统计",
+      "byte_offset": 15338144
+    },
+    {
+      "text": "Skills on this page are available only in PvE and Versus modes. Equipped skills cannot exceed your total skill slots.",
+      "byte_offset": 2066203
+    }
+  ],
+  "notes": "legacy movie duplicate; use movie activation evidence before patching"
+}

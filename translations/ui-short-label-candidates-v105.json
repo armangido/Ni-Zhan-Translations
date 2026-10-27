@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "version": 105,
+  "scope": "Skills card context-only short display names on pages 4/6, 5/6 and 6/6",
+  "status": "proposals matched to actual existing v72 exact Chinese-to-English mappings; NOT applied to game",
+  "source": "User screenshots 2026-10-28 and existing v72 glossary",
+  "no_global_translation_change": true,
+  "display_alias_candidates": [
+    {
+      "page": 4,
+      "source_chinese": "龙姬",
+      "current_english": "Dragon Princess",
+      "skills_card_display": "Dragon Princess",
+      "action": "keep",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-05.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 4,
+      "source_chinese": "变身女英雄希里",
+      "current_english": "Transforming Heroine Ciri",
+      "skills_card_display": "Heroine Ciri",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 4,
+      "source_chinese": "泽塔装甲",
+      "current_english": "Zeta Armor",
+      "skills_card_display": "Zeta Armor",
+      "action": "keep",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-03.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 4,
+      "source_chinese": "龙姬-裁决女帝",
+      "current_english": "Dragon Princess - Empress of Judgment",
+      "skills_card_display": "Dragon Empress",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-05.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 4,
+      "source_chinese": "变身女英雄-圣渎天使",
+      "current_english": "Transforming Heroine - Blasphemous Angel",
+      "skills_card_display": "Blasphemous Angel",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 4,
+      "source_chinese": "变身女英雄-龙曦",
+      "current_english": "Transforming Heroine - Longxi",
+      "skills_card_display": "Heroine Longxi",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 4,
+      "source_chinese": "变身女英雄-绫羽",
+      "current_english": "Transforming Heroine - Lingyu",
+      "skills_card_display": "Heroine Lingyu",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 4,
+      "source_chinese": "变身女英雄-慈爱天使",
+      "current_english": "Transforming Heroine - Loving Angel",
+      "skills_card_display": "Loving Angel",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 4,
+      "source_chinese": "变身女英雄-堕落天使",
+      "current_english": "Transforming Heroine - Fallen Angel",
+      "skills_card_display": "Fallen Angel",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 5,
+      "source_chinese": "变身女英雄-辉夜天使",
+      "current_english": "Transforming Heroine - Radiant Night Angel",
+      "skills_card_display": "Radiant Night",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 5,
+      "source_chinese": "变身女英雄-凌霜",
+      "current_english": "Transforming Heroine - Lingshuang",
+      "skills_card_display": "Heroine Lingshuang",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 5,
+      "source_chinese": "变身女英雄-望舒",
+      "current_english": "Transforming Heroine - Wangshu",
+      "skills_card_display": "Heroine Wangshu",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 5,
+      "source_chinese": "变身女英雄-璃璎",
+      "current_english": "Transforming Heroine - Liying",
+      "skills_card_display": "Heroine Liying",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 5,
+      "source_chinese": "变身女英雄-影璇",
+      "current_english": "Transforming Heroine - Yingxuan",
+      "skills_card_display": "Heroine Yingxuan",
+      "action": "shorten",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 5,
+      "source_chinese": "战场兄弟",
+      "current_english": "Brothers in Arms",
+      "skills_card_display": "Brothers in Arms",
+      "action": "keep",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 5,
+      "source_chinese": "子弹时间",
+      "current_english": "Bullet Time",
+      "skills_card_display": "Bullet Time",
+      "action": "keep",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    },
+    {
+      "page": 6,
+      "source_chinese": "子弹时间",
+      "current_english": "Bullet Time",
+      "skills_card_display": "Bullet Time",
+      "action": "keep",
+      "verified_v72_mapping_file": "translations/English-Translations-v72-part-02.json",
+      "fit_verified_in_game": false
+    }
+  ],
+  "layout_issues": [
+    "Skills tab bar remains Chinese on 4/6 through 6/6",
+    "Single green Skills help sentence overflows panel width on all three pages",
+    "Long Heroine prefixes cause overlap with Slots and slot icons",
+    "On page 4 the Dragon Princess - Empress of Judgment name is clipped within its card",
+    "Page 5 long Heroine names overlap; shorter normal skill names remain readable",
+    "Page 6 has one Bullet Time card; do not treat empty slots as missing translations"
+  ],
+  "operations": [],
+  "in_game_verified": false
+}

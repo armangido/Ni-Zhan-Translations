@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "version": 106,
+  "scope": "Skills page 1/6 and page 2/6 card-name screenshot audit",
+  "status": "read-only screenshot audit; no game changes",
+  "screenshots": "user-provided 2026-10-28; original images NOT redistributed",
+  "review_summary": {
+    "pages": [
+      1,
+      2
+    ],
+    "visible_skill_cards": 20,
+    "exact_v72_matches": 13,
+    "unresolved_source_keys": 7,
+    "translated_card_names": 20,
+    "untranslated_card_names": 0,
+    "untranslated_tabs": 6,
+    "common_overflow_issue": "green help sentence clipped on both pages"
+  },
+  "card_names": [
+    {
+      "page": 1,
+      "slot": 1,
+      "english_on_screen": "Paratrooper",
+      "source_chinese": "空降兵",
+      "source_file": "translations/English-Translations-v72-part-04.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 1,
+      "slot": 2,
+      "english_on_screen": "Heavy Firepower",
+      "source_chinese": "重装火力",
+      "source_file": "translations/English-Translations-v72-part-04.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 1,
+      "slot": 3,
+      "english_on_screen": "Weapons Expert",
+      "source_chinese": null,
+      "source_file": null,
+      "verified_v72_exact": false,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "no exact English-value match in v72 parts 01-05; do not infer the Chinese key"
+    },
+    {
+      "page": 1,
+      "slot": 4,
+      "english_on_screen": "Quick Draw",
+      "source_chinese": "快枪手",
+      "source_file": "translations/English-Translations-v72-part-02.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 1,
+      "slot": 5,
+      "english_on_screen": "Pain of Death",
+      "source_chinese": null,
+      "source_file": null,
+      "verified_v72_exact": false,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "no exact English-value match in v72 parts 01-05; do not infer the Chinese key"
+    },
+    {
+      "page": 1,
+      "slot": 6,
+      "english_on_screen": "Skill Master",
+      "source_chinese": "技能大师",
+      "source_file": "translations/English-Translations-v72-part-03.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 1,
+      "slot": 7,
+      "english_on_screen": "Rapid-Fire Action",
+      "source_chinese": null,
+      "source_file": null,
+      "verified_v72_exact": false,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "no exact English-value match in v72 parts 01-05; do not infer the Chinese key"
+    },
+    {
+      "page": 1,
+      "slot": 8,
+      "english_on_screen": "Bloody Harvest",
+      "source_chinese": "血腥收割",
+      "source_file": "translations/English-Translations-v72-part-04.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 1,
+      "slot": 9,
+      "english_on_screen": "Light-Fingered Theft",
+      "source_chinese": "顺手牵羊",
+      "source_file": "translations/English-Translations-v72-part-04.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "near right edge of left/right card; currently legible",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 1,
+      "slot": 10,
+      "english_on_screen": "Strong Constitution",
+      "source_chinese": null,
+      "source_file": null,
+      "verified_v72_exact": false,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "near right edge of left/right card; currently legible",
+      "source_routing_note": "no exact English-value match in v72 parts 01-05; do not infer the Chinese key"
+    },
+    {
+      "page": 2,
+      "slot": 1,
+      "english_on_screen": "Fast-Acting Medicine",
+      "source_chinese": "速效药",
+      "source_file": "translations/English-Translations-v72-part-04.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "near slot markers, visually crowded",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 2,
+      "slot": 2,
+      "english_on_screen": "First Aid",
+      "source_chinese": "急救术",
+      "source_file": "translations/English-Translations-v72-part-02.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 2,
+      "slot": 3,
+      "english_on_screen": "All or Nothing",
+      "source_chinese": null,
+      "source_file": null,
+      "verified_v72_exact": false,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "no exact English-value match in v72 parts 01-05; do not infer the Chinese key"
+    },
+    {
+      "page": 2,
+      "slot": 4,
+      "english_on_screen": "Adrenaline Shot",
+      "source_chinese": "强心针",
+      "source_file": "translations/English-Translations-v72-part-02.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 2,
+      "slot": 5,
+      "english_on_screen": "Ammunition Master",
+      "source_chinese": null,
+      "source_file": null,
+      "verified_v72_exact": false,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "no exact English-value match in v72 parts 01-05; do not infer the Chinese key"
+    },
+    {
+      "page": 2,
+      "slot": 6,
+      "english_on_screen": "Death Stimulant",
+      "source_chinese": "死亡兴奋剂",
+      "source_file": "translations/English-Translations-v72-part-03.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 2,
+      "slot": 7,
+      "english_on_screen": "Invisibility Skill",
+      "source_chinese": "隐身技",
+      "source_file": "translations/English-Translations-v72-part-04.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 2,
+      "slot": 8,
+      "english_on_screen": "Electronic Hacker",
+      "source_chinese": "电子黑客",
+      "source_file": "translations/English-Translations-v72-part-03.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 2,
+      "slot": 9,
+      "english_on_screen": "Fast Reload",
+      "source_chinese": "快速换弹",
+      "source_file": "translations/English-Translations-v72-part-02.json",
+      "verified_v72_exact": true,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "exact v72 key matched"
+    },
+    {
+      "page": 2,
+      "slot": 10,
+      "english_on_screen": "Overactive",
+      "source_chinese": null,
+      "source_file": null,
+      "verified_v72_exact": false,
+      "display_recommendation": "keep current English",
+      "visual_fit_observation": "legible at screenshot size",
+      "source_routing_note": "no exact English-value match in v72 parts 01-05; do not infer the Chinese key"
+    }
+  ],
+  "operations": [],
+  "applied_to_game": false,
+  "notes": [
+    "Existing names mostly fit; keep rather than force shorten",
+    "Fast-Acting Medicine is borderline against Slots icons, examine geometry before changes",
+    "Remaining 7 exact mappings unknown to v72 five-part data, may come from another table or runtime source",
+    "Record six repeated untranslated category tabs once, not once per page",
+    "Do not globally alter the v72 glossary for card-specific layout"
+  ]
+}
