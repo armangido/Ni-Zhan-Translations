@@ -134,3 +134,7 @@ not merely translated strings.
 ## v104 — Skills and Character Information audit
 
 The [v104 Skills and Character Information audit](translations/releases/v104-skills-character-audit.md) documents visible untranslated menus, stat labels, a literal Character Information subtitle typo, and extensive English skill-name overflow. The [read-only v104 scanner](tools/legacy-installers/v104/nzqq_skills_character_audit_v104.py) located matching strings in installed UI movie packages without changing the running game. **These are proposed per-panel translations and layout work, not an installed game patch.**
+
+### v105 screenshot follow-up — Skills pages 4–6
+
+The [v105 pages 4–6 audit](translations/releases/v105-skills-pages4-6-audit.md) cross-checks 16 distinct visible Skills names with their exact v72 Chinese-to-English entries and proposes 12 card-only abbreviations in [the v105 short-label candidates](translations/ui-short-label-candidates-v105.json). All are documentation/source proposals; **no game patch has been installed**.
