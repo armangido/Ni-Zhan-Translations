@@ -150,3 +150,7 @@ The [v105 pages 4–6 audit](translations/releases/v105-skills-pages4-6-audit.md
 ### v106 — all six Skills pages audited
 
 The [v106 pages 1–2 completion audit](translations/releases/v106-skills-pages1-2-completion.md) closes the Skills grid screenshot coverage for all six pages. All 20 visible page 1/2 skill names are English; 13 have been matched exactly to v72 Chinese source keys, while seven still need source tracing. Most page 1/2 labels fit; the six Chinese category tabs and shared help-line clipping remain unresolved. The [page 1/2 source review](translations/ui-skill-pages1-2-audit-v106.json) documents the mappings and visual-fit notes. **No game files were changed.**
+
+## v108 — Experimental source-guarded installer
+
+**New:** [v108 Windows apply/restore guide](translations/releases/v108-guarded-installer.md), [guarded Python installer](tools/legacy-installers/v108/nzqq_apply_reviewed_ui_v108.py), and [Windows menu](tools/legacy-installers/v108/Run_NZQQ_v108.cmd). This installer can apply **54 exact static text edits** across four inspected UPKs and maintains SHA-256-checked backups and rollback. It passed an installed-client **read-only** scan and five synthetic tests, but has **not** yet been installed/visually verified in a restarted game. Dynamic Skills-card names, artwork, clip geometry and UI bindings remain outside the supported patch scope. Close TGame.exe before installation or restore.
