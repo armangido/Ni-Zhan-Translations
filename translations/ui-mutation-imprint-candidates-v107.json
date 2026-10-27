@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "version": 107,
+  "scope": "Mutation mode + Imprint progression/collection/dye/aura system",
+  "status": "screenshot and source-file audit; proposed English; no installed patch",
+  "source": "six user-provided game screenshots, 2026-10-28",
+  "translation_style": "Short, UI-context-specific wording. Keep existing catalog translation keys. Do not globally replace shared terms.",
+  "mutation": [
+    {
+      "source": "变异",
+      "translation": "Mutation",
+      "context": "main tab",
+      "verified_v72_exact": false,
+      "v72_file": null,
+      "in_game_verified": false
+    },
+    {
+      "source": "天赋装备",
+      "translation": "Talent Equipment",
+      "context": "mutation subtab",
+      "verified_v72_exact": false,
+      "v72_file": null,
+      "in_game_verified": false
+    },
+    {
+      "source": "异体设置",
+      "translation": "Mutant Setup",
+      "context": "mutation subtab",
+      "verified_v72_exact": false,
+      "v72_file": null,
+      "in_game_verified": false
+    },
+    {
+      "source": "孵化者",
+      "translation": "Incubator",
+      "context": "mutant character card",
+      "verified_v72_exact": true,
+      "v72_file": "translations/English-Translations-v72-part-02.json",
+      "in_game_verified": false
+    },
+    {
+      "source": "黯液",
+      "translation": "Dark Fluid",
+      "context": "mutant character card",
+      "verified_v72_exact": true,
+      "v72_file": "translations/English-Translations-v72-part-05.json",
+      "in_game_verified": false
+    },
+    {
+      "source": "黯星",
+      "translation": "Dark Star",
+      "context": "mutant character card / yellow status",
+      "verified_v72_exact": true,
+      "v72_file": "translations/English-Translations-v72-part-05.json",
+      "in_game_verified": false
+    },
+    {
+      "source": "镜影",
+      "translation": "Mirror Shadow",
+      "context": "mutant character card",
+      "verified_v72_exact": true,
+      "v72_file": "translations/English-Translations-v72-part-04.json",
+      "in_game_verified": false
+    },
+    {
+      "source": "未持有",
+      "translation": "Not Owned",
+      "context": "character cards",
+      "verified_v72_exact": false,
+      "v72_file": null,
+      "in_game_verified": false
+    },
+    {
+      "source": "天赋仅在变异狂潮模式下生效",
+      "translation": "Talents only work in Mutation Frenzy mode.",
+      "context": "orange warning",
+      "verified_v72_exact": false,
+      "v72_file": null,
+      "in_game_verified": false
+    },
+    {
+      "source": "英雄体图鉴",
+      "translation": "Hero Form Gallery",
+      "context": "bottom navigation",
+      "verified_v72_exact": false,
+      "v72_file": null,
+      "in_game_verified": false
+    }
+  ],
+  "imprint": [
+    {
+      "source": "印记成长",
+      "translation": "Imprint Progression",
+      "context": "main tab",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "图鉴总览",
+      "translation": "Collection Overview",
+      "context": "main tab",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "史诗馆藏",
+      "translation": "Epic Collection",
+      "context": "main tab",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "武器染色",
+      "translation": "Weapon Dyeing",
+      "context": "main tab",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "印记光环",
+      "translation": "Imprint Auras",
+      "context": "main tab",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "玩法说明",
+      "translation": "How It Works",
+      "context": "top right help",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "每日奖励",
+      "translation": "Daily Rewards",
+      "context": "imprint progression",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "今日印记经验",
+      "translation": "Today's Imprint EXP",
+      "context": "daily experience stat",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "连续登陆天数",
+      "translation": "Consecutive Login Days",
+      "context": "login stat",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "明日印记经验",
+      "translation": "Tomorrow's Imprint EXP",
+      "context": "tomorrow stat",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "提升等级",
+      "translation": "Level Up",
+      "context": "level progression button",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "领取",
+      "translation": "Claim",
+      "context": "rewards button",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "查看详情",
+      "translation": "View Details",
+      "context": "collection details button",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "敬请期待",
+      "translation": "Coming Soon",
+      "context": "collection placeholder",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "收集进度",
+      "translation": "Collection Progress",
+      "context": "epic collection footer",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "生成染色",
+      "translation": "Generate Dye",
+      "context": "weapon dye action; verify whether randomizing or applying",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "装备栏",
+      "translation": "Equipment Slots",
+      "context": "imprint aura",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "光环容量",
+      "translation": "Aura Capacity",
+      "context": "imprint aura",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "全部光环",
+      "translation": "All Auras",
+      "context": "imprint aura",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "光环属性汇总",
+      "translation": "Aura Stat Summary",
+      "context": "imprint aura",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    },
+    {
+      "source": "2024年",
+      "translation": "2024",
+      "context": "annual collection card",
+      "verified_in_installed_mark_upk": true,
+      "exact_code_point_source_utf8": true,
+      "in_game_verified": false
+    }
+  ],
+  "rendering_or_runtime_issues": [
+    {
+      "screen": "Mutation",
+      "issue": "黯星Can Equip1Passive",
+      "observation": "Chinese name and English count concatenated without spaces",
+      "candidate_display": "Dark Star — 1 Passive Slot",
+      "source_to_verify": "Possibly formed from dynamic strings; not found verbatim in eight scanned UI packages"
+    },
+    {
+      "screen": "Mutation",
+      "issue": "Shot dan",
+      "observation": "Malformed/romanized skill name",
+      "candidate_display": null,
+      "source_to_verify": "Locate underlying Chinese ability ID before translating"
+    },
+    {
+      "screen": "Mutation",
+      "issue": "Strong / Machine",
+      "observation": "Generic or incomplete ability labels",
+      "candidate_display": null,
+      "source_to_verify": "Inspect skill descriptions before selecting natural English names"
+    },
+    {
+      "screen": "Mutation",
+      "issue": "Orange restriction line extends toward panel edge",
+      "candidate_display": "Talents only work in Mutation Frenzy.",
+      "source_to_verify": "Needs text field width or a compact variant"
+    },
+    {
+      "screen": "Imprint Growth",
+      "issue": "Large rewards area has no readable content",
+      "observation": "Possibly empty state or unloaded data; not automatically untranslated",
+      "candidate_display": null
+    },
+    {
+      "screen": "Epic Collection",
+      "issue": "Chinese titles on illustrated bubble graphics",
+      "observation": "Likely baked-in texture/artwork; source string replacement alone cannot be assumed sufficient",
+      "candidate_display": null
+    },
+    {
+      "screen": "Weapon Dyeing",
+      "issue": "Astral Realm – dropdown text",
+      "observation": "Existing English followed by a dash; possible missing variant/selection; not confirmed translation issue",
+      "candidate_display": null
+    },
+    {
+      "screen": "Imprint Auras",
+      "issue": "Empty aura slots",
+      "observation": "Empty inventory / unequipped state; not a missing translation",
+      "candidate_display": null
+    }
+  ],
+  "terminology_consistency": "Existing v72 descriptions variously call 印记图鉴 Emblem Album and Mark Collection. Use one tested, internally consistent name after inspecting the full game's terminology.",
+  "source_scan": "tools/legacy-installers/v107/nzqq_mutation_imprint_audit_v107.py",
+  "game_files_changed": 0
+}
