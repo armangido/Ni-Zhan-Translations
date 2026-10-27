@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "version": 104,
+  "status": "read-only source candidates; no game patch or in-game translation verified",
+  "source_audit": "translations/releases/v104-skills-character-audit.md",
+  "source_scanner": "tools/legacy-installers/v104/nzqq_skills_character_audit_v104.py",
+  "observed_screens": [
+    "Skills page 3/6",
+    "Character Information PvP Mode"
+  ],
+  "in_game_verified": false,
+  "operations": [],
+  "safety": "No direct edits authorized. Duplicate strings occur across UI movies; choose active GFX and exact contextual anchors before considering any source-guarded length-preserving patch.",
+  "target_file": "CookedPC/UI/TGUI_NewMovies.upk",
+  "source_evidence": [
+    {
+      "text": "军衔总览",
+      "byte_offset": 2597634
+    },
+    {
+      "text": "设置名片",
+      "byte_offset": 2597135
+    },
+    {
+      "text": "不显示战队名",
+      "byte_offset": 2587515
+    }
+  ],
+  "notes": "Additional duplicate Character Info UI movie; active source not confirmed"
+}
