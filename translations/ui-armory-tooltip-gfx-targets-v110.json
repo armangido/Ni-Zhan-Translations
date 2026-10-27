@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "version": 110,
+  "status": "GFX movie resources and ActionScript class symbols located, but active weapon hover movie and Chinese label render source NOT verified",
+  "read_only": true,
+  "original_client_files_changed": 0,
+  "tooltip_observed_screenshot": "Armory > Arms > hover: Beast God – Dragon",
+  "display_labels": [
+    {
+      "zh": "威力",
+      "en": "Power",
+      "compact": "DMG"
+    },
+    {
+      "zh": "射速",
+      "en": "Fire Rate",
+      "compact": "RPM"
+    },
+    {
+      "zh": "精准",
+      "en": "Accuracy",
+      "compact": "ACC"
+    },
+    {
+      "zh": "便携",
+      "en": "Mobility",
+      "compact": "MOB"
+    },
+    {
+      "zh": "稳定",
+      "en": "Stability",
+      "compact": "STB"
+    },
+    {
+      "zh": "载弹",
+      "en": "Ammo",
+      "compact": "Ammo"
+    }
+  ],
+  "candidate_resources": [
+    {
+      "package": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "package_size": 203473453,
+      "package_sha256": "6216d41723994f2409781e203ac904b6ad34a3ea71b193a1106e7f3a0e059c1d",
+      "movie": "NewLibrary.swf",
+      "embedded_gfx_offset": 34624193,
+      "embedded_gfx_bytes": 272244,
+      "embedded_gfx_sha256": "c83e6d1c0e3fe670db5c6b68ef9a85ad43b3330f69ab051e05c6461f8480ea92",
+      "symbols": [
+        "__Packages.general.basecontrols.ItemTip_Library",
+        "ShowItemTip_ProgressBar",
+        "weaponProperity",
+        "Item_0..Item_5"
+      ],
+      "runtime_variant_unverified": true
+    },
+    {
+      "package": "CookedPC/UI/Library_New.upk",
+      "package_size": 138602760,
+      "package_sha256": "1ea586faf0a8be34b0896d5aba9f2370624bec75f4da6a0dbad0d864c185d8b6",
+      "movie": "Library_Panel.swf",
+      "embedded_gfx_offset": 20721813,
+      "embedded_gfx_bytes": 145729,
+      "embedded_gfx_sha256": "bb21acce9bfe8722e3b10b62c44fb1c2cfd23d2fea1ed275de7f6bcc245dc78f",
+      "symbols": [
+        "__Packages.Library_Panel.PropItemTip_Library",
+        "ShowItemTip_ProgressBar",
+        "weaponProperity",
+        "Item_0..Item_5"
+      ],
+      "runtime_variant_unverified": true
+    },
+    {
+      "package": "CookedPC/UI/Library_New.upk",
+      "package_size": 138602760,
+      "package_sha256": "1ea586faf0a8be34b0896d5aba9f2370624bec75f4da6a0dbad0d864c185d8b6",
+      "movie": "NewLibrary.swf",
+      "embedded_gfx_offset": 20910358,
+      "embedded_gfx_bytes": 277718,
+      "embedded_gfx_sha256": "31c52da10f5020dc3f5daca73aff79d10da8f1f95ee958f4aa3aa7e62e5197ff",
+      "symbols": [
+        "__Packages.general.basecontrols.ItemTip_Library",
+        "ShowItemTip_ProgressBar",
+        "weaponProperity",
+        "Item_0..Item_5"
+      ],
+      "runtime_variant_unverified": true
+    }
+  ],
+  "inspection": {
+    "reader": "JPEXS Free Flash Decompiler v26.3.0 portable, official release archive hash verified",
+    "tool_supported_format": "Scaleform GFX",
+    "gfx_to_xml_successful": true,
+    "text_export_counts": {
+      "Library_Panel_From_Library_New.gfx": 64,
+      "NewLibrary_From_NewUI.gfx": 159
+    },
+    "raw_chinese_stat_labels_in_suspected_movie_text": false,
+    "placeholder_english_labels_in_movie": [
+      "Power",
+      "Ammo"
+    ],
+    "imported_font": "gfxfontlib.swf ($simhei and $simhei_bold)",
+    "text_decompile_limitation": "Some DefineText glyphs cannot be reconstructed without external imported fonts; original GFX may also contain graphics/static sprites",
+    "candidate_next_action": "Trace active runtime clip first, inspect item field names and font imports; patch only controlled and reversible UI resource once path confirmed.",
+    "gfx_files_exported": "only to user's local inspection directory, outside game, not committed",
+    "exact_movie_label_source_verified": false
+  },
+  "supported_repository_tools": [
+    "tools/legacy-installers/v110/nzqq_armory_tooltip_gfx_map_v110.py",
+    "tools/legacy-installers/v110/nzqq_export_tooltip_gfx_v110.py"
+  ],
+  "operations": [],
+  "installer_v108_modified": false
+}
