@@ -158,3 +158,7 @@ The [v106 pages 1–2 completion audit](translations/releases/v106-skills-pages1
 ## v109 — Armory hover tooltip audit
 
 The [v109 Armory hover tooltip audit](translations/releases/v109-armory-hover-tooltip-audit.md) documents six untranslated weapon-stat captions (Power, Fire Rate, Accuracy, Mobility, Stability, Ammo), their compact narrow-panel alternatives, and additional truncated controls. A [read-only package probe](tools/legacy-installers/v109/nzqq_armory_hover_audit_v109.py) did not find a safe standalone source label in nine likely UI packages. See [context-only candidates](translations/ui-armory-hover-tooltip-candidates-v109.json). **Not included in the v108 installer; no game files changed.**
+
+## v110 — Armory hover GFX source mapping
+
+The [v110 GFX investigation](translations/releases/v110-armory-hover-gfx-source.md) identifies exact `NewLibrary.swf` and `Library_Panel.swf` resource locations in the installed UI packages, and confirms shared `ItemTip_Library` / `PropItemTip_Library` item-stat controls. The [read-only GFX mapper](tools/legacy-installers/v110/nzqq_armory_tooltip_gfx_map_v110.py) and [local-only resource extractor](tools/legacy-installers/v110/nzqq_export_tooltip_gfx_v110.py) support further inspection. **The six Chinese hover captions are still not patched; v108 remains unchanged.**
