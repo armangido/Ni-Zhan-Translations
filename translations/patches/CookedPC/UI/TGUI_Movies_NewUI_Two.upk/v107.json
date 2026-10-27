@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "version": 107,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+  "installed_file_size": 105570169,
+  "status": "read-only installed-source candidates; no active-movie confirmation or game patch",
+  "source_audit": "translations/releases/v107-mutation-imprint-screenshot-audit.md",
+  "source_scanner": "tools/legacy-installers/v107/nzqq_mutation_imprint_audit_v107.py",
+  "domain": "mutation",
+  "verified_source_candidates": [
+    {
+      "source": "变异",
+      "proposed_english": "Mutation",
+      "source_encoding": "utf-8",
+      "first_match_offset": 959264,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "天赋装备",
+      "proposed_english": "Talent Equipment",
+      "source_encoding": "utf-8",
+      "first_match_offset": 1412481,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "异体设置",
+      "proposed_english": "Mutant Setup",
+      "source_encoding": "utf-8",
+      "first_match_offset": 1396981,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "黯星",
+      "proposed_english": "Dark Star",
+      "source_encoding": "utf-8",
+      "first_match_offset": 1008250,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "天赋仅在变异狂潮模式下生效",
+      "proposed_english": "Talents only work in Mutation Frenzy mode.",
+      "source_encoding": "utf-8",
+      "first_match_offset": 1390327,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    }
+  ],
+  "operations": [],
+  "in_game_verified": false,
+  "notes": "Mutation shared UI strings located, but other mutant names may be supplied dynamically or stored in assets. Do not assume this UPK is the only active movie.",
+  "safety": "Do not replace bytes by global string find, offset alone or a byte-padding assumption. Use active-movie and source-hash guards before a reversible patch. Close TGame before patching."
+}
