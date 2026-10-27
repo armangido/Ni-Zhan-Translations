@@ -343,6 +343,21 @@
       "manifest": "translations/patches/CookedPC/UI/UI_TGAchievement.upk/v103.json",
       "target_file": "CookedPC/UI/UI_TGAchievement.upk",
       "version": 103
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Mark.upk/v107.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Mark.upk",
+      "version": 107
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI.upk/v107.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "version": 107
+    },
+    {
+      "manifest": "translations/patches/CookedPC/UI/TGUI_Movies_NewUI_Two.upk/v107.json",
+      "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "version": 107
     }
   ],
   "catalog": "translations/patches/catalog-targets.json",
