@@ -130,3 +130,7 @@ labels, not all labels or layout correctness. v97 has not yet been verified
 in the installed game. Some remaining problems need GFX text-field changes,
 not merely translated strings.
 
+
+## v103 — live military-rank chart audit
+
+The [v103 rank-chart audit](translations/releases/v103-rank-chart-audit.md) records newly observed untranslated rank UI, ten English rank-name candidates and verified source locations in the installed UI packages. The associated [read-only probe](tools/legacy-installers/v103/nzqq_rank_chart_audit_v103.py) checks source bytes without changing game files. This is **not an installed translation release**; in-game verification and graphic-text work remain outstanding.

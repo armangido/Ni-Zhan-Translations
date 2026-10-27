@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "version": 103,
+  "target_file": "CookedPC/UI/UI_TGAchievement.upk",
+  "status": "Artwork metadata candidate only; rendered text not patchable by filename substitution",
+  "source_installer": "tools/legacy-installers/v103/nzqq_rank_chart_audit_v103.py",
+  "source_audit": "translations/releases/v103-rank-chart-audit.md",
+  "observed_screen": "Military Rank Chart, medal/card labels",
+  "candidate_translations": [
+    {
+      "source": "黑铁大元帅",
+      "translation": "Black Iron Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "钢铁大元帅",
+      "translation": "Steel Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "青铜大元帅",
+      "translation": "Bronze Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "白银大元帅",
+      "translation": "Silver Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "黄金大元帅",
+      "translation": "Gold Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "白金大元帅",
+      "translation": "Platinum Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "钻石大元帅",
+      "translation": "Diamond Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "至尊大元帅",
+      "translation": "Supreme Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "巅峰大元帅",
+      "translation": "Pinnacle Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    },
+    {
+      "source": "三军大统帅",
+      "translation": "Armed Forces Grand Marshal",
+      "encoding": "utf-16le",
+      "source_location": "Embedded original .tga authoring filename, two matching occurrences observed in installed UPK",
+      "runtime_text_source_confirmed": false
+    }
+  ],
+  "operations": [],
+  "in_game_translation_verified": false,
+  "safety": "DO NOT replace these text bytes: they are historic TGA source paths, not proven rendered display text. Investigate texture/GFX localization."
+}
