@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": 103,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+  "status": "read-only source and screenshot verified; candidate translation not yet applied",
+  "source_installer": "tools/legacy-installers/v103/nzqq_rank_chart_audit_v103.py",
+  "source_audit": "translations/releases/v103-rank-chart-audit.md",
+  "observed_screen": "Character > All Military Ranks popup",
+  "candidate_translations": [
+    {
+      "source": "全军衔等级图",
+      "translation": "Military Ranks",
+      "encoding": "utf-8",
+      "observed_source_offset": 1732206,
+      "installed_file_size": 203473453,
+      "source_matches": 1,
+      "source_bytes": 18,
+      "suggested_replacement_bytes": 18,
+      "replacement_note": "14-byte English label plus four ASCII spaces: candidate only, not applied",
+      "movie_activation_unverified": true
+    }
+  ],
+  "operations": [],
+  "in_game_translation_verified": false,
+  "safety": "Exact installed-source offsets are evidence only; require further GFX inspection and source guards before writing the UPK."
+}
