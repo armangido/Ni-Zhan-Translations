@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "version": 109,
+  "status": "screenshot-verified text; runtime/source binding not yet located; AUDIT ONLY",
+  "screen": "Armory > Arms / Item hover tooltip; representative Beast God – Dragon",
+  "visible_english_preserve": [
+    "Beast God – Dragon",
+    "English description: A Jingjue Beast God skin in dark red and gold...",
+    "36/72"
+  ],
+  "english_tooltip_stat_labels": [
+    {
+      "source": "威力",
+      "full": "Power",
+      "compact_ui_candidate": "DMG",
+      "position": 1
+    },
+    {
+      "source": "射速",
+      "full": "Fire Rate",
+      "compact_ui_candidate": "RPM",
+      "position": 2
+    },
+    {
+      "source": "精准",
+      "full": "Accuracy",
+      "compact_ui_candidate": "ACC",
+      "position": 3
+    },
+    {
+      "source": "便携",
+      "full": "Mobility",
+      "compact_ui_candidate": "MOB",
+      "position": 4
+    },
+    {
+      "source": "稳定",
+      "full": "Stability",
+      "compact_ui_candidate": "STB",
+      "position": 5
+    },
+    {
+      "source": "载弹",
+      "full": "Ammo",
+      "compact_ui_candidate": "Ammo",
+      "position": 6,
+      "value_seen": "36/72"
+    }
+  ],
+  "other_items": [
+    {
+      "source": "背包 4",
+      "suggestion": "Loadout 4",
+      "context": "Armory item's right-corner badge"
+    },
+    {
+      "source": "背包 5",
+      "suggestion": "Loadout 5",
+      "context": "Armory item's right-corner badge"
+    },
+    {
+      "source": "背包 1",
+      "suggestion": "Loadout 1",
+      "context": "Armory item's right-corner badge"
+    }
+  ],
+  "layout_issues": [
+    "Tooltip bars begin immediately after approximately two Chinese-character-width labels; long full English labels could overlap. Measure GFX text field widths first.",
+    "Left vertical Hide label wraps into one letter per row.",
+    "Armory contextual controls Grow, Remove and Compare appear cropped or abbreviated.",
+    "Some shard count labels run together without spaces around (N Items)."
+  ],
+  "source_audit": {
+    "nine_ui_packages_scanned": true,
+    "tooltip_label_standalone_null_delimited_matches": 0,
+    "false_positive_contexts": [
+      "weapon description fire-rate sentences",
+      "names including 便携",
+      "general stability text",
+      "base ammo descriptions"
+    ],
+    "decoded_config_files": "many substring matches in descriptions/comments, not six standalone tooltip labels",
+    "cht_localizations_scanned": 121,
+    "cht_exact_label_matches": 0,
+    "runtime_text_source_confirmed": false,
+    "sources_checked": [
+      "TGUI_Movies.upk",
+      "TGUI_Movies_NewUI.upk",
+      "TGUI_Movies_NewUI_Two.upk",
+      "TGUI_Movies_NewUI_Armor.upk",
+      "TGUI_NewMovies.upk",
+      "TGUI_NoFontMovies.upk",
+      "TG_Shop_Movies.upk",
+      "TG_Shop.upk",
+      "TGUI_Movies_NewUI_LegendWeapon.upk"
+    ]
+  },
+  "intended_fix": "Single shared tooltip control / graphics or localization binding, not item-by-item weapon names.",
+  "applied_to_game": false,
+  "installer_v108_includes_fix": false,
+  "operations": []
+}

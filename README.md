@@ -154,3 +154,7 @@ The [v106 pages 1–2 completion audit](translations/releases/v106-skills-pages1
 ## v108 — Experimental source-guarded installer
 
 **New:** [v108 Windows apply/restore guide](translations/releases/v108-guarded-installer.md), [guarded Python installer](tools/legacy-installers/v108/nzqq_apply_reviewed_ui_v108.py), and [Windows menu](tools/legacy-installers/v108/Run_NZQQ_v108.cmd). This installer can apply **54 exact static text edits** across four inspected UPKs and maintains SHA-256-checked backups and rollback. It passed an installed-client **read-only** scan and five synthetic tests, but has **not** yet been installed/visually verified in a restarted game. Dynamic Skills-card names, artwork, clip geometry and UI bindings remain outside the supported patch scope. Close TGame.exe before installation or restore.
+
+## v109 — Armory hover tooltip audit
+
+The [v109 Armory hover tooltip audit](translations/releases/v109-armory-hover-tooltip-audit.md) documents six untranslated weapon-stat captions (Power, Fire Rate, Accuracy, Mobility, Stability, Ammo), their compact narrow-panel alternatives, and additional truncated controls. A [read-only package probe](tools/legacy-installers/v109/nzqq_armory_hover_audit_v109.py) did not find a safe standalone source label in nine likely UI packages. See [context-only candidates](translations/ui-armory-hover-tooltip-candidates-v109.json). **Not included in the v108 installer; no game files changed.**
