@@ -134,3 +134,7 @@ not merely translated strings.
 ## v103 — live military-rank chart audit
 
 The [v103 rank-chart audit](translations/releases/v103-rank-chart-audit.md) records newly observed untranslated rank UI, ten English rank-name candidates and verified source locations in the installed UI packages. The associated [read-only probe](tools/legacy-installers/v103/nzqq_rank_chart_audit_v103.py) checks source bytes without changing game files. This is **not an installed translation release**; in-game verification and graphic-text work remain outstanding.
+
+## v107 — Mutation and Imprint UI audit
+
+The [v107 six-screenshot audit](translations/releases/v107-mutation-imprint-screenshot-audit.md) records **31 proposed UI translation entries**, exact source names for four Mutation characters, and missing/overflowing Imprint UI labels. An installed-client **read-only** [v107 scanner](tools/legacy-installers/v107/nzqq_mutation_imprint_audit_v107.py) confirmed **21 Imprint source terms** within `TGUI_Movies_NewUI_Mark.upk` and contextual Mutation terms in two other UI packages. All [English candidate strings](translations/ui-mutation-imprint-candidates-v107.json) remain proposals; **no game files were patched**.

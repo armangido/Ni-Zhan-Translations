@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "version": 107,
+  "target_file": "CookedPC/UI/TGUI_Movies_NewUI_Mark.upk",
+  "installed_file_size": 30351504,
+  "status": "read-only installed-source candidates; no active-movie confirmation or game patch",
+  "source_audit": "translations/releases/v107-mutation-imprint-screenshot-audit.md",
+  "source_scanner": "tools/legacy-installers/v107/nzqq_mutation_imprint_audit_v107.py",
+  "domain": "imprint",
+  "verified_source_candidates": [
+    {
+      "source": "印记成长",
+      "proposed_english": "Imprint Progression",
+      "source_encoding": "utf-8",
+      "first_match_offset": 469841,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "图鉴总览",
+      "proposed_english": "Collection Overview",
+      "source_encoding": "utf-8",
+      "first_match_offset": 470189,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "史诗馆藏",
+      "proposed_english": "Epic Collection",
+      "source_encoding": "utf-8",
+      "first_match_offset": 470538,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "武器染色",
+      "proposed_english": "Weapon Dyeing",
+      "source_encoding": "utf-8",
+      "first_match_offset": 470887,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "印记光环",
+      "proposed_english": "Imprint Auras",
+      "source_encoding": "utf-8",
+      "first_match_offset": 471236,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "玩法说明",
+      "proposed_english": "How It Works",
+      "source_encoding": "utf-8",
+      "first_match_offset": 469735,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "每日奖励",
+      "proposed_english": "Daily Rewards",
+      "source_encoding": "utf-8",
+      "first_match_offset": 634080,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "今日印记经验",
+      "proposed_english": "Today's Imprint EXP",
+      "source_encoding": "utf-8",
+      "first_match_offset": 634248,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "连续登陆天数",
+      "proposed_english": "Consecutive Login Days",
+      "source_encoding": "utf-8",
+      "first_match_offset": 634325,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "明日印记经验",
+      "proposed_english": "Tomorrow's Imprint EXP",
+      "source_encoding": "utf-8",
+      "first_match_offset": 634401,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "提升等级",
+      "proposed_english": "Level Up",
+      "source_encoding": "utf-8",
+      "first_match_offset": 765221,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "领取",
+      "proposed_english": "Claim",
+      "source_encoding": "utf-8",
+      "first_match_offset": 170385,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "查看详情",
+      "proposed_english": "View Details",
+      "source_encoding": "utf-8",
+      "first_match_offset": 534707,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "敬请期待",
+      "proposed_english": "Coming Soon",
+      "source_encoding": "utf-8",
+      "first_match_offset": 767728,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "收集进度",
+      "proposed_english": "Collection Progress",
+      "source_encoding": "utf-8",
+      "first_match_offset": 527656,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "生成染色",
+      "proposed_english": "Generate Dye",
+      "source_encoding": "utf-8",
+      "first_match_offset": 1041690,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "装备栏",
+      "proposed_english": "Equipment Slots",
+      "source_encoding": "utf-8",
+      "first_match_offset": 384001,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "光环容量",
+      "proposed_english": "Aura Capacity",
+      "source_encoding": "utf-8",
+      "first_match_offset": 374095,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "全部光环",
+      "proposed_english": "All Auras",
+      "source_encoding": "utf-8",
+      "first_match_offset": 384082,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "光环属性汇总",
+      "proposed_english": "Aura Stat Summary",
+      "source_encoding": "utf-8",
+      "first_match_offset": 392575,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    },
+    {
+      "source": "2024年",
+      "proposed_english": "2024",
+      "source_encoding": "utf-8",
+      "first_match_offset": 885341,
+      "source_verified_in_installed_package": true,
+      "translation_applied": false
+    }
+  ],
+  "operations": [],
+  "in_game_verified": false,
+  "notes": "All 21 audited Imprint strings found in this one Mark UI movie. Art/collection thumbnails and visual field widths remain unresolved.",
+  "safety": "Do not replace bytes by global string find, offset alone or a byte-padding assumption. Use active-movie and source-hash guards before a reversible patch. Close TGame before patching."
+}
