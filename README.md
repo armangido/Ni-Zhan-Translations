@@ -218,3 +218,7 @@ A new live **Skills page 3/6** screenshot after v121 showed the `Transform into 
 ## v123 — Mutation post-v119 live QA
 
 The [v123 screenshot audit](translations/releases/v123-mutation-post-v119-live-qa.md) confirms **both v119 Mutation subtabs are visually fixed**: `Talents` and `Mutants` render without clipping. Remaining mixed-language strings, dynamic human passive text, Chinese character/ability labels, narrow mutant-card strips and `Not` overlays are recorded in [structured findings](translations/ui-mutation-post-v119-qa-v123.json). A [read-only source scanner](tools/legacy-installers/v123/nzqq_mutation_post_v119_scan_v123.py) compares the installed package hashes; `Can Equip` is near the Mutation `SkillInfoTxt` script, but active formatter has not been proven. **No v123 game files changed; continue checking Character Info and Imprint in the same login.**
+
+## v124 — Character Information PvP post-v119 live QA
+
+The [v124 PvP screenshot audit](translations/releases/v124-character-info-post-v119-live-qa.md) confirms **all seven targeted v119 Character Information labels** render clearly (`Hide Clan`, `Match Privacy`, `Ranked Lv.`, `Versus`, `Rank Stats`, `New Rank`, `Win %`). [Structured findings](translations/ui-character-info-post-v119-qa-v124.json) track remaining `成就`, Chinese dynamic rank titles and vertically wrapped Classic/Zombie/All navigation. The running-client `v119 --scan` confirms all three patched UI packages are installed. **No new game files changed.** Next check: Imprint Growth/Auras header labels in the same login.
