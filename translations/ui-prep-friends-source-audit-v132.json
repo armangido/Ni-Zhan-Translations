@@ -1,7 +1,7 @@
 {
   "version": 132,
   "date": "2026-10-28",
-  "state": "read_only_audit_and_offline_caption_prototype_not_installed",
+  "state": "installed_checksum_verified_pending_client_visual_QA",
   "preceding_install": {
     "v130": "visually confirmed 6 Rank Chart tabs",
     "v127": "RankName levels 1..100 preserved",
@@ -243,12 +243,10 @@
     ]
   },
   "release_gate": [
-    "Native six-string array and both v132 offline stages proven, but no live runtime QA",
-    "User explicitly closes game/WeGame and approves test install",
-    "Installer snapshots exact source packages with separate v132 backups and validates restore",
-    "Launch game to check six Prep tabs, skill card width, Friends headers/footer/row actions",
-    "If any regression close game and use exact SHA-guarded restore",
-    "Do not change v131 deferred rebirth data"
+    "User launches game and verifies Prep and Friends UI with screenshots",
+    "Verify v130 Rank Chart and v122/v127 regression",
+    "Keep PR draft pending in-game visual verification",
+    "Rollback using v132 guarded --restore only after game closes if regression"
   ],
   "prep_tab_renderer": {
     "root_movie": "AvatarRoom",
@@ -341,14 +339,15 @@
       "sha256": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a",
       "changed_bytes": 61,
       "all_other_bytes_identical": true,
-      "local_only": true,
+      "local_only": false,
       "source": "tools/v132/nzqq_prep_six_tabs_native_offline_prototype_v132.py",
       "verifier": "tools/v132/nzqq_verify_prep_six_tabs_native_v132.py",
-      "verifier_result": "passed"
+      "verifier_result": "passed",
+      "installed_after_guarded_backup": true
     },
     "source_confidence": "six serialized strings match screenshot exactly in order; runtime loading and actual rendered text not yet proven",
     "unrelated_native_five_label_experiment": "TGameGfxUI_New.u contains older five-label menu default; DO NOT INSTALL that candidate",
-    "installed_game_modified": false
+    "installed_game_modified": true
   },
   "full_friends_ui_stage": {
     "source_ui_sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
@@ -364,7 +363,7 @@
     "source": "tools/v132/nzqq_stage_friends_full_upk_offline_v132.py",
     "scan_pass": true,
     "stage_pass": true,
-    "game_modified": false
+    "game_modified": true
   },
   "prepared_two_file_installer": {
     "source": "tools/v132/nzqq_v132_install_restore_guarded.py",
@@ -373,14 +372,65 @@
       "--install",
       "--restore"
     ],
-    "read_only_preflight": "pass for both exact SHA-pinned source and staged candidate packages",
-    "installed": false,
+    "read_only_preflight": "passed before install and again inside guarded installer",
+    "installed": true,
     "rollback_tested_in_game": false,
     "backs_up_to": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups",
-    "backups_created": false,
+    "backups_created": true,
     "other_installed_files_touched": false,
     "block_when_game_running": true,
     "warning": "Two-file update is not globally atomic; best-effort rollback on partial failure",
     "risk": "Full native UTGame .u parser and UI runtime need live QA; space-padded captions may clip"
+  },
+  "live_machine_installation": {
+    "date": "2026-10-28",
+    "device": "DESKTOP-BTFD6M9",
+    "user_approved_closed_game_test": true,
+    "game_and_launcher_processes_running_pre_install": false,
+    "installed_files": [
+      {
+        "path": "TGame/CookedPC/UTGame.u",
+        "bytes": 103963014,
+        "sha256": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a"
+      },
+      {
+        "path": "TGame/CookedPC/UI/TGUI_Movies_NewUI.upk",
+        "bytes": 203473453,
+        "sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5"
+      }
+    ],
+    "independent_post_install_sha_verification": "passed",
+    "backup_files": [
+      {
+        "path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups\\UTGame_pre_v132.u",
+        "bytes": 103963014,
+        "sha256": "424caea554fee4683241da9229addea9ab93b796df065f29e4dddee5be601c9e"
+      },
+      {
+        "path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups\\TGUI_Movies_NewUI_pre_v132.upk",
+        "bytes": 203473453,
+        "sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159"
+      }
+    ],
+    "manifest": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups\\v132_install_manifest.json",
+    "manifest_state": "installed_pre_visual_QA",
+    "v122_scan": "[INSTALLED] v122 matching installed catalog hash; no changes",
+    "v127_scan": "[INSTALLED] v127 rank names, 100 translated RankName fields. No changes.",
+    "rank_catalog_sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
+    "v130_rank_chart_embedded_gfx_unchanged": true,
+    "v131_rebirth_names_installed": false,
+    "game_launched_after_install": false,
+    "pending_visual_QA": [
+      "Prep tabs 1..6 and interactions",
+      "Friends panel column header fit",
+      "Friends footer buttons and actions",
+      "Friend row View action",
+      "Mk. 26-pixel header fit",
+      "v130 Rank Chart and v122/v127 regression spot checks"
+    ],
+    "restore_source": "tools/v132/nzqq_v132_install_restore_guarded.py",
+    "restore_available": true,
+    "restore_executed": false,
+    "status": "installed_pre_visual_QA"
   }
 }
