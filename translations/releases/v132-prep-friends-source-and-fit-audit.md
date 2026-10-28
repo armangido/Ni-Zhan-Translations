@@ -75,3 +75,32 @@ Possible compact Friends header labels: `Lv.`, `Name`, `Mk.`, `State`, `Bond`. T
 4. **Do not touch v131 rebirth rank names**, v130 Rank Chart, v127 rank catalog or v122 item catalog in this v132 scope.
 
 **Decision:** UI-specific source audit established; no binary patch or installer released yet. No private game binaries, user screenshots or decompiled proprietary scripts committed.
+
+
+## Local-only v132 Friends label prototype (not installed)
+
+Created `tools/v132/nzqq_friends_compact_labels_offline_prototype_v132.py` to replace **only** specific pinned AVM1 text strings in the Friends `GeneralPlayerList` GFX at exact expected byte lengths, preserving every other byte in that resource:
+
+- Footer clip captions in sprite 750: `Friend +`, `Group +`, `Nearby`, `Setup` (padded with spaces to retain original byte lengths).
+- Sprite 866 header clip captions: `Name`, `Bond`, `Lv.`.
+- Root `GeneralPlayerList` assigned header values: `Lv.`, `Mk.`, `State`, `Bond`, `Action`.
+- Sprite 943 row renderer's `Review` action caption becomes `View`, leaving click handlers and object names intact.
+
+This is a **caption-only prototype**. Padding spaces are not guaranteed invisible in the Scaleform renderer and may still clip or shift centered text, so this is not yet an approved UI fix. The underlying runtime `PlayedFriend.StateHeader._x = 195` **remains unchanged**: the **23.5px header area overlap still exists**. No modal bounds, data-grid column widths, row positions, or main Prep tabs have been changed.
+
+| Candidate verification | Result |
+| --- | --- |
+| Exact original source GFX | 385,448 bytes; SHA `1c05f4a5493e97826007050d2e1767ad36d6d2ad618f316c70c30080e2b11177` |
+| Candidate local-only GFX | **385,448 bytes**; SHA `274708d69e8239de80434d6e9b08066bdfb8bbec8c29835f483a48150f27d8d0` |
+| Binary changed bytes | **101**, all in specifically selected AVM1 action-record payloads |
+| FFDec XML nodes before and after | **18,081 each** |
+| XML differences | **11** `actionBytes` only: 1 root `DoActionTag`, 9 clip `CLIPACTIONRECORD`, 1 renderer `DoInitActionTag` |
+| Other XML attributes, graphics and sprite placements | Byte-identical / unchanged |
+| AS2 exports | 787 before, 787 after; **11** source texts changed as expected |
+| Independent verifier | `tools/v132/nzqq_verify_friends_offline_prototype_v132.py`; PASS |
+| Installed game files touched | **None** |
+| UI live screenshot test | **Not performed for this prototype** |
+
+Local-only output: `C:\Users\Admin\Downloads\NZQQ_v132_Prep_Friends_Inspection\FriendsPanel_v132_COMPACT_LABELS_OFFLINE_CANDIDATE.gfx`. It is not embedded in a staged UPK and no installer or rollback script is prepared for v132. The running game is still at the installed v130 UI hash.
+
+**Decision:** retain offline prototype for test discussion, *do not apply as a completed Friends layout fix*. Confirm compact strings render cleanly and then fix the header/row alignment using the same narrowly traced source rather than patching global `Friends` strings. Prep six tabs require an independently proved binding; pet/tower names in unrelated screens must not be substituted.
