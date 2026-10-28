@@ -332,16 +332,15 @@
     "source_only_committed_to_github": true
   },
   "next_gate": [
-    "Launch game and visually verify labels and rank/rebirth navigation",
-    "Spot-check v122 Skills and v127 100 ranks",
-    "Get screenshot QA; retain draft PR until verified",
-    "If broken, close game and use verified v130 restore"
+    "v130 tab-caption fix visually verified; optional merge after review",
+    "v131 translate rank levels 101-200 names only",
+    "Keep title/subtitle overlap as separate issue"
   ],
   "live_machine_installation": {
     "date": "2026-10-28",
     "device": "DESKTOP-BTFD6M9",
     "mode": "guarded_closed_game_install",
-    "outcome": "installed_sha_verified_awaiting_live_visual_qa",
+    "outcome": "installed_and_rank_tab_caption_qa_passed_rebirth_names_out_of_scope",
     "game_and_launcher_closed_pre_install": true,
     "installed_target": "TGame/CookedPC/UI/TGUI_Movies_NewUI.upk",
     "changed_installed_files": [
@@ -358,10 +357,28 @@
     "v122_scan": "[INSTALLED] v122 matching installed catalog hash; no changes",
     "v127_scan": "[INSTALLED] v127 rank names, 100 translated RankName fields. No changes.",
     "rank_catalog_sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
-    "live_game_launched_for_qa": false,
-    "tabs_seen_in_game": null,
-    "all_pages_working_in_game": null,
-    "needs_user_screenshots": true,
+    "live_game_launched_for_qa": true,
+    "tabs_seen_in_game": {
+      "evidence": "User screenshot supplied 2026-10-28",
+      "six_tab_text": [
+        "1-20",
+        "21-40",
+        "41-60",
+        "61-80",
+        "81-100",
+        "Rebirth"
+      ],
+      "undefined_tabs_visible": false,
+      "rebirth_tab_selected": true,
+      "rebirth_medals_visible": 10,
+      "rebirth_names_translated": false,
+      "rebirth_names_chinese": true,
+      "underlying_char_info_overlap_visible": true,
+      "rank_info_spacing_still_tight": true,
+      "ranks_1_to_100_reported_working_by_user": true
+    },
+    "all_pages_working_in_game": "User reports 1-100 fine; rebirth page visibly open; individual page-click screenshot not independently inspected",
+    "needs_user_screenshots": false,
     "known_unfixed_ui_issues": [
       "Char. Info modal overlap",
       "Rank Info rendered without visible space"
