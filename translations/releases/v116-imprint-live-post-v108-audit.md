@@ -2,13 +2,14 @@
 
 **Status:** screenshot and read-only source audit only. The game remains running; no v116 patch was applied.
 
-Five new screenshots cover the Help/Inscription popup, Imprint XP, Collection (2024), and Epic Gallery **twice**. The user previously supplied an Imprint Aura screenshot. **Weapon Dye has not yet been captured after v108**; ask for that fourth tab next.
+The user supplied screenshots of the Help/Inscription popup, Imprint XP, Collection (2024), Epic Gallery **twice**, and then Weapon Dye (fourth tab); Imprint Aura was supplied earlier. **All five Imprint tabs are now reviewed.** The two Epic screenshots are the same tab.
 
 ## Working translations
 
 - Imprint XP: `Lv.`, `Level Up`, `Daily`, both `Claim` buttons, `Today's`, `Login Streak`, `Tomorrow's` render in English. The large reward/progress area is empty; do not assume missing data is untranslated text.
 - Collection: 2024, `Progress: 0/20`, `View Details` render in English.
 - Epic Gallery: `Progress: 0/20` and `View Details` render in English.
+- Weapon Dye: `Create Dye` and weapon name `Astral Realm` render in English. Three empty material slots show plus icons; these are a normal unequipped state, not untranslated text.
 - Aura (previous screenshot): `Slots`, `Aura Slots:99/99`, `All Auras` and the Aura summary caption render in English.
 - The Help dialog contains English sections for Mark Growth, Privilege Rewards, Collection, Epic Collection, Weapon Dyeing, with remaining Chinese explanatory paragraphs.
 
@@ -24,10 +25,12 @@ Five new screenshots cover the Help/Inscription popup, Imprint XP, Collection (2
 | Collection | Large `敬请期待` placeholder remains Chinese | `Coming Soon`, but active field/asset source not located |
 | Epic Gallery | Chinese titles rendered inside orbiting orb illustrations | Trace underlying GFX/texture, do **not** pretend ordinary UI string patch replaces artwork |
 | Header, all tabs | Visible `Imprint / Collection / Epic / Weapon / Imprint` | On-screen labels clipped. Use compact purpose labels such as `Growth / Collection / Epic / Dye / Auras` after field-width check |
+| Weapon Dye | `Weapon` tab, stored source `Weapon Dye` | Compact display `Dye` or widen text field |
+| Weapon Dye | `Astral Realm –` with an extra dash/marker in selector | Treat as an unknown dye-variant state; verify data before making any translation change |
 | Header, all tabs | Help caption clipped to `How to F...` | `Help` (if same intended action), or widen text field |
 | Imprint XP | Today's / Login Streak / Tomorrow's display no numbers | Distinguish loading/empty-state from translation before changing anything |
 
-The two Epic Gallery screenshots in this upload are duplicate views. Do not count them as two tabs; the Weapon Dye tab is still outstanding.
+The duplicate Epic Gallery screenshots count as one tab; the later Weapon Dye screenshot completes all five. No additional screenshots of Imprint are required for this audit.
 
 ## Post-v108 installed-source evidence (no writes)
 
@@ -47,6 +50,6 @@ python "C:\Users\Admin\Downloads\nzqq_imprint_readonly_scan_v116.py" --game-dir 
 
 ## Next single-session QA step
 
-Keep the game open. Capture **Weapon Dye** (fourth Imprint tab) to complete this system, then capture the **Military Rank Chart**. After collecting all screenshots, prepare *one new reversible patch* against the exact installed **post-v108** UI package hashes, respecting v111/v112 mods and existing backups. Keep artwork fixes separate until GFX assets are positively identified.
+The **Weapon Dye** fourth-tab screenshot is now captured and the five-tab audit is complete. The repository already includes the separately documented [v117 Military Rank Chart QA](v117-rank-chart-post-v108-live-audit.md). The next useful live verification is the **Armory hovered weapon tooltip**, to confirm whether the installed experimental v111 stat labels actually render. After collecting the remaining screenshot, prepare a single reversible patch against the exact installed **post-v108** UI hashes, respecting v111/v112 mods and backups. Keep artwork fixes separate until GFX assets are identified.
 
 **No v116 patch or artwork was installed or distributed.**

@@ -9,21 +9,21 @@
       "Imprint XP (first tab)",
       "Collection 2024 (second tab)",
       "Epic Gallery (third tab)",
-      "Duplicate Epic Gallery screenshot"
+      "Duplicate Epic Gallery screenshot",
+      "Weapon Dye (fourth tab)"
     ],
     "previously_checked": [
       "Imprint Aura (fifth tab)"
     ],
-    "still_needed": [
-      "Weapon Dye (fourth tab)"
-    ],
-    "note": "Do not count the two Epic screenshots as separate tabs."
+    "still_needed": [],
+    "note": "All five tabs reviewed; Epic Gallery was captured twice and counts once. Weapon Dye captured in a later screenshot; Imprint Aura captured earlier."
   },
   "verified_in_game": [
     "Buttons Level Up, Claim, View Details",
     "Daily, Progress: 0/20, year 2024, Aura Slots: 99/99, Slots, All Auras and Aura label",
     "Upper tab text displays Imprint / Collection / Epic / Weapon / Imprint",
-    "Help sections Mark Growth, Privilege Rewards, Collection, Epic Collection, Weapon Dyeing mostly English"
+    "Help sections Mark Growth, Privilege Rewards, Collection, Epic Collection, Weapon Dyeing mostly English",
+    "Weapon Dye: Create Dye button, Astral Realm title, and three visible plus-sign dye slots"
   ],
   "outstanding": [
     {
@@ -95,6 +95,20 @@
       "kind": "potential missing dynamic values",
       "suggestion": "Treat as data/UI state to inspect; not necessarily untranslated",
       "source_state": "Cannot infer missing data from screenshot"
+    },
+    {
+      "screen": "Weapon Dye",
+      "display": "Weapon (fourth tab)",
+      "kind": "tab label clipped",
+      "suggestion": "Dye (short context-specific label) or resize to show Weapon Dye",
+      "source_state": "Stored v108 tab source Weapon Dye is in Mark UI package; screenshot only displays Weapon"
+    },
+    {
+      "screen": "Weapon Dye",
+      "display": "Astral Realm –",
+      "kind": "uncertain dropdown variant suffix",
+      "suggestion": "Preserve until dropdown selection data is checked",
+      "source_state": "Not confirmed to be a translation issue"
     }
   ],
   "exact_source_scan": {
@@ -153,6 +167,6 @@
     "reinstallation": false,
     "operations": [],
     "game_modified": false,
-    "pending_game_session": "Gather Weapon Dye and military rank screenshots before consolidation"
+    "pending_game_session": "Imprint five-tab coverage complete. v117 Military Rank Chart already audited; next inspect Armory hovered weapon stats (v111)."
   }
 }
