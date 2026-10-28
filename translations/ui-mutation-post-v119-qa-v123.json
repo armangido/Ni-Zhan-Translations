@@ -1,0 +1,134 @@
+{
+  "version": 123,
+  "date": "2026-10-28",
+  "source": "Two user-provided screenshots after v121 installation (v119 and v120) with TGame.exe still running",
+  "status": "In-game verification plus read-only source investigation; no v123 game patch",
+  "tested": "Prep → Mutation → Talents and Mutants",
+  "verified_fixed": [
+    {
+      "previous": "Talent Gea",
+      "observed": "Talents",
+      "result": "pass",
+      "source": "v119"
+    },
+    {
+      "previous": "Mutant Set",
+      "observed": "Mutants",
+      "result": "pass",
+      "source": "v119"
+    },
+    {
+      "observed": "Mutation Frenzy talents only.",
+      "result": "pass",
+      "source": "v108"
+    },
+    {
+      "observed": "Mutant 1 through Mutant 10, Not Set, Reset, Save",
+      "result": "pass",
+      "source": "previous translations"
+    }
+  ],
+  "remaining": [
+    {
+      "screen": "Talents",
+      "text": "人类Can Equip1Passive",
+      "kind": "dynamic concatenation + untranslated type + missing spaces",
+      "candidate": "Human: 1 Passive",
+      "confidence": "Provisional; inspect active formatter and variable count"
+    },
+    {
+      "screen": "Talents",
+      "text": "人类 / 暴怒者 / 捕猎者 / 狂热者",
+      "kind": "Chinese character carousel labels",
+      "candidate": "Human / Berserker / Hunter / Zealot",
+      "confidence": "Provisional; character IDs and official names require verification"
+    },
+    {
+      "screen": "Talents",
+      "text": "Agile Mo / Fast Rel / Emerger / Ammunit / Immunity",
+      "kind": "clipped skill names",
+      "candidate": "Short field-specific aliases or GFX field widening",
+      "confidence": "Do not expand inferred source names from the clipped screenshot"
+    },
+    {
+      "screen": "Talents and Mutants",
+      "text": "英雄体图鉴",
+      "kind": "untranslated bottom navigation",
+      "candidate": "Hero Gallery",
+      "confidence": "Source may be script-generated; exact active text binding unconfirmed"
+    },
+    {
+      "screen": "Mutants",
+      "text": "Berse / Hunte / Reap / Hatch / Icho / Mirr",
+      "kind": "truncated character cards",
+      "candidate": "Context-safe short aliases, or larger footer fields",
+      "confidence": "Full names and card mappings must be established"
+    },
+    {
+      "screen": "Mutants",
+      "text": "Green Skill: strings mixed with Chinese, overlapped",
+      "kind": "script formatting/localization and card geometry",
+      "candidate": "Exact skill-name IDs then short English display strings",
+      "confidence": "Do not globally replace Skill or common Chinese characters"
+    },
+    {
+      "screen": "Mutants",
+      "text": "Not",
+      "kind": "cropped ownership overlay",
+      "candidate": "Not Owned or Locked after verifying semantics and available width",
+      "confidence": "Not Owned exists in several UI sources but visible active field unknown"
+    },
+    {
+      "screen": "Mutants",
+      "text": "Coming",
+      "kind": "future-character placeholder",
+      "candidate": null,
+      "confidence": "May intentionally be short; not counted as untranslated"
+    }
+  ],
+  "read_only_scan": {
+    "script": "tools/legacy-installers/v123/nzqq_mutation_post_v119_scan_v123.py",
+    "game_modified": false,
+    "files": [
+      {
+        "path": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+        "sha256": "d595c4e43cb4737bf380d861ea397813c638f4e1c348616f2439fd5ce618f347",
+        "observations": [
+          "英雄体图鉴 occurs in four UTF-8 places, offsets 5263781, 5263873, 5265173, 5266677; contexts are chat/system links, not proven active footer binding",
+          "人类 occurs in eight UTF-8 locations; cannot safely replace every occurrence",
+          "Can Equip at offsets 2642314 and 5672141; 2642314 near SkillInfoTxt and Passive Talents control strings",
+          "Not Owned occurs 11 times; source text is not proven to be the clipped overlay instance"
+        ]
+      },
+      {
+        "path": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+        "sha256": "60844e6b097d4fae676a03a123fbb670f6224e8e7a8588673630cee406af87f8",
+        "observations": [
+          "Can Equip near 1396702 and 人类 near 1390240; parallel UI movie implementation",
+          "Not Owned occurs at six UTF-8 offsets"
+        ]
+      },
+      {
+        "path": "CookedPC/TGameGfxUI.u",
+        "sha256": "03574ac45065f6e33e539ec62c9f5c0a69168881b08945f0c531ae1fa6170e78",
+        "observations": [
+          "英雄体图鉴 one UTF-16LE hit near 2138331; not an identified active widget label",
+          "人类 nine UTF-16LE hits"
+        ]
+      },
+      {
+        "path": "CookedPC/TGameGfxUI_New.u",
+        "sha256": "cc054bc64d9d693ae29a8fec8ee71c20eb6199d1a8cc92b9d68416a4dae94a9f",
+        "observations": [
+          "Several Passive references; no uniquely attributable replacement target"
+        ]
+      }
+    ]
+  },
+  "recommendations": [
+    "Keep the game running for Character Info and Imprint v119 test screenshots; do not install anything mid-session",
+    "Future Mutation patch should be source and ID scoped and include text-field geometry checks; preserve installed v108/v111/v112/v119/v120 backups",
+    "Remember separate v122 Skills Standard Heroine catalog fix is prepared but intentionally not applied",
+    "No further in-game Mutation screenshot required unless diagnosing a specific hovered ability tooltip"
+  ]
+}
