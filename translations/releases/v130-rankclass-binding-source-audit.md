@@ -107,3 +107,23 @@ Local FFDec XML identifies exported `RadioButtonTab3` as sprite ID **583** in th
 The compact ASCII design candidates `1-20`, `21-40`, `41-60`, `61-80`, and `81-100` are deliberately only 4–6 characters and should be tested with this font. `Rebirth` is the sixth page's candidate but uses a **different local sprite** (`Button2222`), so it needs independent width validation. Text-field dimensions alone do **not** prove on-screen fit. **No import control, font or shared library asset should be patched** merely to correct undefined captions.
 
 **Final v130 read-only status:** frame-1 setter, imported asset source, source hashes, tab fields and local coordinates confirmed; native value handoff and parent z-order remain unknown. No game file edits or installation were performed.
+
+
+## Local-only prototype feasibility and no-write recheck
+
+A **source-only prototype** changed exactly six decompiled `DoAction.as` caption assignments to fixed `1-20 / 21-40 / 41-60 / 61-80 / 81-100 / Rebirth` strings in a **separate local file**. It left `OnPageBtn*Clicked`, `RankListDatas`, `ReBornRankListDatas`, and `bIsTest=false` untouched in the edited source. FFDec 26.3.0 experimental AS1/2 `-replace` *did* generate a new local candidate GFX, but the result **is not safe for direct package installation**:
+
+| Offline file | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Exact installed-source GFX clone | 111,058 | `8b246ea41e82793e116b05a8dc83c33db844ebf70ddaf7cf547b58134980ab40` |
+| Experimental rebuilt candidate (local only) | **111,973** | `bca8f4277e67e9587ac3e912c202127c8e98e1820894d426ef4c4a746f22243c` |
+
+The experimental candidate is **915 bytes larger** and differs at many positions in the existing byte range. Because the embedded GFX is a fixed-bounded resource inside a structured UPK, *do not overwrite the package resource at its original offset with this output*. No patch package, installer, game file, script/asset binary, or executable was committed.
+
+Separately, FFDec exported the original **AVM1 P-code** for `frame_1/DoAction`; this independently corroborates the `OnInitialize` sequence: external `AS_NotifyLoaded` call, conditional test-data branch, then six `GetVariable(RankClass)` + indexed `GetMember` + button `SetMember(label)` operations. There are no fallback checks in that sequence. This supports the decompiled AS1/2 conclusion but does not prove the native caller's values.
+
+Read-only post-prototype v128 scan on 2026-10-28: `[INSTALLED] v122 matching installed catalog hash` and `[INSTALLED] v127 rank names, 100 translated RankName fields`; both report **no changes**. `TGame.exe` was still running. This is **not** an in-game v130 fix test.
+
+### Release gate
+
+**Blocked:** no v130 installer until a bounded, structurally valid patch path is demonstrated on a local clone; exact installed UPK hash, original GFX length, unchanged unrelated actions/graphics, dry-run/rollback, and game-closed application must all pass. The native `RankClass` callback and parent `Char. Info` z-order remain follow-ups. Keep this PR draft; do not merge a speculative installer. The successful v122/v127 translations are confirmed unaffected.
