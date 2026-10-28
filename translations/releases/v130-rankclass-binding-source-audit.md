@@ -96,3 +96,14 @@ The chart's own title/subtitle are **distinct controls**. This movie does not it
 5. For subtitle and tab widths, test the exact renderer/font and imported `RadioButtonTab3` bounds offline first.
 
 **Result:** Direct ActionScript binding proven; source-only documentation updated, **no live client patch**. All v122/v127 working translations retained.
+
+
+### Imported tab dimensions verified against installed Library_New package
+
+The cached v110 local-only `NewLibrary_From_Library_New.gfx` resource was compared **byte for byte** with the same 277,718-byte resource at absolute offset **20,910,358** inside the *currently installed* `CookedPC/UI/Library_New.upk` (package size **138,602,760 bytes**). Both resource hashes are SHA-256 `31c52da10f5020dc3f5daca73aff79d10da8f1f95ee958f4aa3aa7e62e5197ff`, confirming the cached exported import is an exact current-source match.
+
+Local FFDec XML identifies exported `RadioButtonTab3` as sprite ID **583** in the imported movie. Across its visible states, the six embedded `textField` variants use `RECT Xmin=-40, Xmax=3560` twips (a **180px text field**), `fontHeight=480` twips (**24px**), and `autoSize=false`. The five instances in the rank chart sit exactly **184px apart**. Their available display width is therefore tight; a direct long English rank-class translation is unsafe.
+
+The compact ASCII design candidates `1-20`, `21-40`, `41-60`, `61-80`, and `81-100` are deliberately only 4–6 characters and should be tested with this font. `Rebirth` is the sixth page's candidate but uses a **different local sprite** (`Button2222`), so it needs independent width validation. Text-field dimensions alone do **not** prove on-screen fit. **No import control, font or shared library asset should be patched** merely to correct undefined captions.
+
+**Final v130 read-only status:** frame-1 setter, imported asset source, source hashes, tab fields and local coordinates confirmed; native value handoff and parent z-order remain unknown. No game file edits or installation were performed.
