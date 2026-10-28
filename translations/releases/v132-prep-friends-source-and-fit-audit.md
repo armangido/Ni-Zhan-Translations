@@ -1,0 +1,77 @@
+# v132 — Prep tab localization and Friends panel overflow: screenshot/source audit
+
+**Status:** live screenshot defects confirmed; active resource ownership and Friends ActionScript geometry proved; **read-only source investigation only**. No installed file was modified. v131's rebirth translation is intentionally **deferred** at the user's request. Preserve v130's fixed six rank tabs, v127 names 1–100, v122 Skills Heroine, and all existing backups.
+
+## User screenshot observations (2026-10-28)
+
+### Prep / Talent and Skills panel (first screenshot)
+
+The small mode/category tabs across the top of the right Prep panel remain Chinese:
+
+| Rendered original | Meaning | Short English candidate **only** |
+| --- | --- | --- |
+| 猎场 | Hunting grounds / PvE | Hunt |
+| 塔防 | Tower defense | Tower |
+| 钢铁战士 | Steel Warrior | Steel |
+| 技能 | Skills | Skills |
+| 变异 | Mutation | Mutant |
+| 宠物觉醒 | Pet awakening | Pet Awk. |
+
+The six tabs are visually narrow. Do not replace them with full English phrases before measuring **the exact active tab controls and native binding paths**. Multiple skill-card captions (e.g. *Indestruc...*, *Fast Rel...*) are additionally cut off in the fixed-width cards. These are a **separate card label fit issue**; shorten only the confirmed affected skill labels or adjust their exact text fields, not every English skill globally.
+
+### Friends popup (second screenshot)
+
+The Friends window has multiple independent defects: clipped column headings (`Ran...`, `Player Na...`), headings crowded together (`Ma...Status`), a remaining Chinese affinity-like column `默契`, a clipped `Review` action, the clipped `Add Friend` footer, and footer buttons still Chinese (`附近玩家` and `设置`). The Friends list, navigation, buttons, status, and social functionality must remain intact.
+
+## Active v130 package pinned and resources isolated
+
+Source is the currently installed `TGame/CookedPC/UI/TGUI_Movies_NewUI.upk` (**203,473,453 bytes**, SHA-256 `6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159`). Local-only read-only exports were validated at their exact GFX headers/lengths:
+
+| GFX / identified UI | UPK byte offset | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| `AvatarRoom` / Prep character and talent UI | 2,079,164 | 889,253 | `896fe58f8b09950709c8cd067bbd186c0054f3414685a95e7ae5bb635e5fb272` |
+| `GeneralPlayerList` / Friends panel | 9,858,862 | 385,448 | `1c05f4a5493e97826007050d2e1767ad36d6d2ad618f316c70c30080e2b11177` |
+| Additional game-mode/tab movie — ownership **not** established | 41,361,720 | 363,136 | `978bfef56756378767bad1b089f592ec69f20a6e57f33dc4bac2b54288ed95c9` |
+
+Only the already-approved FFDec 26.3.0 tool was used. Exports and decompiled AS2 scripts are kept in `C:\Users\Admin\Downloads\NZQQ_v132_Prep_Friends_Inspection`, **not** in this repository.
+
+The Prep `AvatarRoom` `frame_1/DoAction.as` owns the `Talent_mc` component (imported/placed sprite **2323**). Its dynamic/native bindings are not yet narrowed down to the **six top category captions**. The steel-warrior Chinese literal in the same movie at UPK offset **2,606,857** is actually part of a longer descriptive line about earning growth points *in Steel Warrior mode*, and is **not** proof of a tab label setter. Do not patch this unrelated tooltip. The third resource contains static `Pet Awakening` / `Tower Defense` text controls, but those are not yet proven to be the exact six screenshot tabs. Strings also occur in other movies and compiled UnrealScript; global replacement is unsafe.
+
+## Friends window: source code and cause identified
+
+The exact active window is the `GeneralPlayerList` root `frame_1/DoAction.as`. Its Friends popup is sprite **866**, with `FriendSystemMC` as sprite **750**. `DefineSprite_750` contains these **actual footer button instances**:
+
+| Instance | X, Y in local sprite pixels | Existing `labelID` | Short candidate |
+| --- | --- | --- | --- |
+| `addFriendBtn` depth 52 | (-1, 389.1) | ` Add Friend ` | `Friend +` |
+| `AddGroupBtn` depth 56 | (116, 389.1) | ` Add group  ` | `Group +` |
+| `PlayedFriendBtn` depth 64 | (234, 389.1) | `附近玩家` | `Nearby` |
+| `setData` depth 60 | (348, 389.1) | `设置` | `Options` or `Setup` |
+
+The Friends resource contains a **76.2-pixel-wide, 18-pixel-font, `autoSize=false` text field** (character 864) whose initial caption is ` Add Friend `; this directly supports the observed clipping. Only exact named buttons/fields should be changed and fit-tested.
+
+The Friends header is sprite **866**. Its original placement coordinates and the *root* Active Friends-list runtime dimensions are:
+
+| Header | Original local X | Runtime width | Assigned label |
+| --- | ---: | ---: | --- |
+| `RankHeader` | -23 | 50 | ` Rank ` |
+| `NameHeader` | 27 | 100 | `Player Name ` via `labelID` |
+| `StateHeader` | 173 | 50 | ` Mark ` |
+| `InteractionHeader` | 221.5 | 80 | `Status ` |
+| `UnderStandHeader` | 317 | 115 | `默契` (rapport / bond) |
+| `OperationHeader` | 380 | hidden in the shown view | control hidden |
+
+The active Friends-list code explicitly sets **`PlayedFriend.StateHeader._x = 195`** while setting width **50**. Its range therefore becomes **195–245**; `InteractionHeader` starts at **221.5**, with width **80**. **The header areas overlap by 23.5px** before any translation/font effects, matching the `Ma...Status` screenshot. `Player Name` is too long for a header explicitly sized to 100px; the `Rank` header begins at negative X, and the rightmost affinity/bond header extends toward/outside the popup edge. The column labels and underlying list renderer positions require joint inspection to avoid misaligning headers, status icons, or action buttons.
+
+The separate row renderer `__Packages/FriendTreeViewItemRendererSkinned.as` sets `this.RecruitBtn.label = "Review"` at line 281; the row button is clipped in the screenshot. Do not confuse its text width with the header button width or change its event behavior.
+
+Possible compact Friends header labels: `Lv.`, `Name`, `Mk.`, `State`, `Bond`. This is a candidate for design/testing, **not** a completed patch. A label-only change may improve apparent collisions but cannot guarantee a sound header/body grid, given the confirmed 23.5px overlap. Need actual control bounds, renderer alignment and a client visual test.
+
+## Release and safety gates
+
+1. **Continue read-only tracing** of the exact six Prep tab setters in `AvatarRoom` / imported Talent control, including any native-supplied values. Check all six corresponding text-field widths and current body skill-label fit.
+2. For Friends, source-test a compact label and geometry fix on a **local clone**, separately from the Prep patch. Keep button event IDs, the friend-data table, group functions, nearby players and settings actions unchanged.
+3. If an eventual GFX edit is warranted, require complete **active v130 UPK SHA**, exact target embedded GFX hash, preservation of all unrelated GFX/UPK bytes, FFDec parse/decompile validation, a closed-game guard, separate v132 backup, rollback and client screenshots. Never apply a risky overwrite while `TGame.exe` is running.
+4. **Do not touch v131 rebirth rank names**, v130 Rank Chart, v127 rank catalog or v122 item catalog in this v132 scope.
+
+**Decision:** UI-specific source audit established; no binary patch or installer released yet. No private game binaries, user screenshots or decompiled proprietary scripts committed.
