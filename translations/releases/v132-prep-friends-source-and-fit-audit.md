@@ -131,3 +131,52 @@ A second **local-only** prototype changes only two guarded root AVM1 `int32(50)`
 **Caveat:** A 26px button width may clip its internal `Mk.` caption, and internal header text fields have their own bounds. MarkIcon lives in a *separate row sprite coordinate system*, so visual alignment cannot be asserted solely from local X numbers. The geometry variant is **not an approved installer**. Runtime screenshot testing and independent structural checks remain the gate.
 
 **Result:** exact Prep renderer found; source of *runtime* Chinese values unresolved. Two bounded Friends local prototypes exist; nothing installed. Protect the working v130 UI and the intentionally postponed v131 Rebirth branch.
+
+
+## v132 continuation: complete six-caption native source in UTGame.u — offline staging complete
+
+The subsequent read-only search across **160 installed Unreal `.u` packages (788 MiB)** resolved the sixth-tab uncertainty. The **full, screenshot-identical six-label array** is in `TGame/CookedPC/UTGame.u` (installed size **103,963,014 bytes**, SHA-256 `424caea554fee4683241da9229addea9ab93b796df065f29e4dddee5be601c9e`). It is a single serialized array with an exact **six-item count and 72-byte payload**:
+
+| Native FString text offset | Original | Native signed length | Compact candidate | Equal-size ANSI length |
+| ---: | --- | ---: | --- | ---: |
+| 14,862,905 | 猎场 | -3 | `Hunt` | +6 bytes |
+| 14,862,915 | 塔防 | -3 | `Tower` | +6 bytes |
+| 14,862,925 | 钢铁战士 | -5 | `Steel` | +10 bytes |
+| 14,862,939 | 技能 | -3 | `Skill` | +6 bytes |
+| 14,862,949 | 变异 | -3 | `Mut.` | +6 bytes |
+| 14,862,959 | 宠物觉醒 | -5 | `Pet Awk.` | +10 bytes |
+
+`UTGame.u` groups these six labels in exactly the screenshot order, unlike an **older five-label menu table** in `TGameGfxUI_New.u`. That older table contains binding IDs 8/9/11/3/13, but **should not be modified**; doing so could affect an unrelated menu or duplicate the translations. The six-entry `UTGame.u` array is the strongest source candidate. **Static source matching still does not prove the runtime will consume the patched strings**, so an actual game test is required.
+
+### Native copy: 61-byte change, same package length
+
+The source-guarded script `tools/v132/nzqq_prep_six_tabs_native_offline_prototype_v132.py` builds a **separate local-only** copy of `UTGame.u`. It converts only six serialized UTF-16 `FString` values (negative signed count) to padded, ASCII-only `FString` values (positive signed count) **without changing the serialized byte length of any field**. This is the standard count-sign convention of Unreal's serialized strings; padding is included *inside* the same-size value and may affect text centering. The sequence count remains **6** and serialized array payload remains **72 bytes**. The original English names shown above are the display value after stripping the padding.
+
+- **Original `UTGame.u`:** 103,963,014 bytes, SHA-256 `424caea554fee4683241da9229addea9ab93b796df065f29e4dddee5be601c9e`.
+- **Local-only native candidate:** 103,963,014 bytes, SHA-256 `9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a`.
+- **Exactly 61 binary bytes change**, all inside the six-string serialized array (source offsets 14,862,897–14,862,968); the entire preceding and following package bytes are identical.
+- Independent tool `tools/v132/nzqq_verify_prep_six_tabs_native_v132.py` **passed**. It separately decodes all six source UTF-16 fields and all six candidate ASCII fields, confirms six-item count/72-byte payload and full package size/hash, and checks that the installed v130 UI UPK and v127 rank catalog hashes remain unchanged.
+- The candidate is stored **outside the game** at `C:\Users\Admin\Downloads\NZQQ_v132_Prep_Friends_Inspection\UTGame_v132_SIX_PREP_TABS_OFFLINE_CANDIDATE.u`. **No native game file is installed or changed.**
+
+The earlier five-label offline `TGameGfxUI_New.u` experiment is not the intended installation artifact; the complete `UTGame.u` six-label candidate supersedes it. Changing a native Unreal package must be regarded as higher risk than modifying an embedded Flash caption. A valid offline `FString` parser/byte-diff test does **not** guarantee the Unreal package loader accepts the ANSI conversion or that the UI renders every padded label correctly.
+
+### Friends full UI package safely staged, with v130 tabs unchanged
+
+A separate script `tools/v132/nzqq_stage_friends_full_upk_offline_v132.py` performed `--scan` (passed without writes), then `--stage` outside the installation. It replaced **only** the 385,448-byte Friends `GeneralPlayerList` GFX at absolute `TGUI_Movies_NewUI.upk` offset **9,858,862**, using the independently parsed/decompiled label + width variant (103 changed bytes); all other bytes were preserved, including the entire pre-existing v130 Rank Chart GFX.
+
+| Full UI package | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Installed v130 source | 203,473,453 | `6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159` |
+| Local-only v132 Friends candidate | **203,473,453** | `69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5` |
+
+Local-only staged location: `C:\Users\Admin\Downloads\NZQQ_v132_Prep_Friends_Inspection\TGUI_Movies_NewUI_v132_FRIENDS_OFFLINE_CANDIDATE.upk`. No binaries added to GitHub.
+
+The new independent `tools/v132/nzqq_verify_friends_header_width_v132.py` also **passed**, confirming 18,081 unchanged XML nodes, exactly 11 modified ActionScript records, 103 changed bytes, and `StateHeader` width **26** with the existing x=195 and `Status` x=221.5 retained. **It remains untested whether the compact `Mk.` caption fits the 26px control**; the column geometry issue cannot be considered visually resolved yet.
+
+### Closed-game backup/install/restore prepared — **never invoked**
+
+`tools/v132/nzqq_v132_install_restore_guarded.py` has mutually exclusive `--preflight`, `--install`, and `--restore` modes. **Only `--preflight` was run**, passing for both source/candidate package hashes, exact target-range-only binary differences, v130 Rank Chart preservation, and v127 rank catalog stability. The guarded `--install` mode requires Ni Zhan and WeGame to be closed, performs separate SHA-verified backups in `Downloads/NZQQ_v132_Backups`, and uses temporary files plus per-file atomic replacements; it attempts recovery if the two-file installation is interrupted. An independent SHA-guarded `--restore` mode is provided.
+
+**The two-file switch cannot be globally atomic**; during partial failure the tool attempts recovery, and unknown states require manual inspection rather than overwriting unrecognized files. Neither installation nor restore has been used yet, and **no v132 backup or installer manifest has been created** by the preflight. A real installation would require a later explicit user-approved, closed-game test with a verified backup followed immediately by client smoke and screenshot QA.
+
+**Current release gate:** full six-label Prep source found; native and Friends candidates fully staged and byte-verified; **live runtime behavior and small-font fit remain unverified**. v131 Rebirth translation continues to be deferred.
