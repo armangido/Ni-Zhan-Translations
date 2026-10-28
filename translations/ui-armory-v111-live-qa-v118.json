@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "version": 118,
+  "date": "2026-10-28",
+  "status": "Post-v111 in-game screenshot reviewed; v111 active but 1 of 6 stat labels renders incorrectly; read-only source/backups inspected. No game files edited.",
+  "screen": "Armory > Arms > hover Infernal Twin Scorpions",
+  "comparison": {
+    "before": "Original screenshot showed Chinese weapon tooltip stat labels: 威力, 射速, 精准, 便携, 稳定, 载弹.",
+    "after": [
+      {
+        "source": "威力",
+        "observed": "PW",
+        "expected": "PW",
+        "result": "working"
+      },
+      {
+        "source": "射速",
+        "observed": "射R",
+        "expected": "FR",
+        "result": "mixed language, incorrect"
+      },
+      {
+        "source": "精准",
+        "observed": "AC",
+        "expected": "AC",
+        "result": "working"
+      },
+      {
+        "source": "便携",
+        "observed": "MB",
+        "expected": "MB",
+        "result": "working"
+      },
+      {
+        "source": "稳定",
+        "observed": "ST",
+        "expected": "ST",
+        "result": "working"
+      },
+      {
+        "source": "载弹",
+        "observed": "AM",
+        "expected": "AM",
+        "result": "working"
+      }
+    ],
+    "preserved": [
+      "Infernal Twin Scorpions title",
+      "English yellow item description",
+      "Ammo count 80/160",
+      "Blue stat bars"
+    ]
+  },
+  "read_only_source_verification": {
+    "installed_patch": "v111",
+    "file": "TGame/CookedPC/TGameGfxUI.u",
+    "installed_sha256": "03574ac45065f6e33e539ec62c9f5c0a69168881b08945f0c531ae1fa6170e78",
+    "backup_sha256": "aa5e1f157dfefd33e07981abee9695061bebe5025963b898ff21c884f61bbcfd",
+    "complete_backup_present": true,
+    "total_changed_bytes_vs_backup": 48,
+    "intended_edit_positions": 12,
+    "attack_speed_utf16le_to_FR": [
+      3784801,
+      4190289
+    ],
+    "observed_visible_string_found_as_contiguous_UTF16LE_in_package": false,
+    "original_source_terms_at_these_offsets": [
+      "攻速",
+      "攻速"
+    ],
+    "notes": [
+      "v111's exact 12 replacements are present and installed script --scan reports installed hash matches manifest.",
+      "Two candidate SpeedLabel constructor entries contain FR (not 射R), so the visible mixed label has no trivially identifiable literal to overwrite at these offsets.",
+      "The original screenshot's 射速 differs from the two source constructors' 攻速; this discrepancy must be traced to the active runtime binding, potential compositing, or font glyph handling.",
+      "Do NOT blindly replace 射速 throughout other packages or assume a font cause without verification."
+    ]
+  },
+  "other_ui_findings": [
+    {
+      "observed": "背包 6, 背包 4, 背包 5",
+      "recommended": "Loadout 6, Loadout 4, Loadout 5",
+      "status": "context-only; shared generic 背包 glossary must not be changed globally"
+    },
+    {
+      "observed": "Hide (one letter per line)",
+      "recommended": "Widen vertical toggle, relocate horizontally or use an icon",
+      "status": "Scaleform field geometry"
+    },
+    {
+      "observed": "Boos / Grow / Cmp. and other clipped item controls",
+      "recommended": "use compact scoped labels or resize item card controls",
+      "status": "layout + item type context"
+    },
+    {
+      "observed": "Shards(25Items), Shards(264Items), Shards(52Items)",
+      "recommended": "fix punctuation and spacing when safe",
+      "status": "dynamic item-name count formatting"
+    },
+    {
+      "observed": "Beast God – (left equipped item)",
+      "recommended": "verify exact weapon subtype; do not invent a missing variant",
+      "status": "possibly truncated title"
+    }
+  ],
+  "next_actions": [
+    "Locate the active tooltip font/field source that renders 射R while both v111 speed constructor fields contain FR.",
+    "Only after proving cause, test a safe compact equivalent such as SR (Shooting Rate) if literal F glyph is incorrectly rendered; avoid claiming this would fix it without a screenshot.",
+    "Implement remaining Armory scope-specific Loadout labels and text geometry with source baseline guards.",
+    "Produce one combined reversible installer for confirmed remaining post-v108 UI issues; never overwrite installed v111 or v112 files blindly."
+  ],
+  "in_game_test_status": "Partial success, not accepted as a complete v111 fix",
+  "new_installer": false,
+  "files_modified": 0,
+  "original_game_assets_committed": false
+}
