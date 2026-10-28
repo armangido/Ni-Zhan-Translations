@@ -238,3 +238,7 @@ The [v127 optional rank-name installer](tools/legacy-installers/v127/nzqq_rank_n
 ## v128 — Optional one-login Skills + rank-name translation batch
 
 The [v128 one-run launcher](tools/legacy-installers/v128/nzqq_apply_next_once_v128.py) stages two **not-yet-installed** translation corrections: v122's remaining Skills `Heroine (Std.)` item name and v127's optional 100 short English rank names. Read the [v128 release notes](translations/releases/v128-next-single-login-batch.md), [batch safety tests](tools/legacy-installers/v128/test_nzqq_apply_next_once_v128.py) and [Windows menu](tools/legacy-installers/v128/Run_NZQQ_Next_v128.cmd). Both real-client `--scan` checks and all five synthetic batch tests pass; real Apply refuses to run while TGame.exe is open. **Provisional rank names may affect other UI; `undefined` rank tabs and layout remain unresolved. No game files were modified by v128.**
+
+## v129 — v128 Skills and rank-name live validation
+
+Two [in-game screenshots](translations/releases/v129-v128-live-qa-skills-ranks.md) confirm that **v122's `Heroine (Std.)` label now fits** on Skills 3/6 and **v127's English rank names render without clipping for levels 1–20**. Both installed patch hashes pass a read-only v128 scan. The [structured audit](translations/ui-post-v128-live-verification-v129.json) tracks the remaining five `undefined` rank tabs, clipped first tab, overlapping modal header, and `RankInfo` spacing. Rank names beyond level 20 and official terminology remain unverified visually. **No new game changes or installer.**
