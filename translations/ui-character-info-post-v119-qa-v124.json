@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "version": 124,
+  "date": "2026-10-28",
+  "status": "Post-v119 visual verification, audit only; no game file changes",
+  "evidence": "One user-supplied live screenshot, Character Information → PvP Mode, after v121 installation; TGame.exe running",
+  "verification": {
+    "installed_source_scan": "v119 --scan reports all three UI UPKs INSTALLED (11 + 3 + 5 edits)",
+    "visual_status": "7 specifically targeted PvP labels confirmed fitting",
+    "game_files_modified": 0
+  },
+  "visually_confirmed": [
+    {
+      "before": "Hide Clan Na",
+      "now": "Hide Clan",
+      "outcome": "fixed"
+    },
+    {
+      "before": "Show Match Priva",
+      "now": "Match Privacy",
+      "outcome": "fixed"
+    },
+    {
+      "before": "显示天梯赛等级",
+      "now": "Ranked Lv.",
+      "outcome": "fixed"
+    },
+    {
+      "before": "Versus Mod",
+      "now": "Versus",
+      "outcome": "fixed"
+    },
+    {
+      "before": "Ranked Stat",
+      "now": "Rank Stats",
+      "outcome": "fixed"
+    },
+    {
+      "before": "New Ranked (crowded)",
+      "now": "New Rank",
+      "outcome": "fits"
+    },
+    {
+      "before": "胜率 (PvP table header)",
+      "now": "Win %",
+      "outcome": "fixed"
+    }
+  ],
+  "preserved": [
+    "Char. Info",
+    "Rank Chart",
+    "Profile Card",
+    "PvP Mode",
+    "PvE Mode",
+    "Competitive Stats",
+    "Mode Stats",
+    "Melee Kills",
+    "Teamkills",
+    "DC Rate",
+    "Win Rate",
+    "rank progression values",
+    "PvP numerical data"
+  ],
+  "remaining": [
+    {
+      "onscreen": "成就",
+      "location": "left button below Profile Card",
+      "suggestion": "Achievements; check available width or compact display 'Awards' only if semantics verified",
+      "status": "still Chinese; duplicated in game resources; no active byte target confirmed"
+    },
+    {
+      "onscreen": "大统帅",
+      "location": "current rank title",
+      "suggestion": null,
+      "status": "Chinese dynamic rank name; verified official tier translation/catalog required"
+    },
+    {
+      "onscreen": "黑铁大元帅",
+      "location": "highlighted next rank title",
+      "suggestion": null,
+      "status": "Chinese dynamic rank name; verify tier glossary, do not invent"
+    },
+    {
+      "onscreen": "C l a s s i c / Z o m b i / A l l",
+      "location": "narrow left-hand vertical category selector",
+      "suggestion": "resize or rotate Scaleform text fields; avoid blind string substitution",
+      "status": "English, but one-character-per-line wrapped"
+    },
+    {
+      "onscreen": "ROLEINFORMATION",
+      "location": "small subtitle under Char. Info",
+      "suggestion": "ROLE INFORMATION",
+      "status": "cosmetic spacing, currently legible"
+    },
+    {
+      "onscreen": "Ignore",
+      "location": "Iron Guard K/D row",
+      "suggestion": null,
+      "status": "meaning uncertain; could be special mode stat or placeholder; no patch"
+    },
+    {
+      "onscreen": "(Replace rank)",
+      "location": "beneath Ranked Lv.",
+      "suggestion": "Preserve; English and fits",
+      "status": "not a defect"
+    }
+  ],
+  "not_rechecked": [
+    "Character Information PvE Mode after v119; old PvE audit in v114 remains valid but new patch effects only confirmed in PvP screenshot",
+    "Other main-game panels outside Char Info"
+  ],
+  "source_context": {
+    "earlier_audit": "v114 Character Information PvP/PvE",
+    "installed_patch": "v119 via v121 batch",
+    "approach": "No offsets reused from v114. All further source edits must guard exact already-v119-patched UPK hashes and avoid global Chinese terms."
+  },
+  "next_screens": "Imprint first Growth tab and Auras tab to verify v119 renamed tabs and Help label without restarting game",
+  "patch_ready": false,
+  "operations": []
+}
