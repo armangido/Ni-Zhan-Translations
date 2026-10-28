@@ -1,6 +1,6 @@
 {
   "version": 138,
-  "status": "offline_verified_not_installed",
+  "status": "offline_staged_sha_verified_installer_preflight_passed_await_explicit_user_approval",
   "date": "2026-10-29",
   "base": "v137 installed with partial screenshot QA",
   "native_routing": {
@@ -123,7 +123,7 @@
     "game_was_running_during_audit": true,
     "installed_files_modified": false,
     "backups_modified": false,
-    "installer_prepared": false,
+    "installer_prepared": true,
     "installer_executed": false,
     "visual_QA": "pending",
     "rebirth_v131": "deferred"
@@ -133,5 +133,24 @@
     "Prepare source pinned separate v138 backup/restore installer only after source review",
     "Obtain explicit approval and TGame/WeGame closed before any installation",
     "Test Friends Setup headings, five Prep tabs, Gifts and Pet follow-up, Mk fit, Rank Chart and v122 Skills"
-  ]
+  ],
+  "installer": {
+    "source": "tools/v138/nzqq_v138_install_restore_guarded.py",
+    "local_source": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\nzqq_v138_install_restore_guarded.py",
+    "install_flags": "--install --user-approved-install",
+    "preflight_flag": "--preflight",
+    "restore_flag": "--restore",
+    "preflight": "passed",
+    "installation_performed": false,
+    "rollback_performed": false,
+    "backup_folder": "C:\\Users\\Admin\\Downloads\\NZQQ_v138_Backups",
+    "backup_created": false,
+    "manifest_version": 138,
+    "requires_explicit_approval": true,
+    "requires_TGame_and_WeGame_closed": true,
+    "two_file_transaction_atomic": false,
+    "automatic_best_effort_rollback_on_partial_failure": true,
+    "installed_baseline_v137_UI_sha256": "b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120",
+    "installed_original_config_sha256": "8cfe99cf6c07b9c9a6174672b07c61e2ccd56d84f758568bf20d2879eb76f8d8"
+  }
 }
