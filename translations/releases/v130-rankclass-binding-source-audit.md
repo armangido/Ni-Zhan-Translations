@@ -172,3 +172,29 @@ A structurally valid **203-MB UPK copy** has been staged only under `C:\Users\Ad
 4. Treat parent modal `Char. Info` overlap and the `Rank Info` spacing/geometry as separate outstanding issues.
 
 **Status:** fixed-size binary patch verified offline and scan/stage tool source pushed; **no live installation, not merged, draft PR remains open**.
+
+
+## v130 live-machine installation (2026-10-28) — **installed, awaiting visual QA**
+
+At the user's request following confirmation that Ni Zhan had been closed, the **guarded** v130 installer ran on connected Windows PC `DESKTOP-BTFD6M9`. The game and WeGame processes were checked closed before backup creation and before the atomic package swap. The exact source hash and staged candidate hash were both verified, and a separate package comparison proved all bytes outside the single pinned GFX range matched. Installation returned **`V130_INSTALLED_VERIFIED`**.
+
+| Artifact or guard | Result |
+| --- | --- |
+| Game file changed | Only `TGame/CookedPC/UI/TGUI_Movies_NewUI.upk` |
+| Installed v130 package SHA-256 | `6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159` |
+| Source v129/v119 UI package SHA-256 | `d595c4e43cb4737bf380d861ea397813c638f4e1c348616f2439fd5ce618f347` |
+| Installed / backed-up package bytes | 203,473,453 / 203,473,453 |
+| Verified pre-v130 backup | `C:\Users\Admin\Downloads\NZQQ_v130_Backups\TGUI_Movies_NewUI_pre_v130.upk` (exact original SHA) |
+| Install manifest | `C:\Users\Admin\Downloads\NZQQ_v130_Backups\v130_install_manifest.json` (state `installed_pre_live_QA`) |
+| Committed install/restore source | `tools/v130/nzqq_v130_install_restore_guarded.py` |
+| Older version backups | Preserved; no old backup was overwritten |
+| Independent v122 scan | `[INSTALLED] v122 matching installed catalog hash; no changes` |
+| Independent v127 scan | `[INSTALLED] v127 rank names, 100 translated RankName fields. No changes.` |
+| `DefaultRankData.ini` SHA-256 | `4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa`, unchanged |
+| Game launch / live Rank Chart QA | **Not yet performed** |
+
+The installer has mutually exclusive `--preflight`, `--install`, `--restore` modes, checks for running game/launcher processes, requires exact full-file SHA-256 and lengths, refuses unexpected state, creates a verified backup in `Downloads/NZQQ_v130_Backups`, and uses a temporary file in the game directory followed by atomic `os.replace` only while closed. `--restore` is guarded against overwriting a package that is not the exact v130 hash and restores the verified pre-v130 backup. It was not necessary to run a restoration. The staged UPK and prior backup remain available outside the installation.
+
+**Next step for user:** launch Ni Zhan, open Character Info → Military Ranks, and inspect all six captions, rank pages 1–100 and rebirth page; report screenshot or visible text and any issues. Also spot-check `Heroine (Std.)` and translated rank names. The existing `Char. Info` title overlap and `Rank Info` rendering issues are separate and not fixed here.
+
+**Release state:** v130 is **installed and checksum-verified but not live-QA approved**. PR remains **draft/unmerged** until gameplay screens confirm the result. Do not claim the graphical defect is fixed solely from the static check.
