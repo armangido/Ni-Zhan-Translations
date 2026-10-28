@@ -73,3 +73,32 @@ The static Flash movie's `RightTag.UpdateMainMenuName` displays `MainMenuNameArr
 **v132 PR #35 remains Draft and partially QA-passed; v133 remains source-only.** To test v133 later: first ensure the user closes Ni Zhan/WeGame and approves, then create separate v133 backup and exact-hash guarded installer/restore for the **one** Friends UI UPK. Do not overwrite `NZQQ_v132_Backups`, or touch the already working v130 rank tabs, v127 rank names, v122 Skills or deferred v131 Rebirth fields. Validate actual Friends `Mk`, `Act.`, level/nickname gap and navigation by screenshots. Keep the unresolved Prep source as a separate investigation until its host mapping is proven.
 
 No extracted or proprietary GFX/native game binary or user screenshot has been committed.
+
+
+## v133 continued audit — actual caption setter and guarded installer (2026-10-28)
+
+### Prep: renderer proven; input dynamically populated
+
+The `AvatarRoom` GFX has `RightTag` sprite **2157**, and its **20,833-byte** root `DoAction` contains `UpdateMainMenuName()`, which loops over `MainMenuNameArray` and calls **`_CurMenu.label = MainMenuNameArray[i]`**. The same function uses `MainMenuTypeArray[i]` to preserve the selected category and unlock state. The movie's embedded test/default data includes English Armory tabs `Weapon / Role / Items / Crates / Favs / Gifts / Skin`, which are **not** the six categories observed in Prep. There are **no other setters of `MainMenuNameArray` in this movie's 700+ AS2 exports**: the screenshot's Chinese captions are supplied at runtime from outside this GFX, making the display setter the first proven consumer of the active values.
+
+- Active Prep `AvatarRoom` GFX (from original v130/v132 UPK): **889,253 bytes**, SHA `896fe58f8b09950709c8cd067bbd186c0054f3414685a95e7ae5bb635e5fb272`.
+- Nested `RightTag` root `DoAction`: **20,833 bytes**, SHA `d7237866d16188a92efe09aefe611821d61c330cfeb303bb4f2eb92b47e65b54`; AVM1 constant pool has **277 entries** and remains unmodified.
+- `TGameGfxUI_New.u` still has five default labels / IDs 8, 9, 11, 3, 13; `UTGame.u` contains `MainMenuNameArray` symbols and several other strings. The exact external producer and Pet Awakening branch are still **unproven**. Earlier replacement of a six-label `UTGame.u` array demonstrably failed to change the visible captions.
+- **Safe future change proposal:** implement an exact-value translation at the GFX `UpdateMainMenuName()` assignment; translate only recognized Chinese caption values (Hunt / Tower / Steel / Skill / Mut. / Pet Awk.), preserve unknown values and all `MainMenuTypeArray` navigation fields. This is **not yet compiled or installed**. Do not hardcode positions or replace unrelated Armory labels; verify FFDec parsing, no unintended byte changes and screenshot behavior before release.
+
+### Guarded single-file v133 installer: accidental test install and verified immediate restore
+
+The one-file v133 Friends UI installer was prepared in `Downloads/NZQQ_v132_Prep_Friends_Inspection/nzqq_v133_install_restore_guarded.py`, with a separate `NZQQ_v133_Backups` backup of the existing v132 UPK. **During a developer safety test, `--install` was executed expecting a running-game rejection; however, the user had already exited the game before that test. The command therefore installed v133 unintentionally. This was not an authorized v133 installation and is recorded here explicitly.** Immediately afterward, a process scan confirmed the game remained closed; the dedicated `--restore` returned the installed UPK to exact v132 bytes. Independent post-restore file hash checks passed:
+
+| Artifact | Verified state and SHA-256 |
+| --- | --- |
+| Installed `TGUI_Movies_NewUI.upk` | **v132 restored** `69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5` |
+| Installed `UTGame.u` | **v132 unchanged** `9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a` |
+| Installed `DefaultRankData.ini` | **v127 unchanged** `4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa` |
+| New `NZQQ_v133_Backups/TGUI_Movies_NewUI_pre_v133.upk` | Original v132 UPK, **same verified v132 SHA** |
+| `NZQQ_v133_Backups/v133_install_manifest.json` | `status=restored` |
+| Game / launcher after restore | Processes closed |
+
+The installer was then **hardened**: `--install` now additionally requires the explicit argument `--user-approved-install`; `--install` alone is refused *even if the game is closed*. This new guard was tested while the game was closed and refused the operation **without any changes**. `python -O` also refuses immediately, and read-only `--preflight` still passes exact v132 source and v133 staged candidate SHA checks. The hardened guarded installer source has been committed as `tools/v133/nzqq_v133_install_restore_guarded.py`.
+
+**Current state: v132 fully restored; v133 candidate staged outside the game only. The temporary v133 install/restore incident did not leave v133 installed.** All prior backups retained. No further install tests are authorized absent explicit user approval. The v131 Rebirth translation remains deferred.
