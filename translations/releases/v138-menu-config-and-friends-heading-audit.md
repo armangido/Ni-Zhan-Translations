@@ -69,3 +69,33 @@ Following the source audit, an **opt-in** guarded installer was created locally 
 The script compiled and **read-only `--preflight` passed** with source and candidate files exactly matching expected hashes. No v138 backup or manifest was created, and **the installed game remains v137**. TGame/WeGame were closed at the latest read-only scan, but game-closed status **does not constitute installation approval**. Do not run `--install` as a negative test.
 
 **Experimental uncertainty remains:** the first five `ResearchMainMenuList` lines are a strong source candidate but **not yet proven live** by an approved TGame test; Pet Awakening (source says Slaughter), Gifts (config already English), and cropped `Mk` are explicitly **out of scope** for this first v138 test.
+
+
+## User custom UTGame.u compatibility and completed installation (2026-10-29)
+
+The user ran the first v138 `--preflight` manually, which correctly **stopped before any installation**: the installed `UTGame.u` no longer matched the v132 native baseline. The user disclosed having separately installed something in `UTGame.u`. A read-only file audit established:
+
+- Installed custom `UTGame.u`: **103,963,014 bytes**, SHA-256 **`313ad7e65ee871f177d74efb63de360775a4b049025fd26205d15b0dfb2535a1`**.
+- The prior v132 candidate was the same size, SHA `9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a`.
+- An independent numpy bytewise comparison found **exactly 16 differing bytes**, restricted to offsets **16,131,152–16,131,169**, all within a same-length 18-character string field: `GBA_UpVideoSetting` → `ShowCommandlet    ` (four trailing spaces). The entire remainder of the ~104 MB binary is identical to the v132 candidate.
+- **No attempt was made to revert, overwrite, or reinterpret this separately installed custom patch.** The installer guard was updated to require precisely the custom SHA above, and to save a separate verified snapshot before applying v138. It checks the custom native file again after installation and on restore. An unauthorized further native change will fail future preflight.
+
+The corrected installer was tested in read-only `--preflight` and returned `CUSTOM_UTGAME_PINNED_AND_WILL_NOT_BE_MODIFIED`, `V138_PREFLIGHT_SHA_PASS_CONFIG_PLUS_FRIENDS_UI`, and `READ_ONLY_NO_FILE_WRITES`. With the user's already-explicit instruction **"ok do it"**, the game and launcher were reconfirmed closed, and the guarded `--install --user-approved-install` completed with **exit code 0**. Its log confirmed independent backups of **all three** files and the installation of **only the two intended** files:
+
+`NEW_CUSTOM_UTGAME_BACKUP_VERIFIED_NO_NATIVE_GAME_WRITE`, `NEW_BACKUP_VERIFIED ui`, `NEW_BACKUP_VERIFIED config`, `V138_INSTALLED_TWO_FILES_AND_VERIFIED_VISUAL_QA_PENDING`.
+
+A separate post-install verification script then read all files independently:
+
+| File / status | SHA-256 | Verified bytes |
+| --- | --- | ---: |
+| **Installed v138 UI UPK** `TGUI_Movies_NewUI.upk` | `c80c70a60f6db8bf3390ab01e61f758aa5f5897b63c4e77cd02494c2af133b96` | 203,473,453 |
+| **v137 UI backup** `NZQQ_v138_Backups/TGUI_Movies_NewUI_pre_v138.upk` | `b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120` | 203,473,453 |
+| **Installed v138 `DefaultUI.ini`** | `919944ad07abdc623d72ae4bf9c70db5cf1c2774a9f2110ccd345ed61da2d0d7` | 89,844 |
+| **Original config backup** `NZQQ_v138_Backups/DefaultUI_pre_v138.ini` | `8cfe99cf6c07b9c9a6174672b07c61e2ccd56d84f758568bf20d2879eb76f8d8` | 89,844 |
+| **Installed custom `UTGame.u` (untouched)** | `313ad7e65ee871f177d74efb63de360775a4b049025fd26205d15b0dfb2535a1` | 103,963,014 |
+| **Custom native backup** `NZQQ_v138_Backups/UTGame_custom_pre_v138.u` | Same `313ad7e6…2535a1` | 103,963,014 |
+| **Unchanged rank catalog** `DefaultRankData.ini` | `4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa` | 3,108 |
+
+`NZQQ_v138_Backups/v138_install_manifest.json` independently verified as `version=138`, `state=installed_pre_visual_QA`. No TGame/WeGame process was running at the end of the post-install check. Updated installer source is committed in this PR; the installed user-custom native bytes are **not** committed.
+
+**Current state: v138 installed and checksum-verified; live rendering/behavior is pending user screenshots.** Test the **five** Prep tab labels (Hunt, Tower, Steel, Skill, Mut.) and the two shortened Friends → Setup headers (Setup, Alerts). The **sixth Prep Pet Awakening tab**, the **two Gifts tabs** and **Friends `Mk` heading** were not modified in this release and may still need fixing. All earlier v137 Members/Friends improvements, v130 Rank Chart GFX and rank catalog should be regression checked. `--restore` requires closed TGame/WeGame and restores the previous v137 UI UPK and original config **without touching custom UTGame.u**. Keep the PR draft until screenshots.
