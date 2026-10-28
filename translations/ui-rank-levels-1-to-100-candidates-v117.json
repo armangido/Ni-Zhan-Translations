@@ -1,0 +1,813 @@
+{
+  "schema_version": 1,
+  "version": 117,
+  "date": "2026-10-28",
+  "scope": "Military Ranks popup, first five 20-rank tabs and sixth rebirth-medal tab",
+  "status": "Screenshots and read-only decoded source inventory; all English names candidate-only; no game patch",
+  "source": {
+    "file": "TGame/Config/DefaultRankData.ini",
+    "format": "F4 AES-ECB + zlib; original Chinese text encoded GBK",
+    "source_record_count": 201,
+    "rank_records_for_pages_1_to_5": 100,
+    "level_range": [
+      1,
+      100
+    ],
+    "notes": "Source decoded in memory from installed client and matched to user screenshots; active rendered field binding needs validation. Updating RankName would affect any game UI reading the shared rank catalog. Never overwrite without backups and source hash checks."
+  },
+  "pages": [
+    {
+      "tab": 1,
+      "levels": "1–20",
+      "suggested_label": "1–20"
+    },
+    {
+      "tab": 2,
+      "levels": "21–40",
+      "suggested_label": "21–40"
+    },
+    {
+      "tab": 3,
+      "levels": "41–60",
+      "suggested_label": "41–60"
+    },
+    {
+      "tab": 4,
+      "levels": "61–80",
+      "suggested_label": "61–80"
+    },
+    {
+      "tab": 5,
+      "levels": "81–100",
+      "suggested_label": "81–100"
+    },
+    {
+      "tab": 6,
+      "levels": "Rebirth / post-level-100",
+      "suggested_label": "Rebirth"
+    }
+  ],
+  "rendered_issues": [
+    {
+      "type": "overlap",
+      "screen": "Header",
+      "visible": "Char. Info + Military Ranks overlap",
+      "candidate": "Place modal heading clear of underlying Character Information title"
+    },
+    {
+      "type": "placeholder",
+      "screen": "Header",
+      "visible": "RANK RANK",
+      "candidate": "Rank Overview",
+      "source_evidence": "UTF-8 TGUI_Movies_NewUI.upk offset 1732421"
+    },
+    {
+      "type": "clipping",
+      "screen": "Tab 1",
+      "visible": "New recruit, no",
+      "candidate": "1–20"
+    },
+    {
+      "type": "dummy_text",
+      "screen": "Tabs 2–5",
+      "visible": "一级页标",
+      "candidate": "Per-page level ranges; exact binding unknown"
+    },
+    {
+      "type": "undefined",
+      "screen": "Tabs 4–6 before switching",
+      "visible": "undefined",
+      "candidate": "Repair actual tab-binding names, not literal global 'undefined' replacement"
+    },
+    {
+      "type": "dummy_text",
+      "screen": "Tab 6 after switching",
+      "visible": "一二三四",
+      "candidate": "Rebirth"
+    },
+    {
+      "type": "chinese",
+      "screen": "Ranks 1–100",
+      "visible": "100 rank names in Chinese",
+      "candidate": "See exact level-to-level candidates"
+    },
+    {
+      "type": "chinese",
+      "screen": "10 rebirth medals",
+      "visible": "黑铁大元帅...三军大统帅",
+      "candidate": "Use existing v103 10-medal glossary; not these rank records"
+    },
+    {
+      "type": "clipping",
+      "screen": "Rebirth tab text",
+      "visible": "After reaching level 100... obtain",
+      "candidate": "Inspect and resize/shorten description, preserving original meaning"
+    }
+  ],
+  "rank_card_candidates": [
+    {
+      "level": 1,
+      "source_chinese": "新兵",
+      "full_english_candidate": "Recruit",
+      "card_label_candidate": "Recruit",
+      "terminology_verified": true
+    },
+    {
+      "level": 2,
+      "source_chinese": "二等兵一级",
+      "full_english_candidate": "Private 2nd Class, Grade 1",
+      "card_label_candidate": "Pvt. 2nd I",
+      "terminology_verified": true
+    },
+    {
+      "level": 3,
+      "source_chinese": "二等兵二级",
+      "full_english_candidate": "Private 2nd Class, Grade 2",
+      "card_label_candidate": "Pvt. 2nd II",
+      "terminology_verified": true
+    },
+    {
+      "level": 4,
+      "source_chinese": "一等兵一级",
+      "full_english_candidate": "Private 1st Class, Grade 1",
+      "card_label_candidate": "Pvt. 1st I",
+      "terminology_verified": true
+    },
+    {
+      "level": 5,
+      "source_chinese": "一等兵二级",
+      "full_english_candidate": "Private 1st Class, Grade 2",
+      "card_label_candidate": "Pvt. 1st II",
+      "terminology_verified": true
+    },
+    {
+      "level": 6,
+      "source_chinese": "一等兵三级",
+      "full_english_candidate": "Private 1st Class, Grade 3",
+      "card_label_candidate": "Pvt. 1st III",
+      "terminology_verified": true
+    },
+    {
+      "level": 7,
+      "source_chinese": "高级军士一级",
+      "full_english_candidate": "Senior Soldier, Grade 1",
+      "card_label_candidate": "Sr. Soldier I",
+      "terminology_verified": true
+    },
+    {
+      "level": 8,
+      "source_chinese": "高级军士二级",
+      "full_english_candidate": "Senior Soldier, Grade 2",
+      "card_label_candidate": "Sr. Soldier II",
+      "terminology_verified": true
+    },
+    {
+      "level": 9,
+      "source_chinese": "高级军士三级",
+      "full_english_candidate": "Senior Soldier, Grade 3",
+      "card_label_candidate": "Sr. Soldier III",
+      "terminology_verified": true
+    },
+    {
+      "level": 10,
+      "source_chinese": "初阶军士长一级",
+      "full_english_candidate": "Junior Sergeant Major, Grade 1",
+      "card_label_candidate": "Jr. Sgt. Maj. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 11,
+      "source_chinese": "初阶军士长二级",
+      "full_english_candidate": "Junior Sergeant Major, Grade 2",
+      "card_label_candidate": "Jr. Sgt. Maj. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 12,
+      "source_chinese": "初阶军士长三级",
+      "full_english_candidate": "Junior Sergeant Major, Grade 3",
+      "card_label_candidate": "Jr. Sgt. Maj. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 13,
+      "source_chinese": "中阶军士长一级",
+      "full_english_candidate": "Intermediate Sergeant Major, Grade 1",
+      "card_label_candidate": "Mid. Sgt. Maj. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 14,
+      "source_chinese": "中阶军士长二级",
+      "full_english_candidate": "Intermediate Sergeant Major, Grade 2",
+      "card_label_candidate": "Mid. Sgt. Maj. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 15,
+      "source_chinese": "中阶军士长三级",
+      "full_english_candidate": "Intermediate Sergeant Major, Grade 3",
+      "card_label_candidate": "Mid. Sgt. Maj. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 16,
+      "source_chinese": "高阶军士长一级",
+      "full_english_candidate": "Senior Sergeant Major, Grade 1",
+      "card_label_candidate": "Sr. Sgt. Maj. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 17,
+      "source_chinese": "高阶军士长二级",
+      "full_english_candidate": "Senior Sergeant Major, Grade 2",
+      "card_label_candidate": "Sr. Sgt. Maj. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 18,
+      "source_chinese": "高阶军士长三级",
+      "full_english_candidate": "Senior Sergeant Major, Grade 3",
+      "card_label_candidate": "Sr. Sgt. Maj. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 19,
+      "source_chinese": "高阶军士长四级",
+      "full_english_candidate": "Senior Sergeant Major, Grade 4",
+      "card_label_candidate": "Sr. Sgt. Maj. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 20,
+      "source_chinese": "下士一级",
+      "full_english_candidate": "Corporal, Grade 1",
+      "card_label_candidate": "Cpl. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 21,
+      "source_chinese": "下士二级",
+      "full_english_candidate": "Corporal, Grade 2",
+      "card_label_candidate": "Cpl. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 22,
+      "source_chinese": "下士三级",
+      "full_english_candidate": "Corporal, Grade 3",
+      "card_label_candidate": "Cpl. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 23,
+      "source_chinese": "中士一级",
+      "full_english_candidate": "Sergeant, Grade 1",
+      "card_label_candidate": "Sgt. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 24,
+      "source_chinese": "中士二级",
+      "full_english_candidate": "Sergeant, Grade 2",
+      "card_label_candidate": "Sgt. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 25,
+      "source_chinese": "中士三级",
+      "full_english_candidate": "Sergeant, Grade 3",
+      "card_label_candidate": "Sgt. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 26,
+      "source_chinese": "上士一级",
+      "full_english_candidate": "Staff Sergeant, Grade 1",
+      "card_label_candidate": "Staff Sgt. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 27,
+      "source_chinese": "上士二级",
+      "full_english_candidate": "Staff Sergeant, Grade 2",
+      "card_label_candidate": "Staff Sgt. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 28,
+      "source_chinese": "上士三级",
+      "full_english_candidate": "Staff Sergeant, Grade 3",
+      "card_label_candidate": "Staff Sgt. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 29,
+      "source_chinese": "上士四级",
+      "full_english_candidate": "Staff Sergeant, Grade 4",
+      "card_label_candidate": "Staff Sgt. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 30,
+      "source_chinese": "准士官长一级",
+      "full_english_candidate": "Warrant Sergeant Major, Grade 1",
+      "card_label_candidate": "Warrant Sgt. I",
+      "terminology_verified": false
+    },
+    {
+      "level": 31,
+      "source_chinese": "准士官长二级",
+      "full_english_candidate": "Warrant Sergeant Major, Grade 2",
+      "card_label_candidate": "Warrant Sgt. II",
+      "terminology_verified": false
+    },
+    {
+      "level": 32,
+      "source_chinese": "准士官长三级",
+      "full_english_candidate": "Warrant Sergeant Major, Grade 3",
+      "card_label_candidate": "Warrant Sgt. III",
+      "terminology_verified": false
+    },
+    {
+      "level": 33,
+      "source_chinese": "士官长一级",
+      "full_english_candidate": "Sergeant Major, Grade 1",
+      "card_label_candidate": "Sgt. Maj. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 34,
+      "source_chinese": "士官长二级",
+      "full_english_candidate": "Sergeant Major, Grade 2",
+      "card_label_candidate": "Sgt. Maj. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 35,
+      "source_chinese": "士官长三级",
+      "full_english_candidate": "Sergeant Major, Grade 3",
+      "card_label_candidate": "Sgt. Maj. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 36,
+      "source_chinese": "高级士官长一级",
+      "full_english_candidate": "Senior Sergeant Major, Grade 1",
+      "card_label_candidate": "Sr. Sgt. Maj. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 37,
+      "source_chinese": "高级士官长二级",
+      "full_english_candidate": "Senior Sergeant Major, Grade 2",
+      "card_label_candidate": "Sr. Sgt. Maj. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 38,
+      "source_chinese": "高级士官长三级",
+      "full_english_candidate": "Senior Sergeant Major, Grade 3",
+      "card_label_candidate": "Sr. Sgt. Maj. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 39,
+      "source_chinese": "高级士官长四级",
+      "full_english_candidate": "Senior Sergeant Major, Grade 4",
+      "card_label_candidate": "Sr. Sgt. Maj. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 40,
+      "source_chinese": "少尉一级",
+      "full_english_candidate": "Second Lieutenant, Grade 1",
+      "card_label_candidate": "2nd Lt. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 41,
+      "source_chinese": "少尉二级",
+      "full_english_candidate": "Second Lieutenant, Grade 2",
+      "card_label_candidate": "2nd Lt. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 42,
+      "source_chinese": "少尉三级",
+      "full_english_candidate": "Second Lieutenant, Grade 3",
+      "card_label_candidate": "2nd Lt. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 43,
+      "source_chinese": "中尉一级",
+      "full_english_candidate": "First Lieutenant, Grade 1",
+      "card_label_candidate": "1st Lt. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 44,
+      "source_chinese": "中尉二级",
+      "full_english_candidate": "First Lieutenant, Grade 2",
+      "card_label_candidate": "1st Lt. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 45,
+      "source_chinese": "中尉三级",
+      "full_english_candidate": "First Lieutenant, Grade 3",
+      "card_label_candidate": "1st Lt. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 46,
+      "source_chinese": "上尉一级",
+      "full_english_candidate": "Captain, Grade 1",
+      "card_label_candidate": "Capt. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 47,
+      "source_chinese": "上尉二级",
+      "full_english_candidate": "Captain, Grade 2",
+      "card_label_candidate": "Capt. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 48,
+      "source_chinese": "上尉三级",
+      "full_english_candidate": "Captain, Grade 3",
+      "card_label_candidate": "Capt. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 49,
+      "source_chinese": "上尉四级",
+      "full_english_candidate": "Captain, Grade 4",
+      "card_label_candidate": "Capt. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 50,
+      "source_chinese": "少校一级",
+      "full_english_candidate": "Major, Grade 1",
+      "card_label_candidate": "Maj. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 51,
+      "source_chinese": "少校二级",
+      "full_english_candidate": "Major, Grade 2",
+      "card_label_candidate": "Maj. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 52,
+      "source_chinese": "少校三级",
+      "full_english_candidate": "Major, Grade 3",
+      "card_label_candidate": "Maj. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 53,
+      "source_chinese": "少校四级",
+      "full_english_candidate": "Major, Grade 4",
+      "card_label_candidate": "Maj. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 54,
+      "source_chinese": "少校五级",
+      "full_english_candidate": "Major, Grade 5",
+      "card_label_candidate": "Maj. V",
+      "terminology_verified": true
+    },
+    {
+      "level": 55,
+      "source_chinese": "中校一级",
+      "full_english_candidate": "Lieutenant Colonel, Grade 1",
+      "card_label_candidate": "Lt. Col. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 56,
+      "source_chinese": "中校二级",
+      "full_english_candidate": "Lieutenant Colonel, Grade 2",
+      "card_label_candidate": "Lt. Col. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 57,
+      "source_chinese": "中校三级",
+      "full_english_candidate": "Lieutenant Colonel, Grade 3",
+      "card_label_candidate": "Lt. Col. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 58,
+      "source_chinese": "中校四级",
+      "full_english_candidate": "Lieutenant Colonel, Grade 4",
+      "card_label_candidate": "Lt. Col. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 59,
+      "source_chinese": "中校五级",
+      "full_english_candidate": "Lieutenant Colonel, Grade 5",
+      "card_label_candidate": "Lt. Col. V",
+      "terminology_verified": true
+    },
+    {
+      "level": 60,
+      "source_chinese": "上校一级",
+      "full_english_candidate": "Colonel, Grade 1",
+      "card_label_candidate": "Col. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 61,
+      "source_chinese": "上校二级",
+      "full_english_candidate": "Colonel, Grade 2",
+      "card_label_candidate": "Col. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 62,
+      "source_chinese": "上校三级",
+      "full_english_candidate": "Colonel, Grade 3",
+      "card_label_candidate": "Col. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 63,
+      "source_chinese": "上校四级",
+      "full_english_candidate": "Colonel, Grade 4",
+      "card_label_candidate": "Col. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 64,
+      "source_chinese": "上校五级",
+      "full_english_candidate": "Colonel, Grade 5",
+      "card_label_candidate": "Col. V",
+      "terminology_verified": true
+    },
+    {
+      "level": 65,
+      "source_chinese": "大校一级",
+      "full_english_candidate": "Senior Colonel, Grade 1",
+      "card_label_candidate": "Sr. Col. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 66,
+      "source_chinese": "大校二级",
+      "full_english_candidate": "Senior Colonel, Grade 2",
+      "card_label_candidate": "Sr. Col. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 67,
+      "source_chinese": "大校三级",
+      "full_english_candidate": "Senior Colonel, Grade 3",
+      "card_label_candidate": "Sr. Col. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 68,
+      "source_chinese": "大校四级",
+      "full_english_candidate": "Senior Colonel, Grade 4",
+      "card_label_candidate": "Sr. Col. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 69,
+      "source_chinese": "大校五级",
+      "full_english_candidate": "Senior Colonel, Grade 5",
+      "card_label_candidate": "Sr. Col. V",
+      "terminology_verified": true
+    },
+    {
+      "level": 70,
+      "source_chinese": "准将一级",
+      "full_english_candidate": "Brigadier General, Grade 1",
+      "card_label_candidate": "Brig. Gen. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 71,
+      "source_chinese": "准将二级",
+      "full_english_candidate": "Brigadier General, Grade 2",
+      "card_label_candidate": "Brig. Gen. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 72,
+      "source_chinese": "准将三级",
+      "full_english_candidate": "Brigadier General, Grade 3",
+      "card_label_candidate": "Brig. Gen. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 73,
+      "source_chinese": "准将四级",
+      "full_english_candidate": "Brigadier General, Grade 4",
+      "card_label_candidate": "Brig. Gen. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 74,
+      "source_chinese": "准将五级",
+      "full_english_candidate": "Brigadier General, Grade 5",
+      "card_label_candidate": "Brig. Gen. V",
+      "terminology_verified": true
+    },
+    {
+      "level": 75,
+      "source_chinese": "少将一级",
+      "full_english_candidate": "Major General, Grade 1",
+      "card_label_candidate": "Maj. Gen. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 76,
+      "source_chinese": "少将二级",
+      "full_english_candidate": "Major General, Grade 2",
+      "card_label_candidate": "Maj. Gen. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 77,
+      "source_chinese": "少将三级",
+      "full_english_candidate": "Major General, Grade 3",
+      "card_label_candidate": "Maj. Gen. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 78,
+      "source_chinese": "少将四级",
+      "full_english_candidate": "Major General, Grade 4",
+      "card_label_candidate": "Maj. Gen. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 79,
+      "source_chinese": "少将五级",
+      "full_english_candidate": "Major General, Grade 5",
+      "card_label_candidate": "Maj. Gen. V",
+      "terminology_verified": true
+    },
+    {
+      "level": 80,
+      "source_chinese": "中将一级",
+      "full_english_candidate": "Lieutenant General, Grade 1",
+      "card_label_candidate": "Lt. Gen. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 81,
+      "source_chinese": "中将二级",
+      "full_english_candidate": "Lieutenant General, Grade 2",
+      "card_label_candidate": "Lt. Gen. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 82,
+      "source_chinese": "中将三级",
+      "full_english_candidate": "Lieutenant General, Grade 3",
+      "card_label_candidate": "Lt. Gen. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 83,
+      "source_chinese": "中将四级",
+      "full_english_candidate": "Lieutenant General, Grade 4",
+      "card_label_candidate": "Lt. Gen. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 84,
+      "source_chinese": "中将五级",
+      "full_english_candidate": "Lieutenant General, Grade 5",
+      "card_label_candidate": "Lt. Gen. V",
+      "terminology_verified": true
+    },
+    {
+      "level": 85,
+      "source_chinese": "上将一级",
+      "full_english_candidate": "General, Grade 1",
+      "card_label_candidate": "Gen. I",
+      "terminology_verified": true
+    },
+    {
+      "level": 86,
+      "source_chinese": "上将二级",
+      "full_english_candidate": "General, Grade 2",
+      "card_label_candidate": "Gen. II",
+      "terminology_verified": true
+    },
+    {
+      "level": 87,
+      "source_chinese": "上将三级",
+      "full_english_candidate": "General, Grade 3",
+      "card_label_candidate": "Gen. III",
+      "terminology_verified": true
+    },
+    {
+      "level": 88,
+      "source_chinese": "上将四级",
+      "full_english_candidate": "General, Grade 4",
+      "card_label_candidate": "Gen. IV",
+      "terminology_verified": true
+    },
+    {
+      "level": 89,
+      "source_chinese": "上将五级",
+      "full_english_candidate": "General, Grade 5",
+      "card_label_candidate": "Gen. V",
+      "terminology_verified": true
+    },
+    {
+      "level": 90,
+      "source_chinese": "一星元帅",
+      "full_english_candidate": "1-Star Marshal",
+      "card_label_candidate": "1★ Marshal",
+      "terminology_verified": true
+    },
+    {
+      "level": 91,
+      "source_chinese": "二星元帅",
+      "full_english_candidate": "2-Star Marshal",
+      "card_label_candidate": "2★ Marshal",
+      "terminology_verified": true
+    },
+    {
+      "level": 92,
+      "source_chinese": "三星元帅",
+      "full_english_candidate": "3-Star Marshal",
+      "card_label_candidate": "3★ Marshal",
+      "terminology_verified": true
+    },
+    {
+      "level": 93,
+      "source_chinese": "四星元帅",
+      "full_english_candidate": "4-Star Marshal",
+      "card_label_candidate": "4★ Marshal",
+      "terminology_verified": true
+    },
+    {
+      "level": 94,
+      "source_chinese": "五星元帅",
+      "full_english_candidate": "5-Star Marshal",
+      "card_label_candidate": "5★ Marshal",
+      "terminology_verified": true
+    },
+    {
+      "level": 95,
+      "source_chinese": "一星元勋",
+      "full_english_candidate": "1-Star Eminence",
+      "card_label_candidate": "1★ Eminence",
+      "terminology_verified": false
+    },
+    {
+      "level": 96,
+      "source_chinese": "二星元勋",
+      "full_english_candidate": "2-Star Eminence",
+      "card_label_candidate": "2★ Eminence",
+      "terminology_verified": false
+    },
+    {
+      "level": 97,
+      "source_chinese": "三星元勋",
+      "full_english_candidate": "3-Star Eminence",
+      "card_label_candidate": "3★ Eminence",
+      "terminology_verified": false
+    },
+    {
+      "level": 98,
+      "source_chinese": "四星元勋",
+      "full_english_candidate": "4-Star Eminence",
+      "card_label_candidate": "4★ Eminence",
+      "terminology_verified": false
+    },
+    {
+      "level": 99,
+      "source_chinese": "五星元勋",
+      "full_english_candidate": "5-Star Eminence",
+      "card_label_candidate": "5★ Eminence",
+      "terminology_verified": false
+    },
+    {
+      "level": 100,
+      "source_chinese": "大统帅",
+      "full_english_candidate": "Grand Commander",
+      "card_label_candidate": "Commander",
+      "terminology_verified": true
+    }
+  ],
+  "prior_medal_glossary": "translations/releases/v103-rank-chart-audit.md",
+  "source_warning": "Names and compact field aliases are NOT yet visually tested, especially 准士官长 and 元勋 terminology.",
+  "operations": [],
+  "game_files_modified": false
+}
