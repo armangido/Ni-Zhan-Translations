@@ -198,3 +198,12 @@ The installer has mutually exclusive `--preflight`, `--install`, `--restore` mod
 **Next step for user:** launch Ni Zhan, open Character Info → Military Ranks, and inspect all six captions, rank pages 1–100 and rebirth page; report screenshot or visible text and any issues. Also spot-check `Heroine (Std.)` and translated rank names. The existing `Char. Info` title overlap and `Rank Info` rendering issues are separate and not fixed here.
 
 **Release state:** v130 is **installed and checksum-verified but not live-QA approved**. PR remains **draft/unmerged** until gameplay screens confirm the result. Do not claim the graphical defect is fixed solely from the static check.
+
+
+## 2026-10-28 live screenshot QA — tab caption goal achieved
+
+The user launched the game after the v130 guarded install and supplied a screenshot of Character Info → Military Ranks with the **Rebirth tab selected**. The screenshot visibly confirms **all six tab captions** (`1-20`, `21-40`, `41-60`, `61-80`, `81-100`, `Rebirth`) with **no `undefined`**, along with a functioning ten-medal Rebirth grid and an OK button. The user independently reports **levels 1–100 are fine**. This establishes **v130 tab-caption visual QA passed**; it does not prove every subpage click was individually re-tested.
+
+**New, separate v131 issue:** ten medal names below the rebirth icons remain Chinese. Read-only F4/GBK source tracing confirms these are 100 `RankDatas` records at levels **101–200** inside `Config/DefaultRankData.ini`, grouped ten per title. They must not be patched again in the active GFX UI or by replacing `undefined`. Separate v131 source-only translation work follows. The old `Char. Info` overlay and tight `Rank Info` spacing are still visually present and remain outside the v130 tab-label scope.
+
+No screenshot binary or proprietary asset has been committed to this PR.
