@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "version": 114,
+  "screen": "Character Information > PvP Mode and PvE Mode",
+  "source": "Two user-supplied in-game screenshots, 2026-10-28; client running with v108/v112 translations",
+  "status": "Screenshot reviewed; source candidates scanned read-only; no new installation",
+  "verified_english_in_game": [
+    "Char. Info",
+    "ROLEINFORMATION",
+    "Rank Chart",
+    "Profile Card",
+    "Competitive Stats",
+    "Mode Stats",
+    "Melee Kills",
+    "Teamkills",
+    "DC Rate",
+    "Iron Guard",
+    "PvP Mode",
+    "PvE Mode",
+    "Tower Defense",
+    "Fun Defense",
+    "Endless Defense",
+    "Survival",
+    "Base Defense",
+    "Extermination"
+  ],
+  "untranslated": [
+    {
+      "source_chinese": "成就",
+      "screen": "Left-side button in PvP and PvE",
+      "proposed_english": "Achievements",
+      "compact_candidate": "Achievements",
+      "source_status": "Many UI occurrences; not uniquely tied to button"
+    },
+    {
+      "source_chinese": "显示天梯赛等级",
+      "screen": "Upper-right Character Info checkbox",
+      "proposed_english": "Show Ranked Level",
+      "compact_candidate": "Rank Display",
+      "source_status": "Two occurrences in TGUI_Movies_NewUI.upk; 37433030 has nearby labelID; active label unverified"
+    },
+    {
+      "source_chinese": "胜率",
+      "screen": "PvP mode-stat table last column",
+      "proposed_english": "Win Rate",
+      "compact_candidate": "Win %",
+      "source_status": "Five occurrences in TGUI_Movies_NewUI.upk; active text unverified"
+    },
+    {
+      "source_chinese": "纷争",
+      "screen": "PvE Weeping Castle third difficulty column",
+      "proposed_english": null,
+      "translation_candidates": [
+        "Strife",
+        "Conflict"
+      ],
+      "compact_candidate": null,
+      "source_status": "Multiple occurrences; verify official gameplay nomenclature"
+    },
+    {
+      "source_chinese": "大统帅",
+      "screen": "Current rank title near progress bar",
+      "proposed_english": null,
+      "source_status": "Dynamic rank source not confirmed"
+    },
+    {
+      "source_chinese": "黑铁大元帅",
+      "screen": "Orange highlighted rank title",
+      "proposed_english": null,
+      "source_status": "Dynamic rank title requires rank glossary"
+    }
+  ],
+  "fit_issues": [
+    {
+      "current": "Hide Clan Na",
+      "intended": "Hide Clan Name",
+      "suggested": "Hide Clan",
+      "location": "Top checkbox",
+      "type": "clipped"
+    },
+    {
+      "current": "Show Match Priva",
+      "intended": "Show Match Privacy",
+      "suggested": "Match Privacy",
+      "location": "Top checkbox",
+      "type": "clipped"
+    },
+    {
+      "current": "Versus Mod",
+      "intended": "Versus Mode",
+      "suggested": "Versus",
+      "location": "PvP tab bar",
+      "type": "clipped"
+    },
+    {
+      "current": "Ranked Stat",
+      "intended": "Ranked Stats",
+      "suggested": "Ranked",
+      "location": "PvP tab bar",
+      "type": "clipped"
+    },
+    {
+      "current": "New Ranked",
+      "intended": "New Ranked",
+      "suggested": "New Rank",
+      "location": "PvP tab bar",
+      "type": "crowded"
+    },
+    {
+      "current": "Weeping Castl",
+      "intended": "Weeping Castle",
+      "suggested": "Weeping Castle",
+      "location": "PvE header",
+      "type": "clipped"
+    },
+    {
+      "current": "Classic / Zombie PvE / All",
+      "intended": "Classic / Zombie PvE / All",
+      "suggested": "Compact categories only after verifying meaning",
+      "location": "Left vertical mode bar",
+      "type": "letter-by-letter wrapping"
+    }
+  ],
+  "preserve": [
+    "Other correctly displayed English statistics",
+    "Numerical values and XP",
+    "English PvE mode labels",
+    "Corrected ROLEINFORMATION subtitle"
+  ],
+  "source_notes": {
+    "scanned_read_only": [
+      "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "CookedPC/UI/TGUI_Movies.upk",
+      "CookedPC/UI/TGUI_NewMovies.upk",
+      "CookedPC/TGameGfxUI.u",
+      "CookedPC/TGameGfxUI_New.u"
+    ],
+    "examples": [
+      {
+        "file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+        "term": "显示天梯赛等级",
+        "offsets": [
+          37145049,
+          37433030
+        ],
+        "note": "Second has nearby labelID but live routing unknown"
+      },
+      {
+        "file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+        "term": "胜率",
+        "offsets": [
+          37171437,
+          37207247,
+          37224954,
+          37417771,
+          37417803
+        ],
+        "note": "Do not globally replace"
+      },
+      {
+        "file": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+        "term": "纷争",
+        "offsets": [
+          36089957,
+          37189957
+        ],
+        "note": "Meaning unverified"
+      }
+    ]
+  },
+  "verified_v72": [
+    {
+      "source": "成就",
+      "english": "Achievements",
+      "file": "translations/English-Translations-v72-part-02.json"
+    }
+  ],
+  "operations": [],
+  "game_modified": false,
+  "testing": "PvP and PvE screenshot coverage complete; next Mutation and Imprint"
+}

@@ -174,3 +174,7 @@ The [v112 Skills-name installer](tools/legacy-installers/v112/nzqq_skills_short_
 ## v113 — One-session ready UI batch installer
 
 For fewer game restarts, use [v113 single-command runner](tools/legacy-installers/v113/nzqq_apply_ready_once_v113.py) or [Windows launcher](tools/legacy-installers/v113/Run_NZQQ_All_Ready_v113.cmd). It runs **both ready-but-uninstalled patches v108 + v112** after an all-or-nothing read-only preflight, with existing backup/restore guards and best-effort rollback if installation fails. It **leaves installed v111 untouched**. [Usage and limitations](translations/releases/v113-one-session-batch-installer.md). Tested via read-only scans and five synthetic orchestrator tests; **not yet applied in-game**. Outstanding Chinese Skills tabs, graphics and layout fixes remain pending.
+
+## v114 — Character Information PvP/PvE screenshots
+
+The [v114 Character Information follow-up](translations/releases/v114-character-info-pvp-pve-followup.md) verifies that the installed v108 title, subtitle typo fix and many stats render correctly in live PvP/PvE screenshots. It documents six remaining Chinese labels (including Achievements, Ranked Level checkbox, Win Rate and unresolved rank/difficulty terms) and seven English clipping/wrapping issues. An [exact-string read-only scanner](tools/legacy-installers/v114/nzqq_character_info_residual_scan_v114.py) and [structured candidates](translations/ui-character-info-residual-candidates-v114.json) are included. **No new patch was applied; continue collecting screenshots in the same game session.**
