@@ -39,6 +39,8 @@ The installed `CookedPC/TGameGfxUI.u` (15,396,332 bytes, SHA-256 `03574ac45065f6
 - `Military Ranks` overlaps the parent `Char. Info` title. This needs modal/parent visibility or geometry tracing; string edits alone are not a demonstrated fix.
 - The exact `Rank Info` text exists at the guarded v119 patch location, **absolute byte offset 1,732,421**, while the screenshot shows `RankInfo` visually. Do not assume a missing source space. Investigate renderer/font/spacing/text-field geometry.
 
+## Original pre-disassembly checklist (see follow-up results below)
+
 ## Required proof before a v130 installer
 
 1. Extract `AllRank_New.swf` into **local-only** GFX inspection storage and disassemble the specific `PageBtnOne`...`PageBtnSix` label-assignment methods. Identify whether each label reads an array index, object property, native callback argument, or test-data fallback. Never commit extracted proprietary GFX or UPK binaries.
@@ -48,3 +50,49 @@ The installed `CookedPC/TGameGfxUI.u` (15,396,332 bytes, SHA-256 `03574ac45065f6
 5. For any eventual binary edit, require the **complete exact currently installed UPK hash**, resource-boundary checks, reversible backups, read-only scan, synthetic apply/restore tests, explicit game-closed guard, and separate in-game screenshots.
 
 **Decision: source finding only.** No `undefined` replacement, `RankClass` patch, game patch, restoration, or executable delivered. Preserve installed v108/v111/v112/v119/v120/v122/v127 and v128 backup chain.
+
+## v130 follow-up: decompiled ActionScript and layout — binding confirmed
+
+**Source of evidence:** the exact pinned 111,058-byte `AllRank_New.swf` was exported to a *local-only* `Downloads/NZQQ_v130_Rank_Inspection` folder after SHA-256 validation, using FFDec 26.3.0 already present on the authorized Windows PC. FFDec produced 109 ActionScript export entries and a local-only XML structure export. Neither the extracted GFX, XML, nor decompiled game source has been pushed to GitHub; only narrow source-derived observations follow. Original installed UPK was opened **read-only**, not re-packed or edited.
+
+### Runtime order and confirmed tab setter
+
+The frame-1 `DoAction` script defines `RankClass = new Array()` and `bIsTest = false`. The `onLoad` handler wires button clicks and calls `OnInitialize()`. That method first makes `flash.external.ExternalInterface.call(MovieName + ":AS_NotifyLoaded")`, where `MovieName = "AllRank_New"`. It conditionally calls `InitTestData()` **only if** `bIsTest` is true, then directly assigns six labels:
+
+~~~actionscript
+PageBtnOne.label = RankClass[0];
+PageBtnTwo.label = RankClass[1];
+// same pattern for indices 2, 3, 4
+PageBtnSix.label = RankClass[5];
+~~~
+
+There is **no defined-item check, text fallback, or caption refresh** in the identified movie's frame-1 code. The only RankClass assignments within this decompiled frame are inside the *disabled* `InitTestData()` branch, where the six Chinese class names are test data along with synthetic rank lists and awards. **Never turn on `bIsTest`: it would replace real rank/reward display data with test fixtures.**
+
+`OnPageBtnOneClicked` through `OnPageBtnFiveClicked` each use `RankListDatas.slice(...)` with `PageNum = 20`; `OnPageBtnSixClicked` switches to `ShowReBornRankList()` and `ReBornRankListDatas`. The existing six-page controls are functional independently of the tab caption text. The decompiled imported `gfx.controls.Button` label setter stores the assigned value and places it into `textField.text` when initialized; it contains **no undefined/null normalization**. These code paths explain how missing array elements may appear as `undefined` on buttons, though they do **not** establish why the native caller has not furnished all six values.
+
+The external `AllRank_New:AS_NotifyLoaded` callback is the high-priority native data handoff to trace. The script's synchronous notification then immediate indexing also admits a **timing** problem as an alternative to **missing/malformed host data**; either explanation remains hypothetical until a native trace confirms the actual values and time of assignment.
+
+### Exact Scaleform placement (twips / 20 = local pixel coordinates)
+
+| Control | Display/script source | Local x | Local y | Detail |
+| --- | --- | ---: | ---: | --- |
+| `PageBtnOne` | imported `RadioButtonTab3` | 375 | 175 | depth 271, import from `../Library_New/NewLibrary.swf` |
+| `PageBtnTwo` | imported `RadioButtonTab3` | 559 | 175 | depth 276 |
+| `PageBtnThree` | imported `RadioButtonTab3` | 743 | 175 | depth 281 |
+| `PageBtnFour` | imported `RadioButtonTab3` | 927 | 175 | depth 286 |
+| `PageBtnFive` | imported `RadioButtonTab3` | 1111 | 175 | depth 291 |
+| `PageBtnSix` | local sprite `Button2222` | 1295 | 175 | depth 15, different control source |
+| `Military Ranks` (`TeamName_txt`, character 145) | local `DefineEditText` | 372 | 92 | source literal `Military Ranks    `; approx. 300px text bounds |
+| `Rank Info` (character 146) | local `DefineEditText` | 377 | 130 | source contains HTML with `<b>Rank Info</b>`; approx. 200px bounds |
+
+The chart's own title/subtitle are **distinct controls**. This movie does not itself identify the underlying Character Information `Char. Info` title or its modal visibility policy, so a full title-overlap fix requires examining the parent modal/scene hierarchy. `Rank Info` is in source with a space, HTML bold markup, letterSpacing 1.5, and `kerning="0"`; a missing byte is not the demonstrated problem. Tabs 1–5 are instances of externally imported `RadioButtonTab3`; exact text-field width must be checked in the imported asset before planning any geometry changes. The sixth tab is not the same sprite type.
+
+### Revised patch strategy
+
+1. **Now proven:** active movie, frame-1 label setters, lack of null guards and refresh, button event/page slicing, local placements, source of first five imported controls.
+2. **Still necessary:** identify the actual native `AS_NotifyLoaded` caller and the populated `RankClass` array length/contents at the first `OnInitialize`. Do not assert that the server is sending five null values from screenshots alone.
+3. **A promising scoped design, not yet implemented:** handle all six tab display captions at the verified frame-1 setter with compact deterministic per-tab fallbacks, while preserving the native data, click handlers, rank lists and awards. A source edit must first be proven reproducible on a **local-only cloned** GFX/UPK with exact binary guards and a restore plan. It may not be a safe fixed-size patch.
+4. For title overlap, resolve parent Character Information visibility/z-order on opening `AllRank_New`; do not alter shared `Char. Info` text or the already-working `Military Ranks` title blindly.
+5. For subtitle and tab widths, test the exact renderer/font and imported `RadioButtonTab3` bounds offline first.
+
+**Result:** Direct ActionScript binding proven; source-only documentation updated, **no live client patch**. All v122/v127 working translations retained.
