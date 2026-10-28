@@ -1,0 +1,62 @@
+# v137 — fix cropped “Members” caption at bottom left
+
+**Status: offline staged and independently verified; NOT installed or visually approved.** This extends v136 [PR #41](https://github.com/armangido/Ni-Zhan-Translations/pull/41), which is also uninstalled. The current installed game UI is still v132.
+
+## User screenshot and isolated source
+
+The user's screenshot shows the bottom-left **Members** button with its final **“s” clipped**, although the dark button area is considerably wider than the label. The adjacent **Friends** button appears fine. This is a localized text/padding issue, not an untranslated term.
+
+The source was verified in the `GeneralPlayerList` GFX already used by v136:
+
+- **Source bottom button:** `frame_1/PlaceObject2_730_ButtonFriend02_14/CLIPACTIONRECORD on(construct).as` has `labelID = "  Members   "`. The unique constructor action is **446 bytes**, with the padded text at **GFX offset 141,754**. The same caption appears within the current installed UI as expected.
+- **Separate popup title:** `frame_1/DoAction.as` includes `PlayedFriend.PanelName_txt.text = "  Members   "` at **GFX offset 100,353**. It is intentionally **not changed**, to avoid altering the popup heading or its independent layout.
+- **Adjacent Friends button:** `frame_1/PlaceObject2_730_ButtonFriend02_8` has `labelID = "  Friends   "`. It remains **completely unchanged**.
+- **Minimal candidate:** bottom-button `labelID` only: `"  Members   "` → `"Members     "`, both **12 bytes**. This removes the two leading spaces causing the baseline's right-shifted caption while preserving text, total string length, geometry, selected state, and click behavior. It is a **visual-fit hypothesis** until a client screenshot.
+
+## Offline structural verification
+
+The guarded script `tools/v137/nzqq_members_button_caption_offline_v137.py` starts with the SHA-pinned v136 Friends GFX and modifies one explicit string range only. The independent verifier `tools/v137/nzqq_verify_members_button_v137.py` passed:
+
+| Check | Original v136 Friends candidate | v137 Members-fit candidate |
+| --- | --- | --- |
+| Size | 385,448 bytes | **385,448 bytes** |
+| SHA-256 | `10447ce43060f05fe57b10ba38fa953801a4f8f80e4e8ecf1dd06548069f1d59` | **`d59d3160156fd8046e98bed3e18ff804da3d6ec0988f81f42de16a116c9bfc40`** |
+| XML elements | 18,081 | **18,081** |
+| Changed script records | — | **Exactly one `CLIPACTIONRECORD.actionBytes`**, still 446 bytes |
+| Changed binary bytes | — | **9**, exactly GFX offsets 141,754–141,762 |
+| Existing `Members` popup title | `"  Members   "` | **Unchanged** |
+| Existing `Friends` button | `"  Friends   "` | **Unchanged** |
+
+FFDec 26.3 successfully parsed the new GFX XML and exported readable AS2. The exported specific `ButtonFriend02_14` constructor reads `labelID = "Members     "`. No other XML attribute, action, graphic, or file length changed. This proves the isolated edit but does **not** yet guarantee the glyph fits in TGame.
+
+## v137 combined bundle: v136 + Members
+
+The new v137 bundle supersedes the **uninstalled** v136 candidate, retaining all pending functionality for a single future QA installation:
+
+1. Prep — six English category captions.
+2. Armory → Gifts — **Received / Sent** tabs.
+3. Friends — previously working v132 footer/View, proposed v133 `Mk`, `Act.`, player level/name spacing.
+4. Friends → Setup — all v136 heading/checkbox/radio caption translations, including duplicate `FriendSetData.InitRadioButtons` labels.
+5. Lobby bottom-left — **Members button caption padding corrected**.
+
+| Artifact | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Installed original **v132 UI UPK** | 203,473,453 | `69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5` |
+| **v137 offline UI UPK** | **203,473,453** | **`b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120`** |
+
+Only the same two embedded GFX movies differ from the current installed v132 UPK: `AvatarRoom` at absolute offset **2,079,164** (889,253 bytes, SHA `163681cdcb809cfb7778c570e013740e0b6cfb4bc84c69408228d49d1685f630`) and `GeneralPlayerList` at offset **9,858,862** (385,448 bytes, SHA `d59d3160156fd8046e98bed3e18ff804da3d6ec0988f81f42de16a116c9bfc40`). **Every byte outside these two movies is identical**, including v130 Rank Chart GFX. The v132 native `UTGame.u` and v127 rank catalog remain untouched.
+
+Local outside-game staging path:
+`C:\Users\Admin\Downloads\NZQQ_v132_Prep_Friends_Inspection\TGUI_Movies_NewUI_v137_PREP_GIFTS_FRIENDS_SETTINGS_MEMBERS_OFFLINE_CANDIDATE.upk`
+
+The v137 stage's read-only `--scan`, local-only `--stage`, independent GFX verifier, independent full-UPK verifier, and installer **read-only `--preflight`** all passed. Full package hash matches the pinned candidate above.
+
+## Installation and rollback gate
+
+`tools/v137/nzqq_v137_install_restore_guarded.py` is prepared for a later **explicitly user-approved**, one-file, closed-game test requiring **`--install --user-approved-install`**, creating a separate verified original backup in `C:\Users\Admin\Downloads\NZQQ_v137_Backups` and offering strict closed-game `--restore`. Do **not** use the install command for a safety/negative test; an earlier v133 test incident is why explicit approval is mandatory.
+
+**No v137 installation, restore, backup, or manifest has been executed/created.** Do not modify installed game while TGame runs.
+
+After approved installation, client screenshot QA must confirm **Members** final “s” fully visible, and smoke-test Members click action; check Friends main and Setup captions, Prep six tabs, Armory Gifts, v130 Rank Chart, v127 names, and v122 Skills. If any serious regression occurs, close TGame and perform a verified restore of the v132 UPK.
+
+The v131 Rebirth medal-name translation remains deferred. This PR contains **source code and audit only**, no proprietary UPK/GFX game binaries or screenshot assets.
