@@ -104,7 +104,9 @@
     "Five imported RadioButtonTab3 controls need imported-asset width inspection",
     "Modal overlap needs parent Char. Info layer/control investigation",
     "No installer or live game modification; draft PR remains open",
-    "Verified imported RadioButtonTab3 asset unchanged in installed Library_New.upk; narrow 180px text fields and 184px tab pitch"
+    "Verified imported RadioButtonTab3 asset unchanged in installed Library_New.upk; narrow 180px text fields and 184px tab pitch",
+    "Experimental rebuilt GFX grew 915 bytes and cannot be directly embedded at a fixed original UPK offset",
+    "Original AVM1 P-code independently verifies label assignments; no safe v130 installer built"
   ],
   "documentation": "translations/releases/v130-rankclass-binding-source-audit.md",
   "disassembly": {
@@ -239,5 +241,33 @@
     "sixth_uses_different_sprite": true,
     "on_screen_fit": "not verified; requires real-client QA",
     "conclusion": "Do not patch global RadioButtonTab3 geometry or font"
+  },
+  "offline_prototype": {
+    "scope": "local-only",
+    "source_changes": "Six label assignments in a cloned ActionScript file",
+    "tool": "FFDec 26.3.0 experimental AS1/2 replace",
+    "original_gfx_bytes": 111058,
+    "compiled_candidate_gfx_bytes": 111973,
+    "delta_bytes": 915,
+    "compiled_candidate_sha256": "bca8f4277e67e9587ac3e912c202127c8e98e1820894d426ef4c4a746f22243c",
+    "binary_guard_pass": false,
+    "installable": false,
+    "installed_game_modified": false,
+    "status": "BLOCKED; no fixed-length safe UPK/GFX edit proven",
+    "candidate_location": "Local-only Downloads/NZQQ_v130_Rank_Inspection",
+    "candidate_committed": false
+  },
+  "pcode_verification": {
+    "export": "FFDec AVM1 P-code for frame_1/DoAction",
+    "sequence": "ExternalInterface AS_NotifyLoaded then conditional InitTestData then six array GetMember / label SetMember",
+    "fallback_check": false,
+    "native_handoff_values": "not observed"
+  },
+  "final_readonly_scan": {
+    "v128": "Passed",
+    "v122": "[INSTALLED] matching installed catalog hash; no changes",
+    "v127": "[INSTALLED] 100 RankName fields; no changes",
+    "game_process": "TGame.exe running",
+    "installed_game_changed": false
   }
 }
