@@ -1,0 +1,207 @@
+{
+  "version": 132,
+  "date": "2026-10-28",
+  "state": "read_only_audit_and_offline_caption_prototype_not_installed",
+  "preceding_install": {
+    "v130": "visually confirmed 6 Rank Chart tabs",
+    "v127": "RankName levels 1..100 preserved",
+    "v122": "Skills Heroine Std preserved",
+    "v131": "deferred by user; draft PR #34 remains uninstalled"
+  },
+  "screenshot_evidence": {
+    "screens": [
+      "Prep Talent right panel",
+      "Friends popup over Prep"
+    ],
+    "observations": [
+      "Six Prep category tabs still Chinese",
+      "Several Prep skill card captions clipped",
+      "Friends bottom two actions Chinese: Nearby Players and Settings",
+      "Friends header Player Name clipped and Mark/Status overlapping",
+      "Friends Add Friend footer clipped and Review row button clipped",
+      "Friends affiliation header 默契 untranslated"
+    ]
+  },
+  "source_ui": {
+    "package": "TGame/CookedPC/UI/TGUI_Movies_NewUI.upk",
+    "bytes": 203473453,
+    "sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
+    "local_readonly_resources": [
+      {
+        "name": "AvatarRoom",
+        "offset": 2079164,
+        "bytes": 889253,
+        "sha256": "896fe58f8b09950709c8cd067bbd186c0054f3414685a95e7ae5bb635e5fb272",
+        "ownership": "Prep talent parent and AvatarRoom verified; specific 6 tab setters pending"
+      },
+      {
+        "name": "GeneralPlayerList",
+        "offset": 9858862,
+        "bytes": 385448,
+        "sha256": "1c05f4a5493e97826007050d2e1767ad36d6d2ad618f316c70c30080e2b11177",
+        "ownership": "Friends popup and runtime header placement verified"
+      },
+      {
+        "name": "other_mode_movie",
+        "offset": 41361720,
+        "bytes": 363136,
+        "sha256": "978bfef56756378767bad1b089f592ec69f20a6e57f33dc4bac2b54288ed95c9",
+        "ownership": "Has pet/tower static captions, not proven screenshot tabs"
+      }
+    ]
+  },
+  "prep_tabs": [
+    {
+      "original": "猎场",
+      "candidate": "Hunt"
+    },
+    {
+      "original": "塔防",
+      "candidate": "Tower"
+    },
+    {
+      "original": "钢铁战士",
+      "candidate": "Steel"
+    },
+    {
+      "original": "技能",
+      "candidate": "Skills"
+    },
+    {
+      "original": "变异",
+      "candidate": "Mutant"
+    },
+    {
+      "original": "宠物觉醒",
+      "candidate": "Pet Awk."
+    }
+  ],
+  "friends": {
+    "root_actionscript": "GeneralPlayerList frame_1/DoAction.as",
+    "footer_sprite_id": 750,
+    "header_sprite_id": 866,
+    "footer_button_instances": [
+      {
+        "name": "addFriendBtn",
+        "depth": 52,
+        "x": -1,
+        "y": 389.1,
+        "source": " Add Friend ",
+        "candidate": "Friend +"
+      },
+      {
+        "name": "AddGroupBtn",
+        "depth": 56,
+        "x": 116,
+        "y": 389.1,
+        "source": " Add group  ",
+        "candidate": "Group +"
+      },
+      {
+        "name": "PlayedFriendBtn",
+        "depth": 64,
+        "x": 234,
+        "y": 389.1,
+        "source": "附近玩家",
+        "candidate": "Nearby"
+      },
+      {
+        "name": "setData",
+        "depth": 60,
+        "x": 348,
+        "y": 389.1,
+        "source": "设置",
+        "candidate": "Setup"
+      }
+    ],
+    "headers": [
+      {
+        "name": "RankHeader",
+        "x": -23,
+        "runtime_width": 50,
+        "text": " Rank "
+      },
+      {
+        "name": "NameHeader",
+        "x": 27,
+        "runtime_width": 100,
+        "text": "Player Name "
+      },
+      {
+        "name": "StateHeader",
+        "original_x": 173,
+        "runtime_x": 195,
+        "runtime_width": 50,
+        "text": " Mark "
+      },
+      {
+        "name": "InteractionHeader",
+        "x": 221.5,
+        "runtime_width": 80,
+        "text": "Status "
+      },
+      {
+        "name": "UnderStandHeader",
+        "x": 317,
+        "runtime_width": 115,
+        "text": "默契"
+      },
+      {
+        "name": "OperationHeader",
+        "x": 380,
+        "visible": false
+      }
+    ],
+    "confirmed_collision": {
+      "left_header": "StateHeader",
+      "range": [
+        221.5,
+        301.5
+      ],
+      "right_header": "InteractionHeader",
+      "overlap_px": 23.5
+    },
+    "text_field_evidence": {
+      "field_id": 864,
+      "initial_text": " Add Friend ",
+      "width_px": 76.2,
+      "font_px": 18,
+      "autosize": false
+    },
+    "row_review_renderer": "FriendTreeViewItemRendererSkinned.as, RecruitBtn.label=Review"
+  },
+  "offline_friends_prototype": {
+    "source_gfx_sha256": "1c05f4a5493e97826007050d2e1767ad36d6d2ad618f316c70c30080e2b11177",
+    "candidate_gfx_sha256": "274708d69e8239de80434d6e9b08066bdfb8bbec8c29835f483a48150f27d8d0",
+    "bytes_before": 385448,
+    "bytes_after": 385448,
+    "changed_bytes": 101,
+    "xml_nodes_original": 18081,
+    "xml_nodes_candidate": 18081,
+    "xml_changed_nodes": 11,
+    "changed_node_types": {
+      "DoActionTag": 1,
+      "CLIPACTIONRECORD": 9,
+      "DoInitActionTag": 1
+    },
+    "scripts_exported_each": 787,
+    "changed_scripts": 11,
+    "source_file": "tools/v132/nzqq_friends_compact_labels_offline_prototype_v132.py",
+    "independent_verifier": "tools/v132/nzqq_verify_friends_offline_prototype_v132.py",
+    "candidate_local_only": true,
+    "applied_to_game": false,
+    "caveats": [
+      "Spaces were used to keep byte lengths exactly equal; their rendering fit is untested",
+      "The 23.5px header area overlap is still present",
+      "Prep category tabs not changed",
+      "Static Add Friend text field initialText not changed"
+    ]
+  },
+  "release_gate": [
+    "Prove exact six Prep tab setters and widths",
+    "Confirm header and row alignment together for Friends",
+    "Verify and correct possible remaining clipping from space-padded Friends prototype",
+    "Exact SHA guarded closed-game install/rollback only after full offline validation and user approval",
+    "Visually verify every Prep and Friends tab/row after applying a separate build"
+  ]
+}
