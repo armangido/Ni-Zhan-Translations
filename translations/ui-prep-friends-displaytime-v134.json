@@ -1,0 +1,166 @@
+{
+  "version": 134,
+  "status": "offline_staged_preflight_passed_await_game_close_and_approval",
+  "date": "2026-10-28",
+  "base_branch": "translation/v133-friends-row-fit-and-prep-runtime-audit",
+  "installed_ui": {
+    "path": "TGame/CookedPC/UI/TGUI_Movies_NewUI.upk",
+    "bytes": 203473453,
+    "sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "version": 132
+  },
+  "stage": {
+    "local_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\TGUI_Movies_NewUI_v134_PREP_AND_FRIENDS_OFFLINE_CANDIDATE.upk",
+    "bytes": 203473453,
+    "sha256": "05035133f963e3b35350033269da022555043ff4f437a5fd85d6db50b42af7d5",
+    "installed": false
+  },
+  "resources": [
+    {
+      "name": "AvatarRoom Prep",
+      "absolute_upk_offset": 2079164,
+      "gfx_bytes": 889253,
+      "source_sha256": "896fe58f8b09950709c8cd067bbd186c0054f3414685a95e7ae5bb635e5fb272",
+      "candidate_sha256": "6bc0bc2631a2d133f938bc524c9a9f523d47545dab21d0cc3698a8b836d799d8",
+      "proof": {
+        "root_sprite_id": 2157,
+        "method": "RightTag.UpdateMainMenuName()",
+        "setter": "_CurMenu.label = MainMenuNameArray[i]",
+        "root_doaction_bytes": 20833,
+        "root_doaction_offset_in_gfx": 418672,
+        "xml_nodes_each": 55929,
+        "changed_xml_attributes": 1,
+        "changed_binary_bytes_within_action": 4510,
+        "other_gfx_bytes_identical": true,
+        "pcode_noop_roundtrip_byte_identical": true,
+        "ffdec_as2_source_import_result": "unsafe 1-byte action; rejected",
+        "pcode_replace_result": "pass",
+        "gfx_size_preserved": true
+      },
+      "translations": [
+        {
+          "source": "猎场",
+          "display": "Hunt"
+        },
+        {
+          "source": "塔防",
+          "display": "Tower"
+        },
+        {
+          "source": "钢铁战士",
+          "display": "Steel"
+        },
+        {
+          "source": "技能",
+          "display": "Skill"
+        },
+        {
+          "source": "变异",
+          "display": "Mut."
+        },
+        {
+          "source": "宠物觉醒",
+          "display": "Pet Awk."
+        }
+      ],
+      "debug_log_prefixes_shortened": [
+        {
+          "name": "Weapon",
+          "to": "W="
+        },
+        {
+          "name": "Role",
+          "to": "R="
+        },
+        {
+          "name": "Function",
+          "to": "F="
+        },
+        {
+          "name": "Skill",
+          "to": "S="
+        },
+        {
+          "name": "Gift",
+          "to": "G="
+        }
+      ],
+      "debug_bytes_reclaimed": 307,
+      "visible_UI_affected_by_log_shrink": false,
+      "actual_tgame_rendering_proven": false
+    },
+    {
+      "name": "GeneralPlayerList Friends",
+      "absolute_upk_offset": 9858862,
+      "gfx_bytes": 385448,
+      "source_sha256": "b592a41b460e15bbb5b93f740ed12836ad3cef79f84b417c14d4325423042f35",
+      "candidate_sha256": "1aa9cbf8a2bfab714ee62efcdd732963d383eca0e6c7abaae99d3f5a55cf1159",
+      "changed_binary_bytes": 11,
+      "changed_action_nodes": 3,
+      "changes": [
+        {
+          "field": "MoreBtn.labelID",
+          "source": "操作",
+          "candidate": "Act."
+        },
+        {
+          "field": "FriendTreeViewItemRendererSkinned.textField._x",
+          "source": 69,
+          "candidate": 90
+        },
+        {
+          "field": "StateHeader.label",
+          "source": " Mk.  ",
+          "candidate": "Mk"
+        }
+      ],
+      "actual_tgame_rendering_proven": false
+    }
+  ],
+  "unaffected": {
+    "v130_rank_chart_gfx_sha256": "b2dbe6a353e6040624b119a52657acbd54b1810bf266d1c227deb5caa6c4d198",
+    "v132_UTGame_sha256": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a",
+    "v127_rank_data_sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
+    "v122_skills_and_catalog": "not modified",
+    "v131_rebirth": "deferred and not installed",
+    "all_other_upk_bytes_identical": true
+  },
+  "verification": {
+    "prep_ffdec_xml_parse": "pass",
+    "prep_ffdec_as2_export": "pass",
+    "prep_single_changed_doaction": "pass",
+    "pcode_noop_byte_exact": "pass",
+    "prep_same_length": "pass",
+    "friends_v133_ffdec_and_xml": "pass",
+    "combined_upk_scan": "pass",
+    "combined_stage": "pass",
+    "independent_full_upk_comparison": "pass",
+    "installer_read_only_preflight": "pass",
+    "installed_v134": false,
+    "visual_QA": "pending"
+  },
+  "installer": {
+    "source": "tools/v134/nzqq_v134_install_restore_guarded.py",
+    "modes": [
+      "--preflight",
+      "--install --user-approved-install",
+      "--restore"
+    ],
+    "requires_explicit_user_approval": true,
+    "requires_TGame_WeGame_closed": true,
+    "separate_backup_folder": "C:\\Users\\Admin\\Downloads\\NZQQ_v134_Backups",
+    "backup_created": false,
+    "install_performed": false,
+    "restore_performed": false,
+    "rollback_source_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "use_atomic_replace": true
+  },
+  "next": [
+    "User closes TGame and WeGame and explicitly approves guarded test install",
+    "Confirm both processes closed",
+    "Install one SHA-pinned v134 UPK with new v134 backup",
+    "Verify installed UPK/source game hashes independently",
+    "User tests all six Prep tabs, Friends row Mk, Act., 3-digit username gap, View/footer actions and v130 Rank Chart",
+    "If serious regression close TGame and restore v132 UPK"
+  ]
+}
