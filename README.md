@@ -206,3 +206,7 @@ The [v119 reversible UI-fit patch](tools/legacy-installers/v119/nzqq_ui_fit_patc
 ## v120 — Specific Skills Standard Heroine text
 
 [v120](translations/releases/v120-skill-standard-heroine-f4-localization.md) isolates the remaining overflowing `Transform into Female Hero (Standard Edition)` Skills label to the encrypted `TGATD4Game.cht` `ChangeToFemaleHeroLowVersionBuffTips` field, **not** the v112 item-name catalog. A separate, reversible [v120 localization script](tools/legacy-installers/v120/nzqq_skill_standard_hero_v120.py) proposes `Heroine (Std.)`. Exact installed source scan and seven synthetic tests passed; game remains unchanged. The field may be reused by other screens. This is intended for the next combined install alongside v119, not a separate restart.
+
+## v121 — One-run install of v119 and v120
+
+Use the [v121 combined launcher](tools/legacy-installers/v121/nzqq_apply_remaining_once_v121.py) or [Windows CMD menu](tools/legacy-installers/v121/Run_NZQQ_All_v121.cmd) to apply **19 post-v108 UI short-label fixes** plus the **one `Heroine (Std.)` v120 CHT localization fix** in one game-closed batch. The [release notes](translations/releases/v121-one-login-batch-v119-v120.md) explain preflight, full backups, rollback and limits. It leaves previously installed v108/v111/v112 intact and does not fix unverified dynamic text or art. **Both source scans and five synthetic batch tests passed; not installed while game is running.**
