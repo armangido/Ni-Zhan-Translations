@@ -332,11 +332,39 @@
     "source_only_committed_to_github": true
   },
   "next_gate": [
-    "Native RankClass timing investigation optional",
-    "AVM1 runtime verification pending",
-    "Game closed and user approval before any live mutation",
-    "Independent installer, backup and restore checks",
-    "In-game screenshot QA for six tabs and unchanged ranks/skills",
-    "Separate parent Char. Info layering and Rank Info spacing audits"
-  ]
+    "Launch game and visually verify labels and rank/rebirth navigation",
+    "Spot-check v122 Skills and v127 100 ranks",
+    "Get screenshot QA; retain draft PR until verified",
+    "If broken, close game and use verified v130 restore"
+  ],
+  "live_machine_installation": {
+    "date": "2026-10-28",
+    "device": "DESKTOP-BTFD6M9",
+    "mode": "guarded_closed_game_install",
+    "outcome": "installed_sha_verified_awaiting_live_visual_qa",
+    "game_and_launcher_closed_pre_install": true,
+    "installed_target": "TGame/CookedPC/UI/TGUI_Movies_NewUI.upk",
+    "changed_installed_files": [
+      "TGame/CookedPC/UI/TGUI_Movies_NewUI.upk"
+    ],
+    "original_sha256": "d595c4e43cb4737bf380d861ea397813c638f4e1c348616f2439fd5ce618f347",
+    "installed_sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
+    "backed_up_original_sha256": "d595c4e43cb4737bf380d861ea397813c638f4e1c348616f2439fd5ce618f347",
+    "backed_up_original_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v130_Backups\\TGUI_Movies_NewUI_pre_v130.upk",
+    "backup_manifest_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v130_Backups\\v130_install_manifest.json",
+    "installer_source_repo": "tools/v130/nzqq_v130_install_restore_guarded.py",
+    "restore_implemented": true,
+    "restore_executed": false,
+    "v122_scan": "[INSTALLED] v122 matching installed catalog hash; no changes",
+    "v127_scan": "[INSTALLED] v127 rank names, 100 translated RankName fields. No changes.",
+    "rank_catalog_sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
+    "live_game_launched_for_qa": false,
+    "tabs_seen_in_game": null,
+    "all_pages_working_in_game": null,
+    "needs_user_screenshots": true,
+    "known_unfixed_ui_issues": [
+      "Char. Info modal overlap",
+      "Rank Info rendered without visible space"
+    ]
+  }
 }
