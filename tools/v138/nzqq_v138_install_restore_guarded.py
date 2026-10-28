@@ -17,6 +17,10 @@ UPK_SHA_OLD="b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120"
 UPK_SHA_NEW="c80c70a60f6db8bf3390ab01e61f758aa5f5897b63c4e77cd02494c2af133b96"
 INI_SHA_OLD="8cfe99cf6c07b9c9a6174672b07c61e2ccd56d84f758568bf20d2879eb76f8d8"
 INI_SHA_NEW="919944ad07abdc623d72ae4bf9c70db5cf1c2774a9f2110ccd345ed61da2d0d7"
+CUSTOM_UTGAME_SHA="313ad7e65ee871f177d74efb63de360775a4b049025fd26205d15b0dfb2535a1"
+CUSTOM_UTGAME_BYTES=103963014
+CUSTOM_UTGAME=GAME/"CookedPC/UTGame.u"
+CUSTOM_UTGAME_BACKUP=BACKS/"UTGame_custom_pre_v138.u"
 FILES=[
  {"key":"ui","target":GAME/"CookedPC/UI/TGUI_Movies_NewUI.upk","stage":WORK/"TGUI_Movies_NewUI_v138_FRIENDS_HEADER_FIT_OFFLINE_CANDIDATE.upk","backup":BACKS/"TGUI_Movies_NewUI_pre_v138.upk","bytes":203473453,"old":UPK_SHA_OLD,"new":UPK_SHA_NEW},
  {"key":"config","target":GAME/"Config/DefaultUI.ini","stage":WORK/"DefaultUI_v138_FIRST_FIVE_PREP_TABS_OFFLINE.ini","backup":BACKS/"DefaultUI_pre_v138.ini","bytes":89844,"old":INI_SHA_OLD,"new":INI_SHA_NEW}
@@ -51,8 +55,10 @@ def guarded_sources():
   assert f.read()==g.read(),"Unexpected outside-Friends UI changes"
  for d in FILES:
   assert shutil.disk_usage(d["target"].parent).free>d["bytes"]+30_000_000
- assert shutil.disk_usage(HOME).free>sum(d["bytes"] for d in FILES)+30_000_000
- exact(GAME/"CookedPC/UTGame.u",103963014,"9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a")
+ assert shutil.disk_usage(HOME).free>sum(d["bytes"] for d in FILES)+CUSTOM_UTGAME_BYTES+30_000_000
+ exact(CUSTOM_UTGAME,CUSTOM_UTGAME_BYTES,CUSTOM_UTGAME_SHA)
+ if CUSTOM_UTGAME_BACKUP.exists():exact(CUSTOM_UTGAME_BACKUP,CUSTOM_UTGAME_BYTES,CUSTOM_UTGAME_SHA)
+ print("CUSTOM_UTGAME_PINNED_AND_WILL_NOT_BE_MODIFIED",CUSTOM_UTGAME_SHA)
  exact(GAME/"Config/DefaultRankData.ini",3108,"4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa")
  print("V138_PREFLIGHT_SHA_PASS_CONFIG_PLUS_FRIENDS_UI")
  print("PRESERVED_v137_MEMBERS_FRIENDS_AND_v130_RANK_CHART")
@@ -69,6 +75,16 @@ def copy_exclusive(src,dst,sha,size):
   raise
 def make_backups():
  BACKS.mkdir(exist_ok=True)
+ if CUSTOM_UTGAME_BACKUP.exists():
+  exact(CUSTOM_UTGAME_BACKUP,CUSTOM_UTGAME_BYTES,CUSTOM_UTGAME_SHA)
+  print("EXISTING_CUSTOM_UTGAME_BACKUP_VERIFIED")
+ else:
+  custom_tmp=CUSTOM_UTGAME_BACKUP.with_name(CUSTOM_UTGAME_BACKUP.name+".incomplete")
+  exact(CUSTOM_UTGAME,CUSTOM_UTGAME_BYTES,CUSTOM_UTGAME_SHA)
+  copy_exclusive(CUSTOM_UTGAME,custom_tmp,CUSTOM_UTGAME_SHA,CUSTOM_UTGAME_BYTES)
+  os.replace(custom_tmp,CUSTOM_UTGAME_BACKUP)
+  exact(CUSTOM_UTGAME_BACKUP,CUSTOM_UTGAME_BYTES,CUSTOM_UTGAME_SHA)
+  print("NEW_CUSTOM_UTGAME_BACKUP_VERIFIED_NO_NATIVE_GAME_WRITE")
  for d in FILES:
   if d["backup"].exists():
    exact(d["backup"],d["bytes"],d["old"])
@@ -117,6 +133,8 @@ def install():
    except BaseException as e:print("MANUAL_RECOVERY_REQUIRED",d["key"],repr(e))
   raise
  for d in FILES:exact(d["target"],d["bytes"],d["new"])
+ exact(CUSTOM_UTGAME,CUSTOM_UTGAME_BYTES,CUSTOM_UTGAME_SHA)
+ exact(CUSTOM_UTGAME_BACKUP,CUSTOM_UTGAME_BYTES,CUSTOM_UTGAME_SHA)
  exact(GAME/"Config/DefaultRankData.ini",3108,"4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa")
  log("installed_pre_visual_QA")
  print("V138_INSTALLED_TWO_FILES_AND_VERIFIED_VISUAL_QA_PENDING")
@@ -129,6 +147,7 @@ def restore():
   closed()
   atomic_replace(d["backup"],d["target"],d["old"],d["bytes"])
  for d in FILES:exact(d["target"],d["bytes"],d["old"])
+ exact(CUSTOM_UTGAME,CUSTOM_UTGAME_BYTES,CUSTOM_UTGAME_SHA)
  log("restored_v137")
  print("V138_RESTORED_TWO_PREVIOUS_FILES")
 def main():
