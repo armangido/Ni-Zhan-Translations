@@ -243,10 +243,10 @@
     ]
   },
   "release_gate": [
-    "User launches game and verifies Prep and Friends UI with screenshots",
-    "Verify v130 Rank Chart and v122/v127 regression",
-    "Keep PR draft pending in-game visual verification",
-    "Rollback using v132 guarded --restore only after game closes if regression"
+    "Do not merge v132 as fully fixed; screenshot QA passed only for Friends footer/View/headings, Prep not fixed",
+    "No running game modifications",
+    "Continue source analysis of v133 Friends fixes and actual Prep host bindings",
+    "Protect v132 installed originals and verified backups, v130 Rank Chart, v127 ranks and v122 Skills"
   ],
   "prep_tab_renderer": {
     "root_movie": "AvatarRoom",
@@ -419,18 +419,77 @@
     "rank_catalog_sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
     "v130_rank_chart_embedded_gfx_unchanged": true,
     "v131_rebirth_names_installed": false,
-    "game_launched_after_install": false,
+    "game_launched_after_install": true,
     "pending_visual_QA": [
-      "Prep tabs 1..6 and interactions",
-      "Friends panel column header fit",
-      "Friends footer buttons and actions",
-      "Friend row View action",
-      "Mk. 26-pixel header fit",
-      "v130 Rank Chart and v122/v127 regression spot checks"
+      "Prep six captions remained Chinese despite installed native patch",
+      "Friends footer buttons and View button visually passed",
+      "Friends Mark header visibly cropped to M",
+      "Friends level+username cramped at 3-digit level",
+      "Friends MoreBtn action label 操作 still Chinese",
+      "Prep skill-card clipping persists"
     ],
     "restore_source": "tools/v132/nzqq_v132_install_restore_guarded.py",
     "restore_available": true,
     "restore_executed": false,
-    "status": "installed_pre_visual_QA"
+    "status": "installed_partial_visual_QA_prep_failed",
+    "screenshots_verified_on": "2026-10-28",
+    "partial_screenshot_findings": {
+      "prep_six_labels_english": false,
+      "prep_source_guess_disproven": "Exact six-entry UTGame.u array was patched and installed by SHA but displayed names remained Chinese; values may be sourced or overwritten elsewhere",
+      "friends_footer_all_four_fit": true,
+      "friends_view_action_english": true,
+      "friends_header_no_mark_status_overlap": true,
+      "friends_mark_header_clipped_to": "M",
+      "friends_level_and_name_no_gap": true,
+      "friends_action_button_chinese": "操作",
+      "friends_screenshot_english_headers": [
+        "Lv.",
+        "Name",
+        "M",
+        "State",
+        "Bond"
+      ],
+      "new_followup_version": 133
+    }
+  },
+  "source_followup": {
+    "live_ui_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "live_utgame_sha256": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a",
+    "live_rank_sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
+    "row_more_button": {
+      "sprite": 648,
+      "depth": 22,
+      "action_record_gfx_offset": 85413,
+      "action_record_bytes": 484,
+      "utf8_label_offset": 85547,
+      "old": "操作",
+      "candidate": "Act."
+    },
+    "row_name_layout": {
+      "script": "FriendTreeViewItemRendererSkinned.as",
+      "existing_name_x": 69,
+      "candidate_name_x": 90,
+      "existing_level_data_field": "data.level"
+    },
+    "prep_second_source_hypothesis": {
+      "package": "TGameGfxUI_New.u",
+      "sha256": "cc054bc64d9d693ae29a8fec8ee71c20eb6199d1a8cc92b9d68416a4dae94a9f",
+      "five_modes": [
+        "猎场",
+        "塔防",
+        "钢铁战士",
+        "技能",
+        "变异"
+      ],
+      "bind_ids": [
+        8,
+        9,
+        11,
+        3,
+        13
+      ],
+      "exact_native_consumer": "not proven",
+      "pet_caption_source": "unresolved"
+    }
   }
 }
