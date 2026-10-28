@@ -180,3 +180,27 @@ The new independent `tools/v132/nzqq_verify_friends_header_width_v132.py` also *
 **The two-file switch cannot be globally atomic**; during partial failure the tool attempts recovery, and unknown states require manual inspection rather than overwriting unrecognized files. Neither installation nor restore has been used yet, and **no v132 backup or installer manifest has been created** by the preflight. A real installation would require a later explicit user-approved, closed-game test with a verified backup followed immediately by client smoke and screenshot QA.
 
 **Current release gate:** full six-label Prep source found; native and Friends candidates fully staged and byte-verified; **live runtime behavior and small-font fit remain unverified**. v131 Rebirth translation continues to be deferred.
+
+
+## v132 live-machine closed-game installation — installed, pending screenshot QA (2026-10-28)
+
+The user explicitly confirmed **“closed”** after v132's offline test and rollback plan. Connected PC `DESKTOP-BTFD6M9` was verified to have **no Ni Zhan or WeGame processes**. The guarded v132 **`--preflight` passed** against both exact installed source SHA-256 digests, both full staged candidate SHA-256 digests, both change ranges and the unaffected v127 rank catalog. The **`--install`** mode was then executed once. It independently rechecked closed-game status, verified each original backup before applying any file changes, installed both SHA-guarded candidates and wrote a state manifest. The installer returned **`V132_INSTALLED_TWO_FILES_VERIFIED; GAME_WAS_CLOSED`**.
+
+An **independent read-only post-install check** verified all five installed/backup hashes:
+
+| Artifact | Bytes | Verified SHA-256 |
+| --- | ---: | --- |
+| Installed Prep `CookedPC/UTGame.u` | 103,963,014 | `9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a` |
+| Original Prep backup `Downloads/NZQQ_v132_Backups/UTGame_pre_v132.u` | 103,963,014 | `424caea554fee4683241da9229addea9ab93b796df065f29e4dddee5be601c9e` |
+| Installed Friends `CookedPC/UI/TGUI_Movies_NewUI.upk` | 203,473,453 | `69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5` |
+| Original Friends backup `Downloads/NZQQ_v132_Backups/TGUI_Movies_NewUI_pre_v132.upk` | 203,473,453 | `6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159` |
+| Unmodified `Config/DefaultRankData.ini` (v127 rank names) | 3,108 | `4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa` |
+
+- **Install manifest:** `C:\Users\Admin\Downloads\NZQQ_v132_Backups\v132_install_manifest.json`, `state=installed_pre_visual_QA`, with entries `ui` and `prep`.
+- **Only installed game files modified:** `CookedPC/UTGame.u` (six Prep tab labels) and `CookedPC/UI/TGUI_Movies_NewUI.upk` (Friends popup captions and narrowed Mark header).
+- **Read-only legacy v128 scan after installation:** `[INSTALLED] v122 matching installed catalog hash`, `[INSTALLED] v127 rank names, 100 translated RankName fields. No changes.` Earlier v130 Rank Chart GFX is unchanged inside the v132 UI candidate. The v131 Rebirth rank-name translation was **not** installed, as requested by the user.
+- **Game status after installation:** `TGame.exe` and WeGame process scan returned empty. The installer did **not** start the game.
+- **Rollback available but not performed:** `python tools/v132/nzqq_v132_install_restore_guarded.py --restore`, using local executable script in `Downloads/NZQQ_v132_Prep_Friends_Inspection`, requires the game closed and exact v132 installed/backup hashes. Restores both previous packages atomically per file; the two-file restore as a whole is not atomic. Do not attempt restore on a running client.
+- **Next gate:** User opens Ni Zhan and checks the six Prep category labels, navigation, all affected Friends footer buttons and column headers, friend row `View` action, and whether `Mk.` text fits its reduced 26-pixel control. Check that v130 Rank Chart still works and Skills/rank names remain intact. A **client screenshot is required** before calling v132 visually approved. If any native loading failure, missing UI, or serious Friends regression, close the game and run the guarded restore after verifying current hashes.
+
+**Current release status: installed and checksum-verified, not visually QA-approved. Keep PR #35 Draft and unmerged until runtime verification.**
