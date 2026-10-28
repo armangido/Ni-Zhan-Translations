@@ -222,3 +222,7 @@ The [v123 screenshot audit](translations/releases/v123-mutation-post-v119-live-q
 ## v124 — Character Information PvP post-v119 live QA
 
 The [v124 PvP screenshot audit](translations/releases/v124-character-info-post-v119-live-qa.md) confirms **all seven targeted v119 Character Information labels** render clearly (`Hide Clan`, `Match Privacy`, `Ranked Lv.`, `Versus`, `Rank Stats`, `New Rank`, `Win %`). [Structured findings](translations/ui-character-info-post-v119-qa-v124.json) track remaining `成就`, Chinese dynamic rank titles and vertically wrapped Classic/Zombie/All navigation. The running-client `v119 --scan` confirms all three patched UI packages are installed. **No new game files changed.** Next check: Imprint Growth/Auras header labels in the same login.
+
+## v125 — Imprint post-v119 navigation QA
+
+The [v125 in-game verification](translations/releases/v125-imprint-post-v119-live-qa.md) confirms all five Imprint tabs now fit as `Growth / Collection / Epic / Dye / Auras`, and the upper-right `Help` label is no longer clipped after v119. The [structured checklist](translations/ui-imprint-post-v119-qa-v125.json) keeps previously documented Chinese Help paragraphs, Collection `敬请期待` and Epic artwork as remaining work. **No game files modified; v122 remains unapplied.**
