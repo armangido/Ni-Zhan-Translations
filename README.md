@@ -182,3 +182,7 @@ The [v114 Character Information follow-up](translations/releases/v114-character-
 ## v115 — Live Mutation QA after v108
 
 The [v115 Mutation screenshot audit](translations/releases/v115-mutation-post-v108-live-audit.md) documents live **Talent Gear** and **Mutant Setup** results after v108. The mode restriction translated correctly, while the two tabs (`Talent Gea`, `Mutant Set`), human passive-slot sentence, mutant names/abilities, `Not` ownership overlays and card text are still clipped or mixed-language. [Machine-readable issues](translations/ui-mutation-live-residual-candidates-v115.json) and a [read-only source scanner](tools/legacy-installers/v115/nzqq_mutation_post_v108_scan_v115.py) are included. No v115 game change; collect Imprint screenshots during the same session.
+
+## v116 — Imprint five-tab post-v108 QA
+
+The [v116 live Imprint review](translations/releases/v116-imprint-post-v108-live-audit.md) verifies existing `Claim`, `Level Up`, `View Details`, `Create Dye`, `All Auras` and other translations on five screenshots. It identifies clipped top tabs (`Imprint | Collection | Epic | Weapon | Imprint`), help and progress captions, a remaining Chinese `敬请期待！` placeholder, and Chinese text baked into Epic Collection artwork. [Structured findings](translations/ui-imprint-live-residual-candidates-v116.json) and a [read-only post-v108 source scanner](tools/legacy-installers/v116/nzqq_imprint_post_v108_scan_v116.py) are included. **No additional game changes.** Finish screenshot QA before a single new guarded batch patch.

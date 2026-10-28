@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "version": 116,
+  "date": "2026-10-28",
+  "source": "Five user-supplied live screenshots after v108 and v112 applied; Imprint tabs",
+  "status": "Post-v108 screenshot QA and read-only source confirmation; no v116 game patch",
+  "screens": [
+    {
+      "tab": "Imprint XP",
+      "working": [
+        "Claim (two buttons)",
+        "Level Up",
+        "Lv.",
+        "EXP"
+      ],
+      "issues": [
+        {
+          "visible": "Imprint",
+          "source": "Imprint XP",
+          "proposed": "Growth",
+          "type": "tab truncation, loss of meaning"
+        },
+        {
+          "visible": "Daily",
+          "source": "Daily Bonus",
+          "proposed": "Daily",
+          "type": "heading text truncation"
+        },
+        {
+          "visible": "Today's",
+          "source": "Today's Imprint XP",
+          "proposed": "Today XP",
+          "type": "stats clipped"
+        },
+        {
+          "visible": "Login Streak",
+          "source": "Login Streak Days",
+          "proposed": "Streak",
+          "type": "stats clipped"
+        },
+        {
+          "visible": "Tomorrow's",
+          "source": "Tomorrow's XP",
+          "proposed": "Next XP",
+          "type": "stats clipped"
+        },
+        {
+          "visible": "How to F",
+          "source": "How to Play",
+          "proposed": "Help",
+          "type": "help text clipped"
+        },
+        {
+          "visible": "blank upper reward rectangle",
+          "source": null,
+          "proposed": null,
+          "type": "empty game state/data not assumed translation problem"
+        }
+      ]
+    },
+    {
+      "tab": "Collection",
+      "working": [
+        "Collection",
+        "2024",
+        "View Details",
+        "Progress:0/20"
+      ],
+      "issues": [
+        {
+          "visible": "敬请期待",
+          "source": "敬请期待！",
+          "proposed": "Coming Soon",
+          "type": "Chinese placeholder text; source includes exclamation character; verified resource hit, active field not independently identified"
+        },
+        {
+          "visible": "How to F",
+          "source": "How to Play",
+          "proposed": "Help",
+          "type": "shared clipped help"
+        },
+        {
+          "visible": "Progress:0/20",
+          "source": "Progress",
+          "proposed": "Progress: 0/20",
+          "type": "spacing polish if layout permits"
+        }
+      ]
+    },
+    {
+      "tab": "Epic Gallery",
+      "working": [
+        "Epic",
+        "Progress:0/20",
+        "View Details"
+      ],
+      "issues": [
+        {
+          "visible": "Epic",
+          "source": "Epic Gallery",
+          "proposed": "Epic",
+          "type": "short tab loses scope but unambiguous with collection context"
+        },
+        {
+          "visible": "Chinese characters inside illustrated collection orbs",
+          "source": null,
+          "proposed": "asset-specific translated art or overlay",
+          "type": "baked or drawn image likely; cannot fix with literal text replacement alone"
+        },
+        {
+          "visible": "Chinese on footer medal/collection artwork",
+          "source": null,
+          "proposed": "translated artwork",
+          "type": "art asset"
+        }
+      ]
+    },
+    {
+      "tab": "Weapon Dye",
+      "working": [
+        "Create Dye",
+        "Astral Realm"
+      ],
+      "issues": [
+        {
+          "visible": "Weapon",
+          "source": "Weapon Dye",
+          "proposed": "Dye",
+          "type": "tab truncation"
+        },
+        {
+          "visible": "Astral Realm –",
+          "source": null,
+          "proposed": null,
+          "type": "trailing dash/dropdown variant state; verify game data before modifying"
+        }
+      ]
+    },
+    {
+      "tab": "Imprint Auras",
+      "working": [
+        "Slots",
+        "All Auras",
+        "Aura Slots 99/99"
+      ],
+      "issues": [
+        {
+          "visible": "Imprint",
+          "source": "Imprint Aura",
+          "proposed": "Auras",
+          "type": "last tab duplicates first visually"
+        },
+        {
+          "visible": "Aura",
+          "source": "Aura Summary",
+          "proposed": "Summary",
+          "type": "right-bottom stat summary clipped"
+        },
+        {
+          "visible": "Aura Slots99/99",
+          "source": "Aura Slots",
+          "proposed": "Aura Slots: 99/99",
+          "type": "missing spacing/colon"
+        },
+        {
+          "visible": "empty seven boxes and empty All Auras list",
+          "source": null,
+          "proposed": null,
+          "type": "valid empty equipment/inventory state, not translation failure"
+        }
+      ]
+    }
+  ],
+  "proposed_top_tabs": [
+    "Growth",
+    "Collection",
+    "Epic",
+    "Dye",
+    "Auras"
+  ],
+  "static_source_checks": {
+    "installed_client_read_only": true,
+    "files": {
+      "TGUI_Movies_NewUI_Mark.upk": {
+        "sha256": "d08fc7150b64e24872ba14a17f180068d5759bc7686638c082b0b4da8cb94187",
+        "source_fields": [
+          {
+            "offset": 469735,
+            "stored": "How to Play"
+          },
+          {
+            "offset": 469841,
+            "stored": "Imprint XP"
+          },
+          {
+            "offset": 470189,
+            "stored": "Collection"
+          },
+          {
+            "offset": 470538,
+            "stored": "Epic Gallery"
+          },
+          {
+            "offset": 470887,
+            "stored": "Weapon Dye"
+          },
+          {
+            "offset": 471236,
+            "stored": "Imprint Aura"
+          },
+          {
+            "offset": 634080,
+            "stored": "Daily Bonus"
+          },
+          {
+            "offset": 634248,
+            "stored": "Today's Imprint XP"
+          },
+          {
+            "offset": 634325,
+            "stored": "Login Streak Days"
+          },
+          {
+            "offset": 634401,
+            "stored": "Tomorrow's XP"
+          },
+          {
+            "offset": 392575,
+            "stored": "Aura Summary"
+          },
+          {
+            "offset": 767728,
+            "stored": "敬请期待！",
+            "note": "token 敬请期待 followed by fullwidth exclamation mark and null; context/active export needs verification"
+          }
+        ]
+      },
+      "TGUI_Movies_NewUI_Dye.upk": {
+        "sha256": "da80739601e2a540d9f4bf776e355d1f4ec7d197c4c39a4acb7affc1f9a239af"
+      },
+      "TGUI_Movies_NewUI_EpicSetSystem.upk": {
+        "sha256": "ed781d1a8155d95fb11482dc4b3b00e3a611dc783a613e8914e81d06452dc293"
+      }
+    },
+    "file_changes": 0,
+    "warning": "Post-v108 hashes; must not use v108 pristine source hashes as target for subsequent patches; preserve installed v108 manifest and backups."
+  },
+  "implementation_notes": [
+    "Prefer short context-aware labels in existing fixed-size UTF-8 fields, but verify bounding boxes as the actual text may be constrained by GFX size rather than byte budget.",
+    "Do not globally replace substring Imprint, as it appears in two different tabs and other labels.",
+    "Translate Chinese placeholder including full punctuation only after identifying field and runtime export.",
+    "Investigate Epic Collection orb titles as image/texture assets, not plain strings.",
+    "Keep all changes unapplied until user finishes one-game-session QA of rank chart and Armory."
+  ],
+  "operations": [],
+  "game_files_modified": false
+}
