@@ -1,0 +1,137 @@
+{
+  "version": 138,
+  "status": "offline_verified_not_installed",
+  "date": "2026-10-29",
+  "base": "v137 installed with partial screenshot QA",
+  "native_routing": {
+    "Prep": "InSystem_ResearchRoom → GfxMovie_TalentRoom_New",
+    "Armory": "InSystem_AvatarRoom → GfxMovie_AvatarRoom_New",
+    "shared_producer": "TGameGfxUI_New.TGUI_MenuHelp.InitMenuData",
+    "research_config_key": "ResearchMainMenuList",
+    "armory_config_key": "AvatarMainMenuList"
+  },
+  "installed_config": {
+    "path": "TGame/Config/DefaultUI.ini",
+    "bytes": 89844,
+    "sha256": "8cfe99cf6c07b9c9a6174672b07c61e2ccd56d84f758568bf20d2879eb76f8d8",
+    "encoding": "GB18030 under F4/AES-ECB/zlib6 envelope",
+    "original_roundtrip_byte_exact": true
+  },
+  "prep_candidate": {
+    "path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\DefaultUI_v138_FIRST_FIVE_PREP_TABS_OFFLINE.ini",
+    "bytes": 89844,
+    "sha256": "919944ad07abdc623d72ae4bf9c70db5cf1c2774a9f2110ccd345ed61da2d0d7",
+    "modified_decrypted_lines": [
+      3204,
+      3205,
+      3206,
+      3207,
+      3208
+    ],
+    "changes": [
+      {
+        "type": 8,
+        "old": "猎场",
+        "new": "Hunt"
+      },
+      {
+        "type": 9,
+        "old": "塔防",
+        "new": "Tower"
+      },
+      {
+        "type": 11,
+        "old": "钢铁战士",
+        "new": "Steel"
+      },
+      {
+        "type": 3,
+        "old": "技能",
+        "new": "Skill"
+      },
+      {
+        "type": 13,
+        "old": "变异",
+        "new": "Mut."
+      }
+    ],
+    "type12_config": "杀戮",
+    "type12_screenshot": "宠物觉醒",
+    "type12_not_changed": true,
+    "installed": false,
+    "independent_verify": "passed",
+    "runtime_effect_proven": false
+  },
+  "gifts": {
+    "installed_default_ui_contains": "Gifts > Received / Sent already in English",
+    "user_screenshot": "Gifts > 收到的礼物 / 发送的礼物 Chinese",
+    "source_mismatch": true,
+    "native_utf16_strings": [
+      {
+        "file": "UTGame.u",
+        "offset": 14856542,
+        "term": "收到的礼物"
+      },
+      {
+        "file": "UTGame.u",
+        "offset": 14856558,
+        "term": "发送的礼物"
+      },
+      {
+        "file": "TGameGfxUI.u",
+        "offset": 1860818,
+        "term": "收到的礼物"
+      }
+    ],
+    "confirmed_runtime_setter": false
+  },
+  "friends_header_candidate": {
+    "source": "GeneralPlayerList v137 GFX",
+    "source_sha256": "d59d3160156fd8046e98bed3e18ff804da3d6ec0988f81f42de16a116c9bfc40",
+    "target_sha256": "1856d11b1c01cecc6b81fbbf3ebb215344f44df763f8577f28f7d5817a4b1db9",
+    "gfx_bytes": 385448,
+    "changed_bytes": 22,
+    "changed_fields": [
+      {
+        "editTextId": 526,
+        "old": "Messages    ",
+        "new": "Alerts      "
+      },
+      {
+        "editTextId": 528,
+        "old": "Friend Settings   ",
+        "new": "Setup             "
+      }
+    ],
+    "xml_nodes_each": 18081,
+    "changed_xml_elements": 2,
+    "ffdec_xml_parse": "pass",
+    "independent_verify": "pass",
+    "Mk_header_still_clipped": true,
+    "installed": false
+  },
+  "ui_bundle": {
+    "installed_v137_sha256": "b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120",
+    "staged_sha256": "c80c70a60f6db8bf3390ab01e61f758aa5f5897b63c4e77cd02494c2af133b96",
+    "bytes": 203473453,
+    "staged_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\TGUI_Movies_NewUI_v138_FRIENDS_HEADER_FIT_OFFLINE_CANDIDATE.upk",
+    "modified_gfx_absolute_offset": 9858862,
+    "other_bytes_unchanged": true,
+    "rank_chart_v130_unchanged": true
+  },
+  "safeguards": {
+    "game_was_running_during_audit": true,
+    "installed_files_modified": false,
+    "backups_modified": false,
+    "installer_prepared": false,
+    "installer_executed": false,
+    "visual_QA": "pending",
+    "rebirth_v131": "deferred"
+  },
+  "next": [
+    "Investigate source mismatch for Gifts and Pet Awakening",
+    "Prepare source pinned separate v138 backup/restore installer only after source review",
+    "Obtain explicit approval and TGame/WeGame closed before any installation",
+    "Test Friends Setup headings, five Prep tabs, Gifts and Pet follow-up, Mk fit, Rank Chart and v122 Skills"
+  ]
+}
