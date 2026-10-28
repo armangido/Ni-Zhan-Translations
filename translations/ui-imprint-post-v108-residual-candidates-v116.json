@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "version": 116,
+  "date": "2026-10-28",
+  "status": "Post-v108 live screenshot and read-only installed-source audit; no v116 patch",
+  "screenshot_coverage": {
+    "current_uploads": [
+      "Imprint Help / Inscription dialog",
+      "Imprint XP (first tab)",
+      "Collection 2024 (second tab)",
+      "Epic Gallery (third tab)",
+      "Duplicate Epic Gallery screenshot"
+    ],
+    "previously_checked": [
+      "Imprint Aura (fifth tab)"
+    ],
+    "still_needed": [
+      "Weapon Dye (fourth tab)"
+    ],
+    "note": "Do not count the two Epic screenshots as separate tabs."
+  },
+  "verified_in_game": [
+    "Buttons Level Up, Claim, View Details",
+    "Daily, Progress: 0/20, year 2024, Aura Slots: 99/99, Slots, All Auras and Aura label",
+    "Upper tab text displays Imprint / Collection / Epic / Weapon / Imprint",
+    "Help sections Mark Growth, Privilege Rewards, Collection, Epic Collection, Weapon Dyeing mostly English"
+  ],
+  "outstanding": [
+    {
+      "screen": "Help dialog",
+      "display": "每日奖励（灰度版） and several Chinese lines",
+      "kind": "untranslated help paragraphs",
+      "suggestion": "Daily Rewards (Trial) and English explanation of daily selection, login-streak bonus EXP and midnight reset",
+      "source_state": "Chinese source found in TGUI_Movies_NewUI_Mark.upk; active resource/field still to verify"
+    },
+    {
+      "screen": "Help dialog",
+      "display": "注：每日奖励目前为灰度测试版本 ... 敬请期待！",
+      "kind": "untranslated footnote",
+      "suggestion": "Note: Daily Rewards are in limited testing. Rewards may change in future updates.",
+      "source_state": "Long source phrase includes the only readable 敬请期待 match in Mark UPK at offset 767728"
+    },
+    {
+      "screen": "Help dialog",
+      "display": "续会有更多年份加入，敬请期待",
+      "kind": "mixed English/Chinese within Collection instructions",
+      "suggestion": "More years will be added in future updates.",
+      "source_state": "Needs whole-sentence field identification; avoid replacing isolated term"
+    },
+    {
+      "screen": "Help dialog",
+      "display": "Mark Growth:Claim ... / Accumulate",
+      "kind": "missing separator / apparent sentence cutoff",
+      "suggestion": "Adjust paragraph spacing and check full text fit; avoid changing text semantics without source",
+      "source_state": "Requires GFX text field or dynamic script inspection"
+    },
+    {
+      "screen": "Help dialog",
+      "display": "Inscription / INFORMATION NOTE",
+      "kind": "terminology consistency",
+      "suggestion": "Imprint Guide / Information",
+      "source_state": "Contextual naming candidate"
+    },
+    {
+      "screen": "Collection",
+      "display": "敬请期待",
+      "kind": "untranslated centrally rendered placeholder",
+      "suggestion": "Coming Soon",
+      "source_state": "Not confirmed as standalone editable string; one matching Mark UPK occurrence is part of Help text, NOT a proven on-screen Collection label"
+    },
+    {
+      "screen": "Epic",
+      "display": "Chinese titles inside four orbs",
+      "kind": "artwork/texture text",
+      "suggestion": "Translate imagery only after identifying source texture/GFX asset, retaining original art",
+      "source_state": "Static UI label patch cannot be assumed to affect baked-in art"
+    },
+    {
+      "screen": "All Imprint pages",
+      "display": "Imprint / Collection / Epic / Weapon / Imprint",
+      "kind": "clipped or ambiguous top tabs",
+      "suggestion": "Growth / Collection / Epic / Dye / Auras",
+      "source_state": "Mark UPK contains full Imprint XP at 469841 and Imprint Aura at 471236, but on-screen tabs render only Imprint"
+    },
+    {
+      "screen": "All Imprint pages",
+      "display": "How to F...",
+      "kind": "clipped help link",
+      "suggestion": "Help",
+      "source_state": "Read-only scan did not confirm a short source label in Mark package"
+    },
+    {
+      "screen": "Imprint XP",
+      "display": "Today's, Login Streak, Tomorrow's (without values)",
+      "kind": "potential missing dynamic values",
+      "suggestion": "Treat as data/UI state to inspect; not necessarily untranslated",
+      "source_state": "Cannot infer missing data from screenshot"
+    }
+  ],
+  "exact_source_scan": {
+    "source_mode": "read-only",
+    "client_modified": false,
+    "files": [
+      {
+        "name": "TGUI_Movies_NewUI_Mark.upk",
+        "size": 30351504,
+        "sha256": "d08fc7150b64e24872ba14a17f180068d5759bc7686638c082b0b4da8cb94187",
+        "evidence": [
+          {
+            "term": "Imprint XP",
+            "utf8_offsets": [
+              469841,
+              634256
+            ]
+          },
+          {
+            "term": "Imprint Aura",
+            "utf8_offsets": [
+              471236
+            ]
+          },
+          {
+            "term": "敬请期待",
+            "utf8_offsets": [
+              767728
+            ],
+            "context": "Longer help footnote, NOT confirmed as central Collection placeholder"
+          },
+          {
+            "term": "每日奖励",
+            "utf8_offsets": [
+              767620,
+              767811,
+              768070
+            ]
+          }
+        ]
+      },
+      {
+        "name": "TGUI_Movies_NewUI_Dye.upk",
+        "size": 781613,
+        "sha256": "da80739601e2a540d9f4bf776e355d1f4ec7d197c4c39a4acb7affc1f9a239af"
+      },
+      {
+        "name": "TGUI_Movies_NewUI_EpicSetSystem.upk",
+        "size": 1105314,
+        "sha256": "ed781d1a8155d95fb11482dc4b3b00e3a611dc783a613e8914e81d06452dc293"
+      }
+    ]
+  },
+  "safety": {
+    "installed_patch_baseline": "post-v108 (do NOT reuse pre-v108 source offsets without checking current package hashes)",
+    "reinstallation": false,
+    "operations": [],
+    "game_modified": false,
+    "pending_game_session": "Gather Weapon Dye and military rank screenshots before consolidation"
+  }
+}
