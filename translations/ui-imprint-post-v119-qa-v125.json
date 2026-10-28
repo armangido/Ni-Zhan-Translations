@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "version": 125,
+  "date": "2026-10-28",
+  "status": "Live screenshot verification after v119, audit only; no game-file modifications",
+  "source": "User-provided screenshot of Imprint → Growth after v121 installed v119 and v120; no screenshot committed",
+  "page": "Imprint top navigation and Growth page",
+  "verified": [
+    {
+      "context": "first tab",
+      "before": "Imprint (clipped Imprint XP)",
+      "after": "Growth",
+      "result": "pass"
+    },
+    {
+      "context": "second tab",
+      "before": "Collection",
+      "after": "Collection",
+      "result": "pass, unchanged"
+    },
+    {
+      "context": "third tab",
+      "before": "Epic",
+      "after": "Epic",
+      "result": "pass, unchanged label"
+    },
+    {
+      "context": "fourth tab",
+      "before": "Weapon (clipped Weapon Dye)",
+      "after": "Dye",
+      "result": "pass"
+    },
+    {
+      "context": "fifth tab",
+      "before": "Imprint (clipped Imprint Aura)",
+      "after": "Auras",
+      "result": "pass"
+    },
+    {
+      "context": "upper right help",
+      "before": "How to F… (clipped How to Play)",
+      "after": "Help",
+      "result": "pass"
+    },
+    {
+      "context": "Growth body",
+      "before": "Level Up, Daily, Claim",
+      "after": "Level Up, Daily, Claim",
+      "result": "English remains readable"
+    }
+  ],
+  "issues_not_fixed": [
+    {
+      "screen": "Help modal",
+      "value": "每日奖励（灰度版） and Chinese explanatory paragraphs",
+      "type": "untranslated body",
+      "status": "Previously confirmed v116, not retested here; v119 made no body-text change"
+    },
+    {
+      "screen": "Collection",
+      "value": "敬请期待",
+      "type": "untranslated central placeholder",
+      "status": "Previously confirmed v116; source not yet identified; do not overwrite Help occurrence"
+    },
+    {
+      "screen": "Epic",
+      "value": "Chinese titles in collection orbs",
+      "type": "likely baked-in illustration",
+      "status": "Previously confirmed v116; requires asset trace"
+    },
+    {
+      "screen": "Growth",
+      "value": "Today's / Login Streak / Tomorrow's have no values",
+      "type": "possible empty gameplay state",
+      "status": "not confirmed translation defect"
+    }
+  ],
+  "source_baseline": "v119 post-v108 UI Mark UPK with source-guarded changes via v121",
+  "next_test": "Optional Military Rank Chart subtitle Rank Info (only if accessible during same session); previous v117 audit covers other chart issues",
+  "safety": {
+    "game_modified": false,
+    "new_patch": false,
+    "store_screenshot": false,
+    "patch_pending": "v122 Standard Heroine item name is separate and unapplied"
+  }
+}
