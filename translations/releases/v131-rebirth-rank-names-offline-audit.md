@@ -50,3 +50,14 @@ A reverse-substitution check proves the unpacked source is exactly recovered and
 - Unlike fixed-size embedded GFX patching, a resized F4 config is expected after repacking and is **not** in-place patched.
 
 **Next gate:** create a closed-game, SHA-pinned installer with separate `NZQQ_v131_Backups`, preflight and rollback verification, then test the ten medal nameplates in game. Do not touch or overwrite any v127 backup or the v130 UI package. Do not merge as a live fix before screenshot QA. No proprietary encrypted data, binary or extracted assets are committed to this PR.
+
+
+## Closed-game installer prepared, **not executed** (2026-10-28)
+
+Added `tools/v131/nzqq_v131_rebirth_names_install_restore_guarded.py`, a separate, closed-game installer source with `--preflight`, `--install`, and `--restore` modes. This script was validated locally on `DESKTOP-BTFD6M9` but was **not installed** because `TGame.exe` PID 10908 was running. It targets **only** `TGame/Config/DefaultRankData.ini` and will write a separate SHA-verified original backup under `Downloads/NZQQ_v131_Backups/DefaultRankData_pre_v131.ini` upon an authorized closed-game install.
+
+The new installer additionally requires the existing **v127 manifest state** to be `installed` and its recorded patched hash to equal `4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa`. It confirms the **v130 installed UI UPK** hash `6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159` without modifying that package. It verifies the exact 3,108-byte source and 3,188-byte F4 candidate, rebuilding them independently using the scan/stage tool. Installation uses a temporary file next to the original followed by atomic replacement while the game is closed; a `--restore` path is provided with a separate backup and exact SHA guards.
+
+**Tests:** `--preflight` passed read-only while the game was running. Explicit `--install` negative test failed immediately, with `AssertionError: Game/WeGame running: [('TGame.exe', '10908')]`; there were **no game file or backup writes**. The installer is now **ready for a game-closed installation only after user instruction**.
+
+**Dependency note:** The legacy v127 `--scan` recognizes only the exact v127-only SHA. After v131 installation, it will not recognize the new combined catalog SHA as `[INSTALLED]` although ranks 1–100 remain byte-exact. Use v131's verification and reverse-substitution proof instead; do **not** run v127/v128 `--apply` on a v131-installed catalog.
