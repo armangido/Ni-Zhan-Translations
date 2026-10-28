@@ -106,7 +106,9 @@
     "No installer or live game modification; draft PR remains open",
     "Verified imported RadioButtonTab3 asset unchanged in installed Library_New.upk; narrow 180px text fields and 184px tab pitch",
     "Experimental rebuilt GFX grew 915 bytes and cannot be directly embedded at a fixed original UPK offset",
-    "Original AVM1 P-code independently verifies label assignments; no safe v130 installer built"
+    "Original AVM1 P-code independently verifies label assignments; no safe v130 installer built",
+    "Supersedes the prior 915-byte oversized experimental FFDec rebuild with an exact-size manually patched AVM1 candidate, validated offline only",
+    "Guarded scan/stage-only Python tool created; no --apply mode and no live game file change"
   ],
   "documentation": "translations/releases/v130-rankclass-binding-source-audit.md",
   "disassembly": {
@@ -269,5 +271,72 @@
     "v127": "[INSTALLED] 100 RankName fields; no changes",
     "game_process": "TGame.exe running",
     "installed_game_changed": false
-  }
+  },
+  "fixed_length_prototype": {
+    "status": "offline_staged_and_structurally_valid_not_installed",
+    "root_action": {
+      "gfx_relative_offset": 34786,
+      "length_bytes": 5487,
+      "original_constant_pool_count": 132,
+      "patched_constant_pool_count": 133,
+      "label_constant_indices": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "original_mock_chinese_class_values_replaced": true,
+      "updated_test_branch_enabled": false,
+      "in_place_setter_strategy": "Replace RankClass indexed lookups with constant string RHS and same-byte-count AVM1 ToString ops; preserve final SetMember"
+    },
+    "labels": [
+      "1-20",
+      "21-40",
+      "41-60",
+      "61-80",
+      "81-100",
+      "Rebirth"
+    ],
+    "source_upk_sha256": "d595c4e43cb4737bf380d861ea397813c638f4e1c348616f2439fd5ce618f347",
+    "candidate_upk_sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
+    "upk_bytes": 203473453,
+    "upk_size_delta": 0,
+    "source_gfx_sha256": "8b246ea41e82793e116b05a8dc83c33db844ebf70ddaf7cf547b58134980ab40",
+    "candidate_gfx_sha256": "b2dbe6a353e6040624b119a52657acbd54b1810bf266d1c227deb5caa6c4d198",
+    "gfx_bytes": 111058,
+    "gfx_size_delta": 0,
+    "xml_element_count": 7508,
+    "xml_changed_elements": 1,
+    "xml_only_difference": "root DoActionTag.actionBytes",
+    "ffdec_script_exports_each": 109,
+    "decompiler_text_caveat": "CoreList.as inferred declaration differences, but underlying CoreList bytecode identical per XML",
+    "stage_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v130_Rank_Inspection\\TGUI_Movies_NewUI_v130_OFFLINE_CANDIDATE.upk",
+    "stage_local_only": true,
+    "game_install_modified": false,
+    "runtime_visual_check": false,
+    "safe_for_install_without_further_checks": false
+  },
+  "guarded_stage_tool": {
+    "repository_path": "tools/v130/nzqq_rank_tabs_offline_stage_v130.py",
+    "modes": [
+      "--scan",
+      "--stage-output"
+    ],
+    "can_install": false,
+    "game_tree_destination_rejection_test": "pass",
+    "python_optimized_mode_rejection_test": "pass",
+    "same_output_idempotent_recheck": "pass",
+    "original_source_hash_check": "pass",
+    "source_only_committed_to_github": true
+  },
+  "next_gate": [
+    "Native RankClass timing investigation optional",
+    "AVM1 runtime verification pending",
+    "Game closed and user approval before any live mutation",
+    "Independent installer, backup and restore checks",
+    "In-game screenshot QA for six tabs and unchanged ranks/skills",
+    "Separate parent Char. Info layering and Rank Info spacing audits"
+  ]
 }
