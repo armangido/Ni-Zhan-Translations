@@ -226,3 +226,7 @@ The [v124 PvP screenshot audit](translations/releases/v124-character-info-post-v
 ## v125 — Imprint post-v119 navigation QA
 
 The [v125 in-game verification](translations/releases/v125-imprint-post-v119-live-qa.md) confirms all five Imprint tabs now fit as `Growth / Collection / Epic / Dye / Auras`, and the upper-right `Help` label is no longer clipped after v119. The [structured checklist](translations/ui-imprint-post-v119-qa-v125.json) keeps previously documented Chinese Help paragraphs, Collection `敬请期待` and Epic artwork as remaining work. **No game files modified; v122 remains unapplied.**
+
+## v126 — Military Rank Chart post-v119 live QA
+
+The [v126 rank-chart screenshot audit](translations/releases/v126-rank-chart-post-v119-live-qa.md) shows v119's `RANK RANK` replacement now renders as **`RankInfo` without a visible space**, while the modal `Military Ranks` heading still overlaps the underlying `Char. Info` title. The first tab is clipped, **five tabs display `undefined`**, and rank cards 1–20 remain Chinese. The [structured issue list](translations/ui-rank-chart-post-v119-qa-v126.json) reuses the existing v117 six-page rank-data audit and short category candidates (`1–20` … `Rebirth`); no globally unsafe `undefined` patch was made. **Audit only; no game files changed.**
