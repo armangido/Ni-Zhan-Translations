@@ -104,3 +104,30 @@ This is a **caption-only prototype**. Padding spaces are not guaranteed invisibl
 Local-only output: `C:\Users\Admin\Downloads\NZQQ_v132_Prep_Friends_Inspection\FriendsPanel_v132_COMPACT_LABELS_OFFLINE_CANDIDATE.gfx`. It is not embedded in a staged UPK and no installer or rollback script is prepared for v132. The running game is still at the installed v130 UI hash.
 
 **Decision:** retain offline prototype for test discussion, *do not apply as a completed Friends layout fix*. Confirm compact strings render cleanly and then fix the header/row alignment using the same narrowly traced source rather than patching global `Friends` strings. Prep six tabs require an independently proved binding; pet/tower names in unrelated screens must not be substituted.
+
+
+## v132 continuation: exact Prep navigation setter and a width-only Friends variant
+
+### Prep category tabs: exact renderer source located
+
+The active `AvatarRoom` root has a **`RightTag`** instance of exported sprite **2157**. Its frame-1 ActionScript `UpdateMainMenuName()` loops over `MainMenuNameArray` and writes `this.Menu1..MenuN.label = MainMenuNameArray[i]`. `AvatarRoom` calls this update through `RightTag.UpdateMainMenuName()`, and also calls the external `AvatarRoom:AS_NotifyLoaded` callback during initialization.
+
+`RightTag.Menu1`–`Menu7` are all control sprite **1742**, with local X positions **-6, 70, 146, 222, 298, 374, 450** (76px pitch). Its edit-text state rectangles span X=-40..1579 or 1580 twips, approximately **81px wide**. This matches the narrow top-button presentation in the Prep screenshot. The built-in default array is *Armory-style English*: `Weapon`, `Role`, `Items`, `Crates`, `Favs`, `Gifts`, `Skin`; type IDs start `[1,2,3,15,11,5,18]`. The screenshot instead displays six **Chinese mode** labels, so its actual display values are **not** the static defaults. Runtime updates or a different mode configuration must replace these values; the precise native assignment and type-ID set are not yet recorded. It would be incorrect to hardcode `Menu1..Menu6` to Hunt/Tower/Steel/Skills/Mutant/Pet Awakening globally: that would also incorrectly rename unrelated Armory menus. A future fix should guard the *exact runtime source category values* or exact proved type configuration and preserve all navigation event handlers.
+
+The RightTag's constants disclose relevant mode bindings, including `TalentBindType=8`, `ATDBindType=9`, `MechaSkillBindType=11`, `SkillBindType=3`, `MutationSkillBindType=13`, `PetAwakeBindType=18`. These are **binding identifiers**, not confirmation of the *actual screenshot array contents/order*. Source context gives a strong lead but no permission for a speculative type-index patch.
+
+### Friends: narrow hitbox without moving row alignment
+
+The exact friend-row `FriendTreeViewItemRendererSkinned` sprite positions its **`MarkIcon` at x=216.6** and status indicator at about x=277 (both in the renderer's own local coordinates; do not assume those are absolute overlay coordinates). This clarifies why the header's runtime X override of 195 might exist and why moving the Mark header left wholesale would risk misalignment. The first offline label-only candidate retained the 23.5px Mark/Status header *area* overlap.
+
+A second **local-only** prototype changes only two guarded root AVM1 `int32(50)` constants—the `StateHeader._width != 50` check and `StateHeader.setSize(50,23)` call—to `26`. It preserves `StateHeader._x=195`, `InteractionHeader` geometry and every other GFX byte from the first prototype:
+
+- Candidate: `FriendsPanel_v132_COMPACT_AND_HEADER_WIDTH_OFFLINE_CANDIDATE.gfx`, length **385,448 bytes** (unchanged).
+- SHA-256 **`b592a41b460e15bbb5b93f740ed12836ad3cef79f84b417c14d4325423042f35`**.
+- Exactly two additional changed binary bytes at GFX-relative offsets **115,237** and **115,258** compared with the label-only candidate.
+- The header *bounding-box* intervals would be `Mark 195..221` and `Status 221.5..301.5`, eliminating the previous **23.5px overlap** while preserving their original X positions.
+- FFDec successfully parsed and decompiled the second local GFX clone. No installed UPK, scripts, rank data or live game file was modified.
+
+**Caveat:** A 26px button width may clip its internal `Mk.` caption, and internal header text fields have their own bounds. MarkIcon lives in a *separate row sprite coordinate system*, so visual alignment cannot be asserted solely from local X numbers. The geometry variant is **not an approved installer**. Runtime screenshot testing and independent structural checks remain the gate.
+
+**Result:** exact Prep renderer found; source of *runtime* Chinese values unresolved. Two bounded Friends local prototypes exist; nothing installed. Protect the working v130 UI and the intentionally postponed v131 Rebirth branch.
