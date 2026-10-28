@@ -78,3 +78,33 @@ The installer also independently reverified the unchanged `UTGame.u` native v132
 **Manifest bookkeeping correction:** the installer inherited a hard-coded `"version": 134` metadata field, though its filenames, target, source SHA, candidate SHA, selected backup and actual installed file were correct for **v137**. After the successful install, the local restore script and committed script source were corrected to `"version": 137`. A one-shot, guarded, **metadata-only** manifest repair confirmed `state=installed_pre_live_QA`, exact pinned source/candidate hashes and selected v137 backup path, then atomically corrected `C:\Users\Admin\Downloads\NZQQ_v137_Backups\v137_install_manifest.json` to `"version": 137` without touching either UPK. The operation completed successfully, and a new read verified the corrected metadata.
 
 **Current status: v137 installed and checksum-verified, but not yet tested visually or functionally in TGame.** Do not mark this PR visually approved or merge it until the user tests the Members final “s”, Prep six tabs, Armory Gifts Received/Sent, Friends row Mk/Act./level spacing, Friends Settings labels/actions, v130 Rank Chart and other previously working translations. If regression occurs, first close TGame/WeGame; the pinned `--restore` mode returns only the UI UPK to the verified v132 backup. Existing v108-v131 assets and backups remain otherwise untouched; v131 Rebirth names remain deferred.
+
+
+## User live screenshot audit — v137 partial pass (2026-10-29)
+
+The user supplied **five post-v137 in-game screenshots** of Armory Gifts, Prep, Friends and Friends → Setup. This is actual runtime QA after SHA-verified v137 installation, not offline inference.
+
+| Test | Screenshot evidence | Verdict |
+| --- | --- | --- |
+| Bottom-left Members | Full `Members` visible including final s in every shot | **PASS** |
+| Prep six main tabs | `猎场 / 塔防 / 钢铁战士 / 技能 / 变异 / 宠物觉醒` all Chinese | **FAIL** |
+| Armory → Gifts | `收到的礼物 / 发送的礼物` both Chinese | **FAIL** |
+| Friends row level/name | `100` separated cleanly from username | **PASS** |
+| Friends row actions | `Act.` and `View` readable; existing footer remains readable | **PASS** |
+| Friends header Mark | Label visibly starts with `M`, but complete `Mk` not rendered | **FAIL / cropped** |
+| Friends → Setup checkbox/radio captions | English `Receive stranger DMs`, `Friend online alerts`, `Find me by QQ`, `Block invites`, `Allow friend tracking`, `No friend requests`, `Verify friend requests` | **PASS** |
+| Friends → Setup top heading | Only `Friend`, not full `Friend Settings` | **FAIL / clipped** |
+| Friends → Setup message heading | Only `Message`, not `Messages` | **FAIL / clipped** |
+| Friends → Setup right-side radio | `Anyone may add me` appears readable but close to right edge | **PASS / tight fit** |
+| Friends → Setup behavior | No clicked/saved settings demonstrated | **NOT TESTED** |
+| Rank Chart, Skills and other ranks | No new screenshots supplied | **NOT TESTED** |
+
+The screenshots confirm a successful **partial** v137 installation, but **not a complete v137 translation release**. Do not merge this PR as fully visually approved.
+
+### Read-only post-screenshot source trace
+
+The active installed `TGUI_Movies_NewUI.upk` includes the translated `AvatarRoom` GFX at absolute offset 2,079,164, exact SHA `163681cdcb809cfb7778c570e013740e0b6cfb4bc84c69408228d49d1685f630`. Other embedded GFX in the **same** NewUI package also reference `MainMenuNameArray` and `SubMenuNameArray`, including a separate **372,924-byte GFX at offset 40,230,539**. A **second** installed `TGUI_Movies.upk` has an older independent `AvatarRoom` GFX at offset **1,860,675**, length **733,975**, SHA `4d4fbac6e526762d97229270456a2b32d2407fd5bee691cbc53fbb847034762b`; it too contains `UpdateMainMenuName` / `MainMenuNameArray` / `SubMenuNameArray`. These are verifiable duplicate menu sources; **the actual runtime-selected movie is not yet proven**. Do not blindly patch both UI packages or repeat the ineffective six-name native FString edit. Inspect callers/movie bindings and confirm active asset first.
+
+The working Members button, main Friends row, Friends Setup checkbox/radio translations and the v130 Rank Chart remain installed. Any follow-up candidate must preserve their verified resources and original v137 backup. Current game may be running; **do not modify installed binaries** during source tracing.
+
+**Result: installed v137 with partial live QA. Further fixes needed for Prep/Gifts runtime menu, Mk heading, and Friend/Message settings headings.**
