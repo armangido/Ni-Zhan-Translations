@@ -91,10 +91,27 @@
     "game_tree_destination_negative": "pass"
   },
   "next": [
-    "Close TGame before any live apply",
-    "Build and verify rollback-safe installer",
-    "Confirm each of ten rebirth labels visually",
-    "Preserve v130 fixed tab labels and v127 levels 1..100",
-    "No binary game assets in GitHub"
-  ]
+    "User closes Ni Zhan/WeGame again before install",
+    "Confirm game/launcher stopped",
+    "Guarded backup/apply only rank data config",
+    "User screenshots of translated rebirth names",
+    "Keep v130 UI and levels 1..100 unchanged"
+  ],
+  "prepared_installer": {
+    "source": "tools/v131/nzqq_v131_rebirth_names_install_restore_guarded.py",
+    "modes": [
+      "--preflight",
+      "--install",
+      "--restore"
+    ],
+    "installation_performed": false,
+    "verified_preflight": "pass",
+    "game_process_detected": "TGame.exe PID 10908",
+    "game_closed_guard_test": "install refused before writes, pass",
+    "intended_backup": "C:\\Users\\Admin\\Downloads\\NZQQ_v131_Backups\\DefaultRankData_pre_v131.ini",
+    "guard_v127_manifest_installed": true,
+    "guard_v130_ui_sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
+    "live_game_files_changed": false,
+    "note": "Legacy v127/v128 scans only recognize v127 SHA; after v131 use v131-aware hash and reverse-substitution validation."
+  }
 }
