@@ -204,14 +204,15 @@
       "original_and_candidate_gfx_bytes": 385448,
       "ffdec_xml_parse": "pass",
       "ffdec_as2_export": "pass",
-      "independent_structural_check": "pending",
+      "independent_structural_check": "passed; 18081 XML nodes, 11 action records only, 103 bytes changed overall",
       "visual_fit": "not tested",
       "game_installed": false,
       "caveats": [
         "Narrow 26px header might clip Mk. caption",
         "Child header text field has independent bounds",
         "Original row alignment unverified due to differing coordinate spaces"
-      ]
+      ],
+      "verifier_source": "tools/v132/nzqq_verify_friends_header_width_v132.py"
     }
   },
   "offline_friends_prototype": {
@@ -242,12 +243,12 @@
     ]
   },
   "release_gate": [
-    "Source-traced RightTag menu but native/host runtime values remain unverified; do not override unrelated Armory tabs",
-    "Prove exact six Prep tab setters and widths",
-    "Confirm header and row alignment together for Friends",
-    "Verify and correct possible remaining clipping from space-padded Friends prototype",
-    "Exact SHA guarded closed-game install/rollback only after full offline validation and user approval",
-    "Visually verify every Prep and Friends tab/row after applying a separate build"
+    "Native six-string array and both v132 offline stages proven, but no live runtime QA",
+    "User explicitly closes game/WeGame and approves test install",
+    "Installer snapshots exact source packages with separate v132 backups and validates restore",
+    "Launch game to check six Prep tabs, skill card width, Friends headers/footer/row actions",
+    "If any regression close game and use exact SHA-guarded restore",
+    "Do not change v131 deferred rebirth data"
   ],
   "prep_tab_renderer": {
     "root_movie": "AvatarRoom",
@@ -297,5 +298,89 @@
     "screenshot_values_in_default_array": false,
     "runtime_source_or_override": "Not traced; native updates likely, exact type/order not observed",
     "safe_to_index_patch": false
+  },
+  "complete_prep_native_source": {
+    "package": "TGame/CookedPC/UTGame.u",
+    "installed_size": 103963014,
+    "installed_sha256": "424caea554fee4683241da9229addea9ab93b796df065f29e4dddee5be601c9e",
+    "serialized_array": {
+      "item_count": 6,
+      "total_bytes": 72,
+      "array_count_offset": 14862897,
+      "first_fstring_count_offset": 14862901,
+      "end_offset_exclusive": 14862969
+    },
+    "source_labels": [
+      "猎场",
+      "塔防",
+      "钢铁战士",
+      "技能",
+      "变异",
+      "宠物觉醒"
+    ],
+    "source_text_offsets": [
+      14862905,
+      14862915,
+      14862925,
+      14862939,
+      14862949,
+      14862959
+    ],
+    "display_candidates": [
+      "Hunt",
+      "Tower",
+      "Steel",
+      "Skill",
+      "Mut.",
+      "Pet Awk."
+    ],
+    "encoding_strategy": "size-preserving Unreal FArchive FString UTF16 negative-length to ANSI positive-length; padded ASCII strings; source counts -3/-5 become +6/+10",
+    "offline_candidate": {
+      "name": "UTGame_v132_SIX_PREP_TABS_OFFLINE_CANDIDATE.u",
+      "bytes": 103963014,
+      "sha256": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a",
+      "changed_bytes": 61,
+      "all_other_bytes_identical": true,
+      "local_only": true,
+      "source": "tools/v132/nzqq_prep_six_tabs_native_offline_prototype_v132.py",
+      "verifier": "tools/v132/nzqq_verify_prep_six_tabs_native_v132.py",
+      "verifier_result": "passed"
+    },
+    "source_confidence": "six serialized strings match screenshot exactly in order; runtime loading and actual rendered text not yet proven",
+    "unrelated_native_five_label_experiment": "TGameGfxUI_New.u contains older five-label menu default; DO NOT INSTALL that candidate",
+    "installed_game_modified": false
+  },
+  "full_friends_ui_stage": {
+    "source_ui_sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
+    "stage_ui_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "file_bytes": 203473453,
+    "change_region": {
+      "offset": 9858862,
+      "length": 385448
+    },
+    "embedded_v132_friends_gfx_sha256": "b592a41b460e15bbb5b93f740ed12836ad3cef79f84b417c14d4325423042f35",
+    "v130_rank_chart_gfx_unchanged": true,
+    "local_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\TGUI_Movies_NewUI_v132_FRIENDS_OFFLINE_CANDIDATE.upk",
+    "source": "tools/v132/nzqq_stage_friends_full_upk_offline_v132.py",
+    "scan_pass": true,
+    "stage_pass": true,
+    "game_modified": false
+  },
+  "prepared_two_file_installer": {
+    "source": "tools/v132/nzqq_v132_install_restore_guarded.py",
+    "operations": [
+      "--preflight",
+      "--install",
+      "--restore"
+    ],
+    "read_only_preflight": "pass for both exact SHA-pinned source and staged candidate packages",
+    "installed": false,
+    "rollback_tested_in_game": false,
+    "backs_up_to": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups",
+    "backups_created": false,
+    "other_installed_files_touched": false,
+    "block_when_game_running": true,
+    "warning": "Two-file update is not globally atomic; best-effort rollback on partial failure",
+    "risk": "Full native UTGame .u parser and UI runtime need live QA; space-padded captions may clip"
   }
 }
