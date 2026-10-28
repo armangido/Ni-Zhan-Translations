@@ -96,10 +96,108 @@
     "Rebirth"
   ],
   "conclusions": [
-    "No in-place literal undefined to safely replace in the exact active movie",
-    "RankClass is a UI symbol, but its setter/caller is not yet disassembled",
-    "Keep English RankName catalog unchanged",
-    "No installer should be prepared before binding and geometry proof"
+    "Confirmed exact frame-1 ActionScript assigns six tab labels directly from RankClass[0..5] without fallback",
+    "RankClass initialized empty; InitTestData disabled, and external notify runs before label assignments",
+    "The native source of missing values or assignment timing remains unproven",
+    "Page navigation logic is independent of caption display; preserve click handlers and page datasets",
+    "Ranks 1-100 catalog is separate and should not be modified again",
+    "Five imported RadioButtonTab3 controls need imported-asset width inspection",
+    "Modal overlap needs parent Char. Info layer/control investigation",
+    "No installer or live game modification; draft PR remains open"
   ],
-  "documentation": "translations/releases/v130-rankclass-binding-source-audit.md"
+  "documentation": "translations/releases/v130-rankclass-binding-source-audit.md",
+  "disassembly": {
+    "tool": "FFDec 26.3.0",
+    "source": "Pinned AllRank_New GFX exported read-only to local inspection folder",
+    "game_binaries_committed": false,
+    "local_script_exports": 109,
+    "frame_1": "scripts/frame_1/DoAction.as",
+    "movie_name": "AllRank_New",
+    "native_notification": "AllRank_New:AS_NotifyLoaded",
+    "initial_rank_class": "new Array()",
+    "test_mode": false,
+    "label_assignments": {
+      "PageBtnOne": "RankClass[0]",
+      "PageBtnTwo": "RankClass[1]",
+      "PageBtnThree": "RankClass[2]",
+      "PageBtnFour": "RankClass[3]",
+      "PageBtnFive": "RankClass[4]",
+      "PageBtnSix": "RankClass[5]"
+    },
+    "guard_for_unset_values": false,
+    "caption_refresh_after_initialize": false,
+    "in_movie_rankclass_assignments": "InitTestData branch only, disabled in installed movie",
+    "test_data_warning": "Never enable bIsTest: overwrites rank/reward list arrays with fabricated test rows",
+    "click_handlers": {
+      "first_five": "RankListDatas.slice ranges of PageNum=20",
+      "sixth": "ReBornRankList.dataProvider=ReBornRankListDatas"
+    },
+    "native_values": "unverified",
+    "native_assignment_timing": "unverified",
+    "failure_theory": "Missing entries and/or timing; not yet attributed to native/host implementation"
+  },
+  "geometry": {
+    "units": "local movie pixels calculated as twips / 20",
+    "tab_positions": [
+      [
+        "PageBtnOne",
+        375,
+        175,
+        154
+      ],
+      [
+        "PageBtnTwo",
+        559,
+        175,
+        154
+      ],
+      [
+        "PageBtnThree",
+        743,
+        175,
+        154
+      ],
+      [
+        "PageBtnFour",
+        927,
+        175,
+        154
+      ],
+      [
+        "PageBtnFive",
+        1111,
+        175,
+        154
+      ],
+      [
+        "PageBtnSix",
+        1295,
+        175,
+        140
+      ]
+    ],
+    "first_five_import": "../Library_New/NewLibrary.swf -> RadioButtonTab3",
+    "sixth_sprite": "local Button2222",
+    "title": {
+      "character_id": 145,
+      "name": "TeamName_txt",
+      "x": 372,
+      "y": 92,
+      "stored": "Military Ranks    ",
+      "bounds_width_px": 300
+    },
+    "subtitle": {
+      "character_id": 146,
+      "x": 377,
+      "y": 130,
+      "stored": "Rank Info",
+      "source_has_space": true,
+      "font_size": 15,
+      "letter_spacing": 1.5,
+      "kerning": 0,
+      "bounds_width_px": 200
+    },
+    "underlying_parent_header": "Not in this movie; z-order/visibility unverified",
+    "tab_text_width": "Imported sprite, not measured"
+  }
 }
