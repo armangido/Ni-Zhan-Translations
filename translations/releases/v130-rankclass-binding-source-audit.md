@@ -127,3 +127,48 @@ Read-only post-prototype v128 scan on 2026-10-28: `[INSTALLED] v122 matching ins
 ### Release gate
 
 **Blocked:** no v130 installer until a bounded, structurally valid patch path is demonstrated on a local clone; exact installed UPK hash, original GFX length, unchanged unrelated actions/graphics, dry-run/rollback, and game-closed application must all pass. The native `RankClass` callback and parent `Char. Info` z-order remain follow-ups. Keep this PR draft; do not merge a speculative installer. The successful v122/v127 translations are confirmed unaffected.
+
+
+## v130 continuation: fixed-length AVM1 patch and guarded offline staging — **validated offline**
+
+This section supersedes the earlier *oversized FFDec rebuild* blocker for **binary size only**. It does **not** clear the live-install or screenshot-QA gate.
+
+### Mechanism
+
+Using the original ActionScript/P-code evidence, a custom Python prototype operates **only** on the exact SHA-pinned `AllRank_New.swf` byte range in `TGUI_Movies_NewUI.upk`:
+
+- The root frame's `DoAction` is exactly **5,487 bytes** at relative GFX offset **34,786** (the full GFX is at UPK absolute offset **1,691,492**). All bytes outside this one ActionScript region are preserved.
+- Its first `ActionConstantPool` occupies the exact original **1,513-byte** payload with **132 entries**. Six previously unused *in normal gameplay* Chinese test-class strings (indices 22–27) are replaced by compact English page labels. The reclaimed ten bytes accommodate one unreferenced dummy string at the **end** of the pool; the count becomes **133** without shifting existing indices, changing any script/tag lengths, or resizing the GFX.
+- Exactly six `OnInitialize` setter sequences are recognized using full opcode-and-index guards. Their RHS gets the relevant constant-pool English label; obsolete `RankClass[index]` lookup instructions are replaced in-place by **AVM1 ToString** operations (which preserve the value when it is already a string) with the same instruction-byte count. `PageBtnOne...Six` and their `SetMember(label)` instructions remain. The external `AS_NotifyLoaded` call is retained, as are page slicing, rebirth selection, and all rank/award data arrays.
+- The Chinese `InitTestData` mock class labels now contain those English category strings if someone **manually enables the disabled test mode**. The script never enables `bIsTest` and never changes the installed rank catalog.
+- The candidate labels are **`1-20`, `21-40`, `41-60`, `61-80`, `81-100`, `Rebirth`**. The change is confined to their display assignments; exact visual fit remains untested in game.
+
+### Independent offline validation
+
+| Check | Source | Candidate | Result |
+| --- | --- | --- | --- |
+| Embedded GFX bytes | 111,058 | **111,058** | No size change |
+| Embedded GFX SHA-256 | `8b246ea41e82793e116b05a8dc83c33db844ebf70ddaf7cf547b58134980ab40` | `b2dbe6a353e6040624b119a52657acbd54b1810bf266d1c227deb5caa6c4d198` | Exact expected target |
+| Full UPK bytes | 203,473,453 | **203,473,453** | No size change |
+| Full UPK SHA-256 | `d595c4e43cb4737bf380d861ea397813c638f4e1c348616f2439fd5ce618f347` | `6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159` | Exact expected staged output |
+| Parsed XML nodes | 7,508 | 7,508 | Only one `DoActionTag.actionBytes` differs |
+| FFDec 26.3.0 AS2 export | 109 scripts | 109 scripts | All underlying non-frame-1 XML/script bytecode unchanged |
+
+FFDec's decompiler did add four *inferred variable declarations* in the displayed `CoreList.as` text on the candidate export, but the separate structural XML comparison verified **no change to `CoreList` action bytes**. This is a display-only difference in decompiled output, not a game-code modification.
+
+A structurally valid **203-MB UPK copy** has been staged only under `C:\Users\Admin\Downloads\NZQQ_v130_Rank_Inspection\TGUI_Movies_NewUI_v130_OFFLINE_CANDIDATE.upk`. An idempotent rerun confirmed it matches the expected hash. Neither this binary nor any extracted proprietary game script/GFX/XML is in the repository.
+
+### Guarded tool committed (no installation mode)
+
+`tools/v130/nzqq_rank_tabs_offline_stage_v130.py` accepts `--source-upk` and **exactly one** of `--scan` or `--stage-output`. It enforces the original *full package* SHA-256, exact embedded GFX SHA-256/size/header, exact 132-entry constant pool and 6 original setter opcodes, exact 111,058-byte output and candidate resource hash, no other UPK changes, and an offline-only output destination. It **has no --apply or game-writing mode**. If Python is run with `-O`, it refuses to start because optimized Python disables assertions. A negative test confirmed stage output **inside TGame** is rejected with **no file created**; another confirmed the `-O` rejection.
+
+**The live game remained running and the installed UPK was not changed.** The previous v122/v127 successful translation guards still apply. Use this source-only tool for audit and offline staging only; do not copy the staged package into `TGame` while the game is running.
+
+### Remaining release gate
+
+1. Confirm the native `RankClass` handoff/initialization timing if possible; the static caption override will hide bad values but does not fix the native data source.
+2. Run an **offline runtime test** of the fixed-length patched GFX with a compatible Scaleform/AVM1 harness if available. FFDec parse success is *not* equivalent to a running client rendering.
+3. Test in the game **only after it is closed**, with an independent guarded installer/backups/restore plan and explicit user approval for an actual game mutation. Confirm all six labels, rank pages 1–100, rebirth, title layering, subtitle and the unaffected v122/v127 translations by screenshots.
+4. Treat parent modal `Char. Info` overlap and the `Rank Info` spacing/geometry as separate outstanding issues.
+
+**Status:** fixed-size binary patch verified offline and scan/stage tool source pushed; **no live installation, not merged, draft PR remains open**.
