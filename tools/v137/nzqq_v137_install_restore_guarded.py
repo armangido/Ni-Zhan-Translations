@@ -112,7 +112,7 @@ def atomic_switch(src,sha):
  finally:
   if temp.exists():temp.unlink()
 def manifest(state):
- record={"version":134,"state":state,"unix":time.time(),"target":str(TARGET),
+ record={"version":137,"state":state,"unix":time.time(),"target":str(TARGET),
          "backup":str(BACKUP),"source_sha":PREV_SHA,"candidate_sha":NEW_SHA,
          "native_utgame_changed":False,"rank_catalog_changed":False,
          "v130_rank_chart_gfx_preserved":True}
