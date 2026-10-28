@@ -204,3 +204,29 @@ An **independent read-only post-install check** verified all five installed/back
 - **Next gate:** User opens Ni Zhan and checks the six Prep category labels, navigation, all affected Friends footer buttons and column headers, friend row `View` action, and whether `Mk.` text fits its reduced 26-pixel control. Check that v130 Rank Chart still works and Skills/rank names remain intact. A **client screenshot is required** before calling v132 visually approved. If any native loading failure, missing UI, or serious Friends regression, close the game and run the guarded restore after verifying current hashes.
 
 **Current release status: installed and checksum-verified, not visually QA-approved. Keep PR #35 Draft and unmerged until runtime verification.**
+
+
+## 2026-10-28 user screenshot QA: Friends partially PASS, Prep FAIL
+
+Two screenshots taken after the guarded v132 install confirm the game launches normally and shows the new **Friends** captions. Results:
+
+| Feature | Visual observation | Result |
+| --- | --- | --- |
+| Friends footer `Friend +` / `Group +` / `Nearby` / `Setup` | All four readable; no clipping in screenshot | **PASS** |
+| Friends row `View` button | Text readable, row button present | **PASS** |
+| Friends headers `Lv.`, `Name`, `State`, `Bond` | Text readable with no prior Mark/State collision | **PASS** |
+| Friends Mark header | Only `M` is visible; intended abbreviation `Mk.` is cropped by the 26px field | **PARTIAL / FAIL** |
+| Friends row level and nickname | User row renders visually as `100negros` without adequate separation | **FAIL** |
+| Friends row action dropdown | Remains `操作` in Chinese | **FAIL** |
+| Prep six top category tabs | Still `猎场`, `塔防`, `钢铁战士`, `技能`, `变异`, `宠物觉醒` | **FAIL** |
+| Prep skill-card names | Several still visibly truncate (e.g., `Indestruc...`) | Deferred separate clipping scope |
+
+A separate read-only device verification confirms that **the installed v132 UI and native file hashes are exactly the intended candidate hashes** and `TGame.exe` was running after the user's screenshot. This is a **runtime-source mismatch**, not a failed file installation. The six-entry `UTGame.u` serialized array changed by v132 is evidently **not what drives the pictured Prep tab captions in this configuration**, or its values are overwritten by another runtime provider. Do not repeat that native edit or claim the six tabs translated.
+
+### New pinpointed row action and native-source findings
+
+- The still-Chinese row dropdown is `MoreBtn`, located in `GeneralPlayerList` sprite **648**, depth **22**. Its own `CLIPACTIONRECORD` stores `labelID = 操作` in an exact 484-byte AVM1 payload beginning at **GFX-relative offset 85,413**; the UTF-8 token is at relative **85,547**. This control was not included in the first v132 Friends patch. The other `操作` occurrences at GFX offsets 90,662 (a distinct right-click explanatory field) and 100,776 (root action string) must **not** be blindly replaced.
+- The row renderer `FriendTreeViewItemRendererSkinned.as` positions the nickname textField at `_x = 69` for populated friends, while level text is set from `this.data.level`. The screenshot shows a three-digit level touching the nickname. A safe correction must consider the row's field bounds and icon positions, not insert a space into actual usernames.
+- A post-install read-only UTF-16 FString scan of the current `UTGame.u` proves the six strings patched at **14,862,905..14,862,959** are no longer Chinese, yet the same original texts still render on screen. Several other FString occurrences remain in `UTGame.u`; a separate five-entry table in `TGameGfxUI_New.u` holds first-five mode labels and bind IDs **8/9/11/3/13**, unchanged by v132. That five-entry table is now a **candidate source to verify**, not proof that it controls the six tabs. The sixth Pet Awakening caption may be supplied separately; avoid speculative package edits.
+
+**Release decision:** v132 is **installed and partially successful, not QA-approved**. Keep PR Draft and unmerged. Preserve functioning Friends improvements; isolate additional v133 fixes in offline copies. Do not mutate the running game. v131 Rebirth remains deferred.
