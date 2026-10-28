@@ -168,7 +168,51 @@
       "font_px": 18,
       "autosize": false
     },
-    "row_review_renderer": "FriendTreeViewItemRendererSkinned.as, RecruitBtn.label=Review"
+    "row_review_renderer": "FriendTreeViewItemRendererSkinned.as, RecruitBtn.label=Review",
+    "row_geometry_context": {
+      "MarkIcon_local_x": 216.6,
+      "status_mc_local_x": 277,
+      "caveat": "Row local coordinates are not directly overlay coordinates; inspect transform chain before claiming icon-header alignment"
+    },
+    "header_width_candidate": {
+      "state_header_x": 195,
+      "source_width": 50,
+      "candidate_width": 26,
+      "interaction_header_x": 221.5,
+      "interaction_header_width": 80,
+      "old_occupied_interval": [
+        195,
+        245
+      ],
+      "candidate_occupied_interval": [
+        195,
+        221
+      ],
+      "new_geometric_overlap_px": 0,
+      "source_action_script": "GeneralPlayerList frame_1/DoAction.as",
+      "original_int32_50_action_offsets": [
+        17753,
+        17774
+      ],
+      "new_int32_value": 26,
+      "changed_gfx_byte_offsets_from_label_candidate": [
+        115237,
+        115258
+      ],
+      "source_label_prototype_sha256": "274708d69e8239de80434d6e9b08066bdfb8bbec8c29835f483a48150f27d8d0",
+      "candidate_gfx_sha256": "b592a41b460e15bbb5b93f740ed12836ad3cef79f84b417c14d4325423042f35",
+      "original_and_candidate_gfx_bytes": 385448,
+      "ffdec_xml_parse": "pass",
+      "ffdec_as2_export": "pass",
+      "independent_structural_check": "pending",
+      "visual_fit": "not tested",
+      "game_installed": false,
+      "caveats": [
+        "Narrow 26px header might clip Mk. caption",
+        "Child header text field has independent bounds",
+        "Original row alignment unverified due to differing coordinate spaces"
+      ]
+    }
   },
   "offline_friends_prototype": {
     "source_gfx_sha256": "1c05f4a5493e97826007050d2e1767ad36d6d2ad618f316c70c30080e2b11177",
@@ -198,10 +242,60 @@
     ]
   },
   "release_gate": [
+    "Source-traced RightTag menu but native/host runtime values remain unverified; do not override unrelated Armory tabs",
     "Prove exact six Prep tab setters and widths",
     "Confirm header and row alignment together for Friends",
     "Verify and correct possible remaining clipping from space-padded Friends prototype",
     "Exact SHA guarded closed-game install/rollback only after full offline validation and user approval",
     "Visually verify every Prep and Friends tab/row after applying a separate build"
-  ]
+  ],
+  "prep_tab_renderer": {
+    "root_movie": "AvatarRoom",
+    "instance": "RightTag",
+    "sprite_id": 2157,
+    "setter_method": "UpdateMainMenuName",
+    "setter": "this.Menu[i+1].label = MainMenuNameArray[i]",
+    "main_menu_button_sprite_id": 1742,
+    "local_x_positions_px": [
+      -6,
+      70,
+      146,
+      222,
+      298,
+      374,
+      450
+    ],
+    "button_pitch_px": 76,
+    "button_edit_text_width_px": 80.95,
+    "default_names": [
+      "Weapon",
+      " Role ",
+      "Items ",
+      "Crates   ",
+      "Favs  ",
+      "Gifts ",
+      " Skin "
+    ],
+    "default_type_ids": [
+      1,
+      2,
+      3,
+      15,
+      11,
+      5,
+      18
+    ],
+    "known_mode_bindtype_constants": {
+      "TalentBindType": 8,
+      "ATDBindType": 9,
+      "MechaSkillBindType": 11,
+      "SkillBindType": 3,
+      "MutationSkillBindType": 13,
+      "PetAwakeBindType": 18
+    },
+    "screenshots_show_six_chinese_labels": true,
+    "screenshot_values_in_default_array": false,
+    "runtime_source_or_override": "Not traced; native updates likely, exact type/order not observed",
+    "safe_to_index_patch": false
+  }
 }
