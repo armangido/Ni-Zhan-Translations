@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "version": 115,
+  "date": "2026-10-28",
+  "screen": "Prep > Mutation, Talent Gear and Mutant Setup",
+  "evidence": "Two live user screenshots after applying v108 and v112; no screenshots committed",
+  "status": "Screenshot and read-only source audit; no game patch",
+  "working": [
+    {
+      "text": "Mutation Frenzy talents only.",
+      "screen": "Talent Gear; red restriction"
+    },
+    {
+      "text": "Talent Gear",
+      "screen": "Subtab source translated but visually clipped to Talent Gea"
+    },
+    {
+      "text": "Mutant Setup",
+      "screen": "Subtab source translated but visually clipped to Mutant Set"
+    },
+    {
+      "text": "Mutant 1 ... Mutant 10; Not Set; Reset; Save",
+      "screen": "Mutant Setup below grid"
+    }
+  ],
+  "issues": [
+    {
+      "screen": "Talent Gear",
+      "display": "Talent Gea",
+      "problem": "English subtab clips final letter",
+      "proposal": "Talents",
+      "kind": "layout/short alias",
+      "source_found": "UTF8 TGUI_Movies_NewUI.upk at 2658093 and TGUI_Movies_NewUI_Two.upk at 1412481"
+    },
+    {
+      "screen": "Mutant Setup",
+      "display": "Mutant Set",
+      "problem": "English subtab clips final letters",
+      "proposal": "Mutants",
+      "kind": "layout/short alias",
+      "source_found": "UTF8 TGUI_Movies_NewUI.upk at 2658317 and TGUI_Movies_NewUI_Two.upk at 1412705"
+    },
+    {
+      "screen": "Talent Gear",
+      "display": "人类Can Equip1Passive",
+      "problem": "mixed Chinese/English, missing spaces",
+      "proposal": "Human: 1 passive skill",
+      "kind": "runtime concatenation, dynamic count",
+      "source_found": "人类 occurs in both NewUI packages; full combined phrase not independently verified"
+    },
+    {
+      "screen": "Talent Gear",
+      "display": "人类; 暴怒者; 捕猎者; 狂热者",
+      "problem": "four Chinese labels over character carousel",
+      "proposal": "Human; Berserker; Hunter; Zealot (provisional card-name terminology)",
+      "kind": "untranslated dynamic portrait labels"
+    },
+    {
+      "screen": "Talent Gear",
+      "display": "Agile Mo; Fast Rel; Emerger; Ammunit",
+      "problem": "grey skill names clipped by fixed card bounds",
+      "proposal": "Inspect full catalog skill names; fit aliases/resize fields",
+      "kind": "layout, not safe to infer complete name"
+    },
+    {
+      "screen": "Talent Gear",
+      "display": "英雄体图鉴",
+      "problem": "bottom navigation remains Chinese",
+      "proposal": "Hero Form Gallery",
+      "kind": "untranslated navigation"
+    },
+    {
+      "screen": "Mutant Setup",
+      "display": "Not",
+      "problem": "owned overlay clipped",
+      "proposal": "Not Owned",
+      "kind": "layout; string already exists in UPK resource"
+    },
+    {
+      "screen": "Mutant Setup",
+      "display": "Coming",
+      "problem": "future character placeholders only show Coming",
+      "proposal": "Coming Soon, only after verifying actual source and width",
+      "kind": "placeholder, not necessarily mistranslation"
+    },
+    {
+      "screen": "Mutant Setup",
+      "display": "Berse; Hunte; Zealot; Reap; Ghost; Hatch; Icho; Mirr",
+      "problem": "lower name strip clips character names",
+      "proposal": "Widen or shorten with consistent display aliases",
+      "kind": "field-width constraint"
+    },
+    {
+      "screen": "Mutant Setup",
+      "display": "●Skill: 暴走 / ... / 液化",
+      "problem": "English Skill mixed with Chinese ability text; multiple fields overlap",
+      "proposal": "Locate exact ability names/IDs and use compact English descriptions",
+      "kind": "localization plus script/layout"
+    },
+    {
+      "screen": "Mutant Setup",
+      "display": "嗜血玫瑰; 憎恶屠夫; 黯星; 镜影",
+      "problem": "some Chinese names still appear",
+      "proposal": "Use verified v72 names where exact keys match",
+      "kind": "localization/dynamic catalog"
+    },
+    {
+      "screen": "Mutant Setup",
+      "display": "Not Set (x10)",
+      "problem": "no issue",
+      "proposal": "Preserve",
+      "kind": "already translated"
+    }
+  ],
+  "verified_v72": [
+    {
+      "zh": "嗜血玫瑰",
+      "en": "Bloodthirsty Rose",
+      "file": "part-02"
+    },
+    {
+      "zh": "憎恶屠夫",
+      "en": "Abomination Butcher",
+      "file": "part-02"
+    },
+    {
+      "zh": "黯星",
+      "en": "Dark Star",
+      "file": "part-05"
+    },
+    {
+      "zh": "黯液",
+      "en": "Dark Fluid",
+      "file": "part-05"
+    },
+    {
+      "zh": "镜影",
+      "en": "Mirror Shadow",
+      "file": "part-04"
+    },
+    {
+      "zh": "孵化者",
+      "en": "Incubator",
+      "file": "part-02"
+    }
+  ],
+  "source_audit": {
+    "installed_read_only": true,
+    "files": [
+      "CookedPC/UI/TGUI_Movies_NewUI.upk",
+      "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+      "CookedPC/UI/TGUI_Movies.upk",
+      "CookedPC/UI/TGUI_NewMovies.upk",
+      "CookedPC/TGameGfxUI.u",
+      "CookedPC/TGameGfxUI_New.u"
+    ],
+    "observations": [
+      "Both v108 subtab English source strings found in each NewUI package",
+      "Not Owned exists in multiple NewUI package locations; clipped Not cannot be fixed by blindly replacing source Not Owned",
+      "Hero Form Gallery Chinese source term 英雄体图鉴 still appears at four UTF-8 offsets in NewUI package",
+      "人类 occurs in multiple UTF-8 UI locations and UTF-16LE UnrealScript packages",
+      "Coming appears in multiple UI packages and may be legitimate placeholder text; do not blanket patch"
+    ],
+    "game_files_changed": 0
+  },
+  "later_patch_requirements": [
+    "Do not overwrite installed v108 UI files unless using a new SHA-guarded patch compatible with currently installed v108 output",
+    "Verify active Scaleform text fields for both subtabs, ownership overlays and mutant cards before resizing",
+    "Use item/character IDs for abilities and names; do not blanket-replace generic words",
+    "Keep v108/v111/v112 backup manifests safe, avoid further game restarts until same-session QA complete"
+  ],
+  "operations": []
+}
