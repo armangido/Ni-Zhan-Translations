@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "version": 130,
+  "date": "2026-10-28",
+  "mode": "read_only",
+  "modified_game_files": 0,
+  "installation_attempted": false,
+  "package": {
+    "path": "CookedPC/UI/TGUI_Movies_NewUI.upk",
+    "bytes": 203473453,
+    "sha256": "d595c4e43cb4737bf380d861ea397813c638f4e1c348616f2439fd5ce618f347"
+  },
+  "movie": {
+    "name": "AllRank_New.swf",
+    "resource_encoding": "GFX09",
+    "offset": 1691492,
+    "size": 111058,
+    "end_exclusive": 1802550,
+    "sha256": "8b246ea41e82793e116b05a8dc83c33db844ebf70ddaf7cf547b58134980ab40",
+    "symbol_region_absolute_offset": 1726369,
+    "symbols": [
+      "InitTestData",
+      "PageBtnOne",
+      "label",
+      "RankClass",
+      "PageBtnTwo",
+      "PageBtnThree",
+      "PageBtnFour",
+      "PageBtnFive",
+      "PageBtnSix",
+      "ShowRankList",
+      "RankList",
+      "dataProvider",
+      "PageNum",
+      "RankListDatas",
+      "slice"
+    ],
+    "literal_hits": {
+      "RankClass": 1,
+      "PageBtnOne": 4,
+      "PageBtnSix": 4,
+      "RankListDatas": 2,
+      "undefined": 0,
+      "New recruit": 0,
+      "Rank Info": 1
+    },
+    "source_category_literals": [
+      "新兵",
+      "士官",
+      "尉官",
+      "校官",
+      "将官",
+      "高阶元帅"
+    ]
+  },
+  "rank_catalog": {
+    "path": "Config/DefaultRankData.ini",
+    "bytes": 3108,
+    "sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
+    "record_count": 201,
+    "level_1_to_100_names": "installed_v127_english",
+    "rankclass_field_present": false
+  },
+  "tgamegfxui": {
+    "path": "CookedPC/TGameGfxUI.u",
+    "bytes": 15396332,
+    "sha256": "03574ac45065f6e33e539ec62c9f5c0a69168881b08945f0c531ae1fa6170e78",
+    "raw_utf8_hits": {
+      "RankClass": 0,
+      "PageBtnOne": 0,
+      "ShowRankList": 0,
+      "AllRank_New": 0,
+      "RankListDatas": 0
+    },
+    "caveat": "No raw UTF-8 match does not exclude compiled or other bindings"
+  },
+  "rank_info_literal": {
+    "absolute_offset": 1732421,
+    "stored": "Rank Info",
+    "observed": "RankInfo",
+    "cause": "not_proven"
+  },
+  "live_findings": {
+    "undefined_tabs": 5,
+    "first_tab": "New recruit, no...",
+    "modal_header_overlap": true,
+    "working_page_selection": true,
+    "working_rank_cards_1_to_20": true
+  },
+  "proposed_labels": [
+    "1–20",
+    "21–40",
+    "41–60",
+    "61–80",
+    "81–100",
+    "Rebirth"
+  ],
+  "conclusions": [
+    "No in-place literal undefined to safely replace in the exact active movie",
+    "RankClass is a UI symbol, but its setter/caller is not yet disassembled",
+    "Keep English RankName catalog unchanged",
+    "No installer should be prepared before binding and geometry proof"
+  ],
+  "documentation": "translations/releases/v130-rankclass-binding-source-audit.md"
+}
