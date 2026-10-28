@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "version": 129,
+  "date": "2026-10-28",
+  "state": "In-game screenshot QA after v128 installation; no additional game asset modifications",
+  "evidence": "Two uploaded screenshots from active Ni Zhan client: Prep > Skills 3/6 and Character Information > Rank Chart first page",
+  "installed_verification": {
+    "command": "python C:\\Users\\Admin\\Downloads\\nzqq_apply_next_once_v128.py --scan",
+    "v122": "[INSTALLED] v122 matching installed catalog hash",
+    "v127": "[INSTALLED] v127 rank names, 100 translated RankName fields",
+    "game_process": "TGame.exe running",
+    "caveat": "Hashes confirm installed patch files, not every possible UI location or glossary correctness"
+  },
+  "visually_passed": [
+    {
+      "feature": "v122 Skills Standard Heroine",
+      "before": "Transform into Female Hero (Standard Edition) clipped and overlapping Slots",
+      "after": "Heroine (Std.)",
+      "result": "Pass; entire label visible, no overlap with Slots"
+    },
+    {
+      "feature": "v127 Rank Chart ranks 1-20",
+      "before": "Chinese rank titles",
+      "after": "English titles for each rank card, including Recruit, Pvt. 2nd I, Jr. SgtMaj I and Cpl. I",
+      "result": "Pass on first 20 cards; no rank-name clipping observed"
+    },
+    {
+      "feature": "rank level indices and icons",
+      "before": "visible",
+      "after": "visible",
+      "result": "Pass; 1–20 card grid and icons preserved"
+    },
+    {
+      "feature": "rank chart OK button",
+      "after": "OK",
+      "result": "Pass"
+    },
+    {
+      "feature": "other skills names",
+      "after": "Evil Returns, Dragon Empress, Heroine (Adv.), Heroine Sarah and Heroine Rita",
+      "result": "Remain readable"
+    }
+  ],
+  "still_broken": [
+    {
+      "screen": "Rank Chart",
+      "observed": "Five category tabs labeled undefined",
+      "kind": "unresolved dynamic tab labels",
+      "remediation": "Trace active rank PageBtn category binding, do not replace generic undefined globally"
+    },
+    {
+      "screen": "Rank Chart",
+      "observed": "First tab 'New recruit, no...' clipped",
+      "kind": "caption too long or wrong source",
+      "remediation": "Verify category bound labels, consider compact numeric 1–20 / 21–40 / 41–60 / 61–80 / 81–100 / Rebirth"
+    },
+    {
+      "screen": "Rank Chart",
+      "observed": "Military Ranks heading intersects Char. Info heading beneath",
+      "kind": "modal header layering",
+      "remediation": "Fix layout/visibility of parent header when modal is active"
+    },
+    {
+      "screen": "Rank Chart",
+      "observed": "RankInfo subtitle without visible space",
+      "kind": "formatting",
+      "remediation": "Check HTML/Scaleform whitespace handling; v119 literal is Rank Info"
+    },
+    {
+      "screen": "Skills",
+      "observed": "Six Chinese Skills category tabs",
+      "kind": "untranslated navigation",
+      "remediation": "Trace separate specific labels and available field widths"
+    }
+  ],
+  "not_proven": [
+    "Rank names for levels 21–100 were installed in the shared RankName catalog but not independently visually inspected in this screenshot",
+    "Rank name translations are provisional, not official tier names",
+    "No in-game checks on other screens sharing RankName"
+  ],
+  "source_references": [
+    "translations/releases/v122-standard-heroine-item-name-followup.md",
+    "translations/releases/v127-optional-rank-names.md",
+    "translations/releases/v126-rank-chart-post-v119-live-qa.md"
+  ],
+  "decision": "Do not reinstall v122 or v127. Continue with rank-chart tab data binding and modal geometry; use existing v117 six-page evidence. Keep v128 backup folders.",
+  "operations": []
+}
