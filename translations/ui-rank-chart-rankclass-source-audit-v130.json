@@ -103,7 +103,8 @@
     "Ranks 1-100 catalog is separate and should not be modified again",
     "Five imported RadioButtonTab3 controls need imported-asset width inspection",
     "Modal overlap needs parent Char. Info layer/control investigation",
-    "No installer or live game modification; draft PR remains open"
+    "No installer or live game modification; draft PR remains open",
+    "Verified imported RadioButtonTab3 asset unchanged in installed Library_New.upk; narrow 180px text fields and 184px tab pitch"
   ],
   "documentation": "translations/releases/v130-rankclass-binding-source-audit.md",
   "disassembly": {
@@ -198,6 +199,45 @@
       "bounds_width_px": 200
     },
     "underlying_parent_header": "Not in this movie; z-order/visibility unverified",
-    "tab_text_width": "Imported sprite, not measured"
+    "tab_text_width": "First five imported tab fields: 180px, 24px font, autoSize=false; sixth control separate."
+  },
+  "imported_tab_asset": {
+    "package": "CookedPC/UI/Library_New.upk",
+    "package_bytes": 138602760,
+    "gfx": "NewLibrary.swf",
+    "gfx_absolute_offset": 20910358,
+    "gfx_bytes": 277718,
+    "gfx_sha256": "31c52da10f5020dc3f5daca73aff79d10da8f1f95ee958f4aa3aa7e62e5197ff",
+    "cached_copy_matches_installed": true,
+    "export_name": "RadioButtonTab3",
+    "sprite_id": 583,
+    "visible_state_text_fields": 6,
+    "characters": [
+      572,
+      575,
+      576,
+      580,
+      581,
+      582
+    ],
+    "text_field_bounds_twips": {
+      "xmin": -40,
+      "xmax": 3560
+    },
+    "text_field_width_px": 180,
+    "font_height_twips": 480,
+    "font_height_px": 24,
+    "autosize": false,
+    "tab_instance_pitch_px": 184,
+    "candidate_labels_ascii": [
+      "1-20",
+      "21-40",
+      "41-60",
+      "61-80",
+      "81-100"
+    ],
+    "sixth_uses_different_sprite": true,
+    "on_screen_fit": "not verified; requires real-client QA",
+    "conclusion": "Do not patch global RadioButtonTab3 geometry or font"
   }
 }
