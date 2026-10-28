@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "version": 126,
+  "date": "2026-10-28",
+  "state": "Screenshot-confirmed post-v119 Military Ranks UI regression audit; no new installation",
+  "source": "User-provided screenshot after v121 installed v119 and v120",
+  "screenshot_scope": "Character Information → Rank Chart → first of six rank pages (ranks 1–20)",
+  "translation_verification": {
+    "target": "Military Rank Chart subtitle",
+    "previous": "RANK RANK",
+    "v119_source_patch": "Rank Info",
+    "screenshot_observed": "RankInfo (appears without a gap)",
+    "verdict": "partial: old duplicate words removed, but spacing not correctly rendered",
+    "caveat": "Cause of lost space is not established from image; could be text layout/formatting"
+  },
+  "screenshot_findings": [
+    {
+      "id": "title-overlay",
+      "area": "Modal title",
+      "observed": "Military Ranks overlaps the underlying Char. Info heading; two headers remain visible",
+      "kind": "overlay/layout",
+      "status": "unresolved",
+      "proposal": "Resolve modal header stacking/positioning in UI rather than changing shared character-profile title"
+    },
+    {
+      "id": "subtitle-spacing",
+      "area": "Small subtitle",
+      "observed": "RankInfo",
+      "kind": "spacing/formatting",
+      "status": "partially fixed",
+      "proposal": "Verify exact runtime text field; use Rank Info with reliable whitespace or a compact unambiguous Rank Guide once text control is identified"
+    },
+    {
+      "id": "first-tab-clipped",
+      "area": "Rank category tab 1",
+      "observed": "New recruit, no… (clipped)",
+      "kind": "clipping",
+      "status": "unresolved",
+      "proposal": "Use compact 1–20 range label once active tab data binding is verified"
+    },
+    {
+      "id": "undefined-tabs",
+      "area": "Rank category tabs 2–6",
+      "observed": "Five tabs display undefined",
+      "kind": "unresolved dynamic data/text binding",
+      "status": "unresolved",
+      "proposal": "Map categories 21–40, 41–60, 61–80, 81–100, Rebirth; do not replace generic undefined globally"
+    },
+    {
+      "id": "rank-names",
+      "area": "Rank cards 1–20",
+      "observed": "20 Chinese rank-name captions remain",
+      "kind": "dynamic localization",
+      "status": "unresolved",
+      "proposal": "Use verified original RankName data and reviewed English glossary with width-aware short aliases; rank catalogue source is shared"
+    },
+    {
+      "id": "rank-icons",
+      "area": "Rank level 1–20 icons and numbers",
+      "observed": "20 rank cards show icons and index labels",
+      "kind": "display",
+      "status": "working",
+      "proposal": "Preserve data, icons, order, level numbers"
+    },
+    {
+      "id": "confirm-button",
+      "area": "Modal footer",
+      "observed": "OK",
+      "kind": "English UI",
+      "status": "working",
+      "proposal": "Preserve"
+    }
+  ],
+  "prior_evidence": {
+    "prior_version": 117,
+    "rank_source": "TGame/Config/DefaultRankData.ini, F4 AES-ECB/zlib, GBK plaintext, 201 RankDatas records",
+    "rank_source_sha256_at_v117": "61a2a66f5d62605a78922b94867ce169c6c9bea18ffc07edc24aa9567267d57c",
+    "caveat": "Previous read-only audit hash; not rechecked against the installed file in this turn",
+    "source_translation_candidates": "translations/ui-rank-levels-1-to-100-candidates-v117.json (not yet approved as official game tier names)",
+    "category_groups": [
+      {
+        "tab": 1,
+        "ranks": "1–20",
+        "candidate": "1–20"
+      },
+      {
+        "tab": 2,
+        "ranks": "21–40",
+        "candidate": "21–40"
+      },
+      {
+        "tab": 3,
+        "ranks": "41–60",
+        "candidate": "41–60"
+      },
+      {
+        "tab": 4,
+        "ranks": "61–80",
+        "candidate": "61–80"
+      },
+      {
+        "tab": 5,
+        "ranks": "81–100",
+        "candidate": "81–100"
+      },
+      {
+        "tab": 6,
+        "ranks": "post-100",
+        "candidate": "Rebirth"
+      }
+    ]
+  },
+  "source_tracing_needed": [
+    "Identify exact active Scaleform header fields and distinguish parent Char. Info overlay from Military Ranks modal",
+    "Inspect rank-tab title population source for the undefined strings, do not patch all instances globally",
+    "Validate subtitle field HTML and whitespace behavior: source v119 uses Rank Info but screenshot looks like RankInfo",
+    "Resolve shared RankName translations with approved glossary, guard exact source hash and preserve non-name fields",
+    "Fit shortened rank titles in 20-card grid while keeping level numbers and badge images intact"
+  ],
+  "next_action": "No additional screenshots needed to establish this rank-chart regression. Continue targeted source investigation and batch safe changes for a later one-login test.",
+  "v122_status": "separate Skills item-name patch prepared, not installed",
+  "installed_game_file_modified_by_v126": false,
+  "operations": []
+}
