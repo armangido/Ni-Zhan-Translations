@@ -60,3 +60,21 @@ The v137 stage's read-only `--scan`, local-only `--stage`, independent GFX verif
 After approved installation, client screenshot QA must confirm **Members** final “s” fully visible, and smoke-test Members click action; check Friends main and Setup captions, Prep six tabs, Armory Gifts, v130 Rank Chart, v127 names, and v122 Skills. If any serious regression occurs, close TGame and perform a verified restore of the v132 UPK.
 
 The v131 Rebirth medal-name translation remains deferred. This PR contains **source code and audit only**, no proprietary UPK/GFX game binaries or screenshot assets.
+
+
+## Installation record — user-confirmed closed-game v137 test (2026-10-29)
+
+After the user replied **"closed"**, the connected Windows PC `DESKTOP-BTFD6M9` was independently checked for all known Ni Zhan / WeGame game and launcher processes; **zero matching processes** were running. The guarded v137 installer `tools/v137/nzqq_v137_install_restore_guarded.py` was run with the explicit approved `--install --user-approved-install` flags. Its source SHA/range **preflight passed twice** (once directly and once within the installer), confirming that all file changes would be confined to the pre-verified AvatarRoom and GeneralPlayerList UI GFX regions and existing v130 Rank Chart GFX remained unchanged.
+
+The installer returned **`NEW_V137_BACKUP_SAVED_VERIFIED`** and **`V137_PREP_AND_FRIENDS_INSTALLED_AND_SHA_VERIFIED`**, exit code **0**. Both full-size files were subsequently independently read and hashed:
+
+| Result | Bytes | SHA-256 |
+| --- | ---: | --- |
+| **Installed v137** `TGame/CookedPC/UI/TGUI_Movies_NewUI.upk` | **203,473,453** | `b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120` |
+| **Preserved v132 backup** `C:\Users\Admin\Downloads\NZQQ_v137_Backups\TGUI_Movies_NewUI_pre_v137.upk` | **203,473,453** | `69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5` |
+
+The installer also independently reverified the unchanged `UTGame.u` native v132 hash `9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a` and v127 rank catalog hash `4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa` after installing.
+
+**Manifest bookkeeping correction:** the installer inherited a hard-coded `"version": 134` metadata field, though its filenames, target, source SHA, candidate SHA, selected backup and actual installed file were correct for **v137**. After the successful install, the local restore script and committed script source were corrected to `"version": 137`. A one-shot, guarded, **metadata-only** manifest repair confirmed `state=installed_pre_live_QA`, exact pinned source/candidate hashes and selected v137 backup path, then atomically corrected `C:\Users\Admin\Downloads\NZQQ_v137_Backups\v137_install_manifest.json` to `"version": 137` without touching either UPK. The operation completed successfully, and a new read verified the corrected metadata.
+
+**Current status: v137 installed and checksum-verified, but not yet tested visually or functionally in TGame.** Do not mark this PR visually approved or merge it until the user tests the Members final “s”, Prep six tabs, Armory Gifts Received/Sent, Friends row Mk/Act./level spacing, Friends Settings labels/actions, v130 Rank Chart and other previously working translations. If regression occurs, first close TGame/WeGame; the pinned `--restore` mode returns only the UI UPK to the verified v132 backup. Existing v108-v131 assets and backups remain otherwise untouched; v131 Rebirth names remain deferred.
