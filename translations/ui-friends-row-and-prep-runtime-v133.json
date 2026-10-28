@@ -91,13 +91,30 @@
       13
     ],
     "pet_runtime_source": "not proven",
-    "no_new_native_patches_installed": true
+    "no_new_native_patches_installed": true,
+    "source_proven_render_setter": "AvatarRoom RightTag sprite 2157 UpdateMainMenuName() assigns _CurMenu.label=MainMenuNameArray[i]",
+    "runtime_name_source": "externally populated; not solved by prior UTGame six-string replacement",
+    "v134_followup_branch": "translation/v134-prep-displaytime-caption-guard"
   },
   "next_steps": [
+    "No --install testing as a negative check; require explicit approval gate even if game happens to be closed",
     "Keep current v132 installed, retain passing Friends improvements",
     "Trace native/menu population of all six Prep labels, especially Pet Awakening",
     "After game closed and explicit approval, install optional one-file v133 Friends update with new separate backup and restore",
     "Screenshot Verify Mk, Act., gap at level 100 and affected friend interactions",
     "v131 Rebirth remains deferred"
-  ]
+  ],
+  "install_incident_and_restore": {
+    "date": "2026-10-28",
+    "description": "Safety negative test unexpectedly installed v133 after TGame closed; immediately restored to v132, not authorized as live v133 install",
+    "guard_current": "--install additionally requires --user-approved-install",
+    "original_installed_ui_sha256_restored": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "restoration_check": "independently verified v132 UI/v132 UTGame/v127 RankData SHA-256 passed",
+    "game_process_after_restore": "closed",
+    "backup": "C:\\Users\\Admin\\Downloads\\NZQQ_v133_Backups\\TGUI_Movies_NewUI_pre_v133.upk",
+    "backup_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "manifest_status": "restored",
+    "subsequent_approval_guard_negative_test": "pass; --install without approval flag fails without writes",
+    "installer_source": "tools/v133/nzqq_v133_install_restore_guarded.py"
+  }
 }
