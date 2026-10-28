@@ -178,3 +178,7 @@ For fewer game restarts, use [v113 single-command runner](tools/legacy-installer
 ## v114 — Character Information PvP/PvE screenshots
 
 The [v114 Character Information follow-up](translations/releases/v114-character-info-pvp-pve-followup.md) verifies that the installed v108 title, subtitle typo fix and many stats render correctly in live PvP/PvE screenshots. It documents six remaining Chinese labels (including Achievements, Ranked Level checkbox, Win Rate and unresolved rank/difficulty terms) and seven English clipping/wrapping issues. An [exact-string read-only scanner](tools/legacy-installers/v114/nzqq_character_info_residual_scan_v114.py) and [structured candidates](translations/ui-character-info-residual-candidates-v114.json) are included. **No new patch was applied; continue collecting screenshots in the same game session.**
+
+## v115 — Live Mutation QA after v108
+
+The [v115 Mutation screenshot audit](translations/releases/v115-mutation-post-v108-live-audit.md) documents live **Talent Gear** and **Mutant Setup** results after v108. The mode restriction translated correctly, while the two tabs (`Talent Gea`, `Mutant Set`), human passive-slot sentence, mutant names/abilities, `Not` ownership overlays and card text are still clipped or mixed-language. [Machine-readable issues](translations/ui-mutation-live-residual-candidates-v115.json) and a [read-only source scanner](tools/legacy-installers/v115/nzqq_mutation_post_v108_scan_v115.py) are included. No v115 game change; collect Imprint screenshots during the same session.
