@@ -55,3 +55,17 @@ A SHA-guarded local GFX candidate changes **exactly 22 bytes** across those two 
 4. Validate rendered `Setup`/`Alerts`, five Prep tab labels and navigation in TGame; check Gifts/Pet separately, Mk clipping and Rank Chart/Skills regressions. If any serious regression, close the game and use a verified rollback.
 
 This PR contains only scripts and audit data, no proprietary extracted UI/config binaries or screenshots. **Status: source verified, candidate offline only, live visual QA pending.**
+
+
+## Guarded two-file v138 installer prepared — read-only preflight PASS
+
+Following the source audit, an **opt-in** guarded installer was created locally and committed as `tools/v138/nzqq_v138_install_restore_guarded.py`:
+
+- `--preflight`: entirely read-only, confirms installed v137 UI SHA `b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120`, original DefaultUI.ini SHA `8cfe99cf6c07b9c9a6174672b07c61e2ccd56d84f758568bf20d2879eb76f8d8`, exact two staged candidates and unchanged native/rank files. It independently verifies the sole two-caption UI GFX patch region.
+- `--install --user-approved-install`: **not executed**. Only after the user explicitly approves this v138 experimental test and TGame/WeGame are closed, it creates a **new dedicated backup of both files** in `C:\Users\Admin\Downloads\NZQQ_v138_Backups`, SHA-verifies both, then installs the full UI UPK and DefaultUI.ini as separate guarded replacements; attempts rollback of any already-changed file if the second replacement fails. The two-file transaction is not globally atomic.
+- `--restore`: **not executed**. Requires game/launcher closed and exact installed candidate/backup hashes to restore **both** previous v137 UI and original config.
+- Correctly labels manifest `version=138` (avoids the inherited manifest label mistake from v137). Does not modify `UTGame.u`, the rank catalog or any older backup.
+
+The script compiled and **read-only `--preflight` passed** with source and candidate files exactly matching expected hashes. No v138 backup or manifest was created, and **the installed game remains v137**. TGame/WeGame were closed at the latest read-only scan, but game-closed status **does not constitute installation approval**. Do not run `--install` as a negative test.
+
+**Experimental uncertainty remains:** the first five `ResearchMainMenuList` lines are a strong source candidate but **not yet proven live** by an approved TGame test; Pet Awakening (source says Slaughter), Gifts (config already English), and cropped `Mk` are explicitly **out of scope** for this first v138 test.
