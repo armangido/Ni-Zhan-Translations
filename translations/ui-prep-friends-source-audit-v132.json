@@ -1,0 +1,495 @@
+{
+  "version": 132,
+  "date": "2026-10-28",
+  "state": "installed_checksum_verified_pending_client_visual_QA",
+  "preceding_install": {
+    "v130": "visually confirmed 6 Rank Chart tabs",
+    "v127": "RankName levels 1..100 preserved",
+    "v122": "Skills Heroine Std preserved",
+    "v131": "deferred by user; draft PR #34 remains uninstalled"
+  },
+  "screenshot_evidence": {
+    "screens": [
+      "Prep Talent right panel",
+      "Friends popup over Prep"
+    ],
+    "observations": [
+      "Six Prep category tabs still Chinese",
+      "Several Prep skill card captions clipped",
+      "Friends bottom two actions Chinese: Nearby Players and Settings",
+      "Friends header Player Name clipped and Mark/Status overlapping",
+      "Friends Add Friend footer clipped and Review row button clipped",
+      "Friends affiliation header 默契 untranslated"
+    ]
+  },
+  "source_ui": {
+    "package": "TGame/CookedPC/UI/TGUI_Movies_NewUI.upk",
+    "bytes": 203473453,
+    "sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
+    "local_readonly_resources": [
+      {
+        "name": "AvatarRoom",
+        "offset": 2079164,
+        "bytes": 889253,
+        "sha256": "896fe58f8b09950709c8cd067bbd186c0054f3414685a95e7ae5bb635e5fb272",
+        "ownership": "Prep talent parent and AvatarRoom verified; specific 6 tab setters pending"
+      },
+      {
+        "name": "GeneralPlayerList",
+        "offset": 9858862,
+        "bytes": 385448,
+        "sha256": "1c05f4a5493e97826007050d2e1767ad36d6d2ad618f316c70c30080e2b11177",
+        "ownership": "Friends popup and runtime header placement verified"
+      },
+      {
+        "name": "other_mode_movie",
+        "offset": 41361720,
+        "bytes": 363136,
+        "sha256": "978bfef56756378767bad1b089f592ec69f20a6e57f33dc4bac2b54288ed95c9",
+        "ownership": "Has pet/tower static captions, not proven screenshot tabs"
+      }
+    ]
+  },
+  "prep_tabs": [
+    {
+      "original": "猎场",
+      "candidate": "Hunt"
+    },
+    {
+      "original": "塔防",
+      "candidate": "Tower"
+    },
+    {
+      "original": "钢铁战士",
+      "candidate": "Steel"
+    },
+    {
+      "original": "技能",
+      "candidate": "Skills"
+    },
+    {
+      "original": "变异",
+      "candidate": "Mutant"
+    },
+    {
+      "original": "宠物觉醒",
+      "candidate": "Pet Awk."
+    }
+  ],
+  "friends": {
+    "root_actionscript": "GeneralPlayerList frame_1/DoAction.as",
+    "footer_sprite_id": 750,
+    "header_sprite_id": 866,
+    "footer_button_instances": [
+      {
+        "name": "addFriendBtn",
+        "depth": 52,
+        "x": -1,
+        "y": 389.1,
+        "source": " Add Friend ",
+        "candidate": "Friend +"
+      },
+      {
+        "name": "AddGroupBtn",
+        "depth": 56,
+        "x": 116,
+        "y": 389.1,
+        "source": " Add group  ",
+        "candidate": "Group +"
+      },
+      {
+        "name": "PlayedFriendBtn",
+        "depth": 64,
+        "x": 234,
+        "y": 389.1,
+        "source": "附近玩家",
+        "candidate": "Nearby"
+      },
+      {
+        "name": "setData",
+        "depth": 60,
+        "x": 348,
+        "y": 389.1,
+        "source": "设置",
+        "candidate": "Setup"
+      }
+    ],
+    "headers": [
+      {
+        "name": "RankHeader",
+        "x": -23,
+        "runtime_width": 50,
+        "text": " Rank "
+      },
+      {
+        "name": "NameHeader",
+        "x": 27,
+        "runtime_width": 100,
+        "text": "Player Name "
+      },
+      {
+        "name": "StateHeader",
+        "original_x": 173,
+        "runtime_x": 195,
+        "runtime_width": 50,
+        "text": " Mark "
+      },
+      {
+        "name": "InteractionHeader",
+        "x": 221.5,
+        "runtime_width": 80,
+        "text": "Status "
+      },
+      {
+        "name": "UnderStandHeader",
+        "x": 317,
+        "runtime_width": 115,
+        "text": "默契"
+      },
+      {
+        "name": "OperationHeader",
+        "x": 380,
+        "visible": false
+      }
+    ],
+    "confirmed_collision": {
+      "left_header": "StateHeader",
+      "range": [
+        221.5,
+        301.5
+      ],
+      "right_header": "InteractionHeader",
+      "overlap_px": 23.5
+    },
+    "text_field_evidence": {
+      "field_id": 864,
+      "initial_text": " Add Friend ",
+      "width_px": 76.2,
+      "font_px": 18,
+      "autosize": false
+    },
+    "row_review_renderer": "FriendTreeViewItemRendererSkinned.as, RecruitBtn.label=Review",
+    "row_geometry_context": {
+      "MarkIcon_local_x": 216.6,
+      "status_mc_local_x": 277,
+      "caveat": "Row local coordinates are not directly overlay coordinates; inspect transform chain before claiming icon-header alignment"
+    },
+    "header_width_candidate": {
+      "state_header_x": 195,
+      "source_width": 50,
+      "candidate_width": 26,
+      "interaction_header_x": 221.5,
+      "interaction_header_width": 80,
+      "old_occupied_interval": [
+        195,
+        245
+      ],
+      "candidate_occupied_interval": [
+        195,
+        221
+      ],
+      "new_geometric_overlap_px": 0,
+      "source_action_script": "GeneralPlayerList frame_1/DoAction.as",
+      "original_int32_50_action_offsets": [
+        17753,
+        17774
+      ],
+      "new_int32_value": 26,
+      "changed_gfx_byte_offsets_from_label_candidate": [
+        115237,
+        115258
+      ],
+      "source_label_prototype_sha256": "274708d69e8239de80434d6e9b08066bdfb8bbec8c29835f483a48150f27d8d0",
+      "candidate_gfx_sha256": "b592a41b460e15bbb5b93f740ed12836ad3cef79f84b417c14d4325423042f35",
+      "original_and_candidate_gfx_bytes": 385448,
+      "ffdec_xml_parse": "pass",
+      "ffdec_as2_export": "pass",
+      "independent_structural_check": "passed; 18081 XML nodes, 11 action records only, 103 bytes changed overall",
+      "visual_fit": "not tested",
+      "game_installed": false,
+      "caveats": [
+        "Narrow 26px header might clip Mk. caption",
+        "Child header text field has independent bounds",
+        "Original row alignment unverified due to differing coordinate spaces"
+      ],
+      "verifier_source": "tools/v132/nzqq_verify_friends_header_width_v132.py"
+    }
+  },
+  "offline_friends_prototype": {
+    "source_gfx_sha256": "1c05f4a5493e97826007050d2e1767ad36d6d2ad618f316c70c30080e2b11177",
+    "candidate_gfx_sha256": "274708d69e8239de80434d6e9b08066bdfb8bbec8c29835f483a48150f27d8d0",
+    "bytes_before": 385448,
+    "bytes_after": 385448,
+    "changed_bytes": 101,
+    "xml_nodes_original": 18081,
+    "xml_nodes_candidate": 18081,
+    "xml_changed_nodes": 11,
+    "changed_node_types": {
+      "DoActionTag": 1,
+      "CLIPACTIONRECORD": 9,
+      "DoInitActionTag": 1
+    },
+    "scripts_exported_each": 787,
+    "changed_scripts": 11,
+    "source_file": "tools/v132/nzqq_friends_compact_labels_offline_prototype_v132.py",
+    "independent_verifier": "tools/v132/nzqq_verify_friends_offline_prototype_v132.py",
+    "candidate_local_only": true,
+    "applied_to_game": false,
+    "caveats": [
+      "Spaces were used to keep byte lengths exactly equal; their rendering fit is untested",
+      "The 23.5px header area overlap is still present",
+      "Prep category tabs not changed",
+      "Static Add Friend text field initialText not changed"
+    ]
+  },
+  "release_gate": [
+    "Do not merge v132 as fully fixed; screenshot QA passed only for Friends footer/View/headings, Prep not fixed",
+    "No running game modifications",
+    "Continue source analysis of v133 Friends fixes and actual Prep host bindings",
+    "Protect v132 installed originals and verified backups, v130 Rank Chart, v127 ranks and v122 Skills"
+  ],
+  "prep_tab_renderer": {
+    "root_movie": "AvatarRoom",
+    "instance": "RightTag",
+    "sprite_id": 2157,
+    "setter_method": "UpdateMainMenuName",
+    "setter": "this.Menu[i+1].label = MainMenuNameArray[i]",
+    "main_menu_button_sprite_id": 1742,
+    "local_x_positions_px": [
+      -6,
+      70,
+      146,
+      222,
+      298,
+      374,
+      450
+    ],
+    "button_pitch_px": 76,
+    "button_edit_text_width_px": 80.95,
+    "default_names": [
+      "Weapon",
+      " Role ",
+      "Items ",
+      "Crates   ",
+      "Favs  ",
+      "Gifts ",
+      " Skin "
+    ],
+    "default_type_ids": [
+      1,
+      2,
+      3,
+      15,
+      11,
+      5,
+      18
+    ],
+    "known_mode_bindtype_constants": {
+      "TalentBindType": 8,
+      "ATDBindType": 9,
+      "MechaSkillBindType": 11,
+      "SkillBindType": 3,
+      "MutationSkillBindType": 13,
+      "PetAwakeBindType": 18
+    },
+    "screenshots_show_six_chinese_labels": true,
+    "screenshot_values_in_default_array": false,
+    "runtime_source_or_override": "Not traced; native updates likely, exact type/order not observed",
+    "safe_to_index_patch": false
+  },
+  "complete_prep_native_source": {
+    "package": "TGame/CookedPC/UTGame.u",
+    "installed_size": 103963014,
+    "installed_sha256": "424caea554fee4683241da9229addea9ab93b796df065f29e4dddee5be601c9e",
+    "serialized_array": {
+      "item_count": 6,
+      "total_bytes": 72,
+      "array_count_offset": 14862897,
+      "first_fstring_count_offset": 14862901,
+      "end_offset_exclusive": 14862969
+    },
+    "source_labels": [
+      "猎场",
+      "塔防",
+      "钢铁战士",
+      "技能",
+      "变异",
+      "宠物觉醒"
+    ],
+    "source_text_offsets": [
+      14862905,
+      14862915,
+      14862925,
+      14862939,
+      14862949,
+      14862959
+    ],
+    "display_candidates": [
+      "Hunt",
+      "Tower",
+      "Steel",
+      "Skill",
+      "Mut.",
+      "Pet Awk."
+    ],
+    "encoding_strategy": "size-preserving Unreal FArchive FString UTF16 negative-length to ANSI positive-length; padded ASCII strings; source counts -3/-5 become +6/+10",
+    "offline_candidate": {
+      "name": "UTGame_v132_SIX_PREP_TABS_OFFLINE_CANDIDATE.u",
+      "bytes": 103963014,
+      "sha256": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a",
+      "changed_bytes": 61,
+      "all_other_bytes_identical": true,
+      "local_only": false,
+      "source": "tools/v132/nzqq_prep_six_tabs_native_offline_prototype_v132.py",
+      "verifier": "tools/v132/nzqq_verify_prep_six_tabs_native_v132.py",
+      "verifier_result": "passed",
+      "installed_after_guarded_backup": true
+    },
+    "source_confidence": "six serialized strings match screenshot exactly in order; runtime loading and actual rendered text not yet proven",
+    "unrelated_native_five_label_experiment": "TGameGfxUI_New.u contains older five-label menu default; DO NOT INSTALL that candidate",
+    "installed_game_modified": true
+  },
+  "full_friends_ui_stage": {
+    "source_ui_sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
+    "stage_ui_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "file_bytes": 203473453,
+    "change_region": {
+      "offset": 9858862,
+      "length": 385448
+    },
+    "embedded_v132_friends_gfx_sha256": "b592a41b460e15bbb5b93f740ed12836ad3cef79f84b417c14d4325423042f35",
+    "v130_rank_chart_gfx_unchanged": true,
+    "local_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\TGUI_Movies_NewUI_v132_FRIENDS_OFFLINE_CANDIDATE.upk",
+    "source": "tools/v132/nzqq_stage_friends_full_upk_offline_v132.py",
+    "scan_pass": true,
+    "stage_pass": true,
+    "game_modified": true
+  },
+  "prepared_two_file_installer": {
+    "source": "tools/v132/nzqq_v132_install_restore_guarded.py",
+    "operations": [
+      "--preflight",
+      "--install",
+      "--restore"
+    ],
+    "read_only_preflight": "passed before install and again inside guarded installer",
+    "installed": true,
+    "rollback_tested_in_game": false,
+    "backs_up_to": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups",
+    "backups_created": true,
+    "other_installed_files_touched": false,
+    "block_when_game_running": true,
+    "warning": "Two-file update is not globally atomic; best-effort rollback on partial failure",
+    "risk": "Full native UTGame .u parser and UI runtime need live QA; space-padded captions may clip"
+  },
+  "live_machine_installation": {
+    "date": "2026-10-28",
+    "device": "DESKTOP-BTFD6M9",
+    "user_approved_closed_game_test": true,
+    "game_and_launcher_processes_running_pre_install": false,
+    "installed_files": [
+      {
+        "path": "TGame/CookedPC/UTGame.u",
+        "bytes": 103963014,
+        "sha256": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a"
+      },
+      {
+        "path": "TGame/CookedPC/UI/TGUI_Movies_NewUI.upk",
+        "bytes": 203473453,
+        "sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5"
+      }
+    ],
+    "independent_post_install_sha_verification": "passed",
+    "backup_files": [
+      {
+        "path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups\\UTGame_pre_v132.u",
+        "bytes": 103963014,
+        "sha256": "424caea554fee4683241da9229addea9ab93b796df065f29e4dddee5be601c9e"
+      },
+      {
+        "path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups\\TGUI_Movies_NewUI_pre_v132.upk",
+        "bytes": 203473453,
+        "sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159"
+      }
+    ],
+    "manifest": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Backups\\v132_install_manifest.json",
+    "manifest_state": "installed_pre_visual_QA",
+    "v122_scan": "[INSTALLED] v122 matching installed catalog hash; no changes",
+    "v127_scan": "[INSTALLED] v127 rank names, 100 translated RankName fields. No changes.",
+    "rank_catalog_sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
+    "v130_rank_chart_embedded_gfx_unchanged": true,
+    "v131_rebirth_names_installed": false,
+    "game_launched_after_install": true,
+    "pending_visual_QA": [
+      "Prep six captions remained Chinese despite installed native patch",
+      "Friends footer buttons and View button visually passed",
+      "Friends Mark header visibly cropped to M",
+      "Friends level+username cramped at 3-digit level",
+      "Friends MoreBtn action label 操作 still Chinese",
+      "Prep skill-card clipping persists"
+    ],
+    "restore_source": "tools/v132/nzqq_v132_install_restore_guarded.py",
+    "restore_available": true,
+    "restore_executed": false,
+    "status": "installed_partial_visual_QA_prep_failed",
+    "screenshots_verified_on": "2026-10-28",
+    "partial_screenshot_findings": {
+      "prep_six_labels_english": false,
+      "prep_source_guess_disproven": "Exact six-entry UTGame.u array was patched and installed by SHA but displayed names remained Chinese; values may be sourced or overwritten elsewhere",
+      "friends_footer_all_four_fit": true,
+      "friends_view_action_english": true,
+      "friends_header_no_mark_status_overlap": true,
+      "friends_mark_header_clipped_to": "M",
+      "friends_level_and_name_no_gap": true,
+      "friends_action_button_chinese": "操作",
+      "friends_screenshot_english_headers": [
+        "Lv.",
+        "Name",
+        "M",
+        "State",
+        "Bond"
+      ],
+      "new_followup_version": 133
+    }
+  },
+  "source_followup": {
+    "live_ui_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "live_utgame_sha256": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a",
+    "live_rank_sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
+    "row_more_button": {
+      "sprite": 648,
+      "depth": 22,
+      "action_record_gfx_offset": 85413,
+      "action_record_bytes": 484,
+      "utf8_label_offset": 85547,
+      "old": "操作",
+      "candidate": "Act."
+    },
+    "row_name_layout": {
+      "script": "FriendTreeViewItemRendererSkinned.as",
+      "existing_name_x": 69,
+      "candidate_name_x": 90,
+      "existing_level_data_field": "data.level"
+    },
+    "prep_second_source_hypothesis": {
+      "package": "TGameGfxUI_New.u",
+      "sha256": "cc054bc64d9d693ae29a8fec8ee71c20eb6199d1a8cc92b9d68416a4dae94a9f",
+      "five_modes": [
+        "猎场",
+        "塔防",
+        "钢铁战士",
+        "技能",
+        "变异"
+      ],
+      "bind_ids": [
+        8,
+        9,
+        11,
+        3,
+        13
+      ],
+      "exact_native_consumer": "not proven",
+      "pet_caption_source": "unresolved"
+    }
+  }
+}
