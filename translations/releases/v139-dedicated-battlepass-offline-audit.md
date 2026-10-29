@@ -67,3 +67,29 @@ The installer *also* pins without changing these current installed artifacts: **
 Check Pass main tabs **Pass / Tasks / Ranks**, reward controls **Buy Levels / Claim All**, **Hunt / Tower / NonPVE** track labels, task-page **Season Tasks / Weekly Tasks**, and the **Final Reward** heading. Test navigation, claiming/reward selections without performing unintended purchases, and whether the unpatched **Free** lane remains Chinese. Confirm previous **v138 Friends Setup `Setup` and `Alerts`**, Members, Friends row and v130 Rank Chart unchanged. **Prep six Chinese tabs remain unresolved and should not be represented as fixed by v139.**
 
 **Release status: offline source/structural QA passed; uninstalled, pending in-game screenshot QA.**
+
+
+## 2026-10-29 — user-approved v139 installation and independent verification
+
+User explicitly approved the v139 install with "do it." A live device check showed both **TGame and WeGame closed**. The local guarded installer's `--preflight` completed with exit 0 and reported `V139_PASS_PREFLIGHT_OK_TWO_ONLY_FILES_ALL_OTHER_GAME_ASSETS_PINNED`. The install was then executed with `--install --user-approved-install`, which completed **exit code 0**, reported:
+
+- `NEW_BACKUP_VERIFIED BattlePass UPK`
+- `NEW_BACKUP_VERIFIED BattlePass config`
+- `V139_INSTALLED_TWO_PASS_FILES_WITH_VERIFIED_BACKUPS_VISUAL_QA_PENDING`
+
+A completely separate post-install verifier `tools/v139/nzqq_v139_verify_post_install_independent.py` confirmed each installed package, backup, and protected file against a pinned exact SHA-256:
+
+| Artifact | Expected/observed SHA-256 | Bytes |
+| --- | --- | ---: |
+| Installed `TGUI_Movies_NewUI_BattlePass.upk` | `80812fb0bd2a6ee8766ed44e47b1d23413bdea3e70dad6fbe1489a78f01f10a7` | 8,443,578 |
+| `NZQQ_v139_Backups/TGUI_Movies_NewUI_BattlePass_pre_v139.upk` | `d583a10b48c13056548e51017c36faa3ad2ece73d8ee210e3ec2086ff1e9d35b` | 8,443,578 |
+| Installed `DefaultBattlePassSystem.ini` | `a84541bfb7dff1c92961b412d120ee013e21d98f55a4b39ac3dc8ef15c59dfc1` | 1,268 |
+| `NZQQ_v139_Backups/DefaultBattlePassSystem_pre_v139.ini` | `9bbc54b99727685799fa5b95b17952198ce2dae1fbf09beda1cfa8b1f8b2311a` | 1,268 |
+| Preserved installed v138 main NewUI UPK | `c80c70a60f6db8bf3390ab01e61f758aa5f5897b63c4e77cd02494c2af133b96` | 203,473,453 |
+| Preserved installed v138 DefaultUI.ini | `919944ad07abdc623d72ae4bf9c70db5cf1c2774a9f2110ccd345ed61da2d0d7` | 89,844 |
+| Preserved user-custom `UTGame.u` | `313ad7e65ee871f177d74efb63de360775a4b049025fd26205d15b0dfb2535a1` | 103,963,014 |
+| Preserved rank catalog `DefaultRankData.ini` | `4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa` | 3,108 |
+
+The new `NZQQ_v139_Backups/v139_install_manifest.json` independently verified `version=139`, `state=installed_pre_visual_QA`, exactly two changed-file entries and the pinned custom native hash. No TGame/WeGame processes were running at the end of verification.
+
+**Current v139 state: INSTALLED, checksums/backup integrity verified, visual in-game QA NOT YET PERFORMED.** Keep PR Draft until screenshots verify Pass/Tasks/Ranks, Buy Levels, Claim All, Hunt/Tower/NonPVE, task submenu and Final Reward text without visual regression. Free lane remains out of patch scope; the six Prep tabs still showed Chinese in the last post-v138 screenshot. Rollback uses the guarded v139 installer `--restore` with TGame/WeGame closed and restores **only the two Battle Pass files** from verified backups; preserves v138 and custom UTGame unchanged.
