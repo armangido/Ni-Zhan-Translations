@@ -1,0 +1,120 @@
+{
+  "version": 133,
+  "date": "2026-10-28",
+  "status": "offline_staged_not_installed",
+  "depends_on": "translation/v132-prep-friends-ui-fit-audit",
+  "screenshots": {
+    "prep_tabs_english": false,
+    "friends_footer": [
+      "Friend +",
+      "Group +",
+      "Nearby",
+      "Setup"
+    ],
+    "friends_view": "View",
+    "friends_headers": [
+      "Lv.",
+      "Name",
+      "M",
+      "State",
+      "Bond"
+    ],
+    "friends_residual": [
+      "Mark clipped to M",
+      "level and username touching",
+      "MoreBtn 操作 still Chinese"
+    ],
+    "skill_card_clipping": true
+  },
+  "live_installed_hashes": {
+    "ui_upk": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "native_utgame": "9ec4dcdf75e45bb4efeb4f0838ae9ff7fa6c2bef6a0a3759d2780e7f0401cb5a",
+    "rankdata_v127": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa"
+  },
+  "friends_offline": {
+    "source_embedded_gfx_sha256": "b592a41b460e15bbb5b93f740ed12836ad3cef79f84b417c14d4325423042f35",
+    "candidate_embedded_gfx_sha256": "1aa9cbf8a2bfab714ee62efcdd732963d383eca0e6c7abaae99d3f5a55cf1159",
+    "bytes": 385448,
+    "changed_bytes": 11,
+    "xml_elements_each": 18081,
+    "changed_action_nodes": 3,
+    "edits": [
+      {
+        "component": "MoreBtn",
+        "sprite": 648,
+        "gfx_label_at": 85547,
+        "old": "操作",
+        "new": "Act."
+      },
+      {
+        "component": "FriendTreeViewItemRendererSkinned",
+        "gfx_int32_push_at": 331058,
+        "old_x": 69,
+        "new_x": 90
+      },
+      {
+        "component": "StateHeader",
+        "gfx_label_at": 100668,
+        "old": " Mk.  ",
+        "new": "Mk    "
+      }
+    ],
+    "source": "tools/v133/nzqq_friends_row_labels_and_spacing_offline_v133.py",
+    "verifier": "tools/v133/nzqq_verify_friends_row_followup_v133.py",
+    "stager": "tools/v133/nzqq_stage_friends_upk_offline_v133.py",
+    "full_upk_size": 203473453,
+    "full_upk_sha256": "7f40e4a3290aad4fc6a294beb8de9bf10cbb41b36ca42798b2ea1411a0ea2e29",
+    "stage_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\TGUI_Movies_NewUI_v133_FRIENDS_ONLY_OFFLINE_CANDIDATE.upk",
+    "scan_pass": true,
+    "stage_pass": true,
+    "rank_chart_gfx_preserved": true,
+    "installed": false,
+    "visual_fit_tested": false
+  },
+  "prep": {
+    "status": "runtime_source_unresolved",
+    "utgame_six_string_array_modified_but_did_not_translate_visible_tabs": true,
+    "alternate_five_label_table": "TGameGfxUI_New.u",
+    "alternate_table_sha256": "cc054bc64d9d693ae29a8fec8ee71c20eb6199d1a8cc92b9d68416a4dae94a9f",
+    "alternate_modes": [
+      "猎场",
+      "塔防",
+      "钢铁战士",
+      "技能",
+      "变异"
+    ],
+    "bind_ids": [
+      8,
+      9,
+      11,
+      3,
+      13
+    ],
+    "pet_runtime_source": "not proven",
+    "no_new_native_patches_installed": true,
+    "source_proven_render_setter": "AvatarRoom RightTag sprite 2157 UpdateMainMenuName() assigns _CurMenu.label=MainMenuNameArray[i]",
+    "runtime_name_source": "externally populated; not solved by prior UTGame six-string replacement",
+    "v134_followup_branch": "translation/v134-prep-displaytime-caption-guard"
+  },
+  "next_steps": [
+    "No --install testing as a negative check; require explicit approval gate even if game happens to be closed",
+    "Keep current v132 installed, retain passing Friends improvements",
+    "Trace native/menu population of all six Prep labels, especially Pet Awakening",
+    "After game closed and explicit approval, install optional one-file v133 Friends update with new separate backup and restore",
+    "Screenshot Verify Mk, Act., gap at level 100 and affected friend interactions",
+    "v131 Rebirth remains deferred"
+  ],
+  "install_incident_and_restore": {
+    "date": "2026-10-28",
+    "description": "Safety negative test unexpectedly installed v133 after TGame closed; immediately restored to v132, not authorized as live v133 install",
+    "guard_current": "--install additionally requires --user-approved-install",
+    "original_installed_ui_sha256_restored": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "restoration_check": "independently verified v132 UI/v132 UTGame/v127 RankData SHA-256 passed",
+    "game_process_after_restore": "closed",
+    "backup": "C:\\Users\\Admin\\Downloads\\NZQQ_v133_Backups\\TGUI_Movies_NewUI_pre_v133.upk",
+    "backup_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "manifest_status": "restored",
+    "subsequent_approval_guard_negative_test": "pass; --install without approval flag fails without writes",
+    "installer_source": "tools/v133/nzqq_v133_install_restore_guarded.py"
+  }
+}
