@@ -1,0 +1,85 @@
+{
+  "version": 137,
+  "date": "2026-10-29",
+  "status": "installed_SHA_verified_pending_client_visual_QA",
+  "source_screenshot": "bottom left Members button final s clipped, Friends button visually fine",
+  "members": {
+    "component": "GeneralPlayerList",
+    "constructor": "frame_1/PlaceObject2_730_ButtonFriend02_14/CLIPACTIONRECORD on(construct).as",
+    "source": "  Members   ",
+    "candidate": "Members     ",
+    "source_gfx_offset": 141754,
+    "action_bytes": 446,
+    "source_gfx_sha256": "10447ce43060f05fe57b10ba38fa953801a4f8f80e4e8ecf1dd06548069f1d59",
+    "candidate_gfx_sha256": "d59d3160156fd8046e98bed3e18ff804da3d6ec0988f81f42de16a116c9bfc40",
+    "gfx_bytes": 385448,
+    "changed_bytes": 9,
+    "changed_xml_records": 1,
+    "xml_nodes_each": 18081,
+    "source_class": "CLIPACTIONRECORD.actionBytes",
+    "separate_members_popup_heading_unchanged": true,
+    "separate_friends_button_unchanged": true,
+    "ffdec_xml_pass": true,
+    "ffdec_as2_export_pass": true,
+    "independent_verifier_pass": true,
+    "visual_fit_pending": true
+  },
+  "bundle": {
+    "installed_v132_upk_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "candidate_v137_upk_sha256": "b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120",
+    "full_bytes": 203473453,
+    "modified_resources": [
+      {
+        "name": "AvatarRoom",
+        "absolute_upk_offset": 2079164,
+        "bytes": 889253,
+        "sha256": "163681cdcb809cfb7778c570e013740e0b6cfb4bc84c69408228d49d1685f630",
+        "content": "six Prep and two Gifts captions"
+      },
+      {
+        "name": "GeneralPlayerList",
+        "absolute_upk_offset": 9858862,
+        "bytes": 385448,
+        "sha256": "d59d3160156fd8046e98bed3e18ff804da3d6ec0988f81f42de16a116c9bfc40",
+        "content": "Friends main + Settings + Members caption"
+      }
+    ],
+    "all_other_upk_bytes_identical": true,
+    "rank_chart_v130_unchanged": true,
+    "rank_catalog_v127_unchanged": true,
+    "installed_native_utgame_unchanged": true,
+    "source_guarded_scan_pass": true,
+    "local_stage_pass": true,
+    "independent_full_bundle_compare_pass": true,
+    "install_readonly_preflight_pass": true,
+    "staged_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\TGUI_Movies_NewUI_v137_PREP_GIFTS_FRIENDS_SETTINGS_MEMBERS_OFFLINE_CANDIDATE.upk"
+  },
+  "install": {
+    "script": "tools/v137/nzqq_v137_install_restore_guarded.py",
+    "requires_explicit_user_approval": true,
+    "requires_game_and_wegame_closed": true,
+    "flags": "--install --user-approved-install",
+    "restore_flag": "--restore",
+    "backup_folder": "C:\\Users\\Admin\\Downloads\\NZQQ_v137_Backups",
+    "installed": true,
+    "backup_created": true,
+    "restore_performed": false,
+    "backup_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v137_Backups\\TGUI_Movies_NewUI_pre_v137.upk",
+    "manifest_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v137_Backups\\v137_install_manifest.json",
+    "manifest_state": "installed_pre_live_QA",
+    "manifest_version": 137,
+    "restored": false,
+    "installed_sha256": "b4b615b0374d7048675d9767a2f6c24690fabd42208fff6030f2f5197f9b2120",
+    "backup_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "installed_and_backed_up_size_bytes": 203473453,
+    "visual_QA": "pending"
+  },
+  "next": [
+    "User closes TGame/WeGame, approves v137 one-file installation",
+    "SHA-verified separate v137 UPK backup",
+    "Verify Members final s and click behavior by screenshot",
+    "Verify Friends main, Settings, Prep tabs, Gifts tabs, v130 Rank Chart and existing v127/v122",
+    "Close client and restore if regression"
+  ],
+  "rebirth_v131": "deferred"
+}
