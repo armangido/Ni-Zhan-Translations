@@ -242,3 +242,31 @@ The [v128 one-run launcher](tools/legacy-installers/v128/nzqq_apply_next_once_v1
 ## v129 — v128 Skills and rank-name live validation
 
 Two [in-game screenshots](translations/releases/v129-v128-live-qa-skills-ranks.md) confirm that **v122's `Heroine (Std.)` label now fits** on Skills 3/6 and **v127's English rank names render without clipping for levels 1–20**. Both installed patch hashes pass a read-only v128 scan. The [structured audit](translations/ui-post-v128-live-verification-v129.json) tracks the remaining five `undefined` rank tabs, clipped first tab, overlapping modal header, and `RankInfo` spacing. Rank names beyond level 20 and official terminology remain unverified visually. **No new game changes or installer.**
+
+## v130–v139 translation workstream (October 2026)
+
+The [v130–v139 pull requests](https://github.com/armangido/Ni-Zhan-Translations/pulls?q=is%3Apr+is%3Amerged) contain source-only scripts, independent verification and in-game screenshot QA for Rank Chart, Rebirth ranks, Friends, Members, Prep, Gifts and Battle Pass. **Merging source into GitHub does not install or validate a patch on a game client.** These scripts are source-hash guarded and may apply only to precisely matching client files; the later scripts incorporate user-specific installed states. Backups and the user's custom `UTGame.u` must be preserved.
+
+| Workstream | Latest observed state |
+| --- | --- |
+| **v130 Rank Chart** | Installed and SHA-verified; earlier rank-tab fixes visible, with remaining modal/layout details not fully re-tested |
+| **v131 Rebirth names** | Source-only candidate and installer committed; **not installed or visually tested** |
+| **v132–v137 Friends / Members** | **Members** fully visible; Friends `Act.`/`View` and name spacing verified by user screenshots; `Mk` heading still clipped |
+| **v138 Friends Settings** | **Setup** and **Alerts** confirmed readable in the user's screenshots; privacy caption translations visible |
+| **v134–v138 Prep / Gifts** | **Not resolved:** all six Prep category tabs and Gifts Received/Sent remain Chinese in the latest screenshots even after the prior experimental patches; further runtime-source tracing required |
+| **v139 Battle Pass** | Dedicated Battle Pass UI package and one encrypted config line installed with verified backups and protected custom native file; **awaiting live screenshot and functional QA**. The separate `Free` reward lane was intentionally left untranslated |
+
+The source audit and QA details are recorded in [v130](translations/releases/v130-rankclass-binding-source-audit.md), [v131](translations/releases/v131-rebirth-rank-names-offline-audit.md), [v137](translations/releases/v137-members-button-padding-and-bundle.md), [v138](translations/releases/v138-menu-config-and-friends-heading-audit.md) and [v139](translations/releases/v139-dedicated-battlepass-offline-audit.md). **Do not reapply** a prior release on a newer installed client merely because its source is merged. Before any new installation or rollback, close the game and launcher, use the exact version-matching preflight, preserve all independent backup directories and test visually.
+
+## Old TGame (Win32) English translation
+
+The older 32-bit TGame client has its **own** source-only translation workstream, separate
+from the WeGame/x64 client and its F4 patches. See
+[old TGame v1 translation data](translations/old_tgame_32bit/v1.json),
+[compatibility and coverage notes](translations/old_tgame_32bit/README.md)
+and the [guarded export tool](tools/old-tgame/translate_old_tgame_v1.py).
+
+The first pass provides 112 button labels and 182 localization phrases from four
+verified old-client F3 files. The export tool generates translated **plaintext staging**
+only; F3 repacking and in-game verification are still pending. Do not install the
+new client's patchers against the old TGame.
