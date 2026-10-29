@@ -1,7 +1,7 @@
 {
   "version": 139,
   "date": "2026-10-29",
-  "status": "offline_staged_independently_verified_not_installed",
+  "status": "installed_independently_sha_verified_pending_live_visual_QA",
   "user_screenshots": {
     "v138_prep_tabs": "all six remain Chinese",
     "v138_friends_settings": "Setup and Alerts now render correctly",
@@ -124,11 +124,14 @@
     "independent_decrypt_config_line_comparison_pass": true,
     "installer_read_only_preflight_pass": true,
     "game_running_during_audit": true,
-    "installed_files_modified": false,
-    "backup_folder_created": false,
-    "manifest_created": false,
+    "installed_files_modified": true,
+    "backup_folder_created": true,
+    "manifest_created": true,
     "restore_performed": false,
-    "visual_QA_pending": true
+    "visual_QA_pending": true,
+    "independent_post_install_audit_pass": true,
+    "installer_exit_code": 0,
+    "game_closed_during_install": true
   },
   "installer": {
     "script": "tools/v139/nzqq_v139_pass_install_restore_guarded.py",
@@ -146,5 +149,24 @@
     "v138 Prep six tabs still Chinese; investigate active movie outside current BattlePass scope",
     "in-game layout/navigation and final reward config runtime effect not tested",
     "not visually verified, draft PR only"
-  ]
+  ],
+  "installation": {
+    "approved_by_user": true,
+    "performed": true,
+    "result": "success",
+    "installer_exit_code": 0,
+    "preflight": "pass",
+    "independent_post_install": "pass",
+    "backup_folder": "C:\\Users\\Admin\\Downloads\\NZQQ_v139_Backups",
+    "manifest_state": "installed_pre_visual_QA",
+    "manifest_version": 139,
+    "changed_game_files": [
+      "TGame/CookedPC/UI/TGUI_Movies_NewUI_BattlePass.upk",
+      "TGame/Config/DefaultBattlePassSystem.ini"
+    ],
+    "backups_verified": true,
+    "protected_v138_and_custom_native_unchanged": true,
+    "visual_QA": "pending",
+    "rollback_performed": false
+  }
 }
