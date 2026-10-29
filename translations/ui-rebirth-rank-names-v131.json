@@ -1,0 +1,117 @@
+{
+  "version": 131,
+  "status": "offline_source_and_stage_verified_not_installed",
+  "discovered_by": "user screenshot QA following v130",
+  "source": {
+    "relative_path": "TGame/Config/DefaultRankData.ini",
+    "encrypted_format": "F4 + AES-128-ECB + zlib",
+    "encoding": "GBK for Chinese rank values",
+    "sha256": "4023de2a0a517058549c7e4eeffef64eb72306257da770f70e2aa7fd073e37aa",
+    "bytes": 3108,
+    "unpacked_bytes": 29510,
+    "rank_datas_count": 201,
+    "rank_levels": "0..200",
+    "working_existing_translations": "1..100 v127, unchanged"
+  },
+  "changes": {
+    "field": "RankDatas[*].RankName",
+    "levels": "101..200",
+    "records": 100,
+    "unique_titles": 10,
+    "layout_aware_ascii": true,
+    "proposed": [
+      {
+        "levels": "101-110",
+        "zh": "黑铁大元帅",
+        "en": "Black Iron Marshal"
+      },
+      {
+        "levels": "111-120",
+        "zh": "钢铁大元帅",
+        "en": "Steel Marshal"
+      },
+      {
+        "levels": "121-130",
+        "zh": "青铜大元帅",
+        "en": "Bronze Marshal"
+      },
+      {
+        "levels": "131-140",
+        "zh": "白银大元帅",
+        "en": "Silver Marshal"
+      },
+      {
+        "levels": "141-150",
+        "zh": "黄金大元帅",
+        "en": "Gold Marshal"
+      },
+      {
+        "levels": "151-160",
+        "zh": "白金大元帅",
+        "en": "Platinum Marshal"
+      },
+      {
+        "levels": "161-170",
+        "zh": "钻石大元帅",
+        "en": "Diamond Marshal"
+      },
+      {
+        "levels": "171-180",
+        "zh": "至尊大元帅",
+        "en": "Supreme Marshal"
+      },
+      {
+        "levels": "181-190",
+        "zh": "巅峰大元帅",
+        "en": "Pinnacle Marshal"
+      },
+      {
+        "levels": "191-200",
+        "zh": "三军大统帅",
+        "en": "Commander-in-Chief"
+      }
+    ],
+    "caveat": "Shortens Grand Marshal to Marshal for existing label geometry; translation not official; visual fit untested"
+  },
+  "offline_candidate": {
+    "path": "C:\\Users\\Admin\\Downloads\\NZQQ_v131_Rebirth_Inspection\\DefaultRankData_v131_OFFLINE_CANDIDATE.ini",
+    "encrypted_bytes": 3188,
+    "sha256": "1b01d39ba1e86e2bfca1ef0fab9d8c5d1715c06cd1568c2a16881f7e8ad846cc",
+    "source_only_stager": "tools/v131/nzqq_v131_rebirth_names_offline_stage.py",
+    "game_files_changed": false
+  },
+  "checks": {
+    "read_only_scan": "pass",
+    "self_test": "pass",
+    "exact_100_record_replacement": "pass",
+    "reverse_substitution_preserves_other_bytes": "pass",
+    "encrypted_roundtrip": "pass",
+    "input_hash_negative_case": "pass",
+    "optimized_python_block": "pass",
+    "game_tree_destination_negative": "pass"
+  },
+  "next": [
+    "User closes Ni Zhan/WeGame again before install",
+    "Confirm game/launcher stopped",
+    "Guarded backup/apply only rank data config",
+    "User screenshots of translated rebirth names",
+    "Keep v130 UI and levels 1..100 unchanged"
+  ],
+  "prepared_installer": {
+    "source": "tools/v131/nzqq_v131_rebirth_names_install_restore_guarded.py",
+    "modes": [
+      "--preflight",
+      "--install",
+      "--restore"
+    ],
+    "installation_performed": false,
+    "verified_preflight": "pass",
+    "game_process_detected": "TGame.exe PID 10908",
+    "game_closed_guard_test": "install refused before writes, pass",
+    "intended_backup": "C:\\Users\\Admin\\Downloads\\NZQQ_v131_Backups\\DefaultRankData_pre_v131.ini",
+    "guard_v127_manifest_installed": true,
+    "guard_v130_ui_sha256": "6e47ff68253e54c3758619f7c2e7167f9b53acf03a7392dce09002720a457159",
+    "live_game_files_changed": false,
+    "note": "Legacy v127/v128 scans only recognize v127 SHA; after v131 use v131-aware hash and reverse-substitution validation."
+  }
+}
