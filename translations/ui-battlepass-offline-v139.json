@@ -1,0 +1,172 @@
+{
+  "version": 139,
+  "date": "2026-10-29",
+  "status": "installed_independently_sha_verified_pending_live_visual_QA",
+  "user_screenshots": {
+    "v138_prep_tabs": "all six remain Chinese",
+    "v138_friends_settings": "Setup and Alerts now render correctly",
+    "members_and_friends": "prior fixes remain visible",
+    "pass": "visible Chinese Pass/Missions/Rankings, Buy Levels, Claim All, Free, Hunt, Tower, Non-PVE, Final Reward"
+  },
+  "source": {
+    "package": "TGame/CookedPC/UI/TGUI_Movies_NewUI_BattlePass.upk",
+    "source_bytes": 8443578,
+    "source_sha256": "d583a10b48c13056548e51017c36faa3ad2ece73d8ee210e3ec2086ff1e9d35b",
+    "source_embedded_movies": 7,
+    "modified_embedded_movies": 3
+  },
+  "candidate": {
+    "stage_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\TGUI_Movies_NewUI_BattlePass_v139_OFFLINE_CANDIDATE.upk",
+    "bytes": 8443578,
+    "sha256": "80812fb0bd2a6ee8766ed44e47b1d23413bdea3e70dad6fbe1489a78f01f10a7",
+    "changed_bytes": 132,
+    "caption_sites": 14,
+    "changed_records": {
+      "nav_592353": {
+        "CLIPACTIONRECORD": 3
+      },
+      "reward_396031": {
+        "CLIPACTIONRECORD": 2,
+        "DefineEditTextTag": 2
+      },
+      "tasks_635662": {
+        "CLIPACTIONRECORD": 4,
+        "DefineEditTextTag": 3
+      }
+    },
+    "all_other_upk_bytes_unchanged": true,
+    "all_action_record_lengths_unchanged": true
+  },
+  "strings": [
+    {
+      "old": "战令",
+      "new": "Pass"
+    },
+    {
+      "old": "任务",
+      "new": "Tasks"
+    },
+    {
+      "old": "排行榜",
+      "new": "Ranks"
+    },
+    {
+      "old": "购买等级",
+      "new": "Buy Levels",
+      "sites": 4
+    },
+    {
+      "old": "一键领取",
+      "new": "Claim All",
+      "sites": 2
+    },
+    {
+      "old": "猎场",
+      "new": "Hunt"
+    },
+    {
+      "old": "塔防",
+      "new": "Tower"
+    },
+    {
+      "old": "非PVE",
+      "new": "NonPVE"
+    },
+    {
+      "old": "赛季任务",
+      "new": "Season Tasks"
+    },
+    {
+      "old": "每周任务",
+      "new": "Weekly Tasks"
+    }
+  ],
+  "gfx": [
+    {
+      "upk_offset": 592353,
+      "length": 42830,
+      "original_sha256": "d393e8dc27b2276f6b11579bc11d28c00ce64a9399d440f400ef36bcd7c9b1f5",
+      "new_sha256": "1d7e5762e2b668c65f18d61fbd32f62db624ef46ad35d323b8d02f1c556b99d1",
+      "xml_nodes_both": 1898
+    },
+    {
+      "upk_offset": 396031,
+      "length": 195741,
+      "original_sha256": "ca597504aabcfca92c50e4ff1150480d6768e7e89644066585ebe493e084dae6",
+      "new_sha256": "ef816f8794eda4e170fde6ab2a98a013595a08bfab445c897362783e80698f00",
+      "xml_nodes_both": 10582
+    },
+    {
+      "upk_offset": 635662,
+      "length": 142594,
+      "original_sha256": "569a84872ade4b543ccd0788fd994a31eb9ee2abf5b063f90b227918e0483dab",
+      "new_sha256": "b1780a1b96bd7b15878c90fedc6e29bec2d78a7ea7bab2549320732dc388617c",
+      "xml_nodes_both": 9859
+    }
+  ],
+  "config": {
+    "file": "DefaultBattlePassSystem.ini",
+    "old_sha256": "9bbc54b99727685799fa5b95b17952198ce2dae1fbf09beda1cfa8b1f8b2311a",
+    "new_sha256": "a84541bfb7dff1c92961b412d120ee013e21d98f55a4b39ac3dc8ef15c59dfc1",
+    "bytes": 1268,
+    "changed_plaintext_lines": [
+      66
+    ],
+    "change": "GrandPriceOptionTitle: 终极奖励 -> Final Reward",
+    "stage_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\DefaultBattlePassSystem_v139_FINAL_REWARD_OFFLINE.ini",
+    "encrypted_codec": "F4 AES-ECB zlib GB18030",
+    "roundtrip_original_byte_identical": true
+  },
+  "verification": {
+    "ffdec_xml_pass": true,
+    "independent_xml_action_comparison_pass": true,
+    "full_package_comparison_pass": true,
+    "independent_decrypt_config_line_comparison_pass": true,
+    "installer_read_only_preflight_pass": true,
+    "game_running_during_audit": true,
+    "installed_files_modified": true,
+    "backup_folder_created": true,
+    "manifest_created": true,
+    "restore_performed": false,
+    "visual_QA_pending": true,
+    "independent_post_install_audit_pass": true,
+    "installer_exit_code": 0,
+    "game_closed_during_install": true
+  },
+  "installer": {
+    "script": "tools/v139/nzqq_v139_pass_install_restore_guarded.py",
+    "backup_folder": "C:\\Users\\Admin\\Downloads\\NZQQ_v139_Backups",
+    "installation_requires_user_approval": true,
+    "installation_requires_game_closed": true,
+    "install_flags": "--install --user-approved-install",
+    "preflight_flags": "--preflight",
+    "restore_flags": "--restore",
+    "protected_unchanged_current_v138_ui_sha256": "c80c70a60f6db8bf3390ab01e61f758aa5f5897b63c4e77cd02494c2af133b96",
+    "protected_custom_native_sha256": "313ad7e65ee871f177d74efb63de360775a4b049025fd26205d15b0dfb2535a1"
+  },
+  "unresolved": [
+    "Free lane separate exact display text source not identified; leave Chinese",
+    "v138 Prep six tabs still Chinese; investigate active movie outside current BattlePass scope",
+    "in-game layout/navigation and final reward config runtime effect not tested",
+    "not visually verified, draft PR only"
+  ],
+  "installation": {
+    "approved_by_user": true,
+    "performed": true,
+    "result": "success",
+    "installer_exit_code": 0,
+    "preflight": "pass",
+    "independent_post_install": "pass",
+    "backup_folder": "C:\\Users\\Admin\\Downloads\\NZQQ_v139_Backups",
+    "manifest_state": "installed_pre_visual_QA",
+    "manifest_version": 139,
+    "changed_game_files": [
+      "TGame/CookedPC/UI/TGUI_Movies_NewUI_BattlePass.upk",
+      "TGame/Config/DefaultBattlePassSystem.ini"
+    ],
+    "backups_verified": true,
+    "protected_v138_and_custom_native_unchanged": true,
+    "visual_QA": "pending",
+    "rollback_performed": false
+  }
+}
