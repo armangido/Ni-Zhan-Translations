@@ -1,0 +1,147 @@
+{
+  "version": 136,
+  "date": "2026-10-29",
+  "status": "offline_staged_preflight_passed_not_installed",
+  "depends_on": "translation/v135-armory-gifts-prep-friends-bundle",
+  "screen": "Friends popup > Setup",
+  "settings_source": {
+    "movie": "GeneralPlayerList",
+    "sprite_id": 530,
+    "sprite_name": "setDataPanel",
+    "title_edit_text_ids": [
+      528,
+      526,
+      527
+    ],
+    "control_label_source": "specific sprite 530 CLIPACTIONRECORD on(construct) labels",
+    "duplicate_radio_initializer": "FriendSetData.InitRadioButtons(), DoInitActionTag spriteId 952"
+  },
+  "labels": [
+    {
+      "old": "好友系统设置",
+      "new": "Friend Settings"
+    },
+    {
+      "old": "信息接收",
+      "new": "Messages"
+    },
+    {
+      "old": "身份验证",
+      "new": "Requests"
+    },
+    {
+      "old": "接收陌生人发送的密语信息",
+      "new": "Receive stranger DMs"
+    },
+    {
+      "old": "接收其他好友的上线提示信息提醒",
+      "new": "Friend online alerts"
+    },
+    {
+      "old": "接收战队成员的上线提示信息提醒",
+      "new": "Teammate online alerts",
+      "hidden_by_original_script": true
+    },
+    {
+      "old": "能通过QQ号码找到我",
+      "new": "Find me by QQ"
+    },
+    {
+      "old": "禁止陌生人邀请",
+      "new": "Block invites"
+    },
+    {
+      "old": "允许好友追踪自己的位置",
+      "new": "Allow friend tracking"
+    },
+    {
+      "old": "不允许任何人加我为好友",
+      "new": "No friend requests"
+    },
+    {
+      "old": "加我为好友需要进行身份验证",
+      "new": "Verify friend requests"
+    },
+    {
+      "old": "Anyone can add me as a friend ",
+      "new": "Anyone may add me",
+      "reason": "existing right-column text clipped"
+    }
+  ],
+  "friends_gfx": {
+    "source_from": "v133 offline Friends row follow-up",
+    "source_sha256": "1aa9cbf8a2bfab714ee62efcdd732963d383eca0e6c7abaae99d3f5a55cf1159",
+    "candidate_sha256": "10447ce43060f05fe57b10ba38fa953801a4f8f80e4e8ecf1dd06548069f1d59",
+    "bytes": 385448,
+    "literal_occurrences_replaced": 15,
+    "additional_changed_bytes": 414,
+    "xml_nodes_each": 18081,
+    "changed_nodes": {
+      "DefineEditTextTag_initialText": 3,
+      "CLIPACTIONRECORD_actionBytes": 9,
+      "DoInitActionTag_actionBytes": 1
+    },
+    "all_action_lengths_preserved": true,
+    "encoding": "ASCII replacement right-padded with spaces to match original UTF8 bytes, text fit requires visual test",
+    "original_privacy_and_save_callbacks_preserved": true,
+    "ffdec_xml_pass": true,
+    "ffdec_actionscript_export_pass": true,
+    "independent_verifier": "tools/v136/nzqq_verify_friends_settings_v136.py"
+  },
+  "full_bundle": {
+    "source_installed_v132_upk_sha256": "69b1657dcf1e3db43608669b2555133826d675a9d417d12126b347ba3819dca5",
+    "candidate_v136_upk_sha256": "1d3daa39540a772c3141bc6799ea4d9fdfb8324fa0594e7be33f6b53eea7fa39",
+    "bytes": 203473453,
+    "modified_regions": [
+      {
+        "name": "AvatarRoom",
+        "offset": 2079164,
+        "length": 889253,
+        "sha256": "163681cdcb809cfb7778c570e013740e0b6cfb4bc84c69408228d49d1685f630",
+        "contents": [
+          "six Prep tabs",
+          "two Armory Gifts tabs"
+        ]
+      },
+      {
+        "name": "GeneralPlayerList",
+        "offset": 9858862,
+        "length": 385448,
+        "sha256": "10447ce43060f05fe57b10ba38fa953801a4f8f80e4e8ecf1dd06548069f1d59",
+        "contents": [
+          "v132 main Friends",
+          "v133 row fit",
+          "v136 Settings translations"
+        ]
+      }
+    ],
+    "all_other_upk_bytes_preserved": true,
+    "v130_rank_chart_gfx_preserved": true,
+    "UTGame_v132_unmodified": true,
+    "v127_rank_catalog_unmodified": true,
+    "staged_local_path": "C:\\Users\\Admin\\Downloads\\NZQQ_v132_Prep_Friends_Inspection\\TGUI_Movies_NewUI_v136_PREP_GIFTS_FRIENDS_SETTINGS_OFFLINE_CANDIDATE.upk",
+    "read_only_scan_pass": true,
+    "local_staging_pass": true,
+    "independent_full_file_verification_pass": true
+  },
+  "installer": {
+    "script": "tools/v136/nzqq_v136_install_restore_guarded.py",
+    "read_only_preflight": "pass",
+    "install_executed": false,
+    "restore_executed": false,
+    "explicit_user_approval_required": true,
+    "game_and_launcher_closed_required": true,
+    "approval_flag": "--install --user-approved-install",
+    "new_backup_folder": "C:\\Users\\Admin\\Downloads\\NZQQ_v136_Backups",
+    "backup_created": false
+  },
+  "live_qa_pending": [
+    "Friends Setup translated headings/checkbox/radio labels with no clipping",
+    "Settings save/cancel and radio/checkbox selections unchanged",
+    "Armory Gifts Received/Sent tabs navigate",
+    "Prep six English tabs navigate",
+    "Friends row Mk/Act and level/name fit",
+    "Existing v130 rank chart, v127 rank names and v122 Skills regression checks"
+  ],
+  "rebirth_v131": "deferred"
+}
