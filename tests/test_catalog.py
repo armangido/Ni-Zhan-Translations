@@ -85,4 +85,28 @@ class CatalogTests(unittest.TestCase):
         for row in result["entries"]:
             self.assertNotIn("english",row)
             self.assertNotIn("validation",row)
+    def test_full_historical_exchange(self):
+        # Synthetic exchange built exclusively from existing mapping keys,
+        # not an extraction from a game asset.
+        glossary,_=tr.dictionary()
+        reviews={r["source"]:r["english"] for r in tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")}
+        holds=tr.load(tr.ROOT/"reports/catalog-context-holds.json")
+        held={r["source"] for r in holds}
+        for row in holds:
+            for evidence in row["historical_evidence"]:
+                self.assertEqual(tr.filehash(tr.ROOT/evidence["file"]),evidence["sha256"])
+        entries=[{"id":str(i),"source":src} for i,src in enumerate(sorted(glossary))]
+        result=catalog.translate(self.doc(*entries),"v999",glossary,{},numeric_reviews=reviews)
+        self.assertEqual(len(result["entries"]),len(glossary))
+        self.assertEqual(result["counts"],{"covered":len(glossary)-len(held),"review":len(held)})
+        for expected,actual in zip(entries,result["entries"]):
+            self.assertEqual(expected["id"],actual["id"])
+            self.assertEqual(expected["source"],actual["source"])
+            src=actual["source"]
+            if src in held:
+                self.assertNotIn("english",actual)
+            else:
+                self.assertEqual(actual["english"],glossary[src])
+                if src in reviews:
+                    self.assertEqual(actual["validation"],"reviewed_numeric_equivalence")
 if __name__=="__main__": unittest.main()

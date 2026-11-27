@@ -11,7 +11,7 @@
 - 127 outer-whitespace-only fixes applied with provenance. Latest structural validation flags 1,676 glossary phrases; 35,963 pass. Passing structural validation does not prove translation accuracy.
 - 818 v155 files inventoried and verified by SHA-256: 390 F4 containers, 428 binary UI resources, zero plain INI/localization files in scope. No hash mismatches during the independent Windows recheck.
 - Standard-library scanner, simple plaintext INI extraction, exact phrase diff, staging, backup/apply/restore for plaintext-only export trees, candidate binding review.
-- 25 synthetic and historical-data regression tests pass.
+- 26 synthetic and historical-data regression tests pass.
 - Plain JSON exchange translation supports exact source mappings, reviewed overrides, content validation and an untranslated/review-only report. 37,325 glossary entries pass strict content checks; 295 exact pairs have reviewed numeric equivalences; 19 remain flagged. Of the strict content passes, 1,362 still fail strict INI serialization checks.
 - Migration branch published to origin; main remains unchanged pending full format coverage and QA.
 
@@ -29,6 +29,13 @@
 - 37,620 of 37,639 entries now pass strict JSON content checks or have an exact reviewed numeric equivalence. This is a validation status, not a full semantic translation or in-game coverage guarantee.
 - The remaining 19 have documented context holds: seven discount captions, four angle-delimited labels, two ranking titles, two map-list delimiters, two literal recording paths, one partial markup fragment and one suspicious icon string. All are excluded from automatic English output and need the appropriate source/display context.
 - The historical content queue is now triaged. Do not reinterpret or automatically approve these holds merely to raise the percentage.
+
+## Full-catalog offline verification
+
+- All 37,639 historical mapping keys passed through one synthetic JSON exchange: 37,620 covered and 19 correctly withheld. Output identifiers, source text, exact English values and numeric-review markers were checked individually.
+- Recovered and hash-verified historical mapping-file provenance for all 19 holds. The v143 HUD audit identifies one as Localization/CHT/utgame.cht, TGHUD.KickHelpString, but the historical record is explicitly pending client visual QA.
+- Rechecked the Linux translation workspace and Windows translation-output directories. No newly available v155 plaintext localization export was found.
+- The offline regression suite is complete for the current supported exchange scope. Actual v155 extraction remains dependent on a supported source export.
 
 ## Not complete
 
