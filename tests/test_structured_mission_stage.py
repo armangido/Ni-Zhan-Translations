@@ -119,14 +119,15 @@ class StructuredMissionStageTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             base=Path(td); repo=base/'repo'; src=base/'source'; export=base/'export'
             (repo/'glossary').mkdir(parents=True); (repo/'overrides').mkdir()
-            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello','一等兵一级':'Private First Class - Grade One','再见':'Goodbye'}),encoding='utf-8')
+            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello','一等兵一级':'Private First Class - Grade One','再见':'Goodbye','谢谢':'Thanks'}),encoding='utf-8')
             (repo/'overrides/bindings.json').write_text('[]',encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch13.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch16.json').write_text(json.dumps({}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch18.json').write_text(json.dumps({'一等兵一级':'Private First Class - Grade One'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch28.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch30.json').write_text(json.dumps({'再见':'Goodbye'}),encoding='utf-8')
-            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; skill='.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n'; plain=('[UI]\r\n'+RECORD+RECORD.replace('你好','再见')+rank+skill).encode(); packed=codec.encode(plain)
+            (repo/'overrides/v155_ui_manual_batch33.json').write_text(json.dumps({'谢谢':'Thanks'}),encoding='utf-8')
+            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; skill='.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n'; pet='.SwallowPetMaps=(HostPetItemID=1,IconPath="x",PetItemID=2,Description="谢谢",Param1=0,Param2=0,StrengthenParam1=0,StrengthenParam2=0,MainWeaponItemIDMaps=(1,2))\r\n'; plain=('[UI]\r\n'+RECORD+RECORD.replace('你好','再见')+rank+skill+pet).encode(); packed=codec.encode(plain)
             for root in (src,export): (root/'Config').mkdir(parents=True)
             (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
             ref=base/'reference.json'; digest=lambda b:hashlib.sha256(b).hexdigest()
@@ -162,6 +163,14 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertEqual(more_manifest['files'][rel]['structured_replacements'],6)
                 self.assertEqual(codec.decode((base/'morepacked'/rel).read_bytes()),
                                  (base/'morestage'/rel).read_bytes())
+                tr.stage(export,manifest,base/'petstage',mission_fields=True,rank_fields=True,skill_fields=True,more_missions=True,pet_fields=True)
+                packer.pack(src,export,base/'petstage',ref,base/'petpacked',verify_all=True)
+                pet_manifest=tr.load(base/'petpacked/private-f4-manifest.json')
+                self.assertEqual(pet_manifest['structured_mode'],'reviewed_ui_fields_v6')
+                self.assertEqual(pet_manifest['files'][rel]['structured_replacements'],7)
+                self.assertEqual(codec.decode((base/'petpacked'/rel).read_bytes()),
+                                 (base/'petstage'/rel).read_bytes())
+                self.assertIn('谢谢',(base/'morestage'/rel).read_text(encoding='utf-8'))
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
                 stage_manifest['files'][rel]['structured_changes']=1
                 tr.save(base/'stage/staged-manifest.json',stage_manifest)

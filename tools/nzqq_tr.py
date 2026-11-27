@@ -105,11 +105,11 @@ def extract(root,manifest):
 def mission_field_mappings(glossary, mode="reviewed_mission_fields_v2"):
     """Permit explicitly reviewed batches and reject stale or conflicting mappings."""
     paths=["overrides/v155_ui_manual_batch13.json"]
-    if mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5"):
+    if mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6"):
         paths.append("overrides/v155_ui_manual_batch16.json")
     elif mode!="reviewed_mission_fields_v1":
         raise ValueError("unsupported structured staging mode")
-    if mode=="reviewed_ui_fields_v5":
+    if mode in ("reviewed_ui_fields_v5","reviewed_ui_fields_v6"):
         paths.append("overrides/v155_ui_manual_batch30.json")
     approved={}
     for path in paths:
@@ -129,9 +129,11 @@ def rank_field_mappings(glossary):
         raise ValueError("stale or invalid reviewed rank mapping")
     return approved
 
-def skill_field_mappings(glossary):
+def skill_field_mappings(glossary,include_pet=False):
     approved={}
-    for path in ("overrides/v155_ui_manual_batch16.json","overrides/v155_ui_manual_batch28.json"):
+    paths=["overrides/v155_ui_manual_batch16.json","overrides/v155_ui_manual_batch28.json"]
+    if include_pet: paths.append("overrides/v155_ui_manual_batch33.json")
+    for path in paths:
         for source,target in load(ROOT/path).items():
             if source in approved and approved[source]!=target:
                 raise ValueError("conflicting reviewed skill mapping")
@@ -141,7 +143,7 @@ def skill_field_mappings(glossary):
         raise ValueError("stale or invalid reviewed skill mapping")
     return approved
 
-def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_mappings=None,skill_mappings=None):
+def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_mappings=None,skill_mappings=None,include_pet=False):
     changed,simple=ini.replace(text,lambda r:lookup(rel,r,glossary,bindings))
     structured=0
     if mission_mappings is not None and rel=="Config/DefaultUI.ini":
@@ -153,11 +155,11 @@ def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_map
         structured+=n
     if skill_mappings is not None and rel=="Config/DefaultUI.ini":
         from formats import structured_skills
-        changed,n=structured_skills.replace(changed,skill_mappings)
+        changed,n=structured_skills.replace(changed,skill_mappings,include_pet=include_pet)
         structured+=n
     return changed,simple,structured
 
-def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields=False,more_missions=False):
+def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields=False,more_missions=False,pet_fields=False):
     # Only output to a separate, empty staging directory. Never write source.
     if dest.resolve().is_relative_to(root.resolve()) or root.resolve().is_relative_to(dest.resolve()):
         raise ValueError("staging must be outside source")
@@ -166,17 +168,18 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
     if rank_fields and not mission_fields: raise ValueError("rank staging requires reviewed mission fields")
     if skill_fields and not rank_fields: raise ValueError("skill staging requires reviewed rank fields")
     if more_missions and not skill_fields: raise ValueError("extra mission staging requires reviewed skill fields")
+    if pet_fields and not more_missions: raise ValueError("pet staging requires extra reviewed missions")
     glossary,bindings=dictionary()
-    mission_mappings=mission_field_mappings(glossary,"reviewed_ui_fields_v5" if more_missions else "reviewed_mission_fields_v2") if mission_fields else None
+    mission_mappings=mission_field_mappings(glossary,"reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_mission_fields_v2") if mission_fields else None
     rank_mappings=rank_field_mappings(glossary) if rank_fields else None
-    skill_mappings=skill_field_mappings(glossary) if skill_fields else None
+    skill_mappings=skill_field_mappings(glossary,include_pet=pet_fields) if skill_fields else None
     staged={}
     for rel,info in manifest["files"].items():
         if info["format"]!="plain_ini": continue
         raw=safe_path(root,rel).read_bytes()
         if digest(raw)!=info["sha256"]: raise ValueError("source changed: "+rel)
         text,enc,bom=ini.decode(raw)
-        changed,simple,structured=staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings)
+        changed,simple,structured=staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,pet_fields)
         n=simple+structured
         if not n: continue
         output=bom+changed.encode(enc)
@@ -188,7 +191,7 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
             staged[rel].update(simple_changes=simple,structured_changes=structured)
     result={"files":staged}
     if mission_fields:
-        result["structured_mode"]="reviewed_ui_fields_v5" if more_missions else "reviewed_ui_fields_v4" if skill_fields else "reviewed_ui_fields_v3" if rank_fields else "reviewed_mission_fields_v2"
+        result["structured_mode"]="reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_ui_fields_v4" if skill_fields else "reviewed_ui_fields_v3" if rank_fields else "reviewed_mission_fields_v2"
     save(dest/"staged-manifest.json",result)
     return len(staged)
 
@@ -206,6 +209,7 @@ def main():
             q.add_argument("--reviewed-rank-fields",action="store_true")
             q.add_argument("--reviewed-skill-fields",action="store_true")
             q.add_argument("--reviewed-more-missions",action="store_true")
+            q.add_argument("--reviewed-pet-fields",action="store_true")
         if cmd in ("apply","restore"):
             q.add_argument("--backup-dir",type=Path,required=True)
             q.add_argument("--approve-plaintext-export",action="store_true")
@@ -273,7 +277,7 @@ def main():
             return 1 if failures else 0
         if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside source")
         if args.cmd=="stage":
-            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields,skill_fields=args.reviewed_skill_fields,more_missions=args.reviewed_more_missions))
+            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields,skill_fields=args.reviewed_skill_fields,more_missions=args.reviewed_more_missions,pet_fields=args.reviewed_pet_fields))
         else:
             obj=extract(root,m)
             if args.cmd=="diff": obj["rows"]=[r for r in obj["rows"] if r["state"]!="covered"]

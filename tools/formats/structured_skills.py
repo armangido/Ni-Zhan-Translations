@@ -18,11 +18,13 @@ RECORDS=(
     make('SwallowMiniPetMaps',(('HostMiniPetItemID',I),('IconPath',Q),('MiniPetItemID',I),('Description',Q))),
 )
 
-def replace(text,approved):
+PET_RECORD=make('SwallowPetMaps',(('HostPetItemID',I),('IconPath',Q),('PetItemID',I),('Description',Q),('Param1',N),('Param2',N),('StrengthenParam1',N),('StrengthenParam2',N),('MainWeaponItemIDMaps',r'\([ \t]*(?:'+I+r'(?:[ \t]*,[ \t]*'+I+r')*)?[ \t]*\)')))
+
+def replace(text,approved,include_pet=False):
     result=[]; changed=0
     for line in text.splitlines(keepends=True):
         body=line.rstrip('\r\n'); ending=line[len(body):]
-        match=next((m for pattern in RECORDS if (m:=pattern.fullmatch(body))),None)
+        match=next((m for pattern in (RECORDS+(PET_RECORD,) if include_pet else RECORDS) if (m:=pattern.fullmatch(body))),None)
         if match:
             source=match.group('description')[1:-1]; target=approved.get(source)
             if target is not None and ini.valid(source,target):

@@ -549,3 +549,7 @@ See `reports/v155-f4-batch32-staging.json`; the uninstalled package is
 Batch 33 reviews 66 UI sources; two occurrences are staged by the current
 writer. See `reports/v155-f4-batch33-staging.json`. The uninstalled package is
 `local/v155-f4-private-packed-batch33-20261127/`.
+
+Batch 34 stages 34 reviewed pet descriptions; see
+`reports/v155-f4-batch34-pet-staging.json`. The uninstalled package is
+`local/v155-f4-private-packed-batch34-20261127/`.
