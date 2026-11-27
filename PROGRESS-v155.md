@@ -301,3 +301,9 @@ The original handoff remains the scope and safety reference.
 - Added an opt-in writer for the `Description` field of the observed pet record schema. All **413** source records matched, including their integer item-ID arrays; **34** reviewed fields were staged. Earlier structured modes remain reproducible.
 - TGame contains **39,636 simple + 306 mission + 95 rank + 381 skill/pet = 40,418 replacements** in 196 files; Engine contains 122 in four files. All 405 valid originals round-tripped; all 200 packed files were decoded and hash-checked after sync, and 404 copied artifacts matched. Independent comparison found exactly 34 pet description changes and no other changes. **85/85 tests pass.** See `reports/v155-f4-batch34-pet-staging.json`.
 - The original queue remains **5,681 accepted / 14,076 remaining**, including 280 format holds. Current uninstalled package: `local/v155-f4-private-packed-batch34-20261127/`. In-game testing remains outstanding.
+
+## Batch 35 — gameplay descriptions
+
+- Added **105** exact-source translations covering **210** occurrences. The original queue has **5,786 accepted** and **13,971 remaining**, including 280 format holds. See `reports/v155-review-batch35-coverage.json`.
+- The private package contains **196 TGame files / 40,628 replacements** (including 306 mission, 95 rank and 381 skill/pet fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 200 packed files were decoded and hash-checked after sync, and 404 copied artifacts matched. Independent comparison found exactly 210 new simple replacements and no unrelated changes. **85/85 tests pass.** See `reports/v155-f4-batch35-staging.json`.
+- Current uninstalled package: `local/v155-f4-private-packed-batch35-20261127/`. In-game testing remains outstanding.

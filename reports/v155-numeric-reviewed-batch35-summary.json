@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 105
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 105,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 105,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "ad9ae3d314ba5252b184035af62d74acb8e0a6ed8d2df3c51c23db7a995b3085",
+  "terms_in_lexicon": 105,
+  "top_comment_counts": {
+    "V键技能的持续时间": 1,
+    "三阶段杀人数": 1,
+    "主动技能移动时回复的血量": 1,
+    "剑阵生命周期": 1,
+    "剑魂盾重新生成时间": 1,
+    "受到的攻击次数": 1,
+    "吸血固定值": 1,
+    "女帝盾CD": 1,
+    "宠物距离目标的出现位置，一般和DamageDistanceConfig相同": 1,
+    "左右键攻击范围": 1,
+    "常态射弹范围": 1,
+    "常量系数用于血量计算（N的0.3次方*EnemyCountCoefficient + R的1.5次方*该系数）": 1,
+    "护盾开启的能量值": 1,
+    "水晶尖刺基础范围": 1,
+    "波长": 1,
+    "磁暴生成CD时间": 1,
+    "等差数列项的爆炸半径，100=1人高": 1,
+    "跳跃每秒能量消耗值 （额外消耗）": 1,
+    "跳跃每秒能量消耗值（额外消耗）": 1,
+    "额外金币": 1
+  },
+  "total_source_occurrences": 210,
+  "version": "v155"
+}
