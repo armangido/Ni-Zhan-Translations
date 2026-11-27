@@ -561,3 +561,7 @@ See `reports/v155-f4-batch35-staging.json`; the uninstalled package is
 Batch 36 resolves 89 format-held translations and preserves their previous
 wording in provenance. See `reports/v155-f4-batch36-staging.json`; the
 uninstalled package is `local/v155-f4-private-packed-batch36-20261127/`.
+
+Batch 37 resolves 48 format-held translations and preserves previous wording
+in provenance. See `reports/v155-f4-batch37-staging.json`; the uninstalled
+package is `local/v155-f4-private-packed-batch37-20261127/`.

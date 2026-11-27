@@ -19,7 +19,7 @@ def batch5_glossary():
         result.update(entries)
     # Later format reviews move held catalog entries into a reviewed file.
     # Restore their original wording when reconstructing the batch-5 snapshot.
-    for row in tr.load(tr.ROOT / "reports/v155-format-reviewed-batch36-provenance.json"):
+    for row in tr.format_corrections():
         if row["source"] in result:
             raise ValueError("historical format source unexpectedly retained")
         result[row["source"]] = row["previous_english"]

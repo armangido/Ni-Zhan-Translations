@@ -62,7 +62,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(catalog.assess(src,en.replace('"Status":0','"Status": 0')),"structured_json")
     def historical_dictionary(self):
         glossary,bindings=tr.dictionary()
-        for row in tr.load(tr.ROOT/"reports/v155-format-reviewed-batch36-provenance.json"):
+        for row in tr.format_corrections():
             self.assertEqual(glossary[row["source"]],row["english"])
             self.assertTrue(ini.valid(row["source"],row["english"]))
             self.assertIsNone(catalog.assess(row["source"],row["english"]))
@@ -92,10 +92,26 @@ class CatalogTests(unittest.TestCase):
             self.assertTrue(not ini.valid(source,row["previous_english"]) or
                             catalog.assess(source,row["previous_english"]) is not None)
 
+    def test_later_format_corrections_preserve_source_and_prior_wording(self):
+        glossary,_=tr.dictionary()
+        rows=tr.load(tr.ROOT/"reports/v155-format-reviewed-batch37-provenance.json")
+        corrected=tr.load(tr.ROOT/"glossary/v155-format-reviewed-batch37.json")
+        self.assertEqual(len(rows),48)
+        self.assertEqual({r["source"] for r in rows},set(corrected))
+        self.assertEqual(sum(r["source_occurrences_in_v155"] for r in rows),50)
+        for row in rows:
+            source=row["source"]
+            self.assertEqual(glossary[source],row["english"])
+            self.assertEqual(corrected[source],row["english"])
+            self.assertTrue(ini.valid(source,row["english"]))
+            self.assertIsNone(catalog.assess(source,row["english"]))
+            self.assertTrue(not ini.valid(source,row["previous_english"]) or
+                            catalog.assess(source,row["previous_english"]) is not None)
+
     def test_corrected_numeric_reviews_keep_catalog_working(self):
         glossary,_=tr.dictionary()
         rows=tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")
-        corrections=tr.load(tr.ROOT/"reports/v155-format-reviewed-batch36-provenance.json")
+        corrections=tr.format_corrections()
         numeric=tr.current_numeric_reviews(glossary,rows,corrections)
         for row in corrections:
             if any(old["source"]==row["source"] for old in rows):

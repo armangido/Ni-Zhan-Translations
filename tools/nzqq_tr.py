@@ -195,6 +195,12 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
     save(dest/"staged-manifest.json",result)
     return len(staged)
 
+def format_corrections():
+    rows=[]
+    for path in sorted((ROOT/"reports").glob("v155-format-reviewed-batch*-provenance.json")):
+        rows.extend(load(path))
+    return rows
+
 def current_numeric_reviews(glossary, rows, corrections):
     """Keep historical numeric approvals unless a verified strict correction replaced them."""
     corrected={}
@@ -255,7 +261,7 @@ def main():
         glossary,bindings=dictionary()
         numeric_reviews=current_numeric_reviews(
             glossary,load(ROOT/"overrides/content-reviewed-numbers.json"),
-            load(ROOT/"reports/v155-format-reviewed-batch36-provenance.json"))
+            format_corrections())
         result=catalog.translate(load(args.input),args.version,glossary,bindings,bind_candidates.candidates(),numeric_reviews)
         result["input_sha256"]=filehash(args.input)
         if args.todo_only:
