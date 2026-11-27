@@ -106,15 +106,15 @@ class Batch4ReviewTests(unittest.TestCase):
         self.assertEqual(len(provenance),1)
 
     def test_republished_acceptance_audit_is_exact_and_qa_only(self):
-        report=tr.load(tr.ROOT/"reports/v155-review-batch4-coverage.json")
+        report=tr.load(tr.ROOT/"reports/v155-review-batch5-coverage.json")
         fresh=coverage.summarize(self.queue,self.glossary)
         for key,val in fresh.items():
             self.assertEqual(report[key],val)
-        self.assertEqual(fresh["active_glossary_total_keys"],39897)
-        self.assertEqual(fresh["unique_sources_by_acceptance"]["accepted"],2100)
+        self.assertEqual(fresh["active_glossary_total_keys"],40542)
+        self.assertEqual(fresh["unique_sources_by_acceptance"]["accepted"],2745)
         self.assertEqual(fresh["unique_sources_by_acceptance"]["strict_format_review"],280)
-        self.assertEqual(fresh["unique_sources_by_acceptance"]["not_accepted"],17377)
-        self.assertEqual(fresh["manual_review_remaining"],17657)
+        self.assertEqual(fresh["unique_sources_by_acceptance"]["not_accepted"],16732)
+        self.assertEqual(fresh["manual_review_remaining"],17012)
         self.assertTrue(fresh["machine_drafts_never_counted_as_accepted"])
         self.assertEqual(fresh["client_files_modified"],0)
         self.assertEqual(report["source_queue_sha256"],

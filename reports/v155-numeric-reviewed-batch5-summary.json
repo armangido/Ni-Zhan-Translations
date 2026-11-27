@@ -1,0 +1,37 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 645
+  },
+  "distinct_comment_labels_used": 154,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 645,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "f14570f26e668a92a74f717315750db42aa056cbc4c7842bbfa66852a4fca1d3",
+  "terms_in_lexicon": 163,
+  "top_comment_counts": {
+    "伤害检测间隔": 5,
+    "伤害频率": 6,
+    "减速时长": 6,
+    "大小": 5,
+    "左键普通射弹--伤害": 6,
+    "开火间隔": 6,
+    "攻击动作时间": 6,
+    "攻击间隔": 5,
+    "普攻伤害间隔": 5,
+    "普攻攻击速度": 6,
+    "暴击伤害比率": 6,
+    "每次伤害的大小": 6,
+    "每次攻击最大吸收的血量上限": 6,
+    "激光伤害": 6,
+    "移动距离": 6,
+    "移动速度百分比": 5,
+    "穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)": 6,
+    "轻击伤害": 6,
+    "间隔": 5,
+    "飞行体旋转角度": 5
+  },
+  "total_source_occurrences": 1867,
+  "version": "v155"
+}

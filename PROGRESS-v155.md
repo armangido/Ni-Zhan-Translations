@@ -76,11 +76,20 @@
 - Current active glossary total is **39,897 keys** (historical mappings plus all validated v155 additions).
 - On the fixed original 19,757-source queue: **2,100 accepted**, **280 strict-format review holds** and **17,377 not yet accepted**, giving **17,657 remaining**. This exact-source acceptance count excludes machine-only suggestions; see reports/v155-review-batch4-coverage.json.
 - The original Linux-only **137 TGame + 4 Engine private F4 staging package is not yet rebuilt** with these 1,159 additional translations. Its earlier 30,341 / 112 simple-INI substitution counts are historical, not new coverage claims. Re-run Linux extraction/diff/stage/pack with verified source hashes when the server reconnects; no installed client changes.
-- Full suite: **56 regression cases, 3 platform-dependent skips on Windows**; verified original Git blob byte-for-byte integrity to avoid Windows CRLF conversion affecting checksums.
+- Batch-4 suite: **56 regression cases, 3 platform-dependent skips on Windows**; verified original Git blob byte-for-byte integrity to avoid Windows CRLF conversion affecting checksums. The batch-5 suite adds independent source/number/provenance checks.
+
+## Additional exact gameplay parameter review — batch 5
+
+- Examined the highest-frequency remaining numeric gameplay comments after batch 4. A second curated terminology table of **163 source-exact Chinese labels** generated **645 further validated English translations**, covering **1,867 source occurrences**. Original numeric strings and comment prefixes were retained byte-for-byte.
+- Added glossary/v155-numeric-reviewed-batch5.json, overrides/v155_numeric_comment_terminology_batch5.json and reports/v155-numeric-reviewed-batch5-provenance.json. All 645 replacements passed exact source, number, INI, and content validation; machine translations were not automatically promoted.
+- Across this Windows fallback session: **1,804 additional accepted source pairs**, totaling **7,759 source occurrences**. The active glossary now has **40,542 keys**.
+- The fixed original v155 queue now contains **2,745 accepted**, **16,732 not accepted** and **280 strict-format review holds**, leaving **17,012** for review. See reports/v155-review-batch5-coverage.json; reports/v155-review-batch4-coverage.json is retained as an earlier audit snapshot.
+- Original Linux F4 stage is still untouched: no updated private F4 package or live-client test was possible without the Linux connection.
+- **59 regression cases, with 3 Windows-only skips** passed after both new review batches, including exact-source prefix/number preservation, glossary integrity, provenance hashes and historical-to-current coverage comparison.
 
 ## Not complete
 
-- The **latest** acceptance audit has 17,657 TGame entries needing review (17,377 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
+- The **latest** acceptance audit has **17,012 TGame entries** needing review (16,732 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
 - Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
@@ -88,7 +97,7 @@
 ## Resume
 
 Continue semantic checks using the **latest** reproducible acceptance report
-reports/v155-review-batch4-coverage.json and the source/draft queue at
+reports/v155-review-batch5-coverage.json and the source/draft queue at
 drafts/v155-offline-mt-candidates.json. Continue exact-source reviews in UI,
 item and gameplay groups, without promoting machine-generated entries.
 Re-run Linux private staging only after the Linux connector is restored.

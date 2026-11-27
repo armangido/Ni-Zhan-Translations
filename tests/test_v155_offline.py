@@ -126,6 +126,7 @@ class MTUtilityTests(unittest.TestCase):
         # separately validated exact-source review, not by importing the NMT preview.
         new_reviews=set(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch4.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch5.json"))
         for source in set(preview)&set(existing):
             self.assertIn(source,new_reviews)
             self.assertTrue(ini.valid(source,existing[source]))
@@ -161,6 +162,7 @@ class MTUtilityTests(unittest.TestCase):
                          tr.filehash(tr.ROOT/"drafts/v155-offline-mt-candidates.json"))
         new_reviews=set(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch4.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch5.json"))
         for row in rows:
             source=row["source"]
             if source in existing:

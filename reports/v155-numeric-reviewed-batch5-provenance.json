@@ -1,0 +1,4517 @@
+[
+  {
+    "english": "-0.02;Rate-of-fire percentage",
+    "exact_comment_source": "射速百分比",
+    "method": "curated_parameter_comment",
+    "source": "-0.02;射速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-10;Flying object rotation angle",
+    "exact_comment_source": "飞行体旋转角度",
+    "method": "curated_parameter_comment",
+    "source": "-10;飞行体旋转角度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "-15;Flying object rotation angle",
+    "exact_comment_source": "飞行体旋转角度",
+    "method": "curated_parameter_comment",
+    "source": "-15;飞行体旋转角度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "-1;Maximum buff stacks",
+    "exact_comment_source": "buff最大层数",
+    "method": "curated_parameter_comment",
+    "source": "-1;buff最大层数",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "-1;Maximum buff stacks (must match the server stack limit)",
+    "exact_comment_source": "buff最大层数(需要和服务器层数统一)",
+    "method": "curated_parameter_comment",
+    "source": "-1;buff最大层数(需要和服务器层数统一)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "-28665;//First angle offset",
+    "exact_comment_source": "第一条角度偏移",
+    "method": "curated_parameter_comment",
+    "source": "-28665;//第一条角度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-45;Flying object rotation angle",
+    "exact_comment_source": "飞行体旋转角度",
+    "method": "curated_parameter_comment",
+    "source": "-45;飞行体旋转角度",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "-5000;First angle offset",
+    "exact_comment_source": "第一条角度偏移",
+    "method": "curated_parameter_comment",
+    "source": "-5000;第一条角度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-8000;//First angle offset",
+    "exact_comment_source": "第一条角度偏移",
+    "method": "curated_parameter_comment",
+    "source": "-8000;//第一条角度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-9000;//First angle offset",
+    "exact_comment_source": "第一条角度偏移",
+    "method": "curated_parameter_comment",
+    "source": "-9000;//第一条角度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;//Maximum horizontal bullet spread",
+    "exact_comment_source": "水平子弹散射最大值",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射最大值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Horizontal bullet accuracy",
+    "exact_comment_source": "水平子弹的准确性",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹的准确性",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.0000;//Base horizontal recoil (jumping)",
+    "exact_comment_source": "侧向后坐力基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.0000;//侧向后坐力基础值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.01;//Damage frequency",
+    "exact_comment_source": "伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.01;//伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02500;//Horizontal recoil change per update (crouching)",
+    "exact_comment_source": "侧向后坐力每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.02500;//侧向后坐力每次修改值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.02;//Tower Defense damage scaling",
+    "exact_comment_source": "塔防伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.02;//塔防伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Tower Defense scaling",
+    "exact_comment_source": "塔防缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.02;塔防缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.036000;Base horizontal recoil (crouching)",
+    "exact_comment_source": "侧向后坐力基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.036000;侧向后坐力基础值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.036000;Base horizontal recoil (standing still)",
+    "exact_comment_source": "侧向后坐力基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.036000;侧向后坐力基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.04;Movement speed percentage",
+    "exact_comment_source": "移动速度百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.04;移动速度百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.050000;Base horizontal recoil (moving slowly)",
+    "exact_comment_source": "侧向后坐力基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.050000;侧向后坐力基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.054000;Base horizontal recoil (moving fast)",
+    "exact_comment_source": "侧向后坐力基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.054000;侧向后坐力基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Charge damage interval",
+    "exact_comment_source": "冲锋伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.05;冲锋伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.060000;Horizontal recoil change per update (crouching)",
+    "exact_comment_source": "侧向后坐力每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.060000;侧向后坐力每次修改值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.06;//Chance to slow",
+    "exact_comment_source": "减速概率",
+    "method": "curated_parameter_comment",
+    "source": "0.06;//减速概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.06;Tower Defense damage scaling",
+    "exact_comment_source": "塔防伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.06;塔防伤害缩放",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.070000;Horizontal recoil change per update (standing still)",
+    "exact_comment_source": "侧向后坐力每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.070000;侧向后坐力每次修改值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.080000;Base horizontal recoil (jumping)",
+    "exact_comment_source": "侧向后坐力基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.080000;侧向后坐力基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.080000;Horizontal recoil change per update (moving slowly)",
+    "exact_comment_source": "侧向后坐力每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.080000;侧向后坐力每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1000000;//Base horizontal recoil (crouching)",
+    "exact_comment_source": "侧向后坐力基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.1000000;//侧向后坐力基础值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.100000;//Base horizontal recoil (standing still)",
+    "exact_comment_source": "侧向后坐力基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.100000;//侧向后坐力基础值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.100000;//Weapon throw duration",
+    "exact_comment_source": "扔枪时间",
+    "method": "curated_parameter_comment",
+    "source": "0.100000;//扔枪时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.100000;Horizontal recoil change per update (moving fast)",
+    "exact_comment_source": "侧向后坐力每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.100000;侧向后坐力每次修改值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.100000;Firing interval",
+    "exact_comment_source": "开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.100000;开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.10000;//Vertical recoil change per update (moving fast)",
+    "exact_comment_source": "上抬后坐力每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.10000;//上抬后坐力每次修改值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.10000;//Vertical recoil change per update (moving slowly)",
+    "exact_comment_source": "上抬后坐力每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.10000;//上抬后坐力每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.10000;//Basic attack speed",
+    "exact_comment_source": "普攻攻击速度",
+    "method": "curated_parameter_comment",
+    "source": "0.10000;//普攻攻击速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.10;Size",
+    "exact_comment_source": "大小",
+    "method": "curated_parameter_comment",
+    "source": "0.10;大小",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0.12;Movement speed percentage",
+    "exact_comment_source": "移动速度百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.12;移动速度百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.150000;Base vertical recoil (crouching)",
+    "exact_comment_source": "上抬后坐力基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.150000;上抬后坐力基础值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.150000;Base vertical recoil (standing still)",
+    "exact_comment_source": "上抬后坐力基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.150000;上抬后坐力基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.150000;Vertical recoil change per update (crouching)",
+    "exact_comment_source": "上抬后坐力每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.150000;上抬后坐力每次修改值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.150000;Vertical recoil change per update (standing still)",
+    "exact_comment_source": "上抬后坐力每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.150000;上抬后坐力每次修改值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.150000;Horizontal recoil change per update (jumping)",
+    "exact_comment_source": "侧向后坐力每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.150000;侧向后坐力每次修改值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Firing interval",
+    "exact_comment_source": "开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.15;开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;HP trigger threshold",
+    "exact_comment_source": "触发血量",
+    "method": "curated_parameter_comment",
+    "source": "0.15;触发血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1; // Damage detection interval",
+    "exact_comment_source": "伤害检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1; // 伤害检测间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1; //Weak-point cooldown",
+    "exact_comment_source": "弱点CD",
+    "method": "curated_parameter_comment",
+    "source": "0.1; //弱点CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;//Damage frequency",
+    "exact_comment_source": "伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Charge damage interval",
+    "exact_comment_source": "冲锋伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//冲锋伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Launch interval",
+    "exact_comment_source": "发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//发射间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;//Weak-point cooldown",
+    "exact_comment_source": "弱点CD",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//弱点CD",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.1;//Weapon throw duration",
+    "exact_comment_source": "扔枪时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//扔枪时间",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "0.1;//Interval",
+    "exact_comment_source": "间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1;Damage detection interval",
+    "exact_comment_source": "伤害检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;伤害检测间隔",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "0.1;Tower Defense damage scaling",
+    "exact_comment_source": "塔防伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.1;塔防伤害缩放",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.1;Tower Defense scaling",
+    "exact_comment_source": "塔防缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.1;塔防缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Rate-of-fire percentage",
+    "exact_comment_source": "射速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.1;射速百分比",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.1;Firing interval",
+    "exact_comment_source": "开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;开火间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Movement speed percentage",
+    "exact_comment_source": "移动速度百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.1;移动速度百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Interval",
+    "exact_comment_source": "间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.200000;//Maximum horizontal recoil (crouching)",
+    "exact_comment_source": "侧向后坐力最大值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.200000;//侧向后坐力最大值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.200000;//Horizontal recoil change per update (moving fast)",
+    "exact_comment_source": "侧向后坐力每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.200000;//侧向后坐力每次修改值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.200000;Maximum horizontal recoil (crouching)",
+    "exact_comment_source": "侧向后坐力最大值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.200000;侧向后坐力最大值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.20000;//Vertical recoil change per update (standing still)",
+    "exact_comment_source": "上抬后坐力每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.20000;//上抬后坐力每次修改值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.20000;//Base horizontal recoil (moving fast)",
+    "exact_comment_source": "侧向后坐力基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.20000;//侧向后坐力基础值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.20000;//Base horizontal recoil (moving slowly)",
+    "exact_comment_source": "侧向后坐力基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.20000;//侧向后坐力基础值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.20000;//Horizontal recoil change per update (moving slowly)",
+    "exact_comment_source": "侧向后坐力每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.20000;//侧向后坐力每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.2000;//Basic attack speed",
+    "exact_comment_source": "普攻攻击速度",
+    "method": "curated_parameter_comment",
+    "source": "0.2000;//普攻攻击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.200;//Horizontal recoil change per update (standing still)",
+    "exact_comment_source": "侧向后坐力每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.200;//侧向后坐力每次修改值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.20;Size",
+    "exact_comment_source": "大小",
+    "method": "curated_parameter_comment",
+    "source": "0.20;大小",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "0.220000;Maximum horizontal recoil (standing still)",
+    "exact_comment_source": "侧向后坐力最大值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.220000;侧向后坐力最大值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2222;Firing interval",
+    "exact_comment_source": "开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2222;开火间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.240000;Maximum horizontal recoil (moving fast)",
+    "exact_comment_source": "侧向后坐力最大值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.240000;侧向后坐力最大值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.240000;Maximum horizontal recoil (moving slowly)",
+    "exact_comment_source": "侧向后坐力最大值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.240000;侧向后坐力最大值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.250000;Vertical recoil change per update (moving slowly)",
+    "exact_comment_source": "上抬后坐力每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.250000;上抬后坐力每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25000;//Basic attack speed",
+    "exact_comment_source": "普攻攻击速度",
+    "method": "curated_parameter_comment",
+    "source": "0.25000;//普攻攻击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;//Basic attack speed",
+    "exact_comment_source": "普攻攻击速度",
+    "method": "curated_parameter_comment",
+    "source": "0.25;//普攻攻击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;Damage detection interval",
+    "exact_comment_source": "伤害检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.25;伤害检测间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;Basic attack damage interval",
+    "exact_comment_source": "普攻伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.25;普攻伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.270000;Base vertical recoil (moving slowly)",
+    "exact_comment_source": "上抬后坐力基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.270000;上抬后坐力基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.290000;Base vertical recoil (moving fast)",
+    "exact_comment_source": "上抬后坐力基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.290000;上抬后坐力基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;              //Damage frequency",
+    "exact_comment_source": "伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;              //伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;      // Tower Defense scaling",
+    "exact_comment_source": "塔防缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.2;      // 塔防缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Damage frequency",
+    "exact_comment_source": "伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//伤害频率",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0.2;//Charge damage interval",
+    "exact_comment_source": "冲锋伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//冲锋伤害间隔",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.2;//Chance to slow",
+    "exact_comment_source": "减速概率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//减速概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Launch interval",
+    "exact_comment_source": "发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Basic attack speed",
+    "exact_comment_source": "普攻攻击速度",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//普攻攻击速度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.2;//Interval",
+    "exact_comment_source": "间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.2;Tower Defense damage scaling",
+    "exact_comment_source": "塔防伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.2;塔防伤害缩放",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "0.2;Tower Defense scaling",
+    "exact_comment_source": "塔防缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.2;塔防缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Rate-of-fire percentage",
+    "exact_comment_source": "射速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;射速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Weak-point cooldown",
+    "exact_comment_source": "弱点CD",
+    "method": "curated_parameter_comment",
+    "source": "0.2;弱点CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Interval",
+    "exact_comment_source": "间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.30000;//Vertical recoil change per update (crouching)",
+    "exact_comment_source": "上抬后坐力每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.30000;//上抬后坐力每次修改值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.330000;Vertical recoil change per update (moving fast)",
+    "exact_comment_source": "上抬后坐力每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.330000;上抬后坐力每次修改值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.33000;//Basic attack speed",
+    "exact_comment_source": "普攻攻击速度",
+    "method": "curated_parameter_comment",
+    "source": "0.33000;//普攻攻击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.350000;//Horizontal recoil change per update (jumping)",
+    "exact_comment_source": "侧向后坐力每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.350000;//侧向后坐力每次修改值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.360000;Maximum horizontal recoil (jumping)",
+    "exact_comment_source": "侧向后坐力最大值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.360000;侧向后坐力最大值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.370000;Base vertical recoil (jumping)",
+    "exact_comment_source": "上抬后坐力基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.370000;上抬后坐力基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//HP trigger threshold",
+    "exact_comment_source": "触发血量",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//触发血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Chance to slow",
+    "exact_comment_source": "减速概率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;减速概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Rate-of-fire percentage",
+    "exact_comment_source": "射速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.3;射速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;HP ratio for updating visual effects",
+    "exact_comment_source": "更新特效血量比例",
+    "method": "curated_parameter_comment",
+    "source": "0.3;更新特效血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Movement speed percentage",
+    "exact_comment_source": "移动速度百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.3;移动速度百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;HP trigger threshold",
+    "exact_comment_source": "触发血量",
+    "method": "curated_parameter_comment",
+    "source": "0.3;触发血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.43;Firing interval",
+    "exact_comment_source": "开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.43;开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Attack interval",
+    "exact_comment_source": "攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.4;攻击间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.4;Basic attack damage interval",
+    "exact_comment_source": "普攻伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.4;普攻伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.500000;//Crosshair recovery time after firing stops",
+    "exact_comment_source": "准星停止射击后恢复正常的时间",
+    "method": "curated_parameter_comment",
+    "source": "0.500000;//准星停止射击后恢复正常的时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.500000;//Maximum horizontal bullet spread",
+    "exact_comment_source": "水平子弹散射最大值",
+    "method": "curated_parameter_comment",
+    "source": "0.500000;//水平子弹散射最大值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.500000;Vertical recoil change per update (jumping)",
+    "exact_comment_source": "上抬后坐力每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.500000;上抬后坐力每次修改值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5333;Basic attack damage interval",
+    "exact_comment_source": "普攻伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5333;普攻伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.55;//Second light attack firing interval",
+    "exact_comment_source": "第二次轻击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.55;//第二次轻击开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;    // Damage detection interval",
+    "exact_comment_source": "伤害检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;    // 伤害检测间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//V-skill damage interval",
+    "exact_comment_source": "V技能伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//V技能伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Charge damage interval",
+    "exact_comment_source": "冲锋伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//冲锋伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;V-skill damage interval",
+    "exact_comment_source": "V技能伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;V技能伤害间隔",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.5;Damage detection interval",
+    "exact_comment_source": "伤害检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;伤害检测间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Attack interval",
+    "exact_comment_source": "攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;HP ratio for updating visual effects",
+    "exact_comment_source": "更新特效血量比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5;更新特效血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;HP trigger threshold",
+    "exact_comment_source": "触发血量",
+    "method": "curated_parameter_comment",
+    "source": "0.5;触发血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.600000;//Maximum horizontal recoil (standing still)",
+    "exact_comment_source": "侧向后坐力最大值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.600000;//侧向后坐力最大值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.65;//Second light attack firing interval",
+    "exact_comment_source": "第二次轻击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.65;//第二次轻击开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6666;//Second light attack firing interval",
+    "exact_comment_source": "第二次轻击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.6666;//第二次轻击开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Basic attack damage interval",
+    "exact_comment_source": "普攻伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.6;普攻伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Movement speed percentage",
+    "exact_comment_source": "移动速度百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.6;移动速度百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.7;Basic attack damage interval",
+    "exact_comment_source": "普攻伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.7;普攻伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;HP ratio for updating visual effects",
+    "exact_comment_source": "更新特效血量比例",
+    "method": "curated_parameter_comment",
+    "source": "0.7;更新特效血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.800000;//Maximum horizontal recoil (moving fast)",
+    "exact_comment_source": "侧向后坐力最大值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.800000;//侧向后坐力最大值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.800000;//Maximum horizontal recoil (moving slowly)",
+    "exact_comment_source": "侧向后坐力最大值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.800000;//侧向后坐力最大值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.800000;//Crosshair spread threshold",
+    "exact_comment_source": "准星扩散阈值",
+    "method": "curated_parameter_comment",
+    "source": "0.800000;//准星扩散阈值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.8;//Launch interval",
+    "exact_comment_source": "发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Attack interval",
+    "exact_comment_source": "攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.8;攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.900000;//Crosshair recovery time after firing stops",
+    "exact_comment_source": "准星停止射击后恢复正常的时间",
+    "method": "curated_parameter_comment",
+    "source": "0.900000;//准星停止射击后恢复正常的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.900000;//Crosshair spread threshold",
+    "exact_comment_source": "准星扩散阈值",
+    "method": "curated_parameter_comment",
+    "source": "0.900000;//准星扩散阈值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.90000;//Vertical recoil change per update (jumping)",
+    "exact_comment_source": "上抬后坐力每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.90000;//上抬后坐力每次修改值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.950000;//Crosshair recovery time after firing stops",
+    "exact_comment_source": "准星停止射击后恢复正常的时间",
+    "method": "curated_parameter_comment",
+    "source": "0.950000;//准星停止射击后恢复正常的时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.950000;//Crosshair spread threshold",
+    "exact_comment_source": "准星扩散阈值",
+    "method": "curated_parameter_comment",
+    "source": "0.950000;//准星扩散阈值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.9;//Crosshair recovery time after firing stops",
+    "exact_comment_source": "准星停止射击后恢复正常的时间",
+    "method": "curated_parameter_comment",
+    "source": "0.9;//准星停止射击后恢复正常的时间",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.9;//Firing interval",
+    "exact_comment_source": "开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.9;//开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;//Heavy attack firing interval",
+    "exact_comment_source": "重击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.9;//重击开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Size",
+    "exact_comment_source": "大小",
+    "method": "curated_parameter_comment",
+    "source": "0.9;大小",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;(Deprecated)",
+    "exact_comment_source": "(弃用）",
+    "method": "curated_parameter_comment",
+    "source": "0;(弃用）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Base vertical recoil (crouching)",
+    "exact_comment_source": "上抬后坐力基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力基础值(下蹲)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Base vertical recoil (standing still)",
+    "exact_comment_source": "上抬后坐力基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力基础值(原地)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Base vertical recoil (moving fast)",
+    "exact_comment_source": "上抬后坐力基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力基础值(快速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Base vertical recoil (moving slowly)",
+    "exact_comment_source": "上抬后坐力基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力基础值(慢速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Base vertical recoil (jumping)",
+    "exact_comment_source": "上抬后坐力基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力基础值(跳跃)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum vertical recoil (crouching)",
+    "exact_comment_source": "上抬后坐力最大值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力最大值(下蹲)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum vertical recoil (standing still)",
+    "exact_comment_source": "上抬后坐力最大值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力最大值(原地)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum vertical recoil (moving fast)",
+    "exact_comment_source": "上抬后坐力最大值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力最大值(快速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum vertical recoil (moving slowly)",
+    "exact_comment_source": "上抬后坐力最大值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力最大值(慢速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum vertical recoil (jumping)",
+    "exact_comment_source": "上抬后坐力最大值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力最大值(跳跃)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Vertical recoil change per update (crouching)",
+    "exact_comment_source": "上抬后坐力每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力每次修改值(下蹲)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Vertical recoil change per update (standing still)",
+    "exact_comment_source": "上抬后坐力每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力每次修改值(原地)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Vertical recoil change per update (moving fast)",
+    "exact_comment_source": "上抬后坐力每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力每次修改值(快速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Vertical recoil change per update (moving slowly)",
+    "exact_comment_source": "上抬后坐力每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Vertical recoil change per update (jumping)",
+    "exact_comment_source": "上抬后坐力每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;//上抬后坐力每次修改值(跳跃)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Damage range",
+    "exact_comment_source": "伤害距离",
+    "method": "curated_parameter_comment",
+    "source": "0;//伤害距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Base horizontal recoil (crouching)",
+    "exact_comment_source": "侧向后坐力基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力基础值(下蹲)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Base horizontal recoil (standing still)",
+    "exact_comment_source": "侧向后坐力基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力基础值(原地)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Base horizontal recoil (moving fast)",
+    "exact_comment_source": "侧向后坐力基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力基础值(快速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Base horizontal recoil (moving slowly)",
+    "exact_comment_source": "侧向后坐力基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力基础值(慢速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Base horizontal recoil (jumping)",
+    "exact_comment_source": "侧向后坐力基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力基础值(跳跃)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum horizontal recoil (crouching)",
+    "exact_comment_source": "侧向后坐力最大值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力最大值(下蹲)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum horizontal recoil (standing still)",
+    "exact_comment_source": "侧向后坐力最大值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力最大值(原地)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum horizontal recoil (moving fast)",
+    "exact_comment_source": "侧向后坐力最大值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力最大值(快速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum horizontal recoil (moving slowly)",
+    "exact_comment_source": "侧向后坐力最大值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力最大值(慢速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Maximum horizontal recoil (jumping)",
+    "exact_comment_source": "侧向后坐力最大值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力最大值(跳跃)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Horizontal recoil change per update (crouching)",
+    "exact_comment_source": "侧向后坐力每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力每次修改值(下蹲)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Horizontal recoil change per update (standing still)",
+    "exact_comment_source": "侧向后坐力每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力每次修改值(原地)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Horizontal recoil change per update (moving fast)",
+    "exact_comment_source": "侧向后坐力每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力每次修改值(快速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Horizontal recoil change per update (moving slowly)",
+    "exact_comment_source": "侧向后坐力每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Horizontal recoil change per update (jumping)",
+    "exact_comment_source": "侧向后坐力每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;//侧向后坐力每次修改值(跳跃)",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Weapon throw duration",
+    "exact_comment_source": "扔枪时间",
+    "method": "curated_parameter_comment",
+    "source": "0;//扔枪时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Maximum HP absorbed per attack",
+    "exact_comment_source": "每次攻击最大吸收的血量上限",
+    "method": "curated_parameter_comment",
+    "source": "0;//每次攻击最大吸收的血量上限",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;//Maximum horizontal bullet spread",
+    "exact_comment_source": "水平子弹散射最大值",
+    "method": "curated_parameter_comment",
+    "source": "0;//水平子弹散射最大值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;//Horizontal bullet accuracy",
+    "exact_comment_source": "水平子弹的准确性",
+    "method": "curated_parameter_comment",
+    "source": "0;//水平子弹的准确性",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;//Number of penetrations (global penetration falloff is 0.75; each penetration multiplies damage by 0.75)",
+    "exact_comment_source": "穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "method": "curated_parameter_comment",
+    "source": "0;//穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Second light attack firing interval",
+    "exact_comment_source": "第二次轻击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0;//第二次轻击开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Light attack damage",
+    "exact_comment_source": "轻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "0;//轻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Heavy attack firing interval",
+    "exact_comment_source": "重击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0;//重击开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Base vertical recoil (crouching)",
+    "exact_comment_source": "上抬后坐力基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力基础值(下蹲)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base vertical recoil (standing still)",
+    "exact_comment_source": "上抬后坐力基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力基础值(原地)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base vertical recoil (moving fast)",
+    "exact_comment_source": "上抬后坐力基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力基础值(快速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base vertical recoil (moving slowly)",
+    "exact_comment_source": "上抬后坐力基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力基础值(慢速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base vertical recoil (jumping)",
+    "exact_comment_source": "上抬后坐力基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力基础值(跳跃)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum vertical recoil (crouching)",
+    "exact_comment_source": "上抬后坐力最大值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力最大值(下蹲)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum vertical recoil (standing still)",
+    "exact_comment_source": "上抬后坐力最大值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力最大值(原地)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum vertical recoil (moving fast)",
+    "exact_comment_source": "上抬后坐力最大值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力最大值(快速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum vertical recoil (moving slowly)",
+    "exact_comment_source": "上抬后坐力最大值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力最大值(慢速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum vertical recoil (jumping)",
+    "exact_comment_source": "上抬后坐力最大值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力最大值(跳跃)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Vertical recoil change per update (crouching)",
+    "exact_comment_source": "上抬后坐力每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力每次修改值(下蹲)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Vertical recoil change per update (standing still)",
+    "exact_comment_source": "上抬后坐力每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力每次修改值(原地)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Vertical recoil change per update (moving fast)",
+    "exact_comment_source": "上抬后坐力每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力每次修改值(快速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Vertical recoil change per update (moving slowly)",
+    "exact_comment_source": "上抬后坐力每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Vertical recoil change per update (jumping)",
+    "exact_comment_source": "上抬后坐力每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;上抬后坐力每次修改值(跳跃)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base horizontal recoil (crouching)",
+    "exact_comment_source": "侧向后坐力基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力基础值(下蹲)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base horizontal recoil (standing still)",
+    "exact_comment_source": "侧向后坐力基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力基础值(原地)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base horizontal recoil (moving fast)",
+    "exact_comment_source": "侧向后坐力基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力基础值(快速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base horizontal recoil (moving slowly)",
+    "exact_comment_source": "侧向后坐力基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力基础值(慢速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Base horizontal recoil (jumping)",
+    "exact_comment_source": "侧向后坐力基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力基础值(跳跃)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum horizontal recoil (crouching)",
+    "exact_comment_source": "侧向后坐力最大值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力最大值(下蹲)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum horizontal recoil (standing still)",
+    "exact_comment_source": "侧向后坐力最大值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力最大值(原地)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum horizontal recoil (moving fast)",
+    "exact_comment_source": "侧向后坐力最大值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力最大值(快速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum horizontal recoil (moving slowly)",
+    "exact_comment_source": "侧向后坐力最大值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力最大值(慢速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Maximum horizontal recoil (jumping)",
+    "exact_comment_source": "侧向后坐力最大值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力最大值(跳跃)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Horizontal recoil change per update (crouching)",
+    "exact_comment_source": "侧向后坐力每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力每次修改值(下蹲)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Horizontal recoil change per update (standing still)",
+    "exact_comment_source": "侧向后坐力每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力每次修改值(原地)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Horizontal recoil change per update (moving fast)",
+    "exact_comment_source": "侧向后坐力每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力每次修改值(快速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Horizontal recoil change per update (moving slowly)",
+    "exact_comment_source": "侧向后坐力每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Horizontal recoil change per update (jumping)",
+    "exact_comment_source": "侧向后坐力每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;侧向后坐力每次修改值(跳跃)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "0;Stun duration",
+    "exact_comment_source": "眩晕时间",
+    "method": "curated_parameter_comment",
+    "source": "0;眩晕时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.000000;//Reload animation play-rate multiplier",
+    "exact_comment_source": "换弹动画速率缩放倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.000000;//换弹动画速率缩放倍率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.000000;//Maximum horizontal bullet spread",
+    "exact_comment_source": "水平子弹散射最大值",
+    "method": "curated_parameter_comment",
+    "source": "1.000000;//水平子弹散射最大值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.000000;//Horizontal bullet accuracy",
+    "exact_comment_source": "水平子弹的准确性",
+    "method": "curated_parameter_comment",
+    "source": "1.000000;//水平子弹的准确性",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.0000;//Base vertical recoil (crouching)",
+    "exact_comment_source": "上抬后坐力基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "1.0000;//上抬后坐力基础值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;//Base vertical recoil (standing still)",
+    "exact_comment_source": "上抬后坐力基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//上抬后坐力基础值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;//Base vertical recoil (moving fast)",
+    "exact_comment_source": "上抬后坐力基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//上抬后坐力基础值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;//Base vertical recoil (moving slowly)",
+    "exact_comment_source": "上抬后坐力基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//上抬后坐力基础值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;//Launch interval",
+    "exact_comment_source": "发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Reload animation play-rate multiplier",
+    "exact_comment_source": "换弹动画速率缩放倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//换弹动画速率缩放倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Total buff duration",
+    "exact_comment_source": "buff持续总时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;buff持续总时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Size",
+    "exact_comment_source": "大小",
+    "method": "curated_parameter_comment",
+    "source": "1.0;大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Attack interval",
+    "exact_comment_source": "攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.10;Critical damage multiplier",
+    "exact_comment_source": "暴击伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "1.10;暴击伤害比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.15;Critical damage multiplier",
+    "exact_comment_source": "暴击伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "1.15;暴击伤害比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.25;Critical damage multiplier",
+    "exact_comment_source": "暴击伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "1.25;暴击伤害比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.32;//Reload animation play-rate multiplier",
+    "exact_comment_source": "换弹动画速率缩放倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.32;//换弹动画速率缩放倍率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.32;Critical damage multiplier",
+    "exact_comment_source": "暴击伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "1.32;暴击伤害比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.3;Critical damage multiplier",
+    "exact_comment_source": "暴击伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "1.3;暴击伤害比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Maximum vertical recoil (crouching)",
+    "exact_comment_source": "上抬后坐力最大值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//上抬后坐力最大值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.5;//Maximum vertical recoil (standing still)",
+    "exact_comment_source": "上抬后坐力最大值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//上抬后坐力最大值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.5;//Maximum vertical recoil (moving fast)",
+    "exact_comment_source": "上抬后坐力最大值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//上抬后坐力最大值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.5;//Maximum vertical recoil (moving slowly)",
+    "exact_comment_source": "上抬后坐力最大值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//上抬后坐力最大值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.5;//Reload animation play-rate multiplier",
+    "exact_comment_source": "换弹动画速率缩放倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//换弹动画速率缩放倍率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.5;//Reload duration",
+    "exact_comment_source": "换弹时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//换弹时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Right-click skill cooldown in seconds",
+    "exact_comment_source": "右键技能CD 单位秒",
+    "method": "curated_parameter_comment",
+    "source": "1.5;右键技能CD 单位秒",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "1.5;Large crystal amplification duration",
+    "exact_comment_source": "大水晶增幅持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;大水晶增幅持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Critical damage multiplier",
+    "exact_comment_source": "暴击伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "1.5;暴击伤害比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.600000;Maximum vertical recoil (crouching)",
+    "exact_comment_source": "上抬后坐力最大值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "1.600000;上抬后坐力最大值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.600000;Maximum vertical recoil (standing still)",
+    "exact_comment_source": "上抬后坐力最大值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "1.600000;上抬后坐力最大值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.600000;Maximum vertical recoil (moving slowly)",
+    "exact_comment_source": "上抬后坐力最大值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "1.600000;上抬后坐力最大值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.6;//Heavy attack firing interval",
+    "exact_comment_source": "重击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.6;//重击开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.700000;Maximum vertical recoil (moving fast)",
+    "exact_comment_source": "上抬后坐力最大值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "1.700000;上抬后坐力最大值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.7;//Reload duration",
+    "exact_comment_source": "换弹时间",
+    "method": "curated_parameter_comment",
+    "source": "1.7;//换弹时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.7;//Heavy attack firing interval",
+    "exact_comment_source": "重击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.7;//重击开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Total buff duration",
+    "exact_comment_source": "buff持续总时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;buff持续总时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.0;Flight duration",
+    "exact_comment_source": "飞行时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;飞行时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000.0;//Force applied to a killed body",
+    "exact_comment_source": "击杀尸体施加的力",
+    "method": "curated_parameter_comment",
+    "source": "1000.0;//击杀尸体施加的力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100000.0;V-key skill damage",
+    "exact_comment_source": "V键技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "100000.0;V键技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000; //Laser damage",
+    "exact_comment_source": "激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000; //激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Left-click damage",
+    "exact_comment_source": "左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;左键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Fan-shaped projectile damage",
+    "exact_comment_source": "扇形射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;扇形射弹伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;Self-destruct damage",
+    "exact_comment_source": "自爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;自爆伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;\tMaximum flight speed",
+    "exact_comment_source": "最大飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;\t最大飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000; //Skill activation range",
+    "exact_comment_source": "技能释放距离",
+    "method": "curated_parameter_comment",
+    "source": "1000; //技能释放距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Left-click standard projectile - Maximum speed",
+    "exact_comment_source": "左键普通射弹--最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//左键普通射弹--最大速度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "1000;//Light attack damage",
+    "exact_comment_source": "轻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;//轻击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Maximum buff stacks",
+    "exact_comment_source": "buff最大层数",
+    "method": "curated_parameter_comment",
+    "source": "1000;buff最大层数",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "1000;Maximum buff stacks (must match the server stack limit)",
+    "exact_comment_source": "buff最大层数(需要和服务器层数统一)",
+    "method": "curated_parameter_comment",
+    "source": "1000;buff最大层数(需要和服务器层数统一)",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "1000;Left-click projectile acceleration",
+    "exact_comment_source": "左键射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;左键射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Skill activation range",
+    "exact_comment_source": "技能释放距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;技能释放距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Weapon range",
+    "exact_comment_source": "武器射程",
+    "method": "curated_parameter_comment",
+    "source": "1000;武器射程",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "1000;Body-shot damage value",
+    "exact_comment_source": "身体伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1000;身体伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;\t\t\t\t//Basic attack damage value",
+    "exact_comment_source": "普通攻击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;\t\t\t\t//普通攻击伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;\t\t\t//Skill damage value",
+    "exact_comment_source": "技能伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;\t\t\t//技能伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;\t\t//Basic attack damage value",
+    "exact_comment_source": "普通攻击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;\t\t//普通攻击伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;(Deprecated)",
+    "exact_comment_source": "(弃用）",
+    "method": "curated_parameter_comment",
+    "source": "100;(弃用）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Second-stage damage",
+    "exact_comment_source": "二段伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//二段伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;//Maximum HP absorbed per attack",
+    "exact_comment_source": "每次攻击最大吸收的血量上限",
+    "method": "curated_parameter_comment",
+    "source": "100;//每次攻击最大吸收的血量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Explosion radius",
+    "exact_comment_source": "爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "100;//爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Body-shot damage value",
+    "exact_comment_source": "身体伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;//身体伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Damage per hit",
+    "exact_comment_source": "单次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;单次伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Left-click attack range",
+    "exact_comment_source": "左键攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "100;左键攻击范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;Maximum energy",
+    "exact_comment_source": "最大能量值",
+    "method": "curated_parameter_comment",
+    "source": "100;最大能量值",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "100;Damage per tick",
+    "exact_comment_source": "每次伤害的大小",
+    "method": "curated_parameter_comment",
+    "source": "100;每次伤害的大小",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;Maximum HP absorbed per attack",
+    "exact_comment_source": "每次攻击最大吸收的血量上限",
+    "method": "curated_parameter_comment",
+    "source": "100;每次攻击最大吸收的血量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Self-destruct damage",
+    "exact_comment_source": "自爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;自爆伤害",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "100;Range",
+    "exact_comment_source": "范围",
+    "method": "curated_parameter_comment",
+    "source": "100;范围",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "10400.000000;//Damage range",
+    "exact_comment_source": "伤害距离",
+    "method": "curated_parameter_comment",
+    "source": "10400.000000;//伤害距离",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "10400;//Damage range",
+    "exact_comment_source": "伤害距离",
+    "method": "curated_parameter_comment",
+    "source": "10400;//伤害距离",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "10500.000000;Weapon range",
+    "exact_comment_source": "武器射程",
+    "method": "curated_parameter_comment",
+    "source": "10500.000000;武器射程",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10; // Grenade regeneration duration",
+    "exact_comment_source": "榴弹恢复所需时间",
+    "method": "curated_parameter_comment",
+    "source": "10; // 榴弹恢复所需时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;(Decimals are unsupported, for example 5.1)",
+    "exact_comment_source": "(不支持带小数的数，例如5.1)",
+    "method": "curated_parameter_comment",
+    "source": "10;(不支持带小数的数，例如5.1)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;/// Cooldown refund",
+    "exact_comment_source": "/ 返还CD",
+    "method": "curated_parameter_comment",
+    "source": "10;/// 返还CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Left-click standard projectile - Lifetime",
+    "exact_comment_source": "左键普通射弹--生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;//左键普通射弹--生命周期",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "10;//Grenade regeneration duration",
+    "exact_comment_source": "榴弹恢复所需时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//榴弹恢复所需时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;V-key duration",
+    "exact_comment_source": "V键持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;V键持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Total buff duration",
+    "exact_comment_source": "buff持续总时间",
+    "method": "curated_parameter_comment",
+    "source": "10;buff持续总时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;Secondary damage field damage",
+    "exact_comment_source": "二次伤害域的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "10;二次伤害域的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Charge duration",
+    "exact_comment_source": "充能时间",
+    "method": "curated_parameter_comment",
+    "source": "10;充能时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Sword energy wave lifetime",
+    "exact_comment_source": "剑气波生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;剑气波生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Right-click cooldown",
+    "exact_comment_source": "右键CD",
+    "method": "curated_parameter_comment",
+    "source": "10;右键CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Right-click skill cooldown in seconds",
+    "exact_comment_source": "右键技能CD 单位秒",
+    "method": "curated_parameter_comment",
+    "source": "10;右键技能CD 单位秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Number of hits",
+    "exact_comment_source": "命中次数",
+    "method": "curated_parameter_comment",
+    "source": "10;命中次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill duration",
+    "exact_comment_source": "技能持续时间时间",
+    "method": "curated_parameter_comment",
+    "source": "10;技能持续时间时间",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "10;Maximum buffer stacks",
+    "exact_comment_source": "最大buffer层数",
+    "method": "curated_parameter_comment",
+    "source": "10;最大buffer层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Maximum flight duration before despawning",
+    "exact_comment_source": "最大飞行多久消失",
+    "method": "curated_parameter_comment",
+    "source": "10;最大飞行多久消失",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;Bleed duration",
+    "exact_comment_source": "流血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;流血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "11000.000000;Rifle left-click damage",
+    "exact_comment_source": "步枪左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "11000.000000;步枪左键伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "11000000;              //Turret HP",
+    "exact_comment_source": "炮台血量",
+    "method": "curated_parameter_comment",
+    "source": "11000000;              //炮台血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "110;Left-click attack radius",
+    "exact_comment_source": "左键攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "110;左键攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "115;Left-click attack radius",
+    "exact_comment_source": "左键攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "115;左键攻击半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "11;Skill duration",
+    "exact_comment_source": "技能持续时间时间",
+    "method": "curated_parameter_comment",
+    "source": "11;技能持续时间时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;//Sword-case area radius",
+    "exact_comment_source": "剑匣区域半径",
+    "method": "curated_parameter_comment",
+    "source": "1200;//剑匣区域半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;Sword-case area radius",
+    "exact_comment_source": "剑匣区域半径",
+    "method": "curated_parameter_comment",
+    "source": "1200;剑匣区域半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "120;Right-click attack radius",
+    "exact_comment_source": "右键攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "120;右键攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;Right-click attack angle",
+    "exact_comment_source": "右键攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "120;右键攻击角度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "120;Heavy attack coverage angle",
+    "exact_comment_source": "重击覆盖角度",
+    "method": "curated_parameter_comment",
+    "source": "120;重击覆盖角度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "12500.0;Left-click damage",
+    "exact_comment_source": "左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "12500.0;左键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12500000;  //Turret HP - Advanced difficulty",
+    "exact_comment_source": "炮台血量进阶",
+    "method": "curated_parameter_comment",
+    "source": "12500000;  //炮台血量进阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "125000;Second-stage damage",
+    "exact_comment_source": "二段伤害",
+    "method": "curated_parameter_comment",
+    "source": "125000;二段伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "125;Right-click attack radius",
+    "exact_comment_source": "右键攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "125;右键攻击半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "12857;Damage per hit",
+    "exact_comment_source": "单次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "12857;单次伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;V-key duration",
+    "exact_comment_source": "V键持续时间",
+    "method": "curated_parameter_comment",
+    "source": "12;V键持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;Maximum buffer stacks",
+    "exact_comment_source": "最大buffer层数",
+    "method": "curated_parameter_comment",
+    "source": "12;最大buffer层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13000;//Left-click ricochet projectile damage",
+    "exact_comment_source": "左键弹射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "13000;//左键弹射弹伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "13;Total buff duration",
+    "exact_comment_source": "buff持续总时间",
+    "method": "curated_parameter_comment",
+    "source": "13;buff持续总时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "150.0;//Force applied to a killed body",
+    "exact_comment_source": "击杀尸体施加的力",
+    "method": "curated_parameter_comment",
+    "source": "150.0;//击杀尸体施加的力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150.0;Explosion damage radius",
+    "exact_comment_source": "爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150.0;爆炸伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500;              //Sword energy flight speed",
+    "exact_comment_source": "剑气飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;              //剑气飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Sword-case area radius",
+    "exact_comment_source": "剑匣区域半径",
+    "method": "curated_parameter_comment",
+    "source": "1500;剑匣区域半径",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "150;\t\t\t\t//Distance to approach the player",
+    "exact_comment_source": "移动到玩家的距离",
+    "method": "curated_parameter_comment",
+    "source": "150;\t\t\t\t//移动到玩家的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;\t\t\t//Skill damage value",
+    "exact_comment_source": "技能伤害值",
+    "method": "curated_parameter_comment",
+    "source": "150;\t\t\t//技能伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "150;            //Laser damage",
+    "exact_comment_source": "激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "150;            //激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Dash damage",
+    "exact_comment_source": "冲刺伤害",
+    "method": "curated_parameter_comment",
+    "source": "150;//冲刺伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "150;Damage per hit",
+    "exact_comment_source": "单次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "150;单次伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Right-click attack range",
+    "exact_comment_source": "右键攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "150;右键攻击范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1530;         //Movement distance",
+    "exact_comment_source": "移动距离",
+    "method": "curated_parameter_comment",
+    "source": "1530;         //移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;\t\t\t\t//Skill damage value",
+    "exact_comment_source": "技能伤害值",
+    "method": "curated_parameter_comment",
+    "source": "15;\t\t\t\t//技能伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;/// Cooldown refund",
+    "exact_comment_source": "/ 返还CD",
+    "method": "curated_parameter_comment",
+    "source": "15;/// 返还CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Secondary damage field damage",
+    "exact_comment_source": "二次伤害域的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "15;二次伤害域的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Totem lifetime",
+    "exact_comment_source": "图腾生命周期",
+    "method": "curated_parameter_comment",
+    "source": "15;图腾生命周期",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "15;Timeout duration",
+    "exact_comment_source": "超时时长",
+    "method": "curated_parameter_comment",
+    "source": "15;超时时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "160;(Deprecated)",
+    "exact_comment_source": "(弃用）",
+    "method": "curated_parameter_comment",
+    "source": "160;(弃用）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "170000;Sword-case area damage",
+    "exact_comment_source": "剑匣区域伤害",
+    "method": "curated_parameter_comment",
+    "source": "170000;剑匣区域伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "17500;Damage per hit",
+    "exact_comment_source": "单次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "17500;单次伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "17688;Left-click standard projectile - Damage",
+    "exact_comment_source": "左键普通射弹--伤害",
+    "method": "curated_parameter_comment",
+    "source": "17688;左键普通射弹--伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;//V-skill damage radius",
+    "exact_comment_source": "V技能伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1800;//V技能伤害范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "180;\t\t\t\t\t//Basic attack range",
+    "exact_comment_source": "普通攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "180;\t\t\t\t\t//普通攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Minimum distance to the player before attacking",
+    "exact_comment_source": "离玩家多远可以开始攻击",
+    "method": "curated_parameter_comment",
+    "source": "180;离玩家多远可以开始攻击",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;    \t\t// Sword energy wave lifetime",
+    "exact_comment_source": "剑气波生命周期",
+    "method": "curated_parameter_comment",
+    "source": "1;    \t\t// 剑气波生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Damage frequency",
+    "exact_comment_source": "伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "1;//伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Number of penetrations (global penetration falloff is 0.75; each penetration multiplies damage by 0.75)",
+    "exact_comment_source": "穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "method": "curated_parameter_comment",
+    "source": "1;//穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Interval",
+    "exact_comment_source": "间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;//间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;V-skill damage interval",
+    "exact_comment_source": "V技能伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;V技能伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Damage frequency",
+    "exact_comment_source": "伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "1;伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Dash damage",
+    "exact_comment_source": "冲刺伤害",
+    "method": "curated_parameter_comment",
+    "source": "1;冲刺伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1;Slow duration",
+    "exact_comment_source": "减速时长",
+    "method": "curated_parameter_comment",
+    "source": "1;减速时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Size",
+    "exact_comment_source": "大小",
+    "method": "curated_parameter_comment",
+    "source": "1;大小",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "1;Attack interval",
+    "exact_comment_source": "攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;HP ratio for updating visual effects",
+    "exact_comment_source": "更新特效血量比例",
+    "method": "curated_parameter_comment",
+    "source": "1;更新特效血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Enhancement interval per stack",
+    "exact_comment_source": "每层强化间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;每层强化间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Stun duration",
+    "exact_comment_source": "眩晕时间",
+    "method": "curated_parameter_comment",
+    "source": "1;眩晕时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Value equals base HP times 20; with 100 base HP, the result is 2000",
+    "exact_comment_source": "该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "method": "curated_parameter_comment",
+    "source": "1;该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Timeout duration",
+    "exact_comment_source": "超时时长",
+    "method": "curated_parameter_comment",
+    "source": "1;超时时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1;Flight duration",
+    "exact_comment_source": "飞行时间",
+    "method": "curated_parameter_comment",
+    "source": "1;飞行时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.000000;Maximum vertical recoil (jumping)",
+    "exact_comment_source": "上抬后坐力最大值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "2.000000;上抬后坐力最大值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Attack animation duration",
+    "exact_comment_source": "攻击动作时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;攻击动作时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Flying object lifetime",
+    "exact_comment_source": "飞行体生命周期",
+    "method": "curated_parameter_comment",
+    "source": "2.0;飞行体生命周期",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "2.20000;//Reload duration",
+    "exact_comment_source": "换弹时间",
+    "method": "curated_parameter_comment",
+    "source": "2.20000;//换弹时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2.35;//Reload animation play-rate multiplier",
+    "exact_comment_source": "换弹动画速率缩放倍率",
+    "method": "curated_parameter_comment",
+    "source": "2.35;//换弹动画速率缩放倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2.5333;//Reload duration",
+    "exact_comment_source": "换弹时间",
+    "method": "curated_parameter_comment",
+    "source": "2.5333;//换弹时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;//Force applied to a killed body",
+    "exact_comment_source": "击杀尸体施加的力",
+    "method": "curated_parameter_comment",
+    "source": "20.0;//击杀尸体施加的力",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "20.0;Flight duration",
+    "exact_comment_source": "飞行时间",
+    "method": "curated_parameter_comment",
+    "source": "20.0;飞行时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200.000000;//Horizontal bullet accuracy",
+    "exact_comment_source": "水平子弹的准确性",
+    "method": "curated_parameter_comment",
+    "source": "200.000000;//水平子弹的准确性",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200.0;Explosion radius",
+    "exact_comment_source": "爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "200.0;爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000000;      //Turret HP",
+    "exact_comment_source": "炮台血量",
+    "method": "curated_parameter_comment",
+    "source": "2000000;      //炮台血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200000;Sword-case area damage",
+    "exact_comment_source": "剑匣区域伤害",
+    "method": "curated_parameter_comment",
+    "source": "200000;剑匣区域伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20000;Projectile damage",
+    "exact_comment_source": "射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;//V-key skill damage",
+    "exact_comment_source": "V键技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;//V键技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;//Laser damage",
+    "exact_comment_source": "激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;//激光伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2000;//Body-shot damage value",
+    "exact_comment_source": "身体伤害值",
+    "method": "curated_parameter_comment",
+    "source": "2000;//身体伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Weapon range",
+    "exact_comment_source": "武器射程",
+    "method": "curated_parameter_comment",
+    "source": "2000;武器射程",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Damage per tick",
+    "exact_comment_source": "每次伤害的大小",
+    "method": "curated_parameter_comment",
+    "source": "2000;每次伤害的大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Minimum distance to the player before attacking",
+    "exact_comment_source": "离玩家多远可以开始攻击",
+    "method": "curated_parameter_comment",
+    "source": "2000;离玩家多远可以开始攻击",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2000;Self-destruct damage",
+    "exact_comment_source": "自爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;自爆伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Body-shot damage value",
+    "exact_comment_source": "身体伤害值",
+    "method": "curated_parameter_comment",
+    "source": "2000;身体伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200; //Laser damage",
+    "exact_comment_source": "激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "200; //激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200; Dash damage",
+    "exact_comment_source": "冲刺伤害",
+    "method": "curated_parameter_comment",
+    "source": "200; 冲刺伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;(Deprecated)",
+    "exact_comment_source": "(弃用）",
+    "method": "curated_parameter_comment",
+    "source": "200;(弃用）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Left-click projectile acceleration",
+    "exact_comment_source": "左键射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;//左键射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Right-click attack range",
+    "exact_comment_source": "右键攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "200;右键攻击范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200;Left-click attack range",
+    "exact_comment_source": "左键攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "200;左键攻击范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200;Basic attack range",
+    "exact_comment_source": "普攻距离",
+    "method": "curated_parameter_comment",
+    "source": "200;普攻距离",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "200;Explosion damage radius",
+    "exact_comment_source": "爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Minimum distance to the player before attacking",
+    "exact_comment_source": "离玩家多远可以开始攻击",
+    "method": "curated_parameter_comment",
+    "source": "200;离玩家多远可以开始攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;/// Cooldown refund",
+    "exact_comment_source": "/ 返还CD",
+    "method": "curated_parameter_comment",
+    "source": "20;/// 返还CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//V-key duration",
+    "exact_comment_source": "V键持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;//V键持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Projectile count",
+    "exact_comment_source": "射弹数量",
+    "method": "curated_parameter_comment",
+    "source": "20;//射弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Maximum HP absorbed per attack",
+    "exact_comment_source": "每次攻击最大吸收的血量上限",
+    "method": "curated_parameter_comment",
+    "source": "20;//每次攻击最大吸收的血量上限",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20;Secondary damage field damage",
+    "exact_comment_source": "二次伤害域的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "20;二次伤害域的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Right-click cooldown",
+    "exact_comment_source": "右键CD",
+    "method": "curated_parameter_comment",
+    "source": "20;右键CD",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "20;Totem lifetime",
+    "exact_comment_source": "图腾生命周期",
+    "method": "curated_parameter_comment",
+    "source": "20;图腾生命周期",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "20;Ground damage field damage",
+    "exact_comment_source": "地面伤害域伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "20;地面伤害域伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Maximum flight duration before despawning",
+    "exact_comment_source": "最大飞行多久消失",
+    "method": "curated_parameter_comment",
+    "source": "20;最大飞行多久消失",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "20;Maximum HP absorbed per attack",
+    "exact_comment_source": "每次攻击最大吸收的血量上限",
+    "method": "curated_parameter_comment",
+    "source": "20;每次攻击最大吸收的血量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "210000;//V-skill damage",
+    "exact_comment_source": "V技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "210000;//V技能伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2100;//Left-click standard projectile - Maximum speed",
+    "exact_comment_source": "左键普通射弹--最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2100;//左键普通射弹--最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2100;//Left-click standard projectile - Speed",
+    "exact_comment_source": "左键普通射弹--速度",
+    "method": "curated_parameter_comment",
+    "source": "2100;//左键普通射弹--速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "21;Skill duration",
+    "exact_comment_source": "技能持续时间时间",
+    "method": "curated_parameter_comment",
+    "source": "21;技能持续时间时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2200;Left-click standard projectile - Speed",
+    "exact_comment_source": "左键普通射弹--速度",
+    "method": "curated_parameter_comment",
+    "source": "2200;左键普通射弹--速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "23;//Charge duration",
+    "exact_comment_source": "充能时间",
+    "method": "curated_parameter_comment",
+    "source": "23;//充能时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "23;Maximum buffer stacks",
+    "exact_comment_source": "最大buffer层数",
+    "method": "curated_parameter_comment",
+    "source": "23;最大buffer层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250.0;Left-click attack radius",
+    "exact_comment_source": "左键攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "250.0;左键攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500000;  //Turret HP - Advanced difficulty",
+    "exact_comment_source": "炮台血量进阶",
+    "method": "curated_parameter_comment",
+    "source": "2500000;  //炮台血量进阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Left-click standard projectile - Maximum speed",
+    "exact_comment_source": "左键普通射弹--最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;左键普通射弹--最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2500;Minimum distance to the player before attacking",
+    "exact_comment_source": "离玩家多远可以开始攻击",
+    "method": "curated_parameter_comment",
+    "source": "2500;离玩家多远可以开始攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Right-click attack radius",
+    "exact_comment_source": "右键攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "250;右键攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Right-click attack range",
+    "exact_comment_source": "右键攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "250;右键攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Left-click attack radius",
+    "exact_comment_source": "左键攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "250;左键攻击半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "250;Basic attack range",
+    "exact_comment_source": "普攻距离",
+    "method": "curated_parameter_comment",
+    "source": "250;普攻距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "25;Secondary damage field damage",
+    "exact_comment_source": "二次伤害域的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "25;二次伤害域的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Right-click attack half-angle",
+    "exact_comment_source": "右键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "25;右键攻击半角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Left-click attack half-angle",
+    "exact_comment_source": "左键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "25;左键攻击半角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Heavy attack coverage angle",
+    "exact_comment_source": "重击覆盖角度",
+    "method": "curated_parameter_comment",
+    "source": "25;重击覆盖角度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2680;Damage per second",
+    "exact_comment_source": "每秒伤害",
+    "method": "curated_parameter_comment",
+    "source": "2680;每秒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "28000;Laser damage",
+    "exact_comment_source": "激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "28000;激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2800;//Left-click standard projectile - Damage",
+    "exact_comment_source": "左键普通射弹--伤害",
+    "method": "curated_parameter_comment",
+    "source": "2800;//左键普通射弹--伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "28125000;  //Turret HP - Hard difficulty",
+    "exact_comment_source": "炮台血量困难",
+    "method": "curated_parameter_comment",
+    "source": "28125000;  //炮台血量困难",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2830;Damage per second",
+    "exact_comment_source": "每秒伤害",
+    "method": "curated_parameter_comment",
+    "source": "2830;每秒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2; Slow duration",
+    "exact_comment_source": "减速时长",
+    "method": "curated_parameter_comment",
+    "source": "2; 减速时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Slow duration",
+    "exact_comment_source": "减速时长",
+    "method": "curated_parameter_comment",
+    "source": "2;//减速时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2;//Stun duration",
+    "exact_comment_source": "眩晕时间",
+    "method": "curated_parameter_comment",
+    "source": "2;//眩晕时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;//Number of penetrations (global penetration falloff is 0.75; each penetration multiplies damage by 0.75)",
+    "exact_comment_source": "穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "method": "curated_parameter_comment",
+    "source": "2;//穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;Slow duration",
+    "exact_comment_source": "减速时长",
+    "method": "curated_parameter_comment",
+    "source": "2;减速时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;Sword energy wave lifetime",
+    "exact_comment_source": "剑气波生命周期",
+    "method": "curated_parameter_comment",
+    "source": "2;剑气波生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Right-click cooldown",
+    "exact_comment_source": "右键CD",
+    "method": "curated_parameter_comment",
+    "source": "2;右键CD",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "2;Large crystal amplification duration",
+    "exact_comment_source": "大水晶增幅持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;大水晶增幅持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;Number of lasers per shot for skill 4",
+    "exact_comment_source": "技能4每发激光发射次数",
+    "method": "curated_parameter_comment",
+    "source": "2;技能4每发激光发射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Attack animation duration",
+    "exact_comment_source": "攻击动作时间",
+    "method": "curated_parameter_comment",
+    "source": "2;攻击动作时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3.000000;//Reload duration",
+    "exact_comment_source": "换弹时间",
+    "method": "curated_parameter_comment",
+    "source": "3.000000;//换弹时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3.0;Flying object lifetime",
+    "exact_comment_source": "飞行体生命周期",
+    "method": "curated_parameter_comment",
+    "source": "3.0;飞行体生命周期",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "3.2;Bleed duration",
+    "exact_comment_source": "流血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3.2;流血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Right-click cooldown",
+    "exact_comment_source": "右键CD",
+    "method": "curated_parameter_comment",
+    "source": "30.0;右键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Left-click attack half-angle",
+    "exact_comment_source": "左键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "30.0;左键攻击半角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000.0;// Damage per tick",
+    "exact_comment_source": "每次伤害的大小",
+    "method": "curated_parameter_comment",
+    "source": "3000.0;// 每次伤害的大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000000;  //Turret HP - Hard difficulty",
+    "exact_comment_source": "炮台血量困难",
+    "method": "curated_parameter_comment",
+    "source": "3000000;  //炮台血量困难",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000000;//V-key skill damage",
+    "exact_comment_source": "V键技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000000;//V键技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300000;//V-key skill damage",
+    "exact_comment_source": "V键技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "300000;//V键技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;// Damage per tick",
+    "exact_comment_source": "每次伤害的大小",
+    "method": "curated_parameter_comment",
+    "source": "3000;// 每次伤害的大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;\t\t\t\t\t//Basic attack range",
+    "exact_comment_source": "普通攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "300;\t\t\t\t\t//普通攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;\t\t\t\t//Distance to approach the player",
+    "exact_comment_source": "移动到玩家的距离",
+    "method": "curated_parameter_comment",
+    "source": "300;\t\t\t\t//移动到玩家的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Skill activation range",
+    "exact_comment_source": "技能释放距离",
+    "method": "curated_parameter_comment",
+    "source": "300; 技能释放距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Basic attack reserve ammo",
+    "exact_comment_source": "普攻后置弹药",
+    "method": "curated_parameter_comment",
+    "source": "300;//普攻后置弹药",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300;//Explosion radius",
+    "exact_comment_source": "爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "300;//爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;V-skill damage radius",
+    "exact_comment_source": "V技能伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;V技能伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Dash damage",
+    "exact_comment_source": "冲刺伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;冲刺伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Sword energy flight speed",
+    "exact_comment_source": "剑气飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "300;剑气飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Damage per hit",
+    "exact_comment_source": "单次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;单次伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Maximum energy",
+    "exact_comment_source": "最大能量值",
+    "method": "curated_parameter_comment",
+    "source": "300;最大能量值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Explosion radius",
+    "exact_comment_source": "爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "300;爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Total buff duration",
+    "exact_comment_source": "buff持续总时间",
+    "method": "curated_parameter_comment",
+    "source": "30;buff持续总时间",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "30;Right-click skill cooldown in seconds",
+    "exact_comment_source": "右键技能CD 单位秒",
+    "method": "curated_parameter_comment",
+    "source": "30;右键技能CD 单位秒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "30;Right-click attack angle",
+    "exact_comment_source": "右键攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "30;右键攻击角度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "30;Ground damage field damage",
+    "exact_comment_source": "地面伤害域伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "30;地面伤害域伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "32000.000000;Left-click damage",
+    "exact_comment_source": "左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "32000.000000;左键伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "32010;Left-click standard projectile - Damage",
+    "exact_comment_source": "左键普通射弹--伤害",
+    "method": "curated_parameter_comment",
+    "source": "32010;左键普通射弹--伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "340;Animal mount movement speed (unaffected by movement-speed bonuses)",
+    "exact_comment_source": "动物载具移速配置（不受任何移速加成影响）",
+    "method": "curated_parameter_comment",
+    "source": "340;动物载具移速配置（不受任何移速加成影响）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3460;         //Movement distance",
+    "exact_comment_source": "移动距离",
+    "method": "curated_parameter_comment",
+    "source": "3460;         //移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35000;//Light attack damage",
+    "exact_comment_source": "轻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "35000;//轻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;V-skill damage",
+    "exact_comment_source": "V技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "3500;V技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350; Range",
+    "exact_comment_source": "范围",
+    "method": "curated_parameter_comment",
+    "source": "350; 范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Explosion damage radius",
+    "exact_comment_source": "爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35;Right-click skill cooldown in seconds",
+    "exact_comment_source": "右键技能CD 单位秒",
+    "method": "curated_parameter_comment",
+    "source": "35;右键技能CD 单位秒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "36;Front ammunition capacity",
+    "exact_comment_source": "前置弹夹",
+    "method": "curated_parameter_comment",
+    "source": "36;前置弹夹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "36;Left-click attack half-angle",
+    "exact_comment_source": "左键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "36;左键攻击半角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "374;Animal mount movement speed (unaffected by movement-speed bonuses)",
+    "exact_comment_source": "动物载具移速配置（不受任何移速加成影响）",
+    "method": "curated_parameter_comment",
+    "source": "374;动物载具移速配置（不受任何移速加成影响）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "375;Animal mount movement speed (unaffected by movement-speed bonuses)",
+    "exact_comment_source": "动物载具移速配置(不受任何移速加成影响)",
+    "method": "curated_parameter_comment",
+    "source": "375;动物载具移速配置(不受任何移速加成影响)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "380;\t\t\t\t\t//Basic attack range",
+    "exact_comment_source": "普通攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "380;\t\t\t\t\t//普通攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3810;//Damage range",
+    "exact_comment_source": "伤害距离",
+    "method": "curated_parameter_comment",
+    "source": "3810;//伤害距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "38400;Sword-case area damage",
+    "exact_comment_source": "剑匣区域伤害",
+    "method": "curated_parameter_comment",
+    "source": "38400;剑匣区域伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "38400;Fan-shaped projectile damage",
+    "exact_comment_source": "扇形射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "38400;扇形射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "390;Animal mount movement speed (unaffected by movement-speed bonuses)",
+    "exact_comment_source": "动物载具移速配置(不受任何移速加成影响)",
+    "method": "curated_parameter_comment",
+    "source": "390;动物载具移速配置(不受任何移速加成影响)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "390;Animal mount movement speed (unaffected by movement-speed bonuses)",
+    "exact_comment_source": "动物载具移速配置（不受任何移速加成影响）",
+    "method": "curated_parameter_comment",
+    "source": "390;动物载具移速配置（不受任何移速加成影响）",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "3; //Bleed duration",
+    "exact_comment_source": "流血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3; //流血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Stun duration",
+    "exact_comment_source": "眩晕时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//眩晕时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Number of penetrations (global penetration falloff is 0.75; each penetration multiplies damage by 0.75)",
+    "exact_comment_source": "穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "method": "curated_parameter_comment",
+    "source": "3;//穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3;Sword energy wave lifetime",
+    "exact_comment_source": "剑气波生命周期",
+    "method": "curated_parameter_comment",
+    "source": "3;剑气波生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Number of lasers per shot for skill 4",
+    "exact_comment_source": "技能4每发激光发射次数",
+    "method": "curated_parameter_comment",
+    "source": "3;技能4每发激光发射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum flight duration before despawning",
+    "exact_comment_source": "最大飞行多久消失",
+    "method": "curated_parameter_comment",
+    "source": "3;最大飞行多久消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Explosion duration",
+    "exact_comment_source": "爆炸持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;爆炸持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3;Stun duration",
+    "exact_comment_source": "眩晕时间",
+    "method": "curated_parameter_comment",
+    "source": "3;眩晕时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4.0;Flying object lifetime",
+    "exact_comment_source": "飞行体生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4.0;飞行体生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4.1;Attack animation duration",
+    "exact_comment_source": "攻击动作时间",
+    "method": "curated_parameter_comment",
+    "source": "4.1;攻击动作时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4000.000000;Rifle left-click damage",
+    "exact_comment_source": "步枪左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000.000000;步枪左键伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4000.0;Energy projectile damage",
+    "exact_comment_source": "能量弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000.0;能量弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;   // Projectile damage",
+    "exact_comment_source": "射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000;   // 射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;//Left-click ricochet projectile damage",
+    "exact_comment_source": "左键弹射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000;//左键弹射弹伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "4000;//Left-click standard projectile - Damage",
+    "exact_comment_source": "左键普通射弹--伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000;//左键普通射弹--伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Projectile damage",
+    "exact_comment_source": "射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000;射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;\t\t\t\t\t//Skill attack range",
+    "exact_comment_source": "技能攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "400;\t\t\t\t\t//技能攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;\t\t\t\t\t//Basic attack range",
+    "exact_comment_source": "普通攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "400;\t\t\t\t\t//普通攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;\t\t\t\t//Distance to approach the player",
+    "exact_comment_source": "移动到玩家的距离",
+    "method": "curated_parameter_comment",
+    "source": "400;\t\t\t\t//移动到玩家的距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "400;Front ammunition capacity",
+    "exact_comment_source": "前置弹夹",
+    "method": "curated_parameter_comment",
+    "source": "400;前置弹夹",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "400;Sword energy flight speed",
+    "exact_comment_source": "剑气飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "400;剑气飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Animal mount movement speed (unaffected by movement-speed bonuses)",
+    "exact_comment_source": "动物载具移速配置(不受任何移速加成影响)",
+    "method": "curated_parameter_comment",
+    "source": "400;动物载具移速配置(不受任何移速加成影响)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Movement distance",
+    "exact_comment_source": "移动距离",
+    "method": "curated_parameter_comment",
+    "source": "400;移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Ground damage field damage",
+    "exact_comment_source": "地面伤害域伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "40;地面伤害域伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Left-click attack half-angle",
+    "exact_comment_source": "左键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "40;左键攻击半角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Skill duration",
+    "exact_comment_source": "技能持续时间时间",
+    "method": "curated_parameter_comment",
+    "source": "40;技能持续时间时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "40;Heavy attack coverage angle",
+    "exact_comment_source": "重击覆盖角度",
+    "method": "curated_parameter_comment",
+    "source": "40;重击覆盖角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "42500.0;Energy projectile damage",
+    "exact_comment_source": "能量弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "42500.0;能量弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "43200;//Sword-case area damage",
+    "exact_comment_source": "剑匣区域伤害",
+    "method": "curated_parameter_comment",
+    "source": "43200;//剑匣区域伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "43200;//Fan-shaped projectile damage",
+    "exact_comment_source": "扇形射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "43200;//扇形射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "43200;Sword-case area damage",
+    "exact_comment_source": "剑匣区域伤害",
+    "method": "curated_parameter_comment",
+    "source": "43200;剑匣区域伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "43200;Fan-shaped projectile damage",
+    "exact_comment_source": "扇形射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "43200;扇形射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4500000;      //Turret HP",
+    "exact_comment_source": "炮台血量",
+    "method": "curated_parameter_comment",
+    "source": "4500000;      //炮台血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4500;//Left-click standard projectile - Damage",
+    "exact_comment_source": "左键普通射弹--伤害",
+    "method": "curated_parameter_comment",
+    "source": "4500;//左键普通射弹--伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "450;Animal mount movement speed (unaffected by movement-speed bonuses)",
+    "exact_comment_source": "动物载具移速配置(不受任何移速加成影响)",
+    "method": "curated_parameter_comment",
+    "source": "450;动物载具移速配置(不受任何移速加成影响)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "450;Animal mount movement speed (unaffected by movement-speed bonuses)",
+    "exact_comment_source": "动物载具移速配置（不受任何移速加成影响）",
+    "method": "curated_parameter_comment",
+    "source": "450;动物载具移速配置（不受任何移速加成影响）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "450;Right-click attack radius",
+    "exact_comment_source": "右键攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "450;右键攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "455000;V-skill damage",
+    "exact_comment_source": "V技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "455000;V技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4800.0;V-skill damage",
+    "exact_comment_source": "V技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "4800.0;V技能伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "49;Value equals base HP times 20; with 100 base HP, the result is 2000",
+    "exact_comment_source": "该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "method": "curated_parameter_comment",
+    "source": "49;该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "4;//Base vertical recoil (jumping)",
+    "exact_comment_source": "上抬后坐力基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "4;//上抬后坐力基础值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "4;//Maximum vertical recoil (jumping)",
+    "exact_comment_source": "上抬后坐力最大值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "4;//上抬后坐力最大值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "4;Maximum buff stacks",
+    "exact_comment_source": "buff最大层数",
+    "method": "curated_parameter_comment",
+    "source": "4;buff最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Maximum buff stacks (must match the server stack limit)",
+    "exact_comment_source": "buff最大层数(需要和服务器层数统一)",
+    "method": "curated_parameter_comment",
+    "source": "4;buff最大层数(需要和服务器层数统一)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Front ammunition capacity",
+    "exact_comment_source": "前置弹夹",
+    "method": "curated_parameter_comment",
+    "source": "4;前置弹夹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Large crystal amplification duration",
+    "exact_comment_source": "大水晶增幅持续时间",
+    "method": "curated_parameter_comment",
+    "source": "4;大水晶增幅持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;Left-click standard projectile - Lifetime",
+    "exact_comment_source": "左键普通射弹--生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4;左键普通射弹--生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;Number of lasers per shot for skill 4",
+    "exact_comment_source": "技能4每发激光发射次数",
+    "method": "curated_parameter_comment",
+    "source": "4;技能4每发激光发射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Maximum buffer stacks",
+    "exact_comment_source": "最大buffer层数",
+    "method": "curated_parameter_comment",
+    "source": "4;最大buffer层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Enhancement interval per stack",
+    "exact_comment_source": "每层强化间隔",
+    "method": "curated_parameter_comment",
+    "source": "4;每层强化间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0333;Attack animation duration",
+    "exact_comment_source": "攻击动作时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0333;攻击动作时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Attack animation duration",
+    "exact_comment_source": "攻击动作时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;攻击动作时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5.0;Flying object lifetime",
+    "exact_comment_source": "飞行体生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5.0;飞行体生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;Left-click projectile acceleration",
+    "exact_comment_source": "左键射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500.0;左键射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000000;  //Turret HP - Advanced difficulty",
+    "exact_comment_source": "炮台血量进阶",
+    "method": "curated_parameter_comment",
+    "source": "5000000;  //炮台血量进阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;//Crosshair spread threshold",
+    "exact_comment_source": "准星扩散阈值",
+    "method": "curated_parameter_comment",
+    "source": "5000;//准星扩散阈值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "500;\t\t\t\t\t//Skill attack range",
+    "exact_comment_source": "技能攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "500;\t\t\t\t\t//技能攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;\t\t//Basic attack damage value",
+    "exact_comment_source": "普通攻击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;\t\t//普通攻击伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Left-click projectile acceleration",
+    "exact_comment_source": "左键射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//左键射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Left-click standard projectile - Speed",
+    "exact_comment_source": "左键普通射弹--速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//左键普通射弹--速度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "500;//Basic attack reserve ammo",
+    "exact_comment_source": "普攻后置弹药",
+    "method": "curated_parameter_comment",
+    "source": "500;//普攻后置弹药",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Right-click attack range",
+    "exact_comment_source": "右键攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "500;右键攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Left-click attack range",
+    "exact_comment_source": "左键攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "500;左键攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Maximum flight speed",
+    "exact_comment_source": "最大飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "500;最大飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Explosion damage radius",
+    "exact_comment_source": "爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;\t\t\t\t//Skill damage value",
+    "exact_comment_source": "技能伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50;\t\t\t\t//技能伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;\t\t//Basic attack damage value",
+    "exact_comment_source": "普通攻击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50;\t\t//普通攻击伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50; Laser damage",
+    "exact_comment_source": "激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "50; 激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Number of penetrations (global penetration falloff is 0.75; each penetration multiplies damage by 0.75)",
+    "exact_comment_source": "穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "method": "curated_parameter_comment",
+    "source": "50;//穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "50;Right-click attack half-angle",
+    "exact_comment_source": "右键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "50;右键攻击半角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Ground damage field damage",
+    "exact_comment_source": "地面伤害域伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "50;地面伤害域伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Left-click attack half-angle",
+    "exact_comment_source": "左键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "50;左键攻击半角",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "50;Maximum energy",
+    "exact_comment_source": "最大能量值",
+    "method": "curated_parameter_comment",
+    "source": "50;最大能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Damage per tick",
+    "exact_comment_source": "每次伤害的大小",
+    "method": "curated_parameter_comment",
+    "source": "50;每次伤害的大小",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "50;Maximum HP absorbed per attack",
+    "exact_comment_source": "每次攻击最大吸收的血量上限",
+    "method": "curated_parameter_comment",
+    "source": "50;每次攻击最大吸收的血量上限",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "50;Self-destruct damage",
+    "exact_comment_source": "自爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;自爆伤害",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "50;Value equals base HP times 20; with 100 base HP, the result is 2000",
+    "exact_comment_source": "该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "method": "curated_parameter_comment",
+    "source": "50;该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "51.57;Basic attack coverage angle",
+    "exact_comment_source": "普攻覆盖角度",
+    "method": "curated_parameter_comment",
+    "source": "51.57;普攻覆盖角度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5360.000000;Rifle left-click damage",
+    "exact_comment_source": "步枪左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "5360.000000;步枪左键伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "540000;// Dash damage",
+    "exact_comment_source": "冲刺伤害",
+    "method": "curated_parameter_comment",
+    "source": "540000;// 冲刺伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5500000;  //Turret HP - Hard difficulty",
+    "exact_comment_source": "炮台血量困难",
+    "method": "curated_parameter_comment",
+    "source": "5500000;  //炮台血量困难",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; //Slow duration",
+    "exact_comment_source": "减速时长",
+    "method": "curated_parameter_comment",
+    "source": "5; //减速时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; //Bleed duration",
+    "exact_comment_source": "流血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5; //流血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; Bleed duration",
+    "exact_comment_source": "流血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5; 流血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;(Decimals are unsupported, for example 5.1)",
+    "exact_comment_source": "(不支持带小数的数，例如5.1)",
+    "method": "curated_parameter_comment",
+    "source": "5;(不支持带小数的数，例如5.1)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5;/// Cooldown refund",
+    "exact_comment_source": "/ 返还CD",
+    "method": "curated_parameter_comment",
+    "source": "5;/// 返还CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Number of penetrations (global penetration falloff is 0.75; each penetration multiplies damage by 0.75)",
+    "exact_comment_source": "穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "method": "curated_parameter_comment",
+    "source": "5;//穿透数量(注意，这里有个全局的穿透衰减为0.75，只要穿透一次都会*0.75)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "5;Maximum buff stacks",
+    "exact_comment_source": "buff最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;buff最大层数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Maximum buff stacks (must match the server stack limit)",
+    "exact_comment_source": "buff最大层数(需要和服务器层数统一)",
+    "method": "curated_parameter_comment",
+    "source": "5;buff最大层数(需要和服务器层数统一)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5;Charge duration",
+    "exact_comment_source": "充能时间",
+    "method": "curated_parameter_comment",
+    "source": "5;充能时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5;Slow duration",
+    "exact_comment_source": "减速时长",
+    "method": "curated_parameter_comment",
+    "source": "5;减速时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Right-click skill cooldown in seconds",
+    "exact_comment_source": "右键技能CD 单位秒",
+    "method": "curated_parameter_comment",
+    "source": "5;右键技能CD 单位秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Number of hits",
+    "exact_comment_source": "命中次数",
+    "method": "curated_parameter_comment",
+    "source": "5;命中次数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5;Totem lifetime",
+    "exact_comment_source": "图腾生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;图腾生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Number of lasers per shot for skill 4",
+    "exact_comment_source": "技能4每发激光发射次数",
+    "method": "curated_parameter_comment",
+    "source": "5;技能4每发激光发射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Attack animation duration",
+    "exact_comment_source": "攻击动作时间",
+    "method": "curated_parameter_comment",
+    "source": "5;攻击动作时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Maximum flight duration before despawning",
+    "exact_comment_source": "最大飞行多久消失",
+    "method": "curated_parameter_comment",
+    "source": "5;最大飞行多久消失",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "6.00000;//Maximum horizontal recoil (jumping)",
+    "exact_comment_source": "侧向后坐力最大值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "6.00000;//侧向后坐力最大值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "600.0;Maximum flight speed",
+    "exact_comment_source": "最大飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "600.0;最大飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600.0;Explosion radius",
+    "exact_comment_source": "爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "600.0;爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000.000000;Rifle left-click damage",
+    "exact_comment_source": "步枪左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "6000.000000;步枪左键伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "60000;//Light attack damage",
+    "exact_comment_source": "轻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "60000;//轻击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "6000;//Light attack damage",
+    "exact_comment_source": "轻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "6000;//轻击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600;\t\t\t\t\t//Skill attack range",
+    "exact_comment_source": "技能攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "600;\t\t\t\t\t//技能攻击距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600;\t\t\t\t\t//Basic attack range",
+    "exact_comment_source": "普通攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "600;\t\t\t\t\t//普通攻击距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600;//Basic attack reserve ammo",
+    "exact_comment_source": "普攻后置弹药",
+    "method": "curated_parameter_comment",
+    "source": "600;//普攻后置弹药",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "60;Front ammunition capacity",
+    "exact_comment_source": "前置弹夹",
+    "method": "curated_parameter_comment",
+    "source": "60;前置弹夹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Basic attack coverage angle",
+    "exact_comment_source": "普攻覆盖角度",
+    "method": "curated_parameter_comment",
+    "source": "60;普攻覆盖角度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "60;Maximum energy",
+    "exact_comment_source": "最大能量值",
+    "method": "curated_parameter_comment",
+    "source": "60;最大能量值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "60;Enhancement interval per stack",
+    "exact_comment_source": "每层强化间隔",
+    "method": "curated_parameter_comment",
+    "source": "60;每层强化间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Value equals base HP times 20; with 100 base HP, the result is 2000",
+    "exact_comment_source": "该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "method": "curated_parameter_comment",
+    "source": "60;该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "64000.0;Energy projectile damage",
+    "exact_comment_source": "能量弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "64000.0;能量弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "65;Right-click attack half-angle",
+    "exact_comment_source": "右键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "65;右键攻击半角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "66.6;Flying object rotation angle",
+    "exact_comment_source": "飞行体旋转角度",
+    "method": "curated_parameter_comment",
+    "source": "66.6;飞行体旋转角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "660;         //Movement distance",
+    "exact_comment_source": "移动距离",
+    "method": "curated_parameter_comment",
+    "source": "660;         //移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "66;Right-click attack half-angle",
+    "exact_comment_source": "右键攻击半角",
+    "method": "curated_parameter_comment",
+    "source": "66;右键攻击半角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "67.5;Flying object rotation angle",
+    "exact_comment_source": "飞行体旋转角度",
+    "method": "curated_parameter_comment",
+    "source": "67.5;飞行体旋转角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;    // Sword energy wave lifetime",
+    "exact_comment_source": "剑气波生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6;    // 剑气波生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;//Left-click standard projectile - Lifetime",
+    "exact_comment_source": "左键普通射弹--生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6;//左键普通射弹--生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "6;Chance to slow",
+    "exact_comment_source": "减速概率",
+    "method": "curated_parameter_comment",
+    "source": "6;减速概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Front ammunition capacity",
+    "exact_comment_source": "前置弹夹",
+    "method": "curated_parameter_comment",
+    "source": "6;前置弹夹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Number of hits",
+    "exact_comment_source": "命中次数",
+    "method": "curated_parameter_comment",
+    "source": "6;命中次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Large crystal amplification duration",
+    "exact_comment_source": "大水晶增幅持续时间",
+    "method": "curated_parameter_comment",
+    "source": "6;大水晶增幅持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "7.0;Flight duration",
+    "exact_comment_source": "飞行时间",
+    "method": "curated_parameter_comment",
+    "source": "7.0;飞行时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70000.0;Energy projectile damage",
+    "exact_comment_source": "能量弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "70000.0;能量弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000000;              //Turret HP",
+    "exact_comment_source": "炮台血量",
+    "method": "curated_parameter_comment",
+    "source": "7000000;              //炮台血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000000;      //Turret HP",
+    "exact_comment_source": "炮台血量",
+    "method": "curated_parameter_comment",
+    "source": "7000000;      //炮台血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700; //Skill activation range",
+    "exact_comment_source": "技能释放距离",
+    "method": "curated_parameter_comment",
+    "source": "700; //技能释放距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;Left-click damage",
+    "exact_comment_source": "左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "70;左键伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "70;Basic attack coverage angle",
+    "exact_comment_source": "普攻覆盖角度",
+    "method": "curated_parameter_comment",
+    "source": "70;普攻覆盖角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7500000;  //Turret HP - Advanced difficulty",
+    "exact_comment_source": "炮台血量进阶",
+    "method": "curated_parameter_comment",
+    "source": "7500000;  //炮台血量进阶",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "75; Range",
+    "exact_comment_source": "范围",
+    "method": "curated_parameter_comment",
+    "source": "75; 范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "75;Right-click attack angle",
+    "exact_comment_source": "右键攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "75;右键攻击角度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "75;Basic attack coverage angle",
+    "exact_comment_source": "普攻覆盖角度",
+    "method": "curated_parameter_comment",
+    "source": "75;普攻覆盖角度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "75;Heavy attack coverage angle",
+    "exact_comment_source": "重击覆盖角度",
+    "method": "curated_parameter_comment",
+    "source": "75;重击覆盖角度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "768;V-skill damage radius",
+    "exact_comment_source": "V技能伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "768;V技能伤害范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "79;Value equals base HP times 20; with 100 base HP, the result is 2000",
+    "exact_comment_source": "该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "method": "curated_parameter_comment",
+    "source": "79;该值表示基础血量乘20，基础血量为100，所以表示2000",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "7;Number of hits",
+    "exact_comment_source": "命中次数",
+    "method": "curated_parameter_comment",
+    "source": "7;命中次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.0;Flying object lifetime",
+    "exact_comment_source": "飞行体生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8.0;飞行体生命周期",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "800.0;Maximum flight speed",
+    "exact_comment_source": "最大飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "800.0;最大飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80000.0;Energy projectile damage",
+    "exact_comment_source": "能量弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "80000.0;能量弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000000;  //Turret HP - Hard difficulty",
+    "exact_comment_source": "炮台血量困难",
+    "method": "curated_parameter_comment",
+    "source": "8000000;  //炮台血量困难",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8000;Projectile damage",
+    "exact_comment_source": "射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "8000;射弹伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8000;Left-click damage",
+    "exact_comment_source": "左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "8000;左键伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8000;Damage per tick",
+    "exact_comment_source": "每次伤害的大小",
+    "method": "curated_parameter_comment",
+    "source": "8000;每次伤害的大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;\t\t\t\t\t//Skill attack range",
+    "exact_comment_source": "技能攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "800;\t\t\t\t\t//技能攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;\t\t\t\t//Distance to approach the player",
+    "exact_comment_source": "移动到玩家的距离",
+    "method": "curated_parameter_comment",
+    "source": "800;\t\t\t\t//移动到玩家的距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;              //Sword energy flight speed",
+    "exact_comment_source": "剑气飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "800;              //剑气飞行速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "80;\t\t//Basic attack damage value",
+    "exact_comment_source": "普通攻击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "80;\t\t//普通攻击伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;(Deprecated)",
+    "exact_comment_source": "(弃用）",
+    "method": "curated_parameter_comment",
+    "source": "80;(弃用）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8400;//Left-click ricochet projectile damage",
+    "exact_comment_source": "左键弹射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "8400;//左键弹射弹伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8400;//Left-click standard projectile - Damage",
+    "exact_comment_source": "左键普通射弹--伤害",
+    "method": "curated_parameter_comment",
+    "source": "8400;//左键普通射弹--伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8500;Light attack damage",
+    "exact_comment_source": "轻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "8500;轻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "860;         //Movement distance",
+    "exact_comment_source": "移动距离",
+    "method": "curated_parameter_comment",
+    "source": "860;         //移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "86400;Projectile damage",
+    "exact_comment_source": "射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "86400;射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;(Decimals are unsupported, for example 5.1)",
+    "exact_comment_source": "(不支持带小数的数，例如5.1)",
+    "method": "curated_parameter_comment",
+    "source": "8;(不支持带小数的数，例如5.1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Grenade regeneration duration",
+    "exact_comment_source": "榴弹恢复所需时间",
+    "method": "curated_parameter_comment",
+    "source": "8;//榴弹恢复所需时间",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "8;V-key duration",
+    "exact_comment_source": "V键持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;V键持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Number of hits",
+    "exact_comment_source": "命中次数",
+    "method": "curated_parameter_comment",
+    "source": "8;命中次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Large crystal amplification duration",
+    "exact_comment_source": "大水晶增幅持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;大水晶增幅持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Skill duration",
+    "exact_comment_source": "技能持续时间时间",
+    "method": "curated_parameter_comment",
+    "source": "8;技能持续时间时间",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "8;Maximum buffer stacks",
+    "exact_comment_source": "最大buffer层数",
+    "method": "curated_parameter_comment",
+    "source": "8;最大buffer层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Enhancement interval per stack",
+    "exact_comment_source": "每层强化间隔",
+    "method": "curated_parameter_comment",
+    "source": "8;每层强化间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Timeout duration",
+    "exact_comment_source": "超时时长",
+    "method": "curated_parameter_comment",
+    "source": "8;超时时长",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "920;         //Movement distance",
+    "exact_comment_source": "移动距离",
+    "method": "curated_parameter_comment",
+    "source": "920;         //移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "95;Basic attack range",
+    "exact_comment_source": "普攻距离",
+    "method": "curated_parameter_comment",
+    "source": "95;普攻距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "9700.000000;Rifle left-click damage",
+    "exact_comment_source": "步枪左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "9700.000000;步枪左键伤害",
+    "source_occurrences_in_v155": 2
+  }
+]

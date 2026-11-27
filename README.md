@@ -185,7 +185,7 @@ local/v155-reviewed-full-20261127/TGame-ui-review-queue.json.
 Do not move machine draft files into glossary/ or distribute them as a
 finished English client without semantic and in-game visual verification.
 
-## Latest v155 exact-source review (Windows fallback, 2026-11-27)
+## Batch 4 v155 exact-source review (Windows fallback, 2026-11-27)
 
 The original 19,757-entry source queue now contains **2,100 accepted
 Chinese-to-English mappings**, **17,377 still unaccepted**, and **280 strict
@@ -220,6 +220,38 @@ Linux device was disconnected during this pass, so **the private stage
 has not yet incorporated the 1,159 new source translations**. Rebuild and
 verify it after Linux reconnects; do not infer an updated game
 translation count from the new glossary entries alone.
+
+## Batch 5 exact gameplay comments — current source acceptance
+
+A further **645** source-exact numeric gameplay-comment translations
+were added using 163 curated Chinese technical labels (recoil, attack
+speed, projectile range/lifetime, skill cooldown, status effects and
+other gameplay parameters). They cover 1,867 additional source
+occurrences, preserving all source numbers, the semicolon prefix and
+the source's literal `//` comment separators.
+
+- Accepted exact-source mappings:
+  glossary/v155-numeric-reviewed-batch5.json
+- Reviewed Chinese-to-English technical terminology:
+  overrides/v155_numeric_comment_terminology_batch5.json
+- Complete per-source provenance:
+  reports/v155-numeric-reviewed-batch5-provenance.json
+- Reproducible metadata:
+  reports/v155-numeric-reviewed-batch5-summary.json
+
+**Current acceptance audit:** reports/v155-review-batch5-coverage.json.
+Of the original 19,757 distinct v155 source strings, **2,745** have
+validated accepted English, **280** have historic strict-format holds,
+and **16,732** remain unaccepted, leaving **17,012 for review**.
+Across batches 4 and 5 this adds **1,804** accepted translations
+covering **7,759 source occurrences**; the active glossary has
+**40,542 keys**. Machine-only previews remain unreviewed and cannot
+be installed as finished translations.
+
+The existing private Linux F4 stage is still the *earlier* version,
+not rebuilt with these additions. No original asset or live client was
+modified. Re-run the stage and source-integrity verification only
+after reconnecting the Linux workspace.
 
 ## Translate authorized plaintext exports
 
