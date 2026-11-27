@@ -13,7 +13,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
 import nzqq_tr as tr
 import nzqq_f4_codec as codec
 import pack_private_f4 as packer
-from formats import structured_missions, structured_ranks
+from formats import structured_missions, structured_ranks, structured_skills
 
 
 RECORD=(
@@ -84,6 +84,20 @@ class StructuredMissionStageTests(unittest.TestCase):
             self.assertEqual(structured_ranks.replace(bad,approved),(bad,0))
         self.assertEqual(structured_ranks.replace(line,{'一等兵一级':'bad "quote"'}),(line,0))
 
+    def test_skill_parser_restricts_description_and_rejects_invalid_records(self):
+        lines=[
+            '.WingsPhagocytosisMap=(HostWingsItemID=1,IconPath="x",WingsItemID=2,Description="你好",DisplayJudgeItemID=0)\r\n',
+            '.SwallowAvatarMaps=(HostAvatarItemID=1,IconPath="x",AvatarItemID=2,Description="你好",Param1=0,Param2=0,StrengthenParam1=0,StrengthenParam2=0,MainWeaponItemIDMaps=())\r\n',
+            '.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n',
+        ]
+        for line in lines:
+            self.assertEqual(structured_skills.replace(line,{'你好':'Hello'}),(line.replace('你好','Hello'),1))
+            bad=line.replace('Description="你好"','Description="你好",Unexpected=1')
+            self.assertEqual(structured_skills.replace(bad,{'你好':'Hello'}),(bad,0))
+            self.assertEqual(structured_skills.replace(line,{'你好':'Bad "quote"'}),(line,0))
+        wrong=lines[1].replace('MainWeaponItemIDMaps=()','MainWeaponItemIDMaps=(1)')
+        self.assertEqual(structured_skills.replace(wrong,{'你好':'Hello'}),(wrong,0))
+
     def test_mapping_versions_preserve_old_scope_and_reject_conflicts(self):
         with tempfile.TemporaryDirectory() as td:
             repo=Path(td); (repo/'overrides').mkdir()
@@ -110,7 +124,8 @@ class StructuredMissionStageTests(unittest.TestCase):
             (repo/'overrides/v155_ui_manual_batch13.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch16.json').write_text(json.dumps({}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch18.json').write_text(json.dumps({'一等兵一级':'Private First Class - Grade One'}),encoding='utf-8')
-            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; plain=('[UI]\r\n'+RECORD+rank).encode(); packed=codec.encode(plain)
+            (repo/'overrides/v155_ui_manual_batch28.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
+            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; skill='.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n'; plain=('[UI]\r\n'+RECORD+rank+skill).encode(); packed=codec.encode(plain)
             for root in (src,export): (root/'Config').mkdir(parents=True)
             (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
             ref=base/'reference.json'; digest=lambda b:hashlib.sha256(b).hexdigest()
@@ -132,6 +147,13 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertEqual(rank_manifest['files'][rel]['structured_replacements'],3)
                 self.assertEqual(codec.decode((base/'rankpacked'/rel).read_bytes()),
                                  (base/'rankstage'/rel).read_bytes())
+                tr.stage(export,manifest,base/'skillstage',mission_fields=True,rank_fields=True,skill_fields=True)
+                packer.pack(src,export,base/'skillstage',ref,base/'skillpacked',verify_all=True)
+                skill_manifest=tr.load(base/'skillpacked/private-f4-manifest.json')
+                self.assertEqual(skill_manifest['structured_mode'],'reviewed_ui_fields_v4')
+                self.assertEqual(skill_manifest['files'][rel]['structured_replacements'],4)
+                self.assertEqual(codec.decode((base/'skillpacked'/rel).read_bytes()),
+                                 (base/'skillstage'/rel).read_bytes())
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
                 stage_manifest['files'][rel]['structured_changes']=1
                 tr.save(base/'stage/staged-manifest.json',stage_manifest)
