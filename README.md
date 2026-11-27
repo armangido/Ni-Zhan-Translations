@@ -515,3 +515,7 @@ See `reports/v155-f4-batch23-staging.json`; the uninstalled package is
 Batch 24 adds 130 reviewed combat translations across 260 occurrences.
 See `reports/v155-f4-batch24-staging.json`; the uninstalled package is
 `local/v155-f4-private-packed-batch24-20261127/`.
+
+Batch 25 adds 118 reviewed gameplay translations across 236 occurrences.
+See `reports/v155-f4-batch25-staging.json`; the uninstalled package is
+`local/v155-f4-private-packed-batch25-20261127/`.

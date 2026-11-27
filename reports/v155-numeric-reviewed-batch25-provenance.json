@@ -1,0 +1,828 @@
+[
+  {
+    "english": "0.5;Time from bombardment to the falling rock warning",
+    "exact_comment_source": "轰炸到落石提示出现的时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;轰炸到落石提示出现的时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Time after gaining energy by shooting before it can be gained again",
+    "exact_comment_source": "通过射击获取能量后多久可以再次获取",
+    "method": "curated_parameter_comment",
+    "source": "0.5;通过射击获取能量后多久可以再次获取",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Charm slow ratio",
+    "exact_comment_source": "魅惑减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5;魅惑减速比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.6; State 2 critical hit chance",
+    "exact_comment_source": "状态2暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "0.6; 状态2暴击概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.6; State 3 critical hit chance",
+    "exact_comment_source": "状态3暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "0.6; 状态3暴击概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.6;// Maximum stacked vulnerability ratio",
+    "exact_comment_source": "易伤最大叠加最大比率",
+    "method": "curated_parameter_comment",
+    "source": "0.6;// 易伤最大叠加最大比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.6;//Positive Buff weight",
+    "exact_comment_source": "正Buff权重",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//正Buff权重",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.6;Left and right front punch attack recovery",
+    "exact_comment_source": "左右前拳攻击后摇",
+    "method": "curated_parameter_comment",
+    "source": "0.6;左右前拳攻击后摇",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.6;Charge time for the last arrow",
+    "exact_comment_source": "最后一发弓箭的蓄力时间",
+    "method": "curated_parameter_comment",
+    "source": "0.6;最后一发弓箭的蓄力时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.75;//Left-click auxiliary projectile--boss hit offset ratio on the Z axis",
+    "exact_comment_source": "左键附属射弹--boss基于Z轴命中偏移率",
+    "method": "curated_parameter_comment",
+    "source": "0.75;//左键附属射弹--boss基于Z轴命中偏移率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.75;//Right-click accumulation duration added by a precision shot hit",
+    "exact_comment_source": "精准射击命中增加右键积攒时长",
+    "method": "curated_parameter_comment",
+    "source": "0.75;//精准射击命中增加右键积攒时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.75;Wind circle boss slow duration",
+    "exact_comment_source": "风法阵boss减速时间",
+    "method": "curated_parameter_comment",
+    "source": "0.75;风法阵boss减速时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.7;Time to switch from spear laser to this weapon",
+    "exact_comment_source": "长枪激光切本武器时间",
+    "method": "curated_parameter_comment",
+    "source": "0.7;长枪激光切本武器时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.86;Dash recovery 2.7",
+    "exact_comment_source": "冲刺后摇2.7",
+    "method": "curated_parameter_comment",
+    "source": "0.86;冲刺后摇2.7",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.8;V skill map-wide damage frequency",
+    "exact_comment_source": "V技能全图伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.8;V技能全图伤害频率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.8;Money share for the player using the skill 80%",
+    "exact_comment_source": "释放技能的玩家获取的金钱比例80%",
+    "method": "curated_parameter_comment",
+    "source": "0.8;释放技能的玩家获取的金钱比例80%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.97;Hit damage reduced by 3%.",
+    "exact_comment_source": "命中伤害降低3%。",
+    "method": "curated_parameter_comment",
+    "source": "0.97;命中伤害降低3%。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.9;Dash deceleration percentage 0.9",
+    "exact_comment_source": "冲刺减速百分比0.9",
+    "method": "curated_parameter_comment",
+    "source": "0.9;冲刺减速百分比0.9",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;//yaw rotation",
+    "exact_comment_source": "yaw旋转",
+    "method": "curated_parameter_comment",
+    "source": "0;//yaw旋转",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;V key skill energy beam X offset position",
+    "exact_comment_source": "V键技能能量射线X偏移位置",
+    "method": "curated_parameter_comment",
+    "source": "0;V键技能能量射线X偏移位置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Phase one kill count (default)",
+    "exact_comment_source": "一阶段杀人数（默认）",
+    "method": "curated_parameter_comment",
+    "source": "0;一阶段杀人数（默认）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Random X offset for the active wave target position in front of the character (half positive and half negative; 100 means plus or minus 50)",
+    "exact_comment_source": "主动波目标地点离人物前方的距离X随机量（正负各一半，如果是100，那么就是正负50）",
+    "method": "curated_parameter_comment",
+    "source": "0;主动波目标地点离人物前方的距离X随机量（正负各一半，如果是100，那么就是正负50）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Random Y offset for the active wave target position in front of the character (half positive and half negative; 100 means plus or minus 50)",
+    "exact_comment_source": "主动波目标地点离人物前方的距离Y随机量（正负各一半，如果是100，那么就是正负50）",
+    "method": "curated_parameter_comment",
+    "source": "0;主动波目标地点离人物前方的距离Y随机量（正负各一半，如果是100，那么就是正负50）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Charge time after five attacks",
+    "exact_comment_source": "五次攻击后的蓄力时间",
+    "method": "curated_parameter_comment",
+    "source": "0;五次攻击后的蓄力时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Dash interval 1",
+    "exact_comment_source": "冲刺间隔1",
+    "method": "curated_parameter_comment",
+    "source": "0;冲刺间隔1",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Active wave count on first entering the vehicle",
+    "exact_comment_source": "初次上车时主动波次数",
+    "method": "curated_parameter_comment",
+    "source": "0;初次上车时主动波次数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Pointer initial angle",
+    "exact_comment_source": "指针初始所指角度",
+    "method": "curated_parameter_comment",
+    "source": "0;指针初始所指角度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Charge time in normal state",
+    "exact_comment_source": "正常状态蓄力时间",
+    "method": "curated_parameter_comment",
+    "source": "0;正常状态蓄力时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Gravity scale",
+    "exact_comment_source": "重力缩放",
+    "method": "curated_parameter_comment",
+    "source": "0;重力缩放",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.05;//Attack speed increase cap % (!!!the cap applies to the extra attack speed provided by this buff and excludes base attack speed)",
+    "exact_comment_source": "攻速提升上限% (!!!此处上限指的是此buff所提供的额外攻速提升的上限，不包括基础攻速)",
+    "method": "curated_parameter_comment",
+    "source": "1.05;//攻速提升上限% (!!!此处上限指的是此buff所提供的额外攻速提升的上限，不包括基础攻速)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.05;Celestial Awakening primary weapon attack power multiplier against a boss weak point 1.05",
+    "exact_comment_source": "天极觉醒主武器攻击boss弱点时攻击力提升1.05倍",
+    "method": "curated_parameter_comment",
+    "source": "1.05;天极觉醒主武器攻击boss弱点时攻击力提升1.05倍",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.05;Movement speed increase 5%",
+    "exact_comment_source": "移速提升5%",
+    "method": "curated_parameter_comment",
+    "source": "1.05;移速提升5%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.05;Monster gathering speed",
+    "exact_comment_source": "聚怪速度",
+    "method": "curated_parameter_comment",
+    "source": "1.05;聚怪速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.075;Speed increase multiplier",
+    "exact_comment_source": "增速倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.075;增速倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Minimum V skill recovery time",
+    "exact_comment_source": "V技能恢复最小时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;V技能恢复最小时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;V skill attack interval",
+    "exact_comment_source": "V技能攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;V技能攻击间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Phase one character movement speed",
+    "exact_comment_source": "一阶段人物移动速度",
+    "method": "curated_parameter_comment",
+    "source": "1.0;一阶段人物移动速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Camera height while stationary",
+    "exact_comment_source": "不动时相机的高度",
+    "method": "curated_parameter_comment",
+    "source": "1.0;不动时相机的高度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;LMB form switch cooldown",
+    "exact_comment_source": "切换LMB形态CD",
+    "method": "curated_parameter_comment",
+    "source": "1.0;切换LMB形态CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Time to switch turning acceleration",
+    "exact_comment_source": "切换转向加速度时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;切换转向加速度时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Teammate health restoration percentage",
+    "exact_comment_source": "回复队友生命值百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.0;回复队友生命值百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Minion freeze cooldown",
+    "exact_comment_source": "对小怪冰冻CD",
+    "method": "curated_parameter_comment",
+    "source": "1.0;对小怪冰冻CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Reload animation playback speed; determines reload speed",
+    "exact_comment_source": "换弹动画播放速度，决定换弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1.0;换弹动画播放速度，决定换弹速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Blizzard damage interval",
+    "exact_comment_source": "暴风雪伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;暴风雪伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Blizzard minion freeze cooldown",
+    "exact_comment_source": "暴风雪小怪冰冻CD",
+    "method": "curated_parameter_comment",
+    "source": "1.0;暴风雪小怪冰冻CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Stack accumulation frequency after the player becomes stationary",
+    "exact_comment_source": "玩家原地不动后，叠加层数的时间频率",
+    "method": "curated_parameter_comment",
+    "source": "1.0;玩家原地不动后，叠加层数的时间频率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Damage increase for energy values 0-9",
+    "exact_comment_source": "能量值0-9增伤",
+    "method": "curated_parameter_comment",
+    "source": "1.0;能量值0-9增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Shark animation duration",
+    "exact_comment_source": "鲨鱼动画持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;鲨鱼动画持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.15;Speed increase multiplier",
+    "exact_comment_source": "增速倍数",
+    "method": "curated_parameter_comment",
+    "source": "1.15;增速倍数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.1;Spore entanglement damage scale increase",
+    "exact_comment_source": "增加孢子缠绕的伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "1.1;增加孢子缠绕的伤害缩放",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.20;Passive skill speed increase 20%",
+    "exact_comment_source": "被动技能增速20%",
+    "method": "curated_parameter_comment",
+    "source": "1.20;被动技能增速20%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.25000;Energy depletion rate (10/(0.25*22))",
+    "exact_comment_source": "能量下降速度(10/(0.25*22))",
+    "method": "curated_parameter_comment",
+    "source": "1.25000;能量下降速度(10/(0.25*22))",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.2;//Left-click projectile damage multiplier when hitting a boss affected by the grenade's holy light area",
+    "exact_comment_source": "左键射弹当命中手雷的圣光区域影响的boss时，造成伤害增加的倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.2;//左键射弹当命中手雷的圣光区域影响的boss时，造成伤害增加的倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.2;//Headshot damage",
+    "exact_comment_source": "爆头伤害",
+    "method": "curated_parameter_comment",
+    "source": "1.2;//爆头伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.2;Phase two character movement speed",
+    "exact_comment_source": "二阶段人物移动速度",
+    "method": "curated_parameter_comment",
+    "source": "1.2;二阶段人物移动速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.2;Form change acceleration multiplier",
+    "exact_comment_source": "变换形态加速倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.2;变换形态加速倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.2;Grenade influence factor on this weapon's switching speed",
+    "exact_comment_source": "手雷对该武器切枪速度的影响因子",
+    "method": "curated_parameter_comment",
+    "source": "1.2;手雷对该武器切枪速度的影响因子",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.2;State 1 critical damage bonus ratio",
+    "exact_comment_source": "状态1暴击伤害加成比例",
+    "method": "curated_parameter_comment",
+    "source": "1.2;状态1暴击伤害加成比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.2;State 2 critical damage bonus ratio",
+    "exact_comment_source": "状态2暴击伤害加成比例",
+    "method": "curated_parameter_comment",
+    "source": "1.2;状态2暴击伤害加成比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.2;State 3 critical damage bonus ratio",
+    "exact_comment_source": "状态3暴击伤害加成比例",
+    "method": "curated_parameter_comment",
+    "source": "1.2;状态3暴击伤害加成比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.35;//Level 3 Sword Soul critical damage ratio",
+    "exact_comment_source": "3级剑魂暴击伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "1.35;//3级剑魂暴击伤害比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.36;Dash recovery; keep as close to the animation duration as possible",
+    "exact_comment_source": "冲刺后摇，与动画时间尽量保持一致",
+    "method": "curated_parameter_comment",
+    "source": "1.36;冲刺后摇，与动画时间尽量保持一致",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.4667;Switch time",
+    "exact_comment_source": "切换时间",
+    "method": "curated_parameter_comment",
+    "source": "1.4667;切换时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.4;Phase three character movement speed",
+    "exact_comment_source": "三阶段人物移动速度",
+    "method": "curated_parameter_comment",
+    "source": "1.4;三阶段人物移动速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;  //Turret damage box height",
+    "exact_comment_source": "炮台伤害盒高度",
+    "method": "curated_parameter_comment",
+    "source": "1.5;  //炮台伤害盒高度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;//Length increase percentage per instance (staff extension effect)",
+    "exact_comment_source": "每次长度增长百分比(棍身延长特效)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//每次长度增长百分比(棍身延长特效)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;1.5 times attack power",
+    "exact_comment_source": "1.5倍攻击力",
+    "method": "curated_parameter_comment",
+    "source": "1.5;1.5倍攻击力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Maximum V skill acceleration",
+    "exact_comment_source": "V技能加速最大",
+    "method": "curated_parameter_comment",
+    "source": "1.5;V技能加速最大",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Damage increase while wearing a crystal",
+    "exact_comment_source": "佩戴晶石增伤",
+    "method": "curated_parameter_comment",
+    "source": "1.5;佩戴晶石增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Area immobilization duration",
+    "exact_comment_source": "区域定身持续时长",
+    "method": "curated_parameter_comment",
+    "source": "1.5;区域定身持续时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Pet animation duration",
+    "exact_comment_source": "宠物动画时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;宠物动画时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Pet skill delay",
+    "exact_comment_source": "宠物技能延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;宠物技能延迟时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Minion freeze duration",
+    "exact_comment_source": "对小怪冰冻时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;对小怪冰冻时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Camera backward movement duration",
+    "exact_comment_source": "摄像机后移持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;摄像机后移持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Attack interval; preferably no less than 1.5 because the animation duration is 1.5",
+    "exact_comment_source": "攻击间隔，最好不要低于1.5，因为动作播放时长就是1.5",
+    "method": "curated_parameter_comment",
+    "source": "1.5;攻击间隔，最好不要低于1.5，因为动作播放时长就是1.5",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Blizzard boss freeze duration",
+    "exact_comment_source": "暴风雪boss冰冻时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;暴风雪boss冰冻时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Blizzard boss slow",
+    "exact_comment_source": "暴风雪boss减速",
+    "method": "curated_parameter_comment",
+    "source": "1.5;暴风雪boss减速",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Charged cannon firing frequency",
+    "exact_comment_source": "聚能炮发射评率",
+    "method": "curated_parameter_comment",
+    "source": "1.5;聚能炮发射评率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.5;Wind circle minion slow duration",
+    "exact_comment_source": "风法阵小怪减速时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;风法阵小怪减速时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.8;Delay after starting the cannon transformation animation before playing the cannon idle animation  --configure this using the transformation animation duration",
+    "exact_comment_source": "播放转变聚能炮动画多久后播放聚能炮idle动画  --这个应该是要获得变形动画的时间然后配置",
+    "method": "curated_parameter_comment",
+    "source": "1.8;播放转变聚能炮动画多久后播放聚能炮idle动画  --这个应该是要获得变形动画的时间然后配置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.8;Delay after transforming the cannon into machine gun form before playing the machine gun idle animation  --configure this using the transformation animation duration",
+    "exact_comment_source": "聚能炮装成机枪形态后多久播放机枪idle动画时间  --这个应该是要获得变形动画的时间然后配置",
+    "method": "curated_parameter_comment",
+    "source": "1.8;聚能炮装成机枪形态后多久播放机枪idle动画时间  --这个应该是要获得变形动画的时间然后配置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.9;Machine gun to charged cannon transformation time",
+    "exact_comment_source": "机枪变形到聚能炮的时间",
+    "method": "curated_parameter_comment",
+    "source": "1.9;机枪变形到聚能炮的时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.9;Charged cannon to machine gun transformation time",
+    "exact_comment_source": "聚能炮变形到机枪的时间",
+    "method": "curated_parameter_comment",
+    "source": "1.9;聚能炮变形到机枪的时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.0;Epic wings reduce X cooldown",
+    "exact_comment_source": "史诗翅膀减少X CD",
+    "method": "curated_parameter_comment",
+    "source": "10.0;史诗翅膀减少X CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.0;Spore lifetime",
+    "exact_comment_source": "孢子生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10.0;孢子生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.0;Magic circle lifetime",
+    "exact_comment_source": "法阵生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10.0;法阵生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.0;Combo break time seconds",
+    "exact_comment_source": "连击断连时间 秒",
+    "method": "curated_parameter_comment",
+    "source": "10.0;连击断连时间 秒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.0;Gravity influence coefficient for fired arrows",
+    "exact_comment_source": "飞出的弓箭受重力影响系数",
+    "method": "curated_parameter_comment",
+    "source": "10.0;飞出的弓箭受重力影响系数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100.0;Maximum energy; the V key can be used when this value is reached",
+    "exact_comment_source": "能量最大值，达到该值可以使用V键",
+    "method": "curated_parameter_comment",
+    "source": "100.0;能量最大值，达到该值可以使用V键",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100000;//Magnetic storm explosion damage - rage",
+    "exact_comment_source": "磁暴爆炸伤害-狂暴",
+    "method": "curated_parameter_comment",
+    "source": "100000;//磁暴爆炸伤害-狂暴",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;//Sword Soul shield spawns energy sword--explosion damage",
+    "exact_comment_source": "剑魂盾生成能量剑--爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;//剑魂盾生成能量剑--爆炸伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;V skill wind-up area damage",
+    "exact_comment_source": "V技能前摇范围伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;V技能前摇范围伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;Area backlash damage",
+    "exact_comment_source": "区域反噬伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;区域反噬伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;Arrow damage (minimum value, originally uncharged damage)",
+    "exact_comment_source": "弓箭伤害(最小值，原本为不蓄力伤害)",
+    "method": "curated_parameter_comment",
+    "source": "10000;弓箭伤害(最小值，原本为不蓄力伤害)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;Electromagnetic field sustained damage",
+    "exact_comment_source": "电磁领域持续伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;电磁领域持续伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;Maximum damage increase from Wind circle proficiency",
+    "exact_comment_source": "风法阵熟练度提升伤害最大值",
+    "method": "curated_parameter_comment",
+    "source": "10000;风法阵熟练度提升伤害最大值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000; //Sword Soul maximum health",
+    "exact_comment_source": "剑魂最大血量",
+    "method": "curated_parameter_comment",
+    "source": "1000; //剑魂最大血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;//Sword Soul shield health",
+    "exact_comment_source": "剑魂盾血量",
+    "method": "curated_parameter_comment",
+    "source": "1000;//剑魂盾血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;//Tower Defense explosion damage",
+    "exact_comment_source": "塔防爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;//塔防爆炸伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;//Left-click projectile speed",
+    "exact_comment_source": "左键射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//左键射弹速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;//Left-click auxiliary projectile--damage",
+    "exact_comment_source": "左键附属射弹--伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;//左键附属射弹--伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;V skill wind-up area damage range",
+    "exact_comment_source": "V技能前摇范围伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;V技能前摇范围伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Companion spirit spawn search distance",
+    "exact_comment_source": "伴生灵生成检索距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;伴生灵生成检索距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Ice elemental circle spawn position",
+    "exact_comment_source": "冰元素法阵生成位置",
+    "method": "curated_parameter_comment",
+    "source": "1000;冰元素法阵生成位置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Animation length",
+    "exact_comment_source": "动画长度",
+    "method": "curated_parameter_comment",
+    "source": "1000;动画长度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Right-click blade wave maximum speed",
+    "exact_comment_source": "右键刀波最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;右键刀波最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Right-click blade wave speed",
+    "exact_comment_source": "右键刀波速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;右键刀波速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Enemy search radius for nematodes spawned by the right-click egg explosion",
+    "exact_comment_source": "右键虫卵爆炸时产生线虫的寻敌半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;右键虫卵爆炸时产生线虫的寻敌半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Holy damage range",
+    "exact_comment_source": "圣洁伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;圣洁伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Distance at minimum damage increase",
+    "exact_comment_source": "增伤最小时候的距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;增伤最小时候的距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Empress shield health",
+    "exact_comment_source": "女帝盾血量",
+    "method": "curated_parameter_comment",
+    "source": "1000;女帝盾血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Left and right hook knockback force; greater force produces stronger knockback",
+    "exact_comment_source": "左右勾拳击退力度，力越大击退越明显",
+    "method": "curated_parameter_comment",
+    "source": "1000;左右勾拳击退力度，力越大击退越明显",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Skill 1-Boss damage",
+    "exact_comment_source": "技能1-Boss伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;技能1-Boss伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Starship bombardment triggered electrified ember shockwave damage",
+    "exact_comment_source": "星舰轰炸触发感电余烬震荡波伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;星舰轰炸触发感电余烬震荡波伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Blizzard spawn position",
+    "exact_comment_source": "暴风雪生成位置",
+    "method": "curated_parameter_comment",
+    "source": "1000;暴风雪生成位置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Maximum length",
+    "exact_comment_source": "最长",
+    "method": "curated_parameter_comment",
+    "source": "1000;最长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Body damage box",
+    "exact_comment_source": "身体伤害盒",
+    "method": "curated_parameter_comment",
+    "source": "1000;身体伤害盒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Wind circle spawn position",
+    "exact_comment_source": "风法阵生成位置",
+    "method": "curated_parameter_comment",
+    "source": "1000;风法阵生成位置",
+    "source_occurrences_in_v155": 2
+  }
+]
