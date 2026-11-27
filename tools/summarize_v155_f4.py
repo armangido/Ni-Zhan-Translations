@@ -12,7 +12,7 @@ from pathlib import Path
 import nzqq_tr as tr
 
 
-def summarize(private,staged,source_manifest,packed=None):
+def summarize(private,staged,source_manifest,packed=None,reviewed_dir=None):
     tg=tr.load(private/"TGame/f4-export-audit.json")
     eng=tr.load(private/"Engine/f4-export-audit.json")
     src=tr.load(source_manifest)
@@ -32,10 +32,12 @@ def summarize(private,staged,source_manifest,packed=None):
         for rel,item in m["files"].items():
             if item["sha256"]!=exports[rel]["export_sha256"]:
                 raise ValueError("export hash mismatch: "+rel)
-    tgroup=tr.load(private/"TGame-extracted.json")
-    egroup=tr.load(private/"Engine-extracted.json")
-    st=tr.load(private/"TGame-structured-candidates-reviewed.json")
+    analyzed=reviewed_dir if reviewed_dir is not None else private
+    tgroup=tr.load(analyzed/"TGame-extracted.json")
+    egroup=tr.load(analyzed/"Engine-extracted.json")
+    st=tr.load(analyzed/("TGame-structured-candidates.json" if reviewed_dir is not None else "TGame-structured-candidates-reviewed.json"))
     queue=tr.load(private/"TGame-review-queue.json")
+    current_queue=tr.load(analyzed/"TGame-review-queue.json")
     bind=tr.load(private/"TGame-historical-candidate-bindings.json")
     stg={}
     for part in ("TGame","Engine"):
@@ -46,6 +48,15 @@ def summarize(private,staged,source_manifest,packed=None):
                 raise ValueError("staged integrity mismatch: "+part+"/"+rel)
         stg[part]={"files":len(m),"replacement_occurrences":sum(x["changes"] for x in m.values())}
     provenance=tr.load(tr.ROOT/"reports/v155-new-mapping-provenance.json")
+    composed=[]
+    for label in ("reports/v155-composed-provenance.json","reports/v155-composed-levels-provenance.json"):
+        path=tr.ROOT/label
+        if path.exists():
+            composed.extend(tr.load(path))
+    if len({r["source"] for r in composed})!=len(composed):
+        raise ValueError("duplicate compositional source")
+    if reviewed_dir is not None and (current_queue["counts"]["unique_pending"]>queue["counts"]["unique_pending"]):
+        raise ValueError("reviewed backlog cannot exceed original")
     report={
         "schema":1,"version":"v155",
         "source":"NiZhan155Version/逆战 (Linux backup, read-only)",
@@ -56,6 +67,8 @@ def summarize(private,staged,source_manifest,packed=None):
         "simple_ini":{},
         "structured_candidate_inventory":{},
         "review_queue":queue["counts"],
+        "review_queue_after_accepted_mappings":current_queue["counts"],
+        "resolved_original_queue_keys":queue["counts"]["unique_pending"]-current_queue["counts"]["unique_pending"],
         "historical_context_candidates":{
             "proposed":len(bind["proposed_bindings"]),
             "unresolved":len(bind["unresolved"]),
@@ -64,6 +77,10 @@ def summarize(private,staged,source_manifest,packed=None):
         "new_exact_source_mappings":{
             "count":len(provenance),
             "by_method":dict(Counter(x["method"] for x in provenance))
+        },
+        "compositional_mappings":{
+            "count":len(composed),
+            "by_method":dict(Counter(x["method"] for x in composed))
         },
         "private_staging":stg,
         "scope_limits":[
@@ -139,17 +156,19 @@ def main():
     p.add_argument("--private",required=True,type=Path)
     p.add_argument("--staged",required=True,type=Path)
     p.add_argument("--packed",type=Path)
+    p.add_argument("--reviewed-dir",type=Path)
     p.add_argument("--source-manifest",required=True,type=Path)
     p.add_argument("--output",required=True,type=Path)
     p.add_argument("--engine-manifest",required=True,type=Path)
     args=p.parse_args()
-    summary,eng=summarize(args.private,args.staged,args.source_manifest,args.packed)
+    summary,eng=summarize(args.private,args.staged,args.source_manifest,args.packed,args.reviewed_dir)
     tr.save(args.output,summary)
     tr.save(args.engine_manifest,eng)
     print(json.dumps({
         "input_f4":{k:v["input_count"] for k,v in summary["f4"].items()},
         "exported_f4":{k:v["exported"] for k,v in summary["f4"].items()},
         "unique_pending":summary["review_queue"]["unique_pending"],
+        "remaining_after_review":summary["review_queue_after_accepted_mappings"]["unique_pending"],
         "staged":summary["private_staging"],
         "private_repacked":summary.get("private_repacked",{})
     }))

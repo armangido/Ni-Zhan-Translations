@@ -11,8 +11,8 @@
 - 127 outer-whitespace-only fixes applied with provenance. Latest structural validation flags 1,676 glossary phrases; 35,963 pass. Passing structural validation does not prove translation accuracy.
 - 818 v155 files inventoried and verified by SHA-256: 390 F4 containers, 428 binary UI resources, zero plain INI/localization files in scope. No hash mismatches during the independent Windows recheck.
 - Standard-library scanner, simple plaintext INI extraction, exact phrase diff, staging, backup/apply/restore for plaintext-only export trees, candidate binding review.
-- 34 synthetic, encryption-fixture, and historical-data regression tests pass.
-- Plain JSON exchange translation supports exact source mappings, reviewed overrides, content validation and an untranslated/review-only report. 37,483 glossary entries pass strict content checks; 295 exact pairs have reviewed numeric equivalences; 19 remain flagged. The 158 newly reviewed v155 mappings all pass strict INI validation.
+- 46 synthetic, extraction, machine-draft, encryption-fixture and historical-data regression tests pass.
+- Plain JSON exchange translation supports exact source mappings, reviewed overrides, content validation and untranslated/review-only reports. The earlier historical glossary had 37,325 strict content passes, 295 reviewed numeric equivalents, and 19 held context entries. The additional 1,099 v155 source-exact mappings all pass strict INI and JSON content checks.
 - Migration branch published to origin; main remains unchanged pending full format coverage and QA.
 
 ## Subsequent historical content review
@@ -52,20 +52,37 @@
 - Historical context audit against actual plaintext proposes **22** supplemental v141-v151 mappings; **119** remain unresolved. Proposals are inactive pending QA.
 - Full extraction and candidate counts are in metadata-only reports/v155-f4-coverage.json. Source/translation working files remain ignored under local/.
 
+## v155 19,757-entry offline source draft and reviewed staging
+
+- All **19,757** originally queued Chinese source phrases have an English **machine-translation draft**, stored as mapping-only rows in drafts/v155-offline-mt-candidates.json (not decrypted game assets). Original source queue remains private under local/.
+- Offline Argos zh→en v1.9 produced 20,485 unique segment translations (original and fallback checkpointed privately). Each source phrase has one assembled machine candidate; none is automatically activated.
+- The final independent structural audit marks **17,904 machine drafts** as placeholder/number/INI-valid, **912 held** for format or historical review, and **941** original queue keys as now covered by accepted glossary mappings. Semantic review is NOT complete: at least 303 syntax-valid machine drafts also have additional suspicious output-collision or hallucination signals. See reports/v155-offline-mt-status.json and reports/v155-mt-quality.json.
+- Existing Argos NMT output produced material mistakes on item names, ranks and UI copy. Thus a structural pass is **not** an accurate or release-ready translation. All drafts are under drafts/, never in production glossary/.
+- Added **343 new directly reviewed** v155 exact-source phrases and **756** source-exact rule compositions from already reviewed item names (durations, levels, skin cards, fragments), all validated for source tokens and original numeric values.
+- Source-backed accepted-translation queue is now **18,816 distinct** outstanding entries (18,536 missing and 280 previously translated but strict-format flagged), including 2,684 localization/UI-priority strings. This is the number awaiting accepted English, not the number lacking a machine draft.
+- Reviewed-only simple-INI coverage is now **30,341 of 50,185** TGame source occurrences; 19,528 are still missing and 316 require strict-format review. Read-only compound-field inventory has 19,284 unmatched Chinese strings among 83,074 occurrences.
+- Current verified private F4 staged outputs: **137 TGame F4 files**, 30,341 reviewed simple INI substitutions, and **4 Engine F4 files**, 112 substitutions. The 405 original valid F4 files still reproduce exactly and source hash checks passed; the live client was not modified.
+- 46 regression tests now cover the original F4 codec and private staging, the exact glossary, source-preserving offline NMT, safe compositional mapping, and full-machine-draft coverage.
+- The model binaries and private decoded resource text are not committed to GitHub; only mapping-only datasets, Python tools, metadata, and synthetic tests are tracked.
+
 ## Not complete
 
-- 19,757 unique TGame review entries still lack complete, accepted English mappings or fail strict format requirements. This is the actual new localization queue, not an inferred historical glossary percentage.
+- 18,816 unique TGame entries still lack accepted, semantically reviewed English or have strict-format problems. Every one has an offline draft candidate, but that draft is not the final translation and may be inaccurate.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
 - Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
 
 ## Resume
 
-Continue translating source strings in the private deduplicated
-local/v155-f4-plaintext-complete/TGame-ui-review-queue-final.json,
-then the gameplay/item queue. Preserve exact Chinese source keys and formatting;
-validate each reviewed translation against the original exported value. Use
-tools/nzqq_tr.py diff and read-only staging for checks.
+Continue semantic quality checks using the private accepted-translation
+queue local/v155-reviewed-full-20261127/TGame-ui-review-queue.json
+and the complete mapping-only offline drafts in
+drafts/v155-offline-mt-candidates.json, then the gameplay/item strings.
+Prioritize 303 collision/hallucination alerts, 912 strict-format holds, and
+game-specific item names. Preserve exact Chinese source keys, literal
+identifiers, placeholders, punctuation and numeric values. Only promote
+individually reviewed source-English pairs into active glossary mappings.
+Re-run extract, stage, pack, roundtrip and in-game visual QA before release.
 
 The private encrypted staging set is available for a future controlled
 integration test, but not installed. Only after explicit owner approval and a

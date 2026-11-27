@@ -1,5 +1,14 @@
 {
   "codec_sha256": "f85ae572b389ef8f9133009827d28307e8aa396565712f0c81d2faacb7f2f3d7",
+  "compositional_mappings": {
+    "by_method": {
+      "exact_base_duration": 532,
+      "exact_base_hours": 10,
+      "exact_base_level": 148,
+      "exact_base_suffix": 66
+    },
+    "count": 756
+  },
   "exporter_sha256": "d82281a5a638d51cff0f64b79724db78eec8f47bef16f9bc7def294694d5ed05",
   "f4": {
     "Engine": {
@@ -84,9 +93,9 @@
   "new_exact_source_mappings": {
     "by_method": {
       "ascii_model_duration": 37,
-      "manual_exact_phrase": 121
+      "manual_exact_phrase": 306
     },
-    "count": 158
+    "count": 343
   },
   "original_decoder_sha256": "27a6fef37b92d83d0d92933922b1385bb08057de8524116a0bb0813e250e9450",
   "private_packer_sha256": "eadd80625aeda90f65bfb26e9b195f1d4c3aa8ac594035d81a3b8fa27ef02d67",
@@ -100,9 +109,9 @@
     },
     "TGame": {
       "byte_exact_original_roundtrips": 382,
-      "files": 134,
-      "private_f4_bytes": 916696,
-      "reviewed_replacements": 29943,
+      "files": 137,
+      "private_f4_bytes": 935060,
+      "reviewed_replacements": 30341,
       "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
     }
   },
@@ -112,10 +121,11 @@
       "replacement_occurrences": 112
     },
     "TGame": {
-      "files": 134,
-      "replacement_occurrences": 29943
+      "files": 137,
+      "replacement_occurrences": 30341
     }
   },
+  "resolved_original_queue_keys": 941,
   "review_queue": {
     "by_group": {
       "gameplay_config": 33565,
@@ -135,6 +145,26 @@
     },
     "pending_occurrences": 41270,
     "unique_pending": 19757
+  },
+  "review_queue_after_accepted_mappings": {
+    "by_group": {
+      "gameplay_config": 31976,
+      "item_catalog": 2309,
+      "localization": 1276,
+      "ui_config": 3567
+    },
+    "by_priority": {
+      "gameplay_config": 15166,
+      "item_catalog": 966,
+      "localization": 1199,
+      "ui_config": 1485
+    },
+    "by_review_status": {
+      "missing": 18536,
+      "review": 280
+    },
+    "pending_occurrences": 39128,
+    "unique_pending": 18816
   },
   "schema": 1,
   "scope_limits": [
@@ -159,8 +189,8 @@
       "distinct_source_strings": 26869,
       "parsed_rows": 50185,
       "status": {
-        "covered": 29943,
-        "missing": 19926,
+        "covered": 30341,
+        "missing": 19528,
         "review": 316
       },
       "unparsed_chinese_bearing_lines": 103777
@@ -173,9 +203,9 @@
       "complex_scalar": 152,
       "non_candidate_lines": 63952,
       "quoted_field": 82891,
-      "state_missing": 21028,
+      "state_missing": 19284,
       "state_reviewed_numeric_suggestion": 52,
-      "state_suggested": 61994
+      "state_suggested": 63738
     },
     "distinct_source_strings": 29068,
     "occurrences": 83074,

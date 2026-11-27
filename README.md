@@ -99,11 +99,67 @@ Once the plaintext staging tree has been generated separately:
     python tools/pack_private_f4.py --source-root "$SRC/TGame" --export-root "$OUT/TGame" --staged-root local/v155-staged/TGame --reference-manifest versions/v155/manifest.json --output-root local/v155-private-F4/TGame --verify-all-originals
 
 The actual verified private output on the Linux server is under
-local/v155-f4-private-packed-verified/, with 134 TGame files and four
+local/v155-f4-private-packed-reviewed-full-20261127/, with 137 TGame files and four
 Engine files. These files have **NOT** been installed or gameplay-tested.
 The packer neither writes nor attempts to apply to a Windows client.
 Do not treat this test package as a release or as proof that an updated
 live client will accept modified localization files.
+
+## v155 source-to-English drafts: all 19,757 queued entries
+
+**Complete first-pass drafts, not complete production-quality translation.**
+The 2026-11-27 v155 source audit produced 19,757 distinct Chinese source
+strings needing new translations or existing-mapping reviews. All 19,757
+have a Chinese-to-English **machine-draft candidate** in:
+
+- drafts/v155-offline-mt-candidates.json — **all 19,757 source/draft pairs**,
+  with a state for each. This is mapping-only, not a decrypted game file.
+- drafts/v155-machine-structural-preview.json — 17,904 exact phrase pairs
+  that pass placeholder, value, and basic INI formatting checks, **not**
+  semantic translation QA. **This file is deliberately outside glossary/**,
+  so the game staging commands cannot adopt unreviewed machine English.
+- drafts/v155-mt-anomalies.json — 303 machine-draft source/target pairs with
+  additional semantic-risk signals, such as several distinct Chinese sources
+  collapsing to the same English text.
+- reports/v155-offline-mt-status.json and reports/v155-mt-quality.json —
+  machine/model fingerprints, counts, structural review failures and other
+  metadata without game asset dumps.
+
+The first pass used an **offline Argos Chinese-English v1.9 model** and
+CTranslate2, with a second pass to preserve numeric values and ASCII
+identifiers. The model binaries and intermediate source segments live in
+ignored local/ and are **not published**. Reproducible scripts:
+tools/v155_offline_draft.py, tools/reassemble_v155_offline.py,
+tools/v155_mt_fallback.py, tools/promote_v155_machine_draft.py, and
+tools/audit_v155_machine_quality.py. These tools do not contact a remote
+translation API or modify the installed game.
+
+The *latest* source review has 941 entries covered by accepted glossary
+mappings, 17,904 additional **structurally valid machine drafts**, and 912
+held for formatting or existing-mapping review. Importantly, **a structurally
+valid translation may still be nonsense or mistranslate a proper name**.
+For example, the model confused some game terms and item names in spot
+checks. The 17,904 preview values are **not human reviewed and not
+approved for game installation**.
+
+Accepted, source-exact reviewed mappings remain in glossary/v155-reviewed.json
+and glossary/v155-composed-*.json. There are 343 directly reviewed new
+phrases and 756 conservative rules generated from already-reviewed item
+names (durations, levels, skin cards, fragments). Those additions reduce
+the outstanding **accepted-translation review queue to 18,816 unique**
+entries, including 280 existing historical translations that fail strict
+INI checks. This is distinct from the first-pass machine-draft count.
+
+The current reviewed-only, isolated F4 stage is at:
+local/v155-f4-private-packed-reviewed-full-20261127/. It contains 137
+TGame files with 30,341 safe simple INI replacements, plus four Engine
+files with 112 replacements. The original protected game installation and
+source files remain unchanged. No binary UI or compound record patching.
+
+To review source phrases by UI priority, start with the private
+local/v155-reviewed-full-20261127/TGame-ui-review-queue.json.
+Do not move machine draft files into glossary/ or distribute them as a
+finished English client without semantic and in-game visual verification.
 
 ## Translate authorized plaintext exports
 
@@ -142,20 +198,20 @@ very small TGame containers failed decoder integrity checks; two additional
 decoded files did not pass strict plaintext classification. The separate
 plaintext exports are under ignored local/ and **are not committed**.
 
-Current simple INI audit for TGame: 50,185 source occurrences, including
-29,943 safely matched translations, 19,926 missing, and 316 requiring review.
-A read-only scan of structured fields found 83,074 additional Chinese text
-occurrences; 61,994 match current glossary translations, 52 have reviewed
-numeric-equivalence suggestions, and 21,028 still need translations.
-Do not count these compound records as patchable. Engine has another
-4,632 parsed rows, mostly editor localization rather than game UI.
+Current simple INI audit for TGame: 50,185 Chinese-bearing source occurrences,
+including 30,341 safe reviewed-glossary matches, 19,528 missing, and 316
+strict-format reviews. The read-only structured-field inventory has 83,074
+more occurrences, of which 63,738 match current glossary suggestions,
+52 have reviewed numeric-equivalence suggestions, and 19,284 are missing.
+These compound records are candidate-only, not patchable by the simple
+INI stage. Engine has another 4,632 parsed rows, mostly editor localization.
 
-The exact-source review queue has 19,757 unique missing/review phrases
-after deduplication. 158 v155-discovered translations have been reviewed
-as exact-source mappings in glossary/v155-reviewed.json. Read-only private
-staging produced 29,943 replacements in 134 separate TGame files and 112
-replacements in four Engine files; source hashes still match. See
-reports/v155-f4-coverage.json for metadata-only details.
+The original exact-source queue had 19,757 distinct missing/review phrases.
+The new 1,099 accepted mappings reduce it to 18,816, as detailed above.
+Read-only, encrypted staging from the reviewed glossary produced 30,341
+replacements in 137 TGame files and 112 replacements in four Engine files.
+Original source hashes still match. See reports/v155-f4-coverage.json for
+metadata-only extraction and staging results.
 
 The Linux game copy, installed Windows client and original F4 inputs were
 not patched. Private F4 re-encoding passed byte-for-byte source roundtrip

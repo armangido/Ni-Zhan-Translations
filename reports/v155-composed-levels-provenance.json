@@ -1,0 +1,950 @@
+[
+  {
+    "english": "+1 Chest Drop Card (2 hours)",
+    "method": "exact_base_hours",
+    "source": "+1宝箱掉落卡（2小时）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "+1 Chest Drop Card (3 hours)",
+    "method": "exact_base_hours",
+    "source": "+1宝箱掉落卡（3小时）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "+2 Chest Drop Card (2 hours)",
+    "method": "exact_base_hours",
+    "source": "+2宝箱掉落卡（2小时）",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "+2 Chest Drop Card (4 hours)",
+    "method": "exact_base_hours",
+    "source": "+2宝箱掉落卡（4小时）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "+4 Chest Drop Card (1 hour)",
+    "method": "exact_base_hours",
+    "source": "+4宝箱掉落卡（1小时）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "+4 Chest Drop Card (2 hours)",
+    "method": "exact_base_hours",
+    "source": "+4宝箱掉落卡（2小时）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "+4 Chest Drop Card (4 hours)",
+    "method": "exact_base_hours",
+    "source": "+4宝箱掉落卡（4小时）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "+7 Chest Drop Card (1 hour)",
+    "method": "exact_base_hours",
+    "source": "+7宝箱掉落卡（1小时）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "+7 Chest Drop Card (2 hours)",
+    "method": "exact_base_hours",
+    "source": "+7宝箱掉落卡（2小时）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "+7 Chest Drop Card (4 hours)",
+    "method": "exact_base_hours",
+    "source": "+7宝箱掉落卡（4小时）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Endless Frenzy (Level 1)",
+    "method": "exact_base_level",
+    "source": "不竭狂热1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Endless Frenzy (Level 2)",
+    "method": "exact_base_level",
+    "source": "不竭狂热2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Endless Frenzy (Level 3)",
+    "method": "exact_base_level",
+    "source": "不竭狂热3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Endless Frenzy (Level 4)",
+    "method": "exact_base_level",
+    "source": "不竭狂热4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Endless Frenzy (Level 5)",
+    "method": "exact_base_level",
+    "source": "不竭狂热5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Boost (Level 1)",
+    "method": "exact_base_level",
+    "source": "伤害提升1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Boost (Level 2)",
+    "method": "exact_base_level",
+    "source": "伤害提升2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Boost (Level 3)",
+    "method": "exact_base_level",
+    "source": "伤害提升3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Boost (Level 4)",
+    "method": "exact_base_level",
+    "source": "伤害提升4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Boost (Level 5)",
+    "method": "exact_base_level",
+    "source": "伤害提升5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vigor (Level 1)",
+    "method": "exact_base_level",
+    "source": "健壮1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vigor (Level 2)",
+    "method": "exact_base_level",
+    "source": "健壮2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vigor (Level 3)",
+    "method": "exact_base_level",
+    "source": "健壮3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vigor (Level 4)",
+    "method": "exact_base_level",
+    "source": "健壮4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vigor (Level 5)",
+    "method": "exact_base_level",
+    "source": "健壮5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire (Level 1)",
+    "method": "exact_base_level",
+    "source": "加速射击1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire (Level 2)",
+    "method": "exact_base_level",
+    "source": "加速射击2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire (Level 3)",
+    "method": "exact_base_level",
+    "source": "加速射击3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire (Level 4)",
+    "method": "exact_base_level",
+    "source": "加速射击4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire (Level 5)",
+    "method": "exact_base_level",
+    "source": "加速射击5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Player (Level 1)",
+    "method": "exact_base_level",
+    "source": "团队之友1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Player (Level 2)",
+    "method": "exact_base_level",
+    "source": "团队之友2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Player (Level 3)",
+    "method": "exact_base_level",
+    "source": "团队之友3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Player (Level 4)",
+    "method": "exact_base_level",
+    "source": "团队之友4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Player (Level 5)",
+    "method": "exact_base_level",
+    "source": "团队之友5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Will (Level 1)",
+    "method": "exact_base_level",
+    "source": "坚强意志1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Will (Level 2)",
+    "method": "exact_base_level",
+    "source": "坚强意志2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Will (Level 3)",
+    "method": "exact_base_level",
+    "source": "坚强意志3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Will (Level 4)",
+    "method": "exact_base_level",
+    "source": "坚强意志4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Will (Level 5)",
+    "method": "exact_base_level",
+    "source": "坚强意志5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fortitude (Level 1)",
+    "method": "exact_base_level",
+    "source": "坚毅1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fortitude (Level 2)",
+    "method": "exact_base_level",
+    "source": "坚毅2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fortitude (Level 3)",
+    "method": "exact_base_level",
+    "source": "坚毅3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fortitude (Level 4)",
+    "method": "exact_base_level",
+    "source": "坚毅4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fortitude (Level 5)",
+    "method": "exact_base_level",
+    "source": "坚毅5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Shield (Level 1)",
+    "method": "exact_base_level",
+    "source": "坚盾1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Shield (Level 2)",
+    "method": "exact_base_level",
+    "source": "坚盾2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Shield (Level 3)",
+    "method": "exact_base_level",
+    "source": "坚盾3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Shield (Level 4)",
+    "method": "exact_base_level",
+    "source": "坚盾4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strong Shield (Level 5)",
+    "method": "exact_base_level",
+    "source": "坚盾5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Extended Magazine (Level 1)",
+    "method": "exact_base_level",
+    "source": "大弹夹1级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Extended Magazine (Level 2)",
+    "method": "exact_base_level",
+    "source": "大弹夹2级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Extended Magazine (Level 3)",
+    "method": "exact_base_level",
+    "source": "大弹夹3级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Extended Magazine (Level 4)",
+    "method": "exact_base_level",
+    "source": "大弹夹4级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Extended Magazine (Level 5)",
+    "method": "exact_base_level",
+    "source": "大弹夹5级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Born to Excel (Level 1)",
+    "method": "exact_base_level",
+    "source": "天生我才1级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Born to Excel (Level 2)",
+    "method": "exact_base_level",
+    "source": "天生我才2级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Born to Excel (Level 3)",
+    "method": "exact_base_level",
+    "source": "天生我才3级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Born to Excel (Level 4)",
+    "method": "exact_base_level",
+    "source": "天生我才4级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Born to Excel (Level 5)",
+    "method": "exact_base_level",
+    "source": "天生我才5级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Powerful Ammunition (Level 1)",
+    "method": "exact_base_level",
+    "source": "强力弹药1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Ammunition (Level 2)",
+    "method": "exact_base_level",
+    "source": "强力弹药2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Ammunition (Level 3)",
+    "method": "exact_base_level",
+    "source": "强力弹药3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Ammunition (Level 4)",
+    "method": "exact_base_level",
+    "source": "强力弹药4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Ammunition (Level 5)",
+    "method": "exact_base_level",
+    "source": "强力弹药5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Frenzy (Level 1)",
+    "method": "exact_base_level",
+    "source": "强力狂热1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Frenzy (Level 2)",
+    "method": "exact_base_level",
+    "source": "强力狂热2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Frenzy (Level 3)",
+    "method": "exact_base_level",
+    "source": "强力狂热3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Frenzy (Level 4)",
+    "method": "exact_base_level",
+    "source": "强力狂热4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Frenzy (Level 5)",
+    "method": "exact_base_level",
+    "source": "强力狂热5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Assault (Level 1)",
+    "method": "exact_base_level",
+    "source": "强攻1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Assault (Level 2)",
+    "method": "exact_base_level",
+    "source": "强攻2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Assault (Level 3)",
+    "method": "exact_base_level",
+    "source": "强攻3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Assault (Level 4)",
+    "method": "exact_base_level",
+    "source": "强攻4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Assault (Level 5)",
+    "method": "exact_base_level",
+    "source": "强攻5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fast Reload (Level 1)",
+    "method": "exact_base_level",
+    "source": "快速换弹1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fast Reload (Level 2)",
+    "method": "exact_base_level",
+    "source": "快速换弹2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fast Reload (Level 3)",
+    "method": "exact_base_level",
+    "source": "快速换弹3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fast Reload (Level 4)",
+    "method": "exact_base_level",
+    "source": "快速换弹4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fast Reload (Level 5)",
+    "method": "exact_base_level",
+    "source": "快速换弹5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Advancement (Level 1)",
+    "method": "exact_base_level",
+    "source": "快速晋升1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Advancement (Level 2)",
+    "method": "exact_base_level",
+    "source": "快速晋升2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Advancement (Level 3)",
+    "method": "exact_base_level",
+    "source": "快速晋升3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Advancement (Level 4)",
+    "method": "exact_base_level",
+    "source": "快速晋升4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Advancement (Level 5)",
+    "method": "exact_base_level",
+    "source": "快速晋升5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Slaughter (Level 1)",
+    "method": "exact_base_level",
+    "source": "急速杀戮1级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rapid Slaughter (Level 2)",
+    "method": "exact_base_level",
+    "source": "急速杀戮2级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rapid Slaughter (Level 3)",
+    "method": "exact_base_level",
+    "source": "急速杀戮3级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rapid Slaughter (Level 4)",
+    "method": "exact_base_level",
+    "source": "急速杀戮4级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rapid Slaughter (Level 5)",
+    "method": "exact_base_level",
+    "source": "急速杀戮5级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rapid Frenzy (Level 1)",
+    "method": "exact_base_level",
+    "source": "急速狂热1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Frenzy (Level 2)",
+    "method": "exact_base_level",
+    "source": "急速狂热2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Frenzy (Level 3)",
+    "method": "exact_base_level",
+    "source": "急速狂热3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Frenzy (Level 4)",
+    "method": "exact_base_level",
+    "source": "急速狂热4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Frenzy (Level 5)",
+    "method": "exact_base_level",
+    "source": "急速狂热5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shield (Level 1)",
+    "method": "exact_base_level",
+    "source": "护盾1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shield (Level 2)",
+    "method": "exact_base_level",
+    "source": "护盾2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shield (Level 3)",
+    "method": "exact_base_level",
+    "source": "护盾3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agility (Level 1)",
+    "method": "exact_base_level",
+    "source": "敏捷1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agility (Level 2)",
+    "method": "exact_base_level",
+    "source": "敏捷2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agility (Level 3)",
+    "method": "exact_base_level",
+    "source": "敏捷3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agility (Level 4)",
+    "method": "exact_base_level",
+    "source": "敏捷4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agility (Level 5)",
+    "method": "exact_base_level",
+    "source": "敏捷5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agile Movement (Level 1)",
+    "method": "exact_base_level",
+    "source": "敏捷身法1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agile Movement (Level 2)",
+    "method": "exact_base_level",
+    "source": "敏捷身法2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agile Movement (Level 3)",
+    "method": "exact_base_level",
+    "source": "敏捷身法3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agile Movement (Level 4)",
+    "method": "exact_base_level",
+    "source": "敏捷身法4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agile Movement (Level 5)",
+    "method": "exact_base_level",
+    "source": "敏捷身法5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Maximum Attack (Level 1)",
+    "method": "exact_base_level",
+    "source": "极限攻击1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Maximum Attack (Level 2)",
+    "method": "exact_base_level",
+    "source": "极限攻击2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Maximum Attack (Level 3)",
+    "method": "exact_base_level",
+    "source": "极限攻击3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Maximum Attack (Level 4)",
+    "method": "exact_base_level",
+    "source": "极限攻击4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Maximum Attack (Level 5)",
+    "method": "exact_base_level",
+    "source": "极限攻击5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survival First (Level 1)",
+    "method": "exact_base_level",
+    "source": "生存至上1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survival First (Level 2)",
+    "method": "exact_base_level",
+    "source": "生存至上2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survival First (Level 3)",
+    "method": "exact_base_level",
+    "source": "生存至上3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survival First (Level 4)",
+    "method": "exact_base_level",
+    "source": "生存至上4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survival First (Level 5)",
+    "method": "exact_base_level",
+    "source": "生存至上5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Points Expert (Level 1)",
+    "method": "exact_base_level",
+    "source": "积分达人1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Points Expert (Level 2)",
+    "method": "exact_base_level",
+    "source": "积分达人2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Points Expert (Level 3)",
+    "method": "exact_base_level",
+    "source": "积分达人3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Points Expert (Level 4)",
+    "method": "exact_base_level",
+    "source": "积分达人4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Points Expert (Level 5)",
+    "method": "exact_base_level",
+    "source": "积分达人5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Improved Penetration (Level 1)",
+    "method": "exact_base_level",
+    "source": "穿透提升1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Improved Penetration (Level 2)",
+    "method": "exact_base_level",
+    "source": "穿透提升2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Improved Penetration (Level 3)",
+    "method": "exact_base_level",
+    "source": "穿透提升3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Improved Penetration (Level 4)",
+    "method": "exact_base_level",
+    "source": "穿透提升4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Improved Penetration (Level 5)",
+    "method": "exact_base_level",
+    "source": "穿透提升5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EXP Expert (Level 1)",
+    "method": "exact_base_level",
+    "source": "经验达人1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EXP Expert (Level 2)",
+    "method": "exact_base_level",
+    "source": "经验达人2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EXP Expert (Level 3)",
+    "method": "exact_base_level",
+    "source": "经验达人3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EXP Expert (Level 4)",
+    "method": "exact_base_level",
+    "source": "经验达人4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EXP Expert (Level 5)",
+    "method": "exact_base_level",
+    "source": "经验达人5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Focus (Level 1)",
+    "method": "exact_base_level",
+    "source": "聚能1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Focus (Level 2)",
+    "method": "exact_base_level",
+    "source": "聚能2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Focus (Level 3)",
+    "method": "exact_base_level",
+    "source": "聚能3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Focus (Level 4)",
+    "method": "exact_base_level",
+    "source": "聚能4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Focus (Level 5)",
+    "method": "exact_base_level",
+    "source": "聚能5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Device Expert (Level 1)",
+    "method": "exact_base_level",
+    "source": "装置达人1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Device Expert (Level 2)",
+    "method": "exact_base_level",
+    "source": "装置达人2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Device Expert (Level 3)",
+    "method": "exact_base_level",
+    "source": "装置达人3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Device Expert (Level 4)",
+    "method": "exact_base_level",
+    "source": "装置达人4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Device Expert (Level 5)",
+    "method": "exact_base_level",
+    "source": "装置达人5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bounty Expert (Level 1)",
+    "method": "exact_base_level",
+    "source": "赏金达人1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bounty Expert (Level 2)",
+    "method": "exact_base_level",
+    "source": "赏金达人2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bounty Expert (Level 3)",
+    "method": "exact_base_level",
+    "source": "赏金达人3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bounty Expert (Level 4)",
+    "method": "exact_base_level",
+    "source": "赏金达人4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bounty Expert (Level 5)",
+    "method": "exact_base_level",
+    "source": "赏金达人5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Bullet (Level 1)",
+    "method": "exact_base_level",
+    "source": "银子弹1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Bullet (Level 2)",
+    "method": "exact_base_level",
+    "source": "银子弹2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Bullet (Level 3)",
+    "method": "exact_base_level",
+    "source": "银子弹3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Bullet (Level 4)",
+    "method": "exact_base_level",
+    "source": "银子弹4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Bullet (Level 5)",
+    "method": "exact_base_level",
+    "source": "银子弹5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tenacity (Level 1)",
+    "method": "exact_base_level",
+    "source": "顽强1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tenacity (Level 2)",
+    "method": "exact_base_level",
+    "source": "顽强2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tenacity (Level 3)",
+    "method": "exact_base_level",
+    "source": "顽强3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tenacity (Level 4)",
+    "method": "exact_base_level",
+    "source": "顽强4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tenacity (Level 5)",
+    "method": "exact_base_level",
+    "source": "顽强5级",
+    "source_occurrences_in_v155": 1
+  }
+]
