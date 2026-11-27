@@ -1,0 +1,45 @@
+{
+  "byte_exact_original_roundtrips": 405,
+  "comparison_with_batch17": {
+    "changed_files": 1,
+    "changed_rank_fields": 95,
+    "other_changes": 0
+  },
+  "original_queue_accepted": 4573,
+  "original_queue_remaining": 15184,
+  "post_sync_verification": {
+    "copied_files_hash_checked": 392,
+    "packed_decoded_and_hashed": 194
+  },
+  "private_package_directory": "local/v155-f4-private-packed-batch19-20261127/",
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "simple_replacements": 122,
+      "total_replacements": 122
+    },
+    "TGame": {
+      "files": 190,
+      "simple_replacements": 37662,
+      "structured_mission_replacements": 270,
+      "structured_rank_replacements": 95,
+      "total_replacements": 38027
+    }
+  },
+  "rank_fields_staged": 95,
+  "rank_mapping_sha256": "09968d12daf6147d8855318b27d3214146b1fa32a6b20c3693bdae9f26aed25e",
+  "rank_records_matching_schema": 100,
+  "rank_records_observed": 100,
+  "rank_writer_sha256": "14839347b94acdde4605f14facc51eaba191a9f1b4daf6fca7436b68e736b208",
+  "schema": 1,
+  "scope": "private reviewed mission and rank fields plus simple INI, not installed",
+  "scope_limits": [
+    "Only approved rank names in the exact five-field schema and approved mission text in the exact 12-field schema are eligible.",
+    "Other compound fields and binary UI resources remain untranslated.",
+    "Eight invalid F4 containers and two non-plaintext decoded files remain excluded.",
+    "No client files changed; in-game visual QA remains outstanding."
+  ],
+  "structured_mode": "reviewed_ui_fields_v3",
+  "tests_passed": 84,
+  "version": "v155"
+}

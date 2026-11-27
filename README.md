@@ -491,3 +491,7 @@ see `reports/v155-f4-batch17-mission-staging.json`. The uninstalled package is
 
 Batch 18 reviews 95 rank labels; their records are not yet written by the
 current staging tools. See `reports/v155-batch18-rank-staging.json`.
+
+Batch 19 stages 95 reviewed rank names using an opt-in schema-restricted writer.
+See `reports/v155-f4-batch19-rank-staging.json`; the uninstalled package is
+`local/v155-f4-private-packed-batch19-20261127/`.

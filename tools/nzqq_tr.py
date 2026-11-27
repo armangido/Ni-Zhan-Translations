@@ -105,7 +105,7 @@ def extract(root,manifest):
 def mission_field_mappings(glossary, mode="reviewed_mission_fields_v2"):
     """Permit explicitly reviewed batches and reject stale or conflicting mappings."""
     paths=["overrides/v155_ui_manual_batch13.json"]
-    if mode=="reviewed_mission_fields_v2":
+    if mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3"):
         paths.append("overrides/v155_ui_manual_batch16.json")
     elif mode!="reviewed_mission_fields_v1":
         raise ValueError("unsupported structured staging mode")
@@ -120,29 +120,42 @@ def mission_field_mappings(glossary, mode="reviewed_mission_fields_v2"):
         raise ValueError("stale or invalid reviewed mission mapping")
     return approved
 
-def staged_translation(rel,text,glossary,bindings,mission_mappings=None):
+def rank_field_mappings(glossary):
+    approved=load(ROOT/"overrides/v155_ui_manual_batch18.json")
+    if any(glossary.get(source)!=target or not ini.valid(source,target)
+           for source,target in approved.items()):
+        raise ValueError("stale or invalid reviewed rank mapping")
+    return approved
+
+def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_mappings=None):
     changed,simple=ini.replace(text,lambda r:lookup(rel,r,glossary,bindings))
     structured=0
     if mission_mappings is not None and rel=="Config/DefaultUI.ini":
         from formats import structured_missions
         changed,structured=structured_missions.replace(changed,mission_mappings)
+    if rank_mappings is not None and rel=="Config/DefaultUI.ini":
+        from formats import structured_ranks
+        changed,n=structured_ranks.replace(changed,rank_mappings)
+        structured+=n
     return changed,simple,structured
 
-def stage(root,manifest,dest,mission_fields=False):
+def stage(root,manifest,dest,mission_fields=False,rank_fields=False):
     # Only output to a separate, empty staging directory. Never write source.
     if dest.resolve().is_relative_to(root.resolve()) or root.resolve().is_relative_to(dest.resolve()):
         raise ValueError("staging must be outside source")
     if dest.exists() and any(dest.iterdir()): raise ValueError("staging directory must be empty")
     if check(root,manifest): raise ValueError("source manifest mismatch")
+    if rank_fields and not mission_fields: raise ValueError("rank staging requires reviewed mission fields")
     glossary,bindings=dictionary()
     mission_mappings=mission_field_mappings(glossary) if mission_fields else None
+    rank_mappings=rank_field_mappings(glossary) if rank_fields else None
     staged={}
     for rel,info in manifest["files"].items():
         if info["format"]!="plain_ini": continue
         raw=safe_path(root,rel).read_bytes()
         if digest(raw)!=info["sha256"]: raise ValueError("source changed: "+rel)
         text,enc,bom=ini.decode(raw)
-        changed,simple,structured=staged_translation(rel,text,glossary,bindings,mission_mappings)
+        changed,simple,structured=staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings)
         n=simple+structured
         if not n: continue
         output=bom+changed.encode(enc)
@@ -154,7 +167,7 @@ def stage(root,manifest,dest,mission_fields=False):
             staged[rel].update(simple_changes=simple,structured_changes=structured)
     result={"files":staged}
     if mission_fields:
-        result["structured_mode"]="reviewed_mission_fields_v2"
+        result["structured_mode"]="reviewed_ui_fields_v3" if rank_fields else "reviewed_mission_fields_v2"
     save(dest/"staged-manifest.json",result)
     return len(staged)
 
@@ -167,7 +180,9 @@ def main():
         q.add_argument("--version",required=True)
         q.add_argument("--manifest",type=Path)
         if cmd in ("extract","diff","stage"): q.add_argument("--output",type=Path,required=True)
-        if cmd=="stage": q.add_argument("--reviewed-mission-fields",action="store_true")
+        if cmd=="stage":
+            q.add_argument("--reviewed-mission-fields",action="store_true")
+            q.add_argument("--reviewed-rank-fields",action="store_true")
         if cmd in ("apply","restore"):
             q.add_argument("--backup-dir",type=Path,required=True)
             q.add_argument("--approve-plaintext-export",action="store_true")
@@ -235,7 +250,7 @@ def main():
             return 1 if failures else 0
         if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside source")
         if args.cmd=="stage":
-            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields))
+            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields))
         else:
             obj=extract(root,m)
             if args.cmd=="diff": obj["rows"]=[r for r in obj["rows"] if r["state"]!="covered"]

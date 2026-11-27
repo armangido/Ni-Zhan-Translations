@@ -207,3 +207,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **95** rank and grade labels across **190** occurrences. The original queue has **4,573 accepted** and **15,184 remaining**, including 280 format holds. See `reports/v155-review-batch18-coverage.json`.
 - Rebuilt private stage content and both manifests match batch 17 byte-for-byte; the rank labels are not yet staged by the supported writers. The previously verified package remains `local/v155-f4-private-packed-batch17-20261127/`. **83/83 tests pass.** See `reports/v155-batch18-rank-staging.json`.
+
+## Batch 19 — reviewed rank field staging
+
+- Added a separate opt-in rank writer for the `Name` field of the exact observed five-field `.RankInfo` schema. All 100 source records matched; **95 reviewed rank fields** were staged. The earlier structured modes remain reproducible.
+- TGame has **37,662 simple + 270 mission + 95 rank = 38,027 replacements** in 190 files; Engine has 122 in four files. All 405 valid originals round-tripped; all 194 packed files were decoded and hash-checked after sync, and 392 copied artifacts matched. Independent comparison found exactly 95 name changes and no other changes. **84/84 tests pass.** See `reports/v155-f4-batch19-rank-staging.json`.
+- The original review queue remains **4,573 accepted / 15,184 remaining**, including 280 format holds. Current uninstalled package: `local/v155-f4-private-packed-batch19-20261127/`. In-game testing remains outstanding.

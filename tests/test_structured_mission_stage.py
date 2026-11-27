@@ -13,7 +13,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
 import nzqq_tr as tr
 import nzqq_f4_codec as codec
 import pack_private_f4 as packer
-from formats import structured_missions
+from formats import structured_missions, structured_ranks
 
 
 RECORD=(
@@ -74,6 +74,16 @@ class StructuredMissionStageTests(unittest.TestCase):
             with patch.object(tr,'ROOT',repo), self.assertRaisesRegex(ValueError,'stale'):
                 tr.stage(game,manifest,base/'stale',mission_fields=True)
 
+    def test_rank_parser_changes_only_name_and_rejects_other_shapes(self):
+        line='.RankInfo = (Name="一等兵一级",Exp=360,Node="keep",Skill="keep",Level=2)\r\n'
+        approved={'一等兵一级':'Private First Class - Grade One'}
+        expected=line.replace('一等兵一级',approved['一等兵一级'])
+        self.assertEqual(structured_ranks.replace(line,approved),(expected,1))
+        for bad in [line.replace('Exp=360','Exp=no'),line.replace('Level=2','Level=2,Extra=1'),
+                    line.replace('.RankInfo','.Other'),line.replace('Node="keep"','Node="broken')]:
+            self.assertEqual(structured_ranks.replace(bad,approved),(bad,0))
+        self.assertEqual(structured_ranks.replace(line,{'一等兵一级':'bad "quote"'}),(line,0))
+
     def test_mapping_versions_preserve_old_scope_and_reject_conflicts(self):
         with tempfile.TemporaryDirectory() as td:
             repo=Path(td); (repo/'overrides').mkdir()
@@ -95,11 +105,12 @@ class StructuredMissionStageTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             base=Path(td); repo=base/'repo'; src=base/'source'; export=base/'export'
             (repo/'glossary').mkdir(parents=True); (repo/'overrides').mkdir()
-            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
+            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello','一等兵一级':'Private First Class - Grade One'}),encoding='utf-8')
             (repo/'overrides/bindings.json').write_text('[]',encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch13.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch16.json').write_text(json.dumps({}),encoding='utf-8')
-            rel='Config/DefaultUI.ini'; plain=('[UI]\r\n'+RECORD).encode(); packed=codec.encode(plain)
+            (repo/'overrides/v155_ui_manual_batch18.json').write_text(json.dumps({'一等兵一级':'Private First Class - Grade One'}),encoding='utf-8')
+            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; plain=('[UI]\r\n'+RECORD+rank).encode(); packed=codec.encode(plain)
             for root in (src,export): (root/'Config').mkdir(parents=True)
             (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
             ref=base/'reference.json'; digest=lambda b:hashlib.sha256(b).hexdigest()
@@ -114,6 +125,13 @@ class StructuredMissionStageTests(unittest.TestCase):
                 packed_manifest=tr.load(base/'packed/private-f4-manifest.json')
                 self.assertEqual(packed_manifest['structured_mode'],'reviewed_mission_fields_v2')
                 self.assertEqual(packed_manifest['files'][rel]['structured_replacements'],2)
+                tr.stage(export,manifest,base/'rankstage',mission_fields=True,rank_fields=True)
+                packer.pack(src,export,base/'rankstage',ref,base/'rankpacked',verify_all=True)
+                rank_manifest=tr.load(base/'rankpacked/private-f4-manifest.json')
+                self.assertEqual(rank_manifest['structured_mode'],'reviewed_ui_fields_v3')
+                self.assertEqual(rank_manifest['files'][rel]['structured_replacements'],3)
+                self.assertEqual(codec.decode((base/'rankpacked'/rel).read_bytes()),
+                                 (base/'rankstage'/rel).read_bytes())
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
                 stage_manifest['files'][rel]['structured_changes']=1
                 tr.save(base/'stage/staged-manifest.json',stage_manifest)
