@@ -11,8 +11,8 @@
 - 127 outer-whitespace-only fixes applied with provenance. Latest structural validation flags 1,676 glossary phrases; 35,963 pass. Passing structural validation does not prove translation accuracy.
 - 818 v155 files inventoried and verified by SHA-256: 390 F4 containers, 428 binary UI resources, zero plain INI/localization files in scope. No hash mismatches during the independent Windows recheck.
 - Standard-library scanner, simple plaintext INI extraction, exact phrase diff, staging, backup/apply/restore for plaintext-only export trees, candidate binding review.
-- 26 synthetic and historical-data regression tests pass.
-- Plain JSON exchange translation supports exact source mappings, reviewed overrides, content validation and an untranslated/review-only report. 37,325 glossary entries pass strict content checks; 295 exact pairs have reviewed numeric equivalences; 19 remain flagged. Of the strict content passes, 1,362 still fail strict INI serialization checks.
+- 34 synthetic, encryption-fixture, and historical-data regression tests pass.
+- Plain JSON exchange translation supports exact source mappings, reviewed overrides, content validation and an untranslated/review-only report. 37,483 glossary entries pass strict content checks; 295 exact pairs have reviewed numeric equivalences; 19 remain flagged. The 158 newly reviewed v155 mappings all pass strict INI validation.
 - Migration branch published to origin; main remains unchanged pending full format coverage and QA.
 
 ## Subsequent historical content review
@@ -32,21 +32,41 @@
 
 ## Full-catalog offline verification
 
-- All 37,639 historical mapping keys passed through one synthetic JSON exchange: 37,620 covered and 19 correctly withheld. Output identifiers, source text, exact English values and numeric-review markers were checked individually.
+- All 37,797 current mapping keys passed through one synthetic JSON exchange: 37,778 covered and 19 correctly withheld. Output identifiers, source text, exact English values and numeric-review markers were checked individually.
 - Recovered and hash-verified historical mapping-file provenance for all 19 holds. The v143 HUD audit identifies one as Localization/CHT/utgame.cht, TGHUD.KickHelpString, but the historical record is explicitly pending client visual QA.
-- Rechecked the Linux translation workspace and Windows translation-output directories. No newly available v155 plaintext localization export was found.
-- The offline regression suite is complete for the current supported exchange scope. Actual v155 extraction remains dependent on a supported source export.
+- The workspace originally lacked a plaintext export. A subsequent audit located the original F4 utility and a v155 Linux copy at /mnt/media/NiZhan155Version.
+- The read-only F4 export utility has now been recovered and tested on actual v155 containers. See the source-backed extraction section below.
+
+## Source-backed v155 extraction and translation QA
+
+- Recovered the previously used nzqq_decrypt_f4_ini.py with identical SHA-256, and copied it byte-for-byte into tools/. The F4 format uses AES-128 and zlib after the header, not a header-only strip.
+- Used the Linux backup /mnt/media/NiZhan155Version/逆战/ read-only. Exported 382/390 TGame F4 files and 23/23 Engine F4 files to private, Git-ignored local/ paths. Eight tiny TGame F4 containers failed decoder integrity checks. Two other decoded files could not be classified as strict plaintext.
+- Verified all 390 original TGame F4 source hashes against the pre-existing inventory (including the eight invalid payloads). Recorded Engine source hashes in versions/v155/engine-f4-source-manifest.json.
+- Simple INI extraction: TGame **50,185** occurrences (**29,943 covered**, **19,926 missing**, **316 format reviews**); Engine **4,632** occurrences (**112 covered**, **4,520 missing**).
+- Read-only compound field inventory: 83,074 Chinese-bearing occurrences, including 61,994 with existing translation suggestions, 52 numeric-review suggestions and 21,028 missing. These are **not** safely rewritable by the simple INI parser.
+- Reviewed **158 additional exact-source mappings** for UI texts, messages, game terms and model-duration labels. Provenance is in reports/v155-new-mapping-provenance.json.
+- Prepared private deduplicated TGame review queue: **19,757 distinct** missing/review entries, including **2,772** localization/UI priority phrases. Engine editor-only text remains a separate workstream.
+- Read-only staging of the separate plaintext **export only**: 134 TGame files with 29,943 validated replacements; four Engine files with 112 replacements. All unmodified plaintext-export source hashes revalidated. Original game assets untouched.
+- Historical context audit against actual plaintext proposes **22** supplemental v141-v151 mappings; **119** remain unresolved. Proposals are inactive pending QA.
+- Full extraction and candidate counts are in metadata-only reports/v155-f4-coverage.json. Source/translation working files remain ignored under local/.
 
 ## Not complete
 
-- A supported plaintext export from the actual v155 client is not available in the checked translation workspace or the inspected Windows translation-output directories.
-- No v155 source strings were extracted from F4 containers or binary UI assets.
-- The 141 supplemental localization selectors all target F4 containers. They remain historical candidates, not active overrides.
-- Structured compound records and binary UI assets are not processed by the simple plaintext parser; unsupported records are reported.
-- No in-game validation, live-client patch, v155 release tag or merge to main.
+- 19,757 unique TGame review entries still lack complete, accepted English mappings or fail strict format requirements. This is the actual new localization queue, not an inferred historical glossary percentage.
+- Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
+- Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
+- F4 re-encoding/client installation is not implemented or approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
 
 ## Resume
 
-Supply a supported plaintext localization export or JSON exchange catalog from v155, outside the live game installation. Scan it using a separate manifest, run the exact-match candidate audit, then use the diff to review untranslated phrases. Keep the actual client unchanged until an appropriate supported installation method and the owner's explicit apply approval are available.
+Continue translating source strings in the private deduplicated
+local/v155-f4-plaintext-complete/TGame-ui-review-queue-final.json,
+then the gameplay/item queue. Preserve exact Chinese source keys and formatting;
+validate each reviewed translation against the original exported value. Use
+tools/nzqq_tr.py diff and read-only staging for checks.
 
-The original handoff is unchanged. This progress report records completed work and outstanding limitations rather than marking the translation itself complete.
+Only after a verified installation path exists and the owner explicitly
+approves applying to the client should actual game files be changed. Verify
+backup and restoration before any release QA.
+
+The original handoff remains the scope and safety reference.

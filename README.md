@@ -37,13 +37,47 @@ An entry can optionally supply all four context fields: file, section, key and o
 
 The results distinguish covered, missing, review, review_historical_context and not_chinese rows. The JSON exchange recognizes exact reviewed numeric equivalences in overrides/content-reviewed-numbers.json (for example, translated dates and Chinese numerals); approval is limited to the exact source and English pair and does not relax the INI writer. Literal percent signs and named and positional format tokens are checked. A recognized ItemText-only JSON list may be accepted only when every non-label field and its original serialized structure remain unchanged. Only covered rows receive an English value; flagged rows carry suggestions for review. Reviewed numeric equivalences carry an explicit validation marker. Unresolved context-dependent strings are documented in reports/catalog-context-holds.json, with the evidence required before acceptance. These are not automatically translated. Input SHA-256 is recorded. No resource container is rewritten. Keep exchanged source strings and resulting working documents outside Git.
 
-## Archived F4 INI export utility
+## Verified F4 exporter (read-only v155 Linux copy)
 
-`tools/nzqq_decrypt_f4_ini.py` is a byte-for-byte copy of the existing local read-only export utility from `af decrypt`. The script contains the game-specific fixed F4 key and uses Windows CNG or the OpenSSL command on Linux. It only reads source files and creates separate output files; it does not re-encrypt or patch source assets.
+The preserved tools/nzqq_decrypt_f4_ini.py is a byte-for-byte copy of the
+prior local utility from af decrypt. Its F4 reader uses a fixed game key,
+AES-128 and zlib: removing the four F4 header bytes alone does **not** produce
+text. The original utility exports individual .ini files only. A separate
+tools/export_f4_localizations.py wrapper also handles .cht, .int, and .loc
+inside Config/ and Localization/. It verifies the original TGame hashes
+against versions/v155/manifest.json, decodes to a separate directory,
+verifies written bytes and records malformed F4 inputs. **Neither tool
+writes to the client installation.**
 
-    python tools/nzqq_decrypt_f4_ini.py --help
+For a fresh export on the Linux server, choose a *new empty* private
+destination; /local/ is Git-ignored:
 
-Always supply `--output` pointing to a **directory outside this Git repository**. Do not commit exported/decrypted INIs, even as test fixtures. The standalone exporter is not integrated with the translation staging/apply workflow; verify output format and version before translation.
+    SRC="/mnt/media/NiZhan155Version/逆战"
+    OUT="local/v155-export-new"
+    python tools/export_f4_localizations.py --source "$SRC/TGame" --output "$OUT/TGame" --reference-manifest versions/v155/manifest.json
+    python tools/export_f4_localizations.py --source "$SRC/Engine" --output "$OUT/Engine" --reference-manifest versions/v155/engine-f4-source-manifest.json
+
+The standalone exporter writes beside the script unless --output is given.
+Always specify a private destination and never commit decrypted contents.
+
+Scan the **separate plaintext export** instead of the protected source:
+
+    python tools/nzqq_tr.py scan --game-dir "$OUT/TGame" --version v155 --manifest "$OUT/TGame-manifest.json"
+    python tools/nzqq_tr.py verify --game-dir "$OUT/TGame" --version v155 --manifest "$OUT/TGame-manifest.json"
+    python tools/nzqq_tr.py extract --game-dir "$OUT/TGame" --version v155 --manifest "$OUT/TGame-manifest.json" --output "$OUT/TGame-extracted.json"
+    python tools/nzqq_tr.py diff --game-dir "$OUT/TGame" --version v155 --manifest "$OUT/TGame-manifest.json" --output "$OUT/TGame-diff.json"
+
+To find Chinese text inside compound item and gameplay records without
+guessing at a writer, build a **read-only field inventory** and
+deduplicated review queue:
+
+    python tools/audit_structured_strings.py --export-root "$OUT/TGame" --extracted "$OUT/TGame-extracted.json" --output "$OUT/TGame-structured-candidates.json"
+    python tools/build_v155_review_queue.py --simple "$OUT/TGame-extracted.json" --structured "$OUT/TGame-structured-candidates.json" --output "$OUT/TGame-review-queue.json" --ui-output "$OUT/TGame-ui-review-queue.json"
+
+An eligible subset of simple INI values can be staged separately with the
+existing stage command, but compound structures, unknown encodings and
+binary UI assets are never rewritten by this pipeline. Never treat a
+candidate-only field suggestion as safe for direct replacement.
 
 ## Translate authorized plaintext exports
 
@@ -72,8 +106,36 @@ Test the workflow with synthetic fixtures:
 
     python -m unittest discover -s tests -v
 
-## v155 status
+## v155 status (Linux F4 export, 2026-11-27)
 
-The actual Windows client inventory is in versions/v155/manifest.json: 390 F4 containers and 428 binary UI resources. No ordinary plaintext INI/localization resources were found within the inventory scope. Extraction and translation coverage of these formats are not established. Use supported plaintext localization exports for further translation work. No v155 game resource has been modified, and no v155 release tag has been created. reports/v155-translation-readiness.json records glossary and selector eligibility; this is not a count of v155 translations actually applied.
+The original v155 installation remains protected: 390 TGame F4 resources
+and 428 binary UI resources are inventoried in versions/v155/manifest.json.
+Using the recovered decoder on the read-only Linux copy, 382 of 390 TGame
+F4 inputs and all 23 additional Engine F4 inputs were exported. Eight
+very small TGame containers failed decoder integrity checks; two additional
+decoded files did not pass strict plaintext classification. The separate
+plaintext exports are under ignored local/ and **are not committed**.
 
-Do not commit game files, extracted resource contents, plaintext exports, backups, or staged files. Commit only mappings, reviewed selectors, hash-only manifests, synthetic tests and documentation. Keep local output in ignored directories.
+Current simple INI audit for TGame: 50,185 source occurrences, including
+29,943 safely matched translations, 19,926 missing, and 316 requiring review.
+A read-only scan of structured fields found 83,074 additional Chinese text
+occurrences; 61,994 match current glossary translations, 52 have reviewed
+numeric-equivalence suggestions, and 21,028 still need translations.
+Do not count these compound records as patchable. Engine has another
+4,632 parsed rows, mostly editor localization rather than game UI.
+
+The exact-source review queue has 19,757 unique missing/review phrases
+after deduplication. 158 v155-discovered translations have been reviewed
+as exact-source mappings in glossary/v155-reviewed.json. Read-only private
+staging produced 29,943 replacements in 134 separate TGame files and 112
+replacements in four Engine files; source hashes still match. See
+reports/v155-f4-coverage.json for metadata-only details.
+
+The Linux game copy, installed Windows client and original F4 inputs were
+not patched. This workflow does not re-encrypt F4 resources or install
+changes into the client. In-game UI QA, binary UI extraction, remaining
+translations and a v155 release tag are still outstanding.
+
+Do not commit game files, decrypted resource contents, plaintext exports,
+backups, private review queues or staged data. Commit only reviewed
+exact-source mappings, audit utilities/tests and hash-only metadata.
