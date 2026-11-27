@@ -225,3 +225,9 @@ The original handoff remains the scope and safety reference.
 - Added **179** exact-source translations covering **372** occurrences. The original queue has **4,859 accepted** and **14,898 remaining**, including 280 format holds. See `reports/v155-review-batch21-coverage.json`.
 - The private package contains **190 TGame files / 38,720 replacements** (including 270 mission and 95 rank fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 194 packed files were decoded and hash-checked after sync, and 392 copied artifacts matched. Independent comparison found exactly 372 new simple replacements and no unrelated changes. **84/84 tests pass.** See `reports/v155-f4-batch21-staging.json`.
 - Current uninstalled package: `local/v155-f4-private-packed-batch21-20261127/`. In-game testing remains outstanding.
+
+## Batch 22 — gameplay descriptions
+
+- Added **148** exact-source translations covering **285** occurrences. The original queue has **5,007 accepted** and **14,750 remaining**, including 280 format holds. See `reports/v155-review-batch22-coverage.json`.
+- The private package contains **191 TGame files / 39,005 replacements** (including 270 mission and 95 rank fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 195 packed files were decoded and hash-checked after sync, and 394 copied artifacts matched. Independent comparison found exactly 285 new simple replacements and no unrelated changes. **84/84 tests pass.** See `reports/v155-f4-batch22-staging.json`.
+- Current uninstalled package: `local/v155-f4-private-packed-batch22-20261127/`. In-game testing remains outstanding.
