@@ -313,6 +313,23 @@ See `reports/v155-review-batch7-coverage.json` and
 `reports/v155-f4-batch7-staging.json`. Client installation and in-game visual
 QA remain separate and were not performed.
 
+## Batch 8 — ranked-match prompts
+
+Reviewed **105** exact-source ranked, matchmaking and clan-match messages,
+using the existing glossary's game-mode names where available. Their source
+provenance is in `reports/v155-ui-reviewed-batch8-provenance.json`.
+
+The original queue now has **3,276 accepted**, **16,201 unaccepted**, and
+**280 strict-format holds**, leaving **16,481** to review. The refreshed private
+package at `local/v155-f4-private-packed-batch8-20261127/` contains **188
+TGame files / 35,157** simple-INI replacements and **4 Engine files / 122**
+replacements. All **405** valid original F4 containers reproduced byte-for-byte.
+An independent stage comparison found exactly **105 changed lines** in
+`TGMatchUI.cht` and no other changes since batch 7. See
+`reports/v155-review-batch8-coverage.json` and
+`reports/v155-f4-batch8-staging.json`. The package is not installed and has
+not been visually tested in-game.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:
