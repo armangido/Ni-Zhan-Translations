@@ -202,3 +202,8 @@ The original handoff remains the scope and safety reference.
 - The opt-in mission writer now includes the separately reviewed batch 16 allowlist, while retaining the earlier v1 mode for historical packages. The exact 12-field record schema and two text-field restriction are unchanged. **108** additional reviewed mission fields across **53** sources are staged.
 - TGame contains **37,662 simple + 270 structured = 37,932 replacements** in 190 files; Engine contains 122 replacements in four files. All 405 valid originals round-tripped; all 194 packed files were decoded and hash-checked after sync, and 392 copied artifacts matched. Independent comparison found exactly 108 mission field substitutions and no other changes. **83/83 tests pass.** See `reports/v155-f4-batch17-mission-staging.json`.
 - The original queue remains **4,478 accepted / 15,279 remaining**, including 280 format holds. Current uninstalled package: `local/v155-f4-private-packed-batch17-20261127/`. In-game testing remains outstanding.
+
+## Batch 18 — rank labels
+
+- Reviewed **95** rank and grade labels across **190** occurrences. The original queue has **4,573 accepted** and **15,184 remaining**, including 280 format holds. See `reports/v155-review-batch18-coverage.json`.
+- Rebuilt private stage content and both manifests match batch 17 byte-for-byte; the rank labels are not yet staged by the supported writers. The previously verified package remains `local/v155-f4-private-packed-batch17-20261127/`. **83/83 tests pass.** See `reports/v155-batch18-rank-staging.json`.
