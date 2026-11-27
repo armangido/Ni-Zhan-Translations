@@ -249,3 +249,9 @@ The original handoff remains the scope and safety reference.
 - Added **118** exact-source translations covering **236** occurrences. The original queue has **5,295 accepted** and **14,462 remaining**, including 280 format holds. See `reports/v155-review-batch25-coverage.json`.
 - The private package contains **193 TGame files / 39,585 replacements** (including 270 mission and 95 rank fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 197 packed files were decoded and hash-checked after sync, and 398 copied artifacts matched. Independent comparison found exactly 236 new simple replacements and no unrelated changes. **84/84 tests pass.** See `reports/v155-f4-batch25-staging.json`.
 - Current uninstalled package: `local/v155-f4-private-packed-batch25-20261127/`. In-game testing remains outstanding.
+
+## Batch 26 — source wording correction
+
+- Corrected one gameplay parameter description: it specifies how many times a unit can deal damage, not how many times it can receive damage. Both staged occurrences were updated; the acceptance count is unchanged.
+- All 405 valid originals round-tripped, 197 packed files were decoded and hash-checked after sync, and 398 copied artifacts matched. Independent comparison found precisely two corrected occurrences and no other changes. **84/84 tests pass.** See `reports/v155-f4-batch26-correction.json`.
+- Current uninstalled package: `local/v155-f4-private-packed-batch26-20261127/`; the original queue remains **5,295 accepted / 14,462 remaining**, including 280 format holds.

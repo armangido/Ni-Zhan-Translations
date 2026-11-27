@@ -1,7 +1,7 @@
 {
   "-15473;负值为向下发射，正值向上": "-15473;Negative values fire downward, positive values upward",
   "-15;摄像机X偏移": "-15;Camera X offset",
-  "-1;单个单位能伤害的最大次数，-1为无限次": "-1;Maximum number of times one unit can be damaged; -1 means unlimited",
+  "-1;单个单位能伤害的最大次数，-1为无限次": "-1;Maximum number of times one unit can deal damage; -1 means unlimited",
   "-1;对同一目标能造成伤害的次数-1": "-1;Number of times damage can be dealt to the same target -1",
   "-27;主动波目标地点离人物前方距离的Z轴调整参数": "-27;Z-axis adjustment for the active wave target position's distance in front of the character",
   "-5000;Z技能召唤位置偏移": "-5000;Z skill summon position offset",

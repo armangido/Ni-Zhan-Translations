@@ -14,7 +14,7 @@
     "source_occurrences_in_v155": 2
   },
   {
-    "english": "-1;Maximum number of times one unit can be damaged; -1 means unlimited",
+    "english": "-1;Maximum number of times one unit can deal damage; -1 means unlimited",
     "exact_comment_source": "单个单位能伤害的最大次数，-1为无限次",
     "method": "curated_parameter_comment",
     "source": "-1;单个单位能伤害的最大次数，-1为无限次",

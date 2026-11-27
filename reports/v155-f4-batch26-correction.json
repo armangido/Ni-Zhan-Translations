@@ -1,0 +1,37 @@
+{
+  "byte_exact_original_roundtrips": 405,
+  "comparison_with_batch25": {
+    "changed_files": 1,
+    "corrected_occurrences": 2,
+    "other_changes": 0
+  },
+  "corrected_occurrences": 2,
+  "corrected_source_count": 1,
+  "correction": "Clarified that the unit deals damage rather than receives it.",
+  "original_queue_accepted": 5295,
+  "original_queue_remaining": 14462,
+  "post_sync_verification": {
+    "copied_files_hash_checked": 398,
+    "packed_decoded_and_hashed": 197
+  },
+  "private_package_directory": "local/v155-f4-private-packed-batch26-20261127/",
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "reviewed_replacements": 122
+    },
+    "TGame": {
+      "files": 193,
+      "reviewed_replacements": 39585
+    }
+  },
+  "schema": 1,
+  "scope": "source translation correction, private staging",
+  "scope_limits": [
+    "Other compound fields and binary UI resources remain untranslated.",
+    "Eight invalid F4 containers and two non-plaintext decoded files remain excluded.",
+    "No client files changed; in-game visual QA remains outstanding."
+  ],
+  "tests_passed": 84,
+  "version": "v155"
+}

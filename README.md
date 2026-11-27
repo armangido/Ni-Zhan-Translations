@@ -519,3 +519,7 @@ See `reports/v155-f4-batch24-staging.json`; the uninstalled package is
 Batch 25 adds 118 reviewed gameplay translations across 236 occurrences.
 See `reports/v155-f4-batch25-staging.json`; the uninstalled package is
 `local/v155-f4-private-packed-batch25-20261127/`.
+
+Batch 26 corrects a damage-count description; see
+`reports/v155-f4-batch26-correction.json`. The uninstalled package is
+`local/v155-f4-private-packed-batch26-20261127/`.
