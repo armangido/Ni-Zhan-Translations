@@ -495,3 +495,7 @@ current staging tools. See `reports/v155-batch18-rank-staging.json`.
 Batch 19 stages 95 reviewed rank names using an opt-in schema-restricted writer.
 See `reports/v155-f4-batch19-rank-staging.json`; the uninstalled package is
 `local/v155-f4-private-packed-batch19-20261127/`.
+
+Batch 20 adds 107 reviewed gameplay translations across 321 occurrences.
+See `reports/v155-f4-batch20-staging.json`; the uninstalled package is
+`local/v155-f4-private-packed-batch20-20261127/`.
