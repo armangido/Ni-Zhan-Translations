@@ -239,7 +239,7 @@ the source's literal `//` comment separators.
 - Reproducible metadata:
   reports/v155-numeric-reviewed-batch5-summary.json
 
-**Current acceptance audit:** reports/v155-review-batch5-coverage.json.
+**Batch-5 acceptance snapshot:** reports/v155-review-batch5-coverage.json.
 Of the original 19,757 distinct v155 source strings, **2,745** have
 validated accepted English, **280** have historic strict-format holds,
 and **16,732** remain unaccepted, leaving **17,012 for review**.
@@ -265,6 +265,33 @@ The isolated package has **NOT** been installed and has not had in-game
 visual QA. The source, model and private F4 files remain ignored by Git.
 The client installation and original protected resources were untouched.
 The stage is safe to audit, not a production-ready translation release.
+
+## Batch 6 — interface and matchmaking messages
+
+Reviewed **237** further source-exact localization messages, primarily for
+connection errors, friends, inventory, settings and ranked matchmaking. Each
+occurs once in the original v155 review queue. The new mappings and per-source
+provenance are in `glossary/v155-ui-reviewed-batch6.json` and
+`reports/v155-ui-reviewed-batch6-provenance.json`; machine-only suggestions
+remain inactive. The manual review gate also preserves additional bare runtime
+substitution names, including `PropName`, with a negative regression test.
+
+The original 19,757-source queue now has **2,982 accepted**, **16,495 without
+an accepted translation** and **280 strict-format holds**. See
+`reports/v155-review-batch6-coverage.json`. Accepted entries can include
+candidate-only compound fields and do not imply complete UI coverage.
+
+The independently checked batch-6 private package is at
+`local/v155-f4-private-packed-batch6-20261127/`. It contains **188 TGame**
+files with **34,863 simple-INI replacements**, and **4 Engine** files with
+**122 replacements**. All **382 TGame and 23 Engine** original containers
+were reproduced byte-for-byte. Comparing batch-5 and batch-6 plaintext
+stages found exactly **237 changed lines** in two localization files and no
+other changes. See `reports/v155-f4-batch6-staging.json`.
+
+No client files were installed or modified, and in-game visual QA is still
+required. Some queued dotted values appear to contain UI control identifiers;
+their behavior remains unverified, so this pass does not translate them.
 
 ## Translate authorized plaintext exports
 

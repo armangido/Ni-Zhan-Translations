@@ -10,6 +10,7 @@ from formats import ini,catalog
 import v155_numeric_comment_review as number
 import v155_review_manual_catalog as ui
 import v155_source_review_coverage as coverage
+from v155_snapshot_helper import batch5_glossary
 
 
 class Batch4ReviewTests(unittest.TestCase):
@@ -18,7 +19,7 @@ class Batch4ReviewTests(unittest.TestCase):
         root=tr.ROOT
         cls.queue=tr.load(root/"drafts/v155-offline-mt-candidates.json")
         cls.original_sources={x["source"]:x for x in cls.queue["entries"]}
-        cls.glossary,_=tr.dictionary()
+        cls.glossary=batch5_glossary()
         cls.number_lexicon=tr.load(root/"overrides/v155_numeric_comment_terminology.json")
         cls.number_gloss=tr.load(root/"glossary/v155-numeric-reviewed.json")
         cls.number_prov=tr.load(root/"reports/v155-numeric-reviewed-provenance.json")

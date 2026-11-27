@@ -97,9 +97,18 @@
 - Published only the metadata report **reports/v155-f4-batch5-staging.json**. All decrypted/packed resource bytes, game assets, machine models and private source inventories remain Git-ignored; no Windows client files, game binaries or original F4 resources were modified or installed.
 - This is a **validated private staging package, not a release**. Compound record fields, binary UI resources and visual QA still require further work.
 
+## Batch 6 — reviewed interface messages, 2026-11-27
+
+- Independently reviewed **237** exact-source interface messages covering connection failures, friends, inventory, settings and ranked matchmaking. All have source/number/format validation and provenance in `reports/v155-ui-reviewed-batch6-provenance.json`.
+- Added a fail-closed manual-review check for additional bare substitution identifiers. A regression demonstrated the old gate accepted a missing `PropName`; it now rejects missing or changed tokens. A scan of the prior active glossary found no mismatches for the newly recognized names.
+- The fixed original queue now has **2,982 accepted**, **16,495 unaccepted**, and **280 strict-format holds**: **16,775 remaining**. The active glossary has **40,779 keys**. The fresh extraction and structured inventory reproduce these queue totals.
+- The private batch-6 plaintext stage has **188 TGame files / 34,863 replacements** and **4 Engine files / 122 replacements**. The packed stage reproduces all **405/405** valid originals byte-for-byte and verifies every staged replacement. Comparison with batch 5 found exactly **237 changed lines**, in `TGMatchUI.cht` (30) and `UTGameUI.cht` (207), with no other line changes. Metadata: `reports/v155-f4-batch6-staging.json`.
+- The **65-test Linux regression suite passes**. Private stages are under `local/v155-f4-staged-batch6-20261127/` and `local/v155-f4-private-packed-batch6-20261127/`; the refreshed private review queue is under `local/v155-f4-reviewed-batch6-20261127/`. The client and original protected resources were not modified or installed.
+- Several queued dotted values appear to be UI control identifiers. Their runtime use is not established, so they were left unchanged rather than translating their apparent labels.
+
 ## Not complete
 
-- The **latest** acceptance audit has **17,012 TGame entries** needing review (16,732 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
+- The **latest** acceptance audit has **16,775 TGame entries** needing review (16,495 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
 - Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
@@ -107,10 +116,10 @@
 ## Resume
 
 Continue semantic checks using the **latest** reproducible acceptance report
-reports/v155-review-batch5-coverage.json and the source/draft queue at
+reports/v155-review-batch6-coverage.json and the source/draft queue at
 drafts/v155-offline-mt-candidates.json. Continue exact-source reviews in UI,
 item and gameplay groups, without promoting machine-generated entries.
-The batch-5 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
+The batch-6 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
 Prioritize 303 collision/hallucination alerts, 912 strict-format holds, and
 game-specific item names. Preserve exact Chinese source keys, literal
 identifiers, placeholders, punctuation and numeric values. Only promote

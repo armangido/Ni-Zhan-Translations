@@ -8,6 +8,7 @@ import nzqq_tr as tr
 from formats import ini,catalog
 import v155_numeric_comment_review as comment
 import v155_source_review_coverage as coverage
+from v155_snapshot_helper import batch5_glossary
 
 
 class NumericBatch5Tests(unittest.TestCase):
@@ -18,7 +19,7 @@ class NumericBatch5Tests(unittest.TestCase):
         cls.terms=tr.load(tr.ROOT/"overrides/v155_numeric_comment_terminology_batch5.json")
         cls.new=tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch5.json")
         cls.provenance=tr.load(tr.ROOT/"reports/v155-numeric-reviewed-batch5-provenance.json")
-        cls.glossary,_=tr.dictionary()
+        cls.glossary=batch5_glossary()
 
     def test_all_645_source_pairs_are_exact_and_token_safe(self):
         self.assertEqual(len(self.new),645)

@@ -1,0 +1,20 @@
+"""Build the historical batch-5 glossary without future additions."""
+import nzqq_tr as tr
+
+
+BATCH5_FILES = (
+    "catalog.json", "items.json", "ui.json", "v155-composed-levels.json",
+    "v155-composed-reviewed.json", "v155-numeric-reviewed-batch5.json",
+    "v155-numeric-reviewed.json", "v155-reviewed.json",
+    "v155-ui-reviewed-batch4.json",
+)
+
+
+def batch5_glossary():
+    result = {}
+    for name in BATCH5_FILES:
+        entries = tr.load(tr.ROOT / "glossary" / name)
+        if result.keys() & entries.keys():
+            raise ValueError("duplicate source in historical glossary")
+        result.update(entries)
+    return result

@@ -1,0 +1,70 @@
+{
+  "baseline_batch5_report_sha256": "19c3186d1850dabfb7f83e4292bfa660e418d706ee362bb0a0c46d0d3d90036c",
+  "comparison_with_batch5": {
+    "changed_files": 2,
+    "changes_by_file": {
+      "Localization/CHT/TGMatchUI.cht": 30,
+      "Localization/CHT/UTGameUI.cht": 207
+    },
+    "new_lines": 237,
+    "other_lines_changed": 0
+  },
+  "input_manifest_sha256": "7f8a298265305af46f7d12ee8754ac3bec27ad191f5b70bbbfb893122796792c",
+  "original_queue_accepted": 2982,
+  "original_queue_remaining": 16775,
+  "private_repacked": {
+    "Engine": {
+      "byte_exact_original_roundtrips": 23,
+      "files": 4,
+      "private_f4_bytes": 99024,
+      "reviewed_replacements": 122,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    },
+    "TGame": {
+      "byte_exact_original_roundtrips": 382,
+      "files": 188,
+      "private_f4_bytes": 2286336,
+      "reviewed_replacements": 34863,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    }
+  },
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "replacement_occurrences": 122
+    },
+    "TGame": {
+      "files": 188,
+      "replacement_occurrences": 34863
+    }
+  },
+  "review_coverage_sha256": "dbb43d5111b2b801a4f6317e063e9dfdbb4c94f9c9205b49c6038bcc81ca435e",
+  "reviewed_batch6_pairs": 237,
+  "reviewed_batch6_source_occurrences": 237,
+  "schema": 1,
+  "scope": "private reviewed simple-INI staging, not installed",
+  "scope_limits": [
+    "F4 files that fail decoder integrity checks are excluded.",
+    "Two decrypted TGame files fail strict plaintext classification.",
+    "Compound quoted Chinese fields are candidate-only; no structured-value writer.",
+    "428 binary UI resources in the original inventory were not decoded or patched.",
+    "No game installation or original F4 source files were modified.",
+    "No in-game visual QA or release tag."
+  ],
+  "simple_ini": {
+    "Engine": {
+      "covered": 122,
+      "missing": 4510
+    },
+    "TGame": {
+      "covered": 34863,
+      "missing": 15006,
+      "review": 316
+    }
+  },
+  "verified_export_files": {
+    "Engine": 23,
+    "TGame": 382
+  },
+  "version": "v155"
+}
