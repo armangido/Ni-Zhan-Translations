@@ -56,7 +56,10 @@ def compose(queue,glossary):
     methods={}
     for row in queue["entries"]:
         source=row["source"]
-        if source in glossary or row["classification"]!="missing":
+        # Also accept the public, mapping-only original draft queue, whose
+        # rows use original_status rather than classification.
+        status=row.get("classification",row.get("original_status"))
+        if source in glossary or status!="missing":
             continue
         options={out for _,out in candidates(source,glossary)}
         if len(options)!=1:

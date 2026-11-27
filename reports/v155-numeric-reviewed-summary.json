@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 874,
+    "existing_exact_parameter_comment": 48
+  },
+  "distinct_comment_labels_used": 151,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 922,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "3c6b7417295584894701776e02a4b9007182ac5fe5d14664befab8ffd30bc4c9",
+  "terms_in_lexicon": 144,
+  "top_comment_counts": {
+    "伤害": 49,
+    "伤害值": 50,
+    "伤害范围": 17,
+    "伤害间隔": 16,
+    "冷却时间": 14,
+    "减速时间": 10,
+    "技能CD": 25,
+    "技能持续时间": 18,
+    "持续时间": 24,
+    "普攻伤害": 11,
+    "最大速度": 11,
+    "每次的伤害数值": 11,
+    "爆炸伤害": 17,
+    "爆炸范围": 14,
+    "生命周期": 24,
+    "追击距离": 11,
+    "速度": 25,
+    "重击伤害": 15,
+    "重力": 10,
+    "飞行加速度": 11
+  },
+  "total_source_occurrences": 2317,
+  "version": "v155"
+}

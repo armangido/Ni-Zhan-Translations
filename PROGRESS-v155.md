@@ -64,22 +64,34 @@
 - Source-backed accepted-translation queue is now **18,816 distinct** outstanding entries (18,536 missing and 280 previously translated but strict-format flagged), including 2,684 localization/UI-priority strings. This is the number awaiting accepted English, not the number lacking a machine draft.
 - Reviewed-only simple-INI coverage is now **30,341 of 50,185** TGame source occurrences; 19,528 are still missing and 316 require strict-format review. Read-only compound-field inventory has 19,284 unmatched Chinese strings among 83,074 occurrences.
 - Current verified private F4 staged outputs: **137 TGame F4 files**, 30,341 reviewed simple INI substitutions, and **4 Engine F4 files**, 112 substitutions. The 405 original valid F4 files still reproduce exactly and source hash checks passed; the live client was not modified.
-- 46 regression tests now cover the original F4 codec and private staging, the exact glossary, source-preserving offline NMT, safe compositional mapping, and full-machine-draft coverage.
+- This earlier Linux pass had 46 regression tests for source preservation, F4 coding and offline draft checks. The newer Windows fallback suite is reported below; three tests are platform-dependent and skipped there.
 - The model binaries and private decoded resource text are not committed to GitHub; only mapping-only datasets, Python tools, metadata, and synthetic tests are tracked.
+
+## Additional exact-source review — Windows fallback, 2026-11-27
+
+- The Linux NiZhanTest connector was disconnected during this pass; the GitHub repository was checked out to a separate Windows review workspace. No decrypted Linux resource or game installation was accessed or changed.
+- Added **922** safely reconstructed numeric gameplay-comment translations using 144 curated Chinese parameter terms plus 48 exact existing-glossary labels. Each new English pair retains its original number and entire semicolon/comment prefix exactly, with 2,317 source occurrences covered. See overrides/v155_numeric_comment_terminology.json, glossary/v155-numeric-reviewed.json, and reports/v155-numeric-reviewed-provenance.json.
+- Independently checked **237** exact Chinese UI/item/mission/ability phrases, 3,575 source occurrences. Two drafted candidates were excluded because their source strings were not in the original 19,757-entry queue. All accepted texts preserve numeric signatures, dynamic identifiers and markup. See overrides/v155_ui_manual_batch4.json and glossary/v155-ui-reviewed-batch4.json.
+- **1,159 new accepted source pairs** in this pass, covering **5,892 occurrences**. Original machine translations were not promoted automatically.
+- Current active glossary total is **39,897 keys** (historical mappings plus all validated v155 additions).
+- On the fixed original 19,757-source queue: **2,100 accepted**, **280 strict-format review holds** and **17,377 not yet accepted**, giving **17,657 remaining**. This exact-source acceptance count excludes machine-only suggestions; see reports/v155-review-batch4-coverage.json.
+- The original Linux-only **137 TGame + 4 Engine private F4 staging package is not yet rebuilt** with these 1,159 additional translations. Its earlier 30,341 / 112 simple-INI substitution counts are historical, not new coverage claims. Re-run Linux extraction/diff/stage/pack with verified source hashes when the server reconnects; no installed client changes.
+- Full suite: **56 regression cases, 3 platform-dependent skips on Windows**; verified original Git blob byte-for-byte integrity to avoid Windows CRLF conversion affecting checksums.
 
 ## Not complete
 
-- 18,816 unique TGame entries still lack accepted, semantically reviewed English or have strict-format problems. Every one has an offline draft candidate, but that draft is not the final translation and may be inaccurate.
+- The **latest** acceptance audit has 17,657 TGame entries needing review (17,377 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
 - Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
 
 ## Resume
 
-Continue semantic quality checks using the private accepted-translation
-queue local/v155-reviewed-full-20261127/TGame-ui-review-queue.json
-and the complete mapping-only offline drafts in
-drafts/v155-offline-mt-candidates.json, then the gameplay/item strings.
+Continue semantic checks using the **latest** reproducible acceptance report
+reports/v155-review-batch4-coverage.json and the source/draft queue at
+drafts/v155-offline-mt-candidates.json. Continue exact-source reviews in UI,
+item and gameplay groups, without promoting machine-generated entries.
+Re-run Linux private staging only after the Linux connector is restored.
 Prioritize 303 collision/hallucination alerts, 912 strict-format holds, and
 game-specific item names. Preserve exact Chinese source keys, literal
 identifiers, placeholders, punctuation and numeric values. Only promote

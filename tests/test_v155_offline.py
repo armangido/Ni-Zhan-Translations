@@ -122,7 +122,14 @@ class MTUtilityTests(unittest.TestCase):
         self.assertEqual(len({x["source"] for x in draft["entries"]}),19757)
         self.assertTrue(all(isinstance(x["english"],str) and x["english"] for x in draft["entries"]))
         self.assertEqual(len(preview),manifest["preview_strict_count"])
-        self.assertFalse(set(preview)&set(existing))
+        # The preview is historical; newer entries may be adopted only via
+        # separately validated exact-source review, not by importing the NMT preview.
+        new_reviews=set(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch4.json"))
+        for source in set(preview)&set(existing):
+            self.assertIn(source,new_reviews)
+            self.assertTrue(ini.valid(source,existing[source]))
+            self.assertIsNone(catalog.assess(source,existing[source]))
         self.assertEqual(dict(Counter(x["status"] for x in draft["entries"])),manifest["statuses"])
         self.assertEqual(manifest["held_for_review"],19757-len(preview)-manifest["previously_reviewed_count"])
         for src,dst in preview.items():
@@ -152,9 +159,14 @@ class MTUtilityTests(unittest.TestCase):
         self.assertEqual(report["source_pairs_examined"],len(baseline["entries"]))
         self.assertEqual(report["original_draft_sha256"],
                          tr.filehash(tr.ROOT/"drafts/v155-offline-mt-candidates.json"))
+        new_reviews=set(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch4.json"))
         for row in rows:
             source=row["source"]
-            self.assertNotIn(source,existing)
+            if source in existing:
+                # Prior machine revisions remain unreviewed; any later
+                # accepted value has independent exact-source provenance.
+                self.assertIn(source,new_reviews)
             self.assertEqual(bysource[source]["english"],row["previous_english"])
             self.assertTrue(row["rules"])
             self.assertEqual(row["semantic_status"],"UNREVIEWED MACHINE DRAFT")

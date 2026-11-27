@@ -1,0 +1,6456 @@
+[
+  {
+    "english": "-0.05;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "-0.05;伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-300;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "-300;飞行加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-800;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "-800;飞行加速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.000000;//Base vertical bullet spread (crouching)",
+    "exact_comment_source": "垂直子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base vertical bullet spread (standing still)",
+    "exact_comment_source": "垂直子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base vertical bullet spread (moving fast)",
+    "exact_comment_source": "垂直子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base vertical bullet spread (moving slowly)",
+    "exact_comment_source": "垂直子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base vertical bullet spread (jumping)",
+    "exact_comment_source": "垂直子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Vertical bullet spread change per update (crouching)",
+    "exact_comment_source": "垂直子弹散射每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射每次修改值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Vertical bullet spread change per update (standing still)",
+    "exact_comment_source": "垂直子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Vertical bullet spread change per update (moving fast)",
+    "exact_comment_source": "垂直子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Vertical bullet spread change per update (moving slowly)",
+    "exact_comment_source": "垂直子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Vertical bullet spread change per update (jumping)",
+    "exact_comment_source": "垂直子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//垂直子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base horizontal bullet spread (crouching)",
+    "exact_comment_source": "水平子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base horizontal bullet spread (standing still)",
+    "exact_comment_source": "水平子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base horizontal bullet spread (moving fast)",
+    "exact_comment_source": "水平子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base horizontal bullet spread (moving slowly)",
+    "exact_comment_source": "水平子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Base horizontal bullet spread (jumping)",
+    "exact_comment_source": "水平子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.000000;//Horizontal bullet spread change per update (crouching)",
+    "exact_comment_source": "水平子弹散射每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射每次修改值(下蹲)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0.000000;//Horizontal bullet spread change per update (standing still)",
+    "exact_comment_source": "水平子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0.000000;//Horizontal bullet spread change per update (moving fast)",
+    "exact_comment_source": "水平子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "0.000000;//Horizontal bullet spread change per update (moving slowly)",
+    "exact_comment_source": "水平子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "0.000000;//Horizontal bullet spread change per update (jumping)",
+    "exact_comment_source": "水平子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;//水平子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "0.000000;Base vertical bullet spread (crouching)",
+    "exact_comment_source": "垂直子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;垂直子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;Base vertical bullet spread (standing still)",
+    "exact_comment_source": "垂直子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;垂直子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;Base vertical bullet spread (moving fast)",
+    "exact_comment_source": "垂直子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;垂直子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;Base vertical bullet spread (moving slowly)",
+    "exact_comment_source": "垂直子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;垂直子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;Base horizontal bullet spread (crouching)",
+    "exact_comment_source": "水平子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;水平子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;Base horizontal bullet spread (standing still)",
+    "exact_comment_source": "水平子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;水平子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;Base horizontal bullet spread (moving fast)",
+    "exact_comment_source": "水平子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;水平子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;Base horizontal bullet spread (moving slowly)",
+    "exact_comment_source": "水平子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;水平子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.00000;//Base horizontal bullet spread (crouching)",
+    "exact_comment_source": "水平子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.00000;//水平子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.00000;//Base horizontal bullet spread (standing still)",
+    "exact_comment_source": "水平子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.00000;//水平子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.00000;//Base horizontal bullet spread (moving fast)",
+    "exact_comment_source": "水平子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.00000;//水平子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.00000;//Base horizontal bullet spread (moving slowly)",
+    "exact_comment_source": "水平子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.00000;//水平子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.00000;//Base horizontal bullet spread (jumping)",
+    "exact_comment_source": "水平子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.00000;//水平子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.00000;//Horizontal bullet spread change per update (crouching)",
+    "exact_comment_source": "水平子弹散射每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.00000;//水平子弹散射每次修改值(下蹲)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.00000;//Horizontal bullet spread change per update (standing still)",
+    "exact_comment_source": "水平子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.00000;//水平子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.005000000;Base vertical bullet spread (moving fast)",
+    "exact_comment_source": "垂直子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;垂直子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Base vertical bullet spread (moving slowly)",
+    "exact_comment_source": "垂直子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;垂直子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Base vertical bullet spread (jumping)",
+    "exact_comment_source": "垂直子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;垂直子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Vertical bullet spread change per update (moving fast)",
+    "exact_comment_source": "垂直子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;垂直子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Vertical bullet spread change per update (moving slowly)",
+    "exact_comment_source": "垂直子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;垂直子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Vertical bullet spread change per update (jumping)",
+    "exact_comment_source": "垂直子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;垂直子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Base horizontal bullet spread (moving fast)",
+    "exact_comment_source": "水平子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;水平子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Base horizontal bullet spread (moving slowly)",
+    "exact_comment_source": "水平子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;水平子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Base horizontal bullet spread (jumping)",
+    "exact_comment_source": "水平子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;水平子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Horizontal bullet spread change per update (moving fast)",
+    "exact_comment_source": "水平子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;水平子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Horizontal bullet spread change per update (moving slowly)",
+    "exact_comment_source": "水平子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;水平子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;Horizontal bullet spread change per update (jumping)",
+    "exact_comment_source": "水平子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;水平子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Base vertical bullet spread (moving fast)",
+    "exact_comment_source": "垂直子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;垂直子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Base vertical bullet spread (moving slowly)",
+    "exact_comment_source": "垂直子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;垂直子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Base vertical bullet spread (jumping)",
+    "exact_comment_source": "垂直子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;垂直子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Vertical bullet spread change per update (moving fast)",
+    "exact_comment_source": "垂直子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;垂直子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Vertical bullet spread change per update (moving slowly)",
+    "exact_comment_source": "垂直子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;垂直子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Vertical bullet spread change per update (jumping)",
+    "exact_comment_source": "垂直子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;垂直子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Base horizontal bullet spread (moving fast)",
+    "exact_comment_source": "水平子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;水平子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Base horizontal bullet spread (moving slowly)",
+    "exact_comment_source": "水平子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;水平子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Base horizontal bullet spread (jumping)",
+    "exact_comment_source": "水平子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;水平子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Horizontal bullet spread change per update (moving fast)",
+    "exact_comment_source": "水平子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;水平子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Horizontal bullet spread change per update (moving slowly)",
+    "exact_comment_source": "水平子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;水平子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;Horizontal bullet spread change per update (jumping)",
+    "exact_comment_source": "水平子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;水平子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000;Base horizontal bullet spread (jumping)",
+    "exact_comment_source": "水平子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000;水平子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.008000;Horizontal bullet spread change per update (crouching)",
+    "exact_comment_source": "水平子弹散射每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.008000;水平子弹散射每次修改值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01000;Horizontal bullet spread change per update (standing still)",
+    "exact_comment_source": "水平子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.01000;水平子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01000;Horizontal bullet spread change per update (moving slowly)",
+    "exact_comment_source": "水平子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.01000;水平子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.011000;Horizontal bullet spread change per update (moving fast)",
+    "exact_comment_source": "水平子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.011000;水平子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.015000;Base vertical bullet spread (jumping)",
+    "exact_comment_source": "垂直子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.015000;垂直子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.01;伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.020000;Vertical bullet spread change per update (standing still)",
+    "exact_comment_source": "垂直子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.020000;垂直子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02000;Vertical bullet spread change per update (crouching)",
+    "exact_comment_source": "垂直子弹散射每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.02000;垂直子弹散射每次修改值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.022000;Vertical bullet spread change per update (moving slowly)",
+    "exact_comment_source": "垂直子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.022000;垂直子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.025000;Vertical bullet spread change per update (moving fast)",
+    "exact_comment_source": "垂直子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.025000;垂直子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.02;伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.032500000;//Base horizontal bullet spread (standing still)",
+    "exact_comment_source": "水平子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.032500000;//水平子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.032500000;//Base horizontal bullet spread (moving fast)",
+    "exact_comment_source": "水平子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.032500000;//水平子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.032500000;//Base horizontal bullet spread (moving slowly)",
+    "exact_comment_source": "水平子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.032500000;//水平子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.032500000;//Base horizontal bullet spread (jumping)",
+    "exact_comment_source": "水平子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.032500000;//水平子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.03250000;//Base horizontal bullet spread (crouching)",
+    "exact_comment_source": "水平子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.03250000;//水平子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.04;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.04;增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.04;Critical hit chance percentage",
+    "exact_comment_source": "暴击率百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.04;暴击率百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.05;伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.05;增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Player damage bonus",
+    "exact_comment_source": "玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.05;玩家增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.06;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.06;增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.06;Player damage bonus",
+    "exact_comment_source": "玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.06;玩家增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.075;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.075;增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.07;Player damage bonus",
+    "exact_comment_source": "玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.07;玩家增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.080000;Horizontal bullet spread change per update (jumping)",
+    "exact_comment_source": "水平子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.080000;水平子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.087500000;//Base horizontal bullet spread (standing still)",
+    "exact_comment_source": "水平子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.087500000;//水平子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.087500000;//Base horizontal bullet spread (moving fast)",
+    "exact_comment_source": "水平子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.087500000;//水平子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.087500000;//Base horizontal bullet spread (moving slowly)",
+    "exact_comment_source": "水平子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0.087500000;//水平子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.087500000;//Base horizontal bullet spread (jumping)",
+    "exact_comment_source": "水平子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.087500000;//水平子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08750000;//Base horizontal bullet spread (crouching)",
+    "exact_comment_source": "水平子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0.08750000;//水平子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Player damage bonus while skill is active",
+    "exact_comment_source": "技能期间玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.08;技能期间玩家增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.08;Player damage bonus",
+    "exact_comment_source": "玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.08;玩家增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.096600;Attack Speed",
+    "exact_comment_source": "攻速",
+    "method": "existing_exact_parameter_comment",
+    "source": "0.096600;攻速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.0; //Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "0.0; //重力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.10;Player damage bonus while skill is active",
+    "exact_comment_source": "技能期间玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.10;技能期间玩家增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.12;增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Critical hit chance percentage",
+    "exact_comment_source": "暴击率百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.12;暴击率百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.13;Player damage bonus while skill is active",
+    "exact_comment_source": "技能期间玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.13;技能期间玩家增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.15;伤害百分比",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.15;Slowdown ratio",
+    "exact_comment_source": "减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.15;减速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Slowdown ratio",
+    "exact_comment_source": "减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.15;减速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.15;增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.17;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.17;增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//伤害间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.1;//Frequency",
+    "exact_comment_source": "频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//频率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1;Cooldown",
+    "exact_comment_source": "CD时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;CD时间",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0.1;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.1;伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Health regeneration interval",
+    "exact_comment_source": "回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;回血间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1;增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Player damage bonus while skill is active",
+    "exact_comment_source": "技能期间玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1;技能期间玩家增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Falloff time",
+    "exact_comment_source": "衰减时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;衰减时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Frequency",
+    "exact_comment_source": "频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;频率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.20000;Vertical bullet spread change per update (jumping)",
+    "exact_comment_source": "垂直子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0.20000;垂直子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.24;Damage reduction ratio",
+    "exact_comment_source": "减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.24;减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;//Slowdown ratio",
+    "exact_comment_source": "减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.25;//减速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;Player damage bonus while skill is active",
+    "exact_comment_source": "技能期间玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.25;技能期间玩家增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.25;Critical hit probability",
+    "exact_comment_source": "暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "0.25;暴击概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.28;Player damage bonus while skill is active",
+    "exact_comment_source": "技能期间玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.28;技能期间玩家增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;    Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;    伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;//Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;//Slowdown ratio",
+    "exact_comment_source": "减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//减速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Critical hit chance",
+    "exact_comment_source": "暴击率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//暴击率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;//Frequency",
+    "exact_comment_source": "频率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//频率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;伤害间隔",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "0.2;Damage reduction ratio",
+    "exact_comment_source": "减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.2;减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Critical hit chance percentage",
+    "exact_comment_source": "暴击率百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;暴击率百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Frequency",
+    "exact_comment_source": "频率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.30;Damage reduction ratio",
+    "exact_comment_source": "减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.30;减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.32;Player damage bonus while skill is active",
+    "exact_comment_source": "技能期间玩家增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.32;技能期间玩家增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.35;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.35;伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Slowdown ratio",
+    "exact_comment_source": "减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//减速比例",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.3;//Slowdown ratio",
+    "exact_comment_source": "减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//减速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Frequency",
+    "exact_comment_source": "频率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//频率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.3;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.3;伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "0.3;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Critical hit chance percentage",
+    "exact_comment_source": "暴击率百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.3;暴击率百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Frequency",
+    "exact_comment_source": "频率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.48;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.48;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.4;伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Slow",
+    "exact_comment_source": "减速",
+    "method": "existing_exact_parameter_comment",
+    "source": "0.4;减速",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.4;Slowdown ratio",
+    "exact_comment_source": "减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.4;减速比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.500; // Rate of fire",
+    "exact_comment_source": "射速",
+    "method": "curated_parameter_comment",
+    "source": "0.500; // 射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.550000;//Weapon switch time",
+    "exact_comment_source": "切枪时间",
+    "method": "curated_parameter_comment",
+    "source": "0.550000;//切枪时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.55;Slowdown ratio",
+    "exact_comment_source": "减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.55;减速比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5; Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5; 伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "0.5; 重力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; Frequency",
+    "exact_comment_source": "频率",
+    "method": "curated_parameter_comment",
+    "source": "0.5; 频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Damage reduction ratio",
+    "exact_comment_source": "减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//减伤比例",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.5;//Slowdown ratio",
+    "exact_comment_source": "减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//减速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Slowdown ratio",
+    "exact_comment_source": "减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//减速比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;//Critical hit chance",
+    "exact_comment_source": "暴击率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//暴击率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;Slow",
+    "exact_comment_source": "减速",
+    "method": "existing_exact_parameter_comment",
+    "source": "0.5;减速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Slowdown ratio",
+    "exact_comment_source": "减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5;减速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Slowdown ratio",
+    "exact_comment_source": "减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;减速比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Health regeneration interval",
+    "exact_comment_source": "回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;回血间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Critical hit probability",
+    "exact_comment_source": "暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;暴击概率",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "0.5;Critical hit chance",
+    "exact_comment_source": "暴击率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;暴击率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Critical hit chance percentage",
+    "exact_comment_source": "暴击率百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;暴击率百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "0.5;生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.600000;//Damage falloff with distance",
+    "exact_comment_source": "伤害距离衰减",
+    "method": "curated_parameter_comment",
+    "source": "0.600000;//伤害距离衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.600000;//Penetration damage falloff ratio",
+    "exact_comment_source": "穿透伤害衰减比例",
+    "method": "curated_parameter_comment",
+    "source": "0.600000;//穿透伤害衰减比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.66;Critical hit probability",
+    "exact_comment_source": "暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "0.66;暴击概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.6;//Damage reduction ratio",
+    "exact_comment_source": "减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;//Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//重力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Critical hit chance percentage",
+    "exact_comment_source": "暴击率百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.6;暴击率百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7; Slow effect",
+    "exact_comment_source": "减速效果",
+    "method": "curated_parameter_comment",
+    "source": "0.7; 减速效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;//Slowdown ratio",
+    "exact_comment_source": "减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.7;//减速比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.7;//Weapon switch time",
+    "exact_comment_source": "切枪时间",
+    "method": "curated_parameter_comment",
+    "source": "0.7;//切枪时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Slowdown ratio",
+    "exact_comment_source": "减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.7;减速比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.7;Critical hit chance percentage",
+    "exact_comment_source": "暴击率百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.7;暴击率百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.85;//Weapon switch time",
+    "exact_comment_source": "切枪时间",
+    "method": "curated_parameter_comment",
+    "source": "0.85;//切枪时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.8;//Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Weapon switch time",
+    "exact_comment_source": "切枪时间",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//切枪时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.95;Damage reduction ratio",
+    "exact_comment_source": "减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.95;减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.985;Damage reduction ratio",
+    "exact_comment_source": "减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.985;减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.99;//Damage falloff with distance",
+    "exact_comment_source": "伤害距离衰减",
+    "method": "curated_parameter_comment",
+    "source": "0.99;//伤害距离衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9; Damage reduction ratio",
+    "exact_comment_source": "减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.9; 减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Slowdown ratio",
+    "exact_comment_source": "减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.9;减速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0; Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "0; 重力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "0;//伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "0;//伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;//Damage falloff with distance",
+    "exact_comment_source": "伤害距离衰减",
+    "method": "curated_parameter_comment",
+    "source": "0;//伤害距离衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Weapon switch time",
+    "exact_comment_source": "切枪时间",
+    "method": "curated_parameter_comment",
+    "source": "0;//切枪时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Base vertical bullet spread (crouching)",
+    "exact_comment_source": "垂直子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Base vertical bullet spread (standing still)",
+    "exact_comment_source": "垂直子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Base vertical bullet spread (moving fast)",
+    "exact_comment_source": "垂直子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Base vertical bullet spread (moving slowly)",
+    "exact_comment_source": "垂直子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Base vertical bullet spread (jumping)",
+    "exact_comment_source": "垂直子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Vertical bullet spread change per update (crouching)",
+    "exact_comment_source": "垂直子弹散射每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射每次修改值(下蹲)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Vertical bullet spread change per update (standing still)",
+    "exact_comment_source": "垂直子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Vertical bullet spread change per update (moving fast)",
+    "exact_comment_source": "垂直子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Vertical bullet spread change per update (moving slowly)",
+    "exact_comment_source": "垂直子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Vertical bullet spread change per update (jumping)",
+    "exact_comment_source": "垂直子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;//垂直子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0;//Penetration damage falloff ratio",
+    "exact_comment_source": "穿透伤害衰减比例",
+    "method": "curated_parameter_comment",
+    "source": "0;//穿透伤害衰减比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;//Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "0;//穿透力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;//Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "0;//穿透距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "0;//速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "0;//重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Base vertical bullet spread (crouching)",
+    "exact_comment_source": "垂直子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "0;Base vertical bullet spread (standing still)",
+    "exact_comment_source": "垂直子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "0;Base vertical bullet spread (moving fast)",
+    "exact_comment_source": "垂直子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Base vertical bullet spread (moving slowly)",
+    "exact_comment_source": "垂直子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Base vertical bullet spread (jumping)",
+    "exact_comment_source": "垂直子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Vertical bullet spread change per update (crouching)",
+    "exact_comment_source": "垂直子弹散射每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射每次修改值(下蹲)",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "0;Vertical bullet spread change per update (standing still)",
+    "exact_comment_source": "垂直子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "0;Vertical bullet spread change per update (moving fast)",
+    "exact_comment_source": "垂直子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Vertical bullet spread change per update (moving slowly)",
+    "exact_comment_source": "垂直子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Vertical bullet spread change per update (jumping)",
+    "exact_comment_source": "垂直子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;垂直子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "0;技能冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "0;普攻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Base horizontal bullet spread (crouching)",
+    "exact_comment_source": "水平子弹散射基础值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射基础值(下蹲)",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "0;Base horizontal bullet spread (standing still)",
+    "exact_comment_source": "水平子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "0;Base horizontal bullet spread (moving fast)",
+    "exact_comment_source": "水平子弹散射基础值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射基础值(快速移动)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Base horizontal bullet spread (moving slowly)",
+    "exact_comment_source": "水平子弹散射基础值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射基础值(慢速移动)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Base horizontal bullet spread (jumping)",
+    "exact_comment_source": "水平子弹散射基础值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射基础值(跳跃)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Horizontal bullet spread change per update (crouching)",
+    "exact_comment_source": "水平子弹散射每次修改值(下蹲)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射每次修改值(下蹲)",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "0;Horizontal bullet spread change per update (standing still)",
+    "exact_comment_source": "水平子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "0;Horizontal bullet spread change per update (moving fast)",
+    "exact_comment_source": "水平子弹散射每次修改值(快速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射每次修改值(快速移动)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Horizontal bullet spread change per update (moving slowly)",
+    "exact_comment_source": "水平子弹散射每次修改值(慢速移动)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射每次修改值(慢速移动)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Horizontal bullet spread change per update (jumping)",
+    "exact_comment_source": "水平子弹散射每次修改值(跳跃)",
+    "method": "curated_parameter_comment",
+    "source": "0;水平子弹散射每次修改值(跳跃)",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "0;Penetration damage falloff ratio",
+    "exact_comment_source": "穿透伤害衰减比例",
+    "method": "curated_parameter_comment",
+    "source": "0;穿透伤害衰减比例",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "0;Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "0;穿透力",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "0;Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "0;穿透距离",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "0;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "0;重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "0;重力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.000000;//Penetration damage falloff ratio",
+    "exact_comment_source": "穿透伤害衰减比例",
+    "method": "curated_parameter_comment",
+    "source": "1.000000;//穿透伤害衰减比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.00000;//Damage falloff with distance",
+    "exact_comment_source": "伤害距离衰减",
+    "method": "curated_parameter_comment",
+    "source": "1.00000;//伤害距离衰减",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.00000;//Penetration damage falloff ratio",
+    "exact_comment_source": "穿透伤害衰减比例",
+    "method": "curated_parameter_comment",
+    "source": "1.00000;//穿透伤害衰减比例",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "1.0000;//Damage falloff with distance",
+    "exact_comment_source": "伤害距离衰减",
+    "method": "curated_parameter_comment",
+    "source": "1.0000;//伤害距离衰减",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.00;Critical hit probability",
+    "exact_comment_source": "暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "1.00;暴击概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.050000;//Weapon switch time",
+    "exact_comment_source": "切枪时间",
+    "method": "curated_parameter_comment",
+    "source": "1.050000;//切枪时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.05;Heroic Spirits Return Tier One dash-trail damage increased by 5%.",
+    "exact_comment_source": "英灵再临一阶冲刺轨迹伤害提升5%",
+    "method": "existing_exact_parameter_comment",
+    "source": "1.05;英灵再临一阶冲刺轨迹伤害提升5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.05;Heroic Spirits Return Tier Two V basic attack damage increased by 5%.",
+    "exact_comment_source": "英灵再临二阶V普攻伤害提升5%",
+    "method": "existing_exact_parameter_comment",
+    "source": "1.05;英灵再临二阶V普攻伤害提升5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Buff duration",
+    "exact_comment_source": "Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;Health regeneration interval",
+    "exact_comment_source": "回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;回血间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Critical hit probability",
+    "exact_comment_source": "暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "1.0;暴击概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.15;//Weapon switch time",
+    "exact_comment_source": "切枪时间",
+    "method": "curated_parameter_comment",
+    "source": "1.15;//切枪时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.1;Critical hit damage",
+    "exact_comment_source": "暴击伤害",
+    "method": "curated_parameter_comment",
+    "source": "1.1;暴击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Heavy attack damage interval",
+    "exact_comment_source": "重击伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.1;重击伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "1.2;重力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.34;Grenade",
+    "exact_comment_source": "手雷",
+    "method": "existing_exact_parameter_comment",
+    "source": "1.34;手雷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.34;Laser Emitter",
+    "exact_comment_source": "激光发射器",
+    "method": "existing_exact_parameter_comment",
+    "source": "1.34;激光发射器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.34;Flamethrower",
+    "exact_comment_source": "火焰喷射器",
+    "method": "existing_exact_parameter_comment",
+    "source": "1.34;火焰喷射器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.34;Rocket Launcher",
+    "exact_comment_source": "火箭筒",
+    "method": "existing_exact_parameter_comment",
+    "source": "1.34;火箭筒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3667;Heavy attack damage interval",
+    "exact_comment_source": "重击伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.3667;重击伤害间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.37;Heavy attack damage interval",
+    "exact_comment_source": "重击伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.37;重击伤害间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.43;Heavy attack damage interval",
+    "exact_comment_source": "重击伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.43;重击伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.45;//Penetration damage falloff ratio",
+    "exact_comment_source": "穿透伤害衰减比例",
+    "method": "curated_parameter_comment",
+    "source": "1.45;//穿透伤害衰减比例",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.4;Heavy attack damage interval",
+    "exact_comment_source": "重击伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.4;重击伤害间隔",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "1.5;//Slow duration",
+    "exact_comment_source": "减速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//减速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//重力",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.5;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "1.5;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.6333;Heavy attack damage interval",
+    "exact_comment_source": "重击伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.6333;重击伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.67;Heavy attack damage interval",
+    "exact_comment_source": "重击伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.67;重击伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.000000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "10.000000;伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.0;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10.0;//生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10.0;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Acceleration",
+    "exact_comment_source": "加速度",
+    "method": "curated_parameter_comment",
+    "source": "10.0;加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;技能持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10.0;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;持续时间",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "100.0;Attack power",
+    "exact_comment_source": "攻击力",
+    "method": "curated_parameter_comment",
+    "source": "100.0;攻击力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000.000000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1000.000000;//伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000.000000;//Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "1000.000000;//穿透力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000.0;Acceleration",
+    "exact_comment_source": "加速度",
+    "method": "curated_parameter_comment",
+    "source": "1000.0;加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000.0;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1000.0;最大速度",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "1000.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "1000.0;每次的伤害数值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000.0;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "1000.0;速度",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "10000.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "10000.0;每次的伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100000.0;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "100000.0;爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000;Head",
+    "exact_comment_source": "头部",
+    "method": "existing_exact_parameter_comment",
+    "source": "10000000;头部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000000;Maximum HP",
+    "exact_comment_source": "最大血量",
+    "method": "curated_parameter_comment",
+    "source": "1000000;最大血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100000;//Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "100000;//重击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "100000;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100000;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "100000;爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;\t\t\t//Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "10000;\t\t\t//弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000; //Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "10000; //弱点血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;// Skill damage",
+    "exact_comment_source": "技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;// 技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;//Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "10000;//穿透力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;//Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;//重击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;1 star",
+    "exact_comment_source": "1星",
+    "method": "existing_exact_parameter_comment",
+    "source": "10000;1星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "10000;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Right-click damage",
+    "exact_comment_source": "右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;右键伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000; //Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "1000; //弱点血量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1000; Attack range",
+    "exact_comment_source": "攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "1000; 攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;//爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;//Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1000;伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;伤害半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;初始速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Base damage",
+    "exact_comment_source": "基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;导弹速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Shield value",
+    "exact_comment_source": "护盾值",
+    "method": "curated_parameter_comment",
+    "source": "1000;护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;普攻伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;最大速度",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "1000;Battleground",
+    "exact_comment_source": "猎场",
+    "method": "existing_exact_parameter_comment",
+    "source": "1000;猎场",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "1000;穿透力",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "1000;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;飞行加速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;飞行速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100; //Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100; //伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "100; 伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100; 伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "100; 伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "100; 爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//伤害",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "100;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;//伤害值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;//Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "100;//伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "100;//伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;//Missile damage",
+    "exact_comment_source": "导弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//导弹伤害",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "100;//Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "100;//爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Armor break value",
+    "exact_comment_source": "破防值",
+    "method": "curated_parameter_comment",
+    "source": "100;//破防值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Movement speed",
+    "exact_comment_source": "移动速度",
+    "method": "curated_parameter_comment",
+    "source": "100;//移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "100;//穿透力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;//Maximum energy",
+    "exact_comment_source": "能量上限",
+    "method": "curated_parameter_comment",
+    "source": "100;//能量上限",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;伤害值",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "100;Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "100;伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "100;伤害范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "100;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "100;初始速度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "100;Acceleration",
+    "exact_comment_source": "加速度",
+    "method": "curated_parameter_comment",
+    "source": "100;加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Width",
+    "exact_comment_source": "宽度",
+    "method": "curated_parameter_comment",
+    "source": "100;宽度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "100;爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "100;速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Heavy attack range",
+    "exact_comment_source": "重击距离",
+    "method": "curated_parameter_comment",
+    "source": "100;重击距离",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "100;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "100;飞行加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "101545;Super League - Xingtian",
+    "exact_comment_source": "超级联赛-刑天",
+    "method": "existing_exact_parameter_comment",
+    "source": "101545;超级联赛-刑天",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "101546;Super League - Black Tortoise",
+    "exact_comment_source": "超级联赛-玄武",
+    "method": "existing_exact_parameter_comment",
+    "source": "101546;超级联赛-玄武",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "101547;Super League - Vermilion Bird",
+    "exact_comment_source": "超级联赛-朱雀",
+    "method": "existing_exact_parameter_comment",
+    "source": "101547;超级联赛-朱雀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "101548;Super League - White Tiger",
+    "exact_comment_source": "超级联赛-白虎",
+    "method": "existing_exact_parameter_comment",
+    "source": "101548;超级联赛-白虎",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "101549;Super League - Azure Dragon",
+    "exact_comment_source": "超级联赛-青龙",
+    "method": "existing_exact_parameter_comment",
+    "source": "101549;超级联赛-青龙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10160;//Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "10160;//穿透距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "101736;Super League - Qilin",
+    "exact_comment_source": "超级联赛-麒麟",
+    "method": "existing_exact_parameter_comment",
+    "source": "101736;超级联赛-麒麟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "101738;Super League - Hurricane",
+    "exact_comment_source": "超级联赛-飓风",
+    "method": "existing_exact_parameter_comment",
+    "source": "101738;超级联赛-飓风",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "101739;Super League - Reaper",
+    "exact_comment_source": "超级联赛-死神",
+    "method": "existing_exact_parameter_comment",
+    "source": "101739;超级联赛-死神",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1024.0;Attack range",
+    "exact_comment_source": "攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "1024.0;攻击范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1024;Attack range",
+    "exact_comment_source": "攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "1024;攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10400.000000;//Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "10400.000000;//穿透距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10400.000000;Range",
+    "exact_comment_source": "射程",
+    "method": "curated_parameter_comment",
+    "source": "10400.000000;射程",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10400;//Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "10400;//穿透距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1050000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "1050000;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10500;2 stars",
+    "exact_comment_source": "2星",
+    "method": "existing_exact_parameter_comment",
+    "source": "10500;2星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10500;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "10500;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10500;Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "10500;穿透距离",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "108066;Bronze Era - Glowing Firefly",
+    "exact_comment_source": "青铜纪元-琉萤",
+    "method": "existing_exact_parameter_comment",
+    "source": "108066;青铜纪元-琉萤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108069;Bronze Age-Cocoon of Time Backpack",
+    "exact_comment_source": "青铜纪元-时光之茧背包",
+    "method": "existing_exact_parameter_comment",
+    "source": "108069;青铜纪元-时光之茧背包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108071;Bronze Age-Rune Bracelet",
+    "exact_comment_source": "青铜纪元-符文手环",
+    "method": "existing_exact_parameter_comment",
+    "source": "108071;青铜纪元-符文手环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108075;Bronze Age-Bronze Mirror Helm",
+    "exact_comment_source": "青铜纪元-铜尊镜盔",
+    "method": "existing_exact_parameter_comment",
+    "source": "108075;青铜纪元-铜尊镜盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108244;Machine Empire - Tulan",
+    "exact_comment_source": "智械帝国-图兰",
+    "method": "existing_exact_parameter_comment",
+    "source": "108244;智械帝国-图兰",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108245;Cyber Empire - Challenger Backpack",
+    "exact_comment_source": "智械帝国-挑战者背包",
+    "method": "existing_exact_parameter_comment",
+    "source": "108245;智械帝国-挑战者背包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108249;Cyber Empire - Shadowforged Bracelet",
+    "exact_comment_source": "智械帝国-影锻手环",
+    "method": "existing_exact_parameter_comment",
+    "source": "108249;智械帝国-影锻手环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108251;Cyber Empire - Azure Vision Helmet",
+    "exact_comment_source": "智械帝国-苍蓝视界头盔",
+    "method": "existing_exact_parameter_comment",
+    "source": "108251;智械帝国-苍蓝视界头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108253;Bronze Age-Relic Ring",
+    "exact_comment_source": "青铜纪元-遗迹古戒",
+    "method": "existing_exact_parameter_comment",
+    "source": "108253;青铜纪元-遗迹古戒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108255;Machine Empire - Light-Chasing Ring",
+    "exact_comment_source": "智械帝国-溯光之戒",
+    "method": "existing_exact_parameter_comment",
+    "source": "108255;智械帝国-溯光之戒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;\t\t\t//Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "10;\t\t\t//技能冷却时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10; Buff duration",
+    "exact_comment_source": "Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10; Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Projectile lifetime",
+    "exact_comment_source": "射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;//射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;//生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;//Armor break value",
+    "exact_comment_source": "破防值",
+    "method": "curated_parameter_comment",
+    "source": "10;//破防值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;Buff duration",
+    "exact_comment_source": "Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;Buff持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "10;伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "10;减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Acceleration",
+    "exact_comment_source": "加速度",
+    "method": "curated_parameter_comment",
+    "source": "10;加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Projectile lifetime",
+    "exact_comment_source": "射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "10;技能冷却时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;技能持续时间",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "10;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;持续时间",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "10;Activation time",
+    "exact_comment_source": "生效时间",
+    "method": "curated_parameter_comment",
+    "source": "10;生效时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Seconds",
+    "exact_comment_source": "秒",
+    "method": "existing_exact_parameter_comment",
+    "source": "10;秒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Maximum energy",
+    "exact_comment_source": "能量上限",
+    "method": "curated_parameter_comment",
+    "source": "10;能量上限",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "10;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "10;飞行加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "110.000000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "110.000000;//伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "110000;Base damage",
+    "exact_comment_source": "基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "110000;基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "11000;3 stars",
+    "exact_comment_source": "3星",
+    "method": "existing_exact_parameter_comment",
+    "source": "11000;3星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1100;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1100;最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1100;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "1100;重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "110;Heavy attack range",
+    "exact_comment_source": "重击距离",
+    "method": "curated_parameter_comment",
+    "source": "110;重击距离",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "112247;Hurricane Dragon - Radiance",
+    "exact_comment_source": "飓风之龙·耀",
+    "method": "existing_exact_parameter_comment",
+    "source": "112247;飓风之龙·耀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "11250;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "11250;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "11500;4 stars",
+    "exact_comment_source": "4星",
+    "method": "existing_exact_parameter_comment",
+    "source": "11500;4星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "11500;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "11500;重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "118;//Heavy attack range",
+    "exact_comment_source": "重击距离",
+    "method": "curated_parameter_comment",
+    "source": "118;//重击距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "120.0;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "120.0;冷却时间",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "1200.0;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1200.0;最大速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1200.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "1200.0;每次的伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200000;Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "1200000;弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12000;Activation time",
+    "exact_comment_source": "生效时间",
+    "method": "curated_parameter_comment",
+    "source": "12000;生效时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;//Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "1200;//追击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "1200;//速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1200;Projectile speed",
+    "exact_comment_source": "射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1200;射弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;//Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "120;//伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;//Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "120;//技能CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "120;Cooldown",
+    "exact_comment_source": "CD时间",
+    "method": "curated_parameter_comment",
+    "source": "120;CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "120;伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "120;冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "120;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "125;Heavy attack range",
+    "exact_comment_source": "重击距离",
+    "method": "curated_parameter_comment",
+    "source": "125;重击距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1280.0;Attack range",
+    "exact_comment_source": "攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "1280.0;攻击范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1280;Attack range",
+    "exact_comment_source": "攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "1280;攻击范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "12;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "12;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "13000;//伤害值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "130;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "130;重击伤害",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "14000;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "14000;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "14000;Base damage",
+    "exact_comment_source": "基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "14000;基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1400;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1400;最大速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1400;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "1400;速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "140;Right-click damage",
+    "exact_comment_source": "右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "140;右键伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "140;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "140;重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Buff duration",
+    "exact_comment_source": "Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15.0;Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "15.0;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "15.0;技能冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15.0;技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "15.0;生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.5;//Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "15.5;//技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500.0;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "1500.0;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "1500.0;每次的伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "15000.0;每次的伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000; //Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "15000; //弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "15000;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Skill damage",
+    "exact_comment_source": "技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Projectile speed",
+    "exact_comment_source": "射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//射弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Missile damage",
+    "exact_comment_source": "导弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "1500;导弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Projectile speed",
+    "exact_comment_source": "射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;射弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "150;                 //Damage per hit",
+    "exact_comment_source": "单次伤害",
+    "method": "curated_parameter_comment",
+    "source": "150;                 //单次伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "150; Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "150; 伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "150; 伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150; 伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "150;//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "150;//伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150;//伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Width",
+    "exact_comment_source": "宽度",
+    "method": "curated_parameter_comment",
+    "source": "150;//宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "150;伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "150;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "150;冷却时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "150;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "150;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Attack angle",
+    "exact_comment_source": "攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "150;攻击角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "150;爆炸范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "150;HP",
+    "exact_comment_source": "血量",
+    "method": "curated_parameter_comment",
+    "source": "150;血量",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "150;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "150;飞行加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15; //Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "15; //技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;// V-key cooldown",
+    "exact_comment_source": "V键CD",
+    "method": "curated_parameter_comment",
+    "source": "15;// V键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;//持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "15;Cooldown",
+    "exact_comment_source": "CD时间",
+    "method": "curated_parameter_comment",
+    "source": "15;CD时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "15;V-skill duration",
+    "exact_comment_source": "V技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;V技能持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "15;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "15;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;技能持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "15;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "15;Activation time",
+    "exact_comment_source": "生效时间",
+    "method": "curated_parameter_comment",
+    "source": "15;生效时间",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "16000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "16000;//伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "17000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "17000;//伤害值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "170;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "170;//伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "170;Attack angle",
+    "exact_comment_source": "攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "170;攻击角度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1750;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "1750;爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180.0;Buff duration",
+    "exact_comment_source": "Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "180.0;Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "1800;//伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1800;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "1800;//速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "180;//Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "180;//伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "180;冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "180;技能CD",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "18;// Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "18;// 技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1; Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "1; 重力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1;//Damage falloff with distance",
+    "exact_comment_source": "伤害距离衰减",
+    "method": "curated_parameter_comment",
+    "source": "1;//伤害距离衰减",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "1;//Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Penetration damage falloff ratio",
+    "exact_comment_source": "穿透伤害衰减比例",
+    "method": "curated_parameter_comment",
+    "source": "1;//穿透伤害衰减比例",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;//Pursuit duration",
+    "exact_comment_source": "追击时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//追击时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "1;//重力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1;Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;伤害间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;Charge Speed",
+    "exact_comment_source": "充电速度",
+    "method": "existing_exact_parameter_comment",
+    "source": "1;充电速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Slow duration",
+    "exact_comment_source": "减速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;减速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Health regeneration interval",
+    "exact_comment_source": "回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;回血间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1;Damage bonus",
+    "exact_comment_source": "增伤",
+    "method": "curated_parameter_comment",
+    "source": "1;增伤",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "1;生命周期",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Activation time",
+    "exact_comment_source": "生效时间",
+    "method": "curated_parameter_comment",
+    "source": "1;生效时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Penetration damage falloff ratio",
+    "exact_comment_source": "穿透伤害衰减比例",
+    "method": "curated_parameter_comment",
+    "source": "1;穿透伤害衰减比例",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "2.0; Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "2.0; 技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.1;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "2.1;生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;// Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20.0;// 持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20.0;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000.0;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2000.0;最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2000.0;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "2000.0;速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2000.0;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "2000.0;飞行加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20000; //Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "20000; //弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Right-click damage",
+    "exact_comment_source": "右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;右键伤害",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "2000; Attack distance",
+    "exact_comment_source": "攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "2000; 攻击距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2000;//Bullet speed",
+    "exact_comment_source": "子弹速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;//子弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;//速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;//Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;//重击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "2000;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Shield value",
+    "exact_comment_source": "护盾值",
+    "method": "curated_parameter_comment",
+    "source": "2000;护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;                     //Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "200;                     //伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200; Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "200; 伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "200;//伤害",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "200;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "200;//伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200;//Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "200;//追击距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "200;//速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "200;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "200;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "200;伤害半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "200;初始速度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "200;Missile damage",
+    "exact_comment_source": "导弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "200;导弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Skill range",
+    "exact_comment_source": "技能范围",
+    "method": "curated_parameter_comment",
+    "source": "200;技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "200;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Attack range",
+    "exact_comment_source": "攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "200;攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Attack distance",
+    "exact_comment_source": "攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "200;攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "200;爆炸伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200;Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "200;爆炸范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200;Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "200;追击距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "200;速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Heavy attack range",
+    "exact_comment_source": "重击距离",
+    "method": "curated_parameter_comment",
+    "source": "200;重击距离",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "200;Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "200;飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2037;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "2037;//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;\t\t\t\t\t\t//Skill cooldown",
+    "exact_comment_source": "技能冷却",
+    "method": "curated_parameter_comment",
+    "source": "20;\t\t\t\t\t\t//技能冷却",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;        // Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "20;        // 爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;      //Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "20;      //普攻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20; V-skill duration",
+    "exact_comment_source": "V技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20; V技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Buff duration",
+    "exact_comment_source": "Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;//Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "20;//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "20;//生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Cooldown",
+    "exact_comment_source": "CD时间",
+    "method": "curated_parameter_comment",
+    "source": "20;CD时间",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "20;V-skill cooldown",
+    "exact_comment_source": "V技能CD",
+    "method": "curated_parameter_comment",
+    "source": "20;V技能CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20;V-skill duration",
+    "exact_comment_source": "V技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;V技能持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20;V-key cooldown",
+    "exact_comment_source": "V键CD",
+    "method": "curated_parameter_comment",
+    "source": "20;V键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "20;伤害值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "20;Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "20;技能cd",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "20;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "20;技能冷却时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;技能持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20;Activation time",
+    "exact_comment_source": "生效时间",
+    "method": "curated_parameter_comment",
+    "source": "20;生效时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;High",
+    "exact_comment_source": "高",
+    "method": "existing_exact_parameter_comment",
+    "source": "20;高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "220000;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "220000;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2200;Unknown",
+    "exact_comment_source": "未知",
+    "method": "existing_exact_parameter_comment",
+    "source": "2200;未知",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "22;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "22;//伤害值",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "2300;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "2300;普攻伤害",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "2400.0;//Right-click damage",
+    "exact_comment_source": "右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "2400.0;//右键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24000.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "24000.0;每次的伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25.0;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "25.0;技能冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25.0;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "25.0;技能持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "250.0;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "250.0;爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500000;Skill damage",
+    "exact_comment_source": "技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "2500000;技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;\t\t\t//Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "2500;\t\t\t//弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "2500;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Right-click damage",
+    "exact_comment_source": "右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "2500;右键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "250;//伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "250;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "250;//伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Maximum energy",
+    "exact_comment_source": "能量上限",
+    "method": "curated_parameter_comment",
+    "source": "250;//能量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "250;伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "250;爆炸范围",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "250;Heavy attack range",
+    "exact_comment_source": "重击距离",
+    "method": "curated_parameter_comment",
+    "source": "250;重击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;//Attack distance",
+    "exact_comment_source": "攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "256;//攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "256;伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "256;爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "25;技能cd",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "25;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "25;技能持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "25;Attack angle",
+    "exact_comment_source": "攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "25;攻击角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "260115;Heavenly Emperor",
+    "exact_comment_source": "天帝",
+    "method": "existing_exact_parameter_comment",
+    "source": "260115;天帝",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "260;//Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "260;//爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "28000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "28000;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2825;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "2825;//伤害",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "2;\t\t//Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;\t\t//技能持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2; Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "2; 减速时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "2;//生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Pursuit duration",
+    "exact_comment_source": "追击时间",
+    "method": "curated_parameter_comment",
+    "source": "2;//追击时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "2;V-key cooldown",
+    "exact_comment_source": "V键CD",
+    "method": "curated_parameter_comment",
+    "source": "2;V键CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;Damage percentage",
+    "exact_comment_source": "伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "2;伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "2;伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "2;生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;Gravity",
+    "exact_comment_source": "重力",
+    "method": "curated_parameter_comment",
+    "source": "2;重力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0; Skill interval",
+    "exact_comment_source": "技能间隔",
+    "method": "curated_parameter_comment",
+    "source": "3.0; 技能间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;//Slow duration",
+    "exact_comment_source": "减速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;//减速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;技能持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3.1;V-skill duration",
+    "exact_comment_source": "V技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3.1;V技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "30.0;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "30.0;技能冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "300.0;技能cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "300.0;技能冷却时间",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "30000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "30000;Right-click damage",
+    "exact_comment_source": "右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;右键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;// Movement speed",
+    "exact_comment_source": "移动速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;// 移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "3000;//追击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;飞行加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;                 //Damage per hit",
+    "exact_comment_source": "单次伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;                 //单次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;                //Damage per hit",
+    "exact_comment_source": "单次伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;                //单次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "300; 伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "300; 爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;//伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;//Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//伤害范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "300;//Width",
+    "exact_comment_source": "宽度",
+    "method": "curated_parameter_comment",
+    "source": "300;//宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "300;//弱点血量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "300;//Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;//爆炸伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;//Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "300;//追击距离",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "300;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "300;//速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "300;伤害半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "300;冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "300;初始速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Acceleration",
+    "exact_comment_source": "加速度",
+    "method": "curated_parameter_comment",
+    "source": "300;加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Skill range",
+    "exact_comment_source": "技能范围",
+    "method": "curated_parameter_comment",
+    "source": "300;技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Shield value",
+    "exact_comment_source": "护盾值",
+    "method": "curated_parameter_comment",
+    "source": "300;护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Attack angle",
+    "exact_comment_source": "攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "300;攻击角度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "300;最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;爆炸伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "300;爆炸范围",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "300;Heavy attack range",
+    "exact_comment_source": "重击距离",
+    "method": "curated_parameter_comment",
+    "source": "300;重击距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300;High",
+    "exact_comment_source": "高",
+    "method": "existing_exact_parameter_comment",
+    "source": "300;高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;          // Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "30;          // 冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//V-skill duration",
+    "exact_comment_source": "V技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//V技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "30;//伤害值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "30;//Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "30;//生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Cooldown",
+    "exact_comment_source": "CD时间",
+    "method": "curated_parameter_comment",
+    "source": "30;CD时间",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "30;V-skill cooldown",
+    "exact_comment_source": "V技能CD",
+    "method": "curated_parameter_comment",
+    "source": "30;V技能CD",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "30;V-skill duration",
+    "exact_comment_source": "V技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;V技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;V-key cooldown",
+    "exact_comment_source": "V键CD",
+    "method": "curated_parameter_comment",
+    "source": "30;V键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "30;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "30;冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Width",
+    "exact_comment_source": "宽度",
+    "method": "curated_parameter_comment",
+    "source": "30;宽度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "30;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "30;技能CD",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "30;Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "30;技能cd",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "30;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Attack angle",
+    "exact_comment_source": "攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "30;攻击角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Activation time",
+    "exact_comment_source": "生效时间",
+    "method": "curated_parameter_comment",
+    "source": "30;生效时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "34;//Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "34;//技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35.000000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "35.000000;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35000;  //Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "35000;  //伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3500;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "3500;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "350;//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "350;//伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "350;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Skill damage",
+    "exact_comment_source": "技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "350;技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "350;爆炸范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3550;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "3550;//伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "35;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "35;//伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "36000;HP",
+    "exact_comment_source": "血量",
+    "method": "curated_parameter_comment",
+    "source": "36000;血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3810;//Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "3810;//穿透距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3825;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "3825;//伤害",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "3;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "3;//伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;//Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//减速时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;//Quantity",
+    "exact_comment_source": "数量",
+    "method": "existing_exact_parameter_comment",
+    "source": "3;//数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "3;//生命周期",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3;//Armor break value",
+    "exact_comment_source": "破防值",
+    "method": "curated_parameter_comment",
+    "source": "3;//破防值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;//Pursuit duration",
+    "exact_comment_source": "追击时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//追击时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "3;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Damage interval",
+    "exact_comment_source": "伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "3;伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Slow duration",
+    "exact_comment_source": "减速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;减速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "3;减速时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;Acceleration",
+    "exact_comment_source": "加速度",
+    "method": "curated_parameter_comment",
+    "source": "3;加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Health regeneration interval",
+    "exact_comment_source": "回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "3;回血间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Projectile lifetime",
+    "exact_comment_source": "射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "3;射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "3;技能CD",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3;Number of attacks",
+    "exact_comment_source": "攻击次数",
+    "method": "curated_parameter_comment",
+    "source": "3;攻击次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Quantity",
+    "exact_comment_source": "数量",
+    "method": "existing_exact_parameter_comment",
+    "source": "3;数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "3;生命周期",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3;Pursuit duration",
+    "exact_comment_source": "追击时间",
+    "method": "curated_parameter_comment",
+    "source": "3;追击时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4.0;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4.0;生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4.7; Skill interval",
+    "exact_comment_source": "技能间隔",
+    "method": "curated_parameter_comment",
+    "source": "4.7; 技能间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "400.000000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "400.000000;//伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4000.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "4000.0;每次的伤害数值",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "4000;          //Missile flight speed",
+    "exact_comment_source": "导弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "4000;          //导弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Head",
+    "exact_comment_source": "头部",
+    "method": "existing_exact_parameter_comment",
+    "source": "4000;头部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;First-shot bullet damage",
+    "exact_comment_source": "子弹第一发的伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000;子弹第一发的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "400;//伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "400;//导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "400;//爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "400;//Movement speed",
+    "exact_comment_source": "移动速度",
+    "method": "curated_parameter_comment",
+    "source": "400;//移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "400;//追击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "400;伤害值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "400;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "400;伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "400;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "400;普攻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "400;爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "400;速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "40;//技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Armor break value",
+    "exact_comment_source": "破防值",
+    "method": "curated_parameter_comment",
+    "source": "40;//破防值",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "40;V-skill cooldown",
+    "exact_comment_source": "V技能CD",
+    "method": "curated_parameter_comment",
+    "source": "40;V技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "40;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "40;技能CD",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "4200;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "4200;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45.000000;//Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "45.000000;//穿透力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4500;Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "4500;弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4500;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "4500;普攻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4600;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "4600;普攻伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "470;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "470;速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "48000;Base damage",
+    "exact_comment_source": "基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "48000;基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4900;Bullet damage",
+    "exact_comment_source": "子弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4900;子弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4; Pursuit duration",
+    "exact_comment_source": "追击时间",
+    "method": "curated_parameter_comment",
+    "source": "4; 追击时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4;//生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Pursuit duration",
+    "exact_comment_source": "追击时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//追击时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Slow duration",
+    "exact_comment_source": "减速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "4;减速持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;Health regeneration interval",
+    "exact_comment_source": "回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "4;回血间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4;生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;Activation time",
+    "exact_comment_source": "生效时间",
+    "method": "curated_parameter_comment",
+    "source": "4;生效时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0; // Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0; // 持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;V-skill cooldown",
+    "exact_comment_source": "V技能CD",
+    "method": "curated_parameter_comment",
+    "source": "5.0;V技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "5.0;技能CD",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5.0;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;技能冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;技能持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5.0;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5.4;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.4;技能持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5.93;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.93;技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50.000000;//Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "50.000000;//穿透力",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "500.000000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500.000000;//伤害值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "500.0;//Knockback distance",
+    "exact_comment_source": "击退距离",
+    "method": "curated_parameter_comment",
+    "source": "500.0;//击退距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500000.0;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "500000.0;爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;//Shield HP",
+    "exact_comment_source": "护盾血量",
+    "method": "curated_parameter_comment",
+    "source": "50000;//护盾血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "5000;伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Knockback strength",
+    "exact_comment_source": "击退力度",
+    "method": "curated_parameter_comment",
+    "source": "5000;击退力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;重击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;                     //Missile flight speed",
+    "exact_comment_source": "导弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "500;                     //导弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;//伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Missile damage",
+    "exact_comment_source": "导弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;//导弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Missile flight speed",
+    "exact_comment_source": "导弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//导弹飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Weak point HP",
+    "exact_comment_source": "弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "500;//弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Skill range",
+    "exact_comment_source": "技能范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//追击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "500;伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;伤害范围",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "500;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "500;初始速度",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "500;Acceleration",
+    "exact_comment_source": "加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;加速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "500;Missile damage",
+    "exact_comment_source": "导弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;导弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Skill damage",
+    "exact_comment_source": "技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Skill range",
+    "exact_comment_source": "技能范围",
+    "method": "curated_parameter_comment",
+    "source": "500;技能范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Shield value",
+    "exact_comment_source": "护盾值",
+    "method": "curated_parameter_comment",
+    "source": "500;护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Attack range",
+    "exact_comment_source": "攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "500;攻击范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Maximum HP",
+    "exact_comment_source": "最大生命值",
+    "method": "curated_parameter_comment",
+    "source": "500;最大生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Maximum speed",
+    "exact_comment_source": "最大速度",
+    "method": "curated_parameter_comment",
+    "source": "500;最大速度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "500;Explosion range",
+    "exact_comment_source": "爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "500;追击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "500;速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "500;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;飞行加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "500;飞行速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5080.000000;//Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "5080.000000;//穿透距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50; Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50; 伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;//伤害",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "50;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50;//伤害值",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "50;//Damage radius",
+    "exact_comment_source": "伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "50;//伤害半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;//Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "50;//冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Knockback distance",
+    "exact_comment_source": "击退距离",
+    "method": "curated_parameter_comment",
+    "source": "50;//击退距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Width",
+    "exact_comment_source": "宽度",
+    "method": "curated_parameter_comment",
+    "source": "50;//宽度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;//Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "50;//持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;//Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;//爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Armor break value",
+    "exact_comment_source": "破防值",
+    "method": "curated_parameter_comment",
+    "source": "50;//破防值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "50;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50;伤害值",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "50;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "50;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "50;技能持续时间",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "512;// Skill range",
+    "exact_comment_source": "技能范围",
+    "method": "curated_parameter_comment",
+    "source": "512;// 技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "55000;Right-click damage",
+    "exact_comment_source": "右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "55000;右键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5500;First-shot bullet damage",
+    "exact_comment_source": "子弹第一发的伤害",
+    "method": "curated_parameter_comment",
+    "source": "5500;子弹第一发的伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "57;//Penetration power",
+    "exact_comment_source": "穿透力",
+    "method": "curated_parameter_comment",
+    "source": "57;//穿透力",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5;    \t\t// Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;    \t\t// 生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; Time",
+    "exact_comment_source": "时间",
+    "method": "existing_exact_parameter_comment",
+    "source": "5; 时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5; 生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "5;//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;//生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Armor break value",
+    "exact_comment_source": "破防值",
+    "method": "curated_parameter_comment",
+    "source": "5;//破防值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Pursuit duration",
+    "exact_comment_source": "追击时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//追击时间",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "5;V-skill duration",
+    "exact_comment_source": "V技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;V技能持续时间",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "5;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "5;冷却时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Slow duration",
+    "exact_comment_source": "减速时间",
+    "method": "curated_parameter_comment",
+    "source": "5;减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "5;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;技能持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Number of attacks",
+    "exact_comment_source": "攻击次数",
+    "method": "curated_parameter_comment",
+    "source": "5;攻击次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Quantity",
+    "exact_comment_source": "数量",
+    "method": "existing_exact_parameter_comment",
+    "source": "5;数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Activation time",
+    "exact_comment_source": "生效时间",
+    "method": "curated_parameter_comment",
+    "source": "5;生效时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Pursuit duration",
+    "exact_comment_source": "追击时间",
+    "method": "curated_parameter_comment",
+    "source": "5;追击时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;High",
+    "exact_comment_source": "高",
+    "method": "existing_exact_parameter_comment",
+    "source": "5;高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.0; Skill interval",
+    "exact_comment_source": "技能间隔",
+    "method": "curated_parameter_comment",
+    "source": "6.0; 技能间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.0;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "6.0;冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.2;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6.2;//生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.5;Projectile lifetime",
+    "exact_comment_source": "射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6.5;射弹生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "60.0;V-key cooldown",
+    "exact_comment_source": "V键CD",
+    "method": "curated_parameter_comment",
+    "source": "60.0;V键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60.0;Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "60.0;技能cd",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "600.0;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "600.0;飞行加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "6000.000000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "6000.000000;//伤害值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "6000;      Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "6000;      速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "6000;爆炸伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "600;\t\t\t\t//Bullet speed",
+    "exact_comment_source": "子弹速度",
+    "method": "curated_parameter_comment",
+    "source": "600;\t\t\t\t//子弹速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "600;//伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "600;//伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "600;//导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "600;//速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "600;//Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "600;//飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "600;伤害值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "600;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "600;初始速度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "600;Base damage",
+    "exact_comment_source": "基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "600;基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "600;导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Skill damage",
+    "exact_comment_source": "技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "600;技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "600;普攻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "600;追击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "600;速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600;Flight speed",
+    "exact_comment_source": "飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "600;飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;                                             // Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "60;                                             // 技能cd",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "60;//Buff duration",
+    "exact_comment_source": "Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "60;//Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//V-skill cooldown",
+    "exact_comment_source": "V技能CD",
+    "method": "curated_parameter_comment",
+    "source": "60;//V技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//V-key cooldown",
+    "exact_comment_source": "V键CD",
+    "method": "curated_parameter_comment",
+    "source": "60;//V键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Cooldown",
+    "exact_comment_source": "CD时间",
+    "method": "curated_parameter_comment",
+    "source": "60;CD时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "60;V-skill cooldown",
+    "exact_comment_source": "V技能CD",
+    "method": "curated_parameter_comment",
+    "source": "60;V技能CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "60;Width",
+    "exact_comment_source": "宽度",
+    "method": "curated_parameter_comment",
+    "source": "60;宽度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "60;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "60;技能CD",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "60;Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "60;技能cd",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "60;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "60;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Attack angle",
+    "exact_comment_source": "攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "60;攻击角度",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "60;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "60;普攻伤害",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "60;Maximum energy",
+    "exact_comment_source": "能量上限",
+    "method": "curated_parameter_comment",
+    "source": "60;能量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6350.000000;//Penetration distance",
+    "exact_comment_source": "穿透距离",
+    "method": "curated_parameter_comment",
+    "source": "6350.000000;//穿透距离",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "63;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "63;技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "65;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "65;普攻伤害",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "6;//Projectile lifetime",
+    "exact_comment_source": "射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6;//射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "6;冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Slow duration",
+    "exact_comment_source": "减速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "6;减速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Projectile lifetime",
+    "exact_comment_source": "射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6;射弹生命周期",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "6;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "6;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Quantity",
+    "exact_comment_source": "数量",
+    "method": "existing_exact_parameter_comment",
+    "source": "6;数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6;生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "7.0;Skill cooldown",
+    "exact_comment_source": "技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "7.0;技能冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "700.0;每次的伤害数值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "700.0;Maximum energy",
+    "exact_comment_source": "能量上限",
+    "method": "curated_parameter_comment",
+    "source": "700.0;能量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70000.0;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "70000.0;伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70000;Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "70000;爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000;      Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "7000;      速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "700;//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "700;导弹速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "700;Skill range",
+    "exact_comment_source": "技能范围",
+    "method": "curated_parameter_comment",
+    "source": "700;技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;// V-key cooldown",
+    "exact_comment_source": "V键CD",
+    "method": "curated_parameter_comment",
+    "source": "70;// V键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;V-skill cooldown",
+    "exact_comment_source": "V技能CD",
+    "method": "curated_parameter_comment",
+    "source": "70;V技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;Basic attack damage",
+    "exact_comment_source": "普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "70;普攻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "7;生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.0;Projectile lifetime",
+    "exact_comment_source": "射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8.0;射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.0;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8.0;持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "800.0;每次的伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000.000000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "8000.000000;//伤害值",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "8000.0;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "8000.0;每次的伤害数值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "80000;Damage per hit",
+    "exact_comment_source": "每次的伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "80000;每次的伤害数值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8000;//Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "8000;//伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000;Base damage",
+    "exact_comment_source": "基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "8000;基础伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8000;Skill damage",
+    "exact_comment_source": "技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "8000;技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800; Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "800; 速度",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "800;//Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "800;//导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Explosion damage",
+    "exact_comment_source": "爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "800;//爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "800;//追击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "800;//速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "800;伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Damage range",
+    "exact_comment_source": "伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "800;伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Initial speed",
+    "exact_comment_source": "初始速度",
+    "method": "curated_parameter_comment",
+    "source": "800;初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Skill damage",
+    "exact_comment_source": "技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "800;技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "800;速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "800;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "800;重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Flight acceleration",
+    "exact_comment_source": "飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "800;飞行加速度",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "80;//Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "80;//伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80;//Armor break value",
+    "exact_comment_source": "破防值",
+    "method": "curated_parameter_comment",
+    "source": "80;//破防值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80;Damage",
+    "exact_comment_source": "伤害",
+    "method": "curated_parameter_comment",
+    "source": "80;伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "80;Skill duration",
+    "exact_comment_source": "技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "80;技能持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8500;Damage value",
+    "exact_comment_source": "伤害值",
+    "method": "curated_parameter_comment",
+    "source": "8500;伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8888888888;For Testing",
+    "exact_comment_source": "测试用",
+    "method": "existing_exact_parameter_comment",
+    "source": "8888888888;测试用",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;    \t\t// Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8;    \t\t// 生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;//持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Lifetime",
+    "exact_comment_source": "生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8;//生命周期",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "8;Buff duration",
+    "exact_comment_source": "Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Duration",
+    "exact_comment_source": "持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "90.0;Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "90.0;技能cd",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "900;//Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "900;//导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;//Pursuit distance",
+    "exact_comment_source": "追击距离",
+    "method": "curated_parameter_comment",
+    "source": "900;//追击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;//Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "900;//速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;Missile speed",
+    "exact_comment_source": "导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "900;导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;Skill range",
+    "exact_comment_source": "技能范围",
+    "method": "curated_parameter_comment",
+    "source": "900;技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;Speed",
+    "exact_comment_source": "速度",
+    "method": "curated_parameter_comment",
+    "source": "900;速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Cooldown",
+    "exact_comment_source": "CD时间",
+    "method": "curated_parameter_comment",
+    "source": "90;CD时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "90;V-key cooldown",
+    "exact_comment_source": "V键CD",
+    "method": "curated_parameter_comment",
+    "source": "90;V键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Cooldown",
+    "exact_comment_source": "冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "90;冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Skill cooldown",
+    "exact_comment_source": "技能cd",
+    "method": "curated_parameter_comment",
+    "source": "90;技能cd",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "9200;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "9200;重击伤害",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "9500;Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "9500;重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "98000;//Heavy attack damage",
+    "exact_comment_source": "重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "98000;//重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "999;Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "999;技能CD",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "9;                //Skill cooldown",
+    "exact_comment_source": "技能CD",
+    "method": "curated_parameter_comment",
+    "source": "9;                //技能CD",
+    "source_occurrences_in_v155": 1
+  }
+]

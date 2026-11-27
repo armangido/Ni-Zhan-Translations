@@ -185,6 +185,42 @@ local/v155-reviewed-full-20261127/TGame-ui-review-queue.json.
 Do not move machine draft files into glossary/ or distribute them as a
 finished English client without semantic and in-game visual verification.
 
+## Latest v155 exact-source review (Windows fallback, 2026-11-27)
+
+The original 19,757-entry source queue now contains **2,100 accepted
+Chinese-to-English mappings**, **17,377 still unaccepted**, and **280 strict
+formatting holds**, leaving **17,657 entries** for human/source-backed
+review. The complete 19,757-entry machine-draft set remains published
+separately and is **never counted as accepted English**. See the
+reproducible metadata report at reports/v155-review-batch4-coverage.json.
+
+The latest 1,159 added translations are in two active exact-source
+glossaries, with complete source-pair provenance:
+
+- glossary/v155-numeric-reviewed.json — **922** numeric gameplay parameter
+  values mapped through **144 curated Chinese comment labels** plus exact
+  existing glossary labels. Original numerical values, delimiters and
+  whitespace are preserved. Corresponding source-phrase evidence is in
+  reports/v155-numeric-reviewed-provenance.json.
+- glossary/v155-ui-reviewed-batch4.json — **237** reviewed UI, item,
+  ability and mission strings, with source/target validation and
+  reports/v155-ui-reviewed-batch4-provenance.json.
+
+The review scripts are tools/v155_numeric_comment_review.py,
+tools/v155_review_manual_catalog.py and
+tools/v155_source_review_coverage.py. The curated input terminology is
+overrides/v155_numeric_comment_terminology.json and the manual source
+pairs are overrides/v155_ui_manual_batch4.json. No decrypted game
+resources were published; all scripts work on the public exact-source
+draft queue and do not touch the Windows game client.
+
+The **previous Linux private F4 stage** still contains 137 TGame and
+4 Engine files (30,341 and 112 earlier simple-INI replacements). The
+Linux device was disconnected during this pass, so **the private stage
+has not yet incorporated the 1,159 new source translations**. Rebuild and
+verify it after Linux reconnects; do not infer an updated game
+translation count from the new glossary entries alone.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:
