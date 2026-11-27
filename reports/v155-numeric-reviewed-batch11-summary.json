@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 436
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 156,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 436,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "19d90ecdfe1e700ff858bd3eb1163c10b8a54c422e0ae53ea1fea59a7e598f69",
+  "terms_in_lexicon": 160,
+  "top_comment_counts": {
+    "上载具cd": 3,
+    "冰冻概率": 3,
+    "减伤倍率": 3,
+    "后摇": 3,
+    "吸血百分比": 3,
+    "命中产生buff概率": 3,
+    "增加移速百分比": 3,
+    "导弹发射间隔": 3,
+    "射击速度百分比": 3,
+    "技能期间玩家攻速": 3,
+    "步枪形态开火间隔": 3,
+    "灼烧伤害间隔": 3,
+    "炮台射击间隔": 3,
+    "熟练度单次增伤": 3,
+    "移动速度加成": 3,
+    "第一次轻击开火间隔": 3,
+    "被动技能增伤比例1": 3,
+    "被动技能增伤比例2": 3,
+    "被动技能增伤比例3": 3,
+    "身体伤害频率": 3
+  },
+  "total_source_occurrences": 730,
+  "version": "v155"
+}

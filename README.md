@@ -361,6 +361,16 @@ hash-checked. The packer now flushes each output and its manifest before
 reporting success, and rejects writeback failures. The client was not changed;
 in-game visual QA remains outstanding.
 
+## Batch 11 — gameplay parameter comments
+
+The curated exact-comment pass adds **436** reviewed mappings across **730**
+occurrences. The private batch-11 package contains **190 TGame files / 36,076
+replacements** and **4 Engine files / 122 replacements**. All **405** valid
+original containers round-tripped byte-for-byte; all **194** packed files
+were decoded and hashed after sync. The original queue has **15,858** entries
+remaining. See `reports/v155-review-batch11-coverage.json` and
+`reports/v155-f4-batch11-staging.json`. No client installation was changed.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:

@@ -44,7 +44,7 @@ def make(source,lexicon,glossary):
     return target,term,method
 
 
-def build(rows,lexicon,glossary):
+def build(rows,lexicon,glossary,reuse_existing=True):
     found={}
     provenance=[]
     counts=Counter()
@@ -52,7 +52,7 @@ def build(rows,lexicon,glossary):
         source=row["source"]
         if source in glossary or row["priority"]!="gameplay_config":
             continue
-        new=make(source,lexicon,glossary)
+        new=make(source,lexicon,glossary if reuse_existing else {})
         if not new:
             continue
         english,term,method=new
@@ -75,6 +75,8 @@ def main():
     p.add_argument("--output-provenance",type=Path,required=True)
     p.add_argument("--report",type=Path,required=True)
     p.add_argument("--dry-run",action="store_true")
+    p.add_argument("--curated-only",action="store_true",
+                   help="Use only the explicitly curated comment lexicon")
     args=p.parse_args()
     if not args.dry_run and any(f.exists() for f in (
             args.output_glossary,args.output_provenance,args.report)):
@@ -87,7 +89,8 @@ def main():
             or not isinstance(v,str) or not v.strip() for k,v in lexicon.items()):
         raise ValueError("curated source terminology must contain Chinese keys and nonempty English")
     glossary,_=tr.dictionary()
-    records,provenance,methods=build(data["entries"],lexicon,glossary)
+    records,provenance,methods=build(data["entries"],lexicon,glossary,
+                                     reuse_existing=not args.curated_only)
     counts=Counter(row["exact_comment_source"] for row in provenance)
     summary={
         "schema":1,"version":"v155","method":"source_exact_curated_numeric_comment",
@@ -100,6 +103,7 @@ def main():
         "distinct_comment_labels_used":len(counts),
         "top_comment_counts":dict(counts.most_common(20)),
         "game_files_changed":0,
+        "curated_only":args.curated_only,
     }
     print(json.dumps(summary,ensure_ascii=False),flush=True)
     if args.dry_run:
