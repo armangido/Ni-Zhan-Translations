@@ -557,3 +557,7 @@ Batch 34 stages 34 reviewed pet descriptions; see
 Batch 35 adds 105 reviewed gameplay translations across 210 occurrences.
 See `reports/v155-f4-batch35-staging.json`; the uninstalled package is
 `local/v155-f4-private-packed-batch35-20261127/`.
+
+Batch 36 resolves 89 format-held translations and preserves their previous
+wording in provenance. See `reports/v155-f4-batch36-staging.json`; the
+uninstalled package is `local/v155-f4-private-packed-batch36-20261127/`.

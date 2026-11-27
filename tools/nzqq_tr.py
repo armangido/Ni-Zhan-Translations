@@ -195,6 +195,32 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
     save(dest/"staged-manifest.json",result)
     return len(staged)
 
+def current_numeric_reviews(glossary, rows, corrections):
+    """Keep historical numeric approvals unless a verified strict correction replaced them."""
+    corrected={}
+    for row in corrections:
+        source=row["source"]
+        if source in corrected: raise ValueError("duplicate format correction: "+source)
+        corrected[source]=row
+    numeric_reviews={}
+    seen=set()
+    for row in rows:
+        source,target=row["source"],row["english"]
+        if source in seen: raise ValueError("duplicate numeric review")
+        seen.add(source)
+        if glossary.get(source)==target:
+            numeric_reviews[source]=target
+            continue
+        correction=corrected.get(source)
+        if (not correction or correction["previous_english"]!=target
+                or correction["english"]!=glossary.get(source)
+                or not ini.valid(source,correction["english"])):
+            raise ValueError("stale numeric review: "+source)
+        from formats import catalog
+        if catalog.assess(source,correction["english"]) is not None:
+            raise ValueError("invalid numeric correction: "+source)
+    return numeric_reviews
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     sub=p.add_subparsers(dest="cmd",required=True)
@@ -227,14 +253,9 @@ def main():
         if args.input.resolve()==args.output.resolve() or args.output.exists():
             raise ValueError("catalog output must be a new separate file")
         glossary,bindings=dictionary()
-        numeric_reviews={}
-        for row in load(ROOT/"overrides/content-reviewed-numbers.json"):
-            source,target=row["source"],row["english"]
-            if source in numeric_reviews:
-                raise ValueError("duplicate numeric review")
-            if glossary.get(source)!=target:
-                raise ValueError("stale numeric review: "+source)
-            numeric_reviews[source]=target
+        numeric_reviews=current_numeric_reviews(
+            glossary,load(ROOT/"overrides/content-reviewed-numbers.json"),
+            load(ROOT/"reports/v155-format-reviewed-batch36-provenance.json"))
         result=catalog.translate(load(args.input),args.version,glossary,bindings,bind_candidates.candidates(),numeric_reviews)
         result["input_sha256"]=filehash(args.input)
         if args.todo_only:

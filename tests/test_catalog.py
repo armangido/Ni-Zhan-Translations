@@ -60,15 +60,52 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(catalog.assess(src,en.replace('"Status":0','"Status":1')),"structured_json")
         self.assertEqual(catalog.assess(src,en.replace('"Index":1','"Index":true')),"structured_json")
         self.assertEqual(catalog.assess(src,en.replace('"Status":0','"Status": 0')),"structured_json")
+    def historical_dictionary(self):
+        glossary,bindings=tr.dictionary()
+        for row in tr.load(tr.ROOT/"reports/v155-format-reviewed-batch36-provenance.json"):
+            self.assertEqual(glossary[row["source"]],row["english"])
+            self.assertTrue(ini.valid(row["source"],row["english"]))
+            self.assertIsNone(catalog.assess(row["source"],row["english"]))
+            glossary[row["source"]]=row["previous_english"]
+        return glossary,bindings
+
     def test_published_numeric_review_ledger(self):
-        d,_=tr.dictionary()
+        d,_=self.historical_dictionary()
         rows=tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")
         self.assertEqual(len({r["source"] for r in rows}),len(rows))
         for row in rows:
             self.assertEqual(d[row["source"]],row["english"])
             self.assertEqual(catalog.assess(row["source"],row["english"]),"numbers")
-    def test_context_hold_ledger_and_output(self):
+    def test_format_corrections_are_exact_and_preserve_prior_text(self):
         glossary,_=tr.dictionary()
+        rows=tr.load(tr.ROOT/"reports/v155-format-reviewed-batch36-provenance.json")
+        corrected=tr.load(tr.ROOT/"glossary/v155-format-reviewed-batch36.json")
+        self.assertEqual(len(rows),89)
+        self.assertEqual({r["source"] for r in rows},set(corrected))
+        self.assertEqual(sum(r["source_occurrences_in_v155"] for r in rows),118)
+        for row in rows:
+            source=row["source"]
+            self.assertEqual(glossary[source],row["english"])
+            self.assertEqual(corrected[source],row["english"])
+            self.assertTrue(ini.valid(source,row["english"]))
+            self.assertIsNone(catalog.assess(source,row["english"]))
+            self.assertTrue(not ini.valid(source,row["previous_english"]) or
+                            catalog.assess(source,row["previous_english"]) is not None)
+
+    def test_corrected_numeric_reviews_keep_catalog_working(self):
+        glossary,_=tr.dictionary()
+        rows=tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")
+        corrections=tr.load(tr.ROOT/"reports/v155-format-reviewed-batch36-provenance.json")
+        numeric=tr.current_numeric_reviews(glossary,rows,corrections)
+        for row in corrections:
+            if any(old["source"]==row["source"] for old in rows):
+                self.assertNotIn(row["source"],numeric)
+        bad=dict(glossary); bad["2013年8月以前"]="bad"
+        with self.assertRaisesRegex(ValueError,"stale numeric review"):
+            tr.current_numeric_reviews(bad,rows,corrections)
+
+    def test_context_hold_ledger_and_output(self):
+        glossary,_=self.historical_dictionary()
         reviews={r["source"]:r["english"] for r in tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")}
         holds=tr.load(tr.ROOT/"reports/catalog-context-holds.json")
         expected={r["source"] for r in holds}
@@ -88,7 +125,7 @@ class CatalogTests(unittest.TestCase):
     def test_full_historical_exchange(self):
         # Synthetic exchange built exclusively from existing mapping keys,
         # not an extraction from a game asset.
-        glossary,_=tr.dictionary()
+        glossary,_=self.historical_dictionary()
         reviews={r["source"]:r["english"] for r in tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")}
         holds=tr.load(tr.ROOT/"reports/catalog-context-holds.json")
         held={r["source"] for r in holds}

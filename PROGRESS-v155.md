@@ -307,3 +307,9 @@ The original handoff remains the scope and safety reference.
 - Added **105** exact-source translations covering **210** occurrences. The original queue has **5,786 accepted** and **13,971 remaining**, including 280 format holds. See `reports/v155-review-batch35-coverage.json`.
 - The private package contains **196 TGame files / 40,628 replacements** (including 306 mission, 95 rank and 381 skill/pet fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 200 packed files were decoded and hash-checked after sync, and 404 copied artifacts matched. Independent comparison found exactly 210 new simple replacements and no unrelated changes. **85/85 tests pass.** See `reports/v155-f4-batch35-staging.json`.
 - Current uninstalled package: `local/v155-f4-private-packed-batch35-20261127/`. In-game testing remains outstanding.
+
+## Batch 36 — formatting holds
+
+- Corrected **89** previously held exact-source translations across **118** occurrences, preserving their prior English in the review provenance. The original queue has **5,875 accepted** and **13,882 remaining**, including **191** format holds. Historical snapshot tests reconstruct the earlier wording, and the catalog command handles superseded numeric approvals safely. See `reports/v155-review-batch36-coverage.json`.
+- The private package contains **196 TGame files / 40,746 replacements** (including 306 mission, 95 rank and 381 skill/pet fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 200 packed files were decoded and hash-checked after sync, and 404 copied artifacts matched. Independent comparison found exactly 118 new simple replacements and no unrelated changes. **87/87 tests pass**, and a synthetic catalog CLI smoke check passed. See `reports/v155-f4-batch36-staging.json`.
+- Current uninstalled package: `local/v155-f4-private-packed-batch36-20261127/`. In-game testing remains outstanding.
