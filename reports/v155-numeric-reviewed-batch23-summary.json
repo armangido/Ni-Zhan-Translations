@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 40
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 28,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 40,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "c098ef6cdcbcd508a65ccdfd2e97c965fab2b474c51921267ecd6444cb953d30",
+  "terms_in_lexicon": 28,
+  "top_comment_counts": {
+    "/ 返还CD距离": 3,
+    ";垂直子弹散射基础值(原地)": 3,
+    ";垂直子弹散射每次修改值(原地)": 3,
+    ";水平子弹散射基础值(原地)": 2,
+    ";水平子弹散射每次修改值(原地)": 2,
+    "冲刺CD（代码内有0.5s检测缓冲，释放即进入CD）": 3,
+    "出售价格折扣率": 1,
+    "单位增长比分": 1,
+    "右键技能消耗能量点数": 1,
+    "换弹速率，不可随意配置，如果此值修改为2倍，则ClipChangeTime修改为一半(否则会导致功能表现不匹配)": 1,
+    "摇摆延时": 1,
+    "时间压缩后增加移速百分比(语义: 加成百分比, 例如0.66 表示 +66% -> SpeedScale=1.66)": 3,
+    "杀小怪积分": 1,
+    "武器给电磁塔充电时,每次给电磁塔增加的电力值(整数)": 1,
+    "武器给电磁塔充电的时间间隔": 1,
+    "每个感电余烬增加的电力值(整数)": 1,
+    "每次命中增加的电力值(整数)": 1,
+    "毒液每秒钟在毒液范围内对怪的伤害 注意：这里是每秒，也就是如果PoisonDamageInterval配小于1那么他会根据间隔时间去缩放，实际单次伤害是PoisonDamageInterval*PoisonDamagePerSecond": 1,
+    "滑绳时间 过了这个时间恢复正常状态 也许要和场景适配": 1,
+    "翅膀带来的电力值减少时间延长值(配置为负数可减少)(小数)": 1
+  },
+  "total_source_occurrences": 84,
+  "version": "v155"
+}
