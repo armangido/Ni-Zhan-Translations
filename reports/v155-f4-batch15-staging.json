@@ -1,0 +1,42 @@
+{
+  "byte_exact_original_roundtrips": 405,
+  "comparison_with_batch14": {
+    "changed_files": 29,
+    "new_replacements": 479,
+    "other_changes": 0
+  },
+  "coverage_sha256": "0e870c073b4b6864e992688446a15095a00b354fec9b9c466c1134fa74038d04",
+  "new_exact_source_mappings": 143,
+  "new_source_occurrences": 479,
+  "original_queue_accepted": 4363,
+  "original_queue_remaining": 15394,
+  "post_sync_verification": {
+    "copied_files_hash_checked": 392,
+    "packed_decoded_and_hashed": 194
+  },
+  "private_package_directory": "local/v155-f4-private-packed-batch15-20261127/",
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "simple_replacements": 122,
+      "structured_mission_replacements": 0,
+      "total_replacements": 122
+    },
+    "TGame": {
+      "files": 190,
+      "simple_replacements": 37660,
+      "structured_mission_replacements": 162,
+      "total_replacements": 37822
+    }
+  },
+  "schema": 1,
+  "scope": "private staged reviewed translations, not installed",
+  "scope_limits": [
+    "Only reviewed mission fields matching the restricted schema are staged.",
+    "Other compound fields and binary UI resources remain untranslated.",
+    "Eight invalid F4 containers and two non-plaintext decoded files remain excluded.",
+    "No client files changed; in-game visual QA remains outstanding."
+  ],
+  "tests_passed": 82,
+  "version": "v155"
+}

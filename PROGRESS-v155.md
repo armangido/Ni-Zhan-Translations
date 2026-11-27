@@ -184,3 +184,9 @@ verified backup/restore plan should any live client files be changed.
 Never bypass client integrity or anti-cheat protections.
 
 The original handoff remains the scope and safety reference.
+
+## Batch 15 — reviewed gameplay parameter comments
+
+- Added **143** exact-source translations across **479** source occurrences from 117 curated comment labels. The original queue has **4,363 accepted** and **15,394 remaining** (including 280 format holds). See `reports/v155-review-batch15-coverage.json`.
+- The private package contains **190 TGame files / 37,822 replacements** (including 162 structured mission fields) and **4 Engine files / 122 replacements**. The 405 valid originals round-tripped byte-for-byte, all 194 packed files were decoded and hash-checked after sync, and 392 copied artifacts matched. An independent comparison found exactly 479 added substitutions and no unrelated changes. **82/82 tests pass.** See `reports/v155-f4-batch15-staging.json`.
+- Current uninstalled package: `local/v155-f4-private-packed-batch15-20261127/`. Client testing remains outstanding.

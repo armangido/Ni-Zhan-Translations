@@ -1,0 +1,1003 @@
+[
+  {
+    "english": "-0.05;//Throw angle offset",
+    "exact_comment_source": "投掷角度偏移量",
+    "method": "curated_parameter_comment",
+    "source": "-0.05;//投掷角度偏移量",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "-3000;Maximum downward angle; tests show it must not be less than -5000 or a flying bug occurs",
+    "exact_comment_source": "最大俯角，实测不能小于-5000，否则将出现飞天bug",
+    "method": "curated_parameter_comment",
+    "source": "-3000;最大俯角，实测不能小于-5000，否则将出现飞天bug",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "-300;//Left-click normal projectile--accelerator",
+    "exact_comment_source": "左键普通射弹--加速器",
+    "method": "curated_parameter_comment",
+    "source": "-300;//左键普通射弹--加速器",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "-50;Adjust ascent speed; smaller values make jumps higher",
+    "exact_comment_source": "调整上升速度，值越小跳得越高",
+    "method": "curated_parameter_comment",
+    "source": "-50;调整上升速度，值越小跳得越高",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "-5;Maximum pitch angle",
+    "exact_comment_source": "最大俯仰角",
+    "method": "curated_parameter_comment",
+    "source": "-5;最大俯仰角",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "-90;Minimum pitch angle",
+    "exact_comment_source": "最小俯仰角",
+    "method": "curated_parameter_comment",
+    "source": "-90;最小俯仰角",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.001;//Spread angle increase after each shot while not aiming down sights",
+    "exact_comment_source": "非开镜状态每次射击后会增加散射角的幅度",
+    "method": "curated_parameter_comment",
+    "source": "0.001;//非开镜状态每次射击后会增加散射角的幅度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.01;/** Life-steal conversion ratio (0, 1]*/",
+    "exact_comment_source": "/** 吸血的转化比率 (0, 1]*/",
+    "method": "curated_parameter_comment",
+    "source": "0.01;/** 吸血的转化比率 (0, 1]*/",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.01;Extra damage per teammate",
+    "exact_comment_source": "每个队友额外增加伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.01;每个队友额外增加伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.01;Overheat bar consumption ratio per use",
+    "exact_comment_source": "过热条每次消耗比率",
+    "method": "curated_parameter_comment",
+    "source": "0.01;过热条每次消耗比率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.02;Damage reduction effect decrease per second",
+    "exact_comment_source": "每秒减伤效果减少",
+    "method": "curated_parameter_comment",
+    "source": "0.02;每秒减伤效果减少",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.02;Non-Hunting Ground scaling",
+    "exact_comment_source": "非猎场缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.02;非猎场缩放",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.03;Health threshold for the Reaper ultimate's execution",
+    "exact_comment_source": "配死神大招斩杀血量上限",
+    "method": "curated_parameter_comment",
+    "source": "0.03;配死神大招斩杀血量上限",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.04;/** Life-steal conversion ratio (0, 1]*/",
+    "exact_comment_source": "/** 吸血的转化比率 (0, 1]*/",
+    "method": "curated_parameter_comment",
+    "source": "0.04;/** 吸血的转化比率 (0, 1]*/",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.15; //Active skill damage increase ratio (original damage * (1+damage increase))",
+    "exact_comment_source": "主动技能增伤比例(原伤害 * (1+增伤))",
+    "method": "curated_parameter_comment",
+    "source": "0.15; //主动技能增伤比例(原伤害 * (1+增伤))",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.5;V skill healing interval",
+    "exact_comment_source": "V技能加血间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;V技能加血间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.5;Angel form V skill damage reduction",
+    "exact_comment_source": "天使形态V技能减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.5;天使形态V技能减伤",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.5;Firing delay  Do not adjust",
+    "exact_comment_source": "开火延迟  不用调",
+    "method": "curated_parameter_comment",
+    "source": "0.5;开火延迟  不用调",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.5;Extra gold bonus for hitting monsters with the golden figure material",
+    "exact_comment_source": "打小金人材质的怪获得的额外金币加成",
+    "method": "curated_parameter_comment",
+    "source": "0.5;打小金人材质的怪获得的额外金币加成",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0;//Grenade rear ammunition",
+    "exact_comment_source": "榴弹后置弹药",
+    "method": "curated_parameter_comment",
+    "source": "0;//榴弹后置弹药",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;Time after using the right-click skill before energy recovery resumes (set to 0 to resume immediately)",
+    "exact_comment_source": "右键技能当被使用后，重新开始继续恢复能量的时间（如果希望释放后立即开始恢复则设置为0）",
+    "method": "curated_parameter_comment",
+    "source": "0;右键技能当被使用后，重新开始继续恢复能量的时间（如果希望释放后立即开始恢复则设置为0）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.05;Movement speed increase 5%",
+    "exact_comment_source": "移速增幅5%",
+    "method": "curated_parameter_comment",
+    "source": "1.05;移速增幅5%",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.05;Extra critical damage; total damage = original damage x (1+CriticalDamage)",
+    "exact_comment_source": "额外暴击伤害 总伤害 =原伤害x（1+CriticalDamage）",
+    "method": "curated_parameter_comment",
+    "source": "1.05;额外暴击伤害 总伤害 =原伤害x（1+CriticalDamage）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0;ATD22 monster Tag handling",
+    "exact_comment_source": "ATD22怪物Tag处理",
+    "method": "curated_parameter_comment",
+    "source": "1.0;ATD22怪物Tag处理",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.0;Right-click damage interval",
+    "exact_comment_source": "右键伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;右键伤害间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.0;Right-click healing interval",
+    "exact_comment_source": "右键加血间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;右键加血间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.5;Energy gained per second Donghuang",
+    "exact_comment_source": "每秒增加能量值 东皇",
+    "method": "curated_parameter_comment",
+    "source": "1.5;每秒增加能量值 东皇",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.7;Seconds of flight before bouncing begins (must be less than GrenadeExplodeTime)",
+    "exact_comment_source": "飞行几秒后开始反弹（要小于GrenadeExplodeTime）",
+    "method": "curated_parameter_comment",
+    "source": "1.7;飞行几秒后开始反弹（要小于GrenadeExplodeTime）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1.8;Delay before spawning minions on death (if too long, the corpse disappears before they spawn",
+    "exact_comment_source": "死亡时生小怪延迟 (过大等尸体都消失了会不生",
+    "method": "curated_parameter_comment",
+    "source": "1.8;死亡时生小怪延迟 (过大等尸体都消失了会不生",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10000000; Shoulder armor",
+    "exact_comment_source": "肩部护甲",
+    "method": "curated_parameter_comment",
+    "source": "10000000; 肩部护甲",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10000;//AOE explosion damage",
+    "exact_comment_source": "AOE 爆炸伤害值",
+    "method": "curated_parameter_comment",
+    "source": "10000;//AOE 爆炸伤害值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10000;Momentum applied when the player is blown away",
+    "exact_comment_source": "玩家被吹飞动量大小",
+    "method": "curated_parameter_comment",
+    "source": "10000;玩家被吹飞动量大小",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1000;//Maximum jump height",
+    "exact_comment_source": "跳跃最大高度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//跳跃最大高度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1000;Damage dealt to the boss on death",
+    "exact_comment_source": "死亡时对boss造成的伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;死亡时对boss造成的伤害",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "100;/** Maximum health absorbed per attack */",
+    "exact_comment_source": "/** 每次攻击最大吸收的血量上限 */",
+    "method": "curated_parameter_comment",
+    "source": "100;/** 每次攻击最大吸收的血量上限 */",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;//Primary attack front ammunition",
+    "exact_comment_source": "普攻前置弹药",
+    "method": "curated_parameter_comment",
+    "source": "100;//普攻前置弹药",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "100;Chance to upgrade traps when activating the skill",
+    "exact_comment_source": "开启技能时升级陷阱的概率",
+    "method": "curated_parameter_comment",
+    "source": "100;开启技能时升级陷阱的概率",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "100;Skill cooldown during synergy",
+    "exact_comment_source": "联动时的技能CD",
+    "method": "curated_parameter_comment",
+    "source": "100;联动时的技能CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Restore 100 health per instance",
+    "exact_comment_source": "血量单次恢复100",
+    "method": "curated_parameter_comment",
+    "source": "100;血量单次恢复100",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "100;Distance from the monster at which arrival is considered complete",
+    "exact_comment_source": "距离怪物多远时视为已经到达",
+    "method": "curated_parameter_comment",
+    "source": "100;距离怪物多远时视为已经到达",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10500.000000;Left-click hitscan weapon range",
+    "exact_comment_source": "左键即时射线武器射程",
+    "method": "curated_parameter_comment",
+    "source": "10500.000000;左键即时射线武器射程",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10; Angular spacing between fan-fired bullets (angle)",
+    "exact_comment_source": "扇形发射的子弹间距(角度)",
+    "method": "curated_parameter_comment",
+    "source": "10; 扇形发射的子弹间距(角度)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;//Grenade front ammunition",
+    "exact_comment_source": "榴弹前置弹药",
+    "method": "curated_parameter_comment",
+    "source": "10;//榴弹前置弹药",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;//Grenade rear ammunition",
+    "exact_comment_source": "榴弹后置弹药",
+    "method": "curated_parameter_comment",
+    "source": "10;//榴弹后置弹药",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;//Energy consumed per second",
+    "exact_comment_source": "每秒消耗能量值",
+    "method": "curated_parameter_comment",
+    "source": "10;//每秒消耗能量值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;//Energy orb initial firing time",
+    "exact_comment_source": "能量绣球首发时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//能量绣球首发时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;All damage increase 10%",
+    "exact_comment_source": "全伤害增幅10%",
+    "method": "curated_parameter_comment",
+    "source": "10;全伤害增幅10%",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;Right-click player healing amount",
+    "exact_comment_source": "右键玩家加血量",
+    "method": "curated_parameter_comment",
+    "source": "10;右键玩家加血量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;Duration 10s",
+    "exact_comment_source": "持续10s",
+    "method": "curated_parameter_comment",
+    "source": "10;持续10s",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "10;Maximum Dragon Soul buff required to trigger the active skill",
+    "exact_comment_source": "最大龙魂buff 触发主动技能条件",
+    "method": "curated_parameter_comment",
+    "source": "10;最大龙魂buff 触发主动技能条件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Orb lifetime",
+    "exact_comment_source": "球的生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;球的生命周期",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "110;Skill cooldown during synergy",
+    "exact_comment_source": "联动时的技能CD",
+    "method": "curated_parameter_comment",
+    "source": "110;联动时的技能CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "11;//Grenade rear ammunition",
+    "exact_comment_source": "榴弹后置弹药",
+    "method": "curated_parameter_comment",
+    "source": "11;//榴弹后置弹药",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120000;Le skill 3 puppet health",
+    "exact_comment_source": "乐技能3木偶血量",
+    "method": "curated_parameter_comment",
+    "source": "120000;乐技能3木偶血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1200;//Maximum heavy attack range",
+    "exact_comment_source": "重击最大范围",
+    "method": "curated_parameter_comment",
+    "source": "1200;//重击最大范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1200;float Special drone enemy detection range, centered on the core",
+    "exact_comment_source": "float 特殊无人机的索敌范围，中心点是核心",
+    "method": "curated_parameter_comment",
+    "source": "1200;float 特殊无人机的索敌范围，中心点是核心",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1200;Fear orb enemy detection range",
+    "exact_comment_source": "恐惧球寻敌范围",
+    "method": "curated_parameter_comment",
+    "source": "1200;恐惧球寻敌范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1200;Reaper damage radius",
+    "exact_comment_source": "死神伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "1200;死神伤害半径",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1500; Bullet flight speed",
+    "exact_comment_source": "子弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500; 子弹飞行速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1500;Orb initial speed",
+    "exact_comment_source": "球的初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;球的初始速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "15;//Grenade front ammunition",
+    "exact_comment_source": "榴弹前置弹药",
+    "method": "curated_parameter_comment",
+    "source": "15;//榴弹前置弹药",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Distance for detecting excessive speed",
+    "exact_comment_source": "检测超速的距离",
+    "method": "curated_parameter_comment",
+    "source": "180;检测超速的距离",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;//Charge points when a bug dies",
+    "exact_comment_source": "虫子死亡充能点数",
+    "method": "curated_parameter_comment",
+    "source": "1;//虫子死亡充能点数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1;Maximum uses of the V key skill (maximum number of uses that can accumulate)",
+    "exact_comment_source": "V键技能可释放的最大次数（可累计释放次数的最大值）",
+    "method": "curated_parameter_comment",
+    "source": "1;V键技能可释放的最大次数（可累计释放次数的最大值）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;Number of ice spike flower waves",
+    "exact_comment_source": "有几波冰刺花",
+    "method": "curated_parameter_comment",
+    "source": "1;有几波冰刺花",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Damage increases by 1% per second",
+    "exact_comment_source": "每秒增加伤害百分比1%",
+    "method": "curated_parameter_comment",
+    "source": "1;每秒增加伤害百分比1%",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;Soul lamp damage interval",
+    "exact_comment_source": "灵魂灯伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;灵魂灯伤害间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;Reaper ultimate damage interval",
+    "exact_comment_source": "配置大招死神伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;配置大招死神伤害间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1;Extra critical damage; total damage = original damage x (1+CriticalDamage)",
+    "exact_comment_source": "额外暴击伤害 总伤害 =原伤害x（1+CriticalDamage）",
+    "method": "curated_parameter_comment",
+    "source": "1;额外暴击伤害 总伤害 =原伤害x（1+CriticalDamage）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2.0;Model size multiplier",
+    "exact_comment_source": "模型大小倍数",
+    "method": "curated_parameter_comment",
+    "source": "2.0;模型大小倍数",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "200000;Le skill 3 puppet health",
+    "exact_comment_source": "乐技能3木偶血量",
+    "method": "curated_parameter_comment",
+    "source": "200000;乐技能3木偶血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2000;//Left-click bouncing projectile tracking range",
+    "exact_comment_source": "左键弹射弹追踪范围",
+    "method": "curated_parameter_comment",
+    "source": "2000;//左键弹射弹追踪范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "2000;V skill energy",
+    "exact_comment_source": "V技能能量",
+    "method": "curated_parameter_comment",
+    "source": "2000;V技能能量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "2000;Maximum upward angle; tests show it must not exceed 5000 or a flying bug occurs",
+    "exact_comment_source": "最大仰角，实测不能大于5000，否则将出现飞天bug",
+    "method": "curated_parameter_comment",
+    "source": "2000;最大仰角，实测不能大于5000，否则将出现飞天bug",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "200;//Primary attack front ammunition",
+    "exact_comment_source": "普攻前置弹药",
+    "method": "curated_parameter_comment",
+    "source": "200;//普攻前置弹药",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "200;Greatsword maximum health",
+    "exact_comment_source": "巨剑最大血量",
+    "method": "curated_parameter_comment",
+    "source": "200;巨剑最大血量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "20; //Number required to spawn an enhanced projectile after Sword Soul reaches level 2",
+    "exact_comment_source": "剑魂2级后，达到多少数量生成强化射弹",
+    "method": "curated_parameter_comment",
+    "source": "20; //剑魂2级后，达到多少数量生成强化射弹",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "20;/** Maximum health absorbed per attack */",
+    "exact_comment_source": "/** 每次攻击最大吸收的血量上限 */",
+    "method": "curated_parameter_comment",
+    "source": "20;/** 每次攻击最大吸收的血量上限 */",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20;//Energy restored per second",
+    "exact_comment_source": "每秒恢复能量值",
+    "method": "curated_parameter_comment",
+    "source": "20;//每秒恢复能量值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "20;//Energy orb spawn interval",
+    "exact_comment_source": "能量绣球生成间隔",
+    "method": "curated_parameter_comment",
+    "source": "20;//能量绣球生成间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "20;Reaper duration",
+    "exact_comment_source": "死神持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;死神持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "20;Soul lamp cooldown",
+    "exact_comment_source": "魂灯CD时间",
+    "method": "curated_parameter_comment",
+    "source": "20;魂灯CD时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "250;Soul lamp damage radius",
+    "exact_comment_source": "灵魂灯伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "250;灵魂灯伤害半径",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "28;Chance to double damage",
+    "exact_comment_source": "伤害翻倍的概率",
+    "method": "curated_parameter_comment",
+    "source": "28;伤害翻倍的概率",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "2;//Charge points when a bug dies",
+    "exact_comment_source": "虫子死亡充能点数",
+    "method": "curated_parameter_comment",
+    "source": "2;//虫子死亡充能点数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;//Hold progress bar time (time required to reach full charge)",
+    "exact_comment_source": "长按进度条时间 （满蓄能状态所需时间）",
+    "method": "curated_parameter_comment",
+    "source": "2;//长按进度条时间 （满蓄能状态所需时间）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;Number of ice spike flower waves",
+    "exact_comment_source": "有几波冰刺花",
+    "method": "curated_parameter_comment",
+    "source": "2;有几波冰刺花",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2;Player ascent",
+    "exact_comment_source": "玩家上升",
+    "method": "curated_parameter_comment",
+    "source": "2;玩家上升",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3.0;Charge duration",
+    "exact_comment_source": "蓄力时长",
+    "method": "curated_parameter_comment",
+    "source": "3.0;蓄力时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3.4;Spear bounce interval",
+    "exact_comment_source": "矛反弹的时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "3.4;矛反弹的时间间隔",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3.5;Charge duration",
+    "exact_comment_source": "蓄力时长",
+    "method": "curated_parameter_comment",
+    "source": "3.5;蓄力时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000; Shoulder armor",
+    "exact_comment_source": "肩部护甲",
+    "method": "curated_parameter_comment",
+    "source": "3000; 肩部护甲",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3000;//Left-click normal projectile--accelerator",
+    "exact_comment_source": "左键普通射弹--加速器",
+    "method": "curated_parameter_comment",
+    "source": "3000;//左键普通射弹--加速器",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "3000;float Special drone enemy detection range, centered on the core",
+    "exact_comment_source": "float 特殊无人机的索敌范围，中心点是核心",
+    "method": "curated_parameter_comment",
+    "source": "3000;float 特殊无人机的索敌范围，中心点是核心",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Orb acceleration",
+    "exact_comment_source": "球的加速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;球的加速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3000;Orb maximum speed",
+    "exact_comment_source": "球的最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;球的最大速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "300;//Maximum heavy attack range",
+    "exact_comment_source": "重击最大范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//重击最大范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;V skill ATD22 debuff range",
+    "exact_comment_source": "V技能ATD22减益范围",
+    "method": "curated_parameter_comment",
+    "source": "300;V技能ATD22减益范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "300;Player overspeed",
+    "exact_comment_source": "玩家超速",
+    "method": "curated_parameter_comment",
+    "source": "300;玩家超速",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "30;//Ring lifetime",
+    "exact_comment_source": "圆环生命周期",
+    "method": "curated_parameter_comment",
+    "source": "30;//圆环生命周期",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "30;Skill duration (ignore this; change the companion spirit presence time below)",
+    "exact_comment_source": "技能持续时间时间(不用管,修改下面的伴生灵在场时间即可)",
+    "method": "curated_parameter_comment",
+    "source": "30;技能持续时间时间(不用管,修改下面的伴生灵在场时间即可)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "30;Chance to deal extra damage 2 times when locking onto one to ten enemies",
+    "exact_comment_source": "锁定一到十个敌人造成2次额外伤害的概率",
+    "method": "curated_parameter_comment",
+    "source": "30;锁定一到十个敌人造成2次额外伤害的概率",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "30;Chance to deal extra damage when locking onto more than ten enemies",
+    "exact_comment_source": "锁定十个以上敌人造成额外伤害的概率",
+    "method": "curated_parameter_comment",
+    "source": "30;锁定十个以上敌人造成额外伤害的概率",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "36000;Extra Reaper ultimate damage in the tenth second",
+    "exact_comment_source": "配置大招死神第十秒的额外伤害",
+    "method": "curated_parameter_comment",
+    "source": "36000;配置大招死神第十秒的额外伤害",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3;Invulnerability duration after leaving the mech",
+    "exact_comment_source": "下机甲后的无敌时间",
+    "method": "curated_parameter_comment",
+    "source": "3;下机甲后的无敌时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3;Number of consecutive charges allowed",
+    "exact_comment_source": "可连续冲撞多少次",
+    "method": "curated_parameter_comment",
+    "source": "3;可连续冲撞多少次",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3;Number of bounces",
+    "exact_comment_source": "弹射次数",
+    "method": "curated_parameter_comment",
+    "source": "3;弹射次数",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "3;Number of ice spike flower waves",
+    "exact_comment_source": "有几波冰刺花",
+    "method": "curated_parameter_comment",
+    "source": "3;有几波冰刺花",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum number of soul lamps",
+    "exact_comment_source": "魂灯最大数量",
+    "method": "curated_parameter_comment",
+    "source": "3;魂灯最大数量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "400;Right-click energy release",
+    "exact_comment_source": "右键释放能量",
+    "method": "curated_parameter_comment",
+    "source": "400;右键释放能量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "400;Blizzard range",
+    "exact_comment_source": "暴风雪范围",
+    "method": "curated_parameter_comment",
+    "source": "400;暴风雪范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "40;Skill 1 minimum laser firing value",
+    "exact_comment_source": "技能1发射激光最小值",
+    "method": "curated_parameter_comment",
+    "source": "40;技能1发射激光最小值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "4;//Shotgun explosive projectile lifetime",
+    "exact_comment_source": "霰弹爆炸射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4;//霰弹爆炸射弹生命周期",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "4;Shotgun explosive projectile lifetime",
+    "exact_comment_source": "霰弹爆炸射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4;霰弹爆炸射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000; //Candlestick weak point health",
+    "exact_comment_source": "烛台弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "5000; //烛台弱点血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000; //Grimoire weak point health",
+    "exact_comment_source": "魔典弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "5000; //魔典弱点血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;//Shotgun explosive projectile acceleration",
+    "exact_comment_source": "霰弹爆炸射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;//霰弹爆炸射弹加速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5000;Shotgun explosive projectile acceleration",
+    "exact_comment_source": "霰弹爆炸射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;霰弹爆炸射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Right-click trap healing amount",
+    "exact_comment_source": "右键陷阱加血量",
+    "method": "curated_parameter_comment",
+    "source": "50;右键陷阱加血量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "50;Restore 50 health per instance",
+    "exact_comment_source": "血量单次恢复50",
+    "method": "curated_parameter_comment",
+    "source": "50;血量单次恢复50",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "50;Chance to deal extra damage when locking onto one to ten enemies",
+    "exact_comment_source": "锁定一到十个敌人造成额外伤害的概率",
+    "method": "curated_parameter_comment",
+    "source": "50;锁定一到十个敌人造成额外伤害的概率",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5500;//Shotgun explosive projectile maximum speed",
+    "exact_comment_source": "霰弹爆炸射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "5500;//霰弹爆炸射弹最大速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5500;Shotgun explosive projectile maximum speed",
+    "exact_comment_source": "霰弹爆炸射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "5500;霰弹爆炸射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Grenade front ammunition",
+    "exact_comment_source": "榴弹前置弹药",
+    "method": "curated_parameter_comment",
+    "source": "5;//榴弹前置弹药",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5;//Hold progress bar time (time required to reach full charge)",
+    "exact_comment_source": "长按进度条时间 （满蓄能状态所需时间）",
+    "method": "curated_parameter_comment",
+    "source": "5;//长按进度条时间 （满蓄能状态所需时间）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;All damage increase 5%",
+    "exact_comment_source": "全伤害增幅5%",
+    "method": "curated_parameter_comment",
+    "source": "5;全伤害增幅5%",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5;Wealth of Nations activation level",
+    "exact_comment_source": "富可敌国生效等级",
+    "method": "curated_parameter_comment",
+    "source": "5;富可敌国生效等级",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5;Maximum Dragon Soul buff required to trigger the active skill",
+    "exact_comment_source": "最大龙魂buff 触发主动技能条件",
+    "method": "curated_parameter_comment",
+    "source": "5;最大龙魂buff 触发主动技能条件",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5;Number of energy segments",
+    "exact_comment_source": "能量值段数",
+    "method": "curated_parameter_comment",
+    "source": "5;能量值段数",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "5;Maximum passive stacks",
+    "exact_comment_source": "被动最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;被动最大层数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "6000; //Grimoire weak point health",
+    "exact_comment_source": "魔典弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "6000; //魔典弱点血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "600;Maximum bounce distance",
+    "exact_comment_source": "最大弹射距离",
+    "method": "curated_parameter_comment",
+    "source": "600;最大弹射距离",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "60;Full energy bar value",
+    "exact_comment_source": "能量条满数值",
+    "method": "curated_parameter_comment",
+    "source": "60;能量条满数值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "6;//V skill movement speed increase percentage when pressing Shift",
+    "exact_comment_source": "V技能按Shift按键移速增加百分比",
+    "method": "curated_parameter_comment",
+    "source": "6;//V技能按Shift按键移速增加百分比",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "7000; //Candlestick weak point health",
+    "exact_comment_source": "烛台弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "7000; //烛台弱点血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "700;Bounce speed",
+    "exact_comment_source": "配置弹射速度",
+    "method": "curated_parameter_comment",
+    "source": "700;配置弹射速度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "768;V skill healing range",
+    "exact_comment_source": "V技能加血范围",
+    "method": "curated_parameter_comment",
+    "source": "768;V技能加血范围",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "768;Right-click search distance",
+    "exact_comment_source": "右键检索距离",
+    "method": "curated_parameter_comment",
+    "source": "768;右键检索距离",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "800;//Initial jump height",
+    "exact_comment_source": "跳跃初始高度",
+    "method": "curated_parameter_comment",
+    "source": "800;//跳跃初始高度",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "8192;Maximum vertical enemy search angle (0-360 degrees mapped to 0-65535)",
+    "exact_comment_source": "寻敌最大上下俯仰角度(0-360度映射到0-65535)",
+    "method": "curated_parameter_comment",
+    "source": "8192;寻敌最大上下俯仰角度(0-360度映射到0-65535)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "8;                //Dissipates after flying for a set time or reaching the edge of the scene",
+    "exact_comment_source": "飞行一定时间或遇到场景边缘后消散",
+    "method": "curated_parameter_comment",
+    "source": "8;                //飞行一定时间或遇到场景边缘后消散",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "8;Maximum passive stacks",
+    "exact_comment_source": "被动最大层数",
+    "method": "curated_parameter_comment",
+    "source": "8;被动最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Soul lamp duration",
+    "exact_comment_source": "魂灯持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;魂灯持续时间",
+    "source_occurrences_in_v155": 4
+  }
+]

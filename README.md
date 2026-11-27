@@ -476,3 +476,7 @@ translations and a v155 release tag are still outstanding.
 Do not commit game files, decrypted resource contents, plaintext exports,
 backups, private review queues or staged data. Commit only reviewed
 exact-source mappings, audit utilities/tests and hash-only metadata.
+
+Batch 15 adds 143 reviewed source translations across 479 occurrences. The
+private uninstalled package is `local/v155-f4-private-packed-batch15-20261127/`;
+see `reports/v155-f4-batch15-staging.json` for verification and limits.
