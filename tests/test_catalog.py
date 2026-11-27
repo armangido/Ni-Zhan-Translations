@@ -108,6 +108,16 @@ class CatalogTests(unittest.TestCase):
             self.assertTrue(not ini.valid(source,row["previous_english"]) or
                             catalog.assess(source,row["previous_english"]) is not None)
 
+    def test_all_format_corrections_have_unique_sources_and_were_held(self):
+        rows=tr.format_corrections()
+        self.assertEqual(len(rows),len({row["source"] for row in rows}))
+        for row in rows:
+            source=row["source"]
+            self.assertTrue(not ini.valid(source,row["previous_english"]) or
+                            catalog.assess(source,row["previous_english"]) is not None)
+            self.assertTrue(ini.valid(source,row["english"]))
+            self.assertIsNone(catalog.assess(source,row["english"]))
+
     def test_corrected_numeric_reviews_keep_catalog_working(self):
         glossary,_=tr.dictionary()
         rows=tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")
