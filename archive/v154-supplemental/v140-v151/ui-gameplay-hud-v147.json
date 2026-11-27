@@ -1,0 +1,35 @@
+{
+  "version": 147,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "Tower Defense hero skin names and survival round HUD if not previously covered",
+  "files": [
+    {
+      "file": "TGTrap.cht",
+      "sha256": "155d5718e752a6359db2ca69b8febce95361deb58572c1e4ec68feac9b0dce31",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 247,
+          "section": "ATDGameTrapHeroRanger",
+          "key": "TrapSkinDes[1]",
+          "source": "\"英雄-初号机\"",
+          "english": "\"Hero — Unit-01\""
+        },
+        {
+          "line": 251,
+          "section": "ATDGameTrapHeroMontyPanda",
+          "key": "TrapSkinDes[0]",
+          "source": "\"英雄-零号机\"",
+          "english": "\"Hero — Unit-00\""
+        },
+        {
+          "line": 255,
+          "section": "ATDGameTrapHeroGatlinGirl",
+          "key": "TrapSkinDes[0]",
+          "source": "\"英雄-二号机\"",
+          "english": "\"Hero — Unit-02\""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 151,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "Mode descriptions shown before a match; dates translated as written, not confirmed current",
+  "files": [
+    {
+      "file": "TGMatchUI.cht",
+      "sha256": "da98058a8e3d85dc01c543e176e64e313d1865cc12228531c56c4ba8642f97f3",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 449,
+          "section": "TGModeGameMatch",
+          "key": "AutoMatchLayerDescription534",
+          "source": "星光之夜，决胜绿茵！\\z玩法开放时间：9月28日~10月15日\\n",
+          "english": "Take to the pitch under the stars and play for the win!\\zMode available: Sep 28 to Oct 15\\n"
+        },
+        {
+          "line": 450,
+          "section": "TGModeGameMatch",
+          "key": "AutoMatchLayerDescription535",
+          "source": "水球不是手雷，瞄准对手才能致胜。\\z玩法开放时间：9月28日~10月15日\\n",
+          "english": "Water balloons aren't grenades. Aim at your opponents to win!\\zMode available: Sep 28 to Oct 15\\n"
+        },
+        {
+          "line": 451,
+          "section": "TGModeGameMatch",
+          "key": "AutoMatchLayerDescription536",
+          "source": "狙击打靶，挑战高分。\\z玩法开放时间：9月28日~10月15日\\n",
+          "english": "Put your sniper skills to the test and aim for a high score.\\zMode available: Sep 28 to Oct 15\\n"
+        },
+        {
+          "line": 452,
+          "section": "TGModeGameMatch",
+          "key": "AutoMatchLayerDescription537",
+          "source": "一箭穿球，射个痛快。\\z玩法开放时间：9月28日~10月15日\\n",
+          "english": "Send an arrow straight through the ball!\\zMode available: Sep 28 to Oct 15\\n"
+        },
+        {
+          "line": 459,
+          "section": "TGModeGameMatch",
+          "key": "AutoMatchLayerDescription4122",
+          "source": "夺宝奇兵，荒漠古迹，组队PK，快乐无限！\\z玩法开放时间：9月21日\\n",
+          "english": "Team up and battle for treasure in the desert ruins!\\zMode available: Sep 21\\n"
+        }
+      ]
+    }
+  ]
+}

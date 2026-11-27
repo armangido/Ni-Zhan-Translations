@@ -1,0 +1,35 @@
+{
+  "version": 145,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "PvE boss profile tips; exact display timing not observed",
+  "files": [
+    {
+      "file": "UTGameUI.cht",
+      "sha256": "e28d47b69ccdb094c57b121e3b387161d62de0e3c0576c20993b48c02a575f93",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 4841,
+          "section": "TGADBossTip",
+          "key": "BossTip_48",
+          "source": "Z博士@@才华横溢的帝国理工大学神经生物学和哲学双学位博士，以自己的身体做实验，提取出大猩猩体内激素研制出本成品病毒金刚一号。",
+          "english": "Dr. Z@@A brilliant Imperial College London scholar with doctorates in neurobiology and philosophy. He experimented on himself and used hormones extracted from gorillas to develop the prototype Kong-1 virus."
+        },
+        {
+          "line": 4842,
+          "section": "TGADBossTip",
+          "key": "BossTip_49",
+          "source": "狂犬@@盖世太保在集中营里驯养的警戒犬，在苏军反攻时死在T34的炮火之下，喋血全身，具体信息不详，因为其口下没有留下过活人甚至完尸可以鉴定。",
+          "english": "Mad Dog@@The Gestapo trained this guard dog at a concentration camp. It was killed by fire from a T-34 during the Soviet counterattack. Little else is known: it left neither survivors nor intact bodies to identify."
+        },
+        {
+          "line": 4959,
+          "section": "TGADBossTip",
+          "key": "BossTip_1400",
+          "source": "MKV200@@MKV200采用最新的蒸汽动力系统，庞大的身躯让它能够轻松开采矿石，他同时兼任防守护卫工作，对待不请自来的闯入者，它可一点儿都不会客气！",
+          "english": "MKV200@@The latest steam-powered drive and its massive frame make light work of mining ore. It doubles as a security guard, and it shows no mercy to uninvited guests!"
+        }
+      ]
+    }
+  ]
+}

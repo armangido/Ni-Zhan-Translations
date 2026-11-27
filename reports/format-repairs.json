@@ -1,0 +1,891 @@
+[
+  {
+    "english": "       I reviewed your recent combat performance and found a few weapons that should help improve your fighting effectiveness.",
+    "glossary": "catalog.json",
+    "previous": "I reviewed your recent combat performance and found a few weapons that should help improve your fighting effectiveness.",
+    "reason": "outer_whitespace_only",
+    "source": "       我分析了你近期的战斗表现，有几把适合你的武器，能有效提高你的战斗力。"
+  },
+  {
+    "english": "  Item",
+    "glossary": "catalog.json",
+    "previous": "Item",
+    "reason": "outer_whitespace_only",
+    "source": "  件商品"
+  },
+  {
+    "english": " Purchasable with $ATDMinPointsRequire$ Tower Defense Season Points ",
+    "glossary": "catalog.json",
+    "previous": "Purchasable with $ATDMinPointsRequire$ Tower Defense Season Points",
+    "reason": "outer_whitespace_only",
+    "source": " $ATDMinPointsRequire$塔防赛季积分可购 "
+  },
+  {
+    "english": " Purchasable with $MinPointsRequire$ Zombie Hunt Season Points ",
+    "glossary": "catalog.json",
+    "previous": "Purchasable with $MinPointsRequire$ Zombie Hunt Season Points",
+    "reason": "outer_whitespace_only",
+    "source": " $MinPointsRequire$猎场赛季积分可购 "
+  },
+  {
+    "english": " ) item",
+    "glossary": "catalog.json",
+    "previous": ") item",
+    "reason": "outer_whitespace_only",
+    "source": " ) 件"
+  },
+  {
+    "english": " 7 days",
+    "glossary": "catalog.json",
+    "previous": "7 days",
+    "reason": "outer_whitespace_only",
+    "source": " 7天"
+  },
+  {
+    "english": " (The value between them)",
+    "glossary": "catalog.json",
+    "previous": "(The value between them)",
+    "reason": "outer_whitespace_only",
+    "source": " 之间的数值)"
+  },
+  {
+    "english": " (The value between them)",
+    "glossary": "catalog.json",
+    "previous": "(The value between them)",
+    "reason": "outer_whitespace_only",
+    "source": " 之间的数值）"
+  },
+  {
+    "english": " Points ",
+    "glossary": "catalog.json",
+    "previous": "Points",
+    "reason": "outer_whitespace_only",
+    "source": " 分 "
+  },
+  {
+    "english": " Hmm. What about you?",
+    "glossary": "catalog.json",
+    "previous": "Hmm. What about you?",
+    "reason": "outer_whitespace_only",
+    "source": " 嗯。你呢？"
+  },
+  {
+    "english": " Yeah. Let's go up on the right.",
+    "glossary": "catalog.json",
+    "previous": "Yeah. Let's go up on the right.",
+    "reason": "outer_whitespace_only",
+    "source": " 嗯。我们从右边上去。"
+  },
+  {
+    "english": " Exclusive for the top $ATDLimitRank$ players in Tower Defense before the previous season ",
+    "glossary": "catalog.json",
+    "previous": "Exclusive for the top $ATDLimitRank$ players in Tower Defense before the previous season",
+    "reason": "outer_whitespace_only",
+    "source": " 塔防上赛季前$ATDLimitRank$名专属 "
+  },
+  {
+    "english": " Purchasable with $ATDMinLastSeasonScoresRequire$ points from last season's Tower Defense ",
+    "glossary": "catalog.json",
+    "previous": "Purchasable with $ATDMinLastSeasonScoresRequire$ points from last season's Tower Defense",
+    "reason": "outer_whitespace_only",
+    "source": " 塔防上赛季积分$ATDMinLastSeasonScoresRequire$可购买 "
+  },
+  {
+    "english": " Sky ",
+    "glossary": "catalog.json",
+    "previous": "Sky",
+    "reason": "outer_whitespace_only",
+    "source": " 天 "
+  },
+  {
+    "english": " Operation",
+    "glossary": "catalog.json",
+    "previous": "Operation",
+    "reason": "outer_whitespace_only",
+    "source": " 操作"
+  },
+  {
+    "english": " Time ",
+    "glossary": "catalog.json",
+    "previous": "Time",
+    "reason": "outer_whitespace_only",
+    "source": " 时 "
+  },
+  {
+    "english": " Happy coins exchange ",
+    "glossary": "catalog.json",
+    "previous": "Happy coins exchange",
+    "reason": "outer_whitespace_only",
+    "source": " 欢乐币换 "
+  },
+  {
+    "english": " A specially crafted mechanical doll bearing the title of a legendary espionage master. Its identification system lets it blend into enemy ranks, while a unique energy converter stores energy from defensive tower damage. When targets approach, it releases a blazing energy storm. Incidentally, in its creator's style, it dances rather well.",
+    "glossary": "catalog.json",
+    "previous": "A specially crafted mechanical doll bearing the title of a legendary espionage master. Its identification system lets it blend into enemy ranks, while a unique energy converter stores energy from defensive tower damage. When targets approach, it releases a blazing energy storm. Incidentally, in its creator's style, it dances rather well.",
+    "reason": "outer_whitespace_only",
+    "source": " 特制的机巧人偶，被赋予了历史上谍战王者的称谓。其配备有可以混入敌群的特殊识别系统。且附加了独特的能量转换机构，可将防御塔攻击造成的伤害转化为能源存入体内。待目标靠近之时，爆发炽烈的能量风暴。顺带一提，基于制作者的风格，他的舞跳的不错。"
+  },
+  {
+    "english": " Status",
+    "glossary": "catalog.json",
+    "previous": "Status",
+    "reason": "outer_whitespace_only",
+    "source": " 状态"
+  },
+  {
+    "english": " Before the season, the top $LimitRank$ players in the hunting grounds receive special privileges. ",
+    "glossary": "catalog.json",
+    "previous": "Before the season, the top $LimitRank$ players in the hunting grounds receive special privileges.",
+    "reason": "outer_whitespace_only",
+    "source": " 猎场上赛季前$LimitRank$名专属 "
+  },
+  {
+    "english": " Purchasable with $MinLastSeasonScoresRequire$ points from last season's Zombie Hunt ",
+    "glossary": "catalog.json",
+    "previous": "Purchasable with $MinLastSeasonScoresRequire$ points from last season's Zombie Hunt",
+    "reason": "outer_whitespace_only",
+    "source": " 猎场上赛季积分$MinLastSeasonScoresRequire$可购买 "
+  },
+  {
+    "english": " Mystic Strategist — Divine Flame Mirror",
+    "glossary": "catalog.json",
+    "previous": "Mystic Strategist — Divine Flame Mirror",
+    "reason": "outer_whitespace_only",
+    "source": " 玄策天机-神火煌镜"
+  },
+  {
+    "english": " Fragment Crafting",
+    "glossary": "catalog.json",
+    "previous": "Fragment Crafting",
+    "reason": "outer_whitespace_only",
+    "source": " 碎片合成"
+  },
+  {
+    "english": " Seconds ",
+    "glossary": "catalog.json",
+    "previous": "Seconds",
+    "reason": "outer_whitespace_only",
+    "source": " 秒 "
+  },
+  {
+    "english": " Experience",
+    "glossary": "catalog.json",
+    "previous": "Experience",
+    "reason": "outer_whitespace_only",
+    "source": " 经验"
+  },
+  {
+    "english": " Secret File",
+    "glossary": "catalog.json",
+    "previous": "Secret File",
+    "reason": "outer_whitespace_only",
+    "source": " 绝密档案"
+  },
+  {
+    "english": " Tiger King Type 81",
+    "glossary": "catalog.json",
+    "previous": "Tiger King Type 81",
+    "reason": "outer_whitespace_only",
+    "source": " 虎王81式"
+  },
+  {
+    "english": "(Please enter) ",
+    "glossary": "catalog.json",
+    "previous": "(Please enter)",
+    "reason": "outer_whitespace_only",
+    "source": "(请输入 "
+  },
+  {
+    "english": "— Reward 1 —",
+    "glossary": "catalog.json",
+    "previous": " — Reward 1 — ",
+    "reason": "outer_whitespace_only",
+    "source": "-奖励1-"
+  },
+  {
+    "english": "1. Display the nickname and number of complaints (within one month) for the accused member.   ",
+    "glossary": "catalog.json",
+    "previous": "1. Display the nickname and number of complaints (within one month) for the accused member.",
+    "reason": "outer_whitespace_only",
+    "source": "1.显示被投诉成员的昵称及被投诉次数（一月内）；   "
+  },
+  {
+    "english": "111 minutes ",
+    "glossary": "catalog.json",
+    "previous": "111 minutes",
+    "reason": "outer_whitespace_only",
+    "source": "111分钟 "
+  },
+  {
+    "english": "1. Display the nickname and number of complaints (within one month) for the accused member.  ",
+    "glossary": "catalog.json",
+    "previous": "1. Display the nickname and number of complaints (within one month) for the accused member.",
+    "reason": "outer_whitespace_only",
+    "source": "1、显示被投诉成员的昵称及被投诉次数（一月内）；  "
+  },
+  {
+    "english": "============Clearing even after Indexing: ",
+    "glossary": "catalog.json",
+    "previous": "============Clearing even after Indexing:",
+    "reason": "outer_whitespace_only",
+    "source": "=============清空即使起了Index: "
+  },
+  {
+    "english": "xx hours ",
+    "glossary": "catalog.json",
+    "previous": "xx hours",
+    "reason": "outer_whitespace_only",
+    "source": "xx小时 "
+  },
+  {
+    "english": "Squad One, raise the Quantum Shield to full power. Squad Two, evacuate civilians. Squad Three, activate all auxiliary propulsion systems. We must escape the storm clouds as quickly as possible.                                 ",
+    "glossary": "catalog.json",
+    "previous": "Squad One, raise the Quantum Shield to full power. Squad Two, evacuate civilians. Squad Three, activate all auxiliary propulsion systems. We must escape the storm clouds as quickly as possible.",
+    "reason": "outer_whitespace_only",
+    "source": "一队把量子神盾开到最大功率；二队负责转移平民避险；三队打开所有动力辅助系统，我们必须在最短时间内冲出风暴云地带。                                 "
+  },
+  {
+    "english": "Humans constantly fight one another, causing endless conflict. After witnessing several wars capable of destroying the world, I chose to sleep deeply, hoping to find answers in my dreams. ",
+    "glossary": "catalog.json",
+    "previous": "Humans constantly fight one another, causing endless conflict. After witnessing several wars capable of destroying the world, I chose to sleep deeply, hoping to find answers in my dreams.",
+    "reason": "outer_whitespace_only",
+    "source": "人类互相之间总在不断争斗，造成了种种纷争。在经历多次足以毁灭世界的战争后，我决定进入长眠，试图在梦境中寻找答案。 "
+  },
+  {
+    "english": "Where did this big guy come from...? Hey, big guy, what did you just say? ",
+    "glossary": "catalog.json",
+    "previous": "Where did this big guy come from...? Hey, big guy, what did you just say?",
+    "reason": "outer_whitespace_only",
+    "source": "从哪儿来的大家伙… 喂，大块头，你刚才说什么？ "
+  },
+  {
+    "english": "The following items are already owned; return the Excellence fragments: ",
+    "glossary": "catalog.json",
+    "previous": "The following items are already owned; return the Excellence fragments:",
+    "reason": "outer_whitespace_only",
+    "source": "以下道具已拥有, 返还卓越碎片: "
+  },
+  {
+    "english": "The following items are already owned; return the lottery vouchers: ",
+    "glossary": "catalog.json",
+    "previous": "The following items are already owned; return the lottery vouchers:",
+    "reason": "outer_whitespace_only",
+    "source": "以下道具已拥有, 返还抽奖券: "
+  },
+  {
+    "english": "The following items are already owned; return the rare essence: ",
+    "glossary": "catalog.json",
+    "previous": "The following items are already owned; return the rare essence:",
+    "reason": "outer_whitespace_only",
+    "source": "以下道具已拥有, 返还稀世精华: "
+  },
+  {
+    "english": "Mission ",
+    "glossary": "catalog.json",
+    "previous": "Mission",
+    "reason": "outer_whitespace_only",
+    "source": "任务 "
+  },
+  {
+    "english": "Rescue the survivor first and get her out of here. ",
+    "glossary": "catalog.json",
+    "previous": "Rescue the survivor first and get her out of here.",
+    "reason": "outer_whitespace_only",
+    "source": "优先救援幸存者，带她离开这里。 "
+  },
+  {
+    "english": "You are now locked on. ",
+    "glossary": "catalog.json",
+    "previous": "You are now locked on.",
+    "reason": "outer_whitespace_only",
+    "source": "你已经被 锁定 "
+  },
+  {
+    "english": "All combat personnel, return to your stations immediately and prepare for battle.                          ",
+    "glossary": "catalog.json",
+    "previous": "All combat personnel, return to your stations immediately and prepare for battle.",
+    "reason": "outer_whitespace_only",
+    "source": "全体作战人员听令，请及时回到自己岗位准备战斗。                          "
+  },
+  {
+    "english": "Level — ",
+    "glossary": "catalog.json",
+    "previous": "Level —",
+    "reason": "outer_whitespace_only",
+    "source": "关 — "
+  },
+  {
+    "english": "Remaining lucky bullets ",
+    "glossary": "catalog.json",
+    "previous": "Remaining lucky bullets",
+    "reason": "outer_whitespace_only",
+    "source": "剩余幸运子弹 "
+  },
+  {
+    "english": "Loading complete ",
+    "glossary": "catalog.json",
+    "previous": "Loading complete",
+    "reason": "outer_whitespace_only",
+    "source": "加载完成 "
+  },
+  {
+    "english": "A Dragon Carving Collector's M4A1, inspired by The Literary Mind and the Carving of Dragons. Plated steel with solid-gold dragon engravings blends modern design and classical beauty. ",
+    "glossary": "catalog.json",
+    "previous": "A Dragon Carving Collector's M4A1, inspired by The Literary Mind and the Carving of Dragons. Plated steel with solid-gold dragon engravings blends modern design and classical beauty.",
+    "reason": "outer_whitespace_only",
+    "source": "取义自《文心雕龙》，雕龙珍藏版M4A1，精钢电镀枪身，雕嵌纯金龙纹，现代工业设计与古典美学的结合。 "
+  },
+  {
+    "english": "A Dragon Carving Collector's Gatling gun, inspired by The Literary Mind and the Carving of Dragons. Plated steel with solid-gold dragon engravings blends modern design and classical beauty. ",
+    "glossary": "catalog.json",
+    "previous": "A Dragon Carving Collector's Gatling gun, inspired by The Literary Mind and the Carving of Dragons. Plated steel with solid-gold dragon engravings blends modern design and classical beauty.",
+    "reason": "outer_whitespace_only",
+    "source": "取义自《文心雕龙》，雕龙珍藏版加特林，精钢电镀枪身，雕嵌纯金龙纹，现代工业设计与古典美学的结合。 "
+  },
+  {
+    "english": "Summon the Volcano Dragon Clan's heir, Crimson Molten Darkwing! Lava breaks the boundaries and the dark wings cover the sky! ",
+    "glossary": "catalog.json",
+    "previous": "Summon the Volcano Dragon Clan's heir, Crimson Molten Darkwing! Lava breaks the boundaries and the dark wings cover the sky!",
+    "reason": "outer_whitespace_only",
+    "source": "召唤火山龙族传承者「赤熔玄翼」降临！熔岩破界，玄翼遮天！ "
+  },
+  {
+    "english": "Insufficient purchase count ",
+    "glossary": "catalog.json",
+    "previous": "Insufficient purchase count",
+    "reason": "outer_whitespace_only",
+    "source": "可购买次数不足 "
+  },
+  {
+    "english": "and",
+    "glossary": "catalog.json",
+    "previous": " and ",
+    "reason": "outer_whitespace_only",
+    "source": "和"
+  },
+  {
+    "english": "Basic properties: ",
+    "glossary": "catalog.json",
+    "previous": "Basic properties:",
+    "reason": "outer_whitespace_only",
+    "source": "基础属性： "
+  },
+  {
+    "english": "Heavy Weapon ",
+    "glossary": "catalog.json",
+    "previous": "Heavy Weapon",
+    "reason": "outer_whitespace_only",
+    "source": "大杀器 "
+  },
+  {
+    "english": "days)",
+    "glossary": "catalog.json",
+    "previous": " days)",
+    "reason": "outer_whitespace_only",
+    "source": "天)"
+  },
+  {
+    "english": "Treasure chest opening progress ",
+    "glossary": "catalog.json",
+    "previous": "Treasure chest opening progress",
+    "reason": "outer_whitespace_only",
+    "source": "宝箱开启进度 "
+  },
+  {
+    "english": "In the game panel, the item in the left slot was clicked, resulting in soltId = ",
+    "glossary": "catalog.json",
+    "previous": "In the game panel, the item in the left slot was clicked, resulting in soltId =",
+    "reason": "outer_whitespace_only",
+    "source": "局内面板，左边的槽位Item被点击到 soltId = "
+  },
+  {
+    "english": "External panel, left side Talent tree soltId = ",
+    "glossary": "catalog.json",
+    "previous": "External panel, left side Talent tree soltId =",
+    "reason": "outer_whitespace_only",
+    "source": "局外面板,左边天赋树 soltId = "
+  },
+  {
+    "english": "Loaded ",
+    "glossary": "catalog.json",
+    "previous": "Loaded",
+    "reason": "outer_whitespace_only",
+    "source": "已加载 "
+  },
+  {
+    "english": "I've located the survivors. Follow me. ",
+    "glossary": "catalog.json",
+    "previous": "I've located the survivors. Follow me.",
+    "reason": "outer_whitespace_only",
+    "source": "已经定位到了生还者位置，跟我来。 "
+  },
+  {
+    "english": "Match start countdown: ",
+    "glossary": "catalog.json",
+    "previous": "Match start countdown:",
+    "reason": "outer_whitespace_only",
+    "source": "开始比赛倒计时： "
+  },
+  {
+    "english": "Join Aibeis castle banquet! 1. Press T+3 for [Kitten Entangle]. A random value of 1-8 determines the number of attacks at 50% of that value; normal monsters can be petrified up to 3 seconds, with weaker petrification against a BOSS. Owning both spirits improves Teamwork. 2. [Tender Care] Owning Castle Banquet Aibei and Opal grants a sisterly damage-reduction shield, cooldown 120 seconds. 3. With both companions owned, press T+3 for [Teamwork] to alternate between them in battle. Aibei shields allies and claws enemies; Opal heals teammates and charms foes, slowing their attacks. ",
+    "glossary": "catalog.json",
+    "previous": "Join Aibeis castle banquet! 1. Press T+3 for [Kitten Entangle]. A random value of 1-8 determines the number of attacks at 50% of that value; normal monsters can be petrified up to 3 seconds, with weaker petrification against a BOSS. Owning both spirits improves Teamwork. 2. [Tender Care] Owning Castle Banquet Aibei and Opal grants a sisterly damage-reduction shield, cooldown 120 seconds. 3. With both companions owned, press T+3 for [Teamwork] to alternate between them in battle. Aibei shields allies and claws enemies; Opal heals teammates and charms foes, slowing their attacks.",
+    "reason": "outer_whitespace_only",
+    "source": "快来参加艾蓓精心准备的古堡晚宴吧！1、T+3按键释放【猫咪缠绕】随机产生一个数字（1-8），缠绕敌人不得动弹，还能狠狠对敌人进行打击，（50%的随机数字攻击次数，石化小怪最高3秒，BOSS石化效果减弱），（同时拥有两个伴身灵，会增加【齐心协力】效果）；2、被动技能【呵护备至】，同时拥有古堡晚宴-艾蓓、古堡晚宴-欧泊，玩家可以获得姐妹庇护，减少伤害哦，冷却时间120秒。3、同时拥有古堡晚宴-艾蓓、古堡晚宴-欧泊T+3释放技能【齐心协力】，姐妹二人在游戏中可交替上阵。古堡晚宴-艾蓓不仅可以保护自己还能保护队友减少敌人的伤害，对侵犯的敌人更是会毫不留情抓伤他们；贴心古堡晚宴-欧泊会持续给自己和队友加血，还会给敌人一个香吻，迷惑他们，放缓他们进攻的步伐。 "
+  },
+  {
+    "english": "Congratulations to 112!! ",
+    "glossary": "catalog.json",
+    "previous": "Congratulations to 112!!",
+    "reason": "outer_whitespace_only",
+    "source": "恭喜112！！ "
+  },
+  {
+    "english": "Your current clan size: ",
+    "glossary": "catalog.json",
+    "previous": "Your current clan size:",
+    "reason": "outer_whitespace_only",
+    "source": "您当前战队规模： "
+  },
+  {
+    "english": "Your next target       ",
+    "glossary": "catalog.json",
+    "previous": "Your next target",
+    "reason": "outer_whitespace_only",
+    "source": "您的下一个目标       "
+  },
+  {
+    "english": "I'm a beginner!                                   ",
+    "glossary": "catalog.json",
+    "previous": "I'm a beginner!",
+    "reason": "outer_whitespace_only",
+    "source": "我是新手！                                   "
+  },
+  {
+    "english": "Clan ",
+    "glossary": "catalog.json",
+    "previous": "Clan",
+    "reason": "outer_whitespace_only",
+    "source": "战队 "
+  },
+  {
+    "english": "Fragments owned:  ",
+    "glossary": "catalog.json",
+    "previous": "Fragments owned:     ",
+    "reason": "outer_whitespace_only",
+    "source": "拥有碎片    个  "
+  },
+  {
+    "english": "Picked up Double Fire Rate. The entire team receives the effect: ",
+    "glossary": "catalog.json",
+    "previous": "Picked up Double Fire Rate. The entire team receives the effect:",
+    "reason": "outer_whitespace_only",
+    "source": "拾取了双倍射击速度，全队获得该效果 ： "
+  },
+  {
+    "english": "Picked up Double Movement Speed. The entire team receives the effect: ",
+    "glossary": "catalog.json",
+    "previous": "Picked up Double Movement Speed. The entire team receives the effect:",
+    "reason": "outer_whitespace_only",
+    "source": "拾取了双倍移动速度，全队获得该效果 ： "
+  },
+  {
+    "english": "Picked up Double Money. The entire team receives the effect: ",
+    "glossary": "catalog.json",
+    "previous": "Picked up Double Money. The entire team receives the effect:",
+    "reason": "outer_whitespace_only",
+    "source": "拾取了双倍金钱，全队获得该效果 ： "
+  },
+  {
+    "english": "Picked up Monster Slowdown: ",
+    "glossary": "catalog.json",
+    "previous": "Picked up Monster Slowdown:",
+    "reason": "outer_whitespace_only",
+    "source": "拾取了怪物减速 ： "
+  },
+  {
+    "english": "Picked up Instant Worker Kill. The entire team receives the effect: ",
+    "glossary": "catalog.json",
+    "previous": "Picked up Instant Worker Kill. The entire team receives the effect:",
+    "reason": "outer_whitespace_only",
+    "source": "拾取了苦工必杀，全队获得该效果 ： "
+  },
+  {
+    "english": "Press",
+    "glossary": "catalog.json",
+    "previous": "Press ",
+    "reason": "outer_whitespace_only",
+    "source": "按"
+  },
+  {
+    "english": "Press the ATL key to speak. ",
+    "glossary": "catalog.json",
+    "previous": "Press the ATL key to speak.",
+    "reason": "outer_whitespace_only",
+    "source": "按ATL键说话 "
+  },
+  {
+    "english": "Papal Scepter ",
+    "glossary": "catalog.json",
+    "previous": "Papal Scepter",
+    "reason": "outer_whitespace_only",
+    "source": "教皇权杖 "
+  },
+  {
+    "english": "Spinning Cat Grenade ",
+    "glossary": "catalog.json",
+    "previous": "Spinning Cat Grenade",
+    "reason": "outer_whitespace_only",
+    "source": "旋转猫猫雷 "
+  },
+  {
+    "english": "Not available for purchase yet ",
+    "glossary": "catalog.json",
+    "previous": "Not available for purchase yet",
+    "reason": "outer_whitespace_only",
+    "source": "暂不开放购买 "
+  },
+  {
+    "english": "Best Courage Badge: ",
+    "glossary": "catalog.json",
+    "previous": "Best Courage Badge:",
+    "reason": "outer_whitespace_only",
+    "source": "最高勇气徽记： "
+  },
+  {
+    "english": "Best Score: ",
+    "glossary": "catalog.json",
+    "previous": "Best Score:",
+    "reason": "outer_whitespace_only",
+    "source": "最高得分： "
+  },
+  {
+    "english": "This time, the clan size has been expanded to: ",
+    "glossary": "catalog.json",
+    "previous": "This time, the clan size has been expanded to:",
+    "reason": "outer_whitespace_only",
+    "source": "本次扩充战队规模至： "
+  },
+  {
+    "english": "Fragments Required This Round     ",
+    "glossary": "catalog.json",
+    "previous": "Fragments Required This Round",
+    "reason": "outer_whitespace_only",
+    "source": "本轮需要碎片    个     "
+  },
+  {
+    "english": "Title  ",
+    "glossary": "catalog.json",
+    "previous": "Title",
+    "reason": "outer_whitespace_only",
+    "source": "标题  "
+  },
+  {
+    "english": "Happy Competition ",
+    "glossary": "catalog.json",
+    "previous": "Happy Competition",
+    "reason": "outer_whitespace_only",
+    "source": "欢 乐 赛 "
+  },
+  {
+    "english": "Weapon description...  ",
+    "glossary": "catalog.json",
+    "previous": "Weapon description...",
+    "reason": "outer_whitespace_only",
+    "source": "武器描述啊啊啊 啊啊  "
+  },
+  {
+    "english": "Your first daily clear of Zombie Hunt (Hero/Inferno) or Tower Defense (Hero/Advanced Hero) grants a First Win Chest. Rewards vary by map:                  ",
+    "glossary": "catalog.json",
+    "previous": "Your first daily clear of Zombie Hunt (Hero/Inferno) or Tower Defense (Hero/Advanced Hero) grants a First Win Chest. Rewards vary by map:",
+    "reason": "outer_whitespace_only",
+    "source": "每天首次通关僵尸猎场（英雄/炼狱）或塔防战（英雄/高级英雄）可获得首胜宝箱，不同地图奖励如下：                  "
+  },
+  {
+    "english": "Poison Witch's Treasure ",
+    "glossary": "catalog.json",
+    "previous": "Poison Witch's Treasure",
+    "reason": "outer_whitespace_only",
+    "source": "毒巫的宝藏 "
+  },
+  {
+    "english": "Abyss Tower Defense $LimitStar$ Stars available for purchase ",
+    "glossary": "catalog.json",
+    "previous": "Abyss Tower Defense $LimitStar$ Stars available for purchase",
+    "reason": "outer_whitespace_only",
+    "source": "深渊塔防$LimitStar$星可购 "
+  },
+  {
+    "english": "Deep Abyss Defense: $LimitLevel$ level $LimitStar$ star level available for purchase ",
+    "glossary": "catalog.json",
+    "previous": "Deep Abyss Defense: $LimitLevel$ level $LimitStar$ star level available for purchase",
+    "reason": "outer_whitespace_only",
+    "source": "深渊塔防第$LimitLevel$关$LimitStar$星可购 "
+  },
+  {
+    "english": "Abyss Arena $LimitStar$ stars available for purchase ",
+    "glossary": "catalog.json",
+    "previous": "Abyss Arena $LimitStar$ stars available for purchase",
+    "reason": "outer_whitespace_only",
+    "source": "深渊猎场$LimitStar$星可购 "
+  },
+  {
+    "english": "Deep Abyss Arena: $LimitLevel$ level $LimitStar$ star level available for purchase ",
+    "glossary": "catalog.json",
+    "previous": "Deep Abyss Arena: $LimitLevel$ level $LimitStar$ star level available for purchase",
+    "reason": "outer_whitespace_only",
+    "source": "深渊猎场第$LimitLevel$关$LimitStar$星可购 "
+  },
+  {
+    "english": "Commander Lingke, you and Nighthawk Squad have impressed me. The underground city's guardians, the Solar and Lunar Executors, are its most powerful defenders. Unfortunately, something is controlling them. We must defeat whoever is pulling the strings from the shadows. ",
+    "glossary": "catalog.json",
+    "previous": "Commander Lingke, you and Nighthawk Squad have impressed me. The underground city's guardians, the Solar and Lunar Executors, are its most powerful defenders. Unfortunately, something is controlling them. We must defeat whoever is pulling the strings from the shadows.",
+    "reason": "outer_whitespace_only",
+    "source": "灵珂指挥官，你和你的夜鹰小队让我印象深刻。知道吗，地下城的守卫者“日月执行官”可是最强的存在，只可惜它们被某种力量操控，我们得击败那个躲藏在阴影之下的幕后主使。 "
+  },
+  {
+    "english": "Headshot Rate: ",
+    "glossary": "catalog.json",
+    "previous": "Headshot Rate:",
+    "reason": "outer_whitespace_only",
+    "source": "爆头率: "
+  },
+  {
+    "english": "Status ===   ",
+    "glossary": "catalog.json",
+    "previous": "Status ===",
+    "reason": "outer_whitespace_only",
+    "source": "状态===   "
+  },
+  {
+    "english": "It is strange. Let's be careful when we get there. ",
+    "glossary": "catalog.json",
+    "previous": "It is strange. Let's be careful when we get there.",
+    "reason": "outer_whitespace_only",
+    "source": "确实蹊跷，我们过去后小心一点。 "
+  },
+  {
+    "english": "Repair 【$ItemName$】 for $CostMoney$?",
+    "glossary": "catalog.json",
+    "previous": "Repair 【$ItemName$】 for $CostMoney$? ",
+    "reason": "outer_whitespace_only",
+    "source": "维修【$ItemName$】，需花费$CostMoney$，您确定要维修吗？"
+  },
+  {
+    "english": "Number    ",
+    "glossary": "catalog.json",
+    "previous": "Number",
+    "reason": "outer_whitespace_only",
+    "source": "编号    "
+  },
+  {
+    "english": "Passive Skill ",
+    "glossary": "catalog.json",
+    "previous": "Passive Skill",
+    "reason": "outer_whitespace_only",
+    "source": "被动技能 "
+  },
+  {
+    "english": "Unlock skill: ",
+    "glossary": "catalog.json",
+    "previous": "Unlock skill:",
+    "reason": "outer_whitespace_only",
+    "source": "解锁技能： "
+  },
+  {
+    "english": "Unlock weapon: ",
+    "glossary": "catalog.json",
+    "previous": "Unlock weapon:",
+    "reason": "outer_whitespace_only",
+    "source": "解锁武器： "
+  },
+  {
+    "english": "The remaining valid time for this task is: ",
+    "glossary": "catalog.json",
+    "previous": "The remaining valid time for this task is:",
+    "reason": "outer_whitespace_only",
+    "source": "该任务剩余的有效时限为： "
+  },
+  {
+    "english": "Purchase the Basic Pack to receive rewards worth 158 immediately and unlock a reward pack worth over 1000.                          ",
+    "glossary": "catalog.json",
+    "previous": "Purchase the Basic Pack to receive rewards worth 158 immediately and unlock a reward pack worth over 1000.",
+    "reason": "outer_whitespace_only",
+    "source": "购买基础套餐，立即获得价值158奖励，并解锁价值1000+的奖励包                          "
+  },
+  {
+    "english": "Buy the basic Battle Pass, and immediately receive a reward worth 158, plus a reward pack worth over 1000.                          ",
+    "glossary": "catalog.json",
+    "previous": "Buy the basic Battle Pass, and immediately receive a reward worth 158, plus a reward pack worth over 1000.",
+    "reason": "outer_whitespace_only",
+    "source": "购买基础战令，立即获得价值158奖励，并解锁价值1000+的奖励包                          "
+  },
+  {
+    "english": "Seasonal purchase limit: $PropCount$ times ",
+    "glossary": "catalog.json",
+    "previous": "Seasonal purchase limit: $PropCount$ times",
+    "reason": "outer_whitespace_only",
+    "source": "赛季限购:$PropCount$次 "
+  },
+  {
+    "english": "Progress       ",
+    "glossary": "catalog.json",
+    "previous": "Progress",
+    "reason": "outer_whitespace_only",
+    "source": "进度       "
+  },
+  {
+    "english": "Select [number of] items        ",
+    "glossary": "catalog.json",
+    "previous": "Select [number of] items",
+    "reason": "outer_whitespace_only",
+    "source": "选择   个物品        "
+  },
+  {
+    "english": "Purchase unlocked after clearing Abyss Tower Defense stage $ATDLevel$ ",
+    "glossary": "catalog.json",
+    "previous": "Purchase unlocked after clearing Abyss Tower Defense stage $ATDLevel$",
+    "reason": "outer_whitespace_only",
+    "source": "通关深渊塔防第$ATDLevel$关可购 "
+  },
+  {
+    "english": "(Please enter) ",
+    "glossary": "catalog.json",
+    "previous": "(Please enter)",
+    "reason": "outer_whitespace_only",
+    "source": "（请输入 "
+  },
+  {
+    "english": " Night Devourer Bracelet",
+    "glossary": "items.json",
+    "previous": "Night Devourer Bracelet",
+    "reason": "outer_whitespace_only",
+    "source": " 噬夜手环"
+  },
+  {
+    "english": "AK47-Bronze Divine General ",
+    "glossary": "items.json",
+    "previous": "AK47-Bronze Divine General",
+    "reason": "outer_whitespace_only",
+    "source": "AK47-青铜神将 "
+  },
+  {
+    "english": "M4A1 Blazing Demon-Winter Fury ",
+    "glossary": "items.json",
+    "previous": "M4A1 Blazing Demon-Winter Fury",
+    "reason": "outer_whitespace_only",
+    "source": "M4A1炽鬼-凛冬之怒 "
+  },
+  {
+    "english": "M4A1 Blazing Ghost - Huya ",
+    "glossary": "items.json",
+    "previous": "M4A1 Blazing Ghost - Huya",
+    "reason": "outer_whitespace_only",
+    "source": "M4A1炽鬼-虎牙 "
+  },
+  {
+    "english": "Relax and take it easy - passing is enough! ",
+    "glossary": "items.json",
+    "previous": "Relax and take it easy - passing is enough!",
+    "reason": "outer_whitespace_only",
+    "source": "佛系躺平，及格万岁！ "
+  },
+  {
+    "english": "Radiant Dance Green-Violet Chest ",
+    "glossary": "items.json",
+    "previous": "Radiant Dance Green-Violet Chest",
+    "reason": "outer_whitespace_only",
+    "source": "光疏神舞绿紫色宝箱 "
+  },
+  {
+    "english": "Emote - Sacred Light Purification    ",
+    "glossary": "items.json",
+    "previous": "Emote - Sacred Light Purification",
+    "reason": "outer_whitespace_only",
+    "source": "动作-圣光涤荡    "
+  },
+  {
+    "english": "Emote - Eternal Foundation    ",
+    "glossary": "items.json",
+    "previous": "Emote - Eternal Foundation",
+    "reason": "outer_whitespace_only",
+    "source": "动作-永恒奠基    "
+  },
+  {
+    "english": "Heavenly fire consumes all who defy it.  ",
+    "glossary": "items.json",
+    "previous": "Heavenly fire consumes all who defy it.",
+    "reason": "outer_whitespace_only",
+    "source": "天火焚尽不敬者。  "
+  },
+  {
+    "english": "Star Ashes: Lost Town Exclusive Drop Chest.       ",
+    "glossary": "items.json",
+    "previous": "Star Ashes: Lost Town Exclusive Drop Chest.",
+    "reason": "outer_whitespace_only",
+    "source": "星烬:失落小镇专属掉落宝箱。       "
+  },
+  {
+    "english": "Premium Reincarnation Stone Chest ",
+    "glossary": "items.json",
+    "previous": "Premium Reincarnation Stone Chest",
+    "reason": "outer_whitespace_only",
+    "source": "极品轮回石宝箱 "
+  },
+  {
+    "english": "A breakthrough chip developed by Aurora Industries using the fierce fighting spirit of many warriors. Used to raise the level cap of the Skyborne series armor. ",
+    "glossary": "items.json",
+    "previous": "A breakthrough chip developed by Aurora Industries using the fierce fighting spirit of many warriors. Used to raise the level cap of the Skyborne series armor.",
+    "reason": "outer_whitespace_only",
+    "source": "由极光工业研发，融合了诸多战士强烈战斗意志的变革芯片，可用于“凌空”系列战甲等级突破。 "
+  },
+  {
+    "english": "Seismic Twin Implements - Cyber China ",
+    "glossary": "items.json",
+    "previous": "Seismic Twin Implements - Cyber China",
+    "reason": "outer_whitespace_only",
+    "source": "离震-赛博中国 "
+  },
+  {
+    "english": "Seismic Twin Arts - Cyber China Skin Card  ",
+    "glossary": "items.json",
+    "previous": "Seismic Twin Arts - Cyber China Skin Card",
+    "reason": "outer_whitespace_only",
+    "source": "离震-赛博中国换肤卡  "
+  },
+  {
+    "english": "Reincarnation Stone Chest ",
+    "glossary": "items.json",
+    "previous": "Reincarnation Stone Chest",
+    "reason": "outer_whitespace_only",
+    "source": "轮回石宝箱 "
+  },
+  {
+    "english": "Ni Zhan's first machine gun of its kind. An enormous magazine with no need to reload, holding 1000 rounds in Challenge mode. Includes a 100% EXP bonus. ",
+    "glossary": "items.json",
+    "previous": "Ni Zhan's first machine gun of its kind. An enormous magazine with no need to reload, holding 1000 rounds in Challenge mode. Includes a 100% EXP bonus.",
+    "reason": "outer_whitespace_only",
+    "source": "逆战首把版机枪，超大弹匣、无需换弹，闯关模式弹匣容量1000发！100%经验加成！ "
+  },
+  {
+    "english": "Use a Red Dragon Core to upgrade the Quantum Helmet into the Red Dragon Nether Helmet. ",
+    "glossary": "items.json",
+    "previous": "Use a Red Dragon Core to upgrade the Quantum Helmet into the Red Dragon Nether Helmet.",
+    "reason": "outer_whitespace_only",
+    "source": "量子魔盔使用赤龙之核可升级为赤龙冥盔 "
+  },
+  {
+    "english": "Advanced Reincarnation Stone Chest ",
+    "glossary": "items.json",
+    "previous": "Advanced Reincarnation Stone Chest",
+    "reason": "outer_whitespace_only",
+    "source": "高级轮回石宝箱 "
+  },
+  {
+    "english": "Golden Wings - Chinese Pop Skin Card ",
+    "glossary": "items.json",
+    "previous": "Golden Wings - Chinese Pop Skin Card",
+    "reason": "outer_whitespace_only",
+    "source": "黄金之翼-国潮换肤卡 "
+  }
+]

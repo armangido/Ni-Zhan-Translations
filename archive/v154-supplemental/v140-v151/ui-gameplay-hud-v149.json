@@ -1,0 +1,189 @@
+{
+  "version": 149,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "Kar98k variants and July event set pickup, icon and item labels",
+  "files": [
+    {
+      "file": "TGWeapon.cht",
+      "sha256": "d464b0d958f8381149ce45a501b4fbb197f998480e1cf3bd0d59e2496522f22d",
+      "encoding": "gb18030",
+      "entries": [
+        {
+          "line": 11737,
+          "section": "TGWeap_Kar98kCXX",
+          "key": "ItemName",
+          "source": "98k-竞技超新星",
+          "english": "Kar98k - Competitive Supernova"
+        },
+        {
+          "line": 11738,
+          "section": "TGWeap_Kar98kCXX",
+          "key": "PickupMessage",
+          "source": "\"98k-竞技超新星\"",
+          "english": "\"Kar98k - Competitive Supernova\""
+        },
+        {
+          "line": 11739,
+          "section": "TGWeap_Kar98kCXX",
+          "key": "IconTextString",
+          "source": "\"98k-竞技超新星\"",
+          "english": "\"Kar98k - Competitive Supernova\""
+        },
+        {
+          "line": 12271,
+          "section": "TGWeap_Kar98kJK",
+          "key": "ItemName",
+          "source": "98K-极客",
+          "english": "Kar98k - Geek"
+        },
+        {
+          "line": 12272,
+          "section": "TGWeap_Kar98kJK",
+          "key": "PickupMessage",
+          "source": "\"98K-极客\"",
+          "english": "\"Kar98k - Geek\""
+        },
+        {
+          "line": 12273,
+          "section": "TGWeap_Kar98kJK",
+          "key": "IconTextString",
+          "source": "\"98K-极客\"",
+          "english": "\"Kar98k - Geek\""
+        },
+        {
+          "line": 12687,
+          "section": "TGWeap_GLOCKJuly",
+          "key": "ItemName",
+          "source": "7月活动套装-副",
+          "english": "July Event Set - Sidearm"
+        },
+        {
+          "line": 12688,
+          "section": "TGWeap_GLOCKJuly",
+          "key": "PickupMessage",
+          "source": "\"7月活动套装-副\"",
+          "english": "\"July Event Set - Sidearm\""
+        },
+        {
+          "line": 12689,
+          "section": "TGWeap_GLOCKJuly",
+          "key": "IconTextString",
+          "source": "\"7月活动套装-副\"",
+          "english": "\"July Event Set - Sidearm\""
+        },
+        {
+          "line": 12692,
+          "section": "TGWeap_MK2July",
+          "key": "ItemName",
+          "source": "7月活动套装-刀",
+          "english": "July Event Set - Blade"
+        },
+        {
+          "line": 12693,
+          "section": "TGWeap_MK2July",
+          "key": "PickupMessage",
+          "source": "\"7月活动套装-刀\"",
+          "english": "\"July Event Set - Blade\""
+        },
+        {
+          "line": 12694,
+          "section": "TGWeap_MK2July",
+          "key": "IconTextString",
+          "source": "\"7月活动套装-刀\"",
+          "english": "\"July Event Set - Blade\""
+        },
+        {
+          "line": 12697,
+          "section": "TGWeap_GrenadeJuly",
+          "key": "ItemName",
+          "source": "7月活动套装-雷",
+          "english": "July Event Set - Grenade"
+        },
+        {
+          "line": 12698,
+          "section": "TGWeap_GrenadeJuly",
+          "key": "PickupMessage",
+          "source": "\"7月活动套装-雷\"",
+          "english": "\"July Event Set - Grenade\""
+        },
+        {
+          "line": 12699,
+          "section": "TGWeap_GrenadeJuly",
+          "key": "IconTextString",
+          "source": "\"7月活动套装-雷\"",
+          "english": "\"July Event Set - Grenade\""
+        },
+        {
+          "line": 13861,
+          "section": "TGWeap_Kar98kHMF",
+          "key": "ItemName",
+          "source": "98K-奥术魔能",
+          "english": "Kar98k - Arcane Energy"
+        },
+        {
+          "line": 13862,
+          "section": "TGWeap_Kar98kHMF",
+          "key": "PickupMessage",
+          "source": "\"98K-奥术魔能\"",
+          "english": "\"Kar98k - Arcane Energy\""
+        },
+        {
+          "line": 13863,
+          "section": "TGWeap_Kar98kHMF",
+          "key": "IconTextString",
+          "source": "\"98K-奥术魔能\"",
+          "english": "\"Kar98k - Arcane Energy\""
+        },
+        {
+          "line": 13866,
+          "section": "TGWeap_Kar98kGalaxy",
+          "key": "ItemName",
+          "source": "98K-星际穿越",
+          "english": "Kar98k - Interstellar"
+        },
+        {
+          "line": 13867,
+          "section": "TGWeap_Kar98kGalaxy",
+          "key": "PickupMessage",
+          "source": "\"98K-星际穿越\"",
+          "english": "\"Kar98k - Interstellar\""
+        },
+        {
+          "line": 13868,
+          "section": "TGWeap_Kar98kGalaxy",
+          "key": "IconTextString",
+          "source": "\"98K-星际穿越\"",
+          "english": "\"Kar98k - Interstellar\""
+        }
+      ]
+    },
+    {
+      "file": "TGWeapon5.cht",
+      "sha256": "c0dda854503fba612cf2c1f89000ee063b10bcf19ac434e6c930ccee18615d11",
+      "encoding": "gb18030",
+      "entries": [
+        {
+          "line": 506,
+          "section": "TGWeap_GLOCKJuly",
+          "key": "ItemName",
+          "source": "7月活动套装-副",
+          "english": "July Event Set - Sidearm"
+        },
+        {
+          "line": 507,
+          "section": "TGWeap_GLOCKJuly",
+          "key": "PickupMessage",
+          "source": "\"7月活动套装-副\"",
+          "english": "\"July Event Set - Sidearm\""
+        },
+        {
+          "line": 508,
+          "section": "TGWeap_GLOCKJuly",
+          "key": "IconTextString",
+          "source": "\"7月活动套装-副\"",
+          "english": "\"July Event Set - Sidearm\""
+        }
+      ]
+    }
+  ]
+}

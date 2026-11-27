@@ -7,10 +7,12 @@ A version-independent, exact-source Chinese-to-English translation repository. O
 - glossary/: reusable exact-source translations, separated into catalog, items and UI.
 - overrides/bindings.json: explicit file/section/key/occurrence/source selectors. Overrides take precedence.
 - overrides/review-candidates.json: historical context-dependent UI proposals; not automatically applied.
+- overrides/localization-candidates.json: supplemental v141-v151 CHT candidates, keyed by exact file, section, key and original phrase; never activated automatically.
 - versions/vNNN/manifest.json: generated resource inventories containing only paths, sizes, format labels and SHA-256 hashes.
 - reports/: migration conflicts, format review and inventory summaries.
 - tools/nzqq_tr.py: unified CLI, using the Python standard library (Python 3.10+).
 - archive/v154/: immutable historical data and documentation. Do not edit or regenerate from this directory in everyday workflows.
+- archive/v154-supplemental/: mapping-only records from unmerged historical translation branches; pinned source commits and hashes in reports/supplemental-history.json.
 
 ## Inventory a version
 
@@ -32,6 +34,12 @@ For a separate tree of legitimately exported plaintext localization resources:
 
 Simple INI and localization values are processed losslessly, preserving encoding/BOM, line endings, key syntax, and surrounding whitespace. Ambiguous compound fields are not changed. Format tokens and number sequences must match exactly. Uncovered or flagged phrases require review. The diff includes an explicit skipped-resource list; an empty todo list is not evidence of complete coverage if files were skipped.
 
+To audit historical localization candidates against a newer plaintext export (this writes a review report, not active overrides):
+
+    python tools/bind_candidates.py --export-dir "<export tree>" --version v155 --manifest local/export-manifest.json --output local/candidate-bindings.json
+
+Candidates must match exactly one record and retain the formatting tokens. Review proposed bindings before adding any to overrides/bindings.json. Historical records were not necessarily accepted in-game.
+
 For an explicitly approved plaintext-only export tree, apply/restore support verified backups and hash checks. Do not use these operations to alter a live game client:
 
     python tools/nzqq_tr.py apply --game-dir "<export tree>" --version v155 --manifest local/export-manifest.json --backup-dir backups/export-v155 --approve-plaintext-export
@@ -44,6 +52,6 @@ Test the workflow with synthetic fixtures:
 
 ## v155 status
 
-The actual Windows client inventory is in versions/v155/manifest.json: 390 F4 containers and 428 binary UI resources. No ordinary plaintext INI/localization resources were found within the inventory scope. Extraction and translation coverage of these formats are not established. Use supported plaintext localization exports for further translation work. No v155 game resource has been modified, and no v155 release tag has been created.
+The actual Windows client inventory is in versions/v155/manifest.json: 390 F4 containers and 428 binary UI resources. No ordinary plaintext INI/localization resources were found within the inventory scope. Extraction and translation coverage of these formats are not established. Use supported plaintext localization exports for further translation work. No v155 game resource has been modified, and no v155 release tag has been created. reports/v155-translation-readiness.json records glossary and selector eligibility; this is not a count of v155 translations actually applied.
 
 Do not commit game files, extracted resource contents, plaintext exports, backups, or staged files. Commit only mappings, reviewed selectors, hash-only manifests, synthetic tests and documentation. Keep local output in ignored directories.

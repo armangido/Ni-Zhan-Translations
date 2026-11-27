@@ -1,0 +1,35 @@
+{
+  "version": 144,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "PvE weapon pickup and HUD name",
+  "files": [
+    {
+      "file": "PVEGameContent.cht",
+      "sha256": "e2d661f4b3ad4f11a8db94be45d5604ddb811ef7f22db64830c11fdf9fb8fbb6",
+      "encoding": "gb18030",
+      "entries": [
+        {
+          "line": 1701,
+          "section": "TGWeap_DoubleAxeX_PVE_Content",
+          "key": "ItemName",
+          "source": "血孽战斧-十周年",
+          "english": "Bloodsin Battle Axe - 10th Anniversary"
+        },
+        {
+          "line": 1702,
+          "section": "TGWeap_DoubleAxeX_PVE_Content",
+          "key": "PickupMessage",
+          "source": "\"血孽战斧-十周年\"",
+          "english": "\"Bloodsin Battle Axe - 10th Anniversary\""
+        },
+        {
+          "line": 1703,
+          "section": "TGWeap_DoubleAxeX_PVE_Content",
+          "key": "IconTextString",
+          "source": "\"血孽战斧-十周年\"",
+          "english": "\"Bloodsin Battle Axe - 10th Anniversary\""
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import json
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
 import nzqq_tr as tr
 import transactions
+import bind_candidates
 from formats import ini
 
 class TranslationTests(unittest.TestCase):
@@ -80,6 +81,36 @@ class TranslationTests(unittest.TestCase):
     def test_path_escape(self):
         with tempfile.TemporaryDirectory() as td:
             with self.assertRaises(ValueError): tr.safe_path(Path(td),"../escape.ini")
+    def test_named_localization_tokens(self):
+        self.assertTrue(ini.valid("NickName邀请您加入TeamName","NickName invites you to join TeamName"))
+        self.assertFalse(ini.valid("NickName邀请您加入TeamName","Someone invites you to join TeamName"))
+        self.assertFalse(ini.valid("你好\\z","Hello"))
+        self.assertFalse(ini.valid("RePlaceName0你好","Hello RePlaceName1"))
+    def test_candidate_binding_requires_unique_exact_match(self):
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td)
+            rel="Localization/CHT/Test.cht"
+            p=root/rel
+            p.parent.mkdir(parents=True)
+            groups={(rel,"UI","Title","取消"):[{"english":"Cancel","evidence":"synthetic"}]}
+            p.write_text("[UI]\nTitle=English\nTitle=取消\n",encoding="utf-8")
+            result=bind_candidates.audit(root,tr.scan(root,"v999"),groups)
+            self.assertEqual(result["proposed_bindings"][0]["occurrence"],2)
+            self.assertFalse(result["unresolved"])
+            p.write_text("[UI]\nTitle=取消\nTitle=取消\n",encoding="utf-8")
+            result=bind_candidates.audit(root,tr.scan(root,"v999"),groups)
+            self.assertFalse(result["proposed_bindings"])
+            self.assertEqual(result["unresolved"][0]["reason"],"ambiguous_source")
+            p.write_text("[UI]\nTitle=返回\n",encoding="utf-8")
+            result=bind_candidates.audit(root,tr.scan(root,"v999"),groups)
+            self.assertEqual(result["unresolved"][0]["reason"],"no_match")
+            p.write_bytes(bytes([244])*4+b"test")
+            result=bind_candidates.audit(root,tr.scan(root,"v999"),groups)
+            self.assertEqual(result["unresolved"][0]["reason"],"unsupported_format")
+    def test_recovered_history_hashes(self):
+        for item in tr.load(tr.ROOT/"reports/supplemental-history.json")["files"]:
+            self.assertEqual(tr.filehash(tr.ROOT/item["archive_path"]),item["sha256"])
+        self.assertEqual(len(bind_candidates.candidates()),141)
     def test_archive_coverage(self):
         root=tr.ROOT
         d,_=tr.dictionary()

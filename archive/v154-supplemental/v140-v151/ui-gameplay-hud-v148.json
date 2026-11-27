@@ -1,0 +1,196 @@
+{
+  "version": 148,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "Weapon pickup and icon text, matching item names, scoreboard task notification",
+  "files": [
+    {
+      "file": "TGWeapon.cht",
+      "sha256": "d464b0d958f8381149ce45a501b4fbb197f998480e1cf3bd0d59e2496522f22d",
+      "encoding": "gb18030",
+      "entries": [
+        {
+          "line": 979,
+          "section": "TGWeap_SPAS12_dust",
+          "key": "ItemName",
+          "source": "沙漠SPAS12",
+          "english": "Desert SPAS-12"
+        },
+        {
+          "line": 980,
+          "section": "TGWeap_SPAS12_dust",
+          "key": "PickupMessage",
+          "source": "\"沙漠SPAS12\"",
+          "english": "\"Desert SPAS-12\""
+        },
+        {
+          "line": 981,
+          "section": "TGWeap_SPAS12_dust",
+          "key": "IconTextString",
+          "source": "\"沙漠SPAS12\"",
+          "english": "\"Desert SPAS-12\""
+        },
+        {
+          "line": 3770,
+          "section": "TGWeap_Jackhammer2",
+          "key": "ItemName",
+          "source": "气锤(四周年版)",
+          "english": "Jackhammer (4th Anniversary Edition)"
+        },
+        {
+          "line": 3771,
+          "section": "TGWeap_Jackhammer2",
+          "key": "PickupMessage",
+          "source": "\"气锤(四周年版) \"",
+          "english": "\"Jackhammer (4th Anniversary Edition) \""
+        },
+        {
+          "line": 3772,
+          "section": "TGWeap_Jackhammer2",
+          "key": "IconTextString",
+          "source": "\"气锤(四周年版) \"",
+          "english": "\"Jackhammer (4th Anniversary Edition) \""
+        },
+        {
+          "line": 3782,
+          "section": "TGWeap_AWM_SSM2",
+          "key": "ItemName",
+          "source": "AWM-S(四周年版)",
+          "english": "AWM-S (4th Anniversary Edition)"
+        },
+        {
+          "line": 3783,
+          "section": "TGWeap_AWM_SSM2",
+          "key": "PickupMessage",
+          "source": "\"AWM-S(四周年版) \"",
+          "english": "\"AWM-S (4th Anniversary Edition) \""
+        },
+        {
+          "line": 3784,
+          "section": "TGWeap_AWM_SSM2",
+          "key": "IconTextString",
+          "source": "\"AWM-S(四周年版) \"",
+          "english": "\"AWM-S (4th Anniversary Edition) \""
+        },
+        {
+          "line": 5840,
+          "section": "TGWeap_DEsix",
+          "key": "ItemName",
+          "source": "六周年沙鹰",
+          "english": "Desert Eagle - 6th Anniversary"
+        },
+        {
+          "line": 5841,
+          "section": "TGWeap_DEsix",
+          "key": "PickupMessage",
+          "source": "\"六周年沙鹰\"",
+          "english": "\"Desert Eagle - 6th Anniversary\""
+        },
+        {
+          "line": 5842,
+          "section": "TGWeap_DEsix",
+          "key": "IconTextString",
+          "source": "\"六周年沙鹰\"",
+          "english": "\"Desert Eagle - 6th Anniversary\""
+        },
+        {
+          "line": 8281,
+          "section": "TGWeap_AN94eight",
+          "key": "ItemName",
+          "source": "AN94-八周年",
+          "english": "AN94 - 8th Anniversary"
+        },
+        {
+          "line": 8282,
+          "section": "TGWeap_AN94eight",
+          "key": "PickupMessage",
+          "source": "\"AN94-八周年\"",
+          "english": "\"AN94 - 8th Anniversary\""
+        },
+        {
+          "line": 8283,
+          "section": "TGWeap_AN94eight",
+          "key": "IconTextString",
+          "source": "\"AN94-八周年\"",
+          "english": "\"AN94 - 8th Anniversary\""
+        },
+        {
+          "line": 8287,
+          "section": "TGWeap_M608eight",
+          "key": "ItemName",
+          "source": "M608-八周年",
+          "english": "M608 - 8th Anniversary"
+        },
+        {
+          "line": 8288,
+          "section": "TGWeap_M608eight",
+          "key": "PickupMessage",
+          "source": "\"M608-八周年\"",
+          "english": "\"M608 - 8th Anniversary\""
+        },
+        {
+          "line": 8289,
+          "section": "TGWeap_M608eight",
+          "key": "IconTextString",
+          "source": "\"M608-八周年\"",
+          "english": "\"M608 - 8th Anniversary\""
+        },
+        {
+          "line": 10086,
+          "section": "TGWeap_DoubleAxeX",
+          "key": "ItemName",
+          "source": "血孽战斧-十周年",
+          "english": "Bloodsin Battle Axe - 10th Anniversary"
+        },
+        {
+          "line": 10087,
+          "section": "TGWeap_DoubleAxeX",
+          "key": "PickupMessage",
+          "source": "\"血孽战斧-十周年\"",
+          "english": "\"Bloodsin Battle Axe - 10th Anniversary\""
+        },
+        {
+          "line": 10088,
+          "section": "TGWeap_DoubleAxeX",
+          "key": "IconTextString",
+          "source": "\"血孽战斧-十周年\"",
+          "english": "\"Bloodsin Battle Axe - 10th Anniversary\""
+        },
+        {
+          "line": 11349,
+          "section": "TGWeap_Kar98KWSJ",
+          "key": "ItemName",
+          "source": "98K-忧郁南瓜",
+          "english": "Kar98k - Gloomy Pumpkin"
+        },
+        {
+          "line": 11350,
+          "section": "TGWeap_Kar98KWSJ",
+          "key": "PickupMessage",
+          "source": "\"98K-忧郁南瓜\"",
+          "english": "\"Kar98k - Gloomy Pumpkin\""
+        },
+        {
+          "line": 11351,
+          "section": "TGWeap_Kar98KWSJ",
+          "key": "IconTextString",
+          "source": "\"98K-忧郁南瓜\"",
+          "english": "\"Kar98k - Gloomy Pumpkin\""
+        }
+      ]
+    },
+    {
+      "file": "UTGameUI.cht",
+      "sha256": "e28d47b69ccdb094c57b121e3b387161d62de0e3c0576c20993b48c02a575f93",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 2607,
+          "section": "TGScoreBoard",
+          "key": "HasFinishedTask",
+          "source": "您已完成任务：《TaskName》",
+          "english": "Task completed: 《TaskName》"
+        }
+      ]
+    }
+  ]
+}

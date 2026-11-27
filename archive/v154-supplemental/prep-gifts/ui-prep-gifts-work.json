@@ -1,0 +1,94 @@
+{
+  "status": "gift_only_compiled_offline_package_runtime_setter_and_visual_qa_unverified_not_installed",
+  "date": "2026-11-25",
+  "scope": "Gift-only Sprite 2232 display guards, plus four shortened debug prefixes for exact-size compilation; Prep and checkbox remain unchanged.",
+  "game_package": {
+    "path": "TGame/CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+    "bytes": 105570169,
+    "sha256": "60844e6b097d4fae676a03a123fbb670f6224e8e7a8588673630cee406af87f8",
+    "embedded_movie": {
+      "offset": 795421,
+      "bytes": 935647,
+      "sha256": "f10e5b021b2426765d774aa2f9258f3557827b55d2956449d54dd1b386608172"
+    },
+    "exported_root_script": {
+      "path": "scripts/DefineSprite_2232/frame_1/DoAction.as",
+      "sha256": "95a1ef9a450c43b5f7d8a8cf73790381f506cfeb82d91917cdeeeedce0c8b0f8"
+    },
+    "gift_only_candidate_source_sha256": "0c2bf4e9edb3f0436ecdbfd67fd6f1e7b4ae386ae0d58ad4e6b536c19a95f0d4",
+    "earlier_combined_candidate_source_sha256": "3d324e12bebcb9341ec67703335ddf8fb092d72a19d712d8ca594846b06b06ef",
+    "earlier_gift_only_source_sha256": "b65788e30cc3f4d760053f5dcced494984a985c669a076db5f6c272cb1bfe3fe",
+    "source_pcode_sha256": "1e68466658373afcfcdbe3eff7d7936271c8533d6e2d23f9a89767006c8f5f00",
+    "candidate_pcode_sha256": "dfc96a213bd2d941a880489d9b21d0f0071dd16afaa6fc8a7411dfe3e809740b",
+    "candidate_movie_sha256": "696a9ff77dc10fa22b87d681fd5fa9dc29bdcd8feebaa09437af14eb7f5c32de",
+    "candidate_package_sha256": "bd4e04a0ee5b719def3e48acb41ff481421ec55ed9cf61d672439a42901beaf5",
+    "changed_action": {
+      "sprite": 2232,
+      "bytes": 22430,
+      "movie_offset": 454826,
+      "package_offset": 1250247,
+      "other_package_bytes": "byte-identical",
+      "other_duplicate_action": "unchanged"
+    }
+  },
+  "prep_status": "Six exact translations remain proposals. The runtime check reached the shared AvatarRoom controller and the Skills component but did not identify a Prep caption setter or exact GFX for that subview.",
+  "prep": [
+    {
+      "original": "猎场",
+      "english": "Hunt"
+    },
+    {
+      "original": "塔防",
+      "english": "Tower"
+    },
+    {
+      "original": "钢铁战士",
+      "english": "Steel"
+    },
+    {
+      "original": "技能",
+      "english": "Skill"
+    },
+    {
+      "original": "变异",
+      "english": "Mut."
+    },
+    {
+      "original": "宠物觉醒",
+      "english": "Pet Awk."
+    }
+  ],
+  "gifts": [
+    {
+      "candidate_subtype": 0,
+      "original": "收到的礼物",
+      "english": "Received Gifts"
+    },
+    {
+      "candidate_subtype": 1,
+      "original": "发送的礼物",
+      "english": "Sent Gifts"
+    }
+  ],
+  "transformation": {
+    "gifts": "Only Gift subtype 0 with exact 收到的礼物 becomes Received Gifts; only Gift subtype 1 with exact 发送的礼物 becomes Sent Gifts. Other values pass through.",
+    "unchanged": "No Prep caption, native menu values, type arrays, selection IDs, event handlers, checkbox, non-target actions, or other package bytes changed.",
+    "debug_prefixes": "Four Collection, Mecha, MutationSkill and Massacre debug log prefixes shortened by 233 bytes total to preserve action size; calls and arguments remain."
+  },
+  "evidence": {
+    "coordinated_runtime_report": "During a synchronized user Gifts check, the NewUI_Two/AvatarRoom asset open and root RightTag click targets were observed; BindType was 4 and subtypes were 0 and 1. No caption or array setter was logged.",
+    "caption_to_subtype_link": "The 0/Received and 1/Sent pairings are supported by the current configuration and historical caption observations, not by the new click log.",
+    "static": "The root Sprite 2232 source declares GiftBindType 4, splits submenu name/type strings into arrays, and sets submenu labels. Current DefaultUI.ini and DefaultCommonDataLibrary.ini both contain English Received/Sent configuration for IDs 0 and 1; the actual runtime Chinese-value producer remains unknown. The baseline movie default array already contains Received Gifts_Sent Gifts; the live Chinese captions imply an override but the producer is unknown.",
+    "limitations": "The active movie and click types were observed, but exact runtime caption values at the setter, producer, text fit, and navigation after the change were not tested. No candidate has been installed.",
+    "screenshot": "The parent reported a fresh Armory Gifts screenshot with English main Gifts and Chinese 收到的礼物 / 发送的礼物; screenshot contents are not included.",
+    "compiled_checks": "FFDec 26.3.0 no-op P-code import was byte-identical; candidate XML has exactly one changed action in Sprite 2232; decompiled source differs only in the guarded branch and four debug prefixes; Windows staging CLI reproduced pinned candidate hashes.",
+    "fit": "Gift controls are set to 123x31; static text definitions have 18px font height and approximately 81px bounds, but runtime layout may resize them. Full-label fit is unverified."
+  },
+  "checkbox": {
+    "screenshot": "No notification will be shown next ti... is clipped",
+    "proposed_english": "Don't show again",
+    "status": "no candidate; source binding to the visible checkbox remains unproven",
+    "evidence": "Installed CHT UTGameUI.cht [TGAvatarRoomTips] ReceiveGiftContent contains the matching suffix after @@, but may describe a separate gift notification. The movie exposes RightTag.bNtfNext_btn and sends its click to AvatarRoom:OnNtfGiftNextBtnClicked; no inspected setter connects the two.",
+    "source_sha256": "e28d47b69ccdb094c57b121e3b387161d62de0e3c0576c20993b48c02a575f93"
+  }
+}
