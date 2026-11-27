@@ -534,3 +534,6 @@ written by the current staging tools. See `reports/v155-batch28-ui-staging.json`
 Batch 29 stages 347 reviewed skill descriptions using an opt-in restricted
 writer; see `reports/v155-f4-batch29-skill-staging.json`. The uninstalled
 package is `local/v155-f4-private-packed-batch29-20261127/`.
+
+Batch 30 reviews 27 UI sources; their mission fields are not yet included in
+the staging allowlist. See `reports/v155-batch30-ui-staging.json`.

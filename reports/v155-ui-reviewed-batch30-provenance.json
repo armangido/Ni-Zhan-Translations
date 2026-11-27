@@ -1,0 +1,191 @@
+[
+  {
+    "english": "Ice King",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "冰王",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All skills of Moving Angel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "动天使的所有技能",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Frost Breath Wyvern talent 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级1次冰息翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Frost Breath Hatchling Dragon talent 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级1次冰息雏龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Night Wyvern talent 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级1次暗夜翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Solar Wyvern talent 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级1次曜日翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Solar Hatchling Dragon talent 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级1次曜日雏龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Frost Breath Wyvern talent 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级3次冰息翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Frost Breath Hatchling Dragon talent 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级3次冰息雏龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Night Wyvern talent 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级3次暗夜翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Solar Wyvern talent 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级3次曜日翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Solar Hatchling Dragon talent 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级3次曜日雏龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Frost Breath Wyvern talent 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级5次冰息翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Frost Breath Hatchling Dragon talent 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级5次冰息雏龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Night Wyvern talent 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级5次暗夜翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Solar Wyvern talent 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级5次曜日翼龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Upgrade Solar Hatchling Dragon talent 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级5次曜日雏龙天赋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Socket 2 essences outside a match to improve the awakened epic weapon",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌满2个精魄，史诗觉醒武器有一定提升",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Socket 2 essences outside a match to activate the awakened epic weapon; switch between linked weapons at the in-match shop",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌满2个精魄，激活觉醒史诗武器，于局内商店处可连携切换",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Handsome",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "帅气",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Peek",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "探头",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Blast Away",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "炸炸炸",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Pink Crystal",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "粉晶",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Equip a Night Hatchling Dragon once",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "装备一次暗夜雏龙",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Awaken a Frost Breath Hatchling Dragon once",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒一次冰息雏龙",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Awaken a Solar Hatchling Dragon once",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒一次曜日雏龙",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Taking Off",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "起飞咯",
+    "source_occurrences_in_v155": 2
+  }
+]

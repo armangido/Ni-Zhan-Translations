@@ -272,3 +272,8 @@ The original handoff remains the scope and safety reference.
 - Added an opt-in writer restricted to the `Description` field in three observed exact UI record schemas. All **936** observed records matched their respective schema. **347** reviewed fields are staged: **322** from batch 28 and **25** from batch 16. Earlier structured staging modes remain reproducible.
 - TGame contains **39,424 simple + 270 mission + 95 rank + 347 skill = 40,136 replacements** in 194 files; Engine contains 122 in four files. All 405 valid originals round-tripped; all 198 packed files were decoded and hash-checked after sync, and 400 copied artifacts matched. Independent comparison found exactly 347 description changes and no other changes. **85/85 tests pass.** See `reports/v155-f4-batch29-skill-staging.json`.
 - The original queue remains **5,483 accepted / 14,274 remaining**, including 280 format holds. Current uninstalled package: `local/v155-f4-private-packed-batch29-20261127/`. In-game testing remains outstanding.
+
+## Batch 30 — UI mission text
+
+- Reviewed **27** exact UI sources across **54** occurrences. The original queue has **5,510 accepted** and **14,247 remaining**, including 280 format holds. See `reports/v155-review-batch30-coverage.json`.
+- Rebuilt private stage content and both manifests match batch 29 byte-for-byte; the new mission text is not yet in the structured allowlist. The verified package remains `local/v155-f4-private-packed-batch29-20261127/`. **85/85 tests pass.** See `reports/v155-batch30-ui-staging.json`.

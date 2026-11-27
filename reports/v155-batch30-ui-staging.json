@@ -1,0 +1,23 @@
+{
+  "comparison_with_batch29": {
+    "Engine_identical_staged_files": 4,
+    "TGame_identical_staged_files": 194,
+    "staged_manifests_identical": true
+  },
+  "coverage_sha256": "0d9eb2b3e3b38d890371ab901d52bf6c7312b51d1d6522a995852565d07cf569",
+  "current_private_package_directory": "local/v155-f4-private-packed-batch29-20261127/",
+  "new_exact_source_mappings": 27,
+  "new_source_occurrences": 54,
+  "new_staged_occurrences": 0,
+  "original_queue_accepted": 5510,
+  "original_queue_remaining": 14247,
+  "schema": 1,
+  "scope": "reviewed UI missions; private stage comparison",
+  "scope_limits": [
+    "New reviewed mission fields are not included in the current structured allowlist.",
+    "The private package is unchanged from verified batch 29.",
+    "No client files changed; in-game visual QA remains outstanding."
+  ],
+  "tests_passed": 85,
+  "version": "v155"
+}
