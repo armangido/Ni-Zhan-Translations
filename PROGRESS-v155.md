@@ -84,8 +84,18 @@
 - Added glossary/v155-numeric-reviewed-batch5.json, overrides/v155_numeric_comment_terminology_batch5.json and reports/v155-numeric-reviewed-batch5-provenance.json. All 645 replacements passed exact source, number, INI, and content validation; machine translations were not automatically promoted.
 - Across this Windows fallback session: **1,804 additional accepted source pairs**, totaling **7,759 source occurrences**. The active glossary now has **40,542 keys**.
 - The fixed original v155 queue now contains **2,745 accepted**, **16,732 not accepted** and **280 strict-format review holds**, leaving **17,012** for review. See reports/v155-review-batch5-coverage.json; reports/v155-review-batch4-coverage.json is retained as an earlier audit snapshot.
-- Original Linux F4 stage is still untouched: no updated private F4 package or live-client test was possible without the Linux connection.
+- At the time of the Windows-only batch-5 review, the old Linux F4 stage remained untouched; the separate, later section below documents the successfully rebuilt private F4 stage after reconnection.
 - **59 regression cases, with 3 Windows-only skips** passed after both new review batches, including exact-source prefix/number preservation, glossary integrity, provenance hashes and historical-to-current coverage comparison.
+
+## Linux reconnected — verified batch-5 private F4 staging
+
+- Synced the same GitHub translation branch to the Linux NiZhanTest workspace; **all 61 regression tests now pass on Linux**, including new private F4 staging metadata checks (no Windows-only skips).
+- Reverified the exported source manifests with **382 TGame and 23 Engine files**, zero SHA-256 mismatches.
+- Rebuilt the accepted-only plaintext stage under local/v155-f4-staged-batch5-20261127: **188 TGame files with 34,626 simple-INI replacements**, and **4 Engine files with 122 replacements**. This is a gain of **4,285 TGame and 10 Engine replacement occurrences** over the earlier verified stage.
+- Re-encoded the reviewed plaintext stage to private F4 under local/v155-f4-private-packed-batch5-20261127; validated **382/382 TGame and 23/23 Engine byte-for-byte original container round-trips**, reopened each private F4 output and verified its staged English against the active glossary.
+- Regenerated the source-backed review queue under local/v155-f4-reviewed-batch5-20261127. It independently matches the public acceptance audit: **17,012 distinct pending**, comprising 16,732 unaccepted source strings and 280 strict-format holds. The simple-INI TGame audit now has **34,626 covered**, **15,243 missing** and **316 format reviews**, while the Engine simple INI has 122 covered.
+- Published only the metadata report **reports/v155-f4-batch5-staging.json**. All decrypted/packed resource bytes, game assets, machine models and private source inventories remain Git-ignored; no Windows client files, game binaries or original F4 resources were modified or installed.
+- This is a **validated private staging package, not a release**. Compound record fields, binary UI resources and visual QA still require further work.
 
 ## Not complete
 
@@ -100,7 +110,7 @@ Continue semantic checks using the **latest** reproducible acceptance report
 reports/v155-review-batch5-coverage.json and the source/draft queue at
 drafts/v155-offline-mt-candidates.json. Continue exact-source reviews in UI,
 item and gameplay groups, without promoting machine-generated entries.
-Re-run Linux private staging only after the Linux connector is restored.
+The batch-5 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
 Prioritize 303 collision/hallucination alerts, 912 strict-format holds, and
 game-specific item names. Preserve exact Chinese source keys, literal
 identifiers, placeholders, punctuation and numeric values. Only promote

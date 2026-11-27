@@ -1,0 +1,215 @@
+{
+  "codec_sha256": "f85ae572b389ef8f9133009827d28307e8aa396565712f0c81d2faacb7f2f3d7",
+  "compositional_mappings": {
+    "by_method": {
+      "exact_base_duration": 532,
+      "exact_base_hours": 10,
+      "exact_base_level": 148,
+      "exact_base_suffix": 66
+    },
+    "count": 756
+  },
+  "exporter_sha256": "d82281a5a638d51cff0f64b79724db78eec8f47bef16f9bc7def294694d5ed05",
+  "f4": {
+    "Engine": {
+      "decoded_plain_ini": 23,
+      "decoded_unrecognized": 0,
+      "exported": 23,
+      "exported_bytes": 652628,
+      "failed_inputs": [],
+      "input_count": 23,
+      "integrity_failures": 0,
+      "unrecognized_files": []
+    },
+    "TGame": {
+      "decoded_plain_ini": 380,
+      "decoded_unrecognized": 2,
+      "exported": 382,
+      "exported_bytes": 52301423,
+      "failed_inputs": [
+        {
+          "error_type": "error",
+          "path": "Config/DefaultEditorKeyBindings.ini",
+          "sha256": "34b8ba68c9aab7c67d04fc17b0f44a2ac7df4a9bb3ee7f686dde03e6ed42c1c4",
+          "size": 84
+        },
+        {
+          "error_type": "error",
+          "path": "Config/DefaultLightmass.ini",
+          "sha256": "2f8c0d90b61b4a3550774ee1e40d71ff445dc16f9c85583ec483f737b943d489",
+          "size": 84
+        },
+        {
+          "error_type": "ValueError",
+          "path": "Config/DefaultPVPGame.ini",
+          "sha256": "a36fd225d4a50903a5d6340a97200ffd5168ea1c4fa51d514267cbba44f97aa5",
+          "size": 20
+        },
+        {
+          "error_type": "error",
+          "path": "Config/DefaultTGTrap2.ini",
+          "sha256": "9d79bddc4fcbe5b656c084691b20c8456659515f72d8430f15fad81653bcf4cd",
+          "size": 68
+        },
+        {
+          "error_type": "error",
+          "path": "Config/DefaultTGTrap3.ini",
+          "sha256": "9d79bddc4fcbe5b656c084691b20c8456659515f72d8430f15fad81653bcf4cd",
+          "size": 68
+        },
+        {
+          "error_type": "error",
+          "path": "Config/DefaultTGTrap4.ini",
+          "sha256": "9d79bddc4fcbe5b656c084691b20c8456659515f72d8430f15fad81653bcf4cd",
+          "size": 68
+        },
+        {
+          "error_type": "error",
+          "path": "Localization/CHT/PEPGame.cht",
+          "sha256": "f72e09bf63c15a3004127ec5824456b13c536f60f06a6436646dc5b7784f4428",
+          "size": 20
+        },
+        {
+          "error_type": "ValueError",
+          "path": "Localization/CHT/TGATD22Game.cht",
+          "sha256": "11b3fe46e67fe324766b01ec9cff2410d9c07029e013c6d8cb2494ae38b815d8",
+          "size": 20
+        }
+      ],
+      "input_count": 390,
+      "integrity_failures": 8,
+      "unrecognized_files": [
+        "Config/DefaultWeaponPVP.ini",
+        "Localization/CHT/Subtitles.cht"
+      ]
+    }
+  },
+  "historical_context_candidates": {
+    "approval": "Not automatically activated; historical QA pending",
+    "proposed": 22,
+    "unresolved": 119
+  },
+  "input_manifest_sha256": "7f8a298265305af46f7d12ee8754ac3bec27ad191f5b70bbbfb893122796792c",
+  "new_exact_source_mappings": {
+    "by_method": {
+      "ascii_model_duration": 37,
+      "manual_exact_phrase": 306
+    },
+    "count": 343
+  },
+  "original_decoder_sha256": "27a6fef37b92d83d0d92933922b1385bb08057de8524116a0bb0813e250e9450",
+  "private_packer_sha256": "eadd80625aeda90f65bfb26e9b195f1d4c3aa8ac594035d81a3b8fa27ef02d67",
+  "private_repacked": {
+    "Engine": {
+      "byte_exact_original_roundtrips": 23,
+      "files": 4,
+      "private_f4_bytes": 99024,
+      "reviewed_replacements": 122,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    },
+    "TGame": {
+      "byte_exact_original_roundtrips": 382,
+      "files": 188,
+      "private_f4_bytes": 2286160,
+      "reviewed_replacements": 34626,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    }
+  },
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "replacement_occurrences": 122
+    },
+    "TGame": {
+      "files": 188,
+      "replacement_occurrences": 34626
+    }
+  },
+  "resolved_original_queue_keys": 2745,
+  "review_queue": {
+    "by_group": {
+      "gameplay_config": 33565,
+      "item_catalog": 2617,
+      "localization": 1509,
+      "ui_config": 3579
+    },
+    "by_priority": {
+      "gameplay_config": 15902,
+      "item_catalog": 1083,
+      "localization": 1277,
+      "ui_config": 1495
+    },
+    "by_review_status": {
+      "missing": 19477,
+      "review": 280
+    },
+    "pending_occurrences": 41270,
+    "unique_pending": 19757
+  },
+  "review_queue_after_accepted_mappings": {
+    "by_group": {
+      "gameplay_config": 26646,
+      "item_catalog": 1381,
+      "localization": 1175,
+      "ui_config": 2167
+    },
+    "by_priority": {
+      "gameplay_config": 13585,
+      "item_catalog": 948,
+      "localization": 1098,
+      "ui_config": 1381
+    },
+    "by_review_status": {
+      "missing": 16732,
+      "review": 280
+    },
+    "pending_occurrences": 31369,
+    "unique_pending": 17012
+  },
+  "schema": 1,
+  "scope_limits": [
+    "F4 files that fail decoder integrity checks are excluded.",
+    "Two decrypted TGame files fail strict plaintext classification.",
+    "Compound quoted Chinese fields are candidate-only; no structured-value writer.",
+    "428 binary UI resources in the original inventory were not decoded or patched.",
+    "No game installation or original F4 source files were modified.",
+    "No in-game visual QA or release tag."
+  ],
+  "simple_ini": {
+    "Engine": {
+      "distinct_source_strings": 4305,
+      "parsed_rows": 4632,
+      "status": {
+        "covered": 122,
+        "missing": 4510
+      },
+      "unparsed_chinese_bearing_lines": 92
+    },
+    "TGame": {
+      "distinct_source_strings": 26869,
+      "parsed_rows": 50185,
+      "status": {
+        "covered": 34626,
+        "missing": 15243,
+        "review": 316
+      },
+      "unparsed_chinese_bearing_lines": 103777
+    }
+  },
+  "source": "NiZhan155Version/逆战 (Linux backup, read-only)",
+  "structured_candidate_inventory": {
+    "counts": {
+      "bracketed_scalar": 31,
+      "complex_scalar": 152,
+      "non_candidate_lines": 63952,
+      "quoted_field": 82891,
+      "state_missing": 15810,
+      "state_reviewed_numeric_suggestion": 52,
+      "state_suggested": 67212
+    },
+    "distinct_source_strings": 29068,
+    "occurrences": 83074,
+    "source_only": true
+  },
+  "version": "v155"
+}

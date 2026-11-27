@@ -174,7 +174,7 @@ the outstanding **accepted-translation review queue to 18,816 unique**
 entries, including 280 existing historical translations that fail strict
 INI checks. This is distinct from the first-pass machine-draft count.
 
-The current reviewed-only, isolated F4 stage is at:
+The **earlier** reviewed-only, isolated F4 stage was stored at:
 local/v155-f4-private-packed-reviewed-full-20261127/. It contains 137
 TGame files with 30,341 safe simple INI replacements, plus four Engine
 files with 112 replacements. The original protected game installation and
@@ -248,10 +248,23 @@ covering **7,759 source occurrences**; the active glossary has
 **40,542 keys**. Machine-only previews remain unreviewed and cannot
 be installed as finished translations.
 
-The existing private Linux F4 stage is still the *earlier* version,
-not rebuilt with these additions. No original asset or live client was
-modified. Re-run the stage and source-integrity verification only
-after reconnecting the Linux workspace.
+Following Linux reconnection, the isolated private F4 stage was **rebuilt**
+and checked against the newly accepted mappings:
+
+- `local/v155-f4-staged-batch5-20261127/` — accepted plaintext staging only,
+  **188 TGame files with 34,626 reviewed simple-INI substitutions**, plus
+  four Engine files with **122** substitutions.
+- `local/v155-f4-private-packed-batch5-20261127/` — verified **private**
+  F4 re-encoding; 382 original TGame and 23 original Engine F4 files
+  round-tripped **byte-for-byte identically**, with exact staged plaintext
+  verification of each replacement.
+- `reports/v155-f4-batch5-staging.json` — publicly committed, metadata-only
+  F4/source SHA verification and revised source-coverage counts.
+
+The isolated package has **NOT** been installed and has not had in-game
+visual QA. The source, model and private F4 files remain ignored by Git.
+The client installation and original protected resources were untouched.
+The stage is safe to audit, not a production-ready translation release.
 
 ## Translate authorized plaintext exports
 
