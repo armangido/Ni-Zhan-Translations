@@ -120,6 +120,13 @@
 - Rebuilt private stage: **188 TGame files / 35,157 replacements**, **4 Engine files / 122 replacements**, and **405/405 byte-identical original F4 round-trips**. A comparison with batch 7 found exactly **105 changed lines** in `TGMatchUI.cht` and no other changes. Metadata: `reports/v155-f4-batch8-staging.json`.
 - **70/70 Linux regression tests pass**. The private package, plaintext stage and refreshed queue are under `local/v155-f4-private-packed-batch8-20261127/`, `local/v155-f4-staged-batch8-20261127/` and `local/v155-f4-reviewed-batch8-20261127/`. No client files were changed or installed.
 
+## Pending batch 9 — storage integrity failure, 2026-11-27
+
+- **144 reviewed exact-source pairs are preserved but INACTIVE** in `overrides/v155_ui_manual_batch9.pending.json`. They cover missions, achievements and account messages. They are not included in the active glossary or private batch-8 package.
+- During the batch-9 rebuild, the packer initially reported success, but later reads found **62/188** TGame plaintext-stage hash mismatches, **187/188** packed TGame files all zero, one other packed file failing to decode, and an all-zero packed manifest. A forced flush later returned **ENOSPC** even though `df` showed about **1.4 GiB** available; the underlying cause is not established. A modified test helper also became all zero, and the later test run failed to import six modules. Treat all batch-9 temporary artifacts as quarantined.
+- The original exported TGame files were rechecked **382/382** with zero mismatches, and the existing batch-8 private package was rechecked **192/192** against its recorded hashes. Batch 8 remains the latest verified package and active handover; its earlier 70-test suite passed before the storage problem.
+- Next: investigate and repair the storage/writeback problem, ensure adequate free space, restore the work environment from the published branch, add regression protection for the bare `SurveyName` and `Num` substitutions, then revalidate the pending pairs and rebuild/re-read the entire private stage. Do not install the quarantined batch-9 output.
+
 ## Not complete
 
 - The **latest** acceptance audit has **16,481 TGame entries** needing review (16,201 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
