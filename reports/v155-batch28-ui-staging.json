@@ -1,0 +1,23 @@
+{
+  "comparison_with_batch27": {
+    "Engine_identical_staged_files": 4,
+    "TGame_identical_staged_files": 194,
+    "staged_manifests_identical": true
+  },
+  "coverage_sha256": "9a3857c9d371d7a5c1bb849e02f60bccd4fe500a512b9e449579524b27285a54",
+  "current_private_package_directory": "local/v155-f4-private-packed-batch27-20261127/",
+  "new_exact_source_mappings": 86,
+  "new_source_occurrences": 323,
+  "new_staged_occurrences": 0,
+  "original_queue_accepted": 5483,
+  "original_queue_remaining": 14274,
+  "schema": 1,
+  "scope": "reviewed UI descriptions; private stage comparison",
+  "scope_limits": [
+    "These UI descriptions occur in record formats the current staging writers do not modify.",
+    "The private package is unchanged from verified batch 27.",
+    "No client files changed; in-game visual QA remains outstanding."
+  ],
+  "tests_passed": 84,
+  "version": "v155"
+}

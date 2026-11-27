@@ -527,3 +527,6 @@ Batch 26 corrects a damage-count description; see
 Batch 27 adds 102 reviewed gameplay translations across 204 occurrences.
 See `reports/v155-f4-batch27-staging.json`; the uninstalled package is
 `local/v155-f4-private-packed-batch27-20261127/`.
+
+Batch 28 reviews 86 wing and character descriptions; their records are not yet
+written by the current staging tools. See `reports/v155-batch28-ui-staging.json`.

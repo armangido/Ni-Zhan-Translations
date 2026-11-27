@@ -261,3 +261,8 @@ The original handoff remains the scope and safety reference.
 - Added **102** exact-source translations covering **204** occurrences. The original queue has **5,397 accepted** and **14,360 remaining**, including 280 format holds. See `reports/v155-review-batch27-coverage.json`.
 - The private package contains **194 TGame files / 39,789 replacements** (including 270 mission and 95 rank fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 198 packed files were decoded and hash-checked after sync, and 400 copied artifacts matched. Independent comparison found exactly 204 new simple replacements and no unrelated changes. **84/84 tests pass.** See `reports/v155-f4-batch27-staging.json`.
 - Current uninstalled package: `local/v155-f4-private-packed-batch27-20261127/`. In-game testing remains outstanding.
+
+## Batch 28 — wing and character descriptions
+
+- Reviewed **86** exact UI sources across **323** occurrences, retaining existing exact item and character names. The original queue has **5,483 accepted** and **14,274 remaining**, including 280 format holds. See `reports/v155-review-batch28-coverage.json`.
+- Rebuilt private stage content and both manifests match batch 27 byte-for-byte; these descriptions are not yet staged by the supported writers. The previously verified package remains `local/v155-f4-private-packed-batch27-20261127/`. **84/84 tests pass.** See `reports/v155-batch28-ui-staging.json`.
