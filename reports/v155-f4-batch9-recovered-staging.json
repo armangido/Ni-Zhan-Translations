@@ -1,0 +1,83 @@
+{
+  "baseline_batch8_report_sha256": "1084c4fd31040dff843417ce99689b5cc6a95ef93487b8fb102f1f59bf47acb4",
+  "comparison_with_batch8": {
+    "changed_files": 10,
+    "changes_by_file": {
+      "Localization/CHT/GFxUI.cht": 1,
+      "Localization/CHT/StoryGame.cht": 1,
+      "Localization/CHT/TGAchievement.cht": 46,
+      "Localization/CHT/TGMatchUI.cht": 2,
+      "Localization/CHT/TGTaskUI.cht": 38,
+      "Localization/CHT/TGTeamSystem.cht": 1,
+      "Localization/CHT/TGTrap.cht": 1,
+      "Localization/CHT/TGameGfxUI_New.cht": 23,
+      "Localization/CHT/UTGameUI.cht": 30,
+      "Localization/CHT/utgame.cht": 1
+    },
+    "new_lines": 144,
+    "other_lines_changed": 0
+  },
+  "input_manifest_sha256": "7f8a298265305af46f7d12ee8754ac3bec27ad191f5b70bbbfb893122796792c",
+  "original_queue_accepted": 3420,
+  "original_queue_remaining": 16337,
+  "post_sync_verification": {
+    "all_packed_decoded_and_hash_checked": 192,
+    "copied_artifact_files_hash_checked": 394,
+    "earlier_writeback_error": "ENOSPC; underlying cause unconfirmed"
+  },
+  "private_repacked": {
+    "Engine": {
+      "byte_exact_original_roundtrips": 23,
+      "files": 4,
+      "private_f4_bytes": 99024,
+      "reviewed_replacements": 122,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    },
+    "TGame": {
+      "byte_exact_original_roundtrips": 382,
+      "files": 188,
+      "private_f4_bytes": 2285936,
+      "reviewed_replacements": 35301,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    }
+  },
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "replacement_occurrences": 122
+    },
+    "TGame": {
+      "files": 188,
+      "replacement_occurrences": 35301
+    }
+  },
+  "review_coverage_sha256": "25a567f0439b3c0376996420ea134009027430f10637b0c08747f6d8d3492c28",
+  "reviewed_batch9_pairs": 144,
+  "reviewed_batch9_source_occurrences": 144,
+  "schema": 1,
+  "scope": "private reviewed simple-INI staging, not installed",
+  "scope_limits": [
+    "F4 files that fail decoder integrity checks are excluded.",
+    "Two decrypted TGame files fail strict plaintext classification.",
+    "Compound quoted Chinese fields are candidate-only; no structured-value writer.",
+    "428 binary UI resources in the original inventory were not decoded or patched.",
+    "No game installation or original F4 source files were modified.",
+    "No in-game visual QA or release tag."
+  ],
+  "simple_ini": {
+    "Engine": {
+      "covered": 122,
+      "missing": 4510
+    },
+    "TGame": {
+      "covered": 35301,
+      "missing": 14568,
+      "review": 316
+    }
+  },
+  "verified_export_files": {
+    "Engine": 23,
+    "TGame": 382
+  },
+  "version": "v155"
+}

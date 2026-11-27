@@ -120,16 +120,16 @@
 - Rebuilt private stage: **188 TGame files / 35,157 replacements**, **4 Engine files / 122 replacements**, and **405/405 byte-identical original F4 round-trips**. A comparison with batch 7 found exactly **105 changed lines** in `TGMatchUI.cht` and no other changes. Metadata: `reports/v155-f4-batch8-staging.json`.
 - **70/70 Linux regression tests pass**. The private package, plaintext stage and refreshed queue are under `local/v155-f4-private-packed-batch8-20261127/`, `local/v155-f4-staged-batch8-20261127/` and `local/v155-f4-reviewed-batch8-20261127/`. No client files were changed or installed.
 
-## Pending batch 9 — storage integrity failure, 2026-11-27
+## Batch 9 — recovered mission and achievement review, 2026-11-27
 
-- **144 reviewed exact-source pairs are preserved but INACTIVE** in `overrides/v155_ui_manual_batch9.pending.json`. They cover missions, achievements and account messages. They are not included in the active glossary or private batch-8 package.
+- The **144 reviewed exact-source mission, achievement and account pairs** are active in `glossary/v155-ui-reviewed-batch9.json`; bare `SurveyName` and `Num` substitutions now have negative regression tests.
 - During the batch-9 rebuild, the packer initially reported success, but later reads found **62/188** TGame plaintext-stage hash mismatches, **187/188** packed TGame files all zero, one other packed file failing to decode, and an all-zero packed manifest. A forced flush later returned **ENOSPC** even though `df` showed about **1.4 GiB** available; the underlying cause is not established. A modified test helper also became all zero, and the later test run failed to import six modules. Treat all batch-9 temporary artifacts as quarantined.
-- The original exported TGame files were rechecked **382/382** with zero mismatches, and the existing batch-8 private package was rechecked **192/192** against its recorded hashes. Batch 8 remains the latest verified package and active handover; its earlier 70-test suite passed before the storage problem.
-- Next: investigate and repair the storage/writeback problem, ensure adequate free space, restore the work environment from the published branch, add regression protection for the bare `SurveyName` and `Num` substitutions, then revalidate the pending pairs and rebuild/re-read the entire private stage. Do not install the quarantined batch-9 output.
+- The original exported TGame files were rechecked **382/382** and the batch-8 private package **192/192** against hashes. A fresh batch-9 workspace and stage were created after disk space recovered. The new package reproduced **405/405** original containers, and all **192** packed files were reread, hash-checked and decoded after a successful filesystem sync; **394** copied artifact files were independently hash-checked. A line comparison found precisely **144** new changes and no others. **73/73 tests pass.** The earlier error remains unexplained; do not use the original quarantined batch-9 output.
+- Current private package: `local/v155-f4-private-packed-batch9-recovered-20261127/`, **188 TGame / 35,301 replacements** and **4 Engine / 122 replacements**. Current original queue: **3,420 accepted**, **16,057 unaccepted**, **280 format holds**, **16,337 remaining**. Metadata: `reports/v155-f4-batch9-recovered-staging.json`.
 
 ## Not complete
 
-- The **latest** acceptance audit has **16,481 TGame entries** needing review (16,201 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
+- The **latest** acceptance audit has **16,337 TGame entries** needing review (16,057 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
 - Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
@@ -137,10 +137,10 @@
 ## Resume
 
 Continue semantic checks using the **latest** reproducible acceptance report
-reports/v155-review-batch8-coverage.json and the source/draft queue at
+reports/v155-review-batch9-coverage.json and the source/draft queue at
 drafts/v155-offline-mt-candidates.json. Continue exact-source reviews in UI,
 item and gameplay groups, without promoting machine-generated entries.
-The batch-8 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
+The recovered batch-9 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
 Prioritize 303 collision/hallucination alerts, 912 strict-format holds, and
 game-specific item names. Preserve exact Chinese source keys, literal
 identifiers, placeholders, punctuation and numeric values. Only promote

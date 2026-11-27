@@ -18,7 +18,7 @@ from formats import ini,catalog
 # original text. Preserve them verbatim, including repeated occurrences.
 EXTRA_DYNAMIC = re.compile(
     r"(?<![A-Za-z0-9_])(?:value[0-9]+|Param[0-9]+|NickName|ItemName|"
-    r"PropName|ComName|WeaponName|GPValue|TimeCount|MessageNumber|Errorcode)"
+    r"PropName|ComName|WeaponName|GPValue|TimeCount|MessageNumber|Errorcode|SurveyName|Num)"
     r"(?![A-Za-z0-9_])"
 )
 

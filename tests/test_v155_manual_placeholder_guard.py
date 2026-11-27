@@ -22,6 +22,21 @@ class ManualPlaceholderGuardTests(unittest.TestCase):
         self.assertEqual(accepted, {source: target})
         self.assertFalse(errors)
 
+    def test_bare_survey_name_and_completion_count_are_preserved(self):
+        examples = (
+            ("您已完成问卷：SurveyName。", "Survey completed.", "Survey completed: SurveyName."),
+            ("【已完成Num次】", "【Completed】", "【Completed Num times】"),
+        )
+        for source, bad, good in examples:
+            queue = {"entries": [{"source": source, "priority": "localization", "occurrences": 1}]}
+            with self.subTest(source=source):
+                accepted, _, _, errors = manual.review(queue, {source: bad}, {})
+                self.assertFalse(accepted)
+                self.assertEqual(errors, [(source, "runtime_dynamic_identifiers")])
+                accepted, _, _, errors = manual.review(queue, {source: good}, {})
+                self.assertEqual(accepted, {source: good})
+                self.assertFalse(errors)
+
 
 if __name__ == "__main__":
     unittest.main()

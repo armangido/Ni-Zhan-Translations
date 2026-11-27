@@ -330,6 +330,22 @@ An independent stage comparison found exactly **105 changed lines** in
 `reports/v155-f4-batch8-staging.json`. The package is not installed and has
 not been visually tested in-game.
 
+## Batch 9 — missions and achievements
+
+The **144** previously pending exact-source mission, achievement and account
+messages are reviewed and active. The original queue now has **3,420 accepted**,
+**16,057 unaccepted**, and **280 format holds**, leaving **16,337** for review.
+
+The rebuilt private package at
+`local/v155-f4-private-packed-batch9-recovered-20261127/` has **188 TGame
+files / 35,301 replacements** and **4 Engine files / 122 replacements**.
+All **405** valid originals round-tripped byte-for-byte; after filesystem sync,
+all **192** packed files were reread, hash-checked and decoded, and the copied
+private artifacts were independently hash-checked. There is no in-game QA or
+client installation. The earlier ENOSPC/writeback failure is documented in
+`reports/v155-batch9-quarantine-20261127.md`; its underlying cause remains
+unconfirmed. The recovered stage is a separate new directory.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:
