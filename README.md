@@ -480,3 +480,7 @@ exact-source mappings, audit utilities/tests and hash-only metadata.
 Batch 15 adds 143 reviewed source translations across 479 occurrences. The
 private uninstalled package is `local/v155-f4-private-packed-batch15-20261127/`;
 see `reports/v155-f4-batch15-staging.json` for verification and limits.
+
+Batch 16 reviews 115 UI sources across 239 occurrences; 2 are staged by the
+current writer. See `reports/v155-f4-batch16-staging.json` for limitations.
+The uninstalled package is `local/v155-f4-private-packed-batch16-20261127/`.

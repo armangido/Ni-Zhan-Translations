@@ -190,3 +190,9 @@ The original handoff remains the scope and safety reference.
 - Added **143** exact-source translations across **479** source occurrences from 117 curated comment labels. The original queue has **4,363 accepted** and **15,394 remaining** (including 280 format holds). See `reports/v155-review-batch15-coverage.json`.
 - The private package contains **190 TGame files / 37,822 replacements** (including 162 structured mission fields) and **4 Engine files / 122 replacements**. The 405 valid originals round-tripped byte-for-byte, all 194 packed files were decoded and hash-checked after sync, and 392 copied artifacts matched. An independent comparison found exactly 479 added substitutions and no unrelated changes. **82/82 tests pass.** See `reports/v155-f4-batch15-staging.json`.
 - Current uninstalled package: `local/v155-f4-private-packed-batch15-20261127/`. Client testing remains outstanding.
+
+## Batch 16 — reviewed player-facing text
+
+- Reviewed **115** exact UI sources across **239** occurrences. Only **2** occurrences are written by the current staging paths; the other **237** remain unstaged. The original queue has **4,478 accepted** and **15,279 remaining**, including 280 format holds. See `reports/v155-review-batch16-coverage.json`.
+- The private package contains **190 TGame files / 37,824 replacements** (including 162 reviewed mission fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped, all 194 packed files were decoded and hash-checked after sync, and 392 copied artifacts matched. Independent comparison found 2 new simple replacements and no unrelated changes. **82/82 tests pass.** See `reports/v155-f4-batch16-staging.json`.
+- Current uninstalled package: `local/v155-f4-private-packed-batch16-20261127/`. In-game testing remains outstanding.
