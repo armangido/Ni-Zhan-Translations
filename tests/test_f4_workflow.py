@@ -77,6 +77,11 @@ class F4WorkflowTests(unittest.TestCase):
             manifest=tr.load(dest/"private-f4-manifest.json")
             self.assertEqual(manifest["status"],"PRIVATE_STAGING_ONLY_NOT_INSTALLED")
             self.assertEqual(manifest["files"][rel]["reviewed_replacements"],1)
+            failed=base/"flush-failed"
+            with patch("os.fsync",side_effect=OSError(28,"simulated writeback failure")):
+                with self.assertRaises(OSError):
+                    packer.pack(src,export,stage,ref,failed,verify_all=True)
+            self.assertFalse((failed/"private-f4-manifest.json").exists())
             with self.assertRaises(ValueError):
                 packer.pack(src,export,stage,ref,src/"illegal")
             with self.assertRaises(ValueError):
@@ -208,7 +213,9 @@ class F4WorkflowTests(unittest.TestCase):
         self.assertEqual(report["f4"]["TGame"]["integrity_failures"],8)
         self.assertEqual(report["f4"]["Engine"]["exported"],23)
         self.assertEqual(report["codec_sha256"],tr.filehash(tr.ROOT/"tools/nzqq_f4_codec.py"))
-        self.assertEqual(report["private_packer_sha256"],tr.filehash(tr.ROOT/"tools/pack_private_f4.py"))
+        # Historical report pins the packer used then, not future revisions.
+        self.assertEqual(report["private_packer_sha256"],
+                         "eadd80625aeda90f65bfb26e9b195f1d4c3aa8ac594035d81a3b8fa27ef02d67")
         self.assertEqual(report["private_repacked"]["TGame"]["files"],137)
         self.assertEqual(report["private_repacked"]["TGame"]["reviewed_replacements"],30341)
         self.assertEqual(report["private_repacked"]["TGame"]["byte_exact_original_roundtrips"],382)

@@ -127,9 +127,16 @@
 - The original exported TGame files were rechecked **382/382** and the batch-8 private package **192/192** against hashes. A fresh batch-9 workspace and stage were created after disk space recovered. The new package reproduced **405/405** original containers, and all **192** packed files were reread, hash-checked and decoded after a successful filesystem sync; **394** copied artifact files were independently hash-checked. A line comparison found precisely **144** new changes and no others. **73/73 tests pass.** The earlier error remains unexplained; do not use the original quarantined batch-9 output.
 - Current private package: `local/v155-f4-private-packed-batch9-recovered-20261127/`, **188 TGame / 35,301 replacements** and **4 Engine / 122 replacements**. Current original queue: **3,420 accepted**, **16,057 unaccepted**, **280 format holds**, **16,337 remaining**. Metadata: `reports/v155-f4-batch9-recovered-staging.json`.
 
+## Batch 10 — review and interface messages, 2026-11-27
+
+- Reviewed **43** more exact-source interface messages covering **45** source occurrences and corrected one previous date translation; correction evidence is in `reports/v155-review10-corrections.json`.
+- The packer now fsyncs output files and its manifest, rereads them, and propagates writeback failures before reporting success. A synthetic ENOSPC regression failed before the fix and passes afterward. **75/75 Linux tests pass.**
+- The refreshed private stage has **188 TGame files / 35,346 replacements** and **4 Engine files / 122 replacements**. All **405/405** valid original containers round-tripped byte-for-byte; **192** packed files were decoded and hashed after sync and **392** copied artifacts were hash-verified. Against batch 9, exactly **45** newly translated lines and **1** corrected line changed. See `reports/v155-f4-batch10-staging.json`.
+- The original queue has **3,463 accepted**, **16,014 unaccepted** and **280 strict-format holds**: **16,294 remaining**. Current private package: `local/v155-f4-private-packed-batch10-20261127/`. No client files were changed or installed.
+
 ## Not complete
 
-- The **latest** acceptance audit has **16,337 TGame entries** needing review (16,057 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
+- The **latest** acceptance audit has **16,294 TGame entries** needing review (16,014 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
 - Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
@@ -137,10 +144,10 @@
 ## Resume
 
 Continue semantic checks using the **latest** reproducible acceptance report
-reports/v155-review-batch9-coverage.json and the source/draft queue at
+reports/v155-review-batch10-coverage.json and the source/draft queue at
 drafts/v155-offline-mt-candidates.json. Continue exact-source reviews in UI,
 item and gameplay groups, without promoting machine-generated entries.
-The recovered batch-9 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
+The batch-10 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
 Prioritize 303 collision/hallucination alerts, 912 strict-format holds, and
 game-specific item names. Preserve exact Chinese source keys, literal
 identifiers, placeholders, punctuation and numeric values. Only promote

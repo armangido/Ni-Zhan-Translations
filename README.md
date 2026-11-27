@@ -346,6 +346,21 @@ client installation. The earlier ENOSPC/writeback failure is documented in
 `reports/v155-batch9-quarantine-20261127.md`; its underlying cause remains
 unconfirmed. The recovered stage is a separate new directory.
 
+## Batch 10 — review and interface messages
+
+Reviewed 43 additional source-exact messages and clarified one earlier
+achievement date while retaining its original numeral sequence. The original
+queue now has **3,463 accepted**, **16,014 unaccepted**, and **280 format
+holds**: **16,294 remaining**.
+
+The private package at `local/v155-f4-private-packed-batch10-20261127/`
+contains **188 TGame files / 35,346 replacements** and **4 Engine files / 122
+replacements**. All 405 valid originals round-tripped byte-for-byte. All 192
+packed files were reread and decoded after sync; 392 copied artifacts were
+hash-checked. The packer now flushes each output and its manifest before
+reporting success, and rejects writeback failures. The client was not changed;
+in-game visual QA remains outstanding.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:

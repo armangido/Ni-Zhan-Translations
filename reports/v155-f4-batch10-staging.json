@@ -1,0 +1,69 @@
+{
+  "baseline_batch9_report_sha256": "25bccbcd86da2edd9316e1f329171846c228f428e371ee4c7f7e6d73eda1f844",
+  "comparison_with_batch9": {
+    "changed_files": 3,
+    "corrected_lines": 1,
+    "new_lines": 45,
+    "other_lines_changed": 0
+  },
+  "corrected_previous_pairs": 1,
+  "input_manifest_sha256": "7f8a298265305af46f7d12ee8754ac3bec27ad191f5b70bbbfb893122796792c",
+  "original_queue_accepted": 3463,
+  "original_queue_remaining": 16294,
+  "post_sync_verification": {
+    "all_packed_decoded_and_hash_checked": 192,
+    "copied_artifact_files_hash_checked": 392
+  },
+  "private_packer_sha256": "dea5f836c12d8af0e576feaeb6c96babaf4e95116e64bcecdcd44a93c2d3cee5",
+  "private_repacked": {
+    "Engine": {
+      "byte_exact_original_roundtrips": 23,
+      "files": 4,
+      "private_f4_bytes": 99024,
+      "reviewed_replacements": 122,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    },
+    "TGame": {
+      "byte_exact_original_roundtrips": 382,
+      "files": 188,
+      "private_f4_bytes": 2285616,
+      "reviewed_replacements": 35346,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    }
+  },
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "replacement_occurrences": 122
+    },
+    "TGame": {
+      "files": 188,
+      "replacement_occurrences": 35346
+    }
+  },
+  "review_coverage_sha256": "52a8e2092e9163cac1ec077c90e2b26aaffa3c786e869c375bcdc76ea474c80a",
+  "reviewed_batch10_pairs": 43,
+  "reviewed_batch10_source_occurrences": 45,
+  "schema": 1,
+  "scope": "private reviewed simple-INI staging, not installed",
+  "scope_limits": [
+    "F4 files that fail decoder integrity checks are excluded.",
+    "Two decrypted TGame files fail strict plaintext classification.",
+    "Compound quoted Chinese fields are candidate-only; no structured-value writer.",
+    "428 binary UI resources in the original inventory were not decoded or patched.",
+    "No game installation or original F4 source files were modified.",
+    "No in-game visual QA or release tag."
+  ],
+  "simple_ini": {
+    "Engine": {
+      "covered": 122,
+      "missing": 4510
+    },
+    "TGame": {
+      "covered": 35346,
+      "missing": 14523,
+      "review": 316
+    }
+  },
+  "version": "v155"
+}

@@ -7,6 +7,7 @@ client use. The caller must choose a separate, empty output directory.
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 
 import nzqq_f4_codec as f4
@@ -16,6 +17,14 @@ from formats import ini
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def durable_write(path,data):
+    """Surface delayed writeback failures before reporting a completed package."""
+    with path.open("xb") as stream:
+        stream.write(data)
+        stream.flush()
+        os.fsync(stream.fileno())
 
 
 def verify_all_originals(source, export, source_manifest):
@@ -98,15 +107,20 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     for rel,data in payloads.items():
         path=tr.safe_path(out,rel)
         path.parent.mkdir(parents=True,exist_ok=True)
-        path.write_bytes(data)
+        durable_write(path,data)
         if digest(path.read_bytes())!=output[rel]["private_f4_sha256"]:
             raise ValueError("private F4 output verification failed: "+rel)
-    tr.save(out/"private-f4-manifest.json",{
+    manifest={
         "schema":1,"version":reference["version"],
         "status":"PRIVATE_STAGING_ONLY_NOT_INSTALLED",
         "original_roundtrips_verified":verified_all_count,
         "files":output
-    })
+    }
+    manifest_path=out/"private-f4-manifest.json"
+    manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
+    durable_write(manifest_path,manifest_bytes)
+    if manifest_path.read_bytes()!=manifest_bytes:
+        raise ValueError("private F4 manifest verification failed")
     print(json.dumps({
         "private_f4_files":len(output),
         "reviewed_replacement_occurrences":sum(v["reviewed_replacements"] for v in output.values()),

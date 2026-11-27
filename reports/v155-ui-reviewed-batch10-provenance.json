@@ -1,0 +1,303 @@
+[
+  {
+    "english": "Armchair",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "单人沙发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Single trash bin",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "单桶垃圾桶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pumpkin scarecrow",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "南瓜稻草人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Beer keg rack",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "啤酒桶架",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Trash bin set",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "垃圾桶组",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Security mode could not verify your identity. Please log in again!\\n(If you were in a match, it ended normally and its results were settled)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "安全模式未能完成身份验证，请重新登录！\\n(如在对局中，本次对局已正常结束并完成结算)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The client file UE3_RenderPlugin.dll was blocked from starting. Check the Windows Security protection history!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "客户端文件 UE3_RenderPlugin.dll 启动被拦截，请检查Windows安全中心的拦截记录！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The client file UE3_RenderPlugin.dll is damaged. Please try repairing the game!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "客户端文件 UE3_RenderPlugin.dll 已损坏，请尝试修复游戏！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Plant in a wide pot",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "宽盆绿植",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Small potted plant",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "小盆绿植",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Occupied by this clan:\\n$ClanName$",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已被该战队占领：\\n$ClanName$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Game voice chat is enabled. Press {KeyString} to speak.\\nPress F11 to mute/unmute voice chat, or K to mute one player.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已开启游戏语音聊天，当前状态为按{KeyString}键说话。\\n按F11屏蔽/恢复语音，按K键屏蔽单人语音。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Game voice chat is enabled and set to open mic.\\nPress F11 to mute/unmute voice chat, or K to mute one player.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已开启游戏语音聊天，当前状态为自由说话。\\n按F11屏蔽/恢复语音，按K键屏蔽单人语音。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are in All-Player PK. Leaving will result in a match suspension.\\nPlease do not give up easily.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您正在全民PK中，退出游戏将受到禁赛处罚。\\n请不要轻易放弃。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are in a ranked match. Leaving will result in a suspension and a skill-rating deduction.\\nPlease do not leave the match lightly.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您正在排位赛中，退出游戏将受到禁赛和扣除技术评估的处罚。\\n请不要轻易退出比赛。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough fragments. Use NZ Points to make up the difference?\\nThis will cost: $NZNum$ NZ Points",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的碎片不足，是否需要使用NZ点来补足缺少的碎片。\\n本次补足需要花费： $NZNum$NZ点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your account is logged in elsewhere, or your last session ended unexpectedly. Force login?<br><br><font color='#B3B3B3'>（The client will close automatically after 10 seconds）</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的账号在其他地方登录，或者上次异常退出，是否强制登录？<br><br><font color='#B3B3B3'>（10秒后将自动关闭客户端）</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use Renewal Keys*3 to regenerate the prize pool?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您确定要使用 焕新钥匙*3 重新生成奖池吗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have exceeded today's verification attempts. Please submit another request after 24H.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "本日已超过验证次数，请您24H后再申请提交",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Leafy potted plant",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "树叶盆栽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Under Tencent's online protection plan for minors, you are under 18 and have exceeded today's permitted play time. You have been disconnected!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "根据腾讯未成年人健康上网保护计划，由于您未满18岁，您今天已经超过了一定的游戏时长，强制下线！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Third-party assistance software was detected （such as cheats or hardware macros）. Close and remove these tools to avoid an account ban. Play fairly!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "检测到你正在使用第三方辅助软件（例如外挂，硬件宏等），请关闭并移除此类工具，以免遭受封号处罚，绿色游戏，人人有责！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Game protection mode <font color='#FF0000'>is active!</font> \\nThis sensitive action is restricted. Please wait until the mode ends.\\n（Check the lobby notice for the remaining time）",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "游戏保护模式<font color='#FF0000'>生效中！</font> \\n此敏感操作已被限制，请您耐心等待模式结束后操作。\\n（限制剩余时间请查看大厅提示）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Return to the room?\\n\\nAs a QQ member, you can leave the game without a penalty.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认回到房间？\\n\\n您是尊贵的QQ会员用户，因此退出游戏无惩罚",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Return to the room?\\n\\nYou are spectating, so leaving the game carries no penalty.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认回到房间？\\n\\n您是观战状态，因此退出游戏无惩罚",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Return to the room?\\nLeaving early will cost current weapon durability, durability points and experience.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认回到房间？\\n您中途退出会损失当前武器耐久度、耐久值和经验值。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Exit the game?\\nLeaving early will cost current weapon durability, durability points and experience.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认退出游戏？\\n您中途退出会损失当前武器耐久度、耐久值和经验值。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Exit the game?\\nLeaving early will cost current weapon durability, durability points and experience.\\nLeaving early counts as failing this challenge!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认退出游戏？\\n您中途退出会损失当前武器耐久度、耐久值和经验值。\\n中途退出视为本次挑战失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Custom key bindings are not supported on mobile. <font color='#F6C81A'>Default bindings</font> will be used.\\n(This does not affect key bindings on PC)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "移动端不支持自定义按键功能，将使用<font color='#F6C81A'>默认按键</font>\\n(不会影响电脑端的按键位置)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You were disconnected for negative behavior such as prolonged inactivity or leaving matches early. Repeated behavior may result in further account penalties.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "系统检测到您存在长时间无操作、中途退出游戏等消极游戏行为，服务器与您的连接已断开。如继续出现类似行为，账号将会受到进一步的处罚。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Abnormal account data was detected and the server disconnected you. Check your system and follow the game rules.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "系统检测到您的账号数据异常，服务器与您的连接已断开，请检查系统环境，规范游戏行为。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Automatic coffee machine",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "自动咖啡机",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vending machine",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "自动售货机",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Plant in a blue pot",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "蓝瓶绿植",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Note: Confirming immediately creates the prize pool. Before drawing, spend<font color='#FFCC00'> 3 Renewal Keys</font> to change the selected item and regenerate the pool; <font color='#FFCC00'>drawing the selected prize grants all remaining outer-ring items</font> and resets the pool.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请注意：确认后奖池立即生成，生成后未抽取前可消耗<font color='#FFCC00'> 3 枚焕新钥匙</font>更改自选道具并重新生成奖池；<font color='#FFCC00'>抽中自选奖励后将自动获取外环所有道具</font>，并重置奖池。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The cart cannot contain both GP items and voucher items. Purchase the current items first?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "购物车不能同时放入GP商品和消费券商品，您是否先进行购买？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resource package: download failed due to permissions or insufficient storage. \\nCheck permissions or free space, then download again!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "资源分包：因权限问题/存储空间不足下载失败 \\n请检查/清理后重新下载！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The payment method for gifting this item to a friend is incorrect!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "赠送好友商品支付方式错误 ！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Conifer potted plant",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "针叶盆栽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The preview reserve contains VIP items you do not have permission to buy!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "预览储备框中有VIP商品，您无权限购买！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The preview reserve and cart contain different item types. Complete the purchase first!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "预览储备框中的商品与购物车中的商品类型不统一，请先购买！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The preview reserve contains different item types!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "预览储备框中的商品类型不统一！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Deer head statue",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "鹿头雕像",
+    "source_occurrences_in_v155": 1
+  }
+]
