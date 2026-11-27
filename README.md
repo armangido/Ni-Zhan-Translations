@@ -499,3 +499,7 @@ See `reports/v155-f4-batch19-rank-staging.json`; the uninstalled package is
 Batch 20 adds 107 reviewed gameplay translations across 321 occurrences.
 See `reports/v155-f4-batch20-staging.json`; the uninstalled package is
 `local/v155-f4-private-packed-batch20-20261127/`.
+
+Batch 21 adds 179 reviewed gameplay translations across 372 occurrences.
+See `reports/v155-f4-batch21-staging.json`; the uninstalled package is
+`local/v155-f4-private-packed-batch21-20261127/`.

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 179
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 124,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 179,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "b233e9af4a309c6ed0be11bfe24fb07e6ab34a3a0814fd9e17246a4c28aee1ec",
+  "terms_in_lexicon": 124,
+  "top_comment_counts": {
+    "上升时间": 2,
+    "伤害间隔时间": 2,
+    "关镜时长": 2,
+    "单次伤害为基础伤害的倍率": 2,
+    "吸血的转化比率 (0, 1]": 2,
+    "子弹灵魂球掉落概率": 2,
+    "战甲形态摄像机朝下角度限制": 2,
+    "暴击触发概率": 2,
+    "更新频率": 2,
+    "步枪开火间隔": 2,
+    "每次击杀敌人累加的移动速度加成百分比0.01=1%": 2,
+    "毒液腐蚀单层增伤倍率": 2,
+    "生成剑气概率": 2,
+    "生成推怪波概率": 2,
+    "索敌间隔": 2,
+    "能量弹发射间隔": 2,
+    "被动每层增伤百分比": 2,
+    "轻击攻击复原的时长": 2,
+    "配置灵魂球增加血量百分比": 2,
+    "锥桶角度Tan值": 2
+  },
+  "total_source_occurrences": 372,
+  "version": "v155"
+}
