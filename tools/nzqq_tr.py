@@ -1,0 +1,188 @@
+"""Version-independent translation inventory and plaintext export workflow."""
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path, PurePosixPath
+import re
+import sys
+
+from formats import ini
+
+ROOT=Path(__file__).resolve().parents[1]
+def digest(data): return hashlib.sha256(data).hexdigest()
+def filehash(path):
+    with path.open("rb") as f:
+        h=hashlib.sha256()
+        for block in iter(lambda:f.read(1024*1024),b""):
+            h.update(block)
+        return h.hexdigest()
+def load(path): return json.loads(path.read_text(encoding="utf-8-sig"))
+def save(path,data):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=path.with_name(path.name+".tmp")
+    tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
+    tmp.replace(path)
+
+def safe_path(root,rel):
+    relative=PurePosixPath(rel)
+    if relative.is_absolute() or ".." in relative.parts or "\\" in rel or ":" in rel:
+        raise ValueError("invalid resource path")
+    path=(root/rel).resolve()
+    if not path.is_relative_to(root.resolve()) or path==root.resolve():
+        raise ValueError("invalid resource path")
+    return path
+def resources(root):
+    candidates=[]
+    for folder in ("Config","Localization","CookedPC/UI"):
+        d=root/folder
+        if not d.is_dir(): continue
+        for p in d.rglob("*"):
+            if p.is_file() and not p.is_symlink() and p.suffix.lower() in (".ini",".int",".cht",".loc",".upk",".gfx",".swf"):
+                candidates.append(p)
+    return sorted(set(candidates))
+def classify(path):
+    with path.open("rb") as f: head=f.read(8)
+    if head.startswith(b"\xf4"*4): return "f4_container"
+    if path.suffix.lower() in (".upk",".gfx",".swf"): return "binary_ui"
+    try:
+        text,_,_=ini.decode(path.read_bytes())
+        if not re.search(r"(?m)^\s*\[[^\]\r\n]+\]",text):
+            return "unknown_text"
+        return "plain_ini"
+    except (UnicodeError,ValueError): return "unknown"
+def scan(root,version):
+    files={}
+    for path in resources(root):
+        rel=path.relative_to(root).as_posix()
+        files[rel]={"sha256":filehash(path),"size":path.stat().st_size,"format":classify(path)}
+    return {"schema":1,"version":version,"files":files}
+def manifest_path(version):
+    if not re.fullmatch(r"v[0-9]+",version): raise ValueError("invalid version")
+    return ROOT/"versions"/version/"manifest.json"
+def dictionary():
+    out={}
+    for p in sorted((ROOT/"glossary").glob("*.json")):
+        for k,v in load(p).items():
+            if k in out: raise ValueError("duplicate glossary key: "+k)
+            out[k]=v
+    bindings={}
+    for row in load(ROOT/"overrides/bindings.json"):
+        k=(row["file"],row["section"],row["key"],row["occurrence"],row["source"])
+        if k in bindings: raise ValueError("duplicate override binding")
+        bindings[k]=row["english"]
+    return out,bindings
+def lookup(rel,r,glossary,bindings):
+    return bindings.get((rel,r.section,r.key,r.occurrence,r.source),glossary.get(r.source))
+def check(root,manifest):
+    problems=[]
+    for rel,info in manifest["files"].items():
+        path=safe_path(root,rel)
+        if not path.is_file() or path.stat().st_size!=info["size"] or filehash(path)!=info["sha256"]:
+            problems.append(rel)
+    return problems
+
+def extract(root,manifest):
+    glossary,bindings=dictionary()
+    rows=[]; skipped=[]; unparsed=[]
+    for rel,info in manifest["files"].items():
+        if info["format"]!="plain_ini":
+            skipped.append({"file":rel,"reason":info["format"]}); continue
+        path=safe_path(root,rel)
+        raw=path.read_bytes()
+        if digest(raw)!=info["sha256"]: raise ValueError("source changed: "+rel)
+        text,_,_=ini.decode(raw)
+        parsed=ini.records(text)
+        seen_lines={r.line for r in parsed}
+        for i,line in enumerate(text.splitlines(keepends=True)):
+            if i not in seen_lines and ini.HAN.search(line):
+                unparsed.append({"file":rel,"line":i+1,"reason":"non-simple Chinese-bearing line"})
+        for r in parsed:
+            target=lookup(rel,r,glossary,bindings)
+            state="missing" if target is None else "covered" if ini.valid(r.source,target) else "review"
+            rows.append(dict(file=rel,section=r.section,key=r.key,occurrence=r.occurrence,source=r.source,english=target,state=state))
+    return {"rows":rows,"skipped":skipped,"unparsed_lines":unparsed,"counts":dict(Counter(x["state"] for x in rows))}
+def stage(root,manifest,dest):
+    # Only output to a separate, empty staging directory. Never write source.
+    if dest.resolve().is_relative_to(root.resolve()) or root.resolve().is_relative_to(dest.resolve()):
+        raise ValueError("staging must be outside source")
+    if dest.exists() and any(dest.iterdir()): raise ValueError("staging directory must be empty")
+    if check(root,manifest): raise ValueError("source manifest mismatch")
+    glossary,bindings=dictionary()
+    staged={}
+    for rel,info in manifest["files"].items():
+        if info["format"]!="plain_ini": continue
+        raw=safe_path(root,rel).read_bytes()
+        if digest(raw)!=info["sha256"]: raise ValueError("source changed: "+rel)
+        text,enc,bom=ini.decode(raw)
+        changed,n=ini.replace(text,lambda r:lookup(rel,r,glossary,bindings))
+        if not n: continue
+        output=bom+changed.encode(enc)
+        target=safe_path(dest,rel)
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(output)
+        staged[rel]={"source_sha256":digest(raw),"staged_sha256":digest(output),"changes":n}
+    save(dest/"staged-manifest.json",{"files":staged})
+    return len(staged)
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    sub=p.add_subparsers(dest="cmd",required=True)
+    for cmd in ("scan","verify","extract","diff","stage","apply","restore"):
+        q=sub.add_parser(cmd)
+        q.add_argument("--game-dir",type=Path,required=True)
+        q.add_argument("--version",required=True)
+        q.add_argument("--manifest",type=Path)
+        if cmd in ("extract","diff","stage"): q.add_argument("--output",type=Path,required=True)
+        if cmd in ("apply","restore"):
+            q.add_argument("--backup-dir",type=Path,required=True)
+            q.add_argument("--approve-plaintext-export",action="store_true")
+        if cmd=="verify": q.add_argument("--backup-dir",type=Path)
+    args=p.parse_args()
+    root=args.game_dir.resolve()
+    if not root.is_dir(): raise ValueError("source directory missing")
+    mp=args.manifest or manifest_path(args.version)
+    if args.cmd=="restore":
+        if not args.approve_plaintext_export: raise ValueError("explicit plaintext export approval required")
+        import transactions
+        print("restored",transactions.restore(root,args.backup_dir,args.version,sys.modules[__name__]))
+        return 0
+    if args.cmd=="scan":
+        obj=scan(root,args.version)
+        if not obj["files"]: raise ValueError("no resource files")
+        if mp.resolve().is_relative_to(root): raise ValueError("manifest must be outside source")
+        save(mp,obj)
+        print(json.dumps(dict(Counter(v["format"] for v in obj["files"].values()))))
+    else:
+        m=load(mp)
+        if args.version!=m["version"]: raise ValueError("version mismatch")
+        if args.cmd=="apply":
+            if not args.approve_plaintext_export: raise ValueError("explicit plaintext export approval required")
+            import transactions
+            print("applied",transactions.apply(root,m,args.backup_dir,sys.modules[__name__]))
+            return 0
+        if args.cmd=="verify":
+            if args.backup_dir:
+                import transactions
+                journal=load(args.backup_dir/"restore-manifest.json")
+                if journal["version"]!=args.version: raise ValueError("backup version mismatch")
+                states=transactions.preflight(root,args.backup_dir,journal,sys.modules[__name__])
+                print(json.dumps(dict(Counter(states.values()))))
+                return 0
+            failures=check(root,m)
+            print(json.dumps({"mismatches":failures,"checked":len(m["files"])}))
+            return 1 if failures else 0
+        if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside source")
+        if args.cmd=="stage":
+            print("staged",stage(root,m,args.output))
+        else:
+            obj=extract(root,m)
+            if args.cmd=="diff": obj["rows"]=[r for r in obj["rows"] if r["state"]!="covered"]
+            save(args.output,obj)
+            print(json.dumps({"counts":obj["counts"],"skipped":len(obj["skipped"]),"unparsed_lines":len(obj["unparsed_lines"])}))
+    return 0
+if __name__=="__main__":
+    try: sys.exit(main())
+    except (ValueError,OSError,UnicodeError,KeyError) as e:
+        print("ERROR:",e,file=sys.stderr)
+        sys.exit(1)
