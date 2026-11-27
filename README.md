@@ -371,6 +371,16 @@ were decoded and hashed after sync. The original queue has **15,858** entries
 remaining. See `reports/v155-review-batch11-coverage.json` and
 `reports/v155-f4-batch11-staging.json`. No client installation was changed.
 
+## Batch 12 — high-occurrence gameplay comments
+
+This curated exact-comment pass adds **240** mappings across **1,104**
+occurrences. The private batch-12 package contains **190 TGame files / 37,180
+replacements** and **4 Engine files / 122 replacements**. All **405** valid
+original containers round-tripped byte-for-byte; all **194** packed files
+were decoded and hashed after sync. The original queue has **15,618** entries
+remaining. See `reports/v155-review-batch12-coverage.json` and
+`reports/v155-f4-batch12-staging.json`. No client installation was changed.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:

@@ -140,9 +140,15 @@
 - **77/77 tests pass.** The new private stage contains **190 TGame files / 36,076 replacements** and **4 Engine files / 122 replacements**. The 405 valid originals round-tripped; 194 packed files were decoded and hashed after sync, and 397 copied artifacts matched. The batch-10 comparison found exactly 730 new lines and no other changes. See `reports/v155-f4-batch11-staging.json`.
 - Original queue: **3,899 accepted**, **15,578 unaccepted**, **280 holds**, **15,858 remaining**. Current private package: `local/v155-f4-private-packed-batch11-20261127/`. No live client files were changed.
 
+## Batch 12 — high-occurrence gameplay comments, 2026-11-27
+
+- Reviewed **168** exact comment labels, producing **240** new source mappings across **1,104** occurrences. Only the explicit curated lexicon was used; see `reports/v155-numeric-reviewed-batch12-provenance.json`.
+- **78/78 tests pass.** The private stage contains **190 TGame files / 37,180 replacements** and **4 Engine files / 122 replacements**. The 405 valid originals round-tripped; 194 packed files were decoded and hashed after sync, and 397 copied artifacts matched. Against batch 11, exactly 1,104 lines changed. See `reports/v155-f4-batch12-staging.json`.
+- Original queue: **4,139 accepted**, **15,338 unaccepted**, **280 holds**, **15,618 remaining**. Current private package: `local/v155-f4-private-packed-batch12-20261127/`. No live client files were changed.
+
 ## Not complete
 
-- The **latest** acceptance audit has **15,858 TGame entries** needing review (15,578 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
+- The **latest** acceptance audit has **15,618 TGame entries** needing review (15,338 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
 - Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
@@ -150,10 +156,10 @@
 ## Resume
 
 Continue semantic checks using the **latest** reproducible acceptance report
-reports/v155-review-batch11-coverage.json and the source/draft queue at
+reports/v155-review-batch12-coverage.json and the source/draft queue at
 drafts/v155-offline-mt-candidates.json. Continue exact-source reviews in UI,
 item and gameplay groups, without promoting machine-generated entries.
-The batch-11 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
+The batch-12 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
 Prioritize 303 collision/hallucination alerts, 912 strict-format holds, and
 game-specific item names. Preserve exact Chinese source keys, literal
 identifiers, placeholders, punctuation and numeric values. Only promote
