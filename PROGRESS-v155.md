@@ -283,3 +283,9 @@ The original handoff remains the scope and safety reference.
 - Added batch 30 to the explicitly opted-in mission allowlist, retaining earlier structured modes. **36** mission fields across **18** reviewed sources are newly staged.
 - TGame contains **39,424 simple + 306 mission + 95 rank + 347 skill = 40,172 replacements** in 194 files; Engine contains 122 in four files. All 405 valid originals round-tripped; all 198 packed files were decoded and hash-checked after sync, and 400 copied artifacts matched. Independent comparison found exactly 36 mission field changes and no other changes. **85/85 tests pass.** See `reports/v155-f4-batch31-mission-staging.json`.
 - The original queue remains **5,510 accepted / 14,247 remaining**, including 280 format holds. Current uninstalled package: `local/v155-f4-private-packed-batch31-20261127/`. In-game testing remains outstanding.
+
+## Batch 32 — gameplay descriptions
+
+- Added **105** exact-source translations covering **210** occurrences. The original queue has **5,615 accepted** and **14,142 remaining**, including 280 format holds. See `reports/v155-review-batch32-coverage.json`.
+- The private package contains **196 TGame files / 40,382 replacements** (including 306 mission, 95 rank and 347 skill fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 200 packed files were decoded and hash-checked after sync, and 404 copied artifacts matched. Independent comparison found exactly 210 new simple replacements and no unrelated changes. **85/85 tests pass.** See `reports/v155-f4-batch32-staging.json`.
+- Current uninstalled package: `local/v155-f4-private-packed-batch32-20261127/`. In-game testing remains outstanding.
