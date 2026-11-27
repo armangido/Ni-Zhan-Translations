@@ -484,3 +484,7 @@ see `reports/v155-f4-batch15-staging.json` for verification and limits.
 Batch 16 reviews 115 UI sources across 239 occurrences; 2 are staged by the
 current writer. See `reports/v155-f4-batch16-staging.json` for limitations.
 The uninstalled package is `local/v155-f4-private-packed-batch16-20261127/`.
+
+Batch 17 stages 108 more reviewed mission fields with the restricted writer;
+see `reports/v155-f4-batch17-mission-staging.json`. The uninstalled package is
+`local/v155-f4-private-packed-batch17-20261127/`.

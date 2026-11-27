@@ -56,6 +56,7 @@ class StructuredMissionStageTests(unittest.TestCase):
             (repo/"glossary/test.json").write_text(json.dumps({"你好":"Hello"}),encoding="utf-8")
             (repo/"overrides/bindings.json").write_text("[]",encoding="utf-8")
             (repo/"overrides/v155_ui_manual_batch13.json").write_text(json.dumps({"你好":"Hello"}),encoding="utf-8")
+            (repo/"overrides/v155_ui_manual_batch16.json").write_text(json.dumps({}),encoding="utf-8")
             unknown=RECORD.replace('CBMItem1Count = 3','CBMItem1Count = 3, Unexpected = 1')
             other=RECORD.replace('.CombatBattleMissonZHDeatilsList=','.OtherRecord=')
             text='[UI]\r\n'+RECORD+unknown+other
@@ -73,6 +74,21 @@ class StructuredMissionStageTests(unittest.TestCase):
             with patch.object(tr,'ROOT',repo), self.assertRaisesRegex(ValueError,'stale'):
                 tr.stage(game,manifest,base/'stale',mission_fields=True)
 
+    def test_mapping_versions_preserve_old_scope_and_reject_conflicts(self):
+        with tempfile.TemporaryDirectory() as td:
+            repo=Path(td); (repo/'overrides').mkdir()
+            first=repo/'overrides/v155_ui_manual_batch13.json'
+            second=repo/'overrides/v155_ui_manual_batch16.json'
+            first.write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
+            second.write_text(json.dumps({'再见':'Goodbye'}),encoding='utf-8')
+            glossary={'你好':'Hello','再见':'Goodbye'}
+            with patch.object(tr,'ROOT',repo):
+                self.assertEqual(tr.mission_field_mappings(glossary,'reviewed_mission_fields_v1'),{'你好':'Hello'})
+                self.assertEqual(tr.mission_field_mappings(glossary,'reviewed_mission_fields_v2'),glossary)
+                second.write_text(json.dumps({'你好':'Different'}),encoding='utf-8')
+                with self.assertRaisesRegex(ValueError,'conflicting'):
+                    tr.mission_field_mappings(glossary,'reviewed_mission_fields_v2')
+
     def test_private_packer_reproduces_opt_in_stage_and_rejects_tampering(self):
         if os.name=='nt' or not shutil.which('openssl'):
             self.skipTest('Private packer needs OpenSSL outside Windows')
@@ -82,6 +98,7 @@ class StructuredMissionStageTests(unittest.TestCase):
             (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/bindings.json').write_text('[]',encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch13.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
+            (repo/'overrides/v155_ui_manual_batch16.json').write_text(json.dumps({}),encoding='utf-8')
             rel='Config/DefaultUI.ini'; plain=('[UI]\r\n'+RECORD).encode(); packed=codec.encode(plain)
             for root in (src,export): (root/'Config').mkdir(parents=True)
             (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
@@ -95,7 +112,7 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertEqual(codec.decode((base/'packed'/rel).read_bytes()),
                                  (base/'stage'/rel).read_bytes())
                 packed_manifest=tr.load(base/'packed/private-f4-manifest.json')
-                self.assertEqual(packed_manifest['structured_mode'],'reviewed_mission_fields_v1')
+                self.assertEqual(packed_manifest['structured_mode'],'reviewed_mission_fields_v2')
                 self.assertEqual(packed_manifest['files'][rel]['structured_replacements'],2)
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
                 stage_manifest['files'][rel]['structured_changes']=1

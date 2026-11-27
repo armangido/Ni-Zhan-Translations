@@ -102,9 +102,19 @@ def extract(root,manifest):
             state="missing" if target is None else "covered" if ini.valid(r.source,target) else "review"
             rows.append(dict(file=rel,section=r.section,key=r.key,occurrence=r.occurrence,source=r.source,english=target,state=state))
     return {"rows":rows,"skipped":skipped,"unparsed_lines":unparsed,"counts":dict(Counter(x["state"] for x in rows))}
-def mission_field_mappings(glossary):
-    """Permit only the explicitly reviewed batch, and reject stale mappings."""
-    approved=load(ROOT/"overrides/v155_ui_manual_batch13.json")
+def mission_field_mappings(glossary, mode="reviewed_mission_fields_v2"):
+    """Permit explicitly reviewed batches and reject stale or conflicting mappings."""
+    paths=["overrides/v155_ui_manual_batch13.json"]
+    if mode=="reviewed_mission_fields_v2":
+        paths.append("overrides/v155_ui_manual_batch16.json")
+    elif mode!="reviewed_mission_fields_v1":
+        raise ValueError("unsupported structured staging mode")
+    approved={}
+    for path in paths:
+        for source,target in load(ROOT/path).items():
+            if source in approved and approved[source]!=target:
+                raise ValueError("conflicting reviewed mission mapping")
+            approved[source]=target
     if any(glossary.get(source)!=target or not ini.valid(source,target)
            for source,target in approved.items()):
         raise ValueError("stale or invalid reviewed mission mapping")
@@ -144,7 +154,7 @@ def stage(root,manifest,dest,mission_fields=False):
             staged[rel].update(simple_changes=simple,structured_changes=structured)
     result={"files":staged}
     if mission_fields:
-        result["structured_mode"]="reviewed_mission_fields_v1"
+        result["structured_mode"]="reviewed_mission_fields_v2"
     save(dest/"staged-manifest.json",result)
     return len(staged)
 

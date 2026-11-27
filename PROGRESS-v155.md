@@ -196,3 +196,9 @@ The original handoff remains the scope and safety reference.
 - Reviewed **115** exact UI sources across **239** occurrences. Only **2** occurrences are written by the current staging paths; the other **237** remain unstaged. The original queue has **4,478 accepted** and **15,279 remaining**, including 280 format holds. See `reports/v155-review-batch16-coverage.json`.
 - The private package contains **190 TGame files / 37,824 replacements** (including 162 reviewed mission fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped, all 194 packed files were decoded and hash-checked after sync, and 392 copied artifacts matched. Independent comparison found 2 new simple replacements and no unrelated changes. **82/82 tests pass.** See `reports/v155-f4-batch16-staging.json`.
 - Current uninstalled package: `local/v155-f4-private-packed-batch16-20261127/`. In-game testing remains outstanding.
+
+## Batch 17 — additional reviewed mission fields
+
+- The opt-in mission writer now includes the separately reviewed batch 16 allowlist, while retaining the earlier v1 mode for historical packages. The exact 12-field record schema and two text-field restriction are unchanged. **108** additional reviewed mission fields across **53** sources are staged.
+- TGame contains **37,662 simple + 270 structured = 37,932 replacements** in 190 files; Engine contains 122 replacements in four files. All 405 valid originals round-tripped; all 194 packed files were decoded and hash-checked after sync, and 392 copied artifacts matched. Independent comparison found exactly 108 mission field substitutions and no other changes. **83/83 tests pass.** See `reports/v155-f4-batch17-mission-staging.json`.
+- The original queue remains **4,478 accepted / 15,279 remaining**, including 280 format holds. Current uninstalled package: `local/v155-f4-private-packed-batch17-20261127/`. In-game testing remains outstanding.

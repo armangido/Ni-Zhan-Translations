@@ -1,0 +1,44 @@
+{
+  "batch16_new_mission_occurrences": 108,
+  "batch16_new_mission_sources": 53,
+  "byte_exact_original_roundtrips": 405,
+  "comparison_with_batch16": {
+    "changed_fields": 108,
+    "changed_files": 1,
+    "other_changes": 0
+  },
+  "mapping_batch13_sha256": "b5871fdccdbe10a44899bca2d7cd61f595384491bc170af67a1c21c7cf8733ad",
+  "mapping_batch16_sha256": "54293cd116df90fb59eb8d573d40ef83149f55933de75fae1eeb462117fc5b5a",
+  "original_queue_accepted": 4478,
+  "original_queue_remaining": 15279,
+  "post_sync_verification": {
+    "copied_files_hash_checked": 392,
+    "packed_decoded_and_hashed": 194
+  },
+  "private_package_directory": "local/v155-f4-private-packed-batch17-20261127/",
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "simple_replacements": 122,
+      "structured_mission_replacements": 0,
+      "total_replacements": 122
+    },
+    "TGame": {
+      "files": 190,
+      "simple_replacements": 37662,
+      "structured_mission_replacements": 270,
+      "total_replacements": 37932
+    }
+  },
+  "schema": 1,
+  "scope": "private reviewed mission fields and simple INI, not installed",
+  "scope_limits": [
+    "Only exact reviewed text in two mission fields of the verified 12-field schema is staged.",
+    "Other compound fields and binary UI resources remain untranslated.",
+    "Eight invalid F4 containers and two non-plaintext decoded files remain excluded.",
+    "No client files changed; in-game visual QA remains outstanding."
+  ],
+  "structured_mode": "reviewed_mission_fields_v2",
+  "tests_passed": 83,
+  "version": "v155"
+}
