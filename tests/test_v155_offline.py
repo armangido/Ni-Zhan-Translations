@@ -8,6 +8,8 @@ import v155_offline_draft as mt
 import promote_v155_machine_draft as promote
 import v155_compose_glossary as composition
 import audit_v155_machine_quality as quality
+import v155_dual_draft_review as dual_review
+import v155_domain_terms as domain
 import nzqq_tr as tr
 from formats import catalog
 from collections import Counter
@@ -126,6 +128,66 @@ class MTUtilityTests(unittest.TestCase):
         for src,dst in preview.items():
             self.assertTrue(ini.valid(src,dst),src)
             self.assertIsNone(catalog.assess(src,dst),src)
+
+    def test_independent_ui_comparison_metadata(self):
+        report=tr.load(tr.ROOT/"reports/v155-dual-mt-ui-audit.json")
+        self.assertEqual(report["checked_source_strings"],2772)
+        self.assertEqual(report["stats"]["same_english_text"],99)
+        self.assertEqual(report["stats"]["low_similarity"],644)
+        self.assertEqual(report["stats"]["both_structural_valid"],2087)
+        self.assertEqual(report["stats"]["reviewed_mapping_exists"],368)
+        self.assertEqual(report["first_model_mapping_sha256"],
+                         tr.filehash(tr.ROOT/"drafts/v155-offline-mt-candidates.json"))
+        self.assertEqual(len(report["second_model_mapping_sha256"]),64)
+        self.assertNotIn("entries",report)
+
+    def test_published_domain_deltas_are_only_unreviewed_mapping_revisions(self):
+        rows=tr.load(tr.ROOT/"drafts/v155-domain-terms-deltas.json")["entries"]
+        report=tr.load(tr.ROOT/"reports/v155-domain-terms.json")
+        baseline=tr.load(tr.ROOT/"drafts/v155-offline-mt-candidates.json")
+        existing,_=tr.dictionary()
+        bysource={row["source"]:row for row in baseline["entries"]}
+        self.assertEqual(len(rows),report["machine_pairs_revised"])
+        self.assertEqual(len({row["source"] for row in rows}),len(rows))
+        self.assertEqual(report["source_pairs_examined"],len(baseline["entries"]))
+        self.assertEqual(report["original_draft_sha256"],
+                         tr.filehash(tr.ROOT/"drafts/v155-offline-mt-candidates.json"))
+        for row in rows:
+            source=row["source"]
+            self.assertNotIn(source,existing)
+            self.assertEqual(bysource[source]["english"],row["previous_english"])
+            self.assertTrue(row["rules"])
+            self.assertEqual(row["semantic_status"],"UNREVIEWED MACHINE DRAFT")
+            self.assertTrue(ini.valid(source,row["english"]))
+            self.assertIsNone(catalog.assess(source,row["english"]))
+
+    def test_anchored_domain_machine_normalization_is_not_accepted(self):
+        source="对敌人造成额外伤害，收集碎片"
+        text="The enemy takes an injury; collect debris"
+        fixed,edits=domain.adapt(source,text)
+        self.assertEqual(fixed,"The enemy takes damage; collect fragments")
+        self.assertEqual(len(edits),2)
+        self.assertEqual(domain.adapt("收到祝福",text)[0],text)
+        self.assertEqual(domain.adapt("角色类型","Supported roles")[0],"Supported characters")
+        self.assertTrue(ini.valid(source,fixed))
+        self.assertIsNone(catalog.assess(source,fixed))
+
+    def test_dual_model_comparison_never_approves_translations(self):
+        a={"model":"First", "entries":[
+            {"source":"测试文本一","english":"Test Text One"},
+            {"source":"测试文本二","english":"Text 2"},
+            {"source":"测试文本三","english":"A bad model guess"}]}
+        b={"model":"Second", "entries":[
+            {"source":"测试文本一","english":"Test Text One"},
+            {"source":"测试文本二","english":"Test text two"},
+            {"source":"测试文本三","english":"Another guess"}]}
+        result,rows=dual_review.compare(a,b,{})
+        self.assertEqual(result["checked_source_strings"],3)
+        self.assertEqual(len(rows),3)
+        self.assertEqual(result["stats"]["same_english_text"],1)
+        self.assertEqual(result["stats"]["different_english_text"],2)
+        self.assertTrue(all("category" in r for r in rows))
+        self.assertIn("No output has been human approved",result["notice"])
 
     def test_machine_semantic_collision_diagnostics(self):
         entries=[

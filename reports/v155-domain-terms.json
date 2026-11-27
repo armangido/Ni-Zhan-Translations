@@ -1,0 +1,17 @@
+{
+  "machine_pairs_revised": 1879,
+  "modified_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "notice": "Terminology replacements improve consistency but do NOT establish semantic QA; still unreviewed machine translations.",
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "source_pairs_examined": 19757,
+  "source_term_replacements": {
+    "伤害": 1742,
+    "天启": 51,
+    "战队": 5,
+    "猎场": 12,
+    "碎片": 94,
+    "角色": 64
+  },
+  "version": "v155"
+}

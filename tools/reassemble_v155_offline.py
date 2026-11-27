@@ -13,7 +13,7 @@ import nzqq_tr as tr
 import v155_offline_draft as mt
 
 
-def reassemble(queue,checkpoint,model_package=None):
+def reassemble(queue,checkpoint,model_package=None,model_name="Argos Chinese-English 1.9 CTranslate2"):
     cache={}
     with checkpoint.open(encoding="utf-8") as stream:
         for line in stream:
@@ -49,7 +49,7 @@ def reassemble(queue,checkpoint,model_package=None):
     return {
         "schema":1,"source_version":"v155",
         "method":"offline_nmt_draft_unreviewed",
-        "model":"Argos Chinese-English 1.9 CTranslate2",
+        "model":model_name,
         "model_input_sha256":tr.filehash(model_package) if model_package else None,
         "queue_sha256":None,
         "translated_segments":len(required),
@@ -64,12 +64,13 @@ def main():
     p.add_argument("--queue",required=True,type=Path)
     p.add_argument("--checkpoint",required=True,type=Path)
     p.add_argument("--model-package",type=Path)
+    p.add_argument("--model-name",default="Argos Chinese-English 1.9 CTranslate2")
     p.add_argument("--output",required=True,type=Path)
     args=p.parse_args()
     if args.output.exists():
         p.error("output must be a new file")
     queue=tr.load(args.queue)
-    result=reassemble(queue,args.checkpoint,args.model_package)
+    result=reassemble(queue,args.checkpoint,args.model_package,args.model_name)
     result["queue_sha256"]=tr.filehash(args.queue)
     tr.save(args.output,result)
     print(json.dumps({"translated_segments":result["translated_segments"],

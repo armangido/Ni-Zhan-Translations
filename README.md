@@ -142,6 +142,30 @@ For example, the model confused some game terms and item names in spot
 checks. The 17,904 preview values are **not human reviewed and not
 approved for game installation**.
 
+As an additional **machine-draft-only** refinement,
+tools/v155_domain_terms.py uses exact Chinese source terms to revise 1,879
+candidates involving such game words as damage, fragments, Apocalypse,
+Hunting Grounds and Clan. The mapping-only delta is in
+drafts/v155-domain-terms-deltas.json and its metadata is in
+reports/v155-domain-terms.json. This does **not** change active glossary
+translations or claim that those 1,879 candidates have passed semantic QA.
+The complete adjusted draft remains private in
+local/v155-offline-mt/candidates-domain-normalized.json.
+
+A separate private NLLB-200 Distilled 600M model (INT8 CTranslate2) was
+used to independently cross-check **2,772 UI/localization source strings**.
+It is a noncommercial-licensed model (CC-BY-NC-4.0), and neither its weights
+nor its generated candidate translations are committed to this repository.
+The comparison script tools/v155_dual_draft_review.py found **2,087 pairs
+where both models preserve strict text structure**, but only 99 identical
+English outputs and 644 cases with low wording similarity. Model agreement
+is not human validation; these outputs remain private in
+local/v155-offline-nllb/. See reports/v155-dual-mt-ui-audit.json for aggregate
+source-hash and difference counts. To repeat the process, use the
+tools/v155_nllb_private_draft.py checkpointed offline runner with a separately
+obtained compatible model, then tools/reassemble_v155_offline.py with
+--model-name and tools/v155_dual_draft_review.py.
+
 Accepted, source-exact reviewed mappings remain in glossary/v155-reviewed.json
 and glossary/v155-composed-*.json. There are 343 directly reviewed new
 phrases and 756 conservative rules generated from already-reviewed item
