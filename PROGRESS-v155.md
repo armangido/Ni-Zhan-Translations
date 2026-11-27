@@ -106,9 +106,16 @@
 - The **65-test Linux regression suite passes**. Private stages are under `local/v155-f4-staged-batch6-20261127/` and `local/v155-f4-private-packed-batch6-20261127/`; the refreshed private review queue is under `local/v155-f4-reviewed-batch6-20261127/`. The client and original protected resources were not modified or installed.
 - Several queued dotted values appear to be UI control identifiers. Their runtime use is not established, so they were left unchanged rather than translating their apparent labels.
 
+## Batch 7 — reviewed chat, social and item messages, 2026-11-27
+
+- Reviewed **189** exact-source player-facing messages for chat, social features, rewards, inventory and purchase prompts. Source evidence is in `reports/v155-ui-reviewed-batch7-provenance.json`. The review gate rejected one reordered dynamic token and skipped one source with an incorrectly escaped newline; both were corrected before acceptance.
+- The fixed original queue now has **3,171 accepted**, **16,306 unaccepted**, and **280 strict-format holds**: **16,586 remaining**. The active glossary has **40,968 keys**; the freshly rebuilt source queue independently matches these counts.
+- Rebuilt private stage: **188 TGame files / 35,052 replacements**, **4 Engine files / 122 replacements**, and **405/405 byte-identical original F4 round-trips**. A line-by-line comparison with batch 6 identified exactly **189 changed lines** in `TGameGfxUI.cht` and no other changes. Metadata: `reports/v155-f4-batch7-staging.json`.
+- **68/68 Linux regression tests pass**. The private package, plaintext stage and refreshed queue are under `local/v155-f4-private-packed-batch7-20261127/`, `local/v155-f4-staged-batch7-20261127/` and `local/v155-f4-reviewed-batch7-20261127/`. No live client files were changed or installed.
+
 ## Not complete
 
-- The **latest** acceptance audit has **16,775 TGame entries** needing review (16,495 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
+- The **latest** acceptance audit has **16,586 TGame entries** needing review (16,306 not accepted and 280 strict-format holds); every entry retains an offline candidate, but machine text is not considered finished or release-ready.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
 - Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
@@ -116,10 +123,10 @@
 ## Resume
 
 Continue semantic checks using the **latest** reproducible acceptance report
-reports/v155-review-batch6-coverage.json and the source/draft queue at
+reports/v155-review-batch7-coverage.json and the source/draft queue at
 drafts/v155-offline-mt-candidates.json. Continue exact-source reviews in UI,
 item and gameplay groups, without promoting machine-generated entries.
-The batch-6 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
+The batch-7 private staging is verified. Rebuild again after any further accepted source-map changes, and keep it isolated until approved QA.
 Prioritize 303 collision/hallucination alerts, 912 strict-format holds, and
 game-specific item names. Preserve exact Chinese source keys, literal
 identifiers, placeholders, punctuation and numeric values. Only promote

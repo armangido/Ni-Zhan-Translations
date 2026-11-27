@@ -293,6 +293,26 @@ No client files were installed or modified, and in-game visual QA is still
 required. Some queued dotted values appear to contain UI control identifiers;
 their behavior remains unverified, so this pass does not translate them.
 
+## Batch 7 — chat, social and item messages
+
+Reviewed **189** more exact-source messages for chat, friends, inventory,
+rewards and purchase prompts. The mappings and source provenance are in
+`glossary/v155-ui-reviewed-batch7.json` and
+`reports/v155-ui-reviewed-batch7-provenance.json`. Ordered runtime tokens,
+markup and escaped newlines are preserved. No machine draft was automatically
+accepted.
+
+The original review queue now contains **3,171 accepted**, **16,306 not yet
+accepted**, and **280 strict-format holds**, leaving **16,586** to review.
+The refreshed private stage in `local/v155-f4-private-packed-batch7-20261127/`
+contains **188 TGame files / 35,052** simple-INI replacements and **4 Engine
+files / 122** replacements. All **405** valid originals again reproduced
+byte-for-byte. Comparing the batch-6 and batch-7 plaintext stages found
+exactly **189 changed lines** in `TGameGfxUI.cht`, with no other changes.
+See `reports/v155-review-batch7-coverage.json` and
+`reports/v155-f4-batch7-staging.json`. Client installation and in-game visual
+QA remain separate and were not performed.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:

@@ -1,0 +1,1325 @@
+[
+  {
+    "english": "$PlayerNickName$ does not have enough card decks and cannot battle you.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$PlayerNickName$卡牌编组数不足，不能与你进行战斗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "$PlayerNickName$ accepted your invitation.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$PlayerNickName$同意了您的邀请",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "$PlayerNickName$ declined your invitation. Please find another player.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$PlayerNickName$拒绝了您的邀请，请找其他玩家进行游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "$PlayerNickName$ is busy. Please send another invitation later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$PlayerNickName$正在忙碌中，请稍后发起邀请",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to invite $PlayerNickName$. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$PlayerNickName$邀请失败，请稍后发起邀请",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "$u$$NickName$$u$ performed the '$AnimName$' action for you.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$u$$NickName$$u$对你做了'$AnimName$'的动作。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "(Chat actions are disabled in this mode)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "(本模式禁用聊天动作功能)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#907b30'>Fragments required this round: $CustomNeedFragmentAmount$ Owned: $OwnedNum$</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#907b30'>本轮需要碎片：$CustomNeedFragmentAmount$ 当前拥有：$OwnedNum$</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#907b30'>Fragments required this round: $CustomNeedFragmentAmount$ Owned:</font><font color='#ba2121'>$OwnedNum$</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#907b30'>本轮需要碎片：$CustomNeedFragmentAmount$ 当前拥有：</font><font color='#ba2121'>$OwnedNum$</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#FF2D2D'>   In a ranked match</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#FF2D2D'>   排位赛游戏中</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#FF2D2D'>   In game $ModeName$ $MapName$ </font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#FF2D2D'>   游戏中 $ModeName$ $MapName$ </font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#FF2D2D'>   In game</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#FF2D2D'>   游戏中</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#FF2D2D'>Tip: Right-click a player name to block or report harmful messages. Officials will not send messages to players through chat.</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#FF2D2D'>温馨提示：点击玩家名右键可屏蔽和举报不良信息；官方不会通过聊天向玩家发送任何信息。</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#FF7200'>Tip: Right-click a player name to block or report harmful messages. Officials will not send messages to players through chat.</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#FF7200'>温馨提示：点击玩家名右键可屏蔽和举报不良信息；官方不会通过聊天向玩家发送任何信息。</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#b01725'>Purchase limit reached</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#b01725'>已达购买上限</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#b01725'>$LeftBuyNum$ purchases remaining this month</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#b01725'>本月可购买$LeftBuyNum$次</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#eb9102'>$LeftBuyNum$ purchases remaining</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#eb9102'>可购买$LeftBuyNum$次</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "<font color='#eb9102'>$LeftBuyNum$ purchases remaining this month</font>",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "<font color='#eb9102'>本月可购买$LeftBuyNum$次</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{Num} NZ Points discount coupon",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "{Num}NZ点折扣券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "came online",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "上线了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "went offline",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "下线了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "No secondary password is set",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "二级密码未设置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary password verification failed",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "二级密码验证失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Not enough inventory space. Restore failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "仓库可用空间不足，还原失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have contacted too many players privately today. (You can privately message at most 20 people per day)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你今天的私聊对象太多了。(一天之内只能同最多20个人进行私聊)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have already blocked player 【$PlayerName$】 within the last 24 hours.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你在24小时内已经屏蔽过玩家【$PlayerName$】的对话",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You performed an action for $u$$NickName$$u$: '$AnimName$'.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你对$u$$NickName$$u$做了'$AnimName$'的动作。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have blocked messages from 【$PlayerName$】 for 24 hours. If this player disrupts your game, please use the report feature.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你已屏蔽【$PlayerName$】的对话，屏蔽持续24小时，如果该玩家对您造成游戏困扰，请使用举报功能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have entered chat channel 【$ChannelName$】.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你已经进入聊天频道【$ChannelName$】",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough NZ Points to reset the prize pool.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你当前拥有逆战点少于重置奖池所需逆战点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The selected purchase option is invalid. Please try purchasing again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你选择的购买选项不正确，请重新购买。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use $BacktrackName$ and $WeaponName$ to exchange for an Apocalypse primary weapon.\\nAfter the exchange, $BacktrackName$ and $WeaponName$ will disappear.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "使用$BacktrackName$和$WeaponName$可以兑换一把天启主武器\\n兑换之后$BacktrackName$和$WeaponName$会消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use $CunsumeName$ to exchange for an Apocalypse primary weapon. After the exchange, $CunsumeName$ will disappear.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "使用$CunsumeName$可以兑换一把天启主武器，兑换之后$CunsumeName$会消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Incorrect number of Gun Soul point cards",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "使用枪魂点卡数量有误",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are using dragon eggs too quickly. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "使用龙蛋速度太快，请您稍后再试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All-Player PK has ended. Team chat has been closed.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "全民PK已经结束，已关闭小队聊天",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Server-wide championship count rank: $MyRank$",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "冠军次数全服排名$MyRank$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Installment payment reminder",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "分期付款到期提醒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Installment expiration reminder",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "分期付款过期提醒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to change character state!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "切换角色状态失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Switching too quickly. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "切换过快，请您稍后再试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to switch channels",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "切换频道失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to switch channels. 【$ChannelName$】 is full.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "切换频道失败，【$ChannelName$】已满",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to switch channels. The server reports that 【$ChannelName$】 does not exist.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "切换频道失败，服务器反馈【$ChannelName$】不存在",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "started spectating",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "加入了观战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Join a clan.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "加入战队。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Upgrading or changing the skin of 【$ItemToBeUpgrade$】 consumes one $ItemCost$. Continue?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "升级/换肤【$ItemToBeUpgrade$】需要消耗一个$ItemCost$，是否继续？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Upgrade or skin change successful. Congratulations, you obtained $PropNames$!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "升级/换肤成功，恭喜你获得$PropNames$！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Upgrade failed. Time-limited items cannot be upgraded.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "升级失败，时限道具不可升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Upgrade successful. Congratulations, you obtained $PropNames$!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "升级成功，恭喜你获得$PropNames$！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Card game invitation",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "卡牌邀请",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crafting 【$AchieveItemName$】 consumes $ItemCost$. Craft it now?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "合成【$AchieveItemName$】需要消耗$ItemCost$，是否马上合成？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You need the $ItemName$ primary, secondary, melee and throwable weapons to use deployment.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "同时拥有$ItemName$主武器、副武器、近战武器、投掷武器时，方可使用部署功能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You need the Apocalypse primary, secondary, melee and throwable weapons to use deployment.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "同时拥有天启主武器、副武器、近战武器、投掷武器时，方可使用部署功能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "There are no items to restore in the recycle bin.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "回收站暂无可还原道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The recycle bin is full. 【Delete item $ItemName$】 failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "回收站道具达到上限，【删除道具$ItemName$】失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your access to chat has been temporarily suspended for repeatedly insulting others. {HourString} hours remaining.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "因为您在多次游戏中语言冒犯他人，现在暂时停止您使用聊天频道的权利，剩余{HourString}小时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The prize pool has not been submitted and does not need to be reset.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "奖池未提交，不需要重置奖池",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, you have reached the blocked-player limit. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "对不起，你屏蔽玩家的数目已经达到上限，请过段时间再尝试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Exchange 【$BacktrackName$】 and 【$WeaponName$】 for 【$ItemName$】? These items will be consumed.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "将会消耗【$BacktrackName$】和【$WeaponName$】兑换【$ItemName$】，确认继续么？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Exchange 【$CunsumeName$】 for 【$ItemName$】? The item will be consumed.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "将会消耗【$CunsumeName$】兑换【$ItemName$】，确认继续么？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item no longer available",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已下架的商品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own the resulting item. Upgrading or disassembling could cause materials to be lost, so the operation was cancelled.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已拥有升级/拆卸后的道具，升级/拆卸后可能会造成材料丢失，操作中止",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A prize has already been drawn. The prize pool cannot be reset.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已经抽取过奖品，不能重置奖池",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have no speaker items. Click to purchase one.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前无喇叭道具，请点击购买",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Congratulations on your promotion to {RankName}",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "恭喜您晋升为{RankName}",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Congratulations to clan 【$ClanName$】 for capturing this city!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "恭喜战队【$ClanName$】占领本城市！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Congratulations on reaching the rebirth level",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "恭喜达成转生等级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your installment item $ItemName$ has $Days$ days remaining. Please make your payment on time.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您分期付款的道具$ItemName$还剩$Days$天，请注意及时还款",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your installment-purchased $ItemName$ has expired. Please renew it to continue using it.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您分期付款购买的$ItemName$已过期，为方便使用，请及时续费",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are sending messages too quickly. Please wait before sending another.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您发送的消息的频率太快，请休息一会再发送",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have drawn every item in this selected prize pool. The pool will reset shortly.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已抽取本次自选奖池所有道具，奖池即将重置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own the item $ItemName$ from this fragment craft. It will be converted to $Exp$ experience as compensation.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已持有本次碎片合成得到的道具$ItemName$, 系统将之转换成$Exp$点经验作为补偿",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have invited $FriendQQString$. Waiting for a response.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经向$FriendQQString$发出邀请，等待对方回应",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own $ItemName$. This item is unique, so crafting it again will not grant another copy. Continue crafting?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经拥有$ItemName$，该道具是唯一的，再次合成则无法多次获得该道具，是否确认合成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You purchased {ItemName}. Equip it to your current loadout?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经购买了{ItemName},是否装备到当前背包?",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have earned the City Star title!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已获得城市之星！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Multiple players have reported you for chat harassment. You have been muted for 1 hour.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已被多个玩家举报为聊天骚扰，被禁言1小时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have not set up a card deck. Create a deck before inviting another player to battle.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前没有进行过卡牌编组，请进行编组后再邀请玩家进行对战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough fragments. Open weapon supply boxes or buy the corresponding weapon （timed or durability version） to obtain more fragments.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前的碎片数目不足，请开启武器补给箱或者购买对应武器（期限版和耐久版）以获得更多的碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report player 【$PlayerName$】 for an inappropriate nickname? Multiple valid reports will temporarily ban the player. Please report responsibly!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您是否要举报玩家【$PlayerName$】昵称违规，该玩家被多人有效举报后，会被封禁一段时间！请谨慎举报！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report player 【$PlayerName$】 for chat harassment? Multiple valid reports will temporarily mute the player. Please report responsibly!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您是否要举报玩家【$PlayerName$】聊天骚扰，该玩家被多人有效举报后会被禁言一段时间！请谨慎举报！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report {PlayerName} for chat harassment? Multiple valid reports will temporarily mute the player. Please report responsibly!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您是否要对{PlayerName}进行聊天骚扰投诉，该玩家被多人有效投诉后会被禁言一段时间！请谨慎投诉！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not own $Props$, so you cannot select this reward yet.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您未拥有$Props$道具，暂无法选择此奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have not joined a clan and cannot use clan chat.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您没有加入战队，不能进行战队聊天",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have no large speakers in your inventory.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的仓库里没有大喇叭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have no small speakers in your inventory.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的仓库里没有小喇叭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your military rank is below $TargetLevel$. You cannot send a recruitment message.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的军衔等级不到$TargetLevel$级，无法发送招募信息。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your friend",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your room is full. You cannot send a recruitment message.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的房间游戏人数已满，无法发送招募信息。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your level is below $LevelLimit$. You cannot chat in the city channel!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的等级低于$LevelLimit$级，不能在主城频道聊天！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your teammate <u>$PlayerName$<u> came online",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的队友<u>$PlayerName$<u>上线了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your teammate <u>$PlayerName$<u> went offline",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的队友<u>$PlayerName$<u>下线了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your level is too low to chat in the public channel.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您等级不足，无法在公共频道进行聊天。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You received the bonus skill: {Skills}",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您获得奖励技能:{Skills}",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are speaking too quickly. Please wait $ZSeconds$ seconds before speaking again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您说话过快，请休息一下，在$ZSeconds$秒之后可以继续发言",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the 【$ItemName$】 enchantment card. Go to the event page to obtain it?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您还未持有【$ItemName$】魔化卡，是否立刻前往活动页面获取？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have not joined a clan and cannot send clan messages.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您还没有加入战队，无法发送战队消息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have not joined a clan. Click",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您还没有加入战队，请点击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Whispers are blocked during combat by default.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您默认已开启战斗屏蔽密语聊天。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clan chat is blocked during combat by default.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您默认已开启战斗屏蔽战队聊天。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Successfully unlocked trap $TrapName$!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "成功解锁陷阱$TrapName$！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have earned $ChampionAmount$ All-Player PK championships so far.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "截止到目前,您累积获得了$ChampionAmount$次全民PK冠军",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Room voice chat is exclusive to players in this game room. Entering the game automatically leaves your previous voice room.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "房间语音是为本局游戏房间内玩家开设的专享语音，进入游戏后会自动退出原语音房间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All clan members",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "所有战队成员",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All spectators",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "所有观察者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All team members",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "所有队员",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Not enough items selected. Select 2 items.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "所选物品数目不足，请选中2个物品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "More than 2 items are selected. Deselect the extras.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "所选物品数目超过2个，请取消多余的物品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bulk auto-equip",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "批量自动装备",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chat recipient not found.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "找不到聊天对象。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill updated successfully!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "技能更新成功!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, this chat channel is closed.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，当前聊天频道已经关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, room recruitment is disabled.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，房间招募功能已被禁用。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, disassembly failed.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，拆卸失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, this item cannot be purchased during the shop's free-purchase event. Please buy it after the event.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，该商品在商城免费购买活动期间不能购买，请在活动后再购买此商品。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Draw list",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抽取清单",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Disassembly successful. Congratulations, you obtained $PropNames$!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "拆卸成功，恭喜你获得$PropNames$！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Disassemble item",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "拆卸道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to submit the selected prize-pool items",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "提交自选奖池物品失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Operation successful",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "操作成功",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Beginner's guide",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "新手引导",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to submit the preset. Please try again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "方案提交失败，请重试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invalid QQ number",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "无效的QQ号",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You cannot send chat messages to yourself!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "无法向自己发送聊天消息!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Block player 【$PlayerName$】?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否确定屏蔽玩家【$PlayerName$】？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use now to receive a random level 4 branch trap unlock card?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否立刻使用以获得一张随机的4级分支陷阱解锁卡？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Disassemble 【$ItemToBeUpgrade$】 into 【$AchieveWeaponName$】 and 【$AchieveItemName$】?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否选择将【$ItemToBeUpgrade$】拆卸为【$AchieveWeaponName$】和【$AchieveItemName$】？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Open 【$ChestName$】 now?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否马上开启【$ChestName$】？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You can select at most 2 items. Deselect other items first.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "最多只能选择2个物品，请先取消已经选中的其它物品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Latest events",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "最新活动",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The server and client configurations do not match. Fragment crafting is unavailable!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器与客户端的配置不一致，不可以进行碎片合成！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Server busy",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器繁忙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not own 【$ItemName$】 and cannot use the backtrack feature!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "未拥有【$ItemName$】,不可使用回溯功能！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dyeing failed. Please try again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "染色操作失败，请重试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Welcome to the city chat channel",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "欢迎进入主城聊天频道",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "I am in combat and have blocked all whispers. Please message me when I am not fighting!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "正在战斗中，已屏蔽所有密语信息。请在我非战斗时发送！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Automatically equipping items in bulk. Please wait.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "正在执行批量自动装备中，请稍后",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are in a match and can only use ally chat.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "正在比赛中，只能使用同盟聊天。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "An online competition for earning monthly vouchers every day",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "每日赚月券的线上竞技赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the corresponding weapon and cannot use the backtrack feature!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "没有对应武器,不可使用回溯功能！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The game has already started. You cannot invite players.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "游戏已经开始，不能邀请玩家",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon Hunt score statistics",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "猎魔得分统计",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player $OtherPlayerNickName$ has invited you to a card game. Accept?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家$OtherPlayerNickName$邀请您进行卡牌游戏，您是否同意？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your voice chat has been disabled due to rule violations. Remaining suspension: {BanTime}.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "由于您存在违规游戏行为，您的语音功能已被停用，剩余封停时间{BanTime}。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your Tencent Games credit score is below 320, so lobby chat has been disabled. Play fairly to improve your score. For more credit score information, click",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "由于您的腾讯游戏信用分不足320分，已被禁止大厅发言，请绿色游戏提升您的信用分，谢谢！如需了解更多信用分相关信息，请点击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You can currently chat only in room and clan channels. Reach level 30 to chat in the lobby.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "目前您只能在房间和战队频道发送消息,等级达到30级后才能在大厅发送聊天消息。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragments remaining (items)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "碎片剩余(个)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment change (items)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "碎片变化(个)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Changing the fragment crafting prize pool after it is generated costs NZ Points. Confirm these two items?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "碎片合成奖池生成后，再次更改需要花费NZ点，确认选择这两个物品吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complete the blessing to earn the City Star title.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "祈福圆满后可获得城市之星称号。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chat is disabled in the system channel.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "禁止在系统频道聊天",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You cannot enter chat messages on the combined tab!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "综合页签不能输入聊天内容！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Network timed out. The preset may not have been saved.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "网络超时，方案保存可能失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A chat message cannot be empty!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "聊天内容不能为空!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tencent Games credit website",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "腾讯游戏信用官网",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to retrieve the list of items that can be crafted from fragments. Please try again!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "获得可碎片合成的道具列表失败，请再尝试！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to retrieve the custom prize-pool information",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "获得自定义奖池信息失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This feature does not currently support cross-region operations.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该功能暂不支持跨区操作",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This type is already at maximum level and cannot be upgraded!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该类型已满级，不可再升级！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Please do not send repeated messages.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请不要发送冗余的消息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Join a clan in the lobby first.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请先到大厅加入一个战队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enter the other player's nickname.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请输入对方昵称。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select a chat recipient!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请选择聊天对象!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report abusive language",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "谩骂投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Currency remaining",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "货币剩余",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Currency change",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "货币变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to purchase $PropName$!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "购买$PropName$失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A discount coupon can be used when an individual item's price reaches the threshold (only one item and one coupon per purchase).",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "购买单件商品的价格达到限额即可使用折扣券(单次购买只能对一个商品使用折扣券,每次只能使用一张折扣券)。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Return to game world selection",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "返回游戏世界选择",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Returned fragments",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "返还碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "left the game",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "退出了游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "stopped spectating",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "退出了观战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item upgrade",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "道具升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item rewards",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "道具奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "There is a problem with the item",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "道具存在问题",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item attribute levels do not match",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "道具属性等级不一致",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item attribute level does not exist",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "道具属性等级不存在",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item disassembly",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "道具拆卸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to restore the item!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "道具还原失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item restored successfully!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "道具还原成功！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to reset the prize pool",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "重置奖池失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resetting the prize pool consumes a reset item card. Reset the fragment crafting prize pool?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "重置奖池需要消耗一个重置道具卡，确定要重置碎片合成奖池吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reset the fragment crafting panel for a new round",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "重置新一轮的碎片合成面板",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to reset the custom fragment prize pool",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "重置自定义碎片奖池失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Custom fragment prize pool reset successfully",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "重置自定义碎片奖池成功",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resetting costs $NZNum$ NZ Points. Reset the fragment crafting prize pool?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "重置需要消耗NZ点$NZNum$，确定要重置碎片合成奖池吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invalid password length",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "错误的密码长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtained from the event page",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "页面活动获得",
+    "source_occurrences_in_v155": 1
+  }
+]

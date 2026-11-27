@@ -18,3 +18,12 @@ def batch5_glossary():
             raise ValueError("duplicate source in historical glossary")
         result.update(entries)
     return result
+
+
+def batch6_glossary():
+    result = batch5_glossary()
+    entries = tr.load(tr.ROOT / "glossary/v155-ui-reviewed-batch6.json")
+    if result.keys() & entries.keys():
+        raise ValueError("duplicate source in historical glossary")
+    result.update(entries)
+    return result
