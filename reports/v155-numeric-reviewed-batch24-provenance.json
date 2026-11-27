@@ -1,0 +1,912 @@
+[
+  {
+    "english": "-15473;Negative values fire downward, positive values upward",
+    "exact_comment_source": "负值为向下发射，正值向上",
+    "method": "curated_parameter_comment",
+    "source": "-15473;负值为向下发射，正值向上",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "-15;Camera X offset",
+    "exact_comment_source": "摄像机X偏移",
+    "method": "curated_parameter_comment",
+    "source": "-15;摄像机X偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "-1;Maximum number of times one unit can be damaged; -1 means unlimited",
+    "exact_comment_source": "单个单位能伤害的最大次数，-1为无限次",
+    "method": "curated_parameter_comment",
+    "source": "-1;单个单位能伤害的最大次数，-1为无限次",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "-1;Number of times damage can be dealt to the same target -1",
+    "exact_comment_source": "对同一目标能造成伤害的次数-1",
+    "method": "curated_parameter_comment",
+    "source": "-1;对同一目标能造成伤害的次数-1",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "-27;Z-axis adjustment for the active wave target position's distance in front of the character",
+    "exact_comment_source": "主动波目标地点离人物前方距离的Z轴调整参数",
+    "method": "curated_parameter_comment",
+    "source": "-27;主动波目标地点离人物前方距离的Z轴调整参数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "-5000;Z skill summon position offset",
+    "exact_comment_source": "Z技能召唤位置偏移",
+    "method": "curated_parameter_comment",
+    "source": "-5000;Z技能召唤位置偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.005;Area immobilization effect percentage",
+    "exact_comment_source": "区域定身效果百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.005;区域定身效果百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.005;Dual-wield hit orb spawn chance",
+    "exact_comment_source": "双持命中球产生概率",
+    "method": "curated_parameter_comment",
+    "source": "0.005;双持命中球产生概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.00;Guaranteed minimum",
+    "exact_comment_source": "保底",
+    "method": "curated_parameter_comment",
+    "source": "0.00;保底",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.00;Ice elemental circle damage increase",
+    "exact_comment_source": "冰元素法阵增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.00;冰元素法阵增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.01;Dash preparation time",
+    "exact_comment_source": "冲刺准备时间",
+    "method": "curated_parameter_comment",
+    "source": "0.01;冲刺准备时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.01;Minimum damage increase",
+    "exact_comment_source": "增伤最小提升",
+    "method": "curated_parameter_comment",
+    "source": "0.01;增伤最小提升",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.01;Minimum damage increase %",
+    "exact_comment_source": "最小增伤%",
+    "method": "curated_parameter_comment",
+    "source": "0.01;最小增伤%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.025;Submachine gun energy gain chance",
+    "exact_comment_source": "冲锋枪得能量概率",
+    "method": "curated_parameter_comment",
+    "source": "0.025;冲锋枪得能量概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.025;Machine gun energy gain chance",
+    "exact_comment_source": "机枪得能量概率",
+    "method": "curated_parameter_comment",
+    "source": "0.025;机枪得能量概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.02;Damage increase % per stack",
+    "exact_comment_source": "每层增伤%",
+    "method": "curated_parameter_comment",
+    "source": "0.02;每层增伤%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.03;Active wave turning interval",
+    "exact_comment_source": "主动波转向间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.03;主动波转向间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.03;State 1 attack speed increase",
+    "exact_comment_source": "状态1攻击速度加快",
+    "method": "curated_parameter_comment",
+    "source": "0.03;状态1攻击速度加快",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;//Execution health percentage",
+    "exact_comment_source": "斩杀血量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;//斩杀血量百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;12th anniversary bracelet - Five Elements - Earth bracelet extra gold gain ratio",
+    "exact_comment_source": "12周年手环-五行-土手环额外的金币收益比率",
+    "method": "curated_parameter_comment",
+    "source": "0.05;12周年手环-五行-土手环额外的金币收益比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;BOSS execution health percentage",
+    "exact_comment_source": "BOSS斩杀血量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;BOSS斩杀血量百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Boss execution threshold health percentage",
+    "exact_comment_source": "Boss斩杀线血量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;Boss斩杀线血量百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;V skill execution percentage",
+    "exact_comment_source": "V技能斩杀百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;V技能斩杀百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Rabbit pet increases damage by 5%",
+    "exact_comment_source": "兔子宠物提升伤害5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;兔子宠物提升伤害5%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Money share for the other remaining players 5%",
+    "exact_comment_source": "剩余其他的玩家获取的金钱比例5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;剩余其他的玩家获取的金钱比例5%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Damage increase 5%",
+    "exact_comment_source": "增伤5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;增伤5%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Maximum damage increase",
+    "exact_comment_source": "增伤最大提升",
+    "method": "curated_parameter_comment",
+    "source": "0.05;增伤最大提升",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Firing rate increase 5%",
+    "exact_comment_source": "射速提升5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;射速提升5%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Attack hit orb spawn chance",
+    "exact_comment_source": "攻击命中球产生概率",
+    "method": "curated_parameter_comment",
+    "source": "0.05;攻击命中球产生概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Vulnerability bonus",
+    "exact_comment_source": "易伤加成",
+    "method": "curated_parameter_comment",
+    "source": "0.05;易伤加成",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Maximum damage increase %",
+    "exact_comment_source": "最大增伤%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;最大增伤%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Trap damage reduction ratio per linked star mark",
+    "exact_comment_source": "每个连星标记对陷阱的减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.05;每个连星标记对陷阱的减伤比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Crystal spike damage stacking ratio (10% = 0.1)",
+    "exact_comment_source": "水晶尖刺伤害叠加比例(10% = 0.1)",
+    "method": "curated_parameter_comment",
+    "source": "0.05;水晶尖刺伤害叠加比例(10% = 0.1)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;State 2 attack speed increase",
+    "exact_comment_source": "状态2攻击速度加快",
+    "method": "curated_parameter_comment",
+    "source": "0.05;状态2攻击速度加快",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;State 3 attack speed increase",
+    "exact_comment_source": "状态3攻击速度加快",
+    "method": "curated_parameter_comment",
+    "source": "0.05;状态3攻击速度加快",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Passive skill damage increase 5%",
+    "exact_comment_source": "被动技能增伤5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;被动技能增伤5%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.05;Passive skill firing rate increase 5%",
+    "exact_comment_source": "被动技能射速增加5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;被动技能射速增加5%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.06;//Attack speed increase % per instance",
+    "exact_comment_source": "每次攻速提升%",
+    "method": "curated_parameter_comment",
+    "source": "0.06;//每次攻速提升%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.06;Shotgun energy gain chance",
+    "exact_comment_source": "霰弹枪得能量概率",
+    "method": "curated_parameter_comment",
+    "source": "0.06;霰弹枪得能量概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.08;Damage increase 8%",
+    "exact_comment_source": "增伤8%",
+    "method": "curated_parameter_comment",
+    "source": "0.08;增伤8%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.0;Left and right hook gravity scale",
+    "exact_comment_source": "左右勾拳重力缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.0;左右勾拳重力缩放",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.10;Fifth time",
+    "exact_comment_source": "第五次",
+    "method": "curated_parameter_comment",
+    "source": "0.10;第五次",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.10;Wind circle damage increase",
+    "exact_comment_source": "风法阵增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.10;风法阵增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.11;Rifle energy gain chance",
+    "exact_comment_source": "步枪得能量概率",
+    "method": "curated_parameter_comment",
+    "source": "0.11;步枪得能量概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.12;Blizzard damage increase",
+    "exact_comment_source": "暴风雪增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.12;暴风雪增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.13;Weapon damage increase",
+    "exact_comment_source": "武器增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.13;武器增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.15;Damage increase 15%",
+    "exact_comment_source": "增伤15%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;增伤15%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.15;Bow firing recovery time",
+    "exact_comment_source": "射箭后摇时间",
+    "method": "curated_parameter_comment",
+    "source": "0.15;射箭后摇时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.15;State 1 damage increase: original damage*(1+x)",
+    "exact_comment_source": "状态1增伤：原始伤害*(1+x)",
+    "method": "curated_parameter_comment",
+    "source": "0.15;状态1增伤：原始伤害*(1+x)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.15;Orb spawn chance",
+    "exact_comment_source": "球产生概率",
+    "method": "curated_parameter_comment",
+    "source": "0.15;球产生概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.15;Fourth time",
+    "exact_comment_source": "第四次",
+    "method": "curated_parameter_comment",
+    "source": "0.15;第四次",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.15;Money share for the player who dealt damage 15%",
+    "exact_comment_source": "造成伤害的玩家获取的金钱比例15%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;造成伤害的玩家获取的金钱比例15%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.17;Sniper rifle energy gain chance",
+    "exact_comment_source": "狙击枪得能量概率",
+    "method": "curated_parameter_comment",
+    "source": "0.17;狙击枪得能量概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1; Water flow damage frequency",
+    "exact_comment_source": "水流伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1; 水流伤害频率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;//Sword Soul shield slow scale",
+    "exact_comment_source": "剑魂盾减速缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//剑魂盾减速缩放",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;//Each additional secondary blade grenade increases total primary weapon damage by 10%",
+    "exact_comment_source": "副刀雷每多拥有一个，主武器整体伤害增加10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//副刀雷每多拥有一个，主武器整体伤害增加10%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;//Fire burst mode burn chance",
+    "exact_comment_source": "火力爆发模式灼烧概率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//火力爆发模式灼烧概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;//Passive rage attack speed multiplier (final attack speed = configured attack speed * (1 - n)) n is this value",
+    "exact_comment_source": "被动狂暴增加攻速倍率(最终攻速 = 配置攻速 * (1 - n)) n为此值",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//被动狂暴增加攻速倍率(最终攻速 = 配置攻速 * (1 - n)) n为此值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;V skill acceleration",
+    "exact_comment_source": "V技能加速",
+    "method": "curated_parameter_comment",
+    "source": "0.1;V技能加速",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Active wave internal cooldown",
+    "exact_comment_source": "主动波内置CD",
+    "method": "curated_parameter_comment",
+    "source": "0.1;主动波内置CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Active wave explosion detection interval (this value only changes the interval for objects within the wave detection range)",
+    "exact_comment_source": "主动波爆炸检测间隔时间（该值只改变波检测范围内物体的间隔）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;主动波爆炸检测间隔时间（该值只改变波检测范围内物体的间隔）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Active wave turning time",
+    "exact_comment_source": "主动波转向时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;主动波转向时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Rabbit three-piece set increases damage by 10%",
+    "exact_comment_source": "兔子三件套提升伤害10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;兔子三件套提升伤害10%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Dash damage detection interval (damage is dealt only once; this value only changes the interval for objects within the vehicle detection radius)",
+    "exact_comment_source": "冲刺伤害检测间隔时间（只造成一次伤害，该值只改变车体检测半径内物体的间隔）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺伤害检测间隔时间（只造成一次伤害，该值只改变车体检测半径内物体的间隔）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Dash deceleration interval 0.1",
+    "exact_comment_source": "冲刺减速间隔0.1",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺减速间隔0.1",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Dash acceleration interval",
+    "exact_comment_source": "冲刺提速间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺提速间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Dash collision damage detection interval (seconds)",
+    "exact_comment_source": "冲刺碰撞伤害检测间隔（秒）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺碰撞伤害检测间隔（秒）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Right-click blade wave damage interval",
+    "exact_comment_source": "右键刀波伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;右键刀波伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Attack speed added by the right-click skill",
+    "exact_comment_source": "右键技能增加的攻速",
+    "method": "curated_parameter_comment",
+    "source": "0.1;右键技能增加的攻速",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Greater than 0 and less than cooldown",
+    "exact_comment_source": "大于0 小于CD",
+    "method": "curated_parameter_comment",
+    "source": "0.1;大于0 小于CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Left and right straight punch attack duration",
+    "exact_comment_source": "左右直拳攻击中时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;左右直拳攻击中时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Detonation damage detection interval (seconds)",
+    "exact_comment_source": "引爆伤害判定间隔（秒）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;引爆伤害判定间隔（秒）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Skill end time",
+    "exact_comment_source": "技能结束时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;技能结束时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Delay between pressing the skill and starting the charge",
+    "exact_comment_source": "按下技能后多久开始冲撞",
+    "method": "curated_parameter_comment",
+    "source": "0.1;按下技能后多久开始冲撞",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Detection interval",
+    "exact_comment_source": "检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;检测间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Explosion delay",
+    "exact_comment_source": "爆炸延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;爆炸延迟时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Sniper right-click missile consecutive hit damage stacking coefficient",
+    "exact_comment_source": "狙击右键导弹连续命中伤害叠加系数",
+    "method": "curated_parameter_comment",
+    "source": "0.1;狙击右键导弹连续命中伤害叠加系数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Affix 3 damage detection interval (does not damage the same target multiple times)",
+    "exact_comment_source": "词缀3伤害检测间隔（不会对同一个目标造成多次伤害）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;词缀3伤害检测间隔（不会对同一个目标造成多次伤害）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Affix 5 damage increase ratio",
+    "exact_comment_source": "词缀5增伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.1;词缀5增伤比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1;Wind circle damage interval",
+    "exact_comment_source": "风法阵伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;风法阵伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.20;State 2 damage increase",
+    "exact_comment_source": "状态2增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.20;状态2增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.20;Third time",
+    "exact_comment_source": "第三次",
+    "method": "curated_parameter_comment",
+    "source": "0.20;第三次",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.20;Wind circle slow ratio",
+    "exact_comment_source": "风法阵减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.20;风法阵减速比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.25;Slow percentage (smaller values produce a stronger slow)",
+    "exact_comment_source": "减速百分比（值越小减速越厉害）",
+    "method": "curated_parameter_comment",
+    "source": "0.25;减速百分比（值越小减速越厉害）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;\t//Skill damage interval",
+    "exact_comment_source": "技能伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;\t//技能伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;//Damage multiplier increase per arcane energy fragment stack",
+    "exact_comment_source": "每层秘能碎片提高的伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//每层秘能碎片提高的伤害倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;//Length scale ratio per instance (staff extension effect)",
+    "exact_comment_source": "每次长度缩放比(棍身延长特效)",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//每次长度缩放比(棍身延长特效)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Damage reduction percentage during the active skill",
+    "exact_comment_source": "主动技能期间减少伤害的百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;主动技能期间减少伤害的百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Time after stopping movement before passive stacks begin decreasing",
+    "exact_comment_source": "停止移动多久开始减少被动",
+    "method": "curated_parameter_comment",
+    "source": "0.2;停止移动多久开始减少被动",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Dash wind-up; keep as close to the animation duration as possible",
+    "exact_comment_source": "冲刺前摇，与动画时间尽量保持一致",
+    "method": "curated_parameter_comment",
+    "source": "0.2;冲刺前摇，与动画时间尽量保持一致",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Tower Defense scaling coefficient",
+    "exact_comment_source": "塔防缩放系数",
+    "method": "curated_parameter_comment",
+    "source": "0.2;塔防缩放系数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Time for the projectile to change direction",
+    "exact_comment_source": "射弹改变方向的时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;射弹改变方向的时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Bouncing projectile damage decay ratio (0~1)",
+    "exact_comment_source": "弹射弹伤害衰减比例(0~1)",
+    "method": "curated_parameter_comment",
+    "source": "0.2;弹射弹伤害衰减比例(0~1)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Reveal delay",
+    "exact_comment_source": "显影延迟",
+    "method": "curated_parameter_comment",
+    "source": "0.2;显影延迟",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Blizzard slow ratio",
+    "exact_comment_source": "暴风雪减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.2;暴风雪减速比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Final hit explosion delay after striking a monster or obstacle",
+    "exact_comment_source": "最后一击的爆炸延迟，打在怪身上或者打在障碍物上多久爆炸",
+    "method": "curated_parameter_comment",
+    "source": "0.2;最后一击的爆炸延迟，打在怪身上或者打在障碍物上多久爆炸",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Arithmetic sequence term explosion delay after striking a monster or obstacle",
+    "exact_comment_source": "等差数列项的爆炸延迟，打在怪身上或者打在障碍物上多久爆炸",
+    "method": "curated_parameter_comment",
+    "source": "0.2;等差数列项的爆炸延迟，打在怪身上或者打在障碍物上多久爆炸",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Slime projectile damage box frequency (greater than 0)",
+    "exact_comment_source": "粘液弹伤害盒频率(大于0)",
+    "method": "curated_parameter_comment",
+    "source": "0.2;粘液弹伤害盒频率(大于0)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Contact damage interval",
+    "exact_comment_source": "触碰伤害间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;触碰伤害间隔时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.2;Warning interval",
+    "exact_comment_source": "预警间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;预警间隔时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.30;V skill damage reduction",
+    "exact_comment_source": "V技能减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.30;V技能减伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.30;Second time",
+    "exact_comment_source": "第二次",
+    "method": "curated_parameter_comment",
+    "source": "0.30;第二次",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.33;Sniper firing interval",
+    "exact_comment_source": "狙击开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.33;狙击开火间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.3;// Vulnerability damage increase ratio",
+    "exact_comment_source": "易伤伤害提升比率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;// 易伤伤害提升比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.3;Attack speed added by the V key skill",
+    "exact_comment_source": "V键技能增加的攻速",
+    "method": "curated_parameter_comment",
+    "source": "0.3;V键技能增加的攻速",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.3;Right-click blade wave delay",
+    "exact_comment_source": "右键刀波延迟",
+    "method": "curated_parameter_comment",
+    "source": "0.3;右键刀波延迟",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.3;Bow firing wind-up time",
+    "exact_comment_source": "射箭前摇时间",
+    "method": "curated_parameter_comment",
+    "source": "0.3;射箭前摇时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.3;Energy gain chance on enemy kill",
+    "exact_comment_source": "杀敌得能量概率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;杀敌得能量概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.3;Camera speed when switching to stationary",
+    "exact_comment_source": "相机切换到不动时的速度",
+    "method": "curated_parameter_comment",
+    "source": "0.3;相机切换到不动时的速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.45;//Charged shot mode burn chance",
+    "exact_comment_source": "聚能射击模式灼烧概率",
+    "method": "curated_parameter_comment",
+    "source": "0.45;//聚能射击模式灼烧概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.4; State 1 critical hit chance",
+    "exact_comment_source": "状态1暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "0.4; 状态1暴击概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.4;Left and right front punch attack wind-up",
+    "exact_comment_source": "左右前拳攻击前摇",
+    "method": "curated_parameter_comment",
+    "source": "0.4;左右前拳攻击前摇",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.50;First time",
+    "exact_comment_source": "第一次",
+    "method": "curated_parameter_comment",
+    "source": "0.50;第一次",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;*Ultimate*ice spike*delay",
+    "exact_comment_source": "*大招*冰刺*延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;*大招*冰刺*延迟时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;//V key enhanced burn damage multiplier",
+    "exact_comment_source": "V键强化灼烧伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//V键强化灼烧伤害倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;//Shield restoration percentage",
+    "exact_comment_source": "护盾恢复百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//护盾恢复百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;//Right-click accumulation duration added by a basic attack hit",
+    "exact_comment_source": "普攻命中增加右键积攒时长",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//普攻命中增加右键积攒时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;//Laser movement time",
+    "exact_comment_source": "激光移动时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//激光移动时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;V skill dash invulnerability delay",
+    "exact_comment_source": "V技能冲刺无敌延迟",
+    "method": "curated_parameter_comment",
+    "source": "0.5;V技能冲刺无敌延迟",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Time spent turning the active wave",
+    "exact_comment_source": "主动波转向花费时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;主动波转向花费时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Active wave turning speed",
+    "exact_comment_source": "主动波转向速度",
+    "method": "curated_parameter_comment",
+    "source": "0.5;主动波转向速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Damage interval for sustained damage along the dash path",
+    "exact_comment_source": "冲刺路径持续伤害每次伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;冲刺路径持续伤害每次伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Area healing interval",
+    "exact_comment_source": "区域回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;区域回血间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Area burn damage interval",
+    "exact_comment_source": "区域燃烧伤害时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;区域燃烧伤害时间间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Minimum right-click charge time",
+    "exact_comment_source": "右键蓄力最小时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;右键蓄力最小时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Cosine of the right-click tracking projectile's maximum horizontal enemy search angle",
+    "exact_comment_source": "右键追踪弹寻敌最大左右水平夹角的cos",
+    "method": "curated_parameter_comment",
+    "source": "0.5;右键追踪弹寻敌最大左右水平夹角的cos",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Subsequent starship scale",
+    "exact_comment_source": "后续星舰的缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.5;后续星舰的缩放",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Tower Defense round coefficient for health calculation 【deprecated】",
+    "exact_comment_source": "塔防轮次系数用于血量计算【弃用】",
+    "method": "curated_parameter_comment",
+    "source": "0.5;塔防轮次系数用于血量计算【弃用】",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Spore spread damage frequency",
+    "exact_comment_source": "孢子扩散伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;孢子扩散伤害频率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Projectile initial angular velocity",
+    "exact_comment_source": "射弹开始时的角速度",
+    "method": "curated_parameter_comment",
+    "source": "0.5;射弹开始时的角速度",
+    "source_occurrences_in_v155": 2
+  }
+]

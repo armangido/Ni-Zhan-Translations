@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 130
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 130,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 130,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "9fc6fa64cff38a171262423593397c5ad31da47b8f8071ec065287d1bcc87086",
+  "terms_in_lexicon": 130,
+  "top_comment_counts": {
+    "12周年手环-五行-土手环额外的金币收益比率": 1,
+    "Z技能召唤位置偏移": 1,
+    "主动波目标地点离人物前方距离的Z轴调整参数": 1,
+    "主动波转向间隔": 1,
+    "保底": 1,
+    "冰元素法阵增伤": 1,
+    "冲刺准备时间": 1,
+    "冲锋枪得能量概率": 1,
+    "区域定身效果百分比": 1,
+    "单个单位能伤害的最大次数，-1为无限次": 1,
+    "双持命中球产生概率": 1,
+    "增伤最小提升": 1,
+    "对同一目标能造成伤害的次数-1": 1,
+    "摄像机X偏移": 1,
+    "斩杀血量百分比": 1,
+    "最小增伤%": 1,
+    "机枪得能量概率": 1,
+    "每层增伤%": 1,
+    "状态1攻击速度加快": 1,
+    "负值为向下发射，正值向上": 1
+  },
+  "total_source_occurrences": 260,
+  "version": "v155"
+}
