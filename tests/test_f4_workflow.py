@@ -13,6 +13,8 @@ import zlib
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
 import export_f4_localizations as exporter
+import nzqq_f4_codec as codec
+import pack_private_f4 as packer
 import audit_structured_strings as structured
 import build_v155_review_queue as queues
 import nzqq_decrypt_f4_ini as f4
@@ -36,6 +38,62 @@ class F4WorkflowTests(unittest.TestCase):
         self.assertEqual(f4.decode_f4(f4.MAGIC+encrypted),plaintext)
         self.assertEqual(ini.decode(f4.decode_f4(f4.MAGIC+encrypted))[0],
                          "[UI]\r\nTitle=你好\r\n")
+
+    def test_private_f4_reencoding_only_from_validated_plaintext(self):
+        if os.name=="nt" or not shutil.which("openssl"):
+            self.skipTest("Private packer needs OpenSSL outside Windows")
+        with tempfile.TemporaryDirectory() as td:
+            base=Path(td)
+            src,export,stage,dest=(base/n for n in ("source","export","stage","output"))
+            rel="Localization/CHT/Sample.cht"
+            original_text="[UI]\r\nTitle=取消\r\n".encode()
+            translated_text="[UI]\r\nTitle=Cancel\r\n".encode()
+            original_f4=codec.encode(original_text)
+            for root in (src,export,stage):
+                path=root/rel
+                path.parent.mkdir(parents=True)
+            (src/rel).write_bytes(original_f4)
+            (export/rel).write_bytes(original_text)
+            (stage/rel).write_bytes(translated_text)
+            ref=base/"source-manifest.json"
+            tr.save(ref,{"schema":1,"version":"v999","files":{rel:{
+                "size":len(original_f4),"sha256":hashlib.sha256(original_f4).hexdigest(),
+                "format":"f4_container"
+            }}})
+            tr.save(export/"f4-export-audit.json",{"files":[{
+                "path":rel,"source_sha256":hashlib.sha256(original_f4).hexdigest(),
+                "export_sha256":hashlib.sha256(original_text).hexdigest()
+            }],"failures":[]})
+            tr.save(stage/"staged-manifest.json",{"files":{rel:{
+                "source_sha256":hashlib.sha256(original_text).hexdigest(),
+                "staged_sha256":hashlib.sha256(translated_text).hexdigest(),
+                "changes":1
+            }}})
+            result=packer.pack(src,export,stage,ref,dest,verify_all=True)
+            self.assertEqual(len(result),1)
+            self.assertEqual(codec.decode((dest/rel).read_bytes()),translated_text)
+            self.assertEqual((src/rel).read_bytes(),original_f4)
+            self.assertEqual((export/rel).read_bytes(),original_text)
+            manifest=tr.load(dest/"private-f4-manifest.json")
+            self.assertEqual(manifest["status"],"PRIVATE_STAGING_ONLY_NOT_INSTALLED")
+            self.assertEqual(manifest["files"][rel]["reviewed_replacements"],1)
+            with self.assertRaises(ValueError):
+                packer.pack(src,export,stage,ref,src/"illegal")
+            with self.assertRaises(ValueError):
+                packer.pack(src,export,stage,ref,dest)
+            (src/rel).write_bytes(original_f4[:-1]+b"x")
+            with self.assertRaises(ValueError):
+                packer.pack(src,export,stage,ref,base/"invalid")
+
+    def test_deterministic_f4_codec(self):
+        if os.name=="nt" or not shutil.which("openssl"):
+            self.skipTest("Private encoder needs OpenSSL outside Windows")
+        plain=b"\xff\xfe"+("[ITEM]\nName=中文\n"*23).encode("utf-16-le")
+        packed=codec.encode(plain)
+        self.assertTrue(packed.startswith(f4.MAGIC))
+        self.assertEqual((len(packed)-4)%16,0)
+        self.assertEqual(codec.decode(packed),plain)
+        self.assertEqual(codec.encode(plain),packed)
 
     def test_export_does_not_overwrite_and_records_failures(self):
         with tempfile.TemporaryDirectory() as td:
@@ -149,6 +207,15 @@ class F4WorkflowTests(unittest.TestCase):
         self.assertEqual(report["f4"]["TGame"]["exported"],382)
         self.assertEqual(report["f4"]["TGame"]["integrity_failures"],8)
         self.assertEqual(report["f4"]["Engine"]["exported"],23)
+        self.assertEqual(report["codec_sha256"],tr.filehash(tr.ROOT/"tools/nzqq_f4_codec.py"))
+        self.assertEqual(report["private_packer_sha256"],tr.filehash(tr.ROOT/"tools/pack_private_f4.py"))
+        self.assertEqual(report["private_repacked"]["TGame"]["files"],134)
+        self.assertEqual(report["private_repacked"]["TGame"]["reviewed_replacements"],29943)
+        self.assertEqual(report["private_repacked"]["TGame"]["byte_exact_original_roundtrips"],382)
+        self.assertEqual(report["private_repacked"]["Engine"]["files"],4)
+        self.assertEqual(report["private_repacked"]["Engine"]["reviewed_replacements"],112)
+        self.assertEqual(report["private_repacked"]["Engine"]["byte_exact_original_roundtrips"],23)
+        self.assertEqual(report["private_repacked"]["TGame"]["status"],"PRIVATE_STAGING_ONLY_NOT_INSTALLED")
         self.assertEqual(report["input_manifest_sha256"],tr.filehash(tr.ROOT/"versions/v155/manifest.json"))
         self.assertEqual(report["original_decoder_sha256"],tr.filehash(tr.ROOT/"tools/nzqq_decrypt_f4_ini.py"))
         self.assertEqual(report["exporter_sha256"],tr.filehash(tr.ROOT/"tools/export_f4_localizations.py"))

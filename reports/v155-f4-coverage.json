@@ -1,4 +1,5 @@
 {
+  "codec_sha256": "f85ae572b389ef8f9133009827d28307e8aa396565712f0c81d2faacb7f2f3d7",
   "exporter_sha256": "d82281a5a638d51cff0f64b79724db78eec8f47bef16f9bc7def294694d5ed05",
   "f4": {
     "Engine": {
@@ -88,6 +89,23 @@
     "count": 158
   },
   "original_decoder_sha256": "27a6fef37b92d83d0d92933922b1385bb08057de8524116a0bb0813e250e9450",
+  "private_packer_sha256": "eadd80625aeda90f65bfb26e9b195f1d4c3aa8ac594035d81a3b8fa27ef02d67",
+  "private_repacked": {
+    "Engine": {
+      "byte_exact_original_roundtrips": 23,
+      "files": 4,
+      "private_f4_bytes": 99008,
+      "reviewed_replacements": 112,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    },
+    "TGame": {
+      "byte_exact_original_roundtrips": 382,
+      "files": 134,
+      "private_f4_bytes": 916696,
+      "reviewed_replacements": 29943,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    }
+  },
   "private_staging": {
     "Engine": {
       "files": 4,

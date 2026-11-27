@@ -12,7 +12,7 @@ from pathlib import Path
 import nzqq_tr as tr
 
 
-def summarize(private,staged,source_manifest):
+def summarize(private,staged,source_manifest,packed=None):
     tg=tr.load(private/"TGame/f4-export-audit.json")
     eng=tr.load(private/"Engine/f4-export-audit.json")
     src=tr.load(source_manifest)
@@ -102,6 +102,35 @@ def summarize(private,staged,source_manifest):
         "counts":st["counts"],
         "source_only":True
     }
+    if packed is not None:
+        report["codec_sha256"]=tr.filehash(tr.ROOT/"tools/nzqq_f4_codec.py")
+        report["private_packer_sha256"]=tr.filehash(tr.ROOT/"tools/pack_private_f4.py")
+        report["private_repacked"]={}
+        for part in ("TGame","Engine"):
+            packed_manifest=tr.load(packed/part/"private-f4-manifest.json")
+            files=packed_manifest["files"]
+            staged_manifest=tr.load(staged/part/"staged-manifest.json")["files"]
+            export_rows={x["path"]:x for x in (tg if part=="TGame" else eng)["files"]}
+            if packed_manifest["status"]!="PRIVATE_STAGING_ONLY_NOT_INSTALLED" or set(files)!=set(staged_manifest):
+                raise ValueError("private packed F4 differs from reviewed staging: "+part)
+            if packed_manifest.get("original_roundtrips_verified")!=len(export_rows):
+                raise ValueError("original F4 roundtrip audit incomplete: "+part)
+            for rel,item in files.items():
+                stage_item=staged_manifest[rel]
+                source_info=src["files"] if part=="TGame" else engine_manifest["files"]
+                if (item["original_f4_sha256"]!=source_info[rel]["sha256"]
+                        or item["original_plaintext_sha256"]!=stage_item["source_sha256"]
+                        or item["reviewed_plaintext_sha256"]!=stage_item["staged_sha256"]
+                        or item["reviewed_replacements"]!=stage_item["changes"]
+                        or tr.filehash(packed/part/rel)!=item["private_f4_sha256"]):
+                    raise ValueError("private F4 manifest integrity mismatch: "+part+"/"+rel)
+            report["private_repacked"][part]={
+                "files":len(files),
+                "reviewed_replacements":sum(x["reviewed_replacements"] for x in files.values()),
+                "private_f4_bytes":sum(x["private_f4_bytes"] for x in files.values()),
+                "byte_exact_original_roundtrips":packed_manifest["original_roundtrips_verified"],
+                "status":"PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+            }
     return report,engine_manifest
 
 
@@ -109,18 +138,20 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--private",required=True,type=Path)
     p.add_argument("--staged",required=True,type=Path)
+    p.add_argument("--packed",type=Path)
     p.add_argument("--source-manifest",required=True,type=Path)
     p.add_argument("--output",required=True,type=Path)
     p.add_argument("--engine-manifest",required=True,type=Path)
     args=p.parse_args()
-    summary,eng=summarize(args.private,args.staged,args.source_manifest)
+    summary,eng=summarize(args.private,args.staged,args.source_manifest,args.packed)
     tr.save(args.output,summary)
     tr.save(args.engine_manifest,eng)
     print(json.dumps({
         "input_f4":{k:v["input_count"] for k,v in summary["f4"].items()},
         "exported_f4":{k:v["exported"] for k,v in summary["f4"].items()},
         "unique_pending":summary["review_queue"]["unique_pending"],
-        "staged":summary["private_staging"]
+        "staged":summary["private_staging"],
+        "private_repacked":summary.get("private_repacked",{})
     }))
     return 0
 

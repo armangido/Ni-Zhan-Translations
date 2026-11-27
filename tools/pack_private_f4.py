@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Re-encode verified plaintext translations into a *private* F4 staging tree.
+
+Never writes game inputs. Repacked files are NOT installed or approved for
+client use. The caller must choose a separate, empty output directory.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+import nzqq_f4_codec as f4
+import nzqq_tr as tr
+from formats import ini
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def verify_all_originals(source, export, source_manifest):
+    ref=source_manifest["files"]
+    audit=tr.load(export/"f4-export-audit.json")
+    checked=0
+    for item in audit["files"]:
+        rel=item["path"]
+        expected=ref.get(rel)
+        original=tr.safe_path(source,rel).read_bytes()
+        plain=tr.safe_path(export,rel).read_bytes()
+        if (expected is None or expected["format"]!="f4_container"
+                or expected["sha256"]!=digest(original)
+                or expected["size"]!=len(original)
+                or item["export_sha256"]!=digest(plain)
+                or f4.decode(original)!=plain or f4.encode(plain)!=original):
+            raise ValueError("original F4 roundtrip mismatch: "+rel)
+        checked+=1
+    return checked
+
+
+def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=False):
+    source=source_root.resolve()
+    export=export_root.resolve()
+    staged=staged_root.resolve()
+    out=output_root.resolve()
+    for protected in (source,export,staged):
+        if out.is_relative_to(protected) or protected.is_relative_to(out):
+            raise ValueError("output must be separate from all source trees")
+    if out.exists() and any(out.iterdir()):
+        raise ValueError("output directory must be empty")
+    if not (source.is_dir() and export.is_dir() and staged.is_dir()):
+        raise ValueError("source, export and staging directories must exist")
+    reference=tr.load(ref_file)
+    audit=tr.load(export/"f4-export-audit.json")
+    exported={row["path"]:row for row in audit["files"]}
+    staged_files=tr.load(staged/"staged-manifest.json")["files"]
+    if not staged_files:
+        raise ValueError("staged-manifest has no changed files")
+    verified_all_count=verify_all_originals(source,export,reference) if verify_all else 0
+    glossary,bindings=tr.dictionary()
+    output={}
+    payloads={}
+    for rel,row in sorted(staged_files.items()):
+        original=tr.safe_path(source,rel).read_bytes()
+        plain=tr.safe_path(export,rel).read_bytes()
+        translated=tr.safe_path(staged,rel).read_bytes()
+        original_info=reference["files"].get(rel)
+        exported_info=exported.get(rel)
+        if not original_info or original_info["format"]!="f4_container" or not exported_info:
+            raise ValueError("unsupported F4 source: "+rel)
+        if original_info["sha256"]!=digest(original) or original_info["size"]!=len(original):
+            raise ValueError("original changed: "+rel)
+        if (exported_info["source_sha256"]!=digest(original)
+                or exported_info["export_sha256"]!=digest(plain)
+                or row["source_sha256"]!=digest(plain)
+                or row["staged_sha256"]!=digest(translated)):
+            raise ValueError("source/export/staging hash mismatch: "+rel)
+        if f4.decode(original)!=plain or f4.encode(plain)!=original:
+            raise ValueError("original F4 did not roundtrip exactly: "+rel)
+        text,enc,bom=ini.decode(plain)
+        expected,n=ini.replace(text,lambda r:tr.lookup(rel,r,glossary,bindings))
+        if n!=row["changes"] or translated!=bom+expected.encode(enc):
+            raise ValueError("staged change not reproducible from glossary: "+rel)
+        if n<=0:
+            raise ValueError("no reviewed replacements in staged resource: "+rel)
+        packed=f4.encode(translated)
+        if f4.decode(packed)!=translated:
+            raise ValueError("repacked F4 cannot be recovered: "+rel)
+        payloads[rel]=packed
+        output[rel]={
+            "original_f4_sha256":digest(original),
+            "original_plaintext_sha256":digest(plain),
+            "reviewed_plaintext_sha256":digest(translated),
+            "private_f4_sha256":digest(packed),
+            "private_f4_bytes":len(packed),
+            "reviewed_replacements":n
+        }
+    out.mkdir(parents=True,exist_ok=True)
+    for rel,data in payloads.items():
+        path=tr.safe_path(out,rel)
+        path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_bytes(data)
+        if digest(path.read_bytes())!=output[rel]["private_f4_sha256"]:
+            raise ValueError("private F4 output verification failed: "+rel)
+    tr.save(out/"private-f4-manifest.json",{
+        "schema":1,"version":reference["version"],
+        "status":"PRIVATE_STAGING_ONLY_NOT_INSTALLED",
+        "original_roundtrips_verified":verified_all_count,
+        "files":output
+    })
+    print(json.dumps({
+        "private_f4_files":len(output),
+        "reviewed_replacement_occurrences":sum(v["reviewed_replacements"] for v in output.values()),
+        "private_f4_bytes":sum(v["private_f4_bytes"] for v in output.values()),
+        "verified_original_count":verified_all_count
+    }))
+    return output
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--source-root",type=Path,required=True)
+    p.add_argument("--export-root",type=Path,required=True)
+    p.add_argument("--staged-root",type=Path,required=True)
+    p.add_argument("--reference-manifest",type=Path,required=True)
+    p.add_argument("--output-root",type=Path,required=True)
+    p.add_argument("--verify-all-originals",action="store_true")
+    a=p.parse_args()
+    pack(a.source_root,a.export_root,a.staged_root,a.reference_manifest,
+         a.output_root,verify_all=a.verify_all_originals)
+    return 0
+
+
+if __name__=="__main__":
+    raise SystemExit(main())

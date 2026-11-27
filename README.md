@@ -79,6 +79,32 @@ existing stage command, but compound structures, unknown encodings and
 binary UI assets are never rewritten by this pipeline. Never treat a
 candidate-only field suggestion as safe for direct replacement.
 
+## Verified private F4 re-encoding (not installed)
+
+The separate tools/nzqq_f4_codec.py implements deterministic F4 encoding
+with the original size prefix, zlib level 6, zero block padding, and AES-128.
+All **405 successfully decoded source files** (382 TGame, 23 Engine)
+re-encoded byte-for-byte identically. The original preserved decoder remains
+unchanged.
+
+Only reviewed **simple INI** replacements can be packed by
+tools/pack_private_f4.py. It verifies all source/export/staging hashes,
+recomputes each plaintext edit from the accepted glossary, confirms the
+unchanged source F4 roundtrip, and reopens each private encrypted output.
+The output must be a *new empty directory*, not the game installation. The
+private encoding command currently requires OpenSSL on Linux/macOS.
+
+Once the plaintext staging tree has been generated separately:
+
+    python tools/pack_private_f4.py --source-root "$SRC/TGame" --export-root "$OUT/TGame" --staged-root local/v155-staged/TGame --reference-manifest versions/v155/manifest.json --output-root local/v155-private-F4/TGame --verify-all-originals
+
+The actual verified private output on the Linux server is under
+local/v155-f4-private-packed-verified/, with 134 TGame files and four
+Engine files. These files have **NOT** been installed or gameplay-tested.
+The packer neither writes nor attempts to apply to a Windows client.
+Do not treat this test package as a release or as proof that an updated
+live client will accept modified localization files.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:
@@ -132,8 +158,10 @@ replacements in four Engine files; source hashes still match. See
 reports/v155-f4-coverage.json for metadata-only details.
 
 The Linux game copy, installed Windows client and original F4 inputs were
-not patched. This workflow does not re-encrypt F4 resources or install
-changes into the client. In-game UI QA, binary UI extraction, remaining
+not patched. Private F4 re-encoding passed byte-for-byte source roundtrip
+and decoded-output verification; 134 TGame and four Engine files were
+prepared in isolated, ignored staging only. No client installation or
+gameplay test was attempted. In-game UI QA, binary UI extraction, remaining
 translations and a v155 release tag are still outstanding.
 
 Do not commit game files, decrypted resource contents, plaintext exports,

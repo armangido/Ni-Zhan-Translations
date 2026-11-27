@@ -46,7 +46,9 @@
 - Read-only compound field inventory: 83,074 Chinese-bearing occurrences, including 61,994 with existing translation suggestions, 52 numeric-review suggestions and 21,028 missing. These are **not** safely rewritable by the simple INI parser.
 - Reviewed **158 additional exact-source mappings** for UI texts, messages, game terms and model-duration labels. Provenance is in reports/v155-new-mapping-provenance.json.
 - Prepared private deduplicated TGame review queue: **19,757 distinct** missing/review entries, including **2,772** localization/UI priority phrases. Engine editor-only text remains a separate workstream.
-- Read-only staging of the separate plaintext **export only**: 134 TGame files with 29,943 validated replacements; four Engine files with 112 replacements. All unmodified plaintext-export source hashes revalidated. Original game assets untouched.
+- Read-only staging of the separate plaintext **export only**: 134 TGame files with 29,943 validated replacements; four Engine files with 112 replacements. All unmodified plaintext-export source hashes revalidated.
+- Verified private F4 encoder: all 382 decoded TGame F4 sources and 23 decoded Engine F4 sources re-encode byte-for-byte to the original encrypted files (405/405 exact matches).
+- Re-encoded the 134 TGame plaintext replacements and four Engine plaintext replacements into an isolated, Git-ignored private F4 staging tree under local/v155-f4-private-packed-verified/. Every candidate was reopened and verified against the accepted plaintext glossary. **No game installation files were written.**
 - Historical context audit against actual plaintext proposes **22** supplemental v141-v151 mappings; **119** remain unresolved. Proposals are inactive pending QA.
 - Full extraction and candidate counts are in metadata-only reports/v155-f4-coverage.json. Source/translation working files remain ignored under local/.
 
@@ -55,7 +57,7 @@
 - 19,757 unique TGame review entries still lack complete, accepted English mappings or fail strict format requirements. This is the actual new localization queue, not an inferred historical glossary percentage.
 - Eight original F4 containers fail decoder integrity checks; two decoded files are not strict plaintext. No guesses or lossy rewrites are used for them.
 - Structured compound records and 428 binary UI assets are not rewritten; safe support needs format-specific handling and tests.
-- F4 re-encoding/client installation is not implemented or approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
+- Isolated F4 re-encoding works for validated, simple INI replacements only; no Windows client deployment or gameplay test is approved. No in-game visual verification, Windows client patch, v155 release tag or merge to main.
 
 ## Resume
 
@@ -65,8 +67,9 @@ then the gameplay/item queue. Preserve exact Chinese source keys and formatting;
 validate each reviewed translation against the original exported value. Use
 tools/nzqq_tr.py diff and read-only staging for checks.
 
-Only after a verified installation path exists and the owner explicitly
-approves applying to the client should actual game files be changed. Verify
-backup and restoration before any release QA.
+The private encrypted staging set is available for a future controlled
+integration test, but not installed. Only after explicit owner approval and a
+verified backup/restore plan should any live client files be changed.
+Never bypass client integrity or anti-cheat protections.
 
 The original handoff remains the scope and safety reference.
