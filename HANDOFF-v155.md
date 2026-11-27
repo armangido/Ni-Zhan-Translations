@@ -18,6 +18,21 @@ Date: 2026-11-27. Owner approved this design in chat with Claude.
 | v154 mappings | `translations/English-Translations-v72-part-01..05.json` (21,083 exact-phrase mappings), `translations/item-name-glossary-v72.json` (18,694), `translations/armory-store-menu-v39.json`, `translations/ui-*.json` (v107–v139 reviewed UI data), `translations/patches/` (per-target-file records) |
 | v154 F4 INI codec | inside `tools/legacy-installers/v72/nzqq_chatgpt_catalog_translation_v72.py` (port the codec, not the script) |
 
+## Working mode — DO NOT STOP BETWEEN STEPS (owner request)
+
+The owner is tired of typing "continue". Rules for the agent:
+
+- Work through Steps 1→5 **in one go**. After finishing a step, start the next
+  one immediately. Do not end your turn to report progress or ask "shall I continue?".
+- Batch large work yourself (e.g. glossary split, extraction of many files);
+  do not stop after each batch.
+- Only stop when: (a) everything in Steps 1–5 that can be done offline is done,
+  (b) you need the owner to run something on the Windows PC or check in-game,
+  or (c) a hard rule below would be broken (e.g. `apply` on the real client
+  needs owner approval). Then give ONE short summary with exactly what you need.
+- If output gets long, write it to files and keep going instead of pausing.
+- Commit + push after each finished step so progress is saved, then continue.
+
 ## Hard rules
 
 - **Never commit game files**: no UPK/GFX/EXE, no decrypted INIs, no whole config files. Only mappings + hashes.
