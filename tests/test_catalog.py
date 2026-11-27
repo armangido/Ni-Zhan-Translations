@@ -2,7 +2,8 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
-from formats import catalog
+from formats import catalog, ini
+import nzqq_tr as tr
 
 class CatalogTests(unittest.TestCase):
     def doc(self,*entries):
@@ -30,4 +31,40 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(ValueError): catalog.translate(self.doc(row,row),"v999",{}, {})
         with self.assertRaises(ValueError): catalog.translate(self.doc(row),"v998",{}, {})
         with self.assertRaises(ValueError): catalog.translate(self.doc({"id":"a","source":"取消","file":"a"}),"v999",{}, {})
+    def test_literal_percent_and_named_placeholders(self):
+        self.assertIsNone(catalog.assess("掉率50％","Drop rate 50%"))
+        self.assertEqual(catalog.assess("掉率50%","Drop rate 50"),"format_tokens")
+        self.assertEqual(ini.TOKEN.findall("%nCount%NZ"),["%nCount%"])
+        self.assertEqual(catalog.assess("需要%nCount%点","Requires %nPoints% points"),"format_tokens")
+        self.assertEqual(ini.TOKEN.findall("%s%后无敌%d秒"),["%s","%","%d"])
+        self.assertEqual(catalog.assess("敌人血量低于%s%后，无敌%d秒","Invulnerable for %d seconds below %s% HP"),"format_tokens")
+        self.assertIsNone(catalog.assess("0.1%~0.35%奖励","Reward rate 0.1%-0.35%"))
+    def test_numeric_width_and_grouping(self):
+        self.assertIsNone(catalog.assess("１００００次","10,000 times"))
+        self.assertEqual(catalog.assess("１００００次","1,000 times"),"numbers")
+        self.assertEqual(catalog.assess("2级增加1次","Adds 1 use at level 2"),"numbers")
+    def test_reviewed_exact_pair(self):
+        src="第七天"; en="Day 7"
+        doc=self.doc({"id":"a","source":src,"validation":"untrusted input"})
+        result=catalog.translate(doc,"v999",{src:en},{},numeric_reviews={src:en})
+        self.assertEqual(result["entries"][0]["validation"],"reviewed_numeric_equivalence")
+        self.assertEqual(result["entries"][0]["english"],en)
+        result=catalog.translate(doc,"v999",{src:"Day 8"},{},numeric_reviews={src:en})
+        self.assertEqual(result["entries"][0]["state"],"review")
+        self.assertNotIn("validation",result["entries"][0])
+        self.assertEqual(catalog.translate(self.doc({"id":"b","source":"奖励%s"}),"v999",{"奖励%s":"Reward 1"},{},numeric_reviews={"奖励%s":"Reward 1"})["entries"][0]["state"],"review")
+    def test_structured_itemtext_only(self):
+        src='[{"ItemText":"取消","Status":0,"Index":1}]'
+        en='[{"ItemText":"Cancel","Status":0,"Index":1}]'
+        self.assertIsNone(catalog.assess(src,en))
+        self.assertEqual(catalog.assess(src,en.replace('"Status":0','"Status":1')),"structured_json")
+        self.assertEqual(catalog.assess(src,en.replace('"Index":1','"Index":true')),"structured_json")
+        self.assertEqual(catalog.assess(src,en.replace('"Status":0','"Status": 0')),"structured_json")
+    def test_published_numeric_review_ledger(self):
+        d,_=tr.dictionary()
+        rows=tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")
+        self.assertEqual(len({r["source"] for r in rows}),len(rows))
+        for row in rows:
+            self.assertEqual(d[row["source"]],row["english"])
+            self.assertEqual(catalog.assess(row["source"],row["english"]),"numbers")
 if __name__=="__main__": unittest.main()

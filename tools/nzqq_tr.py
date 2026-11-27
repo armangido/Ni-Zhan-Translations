@@ -151,7 +151,15 @@ def main():
         if args.input.resolve()==args.output.resolve() or args.output.exists():
             raise ValueError("catalog output must be a new separate file")
         glossary,bindings=dictionary()
-        result=catalog.translate(load(args.input),args.version,glossary,bindings,bind_candidates.candidates())
+        numeric_reviews={}
+        for row in load(ROOT/"overrides/content-reviewed-numbers.json"):
+            source,target=row["source"],row["english"]
+            if source in numeric_reviews:
+                raise ValueError("duplicate numeric review")
+            if glossary.get(source)!=target:
+                raise ValueError("stale numeric review: "+source)
+            numeric_reviews[source]=target
+        result=catalog.translate(load(args.input),args.version,glossary,bindings,bind_candidates.candidates(),numeric_reviews)
         result["input_sha256"]=filehash(args.input)
         if args.todo_only:
             result["entries"]=[r for r in result["entries"] if r["state"] not in ("covered","not_chinese")]

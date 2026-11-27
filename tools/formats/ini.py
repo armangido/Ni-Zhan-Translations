@@ -7,7 +7,7 @@ from dataclasses import dataclass
 HAN = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
 SECTION = re.compile(r"^\s*\[([^\]]+)\]\s*(?:[;#].*)?$")
 ENTRY = re.compile(r"^([ \t]*[A-Za-z_][\w.\[\]()+-]*[ \t]*=[ \t]*)(.*?)([ \t]*)$")
-TOKEN = re.compile(r"""<[^<>]*>|\{[^{}\r\n]+\}|%(?:\d+\$)?[-+#0-9.*]*[A-Za-z%]|\$[^$\r\n]+\$|\\(?:u[0-9A-Fa-f]{4}|[A-Za-z\\"\x27])|@@|(?<![A-Za-z0-9_])(?:RePlaceName\d*|NickName|TeamName)(?![A-Za-z0-9_])""")
+TOKEN = re.compile(r"""<[^<>]*>|\{[^{}\r\n]+\}|%[A-Za-z_][A-Za-z0-9_]+%|%%|(?<!\d)%(?:\d+\$)?[-+#0-9.*]*(?:hh|ll|[hlLzjt])?[diuoxXfFeEgGaAcspn]|%|％|\$[^$\r\n]+\$|\\(?:u[0-9A-Fa-f]{4}|[A-Za-z\\"\x27])|@@|(?<![A-Za-z0-9_])(?:RePlaceName\d*|NickName|TeamName|KickReason|KickCount|KickPlayerCount|TaskName)(?![A-Za-z0-9_])""")
 NUMBER = re.compile(r"(?<![A-Za-z0-9])\d+(?:\.\d+)?(?!\d)")
 STRUCTURAL = re.compile(r'[\r\n\x00]')
 @dataclass(frozen=True)

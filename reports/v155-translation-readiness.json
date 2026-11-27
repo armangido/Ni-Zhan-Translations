@@ -2,10 +2,14 @@
   "candidate_target_formats": {
     "f4_container": 141
   },
+  "catalog_review_remaining": 173,
+  "catalog_reviewed_numeric": 207,
+  "catalog_strict_pass": 37259,
   "glossary_count": 37639,
+  "historical_content_repairs": 88,
   "note": "No v155 strings extracted; historical candidates not active bindings.",
-  "structural_pass": 35818,
-  "structural_review": 1821,
+  "structural_pass": 35903,
+  "structural_review": 1736,
   "supplemental_candidates": 142,
   "unique_supplemental_selectors": 141
 }

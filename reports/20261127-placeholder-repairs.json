@@ -1,0 +1,706 @@
+[
+  {
+    "english": "<br/>  Check in again tomorrow to receive item rewards!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Next time you sign in, you can get rewards!",
+    "remaining_reason": null,
+    "source": "<br/>  明天再次签到就可以拿到道具奖励啦！"
+  },
+  {
+    "english": "<br> 3. Legendary (Orange), Epic (Purple), Uncommon (Blue), and Rare (Green) drop rates are 0.1%~0.35%/0.25%~2%/4.25%/3.5%, respectively.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "<br> 3. Legendary (Orange), Epic (Purple), Uncommon (Blue), and Rare (Green) drop chances: 0.1%-0.35%, 0.25%-2%, 4.25%, and 3.5%, respectively.",
+    "remaining_reason": null,
+    "source": "<br> 3、奖池中传说（橙色）/史诗（紫色）/罕见（蓝色）/稀有（绿色）奖励获取概率分别为0.1%~0.35%/0.25%~2%/4.25%/3.5%"
+  },
+  {
+    "english": "<br>More years will be added in future. Stay tuned.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "More years will be added in the next update, stay tuned.",
+    "remaining_reason": null,
+    "source": "<br>续会有更多年份加入，敬请期待"
+  },
+  {
+    "english": "<br>(Win a ranked match to earn 10 extra points.)",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "(Bonus 10 points for winning the ranked match)",
+    "remaining_reason": null,
+    "source": "<br>（天梯赛胜利可额外获得10点）"
+  },
+  {
+    "english": "<br>(You did not participate during the event's match period and cannot claim rewards.)",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "(You were not counted during the match time, so you cannot receive any rewards)",
+    "remaining_reason": null,
+    "source": "<br>（您未在比赛时间计入比赛，无法获得奖励）"
+  },
+  {
+    "english": "NickName was vote-kicked from the room for \\\"KickReason\\\".",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "NickName was voted out of the room for \"KickReason\".",
+    "remaining_reason": null,
+    "source": "NickName因\\\"KickReason\\\"而被投票踢出房间"
+  },
+  {
+    "english": "NickName is subject to a vote for \\\"KickReason\\\" (KickCount/KickPlayerCount).",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "NickName was voted on for \"KickReason\" (KickCount/KickPlayerCount)",
+    "remaining_reason": null,
+    "source": "NickName因\\\"KickReason\\\"而被投票（KickCount/KickPlayerCount）"
+  },
+  {
+    "english": "NickName was kicked from the game for \\\"KickReason\\\" (KickCount/KickPlayerCount).",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "NickName was kicked for \"KickReason\" (KickCount/KickPlayerCount)",
+    "remaining_reason": null,
+    "source": "NickName因\\\"KickReason\\\"被踢出游戏（KickCount/KickPlayerCount）"
+  },
+  {
+    "english": "NickName has been removed from the room for \\\"KickReason\\\".",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "NickName was removed from the room for \"KickReason\".",
+    "remaining_reason": null,
+    "source": "NickName已因\\\"KickReason\\\"被请出房间"
+  },
+  {
+    "english": "[$PlayerName1$] claimed the rescue bounty posted by [$PlayerName2$], worth $RewardNum$ pieces of cheese.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "[$PlayerName1$] claimed the rescue bounty of $RewardNum$ pieces of cheese posted by [$PlayerName2$].",
+    "remaining_reason": null,
+    "source": "[$PlayerName1$]获得了[$PlayerName2$]发布$RewardNum$个奶酪的救援悬赏"
+  },
+  {
+    "english": "A commemorative ring from the \\\"XEON\\\" band, designed by its members and distributed to their enthusiastic fans.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "An official ring designed by the members of the XEON band and distributed to their fans. A collectible memento of the group.",
+    "remaining_reason": null,
+    "source": "\\\"XEON\\\"乐团的周边指环，由团员们自行进行设计，并发放给热情的粉丝们，非常具有纪念价值。"
+  },
+  {
+    "english": "A \\\"Versatile-type\\\" hero. When the knight's blade rusts and the saint's prayers fail, only illusion remains the eternal truth.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Versatile-type hero. When knights' blades rust and saints' prayers fail, only illusion remains eternal.",
+    "remaining_reason": null,
+    "source": "\\\"万象型\\\"英雄。当骑士的剑刃生锈，当圣女的祷言失效，唯有'虚妄'是永恒的真理。"
+  },
+  {
+    "english": "A \\\"Versatile-type\\\" hero. Irises sway in the wind, heralding her harvest of souls. She moves so swiftly that even death cannot catch her shadow.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Versatile-type hero. Irises sway in the wind, heralding her harvest of souls. She moves so swiftly that even death cannot catch her shadow.",
+    "remaining_reason": null,
+    "source": "\\\"万象型\\\"英雄。鸢尾花在风中摇曳，便是她收割灵魂的序曲。快到极致，便是连死亡都无法捕捉的幻影。"
+  },
+  {
+    "english": "\\\"Will frozen enemies crumble into ash under lightning, or will their charred bodies remain sealed in icy tombs?\\\" Wear this helmet to become the tyrant of silence and thunder. All within your sight shall submit.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "'Should frozen enemies shatter to ash under lightning, or lightning-charred bodies be sealed forever in icy tombs?' Wear this helmet to command the twin forces of silence and thunder. All who meet your gaze must submit.",
+    "remaining_reason": null,
+    "source": "\\\"让敌人冻僵的躯体在雷光中崩散成灰，还是让雷击的焦尸永远封存于冰晶墓碑？\\\"戴上这顶战盔，才能成为主宰寂静与轰鸣的双极暴君。目之所及，无不臣服。"
+  },
+  {
+    "english": "From a young chef to the strawberry-sweet owner of a mobile dessert shop! With raspberry jam on her fingers, Xiaorou says \\\"Make everything sweet~\\\", and even failed batter turns into a three-layer cake. Rumor has it that anyone who tries her special starry bubble tea sprouts little pink clouds above their head.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Xiaorou has gone from a young chef to the owner of a sweet dessert shop. When she says, Make everything sweeter, even ruined batter becomes cake! Her special starry bubble tea reportedly creates pink clouds.",
+    "remaining_reason": null,
+    "source": "从小小厨娘蜕变成像新鲜草莓般甜美的移动甜品屋主人！手指沾着树莓果酱，当小柔念出\\\"要变得甜甜的哦~\\\"，连失败的面糊都会自动变成三层夹心蛋糕。据说尝过她特调星空啵啵茶的人，头顶都会冒出粉红小云朵？"
+  },
+  {
+    "english": "You were vote-kicked from the room for \\\"KickReason\\\".",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "You were vote-kicked from the room for \"KickReason\".",
+    "remaining_reason": null,
+    "source": "你因\\\"KickReason\\\"而被投票踢出房间"
+  },
+  {
+    "english": "At {RewardTime}, you completed the {ActName} event and received {Reward}.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "You completed the {ActName} event at {RewardTime} and received {Reward}.",
+    "remaining_reason": null,
+    "source": "你在{RewardTime}完成了{ActName}活动，获得了{Reward}。"
+  },
+  {
+    "english": "Bunny's exclusive M1911. \\\"Shh! My carrot tells secrets~\\\" Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make every enemy laugh before they fall!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "An M1911 made for Bunny. Beware of her tattletale carrot! Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make enemies laugh before they fall.",
+    "remaining_reason": null,
+    "source": "兔兔专属M1911，\\\"嘘！我的胡萝卜可是会告密的～\\\" 兔爪握把专挠战场笑点，兔耳瞄具能自动锁定哭丧脸，兔兔准则第一条：让所有敌人笑着躺平！"
+  },
+  {
+    "english": "Bunny's exclusive SCAR. \\\"Shh! My carrot tells secrets~\\\" Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make every enemy laugh before they fall!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A SCAR made for Bunny. Beware of her tattletale carrot! Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make enemies laugh before they fall.",
+    "remaining_reason": null,
+    "source": "兔兔专属SCAR，\\\"嘘！我的胡萝卜可是会告密的～\\\" 兔爪握把专挠战场笑点，兔耳瞄具能自动锁定哭丧脸，兔兔准则第一条：让所有敌人笑着躺平！"
+  },
+  {
+    "english": "Bunny's exclusive smoke grenade. \\\"Shh! My carrot tells secrets~\\\" Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make every enemy laugh before they fall!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A smoke grenade made for Bunny. Beware of her tattletale carrot! Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make enemies laugh before they fall.",
+    "remaining_reason": null,
+    "source": "兔兔专属烟雾弹，\\\"嘘！我的胡萝卜可是会告密的～\\\" 兔爪握把专挠战场笑点，兔耳瞄具能自动锁定哭丧脸，兔兔准则第一条：让所有敌人笑着躺平！"
+  },
+  {
+    "english": "Bunny's exclusive flashbang. \\\"Shh! My carrot tells secrets~\\\" Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make every enemy laugh before they fall!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A flashbang made for Bunny. Beware of her tattletale carrot! Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make enemies laugh before they fall.",
+    "remaining_reason": null,
+    "source": "兔兔专属闪光弹，\\\"嘘！我的胡萝卜可是会告密的～\\\" 兔爪握把专挠战场笑点，兔耳瞄具能自动锁定哭丧脸，兔兔准则第一条：让所有敌人笑着躺平！"
+  },
+  {
+    "english": "Bunny's exclusive high-explosive grenade. \\\"Shh! My carrot tells secrets~\\\" Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make every enemy laugh before they fall!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A high-explosive grenade made for Bunny. Beware of her tattletale carrot! Rabbit-paw grips and bunny-ear sights bring playful chaos to the battlefield. Bunny's first rule: make enemies laugh before they fall.",
+    "remaining_reason": null,
+    "source": "兔兔专属高爆雷，\\\"嘘！我的胡萝卜可是会告密的～\\\" 兔爪握把专挠战场笑点，兔耳瞄具能自动锁定哭丧脸，兔兔准则第一条：让所有敌人笑着躺平！"
+  },
+  {
+    "english": "A token of the Faceless Seat in the Primordial Memory Court. The phantom has a thousand faces, yet no face of its own. Experiences shape personality, and status shapes thought. Everyone wears a \\\"mask\\\" they cannot remove; put it on and take it off, play its role and step outside it! Effects depend on how many characters you own. [Passive: Thousand Faces] Owning more characters increases transformation bonuses in stages for \\\"Costume Ball\\\" and increases the damage of \\\"Forced Smile\\\". [Right-Click: Forced Smile] Throw masks in a forward cone. They stick to monsters on hit and explode after a delay, dealing area damage. [V: Costume Ball] Create a temporary mask-changing booth ahead. Enter and press Y when prompted to disguise yourself as a random other player in the room, copying appearance only, not their skills or attributes. Gain higher maximum HP, movement speed and resistance to hit-induced slowing for a limited number of hits, until death. Letting the prompt time out counts as rejection. Rejection prevents transformation in the same booth. Transformations have a cooldown. Out in the world, your identity is yours to claim, if you can keep up the act.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A token of the Faceless Seat in the Primordial Memory Court, representing identities forged by experience. Its effects depend on how many characters are owned. [Passive: Thousand Faces] More owned characters boost the transformation stats of Costume Ball and the damage of Forced Smile in stages. [Right: Forced Smile] Throw adhesive masks in a forward cone; they stick to monsters and explode after a delay, dealing AOE. [V: Costume Ball] Summon a temporary mask-changing booth. Enter and press Y when prompted to disguise yourself as a random player in the room, copying only appearance, not skills or stats. You gain higher max HP, movement speed and protection against being slowed by a limited number of hits until death. Ignoring the prompt rejects it; refusal prevents further disguise at the same booth. There is a cooldown between transformations.",
+    "remaining_reason": null,
+    "source": "原初忆庭中无貌席位的象征物。幻身千面，本自无貌，环境经历塑造人格，身份地位改变思想。人人都摘不下\\\"面具\\\"，戴上它，同时摘下它，扮演它，一并抽离它！其效果随玩家拥有角色数量变化。 【被动-幻身千面】：拥有角色越多，变身增益越强——分档提升\\\"换装舞会\\\"的变身属性，并提高\\\"强颜欢笑\\\"的伤害。 【右键-强颜欢笑】：向前方扇形范围掷出数张假面，命中怪物即吸附其上，延时引爆，造成范围伤害——给脸要不要？ 【V键-换装舞会】：在前方生成存在一段时间的假面试衣间，进入范围后依提示按Y键戴上假面。换装成功后将随机变身为同房间另一玩家的外观（仅替换外观，不获得对应玩家的技能与属性），并获得血量上限、移速提升与受击不减速次数，效果持续至玩家死亡。提示超时默认拒绝；拒绝后无法在同一试衣间内变身；两次变身存在冷却间隔。——出门在外，身份是自己给的，只要你能兜得住。"
+  },
+  {
+    "english": "On hit, enemies within a radius of $Parms1$ take $Parms2$% splash damage.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "On hit, deals $Parms2$% splash damage within a radius of $Parms1$.",
+    "remaining_reason": null,
+    "source": "命中后对范围半径为$Parms1$的敌方造成$Parms2$%溅射伤害"
+  },
+  {
+    "english": "Sacred Crown series pet. Shedding her abyssal defiance, Violet Flame Phantom finds new life in light and music. Her deadly flames are sealed inside her turntable: instead of violet flames from her tail, her fingers send shimmering sound waves across the DJ deck. Her cat ears twitch, and her neon wings are the \\\"tamed\\\" form of her former shadow wings. Each scratch is a harmless prank; rhythm is her blade, sweeping enemies into a neon electronic carnival. Still wicked, gentle and playful, she performs a fiery feline solo just for you.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Sacred Crown series pet. Violet Flame Phantom has found new life in light and music. She stores her deadly flames inside a turntable, trading violet fire for shimmering sound waves. Her cat ears twitch, and her new neon wings tame the old shadows. Each DJ scratch becomes a harmless prank and a weapon of rhythm against enemies. Still playful and mischievous, she performs this fiery cat-themed solo just for you.",
+    "remaining_reason": null,
+    "source": "圣冕系列宠物。褪去深渊桀骜，紫焰魅影在光与声中觅得新生。致命火焰被她封入唱盘——尾尖不再喷射紫焰，十指滑过DJ台，便溅起粼粼音波。猫耳轻颤，背后霓翼是暗影双翼的\\\"驯化\\\"之形。每一记打碟，都是无伤大雅的小恶作剧：她以律动为刃，把来犯之敌卷入这场霓虹电音的狂欢。亦邪亦柔，她仍是那个爱嬉闹的紫焰魅影，只为你献上一曲炽热喵音Solo。"
+  },
+  {
+    "english": "In the top-secret laboratory of the \\\"Deep Space Observatory\\\", chief astrophysicist Dr. Albert led the seven-year \\\"Stardust Fusion Project\\\". His team extracted quantum-entangled particles from a neutron-star fragment that fell in Antarctica and used a particle collider to combine them with the armor's nanocoating at the molecular level. An unexpected cosmic resonance produced moving spiral-galaxy light patterns on its surface. At night, the armor projects the seasonal star map. Observatory records show that this closely matches ancient Mayan legends of \\\"Star Armor\\\", suggesting humanity may have unwittingly recreated lost extraterrestrial technology.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "In the top-secret Deep Space Observatory laboratory, chief astrophysicist Dr. Albert led the seven-year Stardust Fusion Project. The team extracted quantum-entangled particles from a neutron-star fragment found in Antarctica and used a particle accelerator to combine them at the molecular level with the nanocoating of this armor. An unexpected cosmic resonance produced moving spiral-galaxy light patterns on its surface, projecting the seasonal night sky after dark. Observatory archives link this phenomenon to ancient Mayan legends of Star Armor, suggesting that lost alien technology may have been rediscovered.",
+    "remaining_reason": null,
+    "source": "在\\\"深空观测站\\\"的绝密实验室中，首席天体物理学家阿尔伯特博士带领团队进行了长达七年的\\\"星尘融合计划\\\"。他们从坠落在南极洲的中子星碎片中提取出具有量子纠缠特性的星尘粒子，通过粒子对撞机将其与战甲的纳米涂层进行分子级重组。实验过程中意外触发了某种宇宙共振现象，使得战甲表面产生了类似银河系旋臂的动态光纹。战甲会在夜间投射出当季星空图。观测站内部档案显示，这种现象与古代玛雅文明记载的\\\"星甲\\\"传说高度吻合，暗示着人类可能无意中重现了失落的外星科技。"
+  },
+  {
+    "english": "Within {Time}s, reach {Target}.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Reach {Target} within {Time}s",
+    "remaining_reason": null,
+    "source": "在{Time}s内到达{Target}"
+  },
+  {
+    "english": "Orpheus: \\\"The soft, scaleless skin shed by a time-rift serpent, the ever-changing magical eye of a subspace demon lord, and the crystal core of a commonplace large colorless slime... The powers of legendary and mythical creatures must be united through the core of such a lowly monster. Alchemy truly is wonderful.\\\" [Displaced Teleport] Invite a targeted ally to swap positions. If accepted, both immediately swap and trigger a spatial shockwave at the swap locations. The ally must respond within 3 seconds; carrying the same weapon counts as automatic acceptance. [Space-Time Compression] While the candle flickers, record the player's movement in four directions and attack commands. When casting ends, replay those commands in sequence at increased speed. [Color] Male and female characters display different colors.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Orpheus describes alchemy that combines the shed skin of a space-time serpent, the changing eye of a subspace demon lord and a colorless slimes core to unite mythical powers. [Displaced Teleport] Invite a targeted ally to switch locations. If accepted, both swap places and release a spatial shockwave at each location. The ally must respond within 3 seconds; if they also carry this weapon, acceptance is automatic. [Space-Time Compression] While the candle burns, record the players movement in four directions and attacks; after casting, replay the recorded commands in accelerated sequence. [Color] Male and female characters display different colors.",
+    "remaining_reason": null,
+    "source": "奥菲斯：\\\"时隙魔蛇褪下的无鳞软皮、亚空间恶魔主宰那枚不断变色的魔眼，以及一只随处可见的大型无色史莱姆的晶核……传说与神话生物的力量，竟必须经由这种低等魔物的晶核作为核心来统合。炼金术真是奇妙啊。\\\" 错位传送：向瞄准的友方玩家发起换位邀请。若对方接受，则双方立即互换位置，并在换位点触发一次空间震爆。受邀玩家需在 3 秒内作出回应；若其同样携带该武器，则视为强制接受邀请。时空压缩：在烛火摇曳期间记录玩家的四方向移动与攻击指令，并于吟唱结束后，以加速状态依次代行先前预输入的全部指令。炫色：男女角色分别显示不同颜色。"
+  },
+  {
+    "english": "She splashes a handful of water, her laughter startling sparrows from beneath the eaves: \\\"Still hiding? In this pool, that's not up to you.\\\"",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "She splashes a handful of water, startling birds from beneath the eaves: Still hiding? You cannot escape me in this pool.",
+    "remaining_reason": null,
+    "source": "她扬手泼起一捧水，笑声惊飞了檐下的雀：\\\"还躲？这池子里，可由不得你。\\\""
+  },
+  {
+    "english": "She rises and looks back, golden feathers sweeping the chessboard: \\\"I'll count this round as your win. Next time, I'll collect it all with interest.\\\"",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "She rises and looks back, golden feathers sweeping the chessboard: You can have this game. Next time I will collect everything you owe.",
+    "remaining_reason": null,
+    "source": "她起身回望，金羽扫过棋枰：\\\"这局先记你赢。下次——连本带利讨回来。\\\""
+  },
+  {
+    "english": "She lies beside the pool with her feet raised, grinning as if she has stolen honey: \\\"What are you looking at? Come in. The water isn't hot.\\\"",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "She lies beside the pool, kicking her feet and grinning mischievously: What are you staring at? Come in, the water is warm.",
+    "remaining_reason": null,
+    "source": "她趴在池边翘起双脚，笑得像偷吃了蜜：\\\"看什么？下来呀，水不烫。\\\""
+  },
+  {
+    "english": "She kneels in the middle of the chessboard, her finger to her lips: \\\"Guess whether the next piece to be captured is you.\\\"",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "She kneels over the chessboard with a finger to her lips: Guess which piece will be captured next. Could it be yours?",
+    "remaining_reason": null,
+    "source": "她跪坐在棋盘中央，指尖抵着唇：\\\"猜猜看，下一枚被吃掉的棋子，是不是你？\\\""
+  },
+  {
+    "english": "Peacock feathers cradle her half-asleep afternoon. Hearing your footsteps, she barely bothers to raise an eyelid: \\\"Oh, it's you.\\\"",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Peacock feathers cradle her half-asleep afternoon. Hearing your footsteps, she does not even raise an eyelid: Oh, it is you.",
+    "remaining_reason": null,
+    "source": "孔雀羽枕着她半梦半醒的午后。听见你的脚步，她连眼皮都懒得抬：\\\"是你啊。\\\""
+  },
+  {
+    "english": "You have checked in <font color='#ff8b82'>$AccumDays$</font> times. Check in tomorrow to receive\\n<font color='#ff8b82'>$ConstNum$</font> Monthly Vouchers, plus <font color='#ff8b82'>$AccumNum$</font> extra Monthly Vouchers for cumulative check-ins tomorrow.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "You have checked in <font color='#ff8b82'>$AccumDays$</font> times. Check in tomorrow to receive <font color='#ff8b82'>$ConstNum$</font> Monthly Vouchers.\\nYour accumulated check-ins will also award <font color='#ff8b82'>$AccumNum$</font> extra Monthly Vouchers.",
+    "remaining_reason": null,
+    "source": "已累计签到<font color='#ff8b82'>$AccumDays$</font>次，明日签\\n到可获得<font color='#ff8b82'>$ConstNum$</font>月券，明日累计签到可额外获得<font color='#ff8b82'>$AccumNum$</font>月券"
+  },
+  {
+    "english": "You have checked in <font color='#ff8b82'>$AccumDays$</font> times. This check-in awards\\n<font color='#ff8b82'>$ConstNum$</font> Monthly Vouchers, plus <font color='#ff8b82'>$AccumNum$</font> extra Monthly Vouchers for cumulative check-ins.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "You have checked in <font color='#ff8b82'>$AccumDays$</font> times. This check-in awards <font color='#ff8b82'>$ConstNum$</font> Monthly Vouchers.\\nCumulative check-ins grant <font color='#ff8b82'>$AccumNum$</font> more Monthly Vouchers.",
+    "remaining_reason": null,
+    "source": "已累计签到<font color='#ff8b82'>$AccumDays$</font>次，本次签\\n到可获得<font color='#ff8b82'>$ConstNum$</font>月券，本次累计签到可额外获得<font color='#ff8b82'>$AccumNum$</font>月券"
+  },
+  {
+    "english": "A whip for motivating nearby clever workers. Don't run! Feel this loving encouragement! [Right-Click: Powerful Lash] Charges recover over time, storing up to 6 uses. Tap to expend 1; hold for repeated lashes. Each strike deals heavy damage to monsters in a forward cone. [Powerful Lash: Encouragement] Hitting an ally adds 1 stack of \\\"Encouragement\\\". Repeated hits within a short period add stacks and refresh duration. Once interrupted, the existing buff cannot be stacked, refreshed or overwritten until it expires. 1/2/3 stacks of \\\"Encouragement\\\" grant damage reduction, movement speed and attack speed respectively. [Powerful Lash: Aftershock] Hitting allies also injures them; repeated hits within a short period increase the damage. It can be lethal, so use your judgment.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A whip used to motivate nearby clever workers, with sometimes excessive enthusiasm. [Right-Click: Powerful Lash] Charges regenerate over time, storing up to 6 uses. Tap to expend 1; hold for repeated lashes, dealing heavy damage to enemies in a forward cone. [Encouragement] Hitting an ally adds 1 Encouragement stack; consecutive hits increase stacks and refresh duration. Once interrupted, the existing buff cannot be refreshed or overwritten until it expires. Stacks 1/2/3 grant damage reduction, movement speed and attack speed respectively. [Aftershock] Whip strikes also injure allied targets, and repeated hits increase that damage. It can be lethal, so lash carefully.",
+    "remaining_reason": null,
+    "source": "当你手持鞭子，目光总会不自觉地瞟向周围的“能工智人”——别跑！感受这爱的激励吧！【右键-强力鞭打】：使用次数随时间恢复，最多储存6次；点按释放1次，长按连续释放。每次抽击对前方扇形区域内的怪物造成高额伤害。【强力鞭打-激励】鞭打命中队友时，为其附加1层\\\"激励\\\"；短时间内连续命中可提高层数并刷新持续时间；一旦中断，现有增益不可叠加、刷新或覆盖，待其结束后方可重新赋予。1/2/3层\\\"激励\\\"分别提供减伤/移速提升/攻速提升。 【强力鞭打-余威】：鞭打命中队友时附带损伤，短时间内连续命中损伤递增；该损伤可能致命，请视战况斟酌抽击次数。"
+  },
+  {
+    "english": "Recording location: My Documents\\逆战\\录像",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Recording location: My Documents\\Qianzhan\\Recordings",
+    "remaining_reason": "chinese_residual",
+    "source": "录像位置：我的文档\\逆战\\录像"
+  },
+  {
+    "english": "Congratulations on your first daily matchmaking victory in <font color='#E84906'>$ModeName$</font> mode!\\nYou earned <font color='#E84906'>1000</font> GP!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Congratulations! Your first daily matchmaking victory in <font color='#E84906'>$ModeName$</font> earned you <font color='#E84906'>1000</font> GP!\\n",
+    "remaining_reason": null,
+    "source": "恭喜您完成<font color='#E84906'>$ModeName$</font>匹配模式每日首胜，\\n获得<font color='#E84906'>1000</font>GP！"
+  },
+  {
+    "english": "Congratulations! Player $PlayerName$ opened $ChestName$ and received the rare item $PropName$!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Congratulations! Player $PlayerName$ received the rare item $PropName$ from $ChestName$!",
+    "remaining_reason": null,
+    "source": "恭喜玩家$PlayerName$通过开启$ChestName$获得极品道具$PropName$!"
+  },
+  {
+    "english": "You were removed from the room for \\\"KickReason\\\" and cannot re-enter. Please follow the game rules!",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "You were removed from the room for \"KickReason\" and cannot re-enter. Please follow the game rules!",
+    "remaining_reason": null,
+    "source": "您因\\\"KickReason\\\"已被请出房间，无法再进入该房间，请您遵守游戏秩序！"
+  },
+  {
+    "english": "Your bid on 【$Name$】 for 【$Price$】 has been outbid.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Your bid of 【$Price$】 on 【$Name$】 has been outbid.",
+    "remaining_reason": null,
+    "source": "您在拍卖中对【$Name$】的出价【$Price$】已被超过"
+  },
+  {
+    "english": "You have completed the task: 《TaskName》",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "You have completed the task: <TaskName>",
+    "remaining_reason": null,
+    "source": "您已完成任务：《TaskName》"
+  },
+  {
+    "english": "Replay editing has started. Press \\\"R\\\" again to finish the clip.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Replay editing has started. Press \"R\" again to finish the clip.",
+    "remaining_reason": null,
+    "source": "您开启了录像剪辑，再次按下\\\"R\\\"完成剪辑"
+  },
+  {
+    "english": "In the National Tournament 【$MatchName$】, your team earned 【$Award$】.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Your team earned 【$Award$】 in National Tournament 【$MatchName$】.",
+    "remaining_reason": null,
+    "source": "您的队伍在全民PK【$MatchName$】中【$Award$】"
+  },
+  {
+    "english": "Xiaolian is a languid, world-weary girl in fluffy pink-violet pajamas who dreads being \\\"captured\\\" by energetic Yuzu and Xiaoxiao. Though she wears a \\\"keep away\\\" expression all day, sometimes she changes out of her slippers and gets dragged outside.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Xiaolian is a sleepy girl in pink-violet pajamas who tries to avoid lively Yuzu and Xiaoxiao. Though she looks unapproachable, they sometimes pull her outdoors.",
+    "remaining_reason": null,
+    "source": "慵懒厌世的少女小涟，总是裹着粉紫色毛绒睡衣，最怕被活力四射的柚子和筱筱\\\"捕获\\\"，虽然整天挂着\\\"生人勿近\\\"的表情，但偶尔还是会换下居家拖鞋被拽出门去。"
+  },
+  {
+    "english": "Press \\\\\\\\ to hide rankings.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Press \\\\ to hide rankings.",
+    "remaining_reason": null,
+    "source": "按\\\\\\\\键可隐藏排名"
+  },
+  {
+    "english": "Press \\\\\\\\ to hide rankings and the trap-number panel.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Press \\\\ to hide the ranking and trap-number panels.",
+    "remaining_reason": null,
+    "source": "按\\\\\\\\键可隐藏排名和陷阱数字面板"
+  },
+  {
+    "english": "When enemy health falls below %s%, enemies become invulnerable for %d seconds.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Enemies Are Invulnerable for %d Seconds When Health Falls Below %s%.",
+    "remaining_reason": null,
+    "source": "敌人血量低于%s%后，无敌%d秒"
+  },
+  {
+    "english": "Part of the Dusk Demon Hunter set: the tool backpack. With this backpack, you probably won't suffer from \\\"fear of insufficient firepower\\\" when facing vampires, right? Well... probably. Equipping it grants a brief speed boost after jumping in Zombie Hunt. Equipping the Dusk Demon Hunter badge armband and Theresa doll as well slightly increases starting HP in Zombie Hunt.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A Dusk Demon Hunter tool backpack. Jumping grants a brief speed boost in Hunting Grounds. Equip it with the Dusk Demon Hunter badge armband and Theresa doll to slightly increase starting health.",
+    "remaining_reason": null,
+    "source": "暮夜猎魔套装其之一·工具背包；背上这套工具背包，面对吸血鬼的话，大概就不会再有\\\"火力不足恐惧症\\\"了吧？嗯...大概吧......装备后，在猎场内跳跃后会短时间提供加速效果。同时装备暮夜猎魔-执徽臂章、暮夜猎魔-人偶特蕾莎时，猎场模式下初始血量略微提升。"
+  },
+  {
+    "english": "According to the vote results, NickName was not removed from the room for \\\"KickReason\\\". Please stay alert.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "The vote did not remove NickName for \"KickReason\". Please stay alert.",
+    "remaining_reason": null,
+    "source": "根据投票结果统计，NickName未因\\\"KickReason\\\"被踢出房间，请您多加留意"
+  },
+  {
+    "english": "According to the vote results, you were not removed from the room for \\\"KickReason\\\". Please continue following the game rules.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "The vote did not remove you for \"KickReason\". Continue following the game rules.",
+    "remaining_reason": null,
+    "source": "根据投票结果统计，您未因\\\"KickReason\\\"被踢出房间，轻继续遵守游戏秩序"
+  },
+  {
+    "english": "The Alliance equipment department rebuilt \\\"Alloy Twin Blades\\\" as steam-heated swords fitted with an experimental steam drive. [Passive: Scalding Twin Blades] In dual-blade form, each hit inflicts \\\"Steam Scald\\\" on monsters, dealing damage over a short time. [V: Mode Switch] Switch between dual-blade and double-headed blade forms. [Right-Click: Steam Rotor] Available only in double-headed blade form. Activate the experimental steam drive for personal flight. The unfinished propulsion system cycles between zero and peak lift at fixed intervals. Flight time depends on remaining steam; escaping hot steam continuously deals area damage. [Steam Rotor: Dash] While in \\\"Steam Rotor\\\" mode, press W to enter \\\"Rotor Dash\\\" and gain thrust. Continued movement in the same direction further boosts thrust, grants frontal block damage reduction, and changes the steam damage radius. Travel distance depends on remaining steam.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "The Alliance rebuilt Alloy Twin Blades as experimental steam-powered heated swords. [Passive: Scalding Twin Blades] Each hit in dual-blade mode inflicts Steam Scald for damage over time. [V: Mode Switch] Toggle between dual blades and a double-headed blade. [Right-Click: Steam Rotor] In double-headed mode, activate steam-driven personal flight. Lift fluctuates periodically, with flight time limited by available steam; escaping steam damages nearby enemies. [Rotor Dash] Press W while flying to gain thrust. Continued movement in one direction further boosts thrust and grants frontal damage reduction; steam damage radius changes. Dash distance is limited by steam reserve.",
+    "remaining_reason": null,
+    "source": "联盟装备部以\\\"合金双刃\\\"为基础，翻新制成装载实验性蒸汽动力装置的蒸汽热能双刀。 【被动-灼热双刀】：双刀形态下，每次命中均对怪物附加\\\"蒸汽烫伤\\\"，造成短时间持续伤害。 【V键-模式切换】：在双刀与双头刀两种形态间切换。 【右键-蒸汽旋翼】：仅双头刀形态下可用。启动实验性蒸汽动力装置，获得类单兵飞行能力；因动力系统未完善，升力以固定周期在零点与峰值间循环往复，飞行时间受蒸汽余量限制；飞行中逸散的高温蒸汽将持续造成范围伤害。 【蒸汽旋翼-突进】：\\\"蒸汽旋翼\\\"状态下按W键进入\\\"旋翼突进\\\"，获得动力加成；持续朝同一方向移动时，动力加成进一步提升，并获得前向格挡减伤效果，高温蒸汽伤害范围变化；位移距离受蒸汽余量限制。"
+  },
+  {
+    "english": "Every $num1$ seconds, restore $num2$ HP.",
+    "glossary": "items.json",
+    "original_reason": "format_tokens",
+    "previous": "Regenerate $num2$ HP every $num1$ seconds",
+    "remaining_reason": null,
+    "source": "角色每$num1$秒回复$num2$血量"
+  },
+  {
+    "english": "Backlit, her expression is hidden; only droplets running down her back into the pool are visible. She gathers her hair: \\\"The water temperature is perfect. Don't stand so far away.\\\"",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Backlit, her expression is hidden as water runs down her back. She gathers her hair: The water feels perfect. Come closer.",
+    "remaining_reason": null,
+    "source": "逆光里看不清她的表情，只看得见水珠顺着脊背滑进池里。她抬手拢发：\\\"水温正好，别站太远。\\\""
+  },
+  {
+    "english": "A weapon born when Ni Zhan's \\\"matchmaking system\\\" merged with the otherworldly meme \\\"Banana Friends\\\". [Trait: One-Time Banana Deal] Ammunition cannot be replenished. [Right-Click Stage One: Banana Shot] Consume 10 reserve rounds for a powerful single hit. Weak-point hits reduce cooldown, with greater reductions at longer range. [Right-Click Stage Two: Spin Up] If \\\"Banana Shot\\\" kills the target, gain movement speed and continuously deal damage nearby, at the cost of a longer right-click cooldown. [V: Banana Flood] Fire banana-pulp projectiles repeatedly in a cone ahead.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A weapon born when Ni Zhan's matchmaking system merged with the otherworldly meme Banana Friends. Trait - One-Time Banana Deal: ammunition cannot be replenished. Right-click Stage One - Banana Shot: consume 10 reserve rounds for a powerful single hit; weak-point hits reduce cooldown, with greater reductions at longer range. Right-click Stage Two - Spin Up: killing with Banana Shot increases movement speed and deals ongoing damage nearby, but lengthens right-click cooldown. V skill - Banana Flood: fire banana-pulp projectiles repeatedly in a cone ahead.",
+    "remaining_reason": null,
+    "source": "逆战的\\\"匹配机制\\\"混杂了域外模因\\\"蕉个朋友\\\"后具现化的产物。 【特性：一次性蕉易】：该武器无法补充弹药。 【右键一阶-颗秒】：消耗10颗备弹发动，对目标造成单次高额伤害；若命中弱点，则获得冷却缩减，距离越远，缩减越多。 【右键二阶-开转】：若\\\"颗秒\\\"击杀目标，则获得移速增幅并向四周持续造成伤害，代价是右键技能冷却时间延长。 【V技能-资本蕉灌】：向前方锥形范围连续发射蕉泥射弹。"
+  },
+  {
+    "english": "Ten years against the tide, a new chapter of battle begins. A commemorative microphone made for Ni Zhan's tenth anniversary. Press \\\"V\\\" in-game to hear a familiar song that makes you want to dance and takes you back ten years... Rumor has it that this is Jin Zhanyun's favorite melody.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Ten years against the tide, a new chapter of battle begins. A commemorative microphone made for Ni Zhan's tenth anniversary. Press 'V' in-game to hear a familiar song that makes you want to dance and takes you back ten years... Rumor has it that this is Jin Zhanyun's favorite melody.",
+    "remaining_reason": null,
+    "source": "逆行十载，战起新篇。为逆战十周年打造的专属纪念版麦克风。游戏内按下\\\"V\\\"键会有熟悉的歌声传出，让人不由自主地想要舞动身体，思绪不由飘荡回十年前......那也是传言中金战云最最喜欢的一段旋律。"
+  },
+  {
+    "english": "Her golden cup is empty, petals scattered over her. She bends her leg and raises the cup toward you: \\\"Finish this drink with your empress before you leave.\\\"",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Her golden cup is empty, petals scattered around her. Raising it toward you, she says: Finish this drink with your empress before you leave.",
+    "remaining_reason": null,
+    "source": "金杯见了底，花瓣落了满身。她勾起腿朝你举杯：\\\"陪朕喝完这一杯，再走。\\\""
+  },
+  {
+    "english": "She is not sleeping deeply on the golden couch; as soon as you enter, she opens her eyes: \\\"Come here, sit closer.\\\"",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "She stirs on the golden couch as you enter: Come here, sit closer.",
+    "remaining_reason": null,
+    "source": "金榻上她睡得并不沉，你刚进门她就睁开了眼：\\\"过来，坐近些。\\\""
+  },
+  {
+    "english": "A traditional sugar-art version of Flash Thunder - Warp. An amber sugar coating forms the blade, with a dragon pattern swirling inside. Festive hot syrup makes it more damaging than the original: sweet, but truly scalding. [Right-Click: Spinning Blade Throw] Throw the spinning blade forward to damage targets on hit. Catch the returning blade to throw it again. Consecutive hits build \\\"Combo Stacks\\\". Based on \\\"Combo Stacks\\\", gain movement speed, blade projectile speed and blade damage, while the timing window gradually shortens.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "A heritage sugar-art version of Flash Thunder - Warp. An amber candy blade carries a dragon motif, and its festive coating hits harder than the original. Right-click - Spinning Blade Throw: throw the spinning blade to damage a target; catch it on return to throw it again. Consecutive hits build Combo stacks, increasing movement speed, flight speed and damage, but gradually shortening the action window.",
+    "remaining_reason": null,
+    "source": "闪雷-折跃非遗糖画版本：琥珀糖衣成刃，龙纹游于其中。滚烫糖浆遇上节庆氛围，伤害自然更胜原版——甜归甜，烫也是真烫。【右键-旋刃投掷】：向前投掷旋刃，对命中目标造成伤害；接住弹回旋刃可再次投掷，连续命中叠加\\\"连击层数\\\"。基于\\\"连击层数\\\"可获得移速、旋刃弹速与旋刃伤害增幅，但操作窗口会逐渐缩短。"
+  },
+  {
+    "english": "Required tech points: %nCount% points\\nUpgrade requires online time: %nTime% hours",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Required tech points: %n%nPoints% \\nUpgrade requires online time: %n%h hours",
+    "remaining_reason": null,
+    "source": "需要科技点:%nCount%点\\n升级需要在线时间:%nTime%小时"
+  },
+  {
+    "english": "(Wear <font color='#CC3300'>Supreme Deep Sea Oath</font> and clear <font color='#CC3300'>$Map$</font> to obtain fragments.)",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "(Clear <font color='#CC3300'>$Map$</font> while wearing <font color='#CC3300'>Supreme Deep Sea Oath</font> to receive a fragment.)",
+    "remaining_reason": null,
+    "source": "（佩戴<font color='#CC3300'>至尊深海誓约</font>通关<font color='#CC3300'>$Map$</font>可获得碎片）"
+  },
+  {
+    "english": "Successfully redeemed $PropName$. $ExchangeItemName$ consumed: $StarConsumed$.",
+    "glossary": "catalog.json",
+    "original_reason": "format_tokens",
+    "previous": "Successfully exchanged for $PropName$, spending $StarConsumed$ $ExchangeItemName$.",
+    "remaining_reason": null,
+    "source": "成功兑换道具$PropName$，消耗$ExchangeItemName$$StarConsumed$个。"
+  },
+  {
+    "english": "Requires a <font color='#FFCC00'>$LevelName$ Clan or $FundValue$ units of ten thousand Clan Funds</font> to unlock this Armory.",
+    "glossary": "catalog.json",
+    "original_reason": "content_correction",
+    "previous": "Requires a <font color='#FFCC00'>$LevelName$ Clan or $FundValue$0,000 Clan Funds</font> to unlock this Armory.",
+    "remaining_reason": null,
+    "source": "需要<font color='#FFCC00'>$LevelName$战队或$FundValue$万战队资金</font>开启本仓库"
+  },
+  {
+    "english": "You have been online for 3 hours. Rewards are reduced to 50% of normal. For your health, please log off and rest, get some exercise, and manage your study and daily life responsibly.",
+    "glossary": "catalog.json",
+    "original_reason": "content_correction",
+    "previous": "You have played for 3 hours. Rewards are reduced to 50% of normal. Please log off and take a break.",
+    "remaining_reason": null,
+    "source": "您累计在线时间已满3小时，您的游戏收益将降为正常值的50％，为了您的健康，请尽快下线休息，做适当身体活动，合理安排学习生活。"
+  },
+  {
+    "english": "Complete <font color='#FFDE45'>12</font> syntheses for a 100% chance of obtaining every item. If an item is already owned, all fragments consumed to synthesize it are refunded.",
+    "glossary": "catalog.json",
+    "original_reason": "content_correction",
+    "previous": "Complete <font color='#FFDE45'>12</font> syntheses to guarantee every item. If an item is already owned, its consumed fragments are refunded in full.",
+    "remaining_reason": null,
+    "source": "累计合成<font color='#FFDE45'>12</font>次100%获得所有道具，合成显示为已持有的物品全额退还消耗碎片"
+  },
+  {
+    "english": "Armory Basement Level 1",
+    "glossary": "catalog.json",
+    "original_reason": "content_correction",
+    "previous": "Armory Basement",
+    "remaining_reason": null,
+    "source": "仓库负1层"
+  },
+  {
+    "english": "Emblem Album reward for display. Obtain by completing the Astral Cycle set. Damage increases at or below 50% HP, reaching its maximum at or below 10% HP. The maximum increase is 5%.",
+    "glossary": "items.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Emblem Album reward for display. Obtain by completing the Astral Cycle set. Damage increases at or below 50% HP, reaching a maximum of 5% at or below 10% HP.",
+    "remaining_reason": null,
+    "source": "“印记图鉴”系统奖励道具，可用作外观展示，集齐星寰套可获得。生命值小于等于50%时可获得伤害增加，生命值小于等于10%时幅度达到最大，最大为5%"
+  },
+  {
+    "english": "Increases the daily reset limit for Demon Hunting Challenge. Level 2 grants 1 additional reset, and level 3 grants 2 additional resets.",
+    "glossary": "items.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Increases the daily reset limit for Demon Hunting Challenge. Adds 1 reset at level 2 and 2 at level 3.",
+    "remaining_reason": null,
+    "source": "解锁此功能后，可增加猎魔挑战每日重置次数上限。等级2增加1次，等级3增加2次。"
+  },
+  {
+    "english": " Completion Date:  2010-10-10     ",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Completion Date: October 10, 2010",
+    "remaining_reason": null,
+    "source": " 完成时间：  2010年10月10日     "
+  },
+  {
+    "english": "<br>5. Every 12 hours, you receive 1 free synthesis. Free syntheses do not accumulate. The daily draw limit is 1000.",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "<br>5. Receive 1 free craft every 12 hours. Free crafts do not accumulate. Daily limit: 1000 draws.",
+    "remaining_reason": null,
+    "source": "<br>5.每12小时将会获得1次免费合成机会，免费合成次数不会累计。每日抽取次数上限为1000次。"
+  },
+  {
+    "english": "<br>5. During a match, when upgrading the Fallen Star primary weapon allows you to select a skill, you may also select a Superpower Part. Of the 10 parts carried, 3 appear at random; choose one whose value will take effect.",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "<br>5. When leveling up the Fallen Star primary weapon in a match, you may also choose a Superpower Part instead of a skill: 3 of the 10 carried parts appear randomly, and one may be selected.",
+    "remaining_reason": null,
+    "source": "<br>5、带入局内后，在陨星主武器升级可选择技能时，同时也可选择超能零件（携带的这10个超能零件中随机出3个，可选择其中一个生效数值）；"
+  },
+  {
+    "english": "Emblem Album reward for display. Obtain by completing the Heavenly Radiance set. Using a Hunting Ground skill grants 5 seconds of 15% damage reduction. Teammates share the effect, which can stack up to 100% damage reduction.",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Emblem Album reward for display. Obtain by completing the Heavenly Radiance set. Using a Hunting Ground skill grants 15% damage reduction for 5 seconds. Shared with teammates and stacks, up to 100% reduction.",
+    "remaining_reason": null,
+    "source": "“印记图鉴”系统奖励道具，可用作外观展示，集齐天耀套可获得。释放猎场技能时可获得持续5秒的15%减伤效果，队友共享并可叠加，最高减伤100%"
+  },
+  {
+    "english": "Emblem Album reward for display. Obtain by completing the Phantom Realm set. Permanently regenerate HP: every 3 seconds, restore 5 HP. Does not apply while transformed into a hero.",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Emblem Album reward for display. Obtain by completing the Phantom Realm set. Permanently regenerate 5 HP every 3 seconds. Does not apply while transformed into a hero.",
+    "remaining_reason": null,
+    "source": "“印记图鉴”系统奖励道具，可用作外观展示，集齐幻域套可获得。获得常驻的生命恢复，每3秒恢复5点生命值。变身英雄期间不生效"
+  },
+  {
+    "english": "When firing an Apocalypse set weapon with left-click, there is a chance to increase attack speed by 15% for 3 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one can be equipped.]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "When firing an Apocalypse set weapon with left-click, there is a chance to increase attack speed by 15% for 3 seconds. This effect triggers at most 1 time every 10 seconds. [Universal chip; only one can be equipped.]",
+    "remaining_reason": null,
+    "source": "使用天启套武器左键射击时，有几率攻击速度提升15%，持续3秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "When firing an Apocalypse set weapon with left-click, there is a chance to increase attack speed by 20% for 4 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one can be equipped.]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "When firing an Apocalypse set weapon with left-click, there is a chance to increase attack speed by 20% for 4 seconds. This effect triggers at most 1 time every 10 seconds. [Universal chip; only one can be equipped.]",
+    "remaining_reason": null,
+    "source": "使用天启套武器左键射击时，有几率攻击速度提升20%，持续4秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "After defeating an enemy with a normal attack from an Apocalypse set weapon, there is a chance to receive a small amount of health recovery, increased movement speed and bonus money. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "After defeating an enemy with a normal attack from an Apocalypse set weapon, there is a chance to receive a small amount of health recovery, increased movement speed and bonus money. This effect can trigger at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击击杀敌人后，有概率获得少量生命回复、移速提升、额外金钱的效果。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "After defeating an enemy with a normal attack from an Apocalypse set weapon, there is a chance to receive some health recovery, increased movement speed and bonus money. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "After defeating an enemy with a normal attack from an Apocalypse set weapon, there is a chance to receive some health recovery, increased movement speed and bonus money. This effect can trigger at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击击杀敌人后，有概率获得生命回复、移速提升、额外金钱的效果。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "Normal attacks with Apocalypse set weapons have a chance to increase damage by 10% for 4 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Normal attacks with Apocalypse set weapons have a chance to increase damage by 10% for 4 seconds. Triggers at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击时，有几率伤害提升10%，持续4秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "Normal attacks with Apocalypse set weapons have a chance to increase damage by 5% for 3 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Normal attacks with Apocalypse set weapons have a chance to increase damage by 5% for 3 seconds. Triggers at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击时，有几率伤害提升5%，持续3秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "Normal attacks with Apocalypse set weapons have a chance to increase damage by 8% for 3 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Normal attacks with Apocalypse set weapons have a chance to increase damage by 8% for 3 seconds. Triggers at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击时，有几率伤害提升8%，持续3秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "Normal attacks with Apocalypse set weapons have a chance to increase damage taken by enemies by 3% for 3 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Normal attacks with Apocalypse set weapons have a chance to increase damage taken by enemies by 3% for 3 seconds. Triggers at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击时，有几率使敌人受到的伤害提升3%，持续3秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "Normal attacks with Apocalypse set weapons have a chance to increase damage taken by enemies by 4% for 3 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Normal attacks with Apocalypse set weapons have a chance to increase damage taken by enemies by 4% for 3 seconds. Triggers at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击时，有几率使敌人受到的伤害提升4%，持续3秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "Normal attacks with Apocalypse set weapons have a chance to increase damage taken by enemies by 5% for 4 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Normal attacks with Apocalypse set weapons have a chance to increase damage taken by enemies by 5% for 4 seconds. Triggers at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击时，有几率使敌人受到的伤害提升5%，持续4秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "Normal attacks with Apocalypse set weapons have a chance to increase attack speed by 10% for 3 seconds. Every 10 seconds, this effect can trigger at most 1 time. [Universal chip; only one may be equipped]",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Normal attacks with Apocalypse set weapons have a chance to increase attack speed by 10% for 3 seconds. Triggers at most 1 time every 10 seconds. [Universal chip; only one may be equipped]",
+    "remaining_reason": null,
+    "source": "使用天启套武器普通攻击时，有几率攻击速度提升10%，持续3秒。此效果每10秒只会生效1次。【通用芯片，装备唯一】"
+  },
+  {
+    "english": "Clear Metropolis on Normal difficulty within 18 minutes 1 time.",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Clear Metropolis on Normal difficulty within 18 minutes.",
+    "remaining_reason": null,
+    "source": "在18分钟内通关大都会普通难度1次"
+  },
+  {
+    "english": "Complete 1 time.",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Complete once.",
+    "remaining_reason": null,
+    "source": "完成 1 次"
+  },
+  {
+    "english": "For the next 3 rounds, during the first 30 seconds of each round, earn 20% more money.",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "For the next 3 rounds, earn 20% more money during the first 30 seconds of each round.",
+    "remaining_reason": null,
+    "source": "往后3回合里，每回合开始后30秒内增加20%的经济收益"
+  },
+  {
+    "english": "Each time you add 1 distinct member, gain 1 Personal Clan Reputation point.",
+    "glossary": "catalog.json",
+    "original_reason": "numeric_order_or_wording_correction",
+    "previous": "Each different member you add increases your Personal Clan Reputation by 1 point.",
+    "remaining_reason": null,
+    "source": "每成功添加1名不同成员可以增加个人战队声望1点"
+  }
+]
