@@ -289,3 +289,9 @@ The original handoff remains the scope and safety reference.
 - Added **105** exact-source translations covering **210** occurrences. The original queue has **5,615 accepted** and **14,142 remaining**, including 280 format holds. See `reports/v155-review-batch32-coverage.json`.
 - The private package contains **196 TGame files / 40,382 replacements** (including 306 mission, 95 rank and 347 skill fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 200 packed files were decoded and hash-checked after sync, and 404 copied artifacts matched. Independent comparison found exactly 210 new simple replacements and no unrelated changes. **85/85 tests pass.** See `reports/v155-f4-batch32-staging.json`.
 - Current uninstalled package: `local/v155-f4-private-packed-batch32-20261127/`. In-game testing remains outstanding.
+
+## Batch 33 — UI labels and skill text
+
+- Reviewed **66** exact-source translations covering **88** occurrences. Two are staged by the simple writer; 86 remain outside the current staging scope. The original queue has **5,681 accepted** and **14,076 remaining**, including 280 format holds. See `reports/v155-review-batch33-coverage.json`.
+- The private package contains **196 TGame files / 40,384 replacements** (including 306 mission, 95 rank and 347 skill fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 200 packed files were decoded and hash-checked after sync, and 404 copied artifacts matched. Independent comparison found exactly two new simple replacements and no unrelated changes. **85/85 tests pass.** See `reports/v155-f4-batch33-staging.json`.
+- Current uninstalled package: `local/v155-f4-private-packed-batch33-20261127/`. In-game testing remains outstanding.

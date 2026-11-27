@@ -1,0 +1,464 @@
+[
+  {
+    "english": "(Shop)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "(商城)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Main City]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[主城]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Area]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[区域]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Clan Match Squad]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[战队赛小队]",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Notice]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[提示]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[System]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[系统]",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Warning]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[警告]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【F】 key",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "【F】键",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Helpful",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "乐于助人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Abusive language",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "侮辱谩骂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Repair Station",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "修理站",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resonance rules",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "共鸣规则",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Friendly",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "友好",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mutation",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "变异",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pitiful",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "可怜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hehe",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "呵呵",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Haha",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "哈哈",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill effects of Chirpy (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "喳喳的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Hehe",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "嘿嘿",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Teamwork",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "团队合作",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase movement speed",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "增加移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill effects of Ink (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "墨的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Boss, give me a gun",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "大佬发把枪",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Sorry",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对不起",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Is that all?",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "就这?",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lucky One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幸运儿",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hurry Up",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "快快快",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Friendly attitude",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "态度友好",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Personality",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "性格",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sad",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "悲伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Battle pass rules",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "战令规则",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Combat essentials",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "战斗必备",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tactics expert",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "战术高手",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "抱歉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report inactivity",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "挂机投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Excavation speed increase",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "挖取加速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reminders",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提醒事项",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Politically sensitive",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "政治敏感",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Duration",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "时效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill effects of Stardream Spirit-Ruiyi (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "星梦幻灵-瑞逸的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Astral Dream Spirit (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "星梦幻灵的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Violence and gore",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "暴力血腥",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weekly",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每周",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Daily",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每日",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Monthly",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每月",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill effects of Loki (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "洛姬的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Test 1",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "测试1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Test 2",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "测试2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Test 3",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "测试3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill effects of Mystic Tide-Dreamweaver (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "玄耀灵汐-织梦者的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Mystic Radiance (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "玄耀灵汐的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Yaoguang Fairy-Cloud Dream Maiden (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "瑶光灵仙-云萝梦女的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Yaoguang Spirit (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "瑶光灵仙的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Platinum",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "白金",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill effects of Divine Mechanism Qingluan (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "神机青鸾的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Violet Flame Phantom-Neon Cat Beats (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "紫焰魅影-霓虹喵音的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Violet Flame Phantom (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "紫焰魅影的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Reputation",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "美誉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill effects of Dimensional Rift Beast-Phoenix (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "逆元裂空兽-菲尼克斯的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Dimensional Rift Beast (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "逆元裂空兽的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Golden Fortune Beast-Lucky Purple Cloud (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "金福萌萌兽-紫瑞云灵的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Golden Fortune Beast-Good Luck (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "金福萌萌兽-鸿运的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skill effects of Golden Fortune Beast (activate with T+5 during a match)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "金福萌萌兽的技能效果（局内T+5释放）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Relax in the Shade",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "闲时乘凉",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Channel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "频道",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tea Time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "饮茶先",
+    "source_occurrences_in_v155": 2
+  }
+]

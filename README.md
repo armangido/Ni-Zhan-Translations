@@ -545,3 +545,7 @@ Batch 31 stages 36 additional reviewed mission fields; see
 Batch 32 adds 105 reviewed gameplay translations across 210 occurrences.
 See `reports/v155-f4-batch32-staging.json`; the uninstalled package is
 `local/v155-f4-private-packed-batch32-20261127/`.
+
+Batch 33 reviews 66 UI sources; two occurrences are staged by the current
+writer. See `reports/v155-f4-batch33-staging.json`. The uninstalled package is
+`local/v155-f4-private-packed-batch33-20261127/`.
