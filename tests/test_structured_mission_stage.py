@@ -1,0 +1,110 @@
+"""Synthetic tests for opt-in, schema-restricted mission text staging."""
+from pathlib import Path
+import json
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+import hashlib
+import os
+import shutil
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
+import nzqq_tr as tr
+import nzqq_f4_codec as codec
+import pack_private_f4 as packer
+from formats import structured_missions
+
+
+RECORD=(
+    '.CombatBattleMissonZHDeatilsList=(CBMissionID = 7, '
+    'CBMissionZHName = "你好", CBMissionZNDetails = "你好", '
+    'CBMissionIconType = 0, IsCBMissionHaveGuid = False, CBMissionGuidType = 0, '
+    'IsCBMissionHaveGOTO = True, CBMissionGOTO = ETest, '
+    'IsAutoOpenAwardBox = False, CBMItem1Id = 12, CBMItem1Period = -1, '
+    'CBMItem1Count = 3)\r\n'
+)
+
+
+class StructuredMissionStageTests(unittest.TestCase):
+    def test_parser_skips_malformed_values_and_unsafe_translations(self):
+        cases=[
+            RECORD.replace('CBMissionID = 7','CBMissionID = unexpected'),
+            RECORD.replace('IsCBMissionHaveGOTO = True','IsCBMissionHaveGOTO = Maybe'),
+            RECORD.replace('CBMItem1Count = 3','CBMItem1Count = 3, Unexpected = 1'),
+            RECORD.replace('CBMissionID = 7','CBMissionID = 7, CBMissionID = 8'),
+            RECORD.replace('CBMissionZHName = "你好"','CBMissionZHName = "你好'),
+        ]
+        for line in cases:
+            with self.subTest(line=line):
+                self.assertEqual(structured_missions.replace(line,{"你好":"Hello"}),(line,0))
+        self.assertEqual(structured_missions.replace(RECORD,{"你好":'Bad "quote"'}),(RECORD,0))
+        self.assertEqual(structured_missions.replace(RECORD,{"你好":"Hello %s"}),(RECORD,0))
+        quoted=RECORD.replace('你好','你好, (你好)')
+        expected=quoted.replace('你好, (你好)','Hello, (Hello)')
+        self.assertEqual(structured_missions.replace(quoted,{'你好, (你好)':'Hello, (Hello)'}),
+                         (expected,2))
+        marker=RECORD.replace('你好','你好 $Name$')
+        self.assertEqual(structured_missions.replace(marker,{'你好 $Name$':'Hello'}),(marker,0))
+
+    def test_opt_in_changes_only_known_fields_and_rejects_unknown_shapes(self):
+        with tempfile.TemporaryDirectory() as td:
+            base=Path(td); game=base/"game"; repo=base/"repo"
+            (game/"Config").mkdir(parents=True)
+            (repo/"glossary").mkdir(parents=True)
+            (repo/"overrides").mkdir(parents=True)
+            (repo/"glossary/test.json").write_text(json.dumps({"你好":"Hello"}),encoding="utf-8")
+            (repo/"overrides/bindings.json").write_text("[]",encoding="utf-8")
+            (repo/"overrides/v155_ui_manual_batch13.json").write_text(json.dumps({"你好":"Hello"}),encoding="utf-8")
+            unknown=RECORD.replace('CBMItem1Count = 3','CBMItem1Count = 3, Unexpected = 1')
+            other=RECORD.replace('.CombatBattleMissonZHDeatilsList=','.OtherRecord=')
+            text='[UI]\r\n'+RECORD+unknown+other
+            original=text.encode('utf-8'); path=game/'Config/DefaultUI.ini'; path.write_bytes(original)
+            manifest=tr.scan(game,'v999')
+            with patch.object(tr,'ROOT',repo):
+                self.assertEqual(tr.stage(game,manifest,base/'default'),0)
+                self.assertEqual(tr.stage(game,manifest,base/'selected',mission_fields=True),1)
+            actual=(base/'selected/Config/DefaultUI.ini').read_bytes().decode('utf-8')
+            self.assertEqual(actual,'[UI]\r\n'+RECORD.replace('"你好"','"Hello"')+unknown+other)
+            self.assertEqual(path.read_bytes(),original)
+            report=tr.load(base/'selected/staged-manifest.json')
+            self.assertEqual(report['files']['Config/DefaultUI.ini']['structured_changes'],2)
+            (repo/"overrides/v155_ui_manual_batch13.json").write_text(json.dumps({"你好":"Changed"}),encoding="utf-8")
+            with patch.object(tr,'ROOT',repo), self.assertRaisesRegex(ValueError,'stale'):
+                tr.stage(game,manifest,base/'stale',mission_fields=True)
+
+    def test_private_packer_reproduces_opt_in_stage_and_rejects_tampering(self):
+        if os.name=='nt' or not shutil.which('openssl'):
+            self.skipTest('Private packer needs OpenSSL outside Windows')
+        with tempfile.TemporaryDirectory() as td:
+            base=Path(td); repo=base/'repo'; src=base/'source'; export=base/'export'
+            (repo/'glossary').mkdir(parents=True); (repo/'overrides').mkdir()
+            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
+            (repo/'overrides/bindings.json').write_text('[]',encoding='utf-8')
+            (repo/'overrides/v155_ui_manual_batch13.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
+            rel='Config/DefaultUI.ini'; plain=('[UI]\r\n'+RECORD).encode(); packed=codec.encode(plain)
+            for root in (src,export): (root/'Config').mkdir(parents=True)
+            (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
+            ref=base/'reference.json'; digest=lambda b:hashlib.sha256(b).hexdigest()
+            tr.save(ref,{'version':'v999','files':{rel:{'format':'f4_container','sha256':digest(packed),'size':len(packed)}}})
+            tr.save(export/'f4-export-audit.json',{'files':[{'path':rel,'source_sha256':digest(packed),'export_sha256':digest(plain)}]})
+            manifest=tr.scan(export,'v999')
+            with patch.object(tr,'ROOT',repo):
+                tr.stage(export,manifest,base/'stage',mission_fields=True)
+                packer.pack(src,export,base/'stage',ref,base/'packed',verify_all=True)
+                self.assertEqual(codec.decode((base/'packed'/rel).read_bytes()),
+                                 (base/'stage'/rel).read_bytes())
+                packed_manifest=tr.load(base/'packed/private-f4-manifest.json')
+                self.assertEqual(packed_manifest['structured_mode'],'reviewed_mission_fields_v1')
+                self.assertEqual(packed_manifest['files'][rel]['structured_replacements'],2)
+                stage_manifest=tr.load(base/'stage/staged-manifest.json')
+                stage_manifest['files'][rel]['structured_changes']=1
+                tr.save(base/'stage/staged-manifest.json',stage_manifest)
+                with self.assertRaisesRegex(ValueError,'category mismatch'):
+                    packer.pack(src,export,base/'stage',ref,base/'tampered')
+            self.assertEqual((src/rel).read_bytes(),packed)
+            self.assertEqual((export/rel).read_bytes(),plain)
+
+
+if __name__=='__main__':
+    unittest.main()

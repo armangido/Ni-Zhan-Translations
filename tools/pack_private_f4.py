@@ -61,11 +61,16 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     reference=tr.load(ref_file)
     audit=tr.load(export/"f4-export-audit.json")
     exported={row["path"]:row for row in audit["files"]}
-    staged_files=tr.load(staged/"staged-manifest.json")["files"]
+    stage_manifest=tr.load(staged/"staged-manifest.json")
+    staged_files=stage_manifest["files"]
+    structured_mode=stage_manifest.get("structured_mode")
+    if structured_mode not in (None,"reviewed_mission_fields_v1"):
+        raise ValueError("unsupported structured staging mode")
     if not staged_files:
         raise ValueError("staged-manifest has no changed files")
     verified_all_count=verify_all_originals(source,export,reference) if verify_all else 0
     glossary,bindings=tr.dictionary()
+    mission_mappings=tr.mission_field_mappings(glossary) if structured_mode else None
     output={}
     payloads={}
     for rel,row in sorted(staged_files.items()):
@@ -86,7 +91,11 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if f4.decode(original)!=plain or f4.encode(plain)!=original:
             raise ValueError("original F4 did not roundtrip exactly: "+rel)
         text,enc,bom=ini.decode(plain)
-        expected,n=ini.replace(text,lambda r:tr.lookup(rel,r,glossary,bindings))
+        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings)
+        n=simple+structured
+        if structured_mode and (row.get("simple_changes")!=simple or
+                                row.get("structured_changes")!=structured):
+            raise ValueError("staged change category mismatch: "+rel)
         if n!=row["changes"] or translated!=bom+expected.encode(enc):
             raise ValueError("staged change not reproducible from glossary: "+rel)
         if n<=0:
@@ -103,6 +112,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             "private_f4_bytes":len(packed),
             "reviewed_replacements":n
         }
+        if structured_mode:
+            output[rel].update(simple_replacements=simple,structured_replacements=structured)
     out.mkdir(parents=True,exist_ok=True)
     for rel,data in payloads.items():
         path=tr.safe_path(out,rel)
@@ -116,6 +127,9 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         "original_roundtrips_verified":verified_all_count,
         "files":output
     }
+    if structured_mode:
+        manifest["structured_mode"]=structured_mode
+        manifest["structured_mapping_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_ui_manual_batch13.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)

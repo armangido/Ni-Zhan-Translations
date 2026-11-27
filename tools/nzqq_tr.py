@@ -102,27 +102,50 @@ def extract(root,manifest):
             state="missing" if target is None else "covered" if ini.valid(r.source,target) else "review"
             rows.append(dict(file=rel,section=r.section,key=r.key,occurrence=r.occurrence,source=r.source,english=target,state=state))
     return {"rows":rows,"skipped":skipped,"unparsed_lines":unparsed,"counts":dict(Counter(x["state"] for x in rows))}
-def stage(root,manifest,dest):
+def mission_field_mappings(glossary):
+    """Permit only the explicitly reviewed batch, and reject stale mappings."""
+    approved=load(ROOT/"overrides/v155_ui_manual_batch13.json")
+    if any(glossary.get(source)!=target or not ini.valid(source,target)
+           for source,target in approved.items()):
+        raise ValueError("stale or invalid reviewed mission mapping")
+    return approved
+
+def staged_translation(rel,text,glossary,bindings,mission_mappings=None):
+    changed,simple=ini.replace(text,lambda r:lookup(rel,r,glossary,bindings))
+    structured=0
+    if mission_mappings is not None and rel=="Config/DefaultUI.ini":
+        from formats import structured_missions
+        changed,structured=structured_missions.replace(changed,mission_mappings)
+    return changed,simple,structured
+
+def stage(root,manifest,dest,mission_fields=False):
     # Only output to a separate, empty staging directory. Never write source.
     if dest.resolve().is_relative_to(root.resolve()) or root.resolve().is_relative_to(dest.resolve()):
         raise ValueError("staging must be outside source")
     if dest.exists() and any(dest.iterdir()): raise ValueError("staging directory must be empty")
     if check(root,manifest): raise ValueError("source manifest mismatch")
     glossary,bindings=dictionary()
+    mission_mappings=mission_field_mappings(glossary) if mission_fields else None
     staged={}
     for rel,info in manifest["files"].items():
         if info["format"]!="plain_ini": continue
         raw=safe_path(root,rel).read_bytes()
         if digest(raw)!=info["sha256"]: raise ValueError("source changed: "+rel)
         text,enc,bom=ini.decode(raw)
-        changed,n=ini.replace(text,lambda r:lookup(rel,r,glossary,bindings))
+        changed,simple,structured=staged_translation(rel,text,glossary,bindings,mission_mappings)
+        n=simple+structured
         if not n: continue
         output=bom+changed.encode(enc)
         target=safe_path(dest,rel)
         target.parent.mkdir(parents=True,exist_ok=True)
         target.write_bytes(output)
         staged[rel]={"source_sha256":digest(raw),"staged_sha256":digest(output),"changes":n}
-    save(dest/"staged-manifest.json",{"files":staged})
+        if mission_fields:
+            staged[rel].update(simple_changes=simple,structured_changes=structured)
+    result={"files":staged}
+    if mission_fields:
+        result["structured_mode"]="reviewed_mission_fields_v1"
+    save(dest/"staged-manifest.json",result)
     return len(staged)
 
 def main():
@@ -134,6 +157,7 @@ def main():
         q.add_argument("--version",required=True)
         q.add_argument("--manifest",type=Path)
         if cmd in ("extract","diff","stage"): q.add_argument("--output",type=Path,required=True)
+        if cmd=="stage": q.add_argument("--reviewed-mission-fields",action="store_true")
         if cmd in ("apply","restore"):
             q.add_argument("--backup-dir",type=Path,required=True)
             q.add_argument("--approve-plaintext-export",action="store_true")
@@ -201,7 +225,7 @@ def main():
             return 1 if failures else 0
         if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside source")
         if args.cmd=="stage":
-            print("staged",stage(root,m,args.output))
+            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields))
         else:
             obj=extract(root,m)
             if args.cmd=="diff": obj["rows"]=[r for r in obj["rows"] if r["state"]!="covered"]

@@ -1,0 +1,62 @@
+{
+  "baseline_batch13_report_sha256": "4ef691cdcc25741fd46c6492f6d5d468fcf120f93f9dcd8e11642084b5a69b36",
+  "comparison_with_batch13": {
+    "changed_fields": 162,
+    "changed_files": 1,
+    "changed_lines": 81,
+    "other_changes": 0
+  },
+  "input_manifest_sha256": "7f8a298265305af46f7d12ee8754ac3bec27ad191f5b70bbbfb893122796792c",
+  "post_sync_verification": {
+    "all_packed_decoded_and_hash_checked": 194,
+    "copied_artifact_files_hash_checked": 392
+  },
+  "private_package_directory": "local/v155-f4-private-packed-batch14-final-20261127/",
+  "private_packer_sha256": "0bff5b0afb70824f11613c92b93f66077acabebea2750c9389f1d71d75c1e2a4",
+  "private_repacked": {
+    "Engine": {
+      "byte_exact_original_roundtrips": 23,
+      "files": 4,
+      "private_f4_bytes": 99024,
+      "reviewed_replacements": 122,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    },
+    "TGame": {
+      "byte_exact_original_roundtrips": 382,
+      "files": 190,
+      "private_f4_bytes": 2314088,
+      "reviewed_replacements": 37343,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    }
+  },
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "simple_replacements": 122,
+      "structured_mission_replacements": 0,
+      "total_replacements": 122
+    },
+    "TGame": {
+      "files": 190,
+      "simple_replacements": 37181,
+      "structured_mission_replacements": 162,
+      "total_replacements": 37343
+    }
+  },
+  "reviewed_mission_fields_staged": 162,
+  "reviewed_mission_records_changed": 81,
+  "schema": 1,
+  "scope": "private opt-in reviewed mission fields plus simple INI, not installed",
+  "scope_limits": [
+    "Only the exact 12-field mission record schema and two reviewed text fields are eligible when explicitly enabled.",
+    "Other compound fields and 428 binary UI resources are not rewritten.",
+    "Eight source F4 containers fail decoder integrity checks and two decoded files are not strict plaintext.",
+    "No game installation files were modified; no in-game visual QA or release tag."
+  ],
+  "source_schema_matches": 278,
+  "source_schema_rows": 278,
+  "structured_mapping_sha256": "b5871fdccdbe10a44899bca2d7cd61f595384491bc170af67a1c21c7cf8733ad",
+  "structured_mode": "reviewed_mission_fields_v1",
+  "structured_writer_sha256": "77134540e87aaef1a146cfc497cdfac625bb1b4db7f593b9c641c6b05f00f78d",
+  "version": "v155"
+}

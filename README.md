@@ -74,10 +74,10 @@ deduplicated review queue:
     python tools/audit_structured_strings.py --export-root "$OUT/TGame" --extracted "$OUT/TGame-extracted.json" --output "$OUT/TGame-structured-candidates.json"
     python tools/build_v155_review_queue.py --simple "$OUT/TGame-extracted.json" --structured "$OUT/TGame-structured-candidates.json" --output "$OUT/TGame-review-queue.json" --ui-output "$OUT/TGame-ui-review-queue.json"
 
-An eligible subset of simple INI values can be staged separately with the
-existing stage command, but compound structures, unknown encodings and
-binary UI assets are never rewritten by this pipeline. Never treat a
-candidate-only field suggestion as safe for direct replacement.
+An eligible subset of simple INI values can be staged separately. An opt-in
+writer also handles two reviewed text fields in one exact mission-record
+schema; all other compound structures, unknown encodings and binary UI assets
+remain untouched. A candidate-only suggestion is not approval to replace it.
 
 ## Verified private F4 re-encoding (not installed)
 
@@ -87,7 +87,8 @@ All **405 successfully decoded source files** (382 TGame, 23 Engine)
 re-encoded byte-for-byte identically. The original preserved decoder remains
 unchanged.
 
-Only reviewed **simple INI** replacements can be packed by
+Reviewed simple INI replacements and the explicitly enabled mission-field
+stage can be packed by
 tools/pack_private_f4.py. It verifies all source/export/staging hashes,
 recomputes each plaintext edit from the accepted glossary, confirms the
 unchanged source F4 roundtrip, and reopens each private encrypted output.
@@ -384,12 +385,33 @@ remaining. See `reports/v155-review-batch12-coverage.json` and
 ## Batch 13 — UI mission and skill text
 
 Reviewed **81** phrases across **411** occurrences. One occurrence is staged
-as a simple INI value; the other **410** are compound-record suggestions that
-are not written by the current pipeline. The private batch-13 package contains
+as a simple INI value; the other **410** were compound-record suggestions
+not written in the batch-13 package. That package contains
 **190 TGame files / 37,181 replacements** and **4 Engine files / 122
 replacements**. All **405** valid originals round-tripped and all **194**
 packed files were decoded and hashed after sync. **15,537** queue entries
 remain. See `reports/v155-f4-batch13-staging.json`. No client files changed.
+
+## Batch 14 — opt-in mission text staging
+
+An opt-in writer handles only the exact 12-field
+`.CombatBattleMissonZHDeatilsList` schema in `Config/DefaultUI.ini`. It
+replaces reviewed batch-13 values only in `CBMissionZHName` and
+`CBMissionZNDetails`, leaving IDs, navigation values and unexpected record
+shapes unchanged. All 278 original records matched the observed schema. The
+private batch-14 stage contains **162 reviewed mission-field replacements**
+in addition to **37,181** simple TGame replacements; Engine has **122** simple
+replacements. An independent comparison found 81 changed records and no
+other differences. All 405 valid originals round-tripped, and all 194 packed
+files were reread and decoded after sync. See
+`reports/v155-f4-batch14-mission-staging.json`.
+
+To opt in on a separately exported plaintext tree, add
+`--reviewed-mission-fields` to the `stage` command. The resulting stage
+manifest records the mode, and the packer independently reproduces both
+simple and structured changes. Default staging and plaintext `apply` do not
+enable this mode. This is private staging, without in-game visual QA or
+client installation.
 
 ## Translate authorized plaintext exports
 
@@ -428,13 +450,14 @@ very small TGame containers failed decoder integrity checks; two additional
 decoded files did not pass strict plaintext classification. The separate
 plaintext exports are under ignored local/ and **are not committed**.
 
-Current simple INI audit for TGame: 50,185 Chinese-bearing source occurrences,
+Earlier simple INI audit for TGame: 50,185 Chinese-bearing source occurrences,
 including 30,341 safe reviewed-glossary matches, 19,528 missing, and 316
 strict-format reviews. The read-only structured-field inventory has 83,074
 more occurrences, of which 63,738 match current glossary suggestions,
 52 have reviewed numeric-equivalence suggestions, and 19,284 are missing.
-These compound records are candidate-only, not patchable by the simple
-INI stage. Engine has another 4,632 parsed rows, mostly editor localization.
+Most compound records are candidate-only; the opt-in mission-field writer
+described above covers one narrow schema. Engine has another 4,632 parsed rows,
+mostly editor localization.
 
 The original exact-source queue had 19,757 distinct missing/review phrases.
 The new 1,099 accepted mappings reduce it to 18,816, as detailed above.
