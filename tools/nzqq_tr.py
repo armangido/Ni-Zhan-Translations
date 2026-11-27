@@ -138,7 +138,26 @@ def main():
             q.add_argument("--backup-dir",type=Path,required=True)
             q.add_argument("--approve-plaintext-export",action="store_true")
         if cmd=="verify": q.add_argument("--backup-dir",type=Path)
+    q=sub.add_parser("catalog",help="Translate a supported plaintext JSON exchange")
+    q.add_argument("--input",type=Path,required=True)
+    q.add_argument("--output",type=Path,required=True)
+    q.add_argument("--version",required=True)
+    q.add_argument("--todo-only",action="store_true")
     args=p.parse_args()
+    if args.cmd=="catalog":
+        from formats import catalog
+        import bind_candidates
+        manifest_path(args.version)
+        if args.input.resolve()==args.output.resolve() or args.output.exists():
+            raise ValueError("catalog output must be a new separate file")
+        glossary,bindings=dictionary()
+        result=catalog.translate(load(args.input),args.version,glossary,bindings,bind_candidates.candidates())
+        result["input_sha256"]=filehash(args.input)
+        if args.todo_only:
+            result["entries"]=[r for r in result["entries"] if r["state"] not in ("covered","not_chinese")]
+        save(args.output,result)
+        print(json.dumps(result["counts"]))
+        return 0
     root=args.game_dir.resolve()
     if not root.is_dir(): raise ValueError("source directory missing")
     mp=args.manifest or manifest_path(args.version)

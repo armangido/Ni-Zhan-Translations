@@ -23,6 +23,19 @@ Run the scanner on the machine holding the installed client. This is read-only:
 
 The manifest covers Config, Localization and CookedPC/UI resources matching supported inventory extensions. Binary UI labels are based on extensions; inventory is not a structural parser. F4 container identification uses its observed header. Never infer codec compatibility from a header.
 
+## Translate a plaintext JSON localization exchange
+
+If the localization exporter provides text separately from the installed assets, convert it to an exchange document:
+
+    {"version":"v155","entries":[{"id":"ui.cancel","source":"取消"}]}
+
+An entry can optionally supply all four context fields: file, section, key and occurrence. Entry IDs must be unique. Historical candidates that differ from the general glossary are reported for review, never silently adopted.
+
+    python tools/nzqq_tr.py catalog --input local/v155-source.json --version v155 --output local/v155-translated.json
+    python tools/nzqq_tr.py catalog --input local/v155-source.json --version v155 --output local/v155-todo.json --todo-only
+
+The results distinguish covered, missing, review, review_historical_context and not_chinese rows. Only covered rows receive an English value; flagged rows carry suggestions for review. Input SHA-256 is recorded. No resource container is rewritten. Keep exchanged source strings and resulting working documents outside Git.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:
