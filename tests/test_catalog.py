@@ -67,4 +67,22 @@ class CatalogTests(unittest.TestCase):
         for row in rows:
             self.assertEqual(d[row["source"]],row["english"])
             self.assertEqual(catalog.assess(row["source"],row["english"]),"numbers")
+    def test_context_hold_ledger_and_output(self):
+        glossary,_=tr.dictionary()
+        reviews={r["source"]:r["english"] for r in tr.load(tr.ROOT/"overrides/content-reviewed-numbers.json")}
+        holds=tr.load(tr.ROOT/"reports/catalog-context-holds.json")
+        expected={r["source"] for r in holds}
+        self.assertEqual(len(expected),len(holds))
+        remaining={src for src,dst in glossary.items() if (reason:=catalog.assess(src,dst)) and not (reason=="numbers" and reviews.get(src)==dst)}
+        self.assertEqual(expected,remaining)
+        for row in holds:
+            self.assertEqual(glossary[row["source"]],row["english"])
+            self.assertEqual(catalog.assess(row["source"],row["english"]),row["validation_reason"])
+            self.assertTrue(row["required_evidence"])
+        entries=[{"id":str(i),"source":r["source"],"english":r["english"],"validation":"untrusted"} for i,r in enumerate(holds)]
+        result=catalog.translate(self.doc(*entries),"v999",glossary,{},numeric_reviews=reviews)
+        self.assertEqual(result["counts"],{"review":len(holds)})
+        for row in result["entries"]:
+            self.assertNotIn("english",row)
+            self.assertNotIn("validation",row)
 if __name__=="__main__": unittest.main()

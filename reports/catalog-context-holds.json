@@ -1,0 +1,135 @@
+[
+  {
+    "english": "Players above this count",
+    "hold_category": "fragment_context",
+    "required_evidence": "The string starts with a percent sign and closing font tag. Need surrounding text to preserve its placement and grammar.",
+    "source": "%</font> 以上的玩家",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "<S33 season>",
+    "hold_category": "angle_delimiter",
+    "required_evidence": "Confirm whether the angle-delimited season label is displayed text or an interpreted tag.",
+    "source": "<S33赛季>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 50% Off</b></font></p>",
+    "hold_category": "discount_display",
+    "required_evidence": "Chinese 折 notation and the English discount percentage are mathematically equivalent; the new literal percent sign is not automatically approved because target string formatting and caption fit are unverified.",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>5折买断</b></font></p>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 40% Off</b></font></p>",
+    "hold_category": "discount_display",
+    "required_evidence": "Chinese 折 notation and the English discount percentage are mathematically equivalent; the new literal percent sign is not automatically approved because target string formatting and caption fit are unverified.",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>6折买断</b></font></p>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 30% Off</b></font></p>",
+    "hold_category": "discount_display",
+    "required_evidence": "Chinese 折 notation and the English discount percentage are mathematically equivalent; the new literal percent sign is not automatically approved because target string formatting and caption fit are unverified.",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>7折买断</b></font></p>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 10% Off</b></font></p>",
+    "hold_category": "discount_display",
+    "required_evidence": "Chinese 折 notation and the English discount percentage are mathematically equivalent; the new literal percent sign is not automatically approved because target string formatting and caption fit are unverified.",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>9折买断</b></font></p>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "<p align=\"left\"><font face=\"$simhei_bold\" size=\"14\" color=\"#ffcc52\" letterSpacing=\"0.000000\" kerning=\"1\"><b>10% Off</b></font></p>",
+    "hold_category": "discount_display",
+    "required_evidence": "Chinese 折 notation and the English discount percentage are mathematically equivalent; the new literal percent sign is not automatically approved because target string formatting and caption fit are unverified.",
+    "source": "<p align=\"left\"><font face=\"$simhei_bold\" size=\"14\" color=\"#ffcc52\" letterSpacing=\"0.000000\" kerning=\"1\"><b>9折</b></font></p>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "<Press F1 for voting help>",
+    "hold_category": "angle_delimiter",
+    "required_evidence": "Confirm whether the angle-delimited voting instruction is displayed text or an interpreted tag.",
+    "source": "<投票帮助说明请按F1>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "<Season is coming to an end>",
+    "hold_category": "angle_delimiter",
+    "required_evidence": "Confirm whether the angle-delimited season-end message is displayed text or an interpreted tag.",
+    "source": "<赛季即将结束>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "S17 Abyss Tower Defense Top 100",
+    "hold_category": "ranking_title",
+    "required_evidence": "The Chinese title 百炼 does not establish that this is a Top 100 rank. Need its actual reward or title context.",
+    "source": "S17深渊塔防百炼",
+    "validation_reason": "numbers"
+  },
+  {
+    "english": "S19 Abyss Tower Defense Top 100",
+    "hold_category": "ranking_title",
+    "required_evidence": "The Chinese title 百炼 does not establish that this is a Top 100 rank. Need its actual reward or title context.",
+    "source": "S19深渊塔防百炼",
+    "validation_reason": "numbers"
+  },
+  {
+    "english": "One of [Seaside Town\\Train Station\\Prison\\Factory No. 13\\Greece\\Industrial Park - Gray\\Mick City\\Pudong Town\\Rooftop] is selected randomly. 5v5, swap sides after four round wins on one side.<br>The faction with the most round wins advances. If tied, the faction with the ACE advances.",
+    "hold_category": "map_list_delimiters",
+    "required_evidence": "The list uses literal backslash separators. English map names introduce ASCII sequences that might be treated as escapes; verify actual display and source syntax.",
+    "source": "【海滨小镇\\火车站\\监狱\\13号工厂\\希腊\\工业园-灰\\米克城\\浦东小镇\\楼顶】随机一张比赛图，5V5，单边胜利4回合后交换阵营<br>结束时胜利回合数多的阵营晋级，胜利回合数相同时ACE所在的阵营晋级",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "One of [Aircraft Carrier\\Armory\\Maya Garden\\Cross-Sea Bridge\\Island Camp\\Damascus\\Market\\Resort] is selected randomly. 5v5, seven-minute match.<br>The faction with more kills wins and advances. If tied, the faction with the ACE advances.",
+    "hold_category": "map_list_delimiters",
+    "required_evidence": "The list uses literal backslash separators. English map names introduce ASCII sequences that might be treated as escapes; verify actual display and source syntax.",
+    "source": "【航空母舰\\弹药库\\玛雅花园\\跨海大桥\\海岛营地\\大马士革\\集市\\度假村】随机一张比赛图，5V5，7分钟比赛时间<br>结束时人头数多的阵营胜利并晋级，人头数相同时ACE所在的阵营晋级。",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "Save to: My Documents\\逆战\\录像",
+    "hold_category": "literal_path",
+    "required_evidence": "Preserve actual Chinese recording directory names. Confirm whether this is a literal path or a display-only caption before accepting.",
+    "source": "保存至：我的文档\\逆战\\录像",
+    "validation_reason": "chinese_residual"
+  },
+  {
+    "english": "Ranked Match <First Season>",
+    "hold_category": "angle_delimiter",
+    "required_evidence": "Confirm whether the angle-delimited ranked-season label is displayed text or an interpreted tag.",
+    "source": "天梯赛<第一赛季>",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "Recording location: My Documents\\逆战\\录像",
+    "hold_category": "literal_path",
+    "required_evidence": "Preserve actual Chinese recording directory names. Confirm whether this is a literal path or a display-only caption before accepting.",
+    "source": "录像位置：我的文档\\逆战\\录像",
+    "validation_reason": "chinese_residual"
+  },
+  {
+    "english": "Basic Battle Pass Package — 20% Off",
+    "hold_category": "discount_display",
+    "required_evidence": "Chinese 折 notation and the English discount percentage are mathematically equivalent; the new literal percent sign is not automatically approved because target string formatting and caption fit are unverified.",
+    "source": "战令基础套餐    8折",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "Deluxe Battle Pass Package — 40% Off",
+    "hold_category": "discount_display",
+    "required_evidence": "Chinese 折 notation and the English discount percentage are mathematically equivalent; the new literal percent sign is not automatically approved because target string formatting and caption fit are unverified.",
+    "source": "战令豪华套餐    6折",
+    "validation_reason": "format_tokens"
+  },
+  {
+    "english": "0 Icon 2",
+    "hold_category": "uncertain_source",
+    "required_evidence": "The source resembles a damaged or internal icon label. Need the original rendered text and context.",
+    "source": "挀0Icon2",
+    "validation_reason": "numbers"
+  }
+]
