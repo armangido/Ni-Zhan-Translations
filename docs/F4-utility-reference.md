@@ -23,3 +23,11 @@ The Linux v155 client copy is located at:
 The existing translation framework accepts supported plaintext localization
 exports. This reference is not confirmation of F4 codec compatibility,
 authorization to publish key material, or approval to alter the client.
+
+## Local integrity verification
+
+The repository includes a generic, read-only fingerprint verifier at
+tools/verify_local_utility.py. Provide a local file path and the expected
+SHA-256 from the reference above. The verifier reports a matching or differing
+fingerprint without importing, executing, copying, or uploading the file.
+It is not a decryption implementation.
