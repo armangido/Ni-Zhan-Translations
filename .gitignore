@@ -3,3 +3,5 @@ __pycache__/
 /local/
 /output/
 /backups/
+*.plaintext.ini
+plaintext_ini/

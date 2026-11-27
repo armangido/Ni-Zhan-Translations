@@ -11,6 +11,7 @@ A version-independent, exact-source Chinese-to-English translation repository. O
 - versions/vNNN/manifest.json: generated resource inventories containing only paths, sizes, format labels and SHA-256 hashes.
 - reports/: migration conflicts, format review and inventory summaries.
 - tools/nzqq_tr.py: unified CLI, using the Python standard library (Python 3.10+).
+- tools/nzqq_decrypt_f4_ini.py: preserved standalone read-only F4 INI exporter; not invoked automatically by nzqq_tr.py.
 - archive/v154/: immutable historical data and documentation. Do not edit or regenerate from this directory in everyday workflows.
 - archive/v154-supplemental/: mapping-only records from unmerged historical translation branches; pinned source commits and hashes in reports/supplemental-history.json.
 
@@ -35,6 +36,14 @@ An entry can optionally supply all four context fields: file, section, key and o
     python tools/nzqq_tr.py catalog --input local/v155-source.json --version v155 --output local/v155-todo.json --todo-only
 
 The results distinguish covered, missing, review, review_historical_context and not_chinese rows. The JSON exchange recognizes exact reviewed numeric equivalences in overrides/content-reviewed-numbers.json (for example, translated dates and Chinese numerals); approval is limited to the exact source and English pair and does not relax the INI writer. Literal percent signs and named and positional format tokens are checked. A recognized ItemText-only JSON list may be accepted only when every non-label field and its original serialized structure remain unchanged. Only covered rows receive an English value; flagged rows carry suggestions for review. Reviewed numeric equivalences carry an explicit validation marker. Unresolved context-dependent strings are documented in reports/catalog-context-holds.json, with the evidence required before acceptance. These are not automatically translated. Input SHA-256 is recorded. No resource container is rewritten. Keep exchanged source strings and resulting working documents outside Git.
+
+## Archived F4 INI export utility
+
+`tools/nzqq_decrypt_f4_ini.py` is a byte-for-byte copy of the existing local read-only export utility from `af decrypt`. The script contains the game-specific fixed F4 key and uses Windows CNG or the OpenSSL command on Linux. It only reads source files and creates separate output files; it does not re-encrypt or patch source assets.
+
+    python tools/nzqq_decrypt_f4_ini.py --help
+
+Always supply `--output` pointing to a **directory outside this Git repository**. Do not commit exported/decrypted INIs, even as test fixtures. The standalone exporter is not integrated with the translation staging/apply workflow; verify output format and version before translation.
 
 ## Translate authorized plaintext exports
 
