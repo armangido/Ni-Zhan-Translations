@@ -381,6 +381,16 @@ were decoded and hashed after sync. The original queue has **15,618** entries
 remaining. See `reports/v155-review-batch12-coverage.json` and
 `reports/v155-f4-batch12-staging.json`. No client installation was changed.
 
+## Batch 13 — UI mission and skill text
+
+Reviewed **81** phrases across **411** occurrences. One occurrence is staged
+as a simple INI value; the other **410** are compound-record suggestions that
+are not written by the current pipeline. The private batch-13 package contains
+**190 TGame files / 37,181 replacements** and **4 Engine files / 122
+replacements**. All **405** valid originals round-tripped and all **194**
+packed files were decoded and hashed after sync. **15,537** queue entries
+remain. See `reports/v155-f4-batch13-staging.json`. No client files changed.
+
 ## Translate authorized plaintext exports
 
 For a separate tree of legitimately exported plaintext localization resources:
