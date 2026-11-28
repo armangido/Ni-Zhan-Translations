@@ -102,6 +102,9 @@ options. The packer reproduces this as structured mode `reviewed_ui_fields_v7`;
 the default stage and prior structured modes remain unchanged.
 The additional `--reviewed-more-talent-fields` option selects the separately
 reviewed batch 50 allowlist and structured mode `reviewed_ui_fields_v8`.
+`--reviewed-trap-fields` adds approved trap upgrade descriptions in the two
+observed `TGATDGrowSystemDataArray` layouts as structured mode
+`reviewed_ui_fields_v9`.
 
 Once the plaintext staging tree has been generated separately:
 

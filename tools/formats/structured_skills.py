@@ -43,6 +43,30 @@ def replace_talent(text,approved):
         result.append(body+ending)
     return ''.join(result),changed
 
+def trap_record(key,allow_array):
+    fields=(('ToolId',I),('ToolName',Q),('ToolDescription',r'(?P<description>'+Q+r')'),
+            ('GainPath',Q),('TechnologyPoint',I),('UpdateMaxTime',I),
+            ('QuickFinishCost',I),('PiecesId',I))
+    body=r'[ \t]*,[ \t]*'.join(r'[ \t]*'+name+r'[ \t]*=[ \t]*'+pattern for name,pattern in fields)
+    if allow_array:
+        body+=r'(?:[ \t]*,[ \t]*ExToolArray[ \t]*=[ \t]*\([ \t]*(?:'+I+r'(?:[ \t]*,[ \t]*'+I+r')*)?[ \t]*\))?'
+    return re.compile(r'^[ \t]*\.?'+key+r'[ \t]*=[ \t]*\('+body+r'[ \t]*\)[ \t]*$')
+
+TRAP_RECORDS=(trap_record('TGATDGrowSystemDataArray',True),trap_record('TGATDGrowSystemDataArrayEx',False))
+
+def replace_trap(text,approved):
+    result=[]; changed=0
+    for line in text.splitlines(keepends=True):
+        body=line.rstrip('\r\n'); ending=line[len(body):]
+        match=next((m for pattern in TRAP_RECORDS if (m:=pattern.fullmatch(body))),None)
+        if match:
+            source=match.group('description')[1:-1]; target=approved.get(source)
+            if target is not None and ini.valid(source,target):
+                start,end=match.span('description')
+                body=body[:start+1]+target+body[end-1:]; changed+=1
+        result.append(body+ending)
+    return ''.join(result),changed
+
 def replace(text,approved,include_pet=False):
     result=[]; changed=0
     for line in text.splitlines(keepends=True):

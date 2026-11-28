@@ -35,6 +35,16 @@ class StructuredMissionStageTests(unittest.TestCase):
         self.assertEqual(rewrite(bad,{'你好':'Hello'}),(bad,0))
         self.assertEqual(rewrite(line,{'你好':'Bad "quote"'}),(line,0))
 
+    def test_trap_description_only_in_observed_schemas(self):
+        line='TGATDGrowSystemDataArray=(ToolId=1,ToolName="你好",ToolDescription="你好",GainPath="x",TechnologyPoint=2,UpdateMaxTime=3,QuickFinishCost=0,PiecesId=0,ExToolArray=(0,1))\r\n'
+        rewrite=getattr(structured_skills,'replace_trap',lambda text,approved:(text,0))
+        self.assertEqual(rewrite(line,{'你好':'Hello'}),(line.replace('ToolDescription="你好"','ToolDescription="Hello"'),1))
+        ex=line.replace('TGATDGrowSystemDataArray','TGATDGrowSystemDataArrayEx').replace(',ExToolArray=(0,1)','')
+        self.assertEqual(rewrite(ex,{'你好':'Hello'}),(ex.replace('ToolDescription="你好"','ToolDescription="Hello"'),1))
+        bad=line.replace('PiecesId=0','PiecesId=0,Unexpected=1')
+        self.assertEqual(rewrite(bad,{'你好':'Hello'}),(bad,0))
+        self.assertEqual(rewrite(line,{'你好':'Bad "quote"'}),(line,0))
+
     def test_parser_skips_malformed_values_and_unsafe_translations(self):
         cases=[
             RECORD.replace('CBMissionID = 7','CBMissionID = unexpected'),
@@ -137,7 +147,8 @@ class StructuredMissionStageTests(unittest.TestCase):
             (repo/'overrides/v155_ui_manual_batch33.json').write_text(json.dumps({'谢谢':'Thanks'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch49.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch50.json').write_text(json.dumps({'再见':'Goodbye'}),encoding='utf-8')
-            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; skill='.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n'; pet='.SwallowPetMaps=(HostPetItemID=1,IconPath="x",PetItemID=2,Description="谢谢",Param1=0,Param2=0,StrengthenParam1=0,StrengthenParam2=0,MainWeaponItemIDMaps=(1,2))\r\n'; talent='.TGMassacreTalentList=(nTalentID=1,nGunType=0,nItemID=2,nTalentType=0,nTalentLevel=1,nSubTalentLevel=1,nTalentName="你好",nTalentDescription="你好")\r\n'; talent2=talent.replace('nTalentDescription="你好"','nTalentDescription="再见"'); plain=('[UI]\r\n'+RECORD+RECORD.replace('你好','再见')+rank+skill+pet+talent+talent2).encode(); packed=codec.encode(plain)
+            (repo/'overrides/v155_ui_manual_batch51.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
+            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; skill='.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n'; pet='.SwallowPetMaps=(HostPetItemID=1,IconPath="x",PetItemID=2,Description="谢谢",Param1=0,Param2=0,StrengthenParam1=0,StrengthenParam2=0,MainWeaponItemIDMaps=(1,2))\r\n'; talent='.TGMassacreTalentList=(nTalentID=1,nGunType=0,nItemID=2,nTalentType=0,nTalentLevel=1,nSubTalentLevel=1,nTalentName="你好",nTalentDescription="你好")\r\n'; talent2=talent.replace('nTalentDescription="你好"','nTalentDescription="再见"'); trap='.TGATDGrowSystemDataArrayEx=(ToolId=1,ToolName="你好",ToolDescription="你好",GainPath="x",TechnologyPoint=2,UpdateMaxTime=3,QuickFinishCost=0,PiecesId=0)\r\n'; plain=('[UI]\r\n'+RECORD+RECORD.replace('你好','再见')+rank+skill+pet+talent+talent2+trap).encode(); packed=codec.encode(plain)
             for root in (src,export): (root/'Config').mkdir(parents=True)
             (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
             ref=base/'reference.json'; digest=lambda b:hashlib.sha256(b).hexdigest()
@@ -196,6 +207,14 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertEqual(more_manifest['files'][rel]['structured_replacements'],9)
                 self.assertEqual(codec.decode((base/'moretalentpacked'/rel).read_bytes()),(base/'moretalentstage'/rel).read_bytes())
                 self.assertIn('nTalentDescription="Goodbye"',(base/'moretalentstage'/rel).read_text(encoding='utf-8'))
+                self.assertIn('ToolDescription="你好"',(base/'moretalentstage'/rel).read_text(encoding='utf-8'))
+                tr.stage(export,manifest,base/'trapstage',mission_fields=True,rank_fields=True,skill_fields=True,more_missions=True,pet_fields=True,talent_fields=True,more_talents=True,trap_fields=True)
+                packer.pack(src,export,base/'trapstage',ref,base/'trappacked',verify_all=True)
+                trap_manifest=tr.load(base/'trappacked/private-f4-manifest.json')
+                self.assertEqual(trap_manifest['structured_mode'],'reviewed_ui_fields_v9')
+                self.assertEqual(trap_manifest['files'][rel]['structured_replacements'],10)
+                self.assertEqual(codec.decode((base/'trappacked'/rel).read_bytes()),(base/'trapstage'/rel).read_bytes())
+                self.assertIn('ToolName="你好",ToolDescription="Hello"',(base/'trapstage'/rel).read_text(encoding='utf-8'))
                 self.assertIn('谢谢',(base/'morestage'/rel).read_text(encoding='utf-8'))
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
                 stage_manifest['files'][rel]['structured_changes']=1

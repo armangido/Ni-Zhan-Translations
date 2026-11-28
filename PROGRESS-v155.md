@@ -383,3 +383,9 @@ The original handoff remains the scope and safety reference.
 - Reviewed **120** exact UI talent descriptions; ambiguous variants remain held. The original queue has **6,636 accepted / 13,121 remaining**, including 97 format holds; see `reports/v155-review-batch50-coverage.json`.
 - Opt-in structured mode `reviewed_ui_fields_v8` adds the separately reviewed batch 50 allowlist, retaining v7's original mappings. Synthetic staging and F4 tests verify both modes independently.
 - Independent stage comparison found exactly 120 description changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch50-20261128/`; it is not installed or gameplay tested. **90/90 tests pass.**
+
+## Batch 51 — trap upgrade descriptions (28 November 2026)
+
+- Reviewed **62** player-visible trap descriptions. The original queue has **6,698 accepted / 13,059 remaining**, including 97 format holds; see `reports/v155-review-batch51-coverage.json`.
+- Added opt-in structured mode `reviewed_ui_fields_v9` for `ToolDescription` in two guarded trap-upgrade record layouts. All **74/74** observed records matched; tests cover malformed shapes, unsafe text, older mode behavior and F4 reproduction.
+- Independent stage comparison found exactly 62 description changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch51-20261128/`; it is not installed or gameplay tested. **91/91 tests pass.**
