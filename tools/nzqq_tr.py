@@ -105,13 +105,13 @@ def extract(root,manifest):
 def mission_field_mappings(glossary, mode="reviewed_mission_fields_v2"):
     """Permit explicitly reviewed batches and reject stale or conflicting mappings."""
     paths=["overrides/v155_ui_manual_batch13.json"]
-    if mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14"):
+    if mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15"):
         paths.append("overrides/v155_ui_manual_batch16.json")
     elif mode!="reviewed_mission_fields_v1":
         raise ValueError("unsupported structured staging mode")
-    if mode in ("reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14"):
+    if mode in ("reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15"):
         paths.append("overrides/v155_ui_manual_batch30.json")
-    if mode in ("reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14"):
+    if mode in ("reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15"):
         paths.append("overrides/v155_ui_manual_batch53.json")
     approved={}
     for path in paths:
@@ -161,10 +161,15 @@ def talent_field_mappings(glossary,more=False,extra=False):
         raise ValueError("stale or invalid reviewed talent mapping")
     return approved
 
-def trap_field_mappings(glossary,more=False):
+def trap_field_mappings(glossary,more=False,extra=False):
     approved=load(ROOT/"overrides/v155_ui_manual_batch51.json")
     if more:
         for source,target in load(ROOT/"overrides/v155_ui_manual_batch52_descriptions.json").items():
+            if source in approved and approved[source]!=target:
+                raise ValueError("conflicting reviewed trap mapping")
+            approved[source]=target
+    if extra:
+        for source,target in load(ROOT/"overrides/v155_ui_manual_batch57_descriptions.json").items():
             if source in approved and approved[source]!=target:
                 raise ValueError("conflicting reviewed trap mapping")
             approved[source]=target
@@ -172,8 +177,13 @@ def trap_field_mappings(glossary,more=False):
         raise ValueError("stale or invalid reviewed trap mapping")
     return approved
 
-def trap_name_mappings(glossary):
+def trap_name_mappings(glossary,extra=False):
     approved=load(ROOT/"overrides/v155_ui_manual_batch52_names.json")
+    if extra:
+        for source,target in load(ROOT/"overrides/v155_ui_manual_batch57_names.json").items():
+            if source in approved and approved[source]!=target:
+                raise ValueError("conflicting reviewed trap name mapping")
+            approved[source]=target
     if any(glossary.get(source)!=target or not ini.valid(source,target) for source,target in approved.items()):
         raise ValueError("stale or invalid reviewed trap name mapping")
     return approved
@@ -217,7 +227,7 @@ def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_map
         structured+=n
     return changed,simple,structured
 
-def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields=False,more_missions=False,pet_fields=False,talent_fields=False,more_talents=False,trap_fields=False,more_traps=False,extra_missions=False,season_fields=False,more_season=False,extra_talents=False):
+def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields=False,more_missions=False,pet_fields=False,talent_fields=False,more_talents=False,trap_fields=False,more_traps=False,extra_missions=False,season_fields=False,more_season=False,extra_talents=False,extra_traps=False):
     # Only output to a separate, empty staging directory. Never write source.
     if dest.resolve().is_relative_to(root.resolve()) or root.resolve().is_relative_to(dest.resolve()):
         raise ValueError("staging must be outside source")
@@ -235,13 +245,14 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
     if season_fields and not extra_missions: raise ValueError("season staging requires additional mission fields")
     if more_season and not season_fields: raise ValueError("extra season staging requires reviewed season fields")
     if extra_talents and not more_season: raise ValueError("additional talent staging requires extra season fields")
+    if extra_traps and not extra_talents: raise ValueError("additional trap staging requires additional talent fields")
     glossary,bindings=dictionary()
-    mission_mappings=mission_field_mappings(glossary,"reviewed_ui_fields_v14" if extra_talents else "reviewed_ui_fields_v13" if more_season else "reviewed_ui_fields_v12" if season_fields else "reviewed_ui_fields_v11" if extra_missions else "reviewed_ui_fields_v10" if more_traps else "reviewed_ui_fields_v9" if trap_fields else "reviewed_ui_fields_v8" if more_talents else "reviewed_ui_fields_v7" if talent_fields else "reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_mission_fields_v2") if mission_fields else None
+    mission_mappings=mission_field_mappings(glossary,"reviewed_ui_fields_v15" if extra_traps else "reviewed_ui_fields_v14" if extra_talents else "reviewed_ui_fields_v13" if more_season else "reviewed_ui_fields_v12" if season_fields else "reviewed_ui_fields_v11" if extra_missions else "reviewed_ui_fields_v10" if more_traps else "reviewed_ui_fields_v9" if trap_fields else "reviewed_ui_fields_v8" if more_talents else "reviewed_ui_fields_v7" if talent_fields else "reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_mission_fields_v2") if mission_fields else None
     rank_mappings=rank_field_mappings(glossary) if rank_fields else None
     skill_mappings=skill_field_mappings(glossary,include_pet=pet_fields) if skill_fields else None
     talent_mappings=talent_field_mappings(glossary,more=more_talents,extra=extra_talents) if talent_fields else None
-    trap_mappings=trap_field_mappings(glossary,more=more_traps) if trap_fields else None
-    trap_names=trap_name_mappings(glossary) if more_traps else None
+    trap_mappings=trap_field_mappings(glossary,more=more_traps,extra=extra_traps) if trap_fields else None
+    trap_names=trap_name_mappings(glossary,extra=extra_traps) if more_traps else None
     season_mappings=season_field_mappings(glossary,more=more_season) if season_fields else None
     staged={}
     for rel,info in manifest["files"].items():
@@ -261,7 +272,7 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
             staged[rel].update(simple_changes=simple,structured_changes=structured)
     result={"files":staged}
     if mission_fields:
-        result["structured_mode"]="reviewed_ui_fields_v14" if extra_talents else "reviewed_ui_fields_v13" if more_season else "reviewed_ui_fields_v12" if season_fields else "reviewed_ui_fields_v11" if extra_missions else "reviewed_ui_fields_v10" if more_traps else "reviewed_ui_fields_v9" if trap_fields else "reviewed_ui_fields_v8" if more_talents else "reviewed_ui_fields_v7" if talent_fields else "reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_ui_fields_v4" if skill_fields else "reviewed_ui_fields_v3" if rank_fields else "reviewed_mission_fields_v2"
+        result["structured_mode"]="reviewed_ui_fields_v15" if extra_traps else "reviewed_ui_fields_v14" if extra_talents else "reviewed_ui_fields_v13" if more_season else "reviewed_ui_fields_v12" if season_fields else "reviewed_ui_fields_v11" if extra_missions else "reviewed_ui_fields_v10" if more_traps else "reviewed_ui_fields_v9" if trap_fields else "reviewed_ui_fields_v8" if more_talents else "reviewed_ui_fields_v7" if talent_fields else "reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_ui_fields_v4" if skill_fields else "reviewed_ui_fields_v3" if rank_fields else "reviewed_mission_fields_v2"
     save(dest/"staged-manifest.json",result)
     return len(staged)
 
@@ -320,6 +331,7 @@ def main():
             q.add_argument("--reviewed-season-fields",action="store_true")
             q.add_argument("--reviewed-more-season-fields",action="store_true")
             q.add_argument("--reviewed-extra-talent-fields",action="store_true")
+            q.add_argument("--reviewed-extra-trap-fields",action="store_true")
         if cmd in ("apply","restore"):
             q.add_argument("--backup-dir",type=Path,required=True)
             q.add_argument("--approve-plaintext-export",action="store_true")
@@ -382,7 +394,7 @@ def main():
             return 1 if failures else 0
         if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside source")
         if args.cmd=="stage":
-            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields,skill_fields=args.reviewed_skill_fields,more_missions=args.reviewed_more_missions,pet_fields=args.reviewed_pet_fields,talent_fields=args.reviewed_talent_fields,more_talents=args.reviewed_more_talent_fields,trap_fields=args.reviewed_trap_fields,more_traps=args.reviewed_more_trap_fields,extra_missions=args.reviewed_extra_mission_fields,season_fields=args.reviewed_season_fields,more_season=args.reviewed_more_season_fields,extra_talents=args.reviewed_extra_talent_fields))
+            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields,skill_fields=args.reviewed_skill_fields,more_missions=args.reviewed_more_missions,pet_fields=args.reviewed_pet_fields,talent_fields=args.reviewed_talent_fields,more_talents=args.reviewed_more_talent_fields,trap_fields=args.reviewed_trap_fields,more_traps=args.reviewed_more_trap_fields,extra_missions=args.reviewed_extra_mission_fields,season_fields=args.reviewed_season_fields,more_season=args.reviewed_more_season_fields,extra_talents=args.reviewed_extra_talent_fields,extra_traps=args.reviewed_extra_trap_fields))
         else:
             obj=extract(root,m)
             if args.cmd=="diff": obj["rows"]=[r for r in obj["rows"] if r["state"]!="covered"]

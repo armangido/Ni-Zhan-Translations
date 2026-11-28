@@ -416,3 +416,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **4** new exact descriptions and used **11** existing reviewed phrases for another **16** records. The original queue has **6,759 accepted / 12,998 remaining**, including 97 format holds; see `reports/v155-review-batch56-coverage.json`. Ten ambiguous talent records remain unstaged.
 - Opt-in structured mode `reviewed_ui_fields_v14` preserves earlier modes. Independent comparison found exactly 20 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch56-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**
+
+## Batch 57 — existing reviewed trap text (28 November 2026)
+
+- Applied existing reviewed mappings to **59** trap names and **5** description occurrences. All **74/74** observed trap descriptions and **68/74** names are now staged; six names remain unreviewed. This does not change the original review queue counts.
+- Opt-in structured mode `reviewed_ui_fields_v15` preserves earlier modes. Independent comparison found exactly 64 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch57-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**

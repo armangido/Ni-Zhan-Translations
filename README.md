@@ -115,6 +115,8 @@ structured mode `reviewed_ui_fields_v11`.
 season descriptions as mode `reviewed_ui_fields_v13`.
 `--reviewed-extra-talent-fields` adds further approved talent descriptions as
 mode `reviewed_ui_fields_v14`.
+`--reviewed-extra-trap-fields` adds existing reviewed trap names and
+descriptions as mode `reviewed_ui_fields_v15`.
 
 Once the plaintext staging tree has been generated separately:
 
