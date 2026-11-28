@@ -159,6 +159,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v32`.
 `--reviewed-additional-item-descriptions` adds batch 77 descriptions as mode
 `reviewed_ui_fields_v33`.
+`--reviewed-later-item-descriptions` adds batch 78 descriptions as mode
+`reviewed_ui_fields_v34`.
 
 Once the plaintext staging tree has been generated separately:
 
