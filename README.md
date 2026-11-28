@@ -107,6 +107,8 @@ observed `TGATDGrowSystemDataArray` layouts as structured mode
 `reviewed_ui_fields_v9`.
 `--reviewed-more-trap-fields` adds separately approved descriptions and names
 for those layouts under structured mode `reviewed_ui_fields_v10`.
+`--reviewed-extra-mission-fields` adds the batch 53 mission allowlist as
+structured mode `reviewed_ui_fields_v11`.
 
 Once the plaintext staging tree has been generated separately:
 

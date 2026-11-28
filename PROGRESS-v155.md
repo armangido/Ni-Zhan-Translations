@@ -395,3 +395,8 @@ The original handoff remains the scope and safety reference.
 - Reviewed **16** additional trap descriptions and names. The original queue has **6,714 accepted / 13,043 remaining**, including 97 format holds; see `reports/v155-review-batch52-coverage.json`.
 - Opt-in structured mode `reviewed_ui_fields_v10` uses separate approved name and description mappings, preserving earlier modes. Tests cover the separate name opt-in and synthetic F4 reproduction.
 - Independent stage comparison found exactly 16 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch52-20261128/`; it is not installed or gameplay tested. **92/92 tests pass.**
+
+## Batch 53 — mission upgrade objectives (28 November 2026)
+
+- Reviewed **27** exact mission objectives across **54** occurrences, using established item names. Conflicting map names remain held. The original queue has **6,741 accepted / 13,016 remaining**, including 97 format holds; see `reports/v155-review-batch53-coverage.json`.
+- Opt-in structured mode `reviewed_ui_fields_v11` adds this mission allowlist and preserves prior modes. Independent stage comparison found exactly 54 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch53-20261128/`; it is not installed or gameplay tested. **92/92 tests pass.**
