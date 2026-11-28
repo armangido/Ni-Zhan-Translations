@@ -608,3 +608,8 @@ The original handoff remains the scope and safety reference.
 
 - Added **11** previously reviewed battle-pass, voucher and reward descriptions to the validated commodity writer. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v47` stages **117** additional commodity descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch94-20261128/`; it is not installed or gameplay tested. **109/109 tests pass.**
+
+## Batch 95 — binary UI header inventory (28 November 2026)
+
+- Added a read-only, metadata-only UI prefix audit. All **428** inventoried binary UI files were present and matched recorded sizes; all had four-byte prefix `ffa8273e`. This is not a hash verification, format identification, text extraction or evidence of editability. See `reports/v155-binary-ui-header-inventory.json`.
+- The audit rejects paths outside the source tree and never writes into it. **111/111 tests pass.** No binary UI resource or private package was modified.

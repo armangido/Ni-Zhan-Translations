@@ -1,0 +1,16 @@
+{
+  "content_extracted": false,
+  "game_files_modified": 0,
+  "hashes_verified": false,
+  "manifest_sha256": "7f8a298265305af46f7d12ee8754ac3bec27ad191f5b70bbbfb893122796792c",
+  "missing": 0,
+  "prefix_bytes": 4,
+  "prefix_counts": {
+    "ffa8273e": 428
+  },
+  "resource_count": 428,
+  "schema": 1,
+  "scope": "v155 binary UI resource header prefixes; read only",
+  "size_matches": 428,
+  "size_mismatches": 0
+}
