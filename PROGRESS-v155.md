@@ -400,3 +400,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **27** exact mission objectives across **54** occurrences, using established item names. Conflicting map names remain held. The original queue has **6,741 accepted / 13,016 remaining**, including 97 format holds; see `reports/v155-review-batch53-coverage.json`.
 - Opt-in structured mode `reviewed_ui_fields_v11` adds this mission allowlist and preserves prior modes. Independent stage comparison found exactly 54 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch53-20261128/`; it is not installed or gameplay tested. **92/92 tests pass.**
+
+## Batch 54 — season task descriptions (28 November 2026)
+
+- Reviewed **14** exact season task descriptions. The original queue has **6,755 accepted / 13,002 remaining**, including 97 format holds; see `reports/v155-review-batch54-coverage.json`.
+- Opt-in structured mode `reviewed_ui_fields_v12` adds only `TaskDescription` in the observed season task schema, with explicit preservation of `valueN` identifiers. All **110/110** observed records matched. Tests cover malformed shapes, missing identifiers, earlier modes and F4 reproduction.
+- Independent stage comparison found exactly 14 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch54-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**

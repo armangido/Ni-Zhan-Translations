@@ -69,6 +69,28 @@ def replace_trap(text,approved,name_approved=None):
         result.append(body+ending)
     return ''.join(result),changed
 
+SEASON_TASK_RECORD=re.compile(
+    r'^[ \t]*\.?SeasonTaskDescriptionMaps[ \t]*=[ \t]*\('
+    r'[ \t]*TaskID[ \t]*=[ \t]*'+I+r'[ \t]*,[ \t]*'
+    r'GroupID[ \t]*=[ \t]*'+I+r'[ \t]*,[ \t]*'
+    r'TaskDescription[ \t]*=[ \t]*(?P<description>'+Q+r')[ \t]*,[ \t]*'
+    r'GoBtnType[ \t]*=[ \t]*'+I+r'[ \t]*\)[ \t]*$')
+SEASON_DYNAMIC=re.compile(r'(?<![A-Za-z0-9_])value[0-9]+(?![A-Za-z0-9_])')
+
+def replace_season_task(text,approved):
+    result=[]; changed=0
+    for line in text.splitlines(keepends=True):
+        body=line.rstrip('\r\n'); ending=line[len(body):]
+        match=SEASON_TASK_RECORD.fullmatch(body)
+        if match:
+            source=match.group('description')[1:-1]; target=approved.get(source)
+            if (target is not None and ini.valid(source,target)
+                    and SEASON_DYNAMIC.findall(source)==SEASON_DYNAMIC.findall(target)):
+                start,end=match.span('description')
+                body=body[:start+1]+target+body[end-1:]; changed+=1
+        result.append(body+ending)
+    return ''.join(result),changed
+
 def replace(text,approved,include_pet=False):
     result=[]; changed=0
     for line in text.splitlines(keepends=True):

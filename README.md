@@ -109,6 +109,8 @@ observed `TGATDGrowSystemDataArray` layouts as structured mode
 for those layouts under structured mode `reviewed_ui_fields_v10`.
 `--reviewed-extra-mission-fields` adds the batch 53 mission allowlist as
 structured mode `reviewed_ui_fields_v11`.
+`--reviewed-season-fields` adds approved season task descriptions as mode
+`reviewed_ui_fields_v12`, preserving their `valueN` substitution identifiers.
 
 Once the plaintext staging tree has been generated separately:
 
