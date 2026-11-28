@@ -663,3 +663,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed and reused **57** existing exact commodity-name translations, including badge labels and battle-pass bundles. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v57` stages **116** additional names. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch105-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 106 — additional commodity descriptions (28 November 2026)
+
+- Reviewed and reused **48** existing exact commodity-description translations, including clan emblem labels and weapon descriptions. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v58` stages **55** additional descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch106-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
