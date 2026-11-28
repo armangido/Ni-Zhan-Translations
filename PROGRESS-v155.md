@@ -603,3 +603,8 @@ The original handoff remains the scope and safety reference.
 ## Batch 93 — current README status (28 November 2026)
 
 - Preserved the historical 27 November status and batch 15–38 notes verbatim in `docs/v155-review-history.md`. Replaced their former README tail with the current review count, verification limits and links to the authoritative progress record. No translation or package changed.
+
+## Batch 94 — battle-pass commodity descriptions (28 November 2026)
+
+- Added **11** previously reviewed battle-pass, voucher and reward descriptions to the validated commodity writer. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v47` stages **117** additional commodity descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch94-20261128/`; it is not installed or gameplay tested. **109/109 tests pass.**
