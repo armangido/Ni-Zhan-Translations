@@ -111,6 +111,8 @@ for those layouts under structured mode `reviewed_ui_fields_v10`.
 structured mode `reviewed_ui_fields_v11`.
 `--reviewed-season-fields` adds approved season task descriptions as mode
 `reviewed_ui_fields_v12`, preserving their `valueN` substitution identifiers.
+`--reviewed-more-season-fields` adds a separate allowlist of existing reviewed
+season descriptions as mode `reviewed_ui_fields_v13`.
 
 Once the plaintext staging tree has been generated separately:
 
