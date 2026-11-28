@@ -377,3 +377,9 @@ The original handoff remains the scope and safety reference.
 - Reviewed **30** exact UI talent descriptions. The original queue has **6,516 accepted / 13,241 remaining**, including 97 format holds; see `reports/v155-review-batch49-coverage.json`.
 - Added opt-in structured mode `reviewed_ui_fields_v7` for only `nTalentDescription` in the observed `TGMassacreTalentList` layout. All **180/180** original records matched the guarded schema; older stage modes remain unchanged. Synthetic tests cover schema rejection, text safety, opt-in staging and F4 packer reproduction.
 - Independent stage comparison found exactly 30 description changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch49-20261128/`; it is not installed or gameplay tested. **90/90 tests pass.**
+
+## Batch 50 — additional talent descriptions (28 November 2026)
+
+- Reviewed **120** exact UI talent descriptions; ambiguous variants remain held. The original queue has **6,636 accepted / 13,121 remaining**, including 97 format holds; see `reports/v155-review-batch50-coverage.json`.
+- Opt-in structured mode `reviewed_ui_fields_v8` adds the separately reviewed batch 50 allowlist, retaining v7's original mappings. Synthetic staging and F4 tests verify both modes independently.
+- Independent stage comparison found exactly 120 description changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch50-20261128/`; it is not installed or gameplay tested. **90/90 tests pass.**

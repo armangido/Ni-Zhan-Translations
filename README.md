@@ -100,6 +100,8 @@ approved `nTalentDescription` values in the observed `TGMassacreTalentList`
 schema. It requires the preceding mission, rank, skill, extra mission, and pet
 options. The packer reproduces this as structured mode `reviewed_ui_fields_v7`;
 the default stage and prior structured modes remain unchanged.
+The additional `--reviewed-more-talent-fields` option selects the separately
+reviewed batch 50 allowlist and structured mode `reviewed_ui_fields_v8`.
 
 Once the plaintext staging tree has been generated separately:
 
