@@ -1,0 +1,177 @@
+[
+  {
+    "english": "Transforms the weapon into a corn machine gun.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "使神兵变为玉米机枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transforms the weapon into a pepper shotgun.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "使神兵变为辣椒霰弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Allows the weapon to charge its shots.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "使神兵可以进行蓄力射击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtained by dismantling items and exchanged for items in the Reincarnation Phase One store (Reincarnation Phase One).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可在轮回一期商店兑换道具，通过分解道具获得（轮回一期）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtained by dismantling items and exchanged for items in the Reincarnation Phase Three store (Reincarnation Phase Three).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可在轮回三期商店兑换道具，通过分解道具获得（轮回三期）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtained by dismantling items and exchanged for items in the Reincarnation Phase Two store (Reincarnation Phase Two).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可在轮回二期商店兑换道具，通过分解道具获得（轮回二期）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Can be exchanged for items in the Reincarnation store; Night Hunt supply chests have a chance to contain it.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可在轮回商店兑换道具，夜狩补给箱有几率获得该道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtained by dismantling items and exchanged for items in the Reincarnation Phase Four store (Reincarnation Phase Four).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可在轮回四期商店兑换道具，通过分解道具获得（轮回四期）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire a corn cannon shot at the selected location, dealing heavy area damage once.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "向指定位置发射一枚玉米加农炮，并造成一次高额的范围型伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire a hot pepper toward the pointer. It explodes and creates a burning area that deals continuous damage to enemies inside for 8 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "向指针方向发射一个火爆辣椒，辣椒随即爆炸并生成一片燃烧区域，对区域内的敌人造成持续伤害，持续8秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Add ingredients to the drink and replace the next 10 shots with marinated juice projectiles. They explode on impact for heavy damage, corrode the impact area, and deal continuous damage in a small area.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在饮品中加入小料，将接下来的10次射击替换为腌制过的果汁水弹，命中目标后会爆炸并造成高额爆炸伤害，同时腐蚀命中区域，并造成小范围持续伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Greatly increases the weapon’s rate of fire.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "大幅度提升神兵的射击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 100 experience (Reincarnation Phase One).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供100点经验值（轮回一期）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 100 experience (Reincarnation Phase Three; appears in the weapon warehouse when Phase Three opens).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供100点经验值（轮回三期，当轮回三期开放时将显示在神兵仓库内）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 100 experience (Reincarnation Phase Two).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供100点经验值（轮回二期）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 100 experience (Reincarnation Phase Four; appears in the weapon warehouse when Phase Four opens).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供100点经验值（轮回四期，当轮回四期开放时将显示在神兵仓库内）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 30 experience.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供30点经验值",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 30 experience (Reincarnation Phase One).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供30点经验值（轮回一期）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 30 experience (Reincarnation Phase Three; appears in the weapon warehouse when Phase Three opens).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供30点经验值（轮回三期，当轮回三期开放时将显示在神兵仓库内）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 30 experience (Reincarnation Phase Two).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供30点经验值（轮回二期）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 30 experience (Reincarnation Phase Four; appears in the weapon warehouse when Phase Four opens).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供30点经验值（轮回四期，当轮回四期开放时将显示在神兵仓库内）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Default V Skill: Switch firing modes. The next several bullets explode on impact and create small areas of continuous damage at their impact locations.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "默认V键技能：切换射击模式，接下来的数发子弹击中时附带爆炸效果，同时再爆炸位置生成小范围持续伤害区域。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Default Right Mouse Skill: Fire a shell at the selected location, dealing damage in a small area.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "默认右键技能：向指定位置发射一发炮弹，造成小范围伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Default Attack: Machine Gun",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "默认攻击：机枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Default Attack: Sniper Shot",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "默认攻击：狙击射击",
+    "source_occurrences_in_v155": 1
+  }
+]

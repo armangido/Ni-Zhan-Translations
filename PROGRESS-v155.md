@@ -623,3 +623,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **5** exact core stat labels across **135** original queue occurrences, preserving `$num$` placeholders. The original queue has **7,024 accepted / 12,733 remaining**, including 97 format holds; see `reports/v155-review-batch97-coverage.json`.
 - Opt-in mode `reviewed_ui_fields_v49` stages **135** core stat labels. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch97-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 98 — season-store descriptions (28 November 2026)
+
+- Reviewed **25** exact descriptions across **35** original queue occurrences. The original queue has **7,049 accepted / 12,708 remaining**, including 97 format holds; see `reports/v155-review-batch98-coverage.json`.
+- Opt-in mode `reviewed_ui_fields_v50` stages **25** additional season-store descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch98-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**

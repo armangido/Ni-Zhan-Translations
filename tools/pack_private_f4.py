@@ -77,7 +77,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     trap_mappings=tr.trap_field_mappings(glossary,more=tr.mode_at_least(structured_mode,10),extra=tr.mode_at_least(structured_mode,15)) if tr.mode_at_least(structured_mode,9) else None
     trap_names=tr.trap_name_mappings(glossary,extra=tr.mode_at_least(structured_mode,15)) if tr.mode_at_least(structured_mode,10) else None
     season_mappings=tr.season_field_mappings(glossary,more=tr.mode_at_least(structured_mode,13)) if tr.mode_at_least(structured_mode,12) else None
-    more_core=tr.more_core_mappings(glossary) if structured_mode=="reviewed_ui_fields_v49" else None
+    more_store=tr.more_store_mappings(glossary) if structured_mode=="reviewed_ui_fields_v50" else None
+    more_core=tr.more_core_mappings(glossary) if tr.mode_at_least(structured_mode,49) else None
     guard_skills=tr.guard_skill_mappings(glossary) if tr.mode_at_least(structured_mode,48) else None
     more_commodity=tr.more_commodity_mappings(glossary) if tr.mode_at_least(structured_mode,47) else None
     hero_skill_map=tr.hero_skill_mappings(glossary) if tr.mode_at_least(structured_mode,46) else None
@@ -112,7 +113,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if f4.decode(original)!=plain or f4.encode(plain)!=original:
             raise ValueError("original F4 did not roundtrip exactly: "+rel)
         text,enc,bom=ini.decode(plain)
-        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core)
+        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store)
         n=simple+structured
         if structured_mode and (row.get("simple_changes")!=simple or
                                 row.get("structured_changes")!=structured):
@@ -250,8 +251,10 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch94_commodity_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_more_descriptions_batch94.json")
         if tr.mode_at_least(structured_mode,48):
             manifest["structured_mapping_batch96_guard_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_guard_skills_batch96.json")
-        if structured_mode=="reviewed_ui_fields_v49":
+        if tr.mode_at_least(structured_mode,49):
             manifest["structured_mapping_batch97_core_sha256"]=tr.filehash(tr.ROOT/"glossary/v155-core-reviewed-batch97.json")
+        if structured_mode=="reviewed_ui_fields_v50":
+            manifest["structured_mapping_batch98_store_sha256"]=tr.filehash(tr.ROOT/"glossary/v155-season-reviewed-batch98.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
