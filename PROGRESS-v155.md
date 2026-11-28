@@ -480,3 +480,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **20** exact item names across **32** original queue occurrences. The original queue has **6,869 accepted / 12,888 remaining**, including 97 format holds; see `reports/v155-review-batch68-coverage.json`.
 - Opt-in structured mode `reviewed_ui_fields_v26` stages **25** item-name fields from these mappings. Independent comparison found no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch68-20261128/`; it is not installed or gameplay tested. **95/95 tests pass.**
+
+## Batch 69 — v155 item descriptions (28 November 2026)
+
+- Reviewed **13** exact item descriptions across **31** original queue occurrences. The original queue has **6,882 accepted / 12,875 remaining**, including 97 format holds; see `reports/v155-review-batch69-coverage.json`.
+- Opt-in structured mode `reviewed_ui_fields_v27` stages **28** item-description fields from these mappings. Independent comparison found no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch69-20261128/`; it is not installed or gameplay tested. **95/95 tests pass.**
