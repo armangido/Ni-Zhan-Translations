@@ -545,3 +545,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **1** exact companion transformation description across **2** original queue occurrences. The original queue has **6,989 accepted / 12,768 remaining**, including 97 format holds; see `reports/v155-review-batch81-coverage.json`.
 - Opt-in structured mode `reviewed_ui_fields_v37` stages **2** item-description fields from this mapping. Independent comparison found no other changes. All 382 TGame originals round-tripped and 200 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch81-20261128/`; it is not installed or gameplay tested. **98/98 tests pass.**
+
+## Batch 82 — main-city card display fields (28 November 2026)
+
+- Reviewed **21** exact card terms across **65** original queue occurrences. The original queue has **7,010 accepted / 12,747 remaining**, including 97 format holds; see `reports/v155-review-batch82-coverage.json`. Existing reviewed card names and categories were reused where valid.
+- Added a fail-closed writer for the observed `CommonCardInfoArray` schema. Opt-in mode `reviewed_ui_fields_v38` stages **158** reviewed names and descriptions across **68** records without changing card data. Independent comparison found no other changes. All 382 TGame originals round-tripped and 201 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch82-20261128/`; it is not installed or gameplay tested. **99/99 tests pass.**
