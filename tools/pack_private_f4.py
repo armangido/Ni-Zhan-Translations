@@ -77,7 +77,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     trap_mappings=tr.trap_field_mappings(glossary,more=tr.mode_at_least(structured_mode,10),extra=tr.mode_at_least(structured_mode,15)) if tr.mode_at_least(structured_mode,9) else None
     trap_names=tr.trap_name_mappings(glossary,extra=tr.mode_at_least(structured_mode,15)) if tr.mode_at_least(structured_mode,10) else None
     season_mappings=tr.season_field_mappings(glossary,more=tr.mode_at_least(structured_mode,13)) if tr.mode_at_least(structured_mode,12) else None
-    next_store=tr.next_store_mappings(glossary) if structured_mode=="reviewed_ui_fields_v53" else None
+    next_store=tr.next_store_mappings(glossary) if tr.mode_at_least(structured_mode,53) else None
     latest_store=tr.latest_store_mappings(glossary) if tr.mode_at_least(structured_mode,52) else None
     extra_store=tr.extra_store_mappings(glossary) if tr.mode_at_least(structured_mode,51) else None
     more_store=tr.more_store_mappings(glossary) if tr.mode_at_least(structured_mode,50) else None
@@ -95,7 +95,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     card_mappings=tr.card_field_mappings(glossary) if tr.mode_at_least(structured_mode,38) else None
     rouge_mappings=tr.rouge_field_mappings(glossary) if tr.mode_at_least(structured_mode,32) else None
     reward_mappings=tr.reward_field_mappings(glossary) if tr.mode_at_least(structured_mode,29) else None
-    item_mappings=tr.item_field_mappings(glossary,more=tr.mode_at_least(structured_mode,20),context=tr.mode_at_least(structured_mode,21),extra=tr.mode_at_least(structured_mode,22),latest=tr.mode_at_least(structured_mode,23),next_batch=tr.mode_at_least(structured_mode,24),next_names=tr.mode_at_least(structured_mode,25),more_names=tr.mode_at_least(structured_mode,26),more_descriptions=tr.mode_at_least(structured_mode,27),latest_descriptions=tr.mode_at_least(structured_mode,28),extra_descriptions=tr.mode_at_least(structured_mode,30),final_descriptions=tr.mode_at_least(structured_mode,31),additional_descriptions=tr.mode_at_least(structured_mode,33),later_descriptions=tr.mode_at_least(structured_mode,34),next_descriptions=tr.mode_at_least(structured_mode,35),supplemental_descriptions=tr.mode_at_least(structured_mode,36),further_descriptions=tr.mode_at_least(structured_mode,37)) if tr.mode_at_least(structured_mode,19) else None
+    item_mappings=tr.item_field_mappings(glossary,more=tr.mode_at_least(structured_mode,20),context=tr.mode_at_least(structured_mode,21),extra=tr.mode_at_least(structured_mode,22),latest=tr.mode_at_least(structured_mode,23),next_batch=tr.mode_at_least(structured_mode,24),next_names=tr.mode_at_least(structured_mode,25),more_names=tr.mode_at_least(structured_mode,26),more_descriptions=tr.mode_at_least(structured_mode,27),latest_descriptions=tr.mode_at_least(structured_mode,28),extra_descriptions=tr.mode_at_least(structured_mode,30),final_descriptions=tr.mode_at_least(structured_mode,31),additional_descriptions=tr.mode_at_least(structured_mode,33),later_descriptions=tr.mode_at_least(structured_mode,34),next_descriptions=tr.mode_at_least(structured_mode,35),supplemental_descriptions=tr.mode_at_least(structured_mode,36),further_descriptions=tr.mode_at_least(structured_mode,37),more_item_batch=structured_mode=="reviewed_ui_fields_v54") if tr.mode_at_least(structured_mode,19) else None
     output={}
     payloads={}
     for rel,row in sorted(staged_files.items()):
@@ -262,8 +262,11 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch99_store_sha256"]=tr.filehash(tr.ROOT/"glossary/v155-season-reviewed-batch99.json")
         if tr.mode_at_least(structured_mode,52):
             manifest["structured_mapping_batch100_store_sha256"]=tr.filehash(tr.ROOT/"glossary/v155-season-reviewed-batch100.json")
-        if structured_mode=="reviewed_ui_fields_v53":
+        if tr.mode_at_least(structured_mode,53):
             manifest["structured_mapping_batch101_store_sha256"]=tr.filehash(tr.ROOT/"glossary/v155-season-reviewed-batch101.json")
+        if structured_mode=="reviewed_ui_fields_v54":
+            manifest["structured_mapping_batch102_item_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_item_names_batch102.json")
+            manifest["structured_mapping_batch102_item_descriptions_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_item_descriptions_batch102.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)

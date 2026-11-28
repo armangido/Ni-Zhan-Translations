@@ -1,0 +1,72 @@
+[
+  {
+    "english": "“Your aim is terrible!” “Is it? I did that on purpose. Missing on purpose is actually hard.” [Trait: Support the Future]: Each 1 missed shot grants 1 miss count, increasing the damage of the next attack. Reloading or hitting a target clears the count, which has a maximum. [V Key - Done Missing]: Each shot fires an extra projectile in addition to its base damage; the extra projectile consumes no ammunition. Skill damage and duration increase with the miss count.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "“你这枪好马啊！”“马吧？我故意的，其实特意马枪挺难的。”【特性：支援未来】：每马1枪，获得1点马枪计数，马枪计数将提升下一次攻击的伤害。进行补充弹药或命中目标时清除计数，计数有累计上限。【V键-马完了】：每次开火除基础伤害外额外发射一枚射弹且不消耗弹药。技能造成伤害及持续时间随马枪计数提升。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Above the clouds floats a sacred forest of flower crowns, where it is always spring and flowers never fade. She has antlers crowned with blossoms that never wither. Once a ray of dawn, she was given form by an ancient tree and a thousand years of flower dew, with colorful wings that carry the morning breeze. When a Returning Abyss rift tears open the sky and corruption pours out, she awakens her emerald spiritual power: hovering, moving as light, and tearing the earth apart with her mind so gravity pulls every enemy into the abyss. \\\"Withering is not the end. As long as a ray of dawn remains, the forest will grow again.\\\"",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "云端之上有座悬浮的花冠圣林，四季长春、群芳不谢。她额生鹿角，角上繁花从不凋零，本是一缕破晓晨光，被古树以千年花露孕育成形，生就一双能承载晨风的斑斓薄翼。当归墟裂缝撕开天穹、污秽倾泻，她褪去沉睡，唤醒翡翠灵能——凌空悬停、化光穿行，以意念撕裂大地，令引力将来敌尽数拽入深渊。\\\"枯萎不是终点，只要还有一缕晨光，森林就会重新生长。\\\"",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Little Goof Dog Captain Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "小废狗船长手雷",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "The Shiba Inu captain wears a hat and eyepatch with a telescope tucked at its waist. The Little Goof Dog Captain Grenade packs an entire nautical farce into a playful little package.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "柴犬船长戴帽罩眼、腰间别着望远镜，把一整场航海闹剧捏成一个小废狗船长手雷，俏皮得很。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Annoying Dog Captain Dagger",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "神烦狗船长匕首",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "A golden curved guard supports a wooden boat with a red flag at its bow, where a dog in a dark blue captain’s uniform stands. The Annoying Dog Captain Dagger resembles a lively, playful toy from a harbor market.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "金弧护手托起一叶木船，红旗斜插船首，深蓝船长服的狗子立于船头；神烦狗船长匕首像从港口集市捞起的玩物，热闹又俏皮。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "While investigating the source of Skyborne - Flying Feather’s violent energy, Silver Mirror Industries found a trace of nether power between life and death in the \\\"Abyss\\\" rift of a remote hidden realm. They fused it with Flying Feather’s nano-alloy resonance core and forged it using a lost soul-summoning smelting technique. The armor is deep black, with cold green flames flowing through gilded patterns and nether-blue fire flickering between its plates and wings. As it cuts through the air, ghostly souls gather around it, like a nether knight from the abyss who commands life and death.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "银镜工业在探寻凌空-飞羽暴戾之气源头时，于某处幽深秘境的\\\"冥渊\\\"裂隙中觅得一缕游离于生死界域的幽冥之力，遂将其与飞羽的纳米合金共振核心相融，辅以失传的招魂冶炼古法锻造而成。战甲通体玄黑，鎏金纹路间流淌幽碧冷焰，铠甲缝隙与羽翼跃动不息的冥蓝之火，撕裂空气时更引动亡魂虚影随行环绕，仿佛自幽渊而来、执掌生死的幽冥骑士，故得名。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "While investigating the source of Skyborne - Flying Feather’s violent energy, Silver Mirror Industries found a trace of nether power between life and death in the \\\"Abyss\\\" rift of a remote hidden realm. They fused it with Flying Feather’s nano-alloy resonance core and forged it using a lost soul-summoning smelting technique. The armor is deep black, with cold green flames flowing through gilded patterns and nether-blue fire flickering between its plates and wings. As it cuts through the air, ghostly souls gather around it, like a nether knight from the abyss who commands life and death. Improved thruster efficiency slightly increases this armor’s speed during sustained flight.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "银镜工业在探寻凌空-飞羽暴戾之气源头时，于某处幽深秘境的\\\"冥渊\\\"裂隙中觅得一缕游离于生死界域的幽冥之力，遂将其与飞羽的纳米合金共振核心相融，辅以失传的招魂冶炼古法锻造而成。战甲通体玄黑，鎏金纹路间流淌幽碧冷焰，铠甲缝隙与羽翼跃动不息的冥蓝之火，撕裂空气时更引动亡魂虚影随行环绕，仿佛自幽渊而来、执掌生死的幽冥骑士，故得名。由于改进了推进器工作效率，该战甲在滞空飞行时的速度会略微提升。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Missed Shot Master",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "马枪大师",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "The parrot cries (#$@%&@&$!!), roughly meaning: Where is the promised solid-gold personal perch? What is this copper-plated spear? Refund! Refund! (Divine Armory Blood Demon Torrent expansion component. Equip all 6 pieces for a greater fire elemental attack bonus.)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鹦鹉：“#$@%&@&$!!”叫声大意：说好的纯金专属立架，这包铜长枪是什么鬼？退钱！退钱！（神武宝库血魔洪流扩充组件，装备满6件可获得更多火元素攻击力加成）",
+    "source_occurrences_in_v155": 2
+  }
+]
