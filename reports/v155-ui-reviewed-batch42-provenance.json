@@ -84,8 +84,9 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "correction": "Use the existing reviewed mode name.",
-    "english": "The Collection Artifact Voucher mission in Growth Goals has ended. You can obtain vouchers as drops in Time-Gilded Memories mode or through events in the Event Center. Enjoy the game!",
+    "correction": "Use the existing reviewed mode and item names.",
+    "english": "The Collector's Artifact Ticket mission in Growth Goals has ended. You can obtain tickets as drops in Time-Gilded Memories mode or through events in the Event Center. Enjoy the game!",
+    "intermediate_english": "The Collection Artifact Voucher mission in Growth Goals has ended. You can obtain vouchers as drops in Time-Gilded Memories mode or through events in the Event Center. Enjoy the game!",
     "method": "manual_exact_phrase",
     "previous_english": "The Collection Artifact Voucher mission in Growth Goals has ended. You can obtain vouchers as drops in Golden Time mode or through events in the Event Center. Enjoy the game!",
     "priority": "localization",

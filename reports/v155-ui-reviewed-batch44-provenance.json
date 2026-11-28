@@ -1,0 +1,114 @@
+[
+  {
+    "english": "$ModeName$$SubModeName$$MapName$$MaxPlayerAmount$ needs $LeftPlayerAmount$ more players. Come join us!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$ModeName$$SubModeName$$MapName$$MaxPlayerAmount$缺$LeftPlayerAmount$, 快来人啊！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cannot reset while the trial talent card is at maximum level.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "“体验天赋卡满级期间，不能进行重置操作”",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demonizing 【$ItemName$】 consumes a Demonization Card. Demonize it now? (This cannot be undone, and the original Tiankun skin cannot be used afterward. Choose carefully.)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "对【$ItemName$】进行魔化需要消耗一张魔化卡，是否立刻进行魔化淬炼?（请注意：魔化过程无法回退，魔化后将无法使用原有天鲲皮肤，请谨慎决定）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When every contender's banner turns to ash, only your name is carried by the wind across the scorched earth. This marks your rise to Legendary Peak in S7.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当所有争霸者的旗帜都化为灰屑，唯有你的名字在焦土之上被风一遍遍传唱——这是在S7赛季问鼎传奇巅峰的见证。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "As beacons ignite across the scorched earth, you make ballistics your banner and plant your first battle flag in the ashes. This marks your rise to Glory Peak in S7.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当焦土上的烽火次第燃起，你以弹道为旗，在烬土之上插下第一面属于自己的战旗——这是在S7赛季争霸烬土、登临荣耀巅峰的证明。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your activity status this month is <font color='#FFFF99'>$ActiveState$</font> \\nPlay <font color='#C72C05'> 5 </font> ranked matches each month to become active.\\nActive players do not lose skill rating at the start of the month and receive weekly ranked reputation rewards every week on day 1 (Monday).",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您本月活跃状态为 <font color='#FFFF99'>$ActiveState$</font> \\n每月参加<font color='#C72C05'> 5 </font>场排位赛即启动活跃状态。\\n活跃状态下的玩家每月初技术评估不会减少，每周1也会获得排位周声望奖励。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dismantle 【$ItemToBeUpgrade$】 into 【$AchieveWeaponName$】 and 【$AchieveItemName$】? Dismantling the Soul-Rending Bow clears its cumulative kill count; the achievement retains the historical maximum.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否选择将【$ItemToBeUpgrade$】拆卸为【$AchieveWeaponName$】和【$AchieveItemName$】（裂魂极弓拆解后，将会清空累计杀敌数统计，成就保留历史最大值）？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Normal: Kill +3, death -1\\nSpecial: Headshot +2, kill streak +2, assist +1\\nTeam: Team victory +24, switched teams +6",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "普通：杀敌+3 被杀-1\\n特殊：爆头+2 连杀+2 助攻+1\\n阵营：阵营胜利+24 被交换阵营+6",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Normal: Kill +6, death -1\\nSpecial: Headshot +2, kill streak +2, assist +2\\nTeam: Round victory +8, switched teams +6\\nOther: Plant C4 +6, defuse C4 +6",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "普通：杀敌+6 被杀-1\\n特殊：爆头+2 连杀+2 助攻+2\\n阵营：回合胜利+8 被交换阵营+6\\n其他：安装C4+6 拆除C4+6",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "If you fill the meter first, your clan occupies the city until early next weekend.<br>Current clan members in the same city: $TeamMemberAmount$.<br>Influence gain: $ClanPowerPerMinute$ points per 30 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "最先满值时该城市会被您的战队占领到下周末凌晨。<br>当前同城战队人数为$TeamMemberAmount$。<br>影响力增加速度$ClanPowerPerMinute$点/30秒。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Returning-player privileges in this room:\\nBattleground: All players receive +$ChestBoxNum$ boss-exclusive chests on Hero difficulty or higher.\\nTower Defense: All players receive $TurnGold$ extra gold per round through the seventh round.\\nPVP: All players gain $GPBonus$% more GP.\\nPVP: All players gain $XPBonus$% more EXP.\\n(Non-returning players can use each benefit $NormalPlayerCount$ times daily; returning players can use them $BFPlayerCount$ times daily.)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "本房间回归特权：\\n猎场：全员获取英雄及以上难度BOSS专属宝箱数量+$ChestBoxNum$\\n塔防：全员每回合增加$TurnGold$金币，持续到第七回合\\nPVP：全员GP加成提升$GPBonus$%\\nPVP：全员经验值加成提升$XPBonus$%\\n（非回归玩家每日享受各$NormalPlayerCount$次、回归玩家每日可享受$BFPlayerCount$次）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked combat rating:\\nBlack Iron: $Score1$ \\nBronze: $Score2$ \\nSilver: $Score3$ \\nGold: $Score4$ \\nPlatinum: $Score5$",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "根据排位战力评级：\\n黑铁级：$Score1$ \\n青铜级：$Score2$ \\n白银级：$Score3$ \\n黄金级：$Score4$ \\n白金级：$Score5$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Special Battle - Knife Battle",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "特殊战-刀战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your credit score is below {CreditScore} due to abnormal or disruptive behavior, so you cannot use voice chat.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "由于您的信用分<{CreditScore}分，存在异常或不良游戏行为，无法语音发言。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Suspected use of cheats",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "疑似使用外挂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Choose a registration method and join the battle!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "选择一个注册方式，马上开战！",
+    "source_occurrences_in_v155": 1
+  }
+]
