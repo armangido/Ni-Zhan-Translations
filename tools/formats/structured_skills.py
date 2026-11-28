@@ -44,7 +44,7 @@ def replace_talent(text,approved):
     return ''.join(result),changed
 
 def trap_record(key,allow_array):
-    fields=(('ToolId',I),('ToolName',Q),('ToolDescription',r'(?P<description>'+Q+r')'),
+    fields=(('ToolId',I),('ToolName',r'(?P<name>'+Q+r')'),('ToolDescription',r'(?P<description>'+Q+r')'),
             ('GainPath',Q),('TechnologyPoint',I),('UpdateMaxTime',I),
             ('QuickFinishCost',I),('PiecesId',I))
     body=r'[ \t]*,[ \t]*'.join(r'[ \t]*'+name+r'[ \t]*=[ \t]*'+pattern for name,pattern in fields)
@@ -54,16 +54,18 @@ def trap_record(key,allow_array):
 
 TRAP_RECORDS=(trap_record('TGATDGrowSystemDataArray',True),trap_record('TGATDGrowSystemDataArrayEx',False))
 
-def replace_trap(text,approved):
+def replace_trap(text,approved,name_approved=None):
     result=[]; changed=0
     for line in text.splitlines(keepends=True):
         body=line.rstrip('\r\n'); ending=line[len(body):]
         match=next((m for pattern in TRAP_RECORDS if (m:=pattern.fullmatch(body))),None)
         if match:
-            source=match.group('description')[1:-1]; target=approved.get(source)
-            if target is not None and ini.valid(source,target):
-                start,end=match.span('description')
-                body=body[:start+1]+target+body[end-1:]; changed+=1
+            for field,mappings in (('description',approved),('name',name_approved)):
+                if mappings is None: continue
+                source=match.group(field)[1:-1]; target=mappings.get(source)
+                if target is not None and ini.valid(source,target):
+                    start,end=match.span(field)
+                    body=body[:start+1]+target+body[end-1:]; changed+=1
         result.append(body+ending)
     return ''.join(result),changed
 

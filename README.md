@@ -105,6 +105,8 @@ reviewed batch 50 allowlist and structured mode `reviewed_ui_fields_v8`.
 `--reviewed-trap-fields` adds approved trap upgrade descriptions in the two
 observed `TGATDGrowSystemDataArray` layouts as structured mode
 `reviewed_ui_fields_v9`.
+`--reviewed-more-trap-fields` adds separately approved descriptions and names
+for those layouts under structured mode `reviewed_ui_fields_v10`.
 
 Once the plaintext staging tree has been generated separately:
 
