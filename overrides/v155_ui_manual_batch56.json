@@ -1,0 +1,17 @@
+{
+  "在命中AI头部20次之后，下一发子弹会产生爆炸效果，对周围3米范围内的AI的伤害会随爆炸中心衰减为0": "After 20 headshots against AI enemies, the next bullet explodes and damages AI enemies within 3 meters, with damage falling to 0 at the blast edge.",
+  "在命中AI头部30次以后，下一发子弹会产生弹射效果，对周围5米范围内的AI产生一次攻击，伤害为命中上一个AI伤害的50%": "After 30 headshots against AI enemies, the next bullet ricochets to attack AI enemies within 5 meters, dealing 50% of the damage inflicted on the previous AI target.",
+  "在命中AI头部30次以后，下一发子弹将不会受到距离衰减效果影响。": "After 30 headshots against AI enemies, the next bullet ignores damage falloff over distance.",
+  "在命中AI达到100次后，触发回血状态，在3.0秒内，每秒回血2次，每次回血量为基础血量的1%。": "After 100 hits against AI enemies, enter a healing state for 3.0 seconds. Recover health 2 times per second, each equal to 1% of base health.",
+  "在命中AI达到40次后，触发吸血状态，在3.0秒内，每次会吸收血量相当于对AI造成伤害的1%。": "After 40 hits against AI enemies, gain lifesteal for 3.0 seconds. Each hit heals for 1% of damage dealt to AI enemies.",
+  "武器基础伤害提高10%": "Weapon base damage increased by 10%",
+  "武器基础伤害提高2%": "Weapon base damage increased by 2%",
+  "武器基础伤害提高4%": "Weapon base damage increased by 4%",
+  "武器基础伤害提高6%": "Weapon base damage increased by 6%",
+  "武器基础伤害提高8%": "Weapon base damage increased by 8%",
+  "武器每次命中敌人，玩家收到的伤害会减少1%，状态持续1s,最高可叠加16层。": "Each weapon hit on an enemy reduces damage taken by 1% for 1s, stacking up to 16 times.",
+  "武器每次命中敌人，玩家收到的伤害会减少1%，状态持续1s,最高可叠加17层。": "Each weapon hit on an enemy reduces damage taken by 1% for 1s, stacking up to 17 times.",
+  "武器每次命中敌人，玩家收到的伤害会减少1%，状态持续1s,最高可叠加18层。": "Each weapon hit on an enemy reduces damage taken by 1% for 1s, stacking up to 18 times.",
+  "武器每次命中敌人，玩家收到的伤害会减少1%，状态持续1s,最高可叠加19层。": "Each weapon hit on an enemy reduces damage taken by 1% for 1s, stacking up to 19 times.",
+  "武器每次命中敌人，玩家收到的伤害会减少1%，状态持续1s,最高可叠加20层。": "Each weapon hit on an enemy reduces damage taken by 1% for 1s, stacking up to 20 times."
+}

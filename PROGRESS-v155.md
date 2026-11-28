@@ -411,3 +411,8 @@ The original handoff remains the scope and safety reference.
 
 - Applied **10** existing reviewed glossary phrases to the remaining **96** season-task records. Together with batch 54, all **110/110** observed season task descriptions are staged. This does not change the original review queue counts.
 - Opt-in structured mode `reviewed_ui_fields_v13` preserves the earlier mode. Independent comparison found exactly 96 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch55-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**
+
+## Batch 56 — additional reviewed talent descriptions (28 November 2026)
+
+- Reviewed **4** new exact descriptions and used **11** existing reviewed phrases for another **16** records. The original queue has **6,759 accepted / 12,998 remaining**, including 97 format holds; see `reports/v155-review-batch56-coverage.json`. Ten ambiguous talent records remain unstaged.
+- Opt-in structured mode `reviewed_ui_fields_v14` preserves earlier modes. Independent comparison found exactly 20 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch56-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**

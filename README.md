@@ -113,6 +113,8 @@ structured mode `reviewed_ui_fields_v11`.
 `reviewed_ui_fields_v12`, preserving their `valueN` substitution identifiers.
 `--reviewed-more-season-fields` adds a separate allowlist of existing reviewed
 season descriptions as mode `reviewed_ui_fields_v13`.
+`--reviewed-extra-talent-fields` adds further approved talent descriptions as
+mode `reviewed_ui_fields_v14`.
 
 Once the plaintext staging tree has been generated separately:
 
