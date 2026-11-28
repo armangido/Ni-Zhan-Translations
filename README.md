@@ -189,6 +189,8 @@ as `reviewed_ui_fields_v43`.
 text as `reviewed_ui_fields_v47`.
 `--reviewed-guard-skill-descriptions` adds reviewed guard skills as
 `reviewed_ui_fields_v48`.
+`--reviewed-more-core-stats` adds reviewed core stat labels as
+`reviewed_ui_fields_v49`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -317,15 +319,15 @@ The original v154 data is preserved under `archive/v154/` and by the
 `v154-final` tag. The v155 work is on `translation/v155-framework`; the
 installed client has not been modified.
 
-Of the original 19,757 distinct v155 review sources, 7,019 are accepted and
-12,738 remain for review, including 97 strict-format holds. This queue count
+Of the original 19,757 distinct v155 review sources, 7,024 are accepted and
+12,733 remain for review, including 97 strict-format holds. This queue count
 is not a measure of visible in-game coverage. See
-`reports/v155-review-batch83-coverage.json` for the latest review count and
+`reports/v155-review-batch97-coverage.json` for the latest review count and
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 205 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 109 tests passed
-at batch 91. The package is private, uninstalled and not tested in game. Binary
+all 382 TGame originals were round-tripped during packing and 112 tests passed
+at batch 97. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).

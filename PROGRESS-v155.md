@@ -618,3 +618,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed writer for the observed guard-skill schema, using **16** previously reviewed exact descriptions. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v48` stages **56** descriptions across **28** guard records. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch96-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 97 — additional core stat labels (28 November 2026)
+
+- Reviewed **5** exact core stat labels across **135** original queue occurrences, preserving `$num$` placeholders. The original queue has **7,024 accepted / 12,733 remaining**, including 97 format holds; see `reports/v155-review-batch97-coverage.json`.
+- Opt-in mode `reviewed_ui_fields_v49` stages **135** core stat labels. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch97-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
