@@ -173,6 +173,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v39`.
 `--reviewed-commodity-descriptions` adds reviewed commodity descriptions as
 `reviewed_ui_fields_v40`.
+`--reviewed-item-labels` adds reviewed mode and experience labels as
+`reviewed_ui_fields_v41`.
 
 Once the plaintext staging tree has been generated separately:
 

@@ -560,3 +560,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed writer for the observed 50-field `RawCommodityDatas` schema, matching all 2,202 source records and changing only `sItemDescription`. The approved list contains **1,411** exact translations already approved for item descriptions, with glossary and format validation. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v40` stages **1,675** reviewed descriptions across **1,675** records. Independent comparison found no other changes. All 382 TGame originals round-tripped and 203 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch84-20261128/`; it is not installed or gameplay tested. **101/101 tests pass.**
+
+## Batch 85 — item mode and bonus labels (28 November 2026)
+
+- Added a fail-closed writer using the previously validated item schemas, limited to **7** reviewed exact mode and experience-bonus labels in `RecModeDescr` and `AdditionDescr`. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v41` stages **2,915** reviewed labels across **2,373** item records. Independent comparison found no other changes. All 382 TGame originals round-tripped and 203 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch85-20261128/`; it is not installed or gameplay tested. **102/102 tests pass.**
