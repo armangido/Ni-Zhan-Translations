@@ -1,0 +1,72 @@
+[
+  {
+    "english": "0.02f;Damage interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.02f;伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1f;//Body damage frequency",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f;//身体伤害频率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1f;Attack interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f;攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5f;//Damage frequency",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5f;//伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500f;Attack distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1500f;攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1600.0f; Speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1600.0f; 速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0f;Slow duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3.0f;减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0f;Flight speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300.0f;飞行速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "500.0f;Damage range",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "500.0f;伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0f;Maximum speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "500.0f;最大速度",
+    "source_occurrences_in_v155": 3
+  }
+]

@@ -330,3 +330,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **12** exact-source gameplay strings across **136** occurrences. The original queue now has **5,981 accepted** and **13,776 remaining**, including 97 format holds. See `reports/v155-review-batch39-coverage.json`.
 - This is a glossary-only checkpoint. Batch 39 has not been staged or packed; the latest verified uninstalled package remains `local/v155-f4-private-packed-batch38-20261127/`. In-game testing remains outstanding.
+
+## Batches 40–41 — gameplay configuration review (28 November 2026)
+
+- Batch 40 reviewed **36** exact sources across **361** occurrences; batch 41 reviewed **10** numeric variants across **15** occurrences. The original queue has **6,027 accepted / 13,730 remaining**, including 97 format holds. See `reports/v155-review-batch41-coverage.json`.
+- Batch 39 staged identically to batch 38. Batch 40 staged 361 replacements across 18 files, with an independent line comparison finding no unrelated changes. Batch 41 added 15 replacements across five files, again with no unrelated line changes. The packer round-tripped all 382 original TGame F4 files and verified 197 TGame outputs; Engine was unchanged and its 23 originals and four outputs were verified separately. The copied private package matches the verified output and is at `local/v155-f4-private-packed-batch41-20261128/`; it has not been installed or gameplay tested.
+- **89/89 tests pass.** Continue manual review, verify and preserve the latest private package, then obtain owner-led in-game acceptance; machine drafts are not reviewed translations.
