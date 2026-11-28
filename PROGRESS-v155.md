@@ -421,3 +421,8 @@ The original handoff remains the scope and safety reference.
 
 - Applied existing reviewed mappings to **59** trap names and **5** description occurrences. All **74/74** observed trap descriptions and **68/74** names are now staged; six names remain unreviewed. This does not change the original review queue counts.
 - Opt-in structured mode `reviewed_ui_fields_v15` preserves earlier modes. Independent comparison found exactly 64 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch57-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**
+
+## Batch 58 — existing reviewed mission text (28 November 2026)
+
+- Applied **25** existing reviewed glossary phrases to **180** mission fields. This does not change the original review queue counts.
+- Opt-in structured mode `reviewed_ui_fields_v16` preserves earlier modes. Independent comparison found exactly 180 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch58-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**

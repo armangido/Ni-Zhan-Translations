@@ -117,6 +117,8 @@ season descriptions as mode `reviewed_ui_fields_v13`.
 mode `reviewed_ui_fields_v14`.
 `--reviewed-extra-trap-fields` adds existing reviewed trap names and
 descriptions as mode `reviewed_ui_fields_v15`.
+`--reviewed-latest-mission-fields` adds existing reviewed mission text as mode
+`reviewed_ui_fields_v16`.
 
 Once the plaintext staging tree has been generated separately:
 
