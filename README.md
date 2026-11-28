@@ -201,6 +201,8 @@ as `reviewed_ui_fields_v52`.
 as `reviewed_ui_fields_v53`.
 `--reviewed-more-item-mappings` adds further reviewed item names and descriptions
 as `reviewed_ui_fields_v54`.
+`--reviewed-context-item-descriptions` adds context-specific item descriptions
+as `reviewed_ui_fields_v55`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -337,7 +339,7 @@ is not a measure of visible in-game coverage. See
 
 The latest offline package includes 205 TGame outputs and four Engine outputs;
 all 382 TGame originals were round-tripped during packing and 112 tests passed
-at batch 102. The package is private, uninstalled and not tested in game. Binary
+at batch 103. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).

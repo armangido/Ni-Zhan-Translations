@@ -1,0 +1,142 @@
+{
+  "LV1=使用右键苦无技能后4秒内，左轮伤害提高8%": {
+    "expected_glossary": "LV1: After using the right-click kunai skill, revolver damage increases by 8% for 4 seconds.",
+    "target": "LV1=For 4 seconds after using the right-click kunai skill, revolver damage increases by 8%."
+  },
+  "LV2=使用右键苦无技能后4秒内，左轮伤害提高12%": {
+    "expected_glossary": "LV2: After using the right-click kunai skill, revolver damage increases by 12% for 4 seconds.",
+    "target": "LV2=For 4 seconds after using the right-click kunai skill, revolver damage increases by 12%."
+  },
+  "LV3=使用右键苦无技能后4秒内，左轮伤害提高16%": {
+    "expected_glossary": "LV3: After using the right-click kunai skill, revolver damage increases by 16% for 4 seconds.",
+    "target": "LV3=For 4 seconds after using the right-click kunai skill, revolver damage increases by 16%."
+  },
+  "M1911是1911年起生产的点45ACP口径半自动手枪，经历过两次世界大战和多次知名局部战争，是20世纪经典军用手枪。": {
+    "expected_glossary": "The M1911 is a .45 ACP semi-automatic pistol manufactured since 1911. A classic military sidearm of the 20th century, it served in two world wars and numerous other conflicts.",
+    "target": "The M1911 is a semi-automatic pistol produced from 1911 in .45 ACP. It served in two world wars and several major local conflicts and is a classic 20th-century military sidearm."
+  },
+  "仅在1号背包组已解锁全部6个背包的情况下，可解锁1号新PVP背包组的后3格背包，每次解锁一个。": {
+    "expected_glossary": "Only if Backpack Set 1 has all 6 bags unlocked, you may unlock the last 3 slots in the new PvP Backpack Set 1, one slot per use.",
+    "target": "Once Backpack Set 1 has all 6 backpacks unlocked, unlock New PVP Backpack Set 1’s final 3 slots one at a time."
+  },
+  "仅在1号背包组已解锁全部6格背包的情况下可购买，依次解锁2号背包组的后3格背包，每次解锁一个。2号背包组已过期的情况下仍可解锁但无法使用，再次激活2号背包组后方可正常使用": {
+    "expected_glossary": "Purchase requires Backpack Set 1 to have all 6 slots unlocked. Unlock the last 3 slots of Backpack Set 2 one at a time. Slots can still be unlocked while Backpack Set 2 is expired, but cannot be used until Backpack Set 2 is reactivated.",
+    "target": "Purchase requires Backpack Set 1 to have all 6 slots unlocked. Unlocks Backpack Set 2’s last 3 slots in sequence, one at a time. If Backpack Set 2 has expired, slots can still be unlocked but cannot be used until Backpack Set 2 is reactivated."
+  },
+  "使用内含7枚钢珠的2吋00鹿弹，是一种可靠而有效的的近身战斗霰弹枪。": {
+    "expected_glossary": "A dependable close-combat shotgun firing 2-inch 00 buckshot shells with 7 pellets.",
+    "target": "A reliable and effective close-combat shotgun using shells with 7 pellets of 2-inch 00 buckshot."
+  },
+  "像是一张2D纸片的漫画风格95式玄武，非常具有视觉欺骗性。作战之余可以拿在手中细细把玩，会有一种打破次元壁的奇妙感觉。": {
+    "expected_glossary": "This Type 95 Xuanwu resembles a flat paper cutout. Its 2D comic-book artwork creates the illusion of crossing between dimensions.",
+    "target": "A 2D paper-like comic-book Type 95 Xuanwu that creates a convincing visual illusion. Examine it between battles for the curious feeling of breaking the dimensional barrier."
+  },
+  "刀身镶有108颗沃耶河钻石的2017最新尼泊尔军刀，拥有更大的攻击范围，新兵专属，土豪必备！": {
+    "expected_glossary": "A 2017 Nepalese kukri with 108 Voi River diamonds set into its blade. Offers greater reach, making it a luxurious choice for new recruits.",
+    "target": "A Nepalese kukri set with 108 Voi River diamonds, new for 2017. It has increased reach, is exclusive to recruits, and is a must-have for big spenders!"
+  },
+  "形似微缩星门的质量投射装置，投射物将通过在格利泽229b进行628G的重力加速，再经星门传送至打击地点进行攻击。在其全功率运转时，可在身后展开巨型星门进行连续投射。令人疑惑的是，这些投射物似乎曾大量出现于人类联盟特战队员的后备仓库中。": {
+    "expected_glossary": "A mass projection device shaped like a miniature stargate. Its projectiles are accelerated under 628G gravity on Gliese 229b, then sent through a stargate to the target. At full output it opens a giant stargate behind the user for continuous bombardment. Curiously, these projectiles were once commonly found in Human Alliance special-forces supply lockers.",
+    "target": "A mass projection device shaped like a miniature stargate. Its projectiles are accelerated by gravity on Gliese 229b at 628G, then sent through a stargate to the target. At full power it opens a giant stargate behind the user for continuous projection. Curiously, these projectiles seem to have once been common in Human Alliance special-forces reserve stores."
+  },
+  "拥有着倒转时空力量的神奇手环，在PVE模式下，当玩家血量降低至40%时，一次性恢复前10s中损失血量的50%，冷却时间150s。“如果时光倒流，你是否会赢下一切？”": {
+    "expected_glossary": "A magical bracelet with the power to reverse time. In PvE, when your HP falls to 40%, it restores 50% of the HP lost in the preceding 10s in one burst. Cooldown: 150s. If time turned back, would you win it all?",
+    "target": "A magical bracelet that reverses space and time. In PVE mode, when health falls to 40%, it looks back over 10s and restores 50% of the health lost in one burst, with a 150s cooldown. “If time turned back, would you win it all?”"
+  },
+  "有自动和乘坐两种模式。自动模式时1次攻击4个敌人，持续造成伤害，持续时间越长伤害越高；乘坐模式时4道激光汇聚为1道，对小范围目标内造成恒定伤害。（仅限塔防模式使用）": {
+    "expected_glossary": "Two modes: automatic mode hits 4 enemies in a single attack and deals increasing damage over time. Mounted mode combines 4 lasers into 1, dealing constant damage within a small area. (Tower Defense only.)",
+    "target": "Has automatic and mounted modes. In automatic mode, 1 attack hits 4 enemies and deals continuous damage that increases over time. In mounted mode, 4 lasers converge into 1 beam, dealing constant damage in a small area. (Tower Defense mode only)"
+  },
+  "枪身镶有108颗沃耶河钻石的2017最新M4步枪，沿袭了M4系列步枪的稳定性和精准度，新兵专属，土豪必备！": {
+    "expected_glossary": "A 2017 M4 rifle with 108 Voi River diamonds set into its body. Preserves the M4 family's dependable stability and accuracy while offering a luxurious look for new recruits.",
+    "target": "An M4 rifle set with 108 Voi River diamonds, new for 2017. It retains the M4 series’ stability and accuracy, is exclusive to recruits, and is a must-have for big spenders!"
+  },
+  "特别的双剑背包-锦衣夜行来临。与樱之城神秘人鏖战后，夺得两把神秘武器鬼武雷切并置于背包中，以双剑明志，增添一份决绝感。受到伤害后在5秒内可以持续回复生命值，每秒回复1点。同时装备锦衣月白角色：受到伤害后在5秒内，每秒回复2点生命。与锦衣夜行-月白和锦衣夜行-月白枪灵同时装备时，塔防模式额外增加一个陷阱格子。": {
+    "expected_glossary": "The Night Brocade twin-sword backpack carries two Ghost Warrior Thunderblades captured after a battle in Sakura City. After taking damage, restores 1 health per second for 5 seconds. With Brocade Yuebai equipped, restores 2 health per second for 5 seconds instead. Equipping Night Brocade - Yuebai and her weapon spirit alongside it grants one extra Tower Defense trap slot.",
+    "target": "The Night Brocade twin-sword backpack carries two Ghost Warrior Raikiri blades taken after a hard fight with a mysterious figure in Sakura City. After taking damage, it restores health continuously for 5 seconds at 1 health per second. With the Brocade Yuebai character equipped, it restores health for 5 seconds at 2 health per second after taking damage. Equipping Night Brocade - Yuebai and the Night Brocade - Yuebai weapon spirit together also grants one extra Tower Defense trap slot."
+  },
+  "背包": {
+    "expected_glossary": "Loadout",
+    "target": "Backpack"
+  },
+  "自2012年加入逆战战场的老玩家们可以领取，此喷漆为动态，是为爱陪伴的纪念，6周年感恩有你相随": {
+    "expected_glossary": "An animated 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2012. Thank you for staying with Ni Zhan.",
+    "target": "Veteran players who joined Ni Zhan in 2012 can claim this animated commemorative spray. Thank you for your companionship through the 6th anniversary."
+  },
+  "自2013年加入逆战战场的老玩家们可以领取，此喷漆为动态，是为爱陪伴的纪念，6周年感恩有你相随": {
+    "expected_glossary": "An animated 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2013. Thank you for staying with Ni Zhan.",
+    "target": "Veteran players who joined Ni Zhan in 2013 can claim this animated commemorative spray. Thank you for your companionship through the 6th anniversary."
+  },
+  "自2014年加入逆战战场的老玩家们可以领取，此喷漆为动态，是为爱陪伴的纪念，6周年感恩有你相随": {
+    "expected_glossary": "An animated 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2014. Thank you for staying with Ni Zhan.",
+    "target": "Veteran players who joined Ni Zhan in 2014 can claim this animated commemorative spray. Thank you for your companionship through the 6th anniversary."
+  },
+  "自2015年加入逆战战场的老玩家们可以领取，此喷漆为静态，是为爱陪伴的纪念，6周年感恩有你相随": {
+    "expected_glossary": "A static 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2015. Thank you for staying with Ni Zhan.",
+    "target": "Veteran players who joined Ni Zhan in 2015 can claim this static commemorative spray. Thank you for your companionship through the 6th anniversary."
+  },
+  "自2016年加入逆战战场的老玩家们可以领取，此喷漆为静态，是为爱陪伴的纪念，6周年感恩有你相随": {
+    "expected_glossary": "A static 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2016. Thank you for staying with Ni Zhan.",
+    "target": "Veteran players who joined Ni Zhan in 2016 can claim this static commemorative spray. Thank you for your companionship through the 6th anniversary."
+  },
+  "自2017年加入逆战战场的老玩家们可以领取，此喷漆为静态，是为爱陪伴的纪念，6周年感恩有你相随": {
+    "expected_glossary": "A static 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2017. Thank you for staying with Ni Zhan.",
+    "target": "Veteran players who joined Ni Zhan in 2017 can claim this static commemorative spray. Thank you for your companionship through the 6th anniversary."
+  },
+  "自2018年加入逆战战场的老玩家们可以领取，此喷漆为静态，是为爱陪伴的纪念，6周年感恩有你相随": {
+    "expected_glossary": "A static 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2018. Thank you for staying with Ni Zhan.",
+    "target": "Veteran players who joined Ni Zhan in 2018 can claim this static commemorative spray. Thank you for your companionship through the 6th anniversary."
+  },
+  "购买单件商品价格超过15000NZ点可凭此券抵扣5000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 5000 NZ Points on a single item costing more than 15000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 15000 NZ Points, use this voucher to deduct 5000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过20000NZ点可凭此券抵扣10000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 10000 NZ Points on a single item costing more than 20000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 20000 NZ Points, use this voucher to deduct 10000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过2000NZ点可凭此券抵扣1000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 1000 NZ Points on a single item costing more than 2000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 2000 NZ Points, use this voucher to deduct 1000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过30000NZ点可凭此券抵扣10000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 10000 NZ Points on a single item costing more than 30000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 30000 NZ Points, use this voucher to deduct 10000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过3000NZ点可凭此券抵扣1000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 1000 NZ Points on a single item costing more than 3000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 3000 NZ Points, use this voucher to deduct 1000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过3000NZ点可凭此券抵扣2000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 2000 NZ Points on a single item costing more than 3000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 3000 NZ Points, use this voucher to deduct 2000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过5000NZ点可凭此券抵扣1000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 1000 NZ Points on a single item costing more than 5000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 5000 NZ Points, use this voucher to deduct 1000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过5000NZ点可凭此券抵扣2000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 2000 NZ Points on a single item costing more than 5000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 5000 NZ Points, use this voucher to deduct 2000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过5000NZ点可凭此券抵扣3000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 3000 NZ Points on a single item costing more than 5000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 5000 NZ Points, use this voucher to deduct 3000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过8000NZ点可凭此券抵扣2000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 2000 NZ Points on a single item costing more than 8000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 8000 NZ Points, use this voucher to deduct 2000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过8000NZ点可凭此券抵扣3000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 3000 NZ Points on a single item costing more than 8000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 8000 NZ Points, use this voucher to deduct 3000 NZ Points. (Not valid for holiday items.)"
+  },
+  "购买单件商品价格超过8000NZ点可凭此券抵扣5000NZ点。（节日商品不可使用此折扣券）": {
+    "expected_glossary": "Use to save 5000 NZ Points on a single item costing more than 8000 NZ Points. Not valid for holiday items.",
+    "target": "For a single item costing more than 8000 NZ Points, use this voucher to deduct 5000 NZ Points. (Not valid for holiday items.)"
+  },
+  "逆战2019年7月周年庆活动道具，游戏内完成击杀可获得，可用于兑换Q币及NZ点！（仅限活动期间兑换哦）": {
+    "expected_glossary": "A July (month 7) 2019 anniversary event item. Earn it by getting kills and redeem it for Q Coins and NZ Points during the event.",
+    "target": "A Ni Zhan anniversary event item from 2019, month 7. Earn it through in-game kills and exchange it for Q Coins or NZ Points during the event."
+  }
+}
