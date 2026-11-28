@@ -131,6 +131,8 @@ as mode `reviewed_ui_fields_v17`.
 in recognized `ItemDatas` layouts as mode `reviewed_ui_fields_v19`. It changes
 only `ItemChineseName` and `Description`; identifiers and other fields remain
 intact. `--reviewed-all` selects this mode as well.
+`--reviewed-more-item-fields` adds reviewed v155 item names as mode
+`reviewed_ui_fields_v20` and is included in `--reviewed-all`.
 
 Once the plaintext staging tree has been generated separately:
 
