@@ -1,0 +1,65 @@
+[
+  {
+    "english": "A Fearless-type Tower Defense hero. A piece of charcoal burned to its end: its surface has long gone cold, but break it open and it still glows red inside.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "“无畏型”塔防英雄。一截烧到最后的木炭，表面早已冷透，你敲开，里面还红着。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Loyal steel, even if the machine is destroyed, its spirit will still flourish. [Right Mouse - Machine Spirit Awakening]: Mark your defense towers in the selected area. When one is destroyed, a steel creature rises at its location to take revenge and wreak destruction. [V Key - Machine Spirit Rampage]: Send all steel creatures into a frenzy, reset their duration to the destruction timer, and increase their attributes based on the number of shots steel creatures fired this round, up to a maximum.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "忠诚的钢铁啊，即使机体损毁，机魂仍将盛放。【右键-机魂觉醒】：标记选中区域内自己的防御塔，当其被摧毁时，原地唤起钢铁生物体，行使复仇，给予毁灭。 【V键-机魂暴走】：使所有钢铁生物体陷入狂暴，重置持续时间为毁灭计时，基于本轮钢铁生物体射击次数提升其属性。有最大上限。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "A commemorative backpack assembled from nearby parts after defeating Southern Cross.\\nWhen equipped, starting coins in Hunt and Tower Defense modes increase by +500. It also slightly increases movement speed in Tower Defense mode, with an additional bonus on the Insect Chirp Plaza map.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "战胜南十字后，利用周边零件拼凑的纪念背包。\\n装备后在猎场和塔防模式中初始金币+500。同时在塔防模式下略微提升玩家移速（虫鸣广场地图中有额外加成效果）。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Spinning, jumping, my eyes closed~ The dust has gone, shining like a mirror~",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "旋转，跳跃，我闭着眼~尘埃已不见，光亮如镜面~",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "At the sound of the gun, bring all cannons to bear on the captain’s position! The captain? Anyone killed by the barrage is not fit to be our captain! [Right Mouse - Barrage Bombardment]: Call in naval guns to rain fire on the crosshair’s target location, dealing area damage and slowing monsters hit.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "枪响为号，向船长位置全炮门弹幕覆盖！至于船长？能被炸死的可当不了我们船长！【右键-弹幕轰炸】：呼叫舰炮，于准星所指之处降下弹雨，范围伤害并减速命中怪物。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "An orange-red shell coils around golden ornaments, with the lines of curling feathers clearly visible. The Flashbang - Phoenix Flame Dance looks wrapped in blazing wings; one throw fills the field with fiery feathers.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "橙红壳体盘绕金色饰件，翻卷羽片的走线清晰可见；闪光弹-凤凰炎舞像被炽焰羽翼裹住，一掷便是满场火羽。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Orange-red metal is set into golden ornaments, and fiery feather patterns cover the barrel and body. The Gatling - Phoenix Flame Dance looks wrapped in blazing wings, with curling fire feathers and dazzling splendor.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "橙红金属压入金色饰件，火羽纹样覆满枪管与机身；加特林-凤凰炎舞像被炽焰羽翼裹住，火羽翻卷，华烈逼人。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Layers of orange and black armor cover the telescoping shaft, and the disk at its tip opens like a giant V-shaped mouth. As the Extreme Suction Cup prepares to strike, blue-green light swirls inside it like a vortex ready to devour everything. When released, it creates a powerful suction that draws nearby monsters around the weapon; after a short delay, it launches them all away, dealing heavy damage both to the launched monsters and those they hit.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "橙黑装甲层层覆上伸缩长杆，顶端圆盘张开如 V 字巨口；极限吸盘蓄势待发之时，盘中青光早已旋成吞噬万物的漩涡。释放时产生强大吸力，将附近怪物尽数吸附至武器周围；短暂延迟后尽数弹射而出，弹飞与被砸中的怪物皆受高额伤害。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "The long blade projects from a black and gray casing, with a giant crimson ring at the rear. Glowing red lines wrap the Berserker from end to end, lending its cold, heavy form an imposing presence.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "长刀前刃探出黑灰机壳，尾端一轮赤红巨环压阵；狂战通体缠满发光红线，冷硬厚重里透着不容逼近的威势。",
+    "source_occurrences_in_v155": 2
+  }
+]

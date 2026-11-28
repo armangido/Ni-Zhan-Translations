@@ -500,3 +500,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed writer for the observed `GiftContentArray=(LevelLimit=...,GiftContent="...")` record, staging the three reviewed batch 71 messages while preserving levels and comments. Opt-in mode `reviewed_ui_fields_v29` keeps prior modes available. The original review queue remains **6,900 accepted / 12,857 remaining**, including 97 format holds.
 - Independent comparison found exactly **3** changes in `Localization/CHT/TGameGfxUI.cht` and no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch72-20261128/`; it is not installed or gameplay tested. **97/97 tests pass.**
+
+## Batch 73 — v155 item descriptions (28 November 2026)
+
+- Reviewed **9** exact item descriptions across **18** original queue occurrences. The original queue has **6,909 accepted / 12,848 remaining**, including 97 format holds; see `reports/v155-review-batch73-coverage.json`.
+- Opt-in structured mode `reviewed_ui_fields_v30` stages **18** item-description fields from these mappings. Independent comparison found no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch73-20261128/`; it is not installed or gameplay tested. **97/97 tests pass.**
