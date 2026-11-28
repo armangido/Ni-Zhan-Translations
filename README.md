@@ -183,6 +183,8 @@ as `reviewed_ui_fields_v43`.
 `reviewed_ui_fields_v44`.
 `--reviewed-favor-descriptions` adds reviewed favor-reward descriptions as
 `reviewed_ui_fields_v45`.
+`--reviewed-hero-skill-descriptions` adds reviewed hero and device skills as
+`reviewed_ui_fields_v46`.
 
 Once the plaintext staging tree has been generated separately:
 
