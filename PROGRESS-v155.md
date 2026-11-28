@@ -678,3 +678,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed and reused **103** existing exact commodity-name translations, holding seven terms with unclear or conflicting context. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v60` stages **103** additional names. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch108-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 109 — contextual commodity names (28 November 2026)
+
+- Resolved **7** commodity names with context-specific wording; each override records and checks its prior glossary value. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v61` stages the **7** remaining names. All **2,202** records matching the validated commodity schema now have no Han characters in their staged `sItemName` fields; this does not establish description coverage or in-game quality. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch109-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
