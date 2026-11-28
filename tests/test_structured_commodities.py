@@ -20,5 +20,8 @@ class StructuredCommoditiesTests(unittest.TestCase):
         self.assertEqual(count,1)
         self.assertEqual(actual,text.replace('奖励2','Reward 2',1))
         self.assertEqual(c.replace(row,{'奖励2':'Reward 3'}),(row,0))
+        named, named_count=c.replace_names(text,{'名称':'Name'})
+        self.assertEqual(named_count,1)
+        self.assertEqual(named,text.replace('sItemName="名称"','sItemName="Name"',1))
 
 if __name__ == '__main__': unittest.main()

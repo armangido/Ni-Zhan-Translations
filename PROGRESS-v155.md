@@ -565,3 +565,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed writer using the previously validated item schemas, limited to **7** reviewed exact mode and experience-bonus labels in `RecModeDescr` and `AdditionDescr`. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v41` stages **2,915** reviewed labels across **2,373** item records. Independent comparison found no other changes. All 382 TGame originals round-tripped and 203 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch85-20261128/`; it is not installed or gameplay tested. **102/102 tests pass.**
+
+## Batch 86 — commodity names (28 November 2026)
+
+- Extended the validated commodity writer to translate `sItemName`, using **1,519** exact names already approved for item records and matching the active glossary. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v42` stages **1,765** reviewed names across **1,765** records. Independent comparison found no other changes. All 382 TGame originals round-tripped and 203 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch86-20261128/`; it is not installed or gameplay tested. **102/102 tests pass.**
