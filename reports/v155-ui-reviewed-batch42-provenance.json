@@ -84,8 +84,10 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "The Collection Artifact Voucher mission in Growth Goals has ended. You can obtain vouchers as drops in Golden Time mode or through events in the Event Center. Enjoy the game!",
+    "correction": "Use the existing reviewed mode name.",
+    "english": "The Collection Artifact Voucher mission in Growth Goals has ended. You can obtain vouchers as drops in Time-Gilded Memories mode or through events in the Event Center. Enjoy the game!",
     "method": "manual_exact_phrase",
+    "previous_english": "The Collection Artifact Voucher mission in Growth Goals has ended. You can obtain vouchers as drops in Golden Time mode or through events in the Event Center. Enjoy the game!",
     "priority": "localization",
     "source": "成长目标中的典藏神器券任务已结束，您可前往「时光流金」模式刷图掉落获取，或前往「活动中心」参与运营活动获取，祝您游戏愉快！",
     "source_occurrences_in_v155": 1

@@ -341,3 +341,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **18** exact localization strings. The original queue has **6,045 accepted / 13,712 remaining**, including 97 format holds. See `reports/v155-review-batch42-coverage.json`.
 - Staging adds all 18 replacements across three files, with an independent comparison finding no other changes. The packer verified 197 TGame outputs and round-tripped all 382 originals; the four unchanged Engine outputs and their 23 originals were previously verified. The copied package matches the verified output at `local/v155-f4-private-packed-batch42-20261128/`. It has not been installed or gameplay tested. **89/89 tests pass.**
+
+## Batch 43 — weapon awakening messages (28 November 2026)
+
+- Reviewed **15** additional localization strings using existing weapon names. Corrected batch 42's name for Time-Gilded Memories to match the existing glossary, retaining the previous wording in provenance. The original queue has **6,060 accepted / 13,697 remaining**, including 97 format holds; see `reports/v155-review-batch43-coverage.json`.
+- The stage adds 15 replacements and the one wording correction across two files, with no other line changes. All 382 original TGame F4 files round-tripped; 197 packed outputs were verified. The four unchanged Engine outputs and their 23 originals were previously verified. The copied package matches at `local/v155-f4-private-packed-batch43-20261128/`; it is not installed or gameplay tested. **89/89 tests pass.**
