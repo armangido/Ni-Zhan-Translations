@@ -490,3 +490,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **15** exact item descriptions across **30** original queue occurrences. The original queue has **6,897 accepted / 12,860 remaining**, including 97 format holds; see `reports/v155-review-batch70-coverage.json`.
 - Opt-in structured mode `reviewed_ui_fields_v28` stages **30** item-description fields from these mappings. Independent comparison found no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch70-20261128/`; it is not installed or gameplay tested. **95/95 tests pass.**
+
+## Batch 71 — v155 localization review (28 November 2026)
+
+- Reviewed **3** rank reward messages. The original queue has **6,900 accepted / 12,857 remaining**, including 97 format holds; see `reports/v155-review-batch71-coverage.json`. Their containing compound localization values remain outside the currently approved structured writers, so these entries do not yet change the private package.
+- A fresh TGame staging comparison found no file changes against batch 70. All 382 TGame originals round-tripped and 199 packed outputs were verified. **95/95 tests pass.** Embedded-quote and markup candidates remain on hold under the existing syntax checks.

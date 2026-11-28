@@ -1,0 +1,23 @@
+[
+  {
+    "english": "Reach Private First Class - Grade Two (level 5) to claim the Recruit Pack.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "晋升为一等兵二级（5级）即可领取新兵礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reach Intermediate Sergeant Major - Grade Three (level 15) to claim the NCO Pack.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "晋升为中介军士长三级（15级）即可领取士官礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reach Junior Sergeant Major - Grade One (level 10) to claim the Sergeant Major Pack.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "晋升为初阶军士长一级（10级）即可领取军士长礼包",
+    "source_occurrences_in_v155": 1
+  }
+]
