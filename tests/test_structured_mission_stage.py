@@ -314,6 +314,9 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertEqual(latestskill_manifest['files'][rel]['structured_replacements'],22)
                 self.assertEqual(codec.decode((base/'latestskillpacked'/rel).read_bytes()),(base/'latestskillstage'/rel).read_bytes())
                 self.assertIn('Description="Extra"',(base/'latestskillstage'/rel).read_text(encoding='utf-8'))
+                tr.stage(export,manifest,base/'allreviewedstage',all_reviewed=True)
+                self.assertEqual((base/'allreviewedstage'/rel).read_bytes(),(base/'latestskillstage'/rel).read_bytes())
+                self.assertEqual(tr.load(base/'allreviewedstage/staged-manifest.json'),tr.load(base/'latestskillstage/staged-manifest.json'))
                 self.assertIn('谢谢',(base/'morestage'/rel).read_text(encoding='utf-8'))
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
                 stage_manifest['files'][rel]['structured_changes']=1

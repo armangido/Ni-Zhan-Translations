@@ -436,3 +436,7 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **18** exact descriptions across **19** occurrences, using existing names where available. The original queue has **6,777 accepted / 12,980 remaining**, including 97 format holds; see `reports/v155-review-batch60-coverage.json`.
 - Opt-in structured mode `reviewed_ui_fields_v18` preserves earlier modes. Independent comparison found exactly 19 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch60-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**
+
+## Staging CLI shortcut (28 November 2026)
+
+- Added opt-in `stage --reviewed-all` to select all current reviewed structured scopes without listing every flag; explicit older modes are unchanged. The actual CLI stage matched batch 60's staged tree and manifest byte-for-byte, and **93/93 tests pass**. No package or client file changed.

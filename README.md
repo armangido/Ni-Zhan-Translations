@@ -79,6 +79,10 @@ writer also handles two reviewed text fields in one exact mission-record
 schema; all other compound structures, unknown encodings and binary UI assets
 remain untouched. A candidate-only suggestion is not approval to replace it.
 
+Use `stage --reviewed-all` to enable every currently reviewed structured field
+scope with one switch. The explicit switches remain available to reproduce
+older staged modes. This affects private staging only.
+
 ## Verified private F4 re-encoding (not installed)
 
 The separate tools/nzqq_f4_codec.py implements deterministic F4 encoding

@@ -231,8 +231,13 @@ def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_map
         structured+=n
     return changed,simple,structured
 
-def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields=False,more_missions=False,pet_fields=False,talent_fields=False,more_talents=False,trap_fields=False,more_traps=False,extra_missions=False,season_fields=False,more_season=False,extra_talents=False,extra_traps=False,latest_missions=False,extra_skills=False,latest_skills=False):
+def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields=False,more_missions=False,pet_fields=False,talent_fields=False,more_talents=False,trap_fields=False,more_traps=False,extra_missions=False,season_fields=False,more_season=False,extra_talents=False,extra_traps=False,latest_missions=False,extra_skills=False,latest_skills=False,all_reviewed=False):
     # Only output to a separate, empty staging directory. Never write source.
+    if all_reviewed:
+        mission_fields=rank_fields=skill_fields=more_missions=pet_fields=True
+        talent_fields=more_talents=trap_fields=more_traps=extra_missions=True
+        season_fields=more_season=extra_talents=extra_traps=latest_missions=True
+        extra_skills=latest_skills=True
     if dest.resolve().is_relative_to(root.resolve()) or root.resolve().is_relative_to(dest.resolve()):
         raise ValueError("staging must be outside source")
     if dest.exists() and any(dest.iterdir()): raise ValueError("staging directory must be empty")
@@ -325,6 +330,7 @@ def main():
         q.add_argument("--manifest",type=Path)
         if cmd in ("extract","diff","stage"): q.add_argument("--output",type=Path,required=True)
         if cmd=="stage":
+            q.add_argument("--reviewed-all",action="store_true",help="Enable all currently reviewed structured field scopes")
             q.add_argument("--reviewed-mission-fields",action="store_true")
             q.add_argument("--reviewed-rank-fields",action="store_true")
             q.add_argument("--reviewed-skill-fields",action="store_true")
@@ -404,7 +410,7 @@ def main():
             return 1 if failures else 0
         if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside source")
         if args.cmd=="stage":
-            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields,skill_fields=args.reviewed_skill_fields,more_missions=args.reviewed_more_missions,pet_fields=args.reviewed_pet_fields,talent_fields=args.reviewed_talent_fields,more_talents=args.reviewed_more_talent_fields,trap_fields=args.reviewed_trap_fields,more_traps=args.reviewed_more_trap_fields,extra_missions=args.reviewed_extra_mission_fields,season_fields=args.reviewed_season_fields,more_season=args.reviewed_more_season_fields,extra_talents=args.reviewed_extra_talent_fields,extra_traps=args.reviewed_extra_trap_fields,latest_missions=args.reviewed_latest_mission_fields,extra_skills=args.reviewed_extra_skill_fields,latest_skills=args.reviewed_latest_skill_fields))
+            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields,skill_fields=args.reviewed_skill_fields,more_missions=args.reviewed_more_missions,pet_fields=args.reviewed_pet_fields,talent_fields=args.reviewed_talent_fields,more_talents=args.reviewed_more_talent_fields,trap_fields=args.reviewed_trap_fields,more_traps=args.reviewed_more_trap_fields,extra_missions=args.reviewed_extra_mission_fields,season_fields=args.reviewed_season_fields,more_season=args.reviewed_more_season_fields,extra_talents=args.reviewed_extra_talent_fields,extra_traps=args.reviewed_extra_trap_fields,latest_missions=args.reviewed_latest_mission_fields,extra_skills=args.reviewed_extra_skill_fields,latest_skills=args.reviewed_latest_skill_fields,all_reviewed=args.reviewed_all))
         else:
             obj=extract(root,m)
             if args.cmd=="diff": obj["rows"]=[r for r in obj["rows"] if r["state"]!="covered"]
