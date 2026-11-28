@@ -1,0 +1,1192 @@
+[
+  {
+    "english": "0.3;Crystal spike firing interval (seconds)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.3;水晶尖刺发射间隔(秒)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Charge slash duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.4;突进斩击的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.500000;Chest hit damage multiplier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.500000;胸部命中伤害系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; //weak point damage reduction ratio",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5; //弱点减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//general damage reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;//通用减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Crystal spike firing interval (seconds)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;水晶尖刺发射间隔(秒)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Charge slash duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;突进斩击的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.65;Phase two damage reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.65;二阶段减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;2 stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.6;2层",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Phase two damage reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.6;二阶段减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Shared buff generation probability, otherwise exclusive buff",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.7;共享buff产生概率,否则是专属buff",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Freeze",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.7;冰冻",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;\t\t//skill 10 laser sweep animation rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.8;\t\t//技能10 激光扫射动画速率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Sword array slow ratio",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.8;剑阵减速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8f;Damage reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.8f;伤害减免",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;//general damage reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.9;//通用减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Sword array slow ratio",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.9;剑阵减速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//delay before second light attack deals damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;//第二次轻击多长时间后造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;1 applies the second InBattleWeaponProperties set",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;1为应用第二套InBattleWeaponProperties",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;1 applies the second WeaponPropertySubstitutions set",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;1为应用第二套WeaponPropertySubstitutions",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;1 applies the second WeaponTypeDamageScaleToBossProperties set",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;1为应用第二套WeaponTypeDamageScaleToBossProperties",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Left click without penetration (penetration damage adjustment ratio)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;左键不穿透(穿透伤害修改比例)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Left click without penetration (penetration power)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;左键不穿透(穿透力)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Left click without penetration (penetration distance)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;左键不穿透(穿透距离)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Maximum random proficiency cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;熟练度随机冷却时间最大",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Maximum random proficiency cooldown reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;熟练度随机冷却时间最大减少",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Minimum random proficiency cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;熟练度随机冷却时间最小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Spawn position distance in front of player",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;生成距离玩家前方的位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Spawn height offset",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;生成高度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.000000;Chest hit damage multiplier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.000000;胸部命中伤害系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.033;Weapon equip animation time, configured from actual animation duration, do not change arbitrarily",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.033;武器装备动画时间，此值是根据动画实际播放时长配置，不可随意更改",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Shared buff generation probability, otherwise exclusive buff",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0;共享buff产生概率,否则是专属buff",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.15;Grenade factor affecting this weapon's reload speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.15;手雷对该武器换弹速度的影响因子",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Sprint speed increase percentage (use decimal)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.1;冲刺提速百分比(用小数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Grenade factor affecting this weapon's reload speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.1;手雷对该武器换弹速度的影响因子",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Weapon equip animation time, configured from actual animation duration, do not change arbitrarily",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.1;武器装备动画时间，此值是根据动画实际播放时长配置，不可随意更改",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Sprint speed increase percentage (use decimal)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.2;冲刺提速百分比(用小数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//protection time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.5;//保护时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Charge time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.5;蓄力时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Warning time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.5;预警时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;\tProjectile lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.0;\t子弹的存活时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000;  lower firing port_right",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000000;  下发射口_右",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000;  lower firing port_left",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000000;  下发射口_左",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000; upper firing port_right",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000000; 上发射口_右",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000; upper firing port_left",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000000; 上发射口_左",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000;Right prosthetic limb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000000;右边义肢",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000;Left prosthetic limb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000000;左边义肢",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000;Arm armor_right",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000000;手臂护甲_右",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000000;Arm armor_left",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000000;手臂护甲_左",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Dying ultimate weak point health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000;临终大招弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Forward offset",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000;前方偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Corpse explosion damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000;尸爆的具体伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Left click without penetration (penetration distance)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000;左键不穿透(穿透距离)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000; //weak point damage reduction ratio",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000; //弱点减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//charge animation distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;//冲锋动画距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//three charge animation distances must go from short to long",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;//冲锋动画距离三段必须由短到长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//spread speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;//扩散速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Maximum dash speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;冲刺最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Knockback force, greater force produces stronger knockback",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;击退力度，力越大击退越明显",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Right-click knockback force",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;右键击退力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Flamethrower damage range length",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;喷火器伤害范围长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Increase starting gold",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;增加初始化金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Left click without penetration (penetration power)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;左键不穿透(穿透力)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Incendiary projectile burn radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000;燃烧弹燃烧范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Phase two energy threshold",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;二阶段能量值阈值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Damage box height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;伤害盒高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Health restored",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;加血数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Successfully triggered 9 times",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;成功触发9次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Spin attack damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;旋转攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Incendiary projectile burn damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;燃烧弹燃烧伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Explosive projectile damage radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;爆炸射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;State 3 cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;状态3CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Maximum health increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;血量上限增加的值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Distance from monster at which attack begins",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;距离怪多少距离时候开始攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10400;Weapon range (distance to endpoint in basic projectile travel direction)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10400;武器射程(普攻射弹的飞行朝向的终点距离)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;\t\t\t//skill attack cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;\t\t\t//技能攻击冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;// V key duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;// V键持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Damage box height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;伤害盒子高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill preparation time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;技能准备时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Damage to players at end of lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;生命周期结束对玩家造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12000;Maximum damage increase from Blizzard proficiency",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "12000;暴风雪熟练度提升伤害最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;Maximum dash speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1200;冲刺最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;Right-click knockback force",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1200;右键击退力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;Homing projectile maximum speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1200;追踪弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;//sector angle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "120;//扇形角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;Phase two energy threshold",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "120;二阶段能量值阈值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;Damage box width",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "120;伤害盒子宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;Cooldown (decimals such as 5.1 are unsupported)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "120;冷却时间(不支持带小数的数，例如5.1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1300;Blizzard damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1300;暴风雪伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "14000;Right-click homing projectile initial damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "14000;右键追踪弹初始伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "142;//animation length windup",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "142;//动画长度 前摇",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Detection radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "15.0;检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500.0;Incendiary projectile burn damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1500.0;燃烧弹燃烧伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500.0;Incendiary projectile explosion damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1500.0;燃烧弹爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000.0;High-explosive projectile explosion damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "15000.0;高爆弹爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Maximum damage increase from Blizzard proficiency",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "15000;暴风雪熟练度提升伤害最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Tiger attack damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "15000;老虎攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//right-click laser attack distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1500;//右键激光攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;V skill map-wide damage radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1500;V技能全图伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Explosive projectile initial flight speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1500;爆炸射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//sector angle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150;//扇形角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//width of damage area left on ground while walking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150;//行走时地面残留伤害域宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Damage box width",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150;伤害盒子宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Dash detection radius 150",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150;冲刺判定半径150",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Right-click explosion damage radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150;右键爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Spawn position distance in front of player",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150;生成距离玩家前方的位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;\t\t\t//skill attack cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "15;\t\t\t//技能攻击冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "18000;Right-click homing projectile initial damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "18000;右键追踪弹初始伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;V skill map-wide damage radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1800;V技能全图伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Cooldown (decimals such as 5.1 are unsupported)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "180;冷却时间(不支持带小数的数，例如5.1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "195;//animation length windup",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "195;//动画长度 前摇",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;\t\t//skill 10 laser sweep animation rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;\t\t//技能10 激光扫射动画速率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//delay before second light attack deals damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;//第二次轻击多长时间后造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;1 applies the second InBattleWeaponProperties set",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;1为应用第二套InBattleWeaponProperties",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;1 applies the second WeaponPropertySubstitutions set",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;1为应用第二套WeaponPropertySubstitutions",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;1 applies the second WeaponTypeDamageScaleToBossProperties set",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;1为应用第二套WeaponTypeDamageScaleToBossProperties",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Left click without penetration (penetration damage adjustment ratio)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;左键不穿透(穿透伤害修改比例)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Warning time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2.0;预警时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;  lower firing port_right",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;  下发射口_右",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;  lower firing port_left",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;  下发射口_左",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000; upper firing port_right",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000; 上发射口_右",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000; upper firing port_left",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000; 上发射口_左",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Forward offset",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;前方偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Right prosthetic limb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;右边义肢",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Increase starting gold",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;增加初始化金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Corpse explosion damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;尸爆的具体伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Left prosthetic limb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;左边义肢",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//width of damage area left on ground while walking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200;//行走时地面残留伤害域宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Dash detection radius 150",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200;冲刺判定半径150",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Distance from monster at which attack begins",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200;距离怪多少距离时候开始攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;Detection radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "256;检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "270;//spread speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "270;//扩散速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Charge time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2;蓄力时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000.0;Knockback force, greater force produces stronger knockback",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3000.0;击退力度，力越大击退越明显",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Arm armor_right",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3000;手臂护甲_右",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Arm armor_left",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3000;手臂护甲_左",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Homing projectile maximum speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3000;追踪弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//charge animation distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300;//冲锋动画距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//three charge animation distances must go from short to long",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300;//冲锋动画距离三段必须由短到长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Spin attack damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300;旋转攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Explosive projectile damage radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300;爆炸射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Maximum random proficiency cooldown reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30;熟练度随机冷却时间最大减少",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Incendiary projectile burn radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "350;燃烧弹燃烧范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;// V key duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3;// V键持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Health restored",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3;加血数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Explosive projectile initial flight speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4000;爆炸射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Damage to players at end of lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "400;生命周期结束对玩家造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;Right-click explosion damage radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "450;右键爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45;Spawn height offset",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "45;生成高度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;\tProjectile lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5.0;\t子弹的存活时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;//right-click laser attack distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5000;//右键激光攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Dying ultimate weak point health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5000;临终大招弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Damage box height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "500;伤害盒高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Incendiary projectile explosion damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "500;燃烧弹爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Damage box height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "50;伤害盒子高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Freeze",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "50;冰冻",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Maximum health increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "50;血量上限增加的值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5200;Weapon range (distance to endpoint in basic projectile travel direction)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5200;武器射程(普攻射弹的飞行朝向的终点距离)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Minimum random proficiency cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5;熟练度随机冷却时间最小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7.5;Maximum random proficiency cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "7.5;熟练度随机冷却时间最大",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.0f;Damage reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "8.0f;伤害减免",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000.0;High-explosive projectile explosion damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "8000.0;高爆弹爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Flamethrower damage range length",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "800;喷火器伤害范围长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//protection time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "8;//保护时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;2 stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "8;2层",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9000;Blizzard damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "9000;暴风雪伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9000;Tiger attack damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "9000;老虎攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;State 3 cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "90;状态3CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Successfully triggered 9 times",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "9;成功触发9次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Skill preparation time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "9;技能准备时间",
+    "source_occurrences_in_v155": 1
+  }
+]

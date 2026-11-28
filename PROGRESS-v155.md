@@ -361,3 +361,8 @@ The original handoff remains the scope and safety reference.
 
 - Manually reviewed repeated descriptions and applied them to **85** exact value/source pairs across **92** occurrences, preserving numeric values. The original queue has **6,166 accepted / 13,591 remaining**, including 97 format holds; see `reports/v155-review-batch46-coverage.json`.
 - The stage adds 92 replacements across 14 files, with no other line changes. All 382 original TGame F4 files round-tripped; 197 packed outputs were verified. The four unchanged Engine outputs and their 23 originals were previously verified. The copied package matches at `local/v155-f4-private-packed-batch46-20261128/`; it is not installed or gameplay tested. **89/89 tests pass.**
+
+## Batch 47 — repeated gameplay configuration descriptions (28 November 2026)
+
+- Manually reviewed repeated descriptions and applied them to **170** exact value/source pairs, preserving numeric values. The original queue has **6,336 accepted / 13,421 remaining**, including 97 format holds; see `reports/v155-review-batch47-coverage.json`.
+- The stage adds 170 replacements across 26 files, with no other line changes. All 382 original TGame F4 files round-tripped; 198 packed outputs were verified. The four unchanged Engine outputs and their 23 originals were previously verified. The copied package matches at `local/v155-f4-private-packed-batch47-20261128/`; it is not installed or gameplay tested. **89/89 tests pass.**
