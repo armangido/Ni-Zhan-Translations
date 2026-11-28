@@ -11,7 +11,7 @@
   "最先满值时该城市会被您的战队占领到下周末凌晨。<br>当前同城战队人数为$TeamMemberAmount$。<br>影响力增加速度$ClanPowerPerMinute$点/30秒。": "If you fill the meter first, your clan occupies the city until early next weekend.<br>Current clan members in the same city: $TeamMemberAmount$.<br>Influence gain: $ClanPowerPerMinute$ points per 30 seconds.",
   "本房间回归特权：\\n猎场：全员获取英雄及以上难度BOSS专属宝箱数量+$ChestBoxNum$\\n塔防：全员每回合增加$TurnGold$金币，持续到第七回合\\nPVP：全员GP加成提升$GPBonus$%\\nPVP：全员经验值加成提升$XPBonus$%\\n（非回归玩家每日享受各$NormalPlayerCount$次、回归玩家每日可享受$BFPlayerCount$次）": "Returning-player privileges in this room:\\nBattleground: All players receive +$ChestBoxNum$ boss-exclusive chests on Hero difficulty or higher.\\nTower Defense: All players receive $TurnGold$ extra gold per round through the seventh round.\\nPVP: All players gain $GPBonus$% more GP.\\nPVP: All players gain $XPBonus$% more EXP.\\n(Non-returning players can use each benefit $NormalPlayerCount$ times daily; returning players can use them $BFPlayerCount$ times daily.)",
   "根据排位战力评级：\\n黑铁级：$Score1$ \\n青铜级：$Score2$ \\n白银级：$Score3$ \\n黄金级：$Score4$ \\n白金级：$Score5$": "Ranked combat rating:\\nBlack Iron: $Score1$ \\nBronze: $Score2$ \\nSilver: $Score3$ \\nGold: $Score4$ \\nPlatinum: $Score5$",
-  "特殊战-刀战": "Special Battle - Knife Battle",
+  "特殊战-刀战": "Special Battle - Knife Fight",
   "由于您的信用分<{CreditScore}分，存在异常或不良游戏行为，无法语音发言。": "Your credit score is below {CreditScore} due to abnormal or disruptive behavior, so you cannot use voice chat.",
   "疑似使用外挂": "Suspected use of cheats",
   "选择一个注册方式，马上开战！": "Choose a registration method and join the battle!"

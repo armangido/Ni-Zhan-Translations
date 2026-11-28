@@ -351,3 +351,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **16** additional localization strings and corrected the batch 42 artifact ticket name to match the existing glossary; prior wording remains in provenance. The original queue has **6,076 accepted / 13,681 remaining**, including 97 format holds; see `reports/v155-review-batch44-coverage.json`.
 - The stage adds 16 replacements and the one correction across five files, with no other line changes. All 382 original TGame F4 files round-tripped; 197 packed outputs were verified. The four unchanged Engine outputs and their 23 originals were previously verified. The copied package matches at `local/v155-f4-private-packed-batch44-20261128/`; it is not installed or gameplay tested. **89/89 tests pass.**
+
+## Batch 45 — localization review (28 November 2026)
+
+- Reviewed **5** additional localization strings and corrected the batch 44 Knife Fight name to match the existing glossary, preserving the prior wording in provenance. The original queue has **6,081 accepted / 13,676 remaining**, including 97 format holds; see `reports/v155-review-batch45-coverage.json`.
+- The stage adds five replacements and the one correction across two files, with no other line changes. All 382 original TGame F4 files round-tripped; 197 packed outputs were verified. The four unchanged Engine outputs and their 23 originals were previously verified. The copied package matches at `local/v155-f4-private-packed-batch45-20261128/`; it is not installed or gameplay tested. **89/89 tests pass.**

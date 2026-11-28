@@ -84,8 +84,10 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Special Battle - Knife Battle",
+    "correction": "Use the existing reviewed Knife Fight name.",
+    "english": "Special Battle - Knife Fight",
     "method": "manual_exact_phrase",
+    "previous_english": "Special Battle - Knife Battle",
     "priority": "localization",
     "source": "特殊战-刀战",
     "source_occurrences_in_v155": 1
