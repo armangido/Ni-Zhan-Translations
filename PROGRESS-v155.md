@@ -325,3 +325,8 @@ The original handoff remains the scope and safety reference.
 - Corrected **46** previously held exact-source translations across **48** occurrences, preserving prior English in provenance. The original queue has **5,969 accepted** and **13,788 remaining**, including **97** format holds. Historical snapshot tests reconstruct earlier wording. See `reports/v155-review-batch38-coverage.json`.
 - The private package contains **196 TGame files / 40,844 replacements** (including 306 mission, 95 rank and 381 skill/pet fields) and **4 Engine files / 122 replacements**. All 405 valid originals round-tripped; all 200 packed files were decoded and hash-checked after sync, and 404 copied artifacts matched. Independent comparison found exactly 48 new simple replacements and no unrelated changes. **89/89 tests pass.** See `reports/v155-f4-batch38-staging.json`.
 - Current uninstalled package: `local/v155-f4-private-packed-batch38-20261127/`. In-game testing remains outstanding.
+
+## Batch 39 — gameplay text review (28 November 2026)
+
+- Reviewed **12** exact-source gameplay strings across **136** occurrences. The original queue now has **5,981 accepted** and **13,776 remaining**, including 97 format holds. See `reports/v155-review-batch39-coverage.json`.
+- This is a glossary-only checkpoint. Batch 39 has not been staged or packed; the latest verified uninstalled package remains `local/v155-f4-private-packed-batch38-20261127/`. In-game testing remains outstanding.
