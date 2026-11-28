@@ -217,6 +217,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v61`.
 `--reviewed-commodity-text` adds reviewed commodity descriptions as
 `reviewed_ui_fields_v62`.
+`--reviewed-next-commodity-text` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v63`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -353,7 +355,7 @@ is not a measure of visible in-game coverage. See
 
 The latest offline package includes 205 TGame outputs and four Engine outputs;
 all 382 TGame originals were round-tripped during packing and 112 tests passed
-at batch 110. The package is private, uninstalled and not tested in game. Binary
+at batch 111. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
