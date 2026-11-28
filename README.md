@@ -157,6 +157,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v31`.
 `--reviewed-shield-help-fields` adds reviewed elemental shield help as mode
 `reviewed_ui_fields_v32`.
+`--reviewed-additional-item-descriptions` adds batch 77 descriptions as mode
+`reviewed_ui_fields_v33`.
 
 Once the plaintext staging tree has been generated separately:
 

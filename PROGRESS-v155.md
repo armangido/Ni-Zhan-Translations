@@ -520,3 +520,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **10** elemental shield help strings across **162** original queue occurrences. The original queue has **6,941 accepted / 12,816 remaining**, including 97 format holds; see `reports/v155-review-batch76-coverage.json`. Two additional shield help strings were already reviewed.
 - Added a fail-closed writer for the one observed `RougeMapElementa` schema, translating only four help-text fields and leaving game data intact. Opt-in mode `reviewed_ui_fields_v32` stages **324** reviewed fields across **81** records. Independent comparison found no other changes. All 382 TGame originals round-tripped and 200 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch76-20261128/`; it is not installed or gameplay tested. **98/98 tests pass.**
+
+## Batch 77 — v155 item descriptions (28 November 2026)
+
+- Reviewed **25** exact item descriptions across **25** original queue occurrences. The original queue has **6,966 accepted / 12,791 remaining**, including 97 format holds; see `reports/v155-review-batch77-coverage.json`.
+- Opt-in structured mode `reviewed_ui_fields_v33` stages **25** item-description fields from these mappings. Independent comparison found no other changes. All 382 TGame originals round-tripped and 200 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch77-20261128/`; it is not installed or gameplay tested. **98/98 tests pass.**
