@@ -440,3 +440,8 @@ The original handoff remains the scope and safety reference.
 ## Staging CLI shortcut (28 November 2026)
 
 - Added opt-in `stage --reviewed-all` to select all current reviewed structured scopes without listing every flag; explicit older modes are unchanged. The actual CLI stage matched batch 60's staged tree and manifest byte-for-byte, and **93/93 tests pass**. No package or client file changed.
+
+## Batch 61 — preserved v154 item-library mappings (28 November 2026)
+
+- Added opt-in item staging for exactly `ItemChineseName` and `Description` in six guarded `ItemDatas` layouts. The previous v154 installer identified both as text fields. All **15,808/15,808** observed records match, including 491 with an empty `ThrowRage` value which is preserved; other unknown shapes and invalid field types fail closed. Mappings are restricted to exact matching preserved v154 and current glossary entries that pass format checks.
+- Independent comparison found **15,325 name** and **14,620 description** changes in one file, and no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch61-20261128/`; it is not installed or gameplay tested. **95/95 tests pass.** See `reports/v155-item-reviewed-batch61-staging.json`. The original review queue count is unchanged.

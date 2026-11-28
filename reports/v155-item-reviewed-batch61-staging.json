@@ -1,0 +1,21 @@
+{
+  "client_files_modified": 0,
+  "description_mappings": 8998,
+  "description_replacements": 14620,
+  "descriptions_allowlist_sha256": "dd7d899ac08cf713f310e185597a9ca8463ef5b60412cf1f01d42c3549c7c361",
+  "in_game_tested": false,
+  "name_mappings": 10389,
+  "name_replacements": 15325,
+  "names_allowlist_sha256": "1f1e7e0eff7eb54898a2979b71ee8c3f2e7d8566fce724ead5eaa44751fe3029",
+  "observed_records": 15808,
+  "original_tgame_roundtrips": 382,
+  "other_changes": 0,
+  "private_package_directory": "local/v155-f4-private-packed-batch61-20261128/",
+  "recognized_records": 15808,
+  "schema": 1,
+  "scope": "Exact existing v154 mappings in ItemDatas ItemChineseName and Description; private staging only",
+  "unchanged_engine_originals_previously_verified": 23,
+  "unchanged_engine_outputs_previously_verified": 4,
+  "verified_tgame_outputs": 199,
+  "version": "v155"
+}

@@ -127,6 +127,10 @@ descriptions as mode `reviewed_ui_fields_v15`.
 as mode `reviewed_ui_fields_v17`.
 `--reviewed-latest-skill-fields` adds the batch 60 description allowlist as mode
 `reviewed_ui_fields_v18`.
+`--reviewed-item-fields` adds exact v154-reviewed item names and descriptions
+in recognized `ItemDatas` layouts as mode `reviewed_ui_fields_v19`. It changes
+only `ItemChineseName` and `Description`; identifiers and other fields remain
+intact. `--reviewed-all` selects this mode as well.
 
 Once the plaintext staging tree has been generated separately:
 
