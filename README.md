@@ -169,6 +169,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v37`.
 `--reviewed-card-display-fields` adds reviewed main-city card text as mode
 `reviewed_ui_fields_v38`.
+`--reviewed-season-store-fields` adds reviewed season-store descriptions as
+`reviewed_ui_fields_v39`.
 
 Once the plaintext staging tree has been generated separately:
 
