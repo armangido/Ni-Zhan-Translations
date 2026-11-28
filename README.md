@@ -119,6 +119,8 @@ mode `reviewed_ui_fields_v14`.
 descriptions as mode `reviewed_ui_fields_v15`.
 `--reviewed-latest-mission-fields` adds existing reviewed mission text as mode
 `reviewed_ui_fields_v16`.
+`--reviewed-extra-skill-fields` adds existing reviewed skill and pet descriptions
+as mode `reviewed_ui_fields_v17`.
 
 Once the plaintext staging tree has been generated separately:
 
