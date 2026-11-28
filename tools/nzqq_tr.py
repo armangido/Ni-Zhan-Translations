@@ -105,15 +105,15 @@ def extract(root,manifest):
 def mission_field_mappings(glossary, mode="reviewed_mission_fields_v2"):
     """Permit explicitly reviewed batches and reject stale or conflicting mappings."""
     paths=["overrides/v155_ui_manual_batch13.json"]
-    if mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31"):
+    if mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31","reviewed_ui_fields_v32"):
         paths.append("overrides/v155_ui_manual_batch16.json")
     elif mode!="reviewed_mission_fields_v1":
         raise ValueError("unsupported structured staging mode")
-    if mode in ("reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31"):
+    if mode in ("reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31","reviewed_ui_fields_v32"):
         paths.append("overrides/v155_ui_manual_batch30.json")
-    if mode in ("reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31"):
+    if mode in ("reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31","reviewed_ui_fields_v32"):
         paths.append("overrides/v155_ui_manual_batch53.json")
-    if mode in ("reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31"):
+    if mode in ("reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31","reviewed_ui_fields_v32"):
         paths.append("overrides/v155_ui_manual_batch58.json")
     approved={}
     for path in paths:
@@ -299,7 +299,14 @@ def reward_field_mappings(glossary):
         raise ValueError("stale or invalid reviewed rank reward mapping")
     return approved
 
-def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_mappings=None,skill_mappings=None,include_pet=False,talent_mappings=None,trap_mappings=None,trap_names=None,season_mappings=None,item_mappings=None,reward_mappings=None):
+def rouge_field_mappings(glossary):
+    from formats import catalog
+    approved=load(ROOT/"overrides/v155_rouge_manual_batch76.json")
+    if any(glossary.get(source)!=target or not ini.valid(source,target) or catalog.assess(source,target) is not None for source,target in approved.items()):
+        raise ValueError("stale or invalid reviewed shield help mapping")
+    return approved
+
+def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_mappings=None,skill_mappings=None,include_pet=False,talent_mappings=None,trap_mappings=None,trap_names=None,season_mappings=None,item_mappings=None,reward_mappings=None,rouge_mappings=None):
     changed,simple=ini.replace(text,lambda r:lookup(rel,r,glossary,bindings))
     structured=0
     if mission_mappings is not None and rel=="Config/DefaultUI.ini":
@@ -333,15 +340,19 @@ def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_map
         from formats import structured_rewards
         changed,n=structured_rewards.replace(changed,reward_mappings)
         structured+=n
+    if rouge_mappings is not None and rel=="Config/DefaultRougeMode.ini":
+        from formats import structured_rouge
+        changed,n=structured_rouge.replace(changed,rouge_mappings)
+        structured+=n
     return changed,simple,structured
 
-def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields=False,more_missions=False,pet_fields=False,talent_fields=False,more_talents=False,trap_fields=False,more_traps=False,extra_missions=False,season_fields=False,more_season=False,extra_talents=False,extra_traps=False,latest_missions=False,extra_skills=False,latest_skills=False,item_fields=False,more_items=False,context_items=False,extra_items=False,latest_items=False,next_items=False,next_names=False,more_names=False,more_descriptions=False,latest_descriptions=False,reward_fields=False,extra_descriptions=False,final_descriptions=False,all_reviewed=False):
+def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields=False,more_missions=False,pet_fields=False,talent_fields=False,more_talents=False,trap_fields=False,more_traps=False,extra_missions=False,season_fields=False,more_season=False,extra_talents=False,extra_traps=False,latest_missions=False,extra_skills=False,latest_skills=False,item_fields=False,more_items=False,context_items=False,extra_items=False,latest_items=False,next_items=False,next_names=False,more_names=False,more_descriptions=False,latest_descriptions=False,reward_fields=False,extra_descriptions=False,final_descriptions=False,rouge_fields=False,all_reviewed=False):
     # Only output to a separate, empty staging directory. Never write source.
     if all_reviewed:
         mission_fields=rank_fields=skill_fields=more_missions=pet_fields=True
         talent_fields=more_talents=trap_fields=more_traps=extra_missions=True
         season_fields=more_season=extra_talents=extra_traps=latest_missions=True
-        extra_skills=latest_skills=item_fields=more_items=context_items=extra_items=latest_items=next_items=next_names=more_names=more_descriptions=latest_descriptions=reward_fields=extra_descriptions=final_descriptions=True
+        extra_skills=latest_skills=item_fields=more_items=context_items=extra_items=latest_items=next_items=next_names=more_names=more_descriptions=latest_descriptions=reward_fields=extra_descriptions=final_descriptions=rouge_fields=True
     if dest.resolve().is_relative_to(root.resolve()) or root.resolve().is_relative_to(dest.resolve()):
         raise ValueError("staging must be outside source")
     if dest.exists() and any(dest.iterdir()): raise ValueError("staging directory must be empty")
@@ -375,8 +386,9 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
     if reward_fields and not latest_descriptions: raise ValueError("rank reward fields require prior item descriptions")
     if extra_descriptions and not reward_fields: raise ValueError("extra item descriptions require prior rank rewards")
     if final_descriptions and not extra_descriptions: raise ValueError("final item descriptions require prior item descriptions")
+    if rouge_fields and not final_descriptions: raise ValueError("shield help requires prior item descriptions")
     glossary,bindings=dictionary()
-    mission_mappings=mission_field_mappings(glossary,"reviewed_ui_fields_v31" if final_descriptions else "reviewed_ui_fields_v30" if extra_descriptions else "reviewed_ui_fields_v29" if reward_fields else "reviewed_ui_fields_v28" if latest_descriptions else "reviewed_ui_fields_v27" if more_descriptions else "reviewed_ui_fields_v26" if more_names else "reviewed_ui_fields_v25" if next_names else "reviewed_ui_fields_v24" if next_items else "reviewed_ui_fields_v23" if latest_items else "reviewed_ui_fields_v22" if extra_items else "reviewed_ui_fields_v21" if context_items else "reviewed_ui_fields_v20" if more_items else "reviewed_ui_fields_v19" if item_fields else "reviewed_ui_fields_v18" if latest_skills else "reviewed_ui_fields_v17" if extra_skills else "reviewed_ui_fields_v16" if latest_missions else "reviewed_ui_fields_v15" if extra_traps else "reviewed_ui_fields_v14" if extra_talents else "reviewed_ui_fields_v13" if more_season else "reviewed_ui_fields_v12" if season_fields else "reviewed_ui_fields_v11" if extra_missions else "reviewed_ui_fields_v10" if more_traps else "reviewed_ui_fields_v9" if trap_fields else "reviewed_ui_fields_v8" if more_talents else "reviewed_ui_fields_v7" if talent_fields else "reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_mission_fields_v2") if mission_fields else None
+    mission_mappings=mission_field_mappings(glossary,"reviewed_ui_fields_v32" if rouge_fields else "reviewed_ui_fields_v31" if final_descriptions else "reviewed_ui_fields_v30" if extra_descriptions else "reviewed_ui_fields_v29" if reward_fields else "reviewed_ui_fields_v28" if latest_descriptions else "reviewed_ui_fields_v27" if more_descriptions else "reviewed_ui_fields_v26" if more_names else "reviewed_ui_fields_v25" if next_names else "reviewed_ui_fields_v24" if next_items else "reviewed_ui_fields_v23" if latest_items else "reviewed_ui_fields_v22" if extra_items else "reviewed_ui_fields_v21" if context_items else "reviewed_ui_fields_v20" if more_items else "reviewed_ui_fields_v19" if item_fields else "reviewed_ui_fields_v18" if latest_skills else "reviewed_ui_fields_v17" if extra_skills else "reviewed_ui_fields_v16" if latest_missions else "reviewed_ui_fields_v15" if extra_traps else "reviewed_ui_fields_v14" if extra_talents else "reviewed_ui_fields_v13" if more_season else "reviewed_ui_fields_v12" if season_fields else "reviewed_ui_fields_v11" if extra_missions else "reviewed_ui_fields_v10" if more_traps else "reviewed_ui_fields_v9" if trap_fields else "reviewed_ui_fields_v8" if more_talents else "reviewed_ui_fields_v7" if talent_fields else "reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_mission_fields_v2") if mission_fields else None
     rank_mappings=rank_field_mappings(glossary) if rank_fields else None
     skill_mappings=skill_field_mappings(glossary,include_pet=pet_fields,extra=extra_skills,latest=latest_skills) if skill_fields else None
     talent_mappings=talent_field_mappings(glossary,more=more_talents,extra=extra_talents) if talent_fields else None
@@ -385,13 +397,14 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
     season_mappings=season_field_mappings(glossary,more=more_season) if season_fields else None
     item_mappings=item_field_mappings(glossary,more=more_items,context=context_items,extra=extra_items,latest=latest_items,next_batch=next_items,next_names=next_names,more_names=more_names,more_descriptions=more_descriptions,latest_descriptions=latest_descriptions,extra_descriptions=extra_descriptions,final_descriptions=final_descriptions) if item_fields else None
     reward_mappings=reward_field_mappings(glossary) if reward_fields else None
+    rouge_mappings=rouge_field_mappings(glossary) if rouge_fields else None
     staged={}
     for rel,info in manifest["files"].items():
         if info["format"]!="plain_ini": continue
         raw=safe_path(root,rel).read_bytes()
         if digest(raw)!=info["sha256"]: raise ValueError("source changed: "+rel)
         text,enc,bom=ini.decode(raw)
-        changed,simple,structured=staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,pet_fields,talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings)
+        changed,simple,structured=staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,pet_fields,talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings)
         n=simple+structured
         if not n: continue
         output=bom+changed.encode(enc)
@@ -403,7 +416,7 @@ def stage(root,manifest,dest,mission_fields=False,rank_fields=False,skill_fields
             staged[rel].update(simple_changes=simple,structured_changes=structured)
     result={"files":staged}
     if mission_fields:
-        result["structured_mode"]="reviewed_ui_fields_v31" if final_descriptions else "reviewed_ui_fields_v30" if extra_descriptions else "reviewed_ui_fields_v29" if reward_fields else "reviewed_ui_fields_v28" if latest_descriptions else "reviewed_ui_fields_v27" if more_descriptions else "reviewed_ui_fields_v26" if more_names else "reviewed_ui_fields_v25" if next_names else "reviewed_ui_fields_v24" if next_items else "reviewed_ui_fields_v23" if latest_items else "reviewed_ui_fields_v22" if extra_items else "reviewed_ui_fields_v21" if context_items else "reviewed_ui_fields_v20" if more_items else "reviewed_ui_fields_v19" if item_fields else "reviewed_ui_fields_v18" if latest_skills else "reviewed_ui_fields_v17" if extra_skills else "reviewed_ui_fields_v16" if latest_missions else "reviewed_ui_fields_v15" if extra_traps else "reviewed_ui_fields_v14" if extra_talents else "reviewed_ui_fields_v13" if more_season else "reviewed_ui_fields_v12" if season_fields else "reviewed_ui_fields_v11" if extra_missions else "reviewed_ui_fields_v10" if more_traps else "reviewed_ui_fields_v9" if trap_fields else "reviewed_ui_fields_v8" if more_talents else "reviewed_ui_fields_v7" if talent_fields else "reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_ui_fields_v4" if skill_fields else "reviewed_ui_fields_v3" if rank_fields else "reviewed_mission_fields_v2"
+        result["structured_mode"]="reviewed_ui_fields_v32" if rouge_fields else "reviewed_ui_fields_v31" if final_descriptions else "reviewed_ui_fields_v30" if extra_descriptions else "reviewed_ui_fields_v29" if reward_fields else "reviewed_ui_fields_v28" if latest_descriptions else "reviewed_ui_fields_v27" if more_descriptions else "reviewed_ui_fields_v26" if more_names else "reviewed_ui_fields_v25" if next_names else "reviewed_ui_fields_v24" if next_items else "reviewed_ui_fields_v23" if latest_items else "reviewed_ui_fields_v22" if extra_items else "reviewed_ui_fields_v21" if context_items else "reviewed_ui_fields_v20" if more_items else "reviewed_ui_fields_v19" if item_fields else "reviewed_ui_fields_v18" if latest_skills else "reviewed_ui_fields_v17" if extra_skills else "reviewed_ui_fields_v16" if latest_missions else "reviewed_ui_fields_v15" if extra_traps else "reviewed_ui_fields_v14" if extra_talents else "reviewed_ui_fields_v13" if more_season else "reviewed_ui_fields_v12" if season_fields else "reviewed_ui_fields_v11" if extra_missions else "reviewed_ui_fields_v10" if more_traps else "reviewed_ui_fields_v9" if trap_fields else "reviewed_ui_fields_v8" if more_talents else "reviewed_ui_fields_v7" if talent_fields else "reviewed_ui_fields_v6" if pet_fields else "reviewed_ui_fields_v5" if more_missions else "reviewed_ui_fields_v4" if skill_fields else "reviewed_ui_fields_v3" if rank_fields else "reviewed_mission_fields_v2"
     save(dest/"staged-manifest.json",result)
     return len(staged)
 
@@ -480,6 +493,7 @@ def main():
             q.add_argument("--reviewed-rank-reward-fields",action="store_true")
             q.add_argument("--reviewed-extra-item-descriptions",action="store_true")
             q.add_argument("--reviewed-final-item-descriptions",action="store_true")
+            q.add_argument("--reviewed-shield-help-fields",action="store_true")
         if cmd in ("apply","restore"):
             q.add_argument("--backup-dir",type=Path,required=True)
             q.add_argument("--approve-plaintext-export",action="store_true")
@@ -542,7 +556,7 @@ def main():
             return 1 if failures else 0
         if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside source")
         if args.cmd=="stage":
-            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields,skill_fields=args.reviewed_skill_fields,more_missions=args.reviewed_more_missions,pet_fields=args.reviewed_pet_fields,talent_fields=args.reviewed_talent_fields,more_talents=args.reviewed_more_talent_fields,trap_fields=args.reviewed_trap_fields,more_traps=args.reviewed_more_trap_fields,extra_missions=args.reviewed_extra_mission_fields,season_fields=args.reviewed_season_fields,more_season=args.reviewed_more_season_fields,extra_talents=args.reviewed_extra_talent_fields,extra_traps=args.reviewed_extra_trap_fields,latest_missions=args.reviewed_latest_mission_fields,extra_skills=args.reviewed_extra_skill_fields,latest_skills=args.reviewed_latest_skill_fields,item_fields=args.reviewed_item_fields,more_items=args.reviewed_more_item_fields,context_items=args.reviewed_context_item_fields,extra_items=args.reviewed_extra_item_fields,latest_items=args.reviewed_latest_item_fields,next_items=args.reviewed_next_item_fields,next_names=args.reviewed_next_item_names,more_names=args.reviewed_more_item_names,more_descriptions=args.reviewed_more_item_descriptions,latest_descriptions=args.reviewed_latest_item_descriptions,reward_fields=args.reviewed_rank_reward_fields,extra_descriptions=args.reviewed_extra_item_descriptions,final_descriptions=args.reviewed_final_item_descriptions,all_reviewed=args.reviewed_all))
+            print("staged",stage(root,m,args.output,mission_fields=args.reviewed_mission_fields,rank_fields=args.reviewed_rank_fields,skill_fields=args.reviewed_skill_fields,more_missions=args.reviewed_more_missions,pet_fields=args.reviewed_pet_fields,talent_fields=args.reviewed_talent_fields,more_talents=args.reviewed_more_talent_fields,trap_fields=args.reviewed_trap_fields,more_traps=args.reviewed_more_trap_fields,extra_missions=args.reviewed_extra_mission_fields,season_fields=args.reviewed_season_fields,more_season=args.reviewed_more_season_fields,extra_talents=args.reviewed_extra_talent_fields,extra_traps=args.reviewed_extra_trap_fields,latest_missions=args.reviewed_latest_mission_fields,extra_skills=args.reviewed_extra_skill_fields,latest_skills=args.reviewed_latest_skill_fields,item_fields=args.reviewed_item_fields,more_items=args.reviewed_more_item_fields,context_items=args.reviewed_context_item_fields,extra_items=args.reviewed_extra_item_fields,latest_items=args.reviewed_latest_item_fields,next_items=args.reviewed_next_item_fields,next_names=args.reviewed_next_item_names,more_names=args.reviewed_more_item_names,more_descriptions=args.reviewed_more_item_descriptions,latest_descriptions=args.reviewed_latest_item_descriptions,reward_fields=args.reviewed_rank_reward_fields,extra_descriptions=args.reviewed_extra_item_descriptions,final_descriptions=args.reviewed_final_item_descriptions,rouge_fields=args.reviewed_shield_help_fields,all_reviewed=args.reviewed_all))
         else:
             obj=extract(root,m)
             if args.cmd=="diff": obj["rows"]=[r for r in obj["rows"] if r["state"]!="covered"]
