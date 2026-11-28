@@ -154,7 +154,7 @@ class StructuredMissionStageTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             base=Path(td); repo=base/'repo'; src=base/'source'; export=base/'export'
             (repo/'glossary').mkdir(parents=True); (repo/'overrides').mkdir()
-            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello','一等兵一级':'Private First Class - Grade One','再见':'Goodbye','谢谢':'Thanks','你好 value1':'Hello value1','另外':'Another','额外':'Extra','其他':'Other','另一':'Different','新':'New','最后':'Final','样本':'Sample','示例':'Example','终章':'Epilogue','记录':'Record','终结':'Finish','传说':'Legend','下章':'Next Chapter','故事':'Story','技能':'Skill','伙伴':'Companion'}),encoding='utf-8')
+            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello','一等兵一级':'Private First Class - Grade One','再见':'Goodbye','谢谢':'Thanks','你好 value1':'Hello value1','另外':'Another','额外':'Extra','其他':'Other','另一':'Different','新':'New','最后':'Final','样本':'Sample','示例':'Example','终章':'Epilogue','记录':'Record','终结':'Finish','传说':'Legend','下章':'Next Chapter','故事':'Story','技能':'Skill','伙伴':'Companion','新生':'Rebirth'}),encoding='utf-8')
             (repo/'glossary/v155-localization-reviewed-batch71.json').write_text('{}',encoding='utf-8')
             (repo/'overrides/bindings.json').write_text('[]',encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch13.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
@@ -195,6 +195,7 @@ class StructuredMissionStageTests(unittest.TestCase):
             (repo/'overrides/v155_ui_manual_batch78_item_descriptions.json').write_text(json.dumps({'故事':'Story'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch79_item_descriptions.json').write_text(json.dumps({'技能':'Skill'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch80_item_descriptions.json').write_text(json.dumps({'伙伴':'Companion'}),encoding='utf-8')
+            (repo/'overrides/v155_ui_manual_batch81_item_descriptions.json').write_text(json.dumps({'新生':'Rebirth'}),encoding='utf-8')
             (repo/'overrides/v155_rouge_manual_batch76.json').write_text('{}',encoding='utf-8')
             (repo/'archive/v154').mkdir(parents=True)
             (repo/'archive/v154/item-name-glossary-v72.json').write_text(json.dumps({'names':{'额外':'Extra Item'}}),encoding='utf-8')
@@ -203,7 +204,7 @@ class StructuredMissionStageTests(unittest.TestCase):
             (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
             item_rel='Config/DefaultItemLibrary.ini'
             item_line='ItemDatas=(ItemName="你好",nItemID=1,ResID1=2,ResID2=3,bDefaultItem=true,bDroppable=false,bCanDonate=false,Location=-1,ItemChineseName="你好",Description="再见",bHasUniqueness=false,bHidden=true)\r\n'
-            item_plain=('[Items]\r\n'+item_line+item_line.replace('ItemChineseName="你好"','ItemChineseName="另外"')+item_line.replace('ItemChineseName="你好"','ItemChineseName="额外"')+item_line.replace('ItemChineseName="你好",Description="再见"','ItemChineseName="其他",Description="另一"')+item_line.replace('Description="再见"','Description="新"')+item_line.replace('Description="再见"','Description="最后"')+item_line.replace('ItemChineseName="你好"','ItemChineseName="样本"')+item_line.replace('ItemChineseName="你好"','ItemChineseName="示例"')+item_line.replace('Description="再见"','Description="终章"')+item_line.replace('Description="再见"','Description="记录"')+item_line.replace('Description="再见"','Description="终结"')+item_line.replace('Description="再见"','Description="传说"')+item_line.replace('Description="再见"','Description="下章"')+item_line.replace('Description="再见"','Description="故事"')+item_line.replace('Description="再见"','Description="技能"')+item_line.replace('Description="再见"','Description="伙伴"')).encode()
+            item_plain=('[Items]\r\n'+item_line+item_line.replace('ItemChineseName="你好"','ItemChineseName="另外"')+item_line.replace('ItemChineseName="你好"','ItemChineseName="额外"')+item_line.replace('ItemChineseName="你好",Description="再见"','ItemChineseName="其他",Description="另一"')+item_line.replace('Description="再见"','Description="新"')+item_line.replace('Description="再见"','Description="最后"')+item_line.replace('ItemChineseName="你好"','ItemChineseName="样本"')+item_line.replace('ItemChineseName="你好"','ItemChineseName="示例"')+item_line.replace('Description="再见"','Description="终章"')+item_line.replace('Description="再见"','Description="记录"')+item_line.replace('Description="再见"','Description="终结"')+item_line.replace('Description="再见"','Description="传说"')+item_line.replace('Description="再见"','Description="下章"')+item_line.replace('Description="再见"','Description="故事"')+item_line.replace('Description="再见"','Description="技能"')+item_line.replace('Description="再见"','Description="伙伴"')+item_line.replace('Description="再见"','Description="新生"')).encode()
             item_packed=codec.encode(item_plain)
             (src/item_rel).write_bytes(item_packed); (export/item_rel).write_bytes(item_plain)
             ref=base/'reference.json'; digest=lambda b:hashlib.sha256(b).hexdigest()
@@ -358,8 +359,8 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertIn('ItemChineseName="Hello",Description="Goodbye"',item_result)
                 packer.pack(src,export,base/'allreviewedstage',ref,base/'allreviewedpacked',verify_all=True)
                 item_manifest=tr.load(base/'allreviewedpacked/private-f4-manifest.json')
-                self.assertEqual(item_manifest['structured_mode'],'reviewed_ui_fields_v36')
-                self.assertEqual(item_manifest['files'][item_rel]['structured_replacements'],32)
+                self.assertEqual(item_manifest['structured_mode'],'reviewed_ui_fields_v37')
+                self.assertEqual(item_manifest['files'][item_rel]['structured_replacements'],34)
                 self.assertIn('ItemChineseName="Another",Description="Goodbye"',item_result)
                 self.assertIn('ItemChineseName="Extra Item",Description="Goodbye"',item_result)
                 self.assertIn('ItemChineseName="Other",Description="Different"',item_result)
@@ -375,6 +376,7 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertIn('ItemChineseName="Hello",Description="Story"',item_result)
                 self.assertIn('ItemChineseName="Hello",Description="Skill"',item_result)
                 self.assertIn('ItemChineseName="Hello",Description="Companion"',item_result)
+                self.assertIn('ItemChineseName="Hello",Description="Rebirth"',item_result)
                 self.assertEqual(codec.decode((base/'allreviewedpacked'/item_rel).read_bytes()),(base/'allreviewedstage'/item_rel).read_bytes())
                 self.assertIn('谢谢',(base/'morestage'/rel).read_text(encoding='utf-8'))
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
