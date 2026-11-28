@@ -575,3 +575,8 @@ The original handoff remains the scope and safety reference.
 
 - Added schema-checked writers for ranked mission descriptions and three-attribute companion-core records, using **12** previously reviewed exact translations. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v43` stages **147** mission descriptions and **270** stat labels. Independent comparison found no other changes. All 382 TGame originals round-tripped and 204 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch87-20261128/`; it is not installed or gameplay tested. **104/104 tests pass.**
+
+## Batch 88 — pet skill descriptions (28 November 2026)
+
+- Added a fail-closed writer for both observed pet-awakening skill schemas, using **67** previously reviewed exact descriptions. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v44` stages **159** pet skill descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 204 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch88-20261128/`; it is not installed or gameplay tested. **105/105 tests pass.**

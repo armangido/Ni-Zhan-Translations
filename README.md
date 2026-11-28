@@ -179,6 +179,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v42`.
 `--reviewed-ranked-core-text` adds reviewed ranked mission and core stat text
 as `reviewed_ui_fields_v43`.
+`--reviewed-pet-skill-descriptions` adds reviewed pet skills as
+`reviewed_ui_fields_v44`.
 
 Once the plaintext staging tree has been generated separately:
 
