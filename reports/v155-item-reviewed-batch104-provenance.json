@@ -1,0 +1,107 @@
+[
+  {
+    "english": "Abyssal Phantom Rider - Soul-Severing Netherblade",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "冥渊幽骑-断魂冥刃",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Skyborne - Abyssal Phantom Rider",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "凌空-冥渊幽骑",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Skyborne - Abyssal Phantom Rider Modified",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "凌空-冥渊幽骑改",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Cold Heaven’s Fury Awakening Emblem",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "寒天之怒觉醒徽记",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Azure Crystal Grip - Flowing Light Sword Core Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "湛晶之握-流光剑枢换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Crystal Grip Armguard",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "湛晶之握臂铠",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Azure Crystal Grip Armguard - Flowing Light Sword Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "湛晶之握臂铠-流光剑枢",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hero Embers",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄余烬",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Hero Embers - Dark Armor Resting on Waves",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄余烬-玄甲卧波",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hero Embers - Dark Armor Resting on Waves Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄余烬-玄甲卧波换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Divergent Vanguard (Extension)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "（延期）异轨先锋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Shipbreaker Beak - Tindalos (Extension)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "（延期）斩舰喙-廷达罗斯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shipbreaker Beak - Pirate Toy (Extension)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "（延期）斩舰喙-海盗玩具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shipbreaker Beak Unlock Card (Extension)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "（延期）斩舰喙解锁卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ion Launcher - New Shipbreaker Beak Branch (Extension)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "（延期）离子发射器-新分支斩舰喙",
+    "source_occurrences_in_v155": 1
+  }
+]
