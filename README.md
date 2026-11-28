@@ -171,6 +171,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v38`.
 `--reviewed-season-store-fields` adds reviewed season-store descriptions as
 `reviewed_ui_fields_v39`.
+`--reviewed-commodity-descriptions` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v40`.
 
 Once the plaintext staging tree has been generated separately:
 
