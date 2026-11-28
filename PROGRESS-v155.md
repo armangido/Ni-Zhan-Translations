@@ -495,3 +495,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **3** rank reward messages. The original queue has **6,900 accepted / 12,857 remaining**, including 97 format holds; see `reports/v155-review-batch71-coverage.json`. Their containing compound localization values remain outside the currently approved structured writers, so these entries do not yet change the private package.
 - A fresh TGame staging comparison found no file changes against batch 70. All 382 TGame originals round-tripped and 199 packed outputs were verified. **95/95 tests pass.** Embedded-quote and markup candidates remain on hold under the existing syntax checks.
+
+## Batch 72 — rank reward localization fields (28 November 2026)
+
+- Added a fail-closed writer for the observed `GiftContentArray=(LevelLimit=...,GiftContent="...")` record, staging the three reviewed batch 71 messages while preserving levels and comments. Opt-in mode `reviewed_ui_fields_v29` keeps prior modes available. The original review queue remains **6,900 accepted / 12,857 remaining**, including 97 format holds.
+- Independent comparison found exactly **3** changes in `Localization/CHT/TGameGfxUI.cht` and no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch72-20261128/`; it is not installed or gameplay tested. **97/97 tests pass.**

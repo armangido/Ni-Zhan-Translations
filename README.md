@@ -149,6 +149,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v27`.
 `--reviewed-latest-item-descriptions` adds batch 70 descriptions as mode
 `reviewed_ui_fields_v28`.
+`--reviewed-rank-reward-fields` adds the reviewed rank reward messages as
+`reviewed_ui_fields_v29`.
 
 Once the plaintext staging tree has been generated separately:
 

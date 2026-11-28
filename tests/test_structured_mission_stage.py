@@ -155,6 +155,7 @@ class StructuredMissionStageTests(unittest.TestCase):
             base=Path(td); repo=base/'repo'; src=base/'source'; export=base/'export'
             (repo/'glossary').mkdir(parents=True); (repo/'overrides').mkdir()
             (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello','一等兵一级':'Private First Class - Grade One','再见':'Goodbye','谢谢':'Thanks','你好 value1':'Hello value1','另外':'Another','额外':'Extra','其他':'Other','另一':'Different','新':'New','最后':'Final','样本':'Sample','示例':'Example','终章':'Epilogue','记录':'Record'}),encoding='utf-8')
+            (repo/'glossary/v155-localization-reviewed-batch71.json').write_text('{}',encoding='utf-8')
             (repo/'overrides/bindings.json').write_text('[]',encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch13.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch16.json').write_text(json.dumps({}),encoding='utf-8')
@@ -350,7 +351,7 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertIn('ItemChineseName="Hello",Description="Goodbye"',item_result)
                 packer.pack(src,export,base/'allreviewedstage',ref,base/'allreviewedpacked',verify_all=True)
                 item_manifest=tr.load(base/'allreviewedpacked/private-f4-manifest.json')
-                self.assertEqual(item_manifest['structured_mode'],'reviewed_ui_fields_v28')
+                self.assertEqual(item_manifest['structured_mode'],'reviewed_ui_fields_v29')
                 self.assertEqual(item_manifest['files'][item_rel]['structured_replacements'],20)
                 self.assertIn('ItemChineseName="Another",Description="Goodbye"',item_result)
                 self.assertIn('ItemChineseName="Extra Item",Description="Goodbye"',item_result)
