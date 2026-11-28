@@ -658,3 +658,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **15** exact item names across **39** original queue occurrences. The original queue has **7,127 accepted / 12,630 remaining**, including 97 format holds; see `reports/v155-review-batch104-coverage.json`.
 - Opt-in mode `reviewed_ui_fields_v56` stages the remaining names in the validated item schemas. All **15,808** matching item records now have no Han characters in their staged `ItemChineseName` or `Description` fields; this does not establish semantic quality, other field coverage or in-game appearance. Independent comparison found **30** changed lines across three files, all matching reviewed names and no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch104-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 105 — additional commodity names (28 November 2026)
+
+- Reviewed and reused **57** existing exact commodity-name translations, including badge labels and battle-pass bundles. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v57` stages **116** additional names. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch105-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
