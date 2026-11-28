@@ -10,6 +10,22 @@ import sys
 from formats import ini
 
 ROOT=Path(__file__).resolve().parents[1]
+LATEST_REVIEWED_UI_MODE=44
+
+
+def mode_at_least(mode, first, include_mission_v2=False):
+    """Match released structured modes, including the optional v2 precursor."""
+    if mode == "reviewed_mission_fields_v2":
+        return include_mission_v2
+    if not isinstance(mode,str):
+        return False
+    match=re.fullmatch(r"reviewed_ui_fields_v([1-9][0-9]*)",mode)
+    return bool(match and first <= int(match.group(1)) <= LATEST_REVIEWED_UI_MODE)
+
+
+def supported_structured_mode(mode):
+    return mode in (None,"reviewed_mission_fields_v1","reviewed_mission_fields_v2") or mode_at_least(mode,3)
+
 def digest(data): return hashlib.sha256(data).hexdigest()
 def filehash(path):
     with path.open("rb") as f:
@@ -105,15 +121,15 @@ def extract(root,manifest):
 def mission_field_mappings(glossary, mode="reviewed_mission_fields_v2"):
     """Permit explicitly reviewed batches and reject stale or conflicting mappings."""
     paths=["overrides/v155_ui_manual_batch13.json"]
-    if mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31","reviewed_ui_fields_v32","reviewed_ui_fields_v33","reviewed_ui_fields_v34","reviewed_ui_fields_v35","reviewed_ui_fields_v36","reviewed_ui_fields_v37","reviewed_ui_fields_v38","reviewed_ui_fields_v39","reviewed_ui_fields_v40","reviewed_ui_fields_v41","reviewed_ui_fields_v42","reviewed_ui_fields_v43","reviewed_ui_fields_v44"):
+    if mode_at_least(mode,3,include_mission_v2=True):
         paths.append("overrides/v155_ui_manual_batch16.json")
     elif mode!="reviewed_mission_fields_v1":
         raise ValueError("unsupported structured staging mode")
-    if mode in ("reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7","reviewed_ui_fields_v8","reviewed_ui_fields_v9","reviewed_ui_fields_v10","reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31","reviewed_ui_fields_v32","reviewed_ui_fields_v33","reviewed_ui_fields_v34","reviewed_ui_fields_v35","reviewed_ui_fields_v36","reviewed_ui_fields_v37","reviewed_ui_fields_v38","reviewed_ui_fields_v39","reviewed_ui_fields_v40","reviewed_ui_fields_v41","reviewed_ui_fields_v42","reviewed_ui_fields_v43","reviewed_ui_fields_v44"):
+    if mode_at_least(mode,5):
         paths.append("overrides/v155_ui_manual_batch30.json")
-    if mode in ("reviewed_ui_fields_v11","reviewed_ui_fields_v12","reviewed_ui_fields_v13","reviewed_ui_fields_v14","reviewed_ui_fields_v15","reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31","reviewed_ui_fields_v32","reviewed_ui_fields_v33","reviewed_ui_fields_v34","reviewed_ui_fields_v35","reviewed_ui_fields_v36","reviewed_ui_fields_v37","reviewed_ui_fields_v38","reviewed_ui_fields_v39","reviewed_ui_fields_v40","reviewed_ui_fields_v41","reviewed_ui_fields_v42","reviewed_ui_fields_v43","reviewed_ui_fields_v44"):
+    if mode_at_least(mode,11):
         paths.append("overrides/v155_ui_manual_batch53.json")
-    if mode in ("reviewed_ui_fields_v16","reviewed_ui_fields_v17","reviewed_ui_fields_v18","reviewed_ui_fields_v19","reviewed_ui_fields_v20","reviewed_ui_fields_v21","reviewed_ui_fields_v22","reviewed_ui_fields_v23","reviewed_ui_fields_v24","reviewed_ui_fields_v25","reviewed_ui_fields_v26","reviewed_ui_fields_v27","reviewed_ui_fields_v28","reviewed_ui_fields_v29","reviewed_ui_fields_v30","reviewed_ui_fields_v31","reviewed_ui_fields_v32","reviewed_ui_fields_v33","reviewed_ui_fields_v34","reviewed_ui_fields_v35","reviewed_ui_fields_v36","reviewed_ui_fields_v37","reviewed_ui_fields_v38","reviewed_ui_fields_v39","reviewed_ui_fields_v40","reviewed_ui_fields_v41","reviewed_ui_fields_v42","reviewed_ui_fields_v43","reviewed_ui_fields_v44"):
+    if mode_at_least(mode,16):
         paths.append("overrides/v155_ui_manual_batch58.json")
     approved={}
     for path in paths:

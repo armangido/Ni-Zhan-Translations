@@ -580,3 +580,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed writer for both observed pet-awakening skill schemas, using **67** previously reviewed exact descriptions. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v44` stages **159** pet skill descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 204 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch88-20261128/`; it is not installed or gameplay tested. **105/105 tests pass.**
+
+## Batch 89 — structured mode maintenance (28 November 2026)
+
+- Replaced repeated enumerations of historical structured modes with a bounded, centrally versioned range check. Unknown and malformed modes still fail closed, including leading-zero and future versions. Existing mode selection and flags are unchanged.
+- **107/107 tests pass**, including exhaustive checks of all released range boundaries and invalid modes. Independently repacked modes v43 and v44 from the original source; all **382** originals round-tripped in each run, and both packed TGame trees and manifests match their prior batch 87 and 88 outputs byte-for-byte. No package or review-queue content changed.
