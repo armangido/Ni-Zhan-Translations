@@ -95,6 +95,12 @@ unchanged source F4 roundtrip, and reopens each private encrypted output.
 The output must be a *new empty directory*, not the game installation. The
 private encoding command currently requires OpenSSL on Linux/macOS.
 
+The opt-in `--reviewed-talent-fields` stage additionally translates only the
+approved `nTalentDescription` values in the observed `TGMassacreTalentList`
+schema. It requires the preceding mission, rank, skill, extra mission, and pet
+options. The packer reproduces this as structured mode `reviewed_ui_fields_v7`;
+the default stage and prior structured modes remain unchanged.
+
 Once the plaintext staging tree has been generated separately:
 
     python tools/pack_private_f4.py --source-root "$SRC/TGame" --export-root "$OUT/TGame" --staged-root local/v155-staged/TGame --reference-manifest versions/v155/manifest.json --output-root local/v155-private-F4/TGame --verify-all-originals

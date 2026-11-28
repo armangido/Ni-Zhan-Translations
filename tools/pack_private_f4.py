@@ -64,15 +64,16 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     stage_manifest=tr.load(staged/"staged-manifest.json")
     staged_files=stage_manifest["files"]
     structured_mode=stage_manifest.get("structured_mode")
-    if structured_mode not in (None,"reviewed_mission_fields_v1","reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6"):
+    if structured_mode not in (None,"reviewed_mission_fields_v1","reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7"):
         raise ValueError("unsupported structured staging mode")
     if not staged_files:
         raise ValueError("staged-manifest has no changed files")
     verified_all_count=verify_all_originals(source,export,reference) if verify_all else 0
     glossary,bindings=tr.dictionary()
     mission_mappings=tr.mission_field_mappings(glossary,structured_mode) if structured_mode else None
-    rank_mappings=tr.rank_field_mappings(glossary) if structured_mode in ("reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6") else None
-    skill_mappings=tr.skill_field_mappings(glossary,include_pet=structured_mode=="reviewed_ui_fields_v6") if structured_mode in ("reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6") else None
+    rank_mappings=tr.rank_field_mappings(glossary) if structured_mode in ("reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7") else None
+    skill_mappings=tr.skill_field_mappings(glossary,include_pet=structured_mode in ("reviewed_ui_fields_v6","reviewed_ui_fields_v7")) if structured_mode in ("reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7") else None
+    talent_mappings=tr.talent_field_mappings(glossary) if structured_mode=="reviewed_ui_fields_v7" else None
     output={}
     payloads={}
     for rel,row in sorted(staged_files.items()):
@@ -93,7 +94,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if f4.decode(original)!=plain or f4.encode(plain)!=original:
             raise ValueError("original F4 did not roundtrip exactly: "+rel)
         text,enc,bom=ini.decode(plain)
-        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,structured_mode=="reviewed_ui_fields_v6")
+        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,structured_mode in ("reviewed_ui_fields_v6","reviewed_ui_fields_v7"),talent_mappings)
         n=simple+structured
         if structured_mode and (row.get("simple_changes")!=simple or
                                 row.get("structured_changes")!=structured):
@@ -132,16 +133,18 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     if structured_mode:
         manifest["structured_mode"]=structured_mode
         manifest["structured_mapping_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_ui_manual_batch13.json")
-        if structured_mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6"):
+        if structured_mode in ("reviewed_mission_fields_v2","reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7"):
             manifest["structured_mapping_batch16_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_ui_manual_batch16.json")
-        if structured_mode in ("reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6"):
+        if structured_mode in ("reviewed_ui_fields_v3","reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7"):
             manifest["structured_mapping_batch18_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_ui_manual_batch18.json")
-        if structured_mode in ("reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6"):
+        if structured_mode in ("reviewed_ui_fields_v4","reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7"):
             manifest["structured_mapping_batch28_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_ui_manual_batch28.json")
-        if structured_mode in ("reviewed_ui_fields_v5","reviewed_ui_fields_v6"):
+        if structured_mode in ("reviewed_ui_fields_v5","reviewed_ui_fields_v6","reviewed_ui_fields_v7"):
             manifest["structured_mapping_batch30_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_ui_manual_batch30.json")
-        if structured_mode=="reviewed_ui_fields_v6":
+        if structured_mode in ("reviewed_ui_fields_v6","reviewed_ui_fields_v7"):
             manifest["structured_mapping_batch33_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_ui_manual_batch33.json")
+        if structured_mode=="reviewed_ui_fields_v7":
+            manifest["structured_mapping_batch49_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_ui_manual_batch49.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)

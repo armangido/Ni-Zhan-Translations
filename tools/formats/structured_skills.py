@@ -20,6 +20,29 @@ RECORDS=(
 
 PET_RECORD=make('SwallowPetMaps',(('HostPetItemID',I),('IconPath',Q),('PetItemID',I),('Description',Q),('Param1',N),('Param2',N),('StrengthenParam1',N),('StrengthenParam2',N),('MainWeaponItemIDMaps',r'\([ \t]*(?:'+I+r'(?:[ \t]*,[ \t]*'+I+r')*)?[ \t]*\)')))
 
+TALENT_RECORD=re.compile(
+    r'^[ \t]*\.?TGMassacreTalentList[ \t]*=[ \t]*\('
+    + r'[ \t]*,[ \t]*'.join(
+        r'[ \t]*'+name+r'[ \t]*=[ \t]*'+pattern
+        for name,pattern in (
+            ('nTalentID',I),('nGunType',I),('nItemID',I),('nTalentType',I),
+            ('nTalentLevel',I),('nSubTalentLevel',I),('nTalentName',Q),
+            ('nTalentDescription',r'(?P<description>'+Q+r')')))
+    + r'[ \t]*\)[ \t]*$')
+
+def replace_talent(text,approved):
+    result=[]; changed=0
+    for line in text.splitlines(keepends=True):
+        body=line.rstrip('\r\n'); ending=line[len(body):]
+        match=TALENT_RECORD.fullmatch(body)
+        if match:
+            source=match.group('description')[1:-1]; target=approved.get(source)
+            if target is not None and ini.valid(source,target):
+                start,end=match.span('description')
+                body=body[:start+1]+target+body[end-1:]; changed+=1
+        result.append(body+ending)
+    return ''.join(result),changed
+
 def replace(text,approved,include_pet=False):
     result=[]; changed=0
     for line in text.splitlines(keepends=True):

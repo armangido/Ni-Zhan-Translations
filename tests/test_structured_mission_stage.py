@@ -27,6 +27,14 @@ RECORD=(
 
 
 class StructuredMissionStageTests(unittest.TestCase):
+    def test_talent_description_only_in_exact_observed_schema(self):
+        line='TGMassacreTalentList=(nTalentID=1, nGunType=0, nItemID=2, nTalentType=0, nTalentLevel=1, nSubTalentLevel=1, nTalentName="你好", nTalentDescription="你好")\r\n'
+        rewrite=getattr(structured_skills,'replace_talent',lambda text,approved:(text,0))
+        self.assertEqual(rewrite(line,{'你好':'Hello'}),(line.replace('nTalentDescription="你好"','nTalentDescription="Hello"'),1))
+        bad=line.replace('nItemID=2','nItemID=2,Extra=3')
+        self.assertEqual(rewrite(bad,{'你好':'Hello'}),(bad,0))
+        self.assertEqual(rewrite(line,{'你好':'Bad "quote"'}),(line,0))
+
     def test_parser_skips_malformed_values_and_unsafe_translations(self):
         cases=[
             RECORD.replace('CBMissionID = 7','CBMissionID = unexpected'),
@@ -127,7 +135,8 @@ class StructuredMissionStageTests(unittest.TestCase):
             (repo/'overrides/v155_ui_manual_batch28.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch30.json').write_text(json.dumps({'再见':'Goodbye'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch33.json').write_text(json.dumps({'谢谢':'Thanks'}),encoding='utf-8')
-            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; skill='.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n'; pet='.SwallowPetMaps=(HostPetItemID=1,IconPath="x",PetItemID=2,Description="谢谢",Param1=0,Param2=0,StrengthenParam1=0,StrengthenParam2=0,MainWeaponItemIDMaps=(1,2))\r\n'; plain=('[UI]\r\n'+RECORD+RECORD.replace('你好','再见')+rank+skill+pet).encode(); packed=codec.encode(plain)
+            (repo/'overrides/v155_ui_manual_batch49.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
+            rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; skill='.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n'; pet='.SwallowPetMaps=(HostPetItemID=1,IconPath="x",PetItemID=2,Description="谢谢",Param1=0,Param2=0,StrengthenParam1=0,StrengthenParam2=0,MainWeaponItemIDMaps=(1,2))\r\n'; talent='.TGMassacreTalentList=(nTalentID=1,nGunType=0,nItemID=2,nTalentType=0,nTalentLevel=1,nSubTalentLevel=1,nTalentName="你好",nTalentDescription="你好")\r\n'; plain=('[UI]\r\n'+RECORD+RECORD.replace('你好','再见')+rank+skill+pet+talent).encode(); packed=codec.encode(plain)
             for root in (src,export): (root/'Config').mkdir(parents=True)
             (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
             ref=base/'reference.json'; digest=lambda b:hashlib.sha256(b).hexdigest()
@@ -170,6 +179,14 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertEqual(pet_manifest['files'][rel]['structured_replacements'],7)
                 self.assertEqual(codec.decode((base/'petpacked'/rel).read_bytes()),
                                  (base/'petstage'/rel).read_bytes())
+                self.assertIn('nTalentDescription="你好"',(base/'petstage'/rel).read_text(encoding='utf-8'))
+                tr.stage(export,manifest,base/'talentstage',mission_fields=True,rank_fields=True,skill_fields=True,more_missions=True,pet_fields=True,talent_fields=True)
+                packer.pack(src,export,base/'talentstage',ref,base/'talentpacked',verify_all=True)
+                talent_manifest=tr.load(base/'talentpacked/private-f4-manifest.json')
+                self.assertEqual(talent_manifest['structured_mode'],'reviewed_ui_fields_v7')
+                self.assertEqual(talent_manifest['files'][rel]['structured_replacements'],8)
+                self.assertEqual(codec.decode((base/'talentpacked'/rel).read_bytes()),(base/'talentstage'/rel).read_bytes())
+                self.assertIn('nTalentName="你好",nTalentDescription="Hello"',(base/'talentstage'/rel).read_text(encoding='utf-8'))
                 self.assertIn('谢谢',(base/'morestage'/rel).read_text(encoding='utf-8'))
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
                 stage_manifest['files'][rel]['structured_changes']=1

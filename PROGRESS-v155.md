@@ -371,3 +371,9 @@ The original handoff remains the scope and safety reference.
 
 - Manually reviewed repeated descriptions and applied them to **150** exact value/source pairs, preserving numeric values. The original queue has **6,486 accepted / 13,271 remaining**, including 97 format holds; see `reports/v155-review-batch48-coverage.json`.
 - The stage adds 150 replacements across 29 files, with no other line changes. All 382 original TGame F4 files round-tripped; 198 packed outputs were verified. The four unchanged Engine outputs and their 23 originals were previously verified. The copied package matches at `local/v155-f4-private-packed-batch48-20261128/`; it is not installed or gameplay tested. **89/89 tests pass.**
+
+## Batch 49 — reviewed talent descriptions (28 November 2026)
+
+- Reviewed **30** exact UI talent descriptions. The original queue has **6,516 accepted / 13,241 remaining**, including 97 format holds; see `reports/v155-review-batch49-coverage.json`.
+- Added opt-in structured mode `reviewed_ui_fields_v7` for only `nTalentDescription` in the observed `TGMassacreTalentList` layout. All **180/180** original records matched the guarded schema; older stage modes remain unchanged. Synthetic tests cover schema rejection, text safety, opt-in staging and F4 packer reproduction.
+- Independent stage comparison found exactly 30 description changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch49-20261128/`; it is not installed or gameplay tested. **90/90 tests pass.**
