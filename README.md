@@ -139,6 +139,8 @@ from general glossary meanings as mode `reviewed_ui_fields_v21`.
 descriptions as mode `reviewed_ui_fields_v22`.
 `--reviewed-latest-item-fields` adds reviewed v155 item descriptions as mode
 `reviewed_ui_fields_v23`.
+`--reviewed-next-item-fields` adds batch 66 descriptions as mode
+`reviewed_ui_fields_v24`.
 
 Once the plaintext staging tree has been generated separately:
 
