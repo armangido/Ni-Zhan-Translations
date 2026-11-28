@@ -595,3 +595,7 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed writer for two observed hero and device skill schemas, using **49** previously reviewed exact descriptions. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v46` stages **67** skill descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch91-20261128/`; it is not installed or gameplay tested. **109/109 tests pass.**
+
+## Batch 92 — documentation organization (28 November 2026)
+
+- Moved the README's batch 4–14 historical narrative verbatim to `docs/v155-review-history.md` and linked it from the README. Operational instructions and the current progress record remain in place. No translation or package changed.
