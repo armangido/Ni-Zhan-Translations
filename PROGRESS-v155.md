@@ -585,3 +585,8 @@ The original handoff remains the scope and safety reference.
 
 - Replaced repeated enumerations of historical structured modes with a bounded, centrally versioned range check. Unknown and malformed modes still fail closed, including leading-zero and future versions. Existing mode selection and flags are unchanged.
 - **107/107 tests pass**, including exhaustive checks of all released range boundaries and invalid modes. Independently repacked modes v43 and v44 from the original source; all **382** originals round-tripped in each run, and both packed TGame trees and manifests match their prior batch 87 and 88 outputs byte-for-byte. No package or review-queue content changed.
+
+## Batch 90 — favor reward descriptions (28 November 2026)
+
+- Added a fail-closed writer for the observed nested favor reward schema, using **5** previously reviewed exact descriptions. Three descriptions with inconsistent established proper names remain held. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v45` stages **144** favor reward descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch90-20261128/`; it is not installed or gameplay tested. **108/108 tests pass.**

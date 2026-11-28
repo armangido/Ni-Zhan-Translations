@@ -181,6 +181,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 as `reviewed_ui_fields_v43`.
 `--reviewed-pet-skill-descriptions` adds reviewed pet skills as
 `reviewed_ui_fields_v44`.
+`--reviewed-favor-descriptions` adds reviewed favor-reward descriptions as
+`reviewed_ui_fields_v45`.
 
 Once the plaintext staging tree has been generated separately:
 
