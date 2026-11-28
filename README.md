@@ -193,6 +193,8 @@ text as `reviewed_ui_fields_v47`.
 `reviewed_ui_fields_v49`.
 `--reviewed-more-season-store-descriptions` adds reviewed season-store text
 as `reviewed_ui_fields_v50`.
+`--reviewed-extra-season-store-descriptions` adds further season-store text
+as `reviewed_ui_fields_v51`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -321,15 +323,15 @@ The original v154 data is preserved under `archive/v154/` and by the
 `v154-final` tag. The v155 work is on `translation/v155-framework`; the
 installed client has not been modified.
 
-Of the original 19,757 distinct v155 review sources, 7,049 are accepted and
-12,708 remain for review, including 97 strict-format holds. This queue count
+Of the original 19,757 distinct v155 review sources, 7,067 are accepted and
+12,690 remain for review, including 97 strict-format holds. This queue count
 is not a measure of visible in-game coverage. See
-`reports/v155-review-batch98-coverage.json` for the latest review count and
+`reports/v155-review-batch99-coverage.json` for the latest review count and
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 205 TGame outputs and four Engine outputs;
 all 382 TGame originals were round-tripped during packing and 112 tests passed
-at batch 98. The package is private, uninstalled and not tested in game. Binary
+at batch 99. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
