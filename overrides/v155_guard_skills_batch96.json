@@ -1,0 +1,22 @@
+{
+  "exclusive": {
+    "1.霰弹形态下，增加子弹伤害范围2.机枪形态下，命中目标有概率造成爆炸伤害。": "1. In shotgun mode, increases the area of bullet damage. 2. In machine-gun mode, hits have a chance to deal explosive damage.",
+    "1、开启V技能期间僚机根据幻域效果发射蓄能光线 2、宠物骑乘僚机时僚机每隔一段时间发射能量弹，并激活被动暴怒守卫对怪物造成一次高额单体伤害。": "1. During the V skill, the wingman fires charged beams based on the Illusion Realm effect. 2. When a pet rides the wingman, it periodically fires energy shots and activates Furious Guard to deal heavy damage to one monster.",
+    "1、开启V技能期间僚机根据幻域效果发射蓄能光线 2、宠物骑乘僚机时强化僚机普攻，并激活被动智能守卫斩杀一定范围内的怪物。": "1. During the V skill, the wingman fires charged beams based on the Illusion Realm effect. 2. When a pet rides the wingman, its basic attacks improve and Smart Guard activates to execute nearby monsters.",
+    "苦无的最远传送距离提升30%，处刑者自身龙焰伤害提升。": "Increases the kunai's maximum teleport range by 30% and the Executioner's dragonfire damage.",
+    "被深渊凝视者击杀的单位，会有一定概率掉落死神灵魂球。": "Units killed by the Abyss Watcher have a chance to drop Reaper Soul Orbs.",
+    "被苍穹守卫者击杀的单位，有概率会引发心灵腐蚀爆炸，对周围敌人造成范围伤害。": "Enemies killed by the Sky Guardian may trigger a psychic corrosion explosion that damages nearby foes.",
+    "间隔一定频率对距离玩家最近的目标敌人发射能量弹单体攻击": "Periodically fires a single energy projectile at the closest enemy to the player.",
+    "间隔一定频率对距离玩家最近的目标敌人发射能量弹单体攻击。换弹时，打出一道闪电链伤害，对命中的目标一定范围内敌人造成闪电链同等伤害": "At regular intervals, fire a single-target energy projectile at the nearest enemy. Reloading triggers chain lightning that damages the target and surrounding enemies for the same amount."
+  },
+  "skill": {
+    "1、僚机击杀小怪概率增加主武器右键充能 2、增加星核裂变伤害 3、协同狙击右键额外发射导弹，提升能级突维上限 4、同时拥有任意畸宙引航者+超寰巡游者解锁双被动共同生效。": "1. Wingman kills may increase the primary weapon's alternate-fire charge. 2. Increases Star Core Fission damage. 3. Coordinated sniper fire launches extra missiles and raises the Energy Breakthrough limit. 4. Owning any Cosmic Navigator together with a Transcendent Cruiser activates both passives.",
+    "1、僚机概率斩杀精英怪 2、小范围内自动拾取能量体回血 3、射出激光使机枪右键虫卵爆炸生成辐射圈 4、同时拥有任意畸宙引航者+超寰巡游者解锁双被动共同生效。": "1. The wingman may execute elite monsters. 2. Automatically picks up nearby energy to restore health. 3. Fires a laser that detonates insect eggs from the machine gun's alternate attack to create a radiation field. 4. Owning any Cosmic Navigator together with a Transcendent Cruiser activates both passives.",
+    "使血量较低的单位信念动摇，所有攻击有概率对其造成斩杀效果(BOSS无效)。": "Attacks may execute enemies with low HP. Does not affect bosses.",
+    "僚机以玩家为圆心，飞行一圈，在脚下留下火焰路径，对经过目标造成伤害": "A support drone circles the player, leaving a burning trail that damages enemies.",
+    "僚机快速移动至角色正前方位置，蓄能一段时间后，对一定范围内敌人造成瞬时伤害。被动提升圣律终宣换弹速度": "A support drone charges in front of the player and damages enemies in an area. Passively improves Sacred Edict reload speed.",
+    "击杀怪物有概率生成一团翡翠烈焰灼烧敌人。": "Killing monsters may generate emerald flames that burn nearby enemies.",
+    "天使的祝福会保佑玩家，当生命值过低时，快速回复大量生命。": "Angel's Blessing rapidly restores a large amount of HP when your health is low.",
+    "玩家生命值过低时，主武器普攻可触发吸血。CD时间：30秒。": "When your HP is low, primary-weapon attacks may trigger life steal. Cooldown: 30 seconds."
+  }
+}

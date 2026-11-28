@@ -613,3 +613,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a read-only, metadata-only UI prefix audit. All **428** inventoried binary UI files were present and matched recorded sizes; all had four-byte prefix `ffa8273e`. This is not a hash verification, format identification, text extraction or evidence of editability. See `reports/v155-binary-ui-header-inventory.json`.
 - The audit rejects paths outside the source tree and never writes into it. **111/111 tests pass.** No binary UI resource or private package was modified.
+
+## Batch 96 — guard skill descriptions (28 November 2026)
+
+- Added a fail-closed writer for the observed guard-skill schema, using **16** previously reviewed exact descriptions. The original review queue remains **7,019 accepted / 12,738 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v48` stages **56** descriptions across **28** guard records. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch96-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**

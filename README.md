@@ -187,6 +187,8 @@ as `reviewed_ui_fields_v43`.
 `reviewed_ui_fields_v46`.
 `--reviewed-more-commodity-descriptions` adds reviewed battle-pass and voucher
 text as `reviewed_ui_fields_v47`.
+`--reviewed-guard-skill-descriptions` adds reviewed guard skills as
+`reviewed_ui_fields_v48`.
 
 Once the plaintext staging tree has been generated separately:
 
