@@ -633,3 +633,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **18** exact descriptions across **18** original queue occurrences. Cuicui Qilin is transliterated consistently across this group. The original queue has **7,067 accepted / 12,690 remaining**, including 97 format holds; see `reports/v155-review-batch99-coverage.json`.
 - Opt-in mode `reviewed_ui_fields_v51` stages **18** additional season-store descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch99-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 100 — season weapon and appearance descriptions (28 November 2026)
+
+- Reviewed **20** exact descriptions across **30** original queue occurrences. The original queue has **7,087 accepted / 12,670 remaining**, including 97 format holds; see `reports/v155-review-batch100-coverage.json`.
+- Opt-in mode `reviewed_ui_fields_v52` stages **20** additional season-store descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch100-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
