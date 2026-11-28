@@ -1,0 +1,18 @@
+{
+  "core": {
+    "暴击伤害+$num$%": "Critical Damage +$num$%",
+    "武装增伤+$num$%": "Armament Damage +$num$%"
+  },
+  "mission": {
+    "使用手雷完成%d次击杀": "Get %d grenade kills.",
+    "使用近战武器完成%d次击杀": "Get %d kills with melee weapons.",
+    "完成%d场新天梯赛/全民排位赛": "Complete %d matches in New Ranked / Public Ranked.",
+    "完成%d次C4安装": "Plant the C4 %d times.",
+    "完成%d次爆头击杀": "Get %d headshot kills.",
+    "活跃度任务": "Activity Missions",
+    "累计杀敌%d次": "Get %d total kills.",
+    "获得%d次ACE": "Earn ACE %d times",
+    "获得%d次MVP": "Earn MVP %d times",
+    "获胜%d场新天梯赛/全民排位赛": "Win %d matches in New Ranked / Public Ranked."
+  }
+}

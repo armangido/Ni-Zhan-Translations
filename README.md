@@ -177,6 +177,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v41`.
 `--reviewed-commodity-names` adds reviewed commodity names as
 `reviewed_ui_fields_v42`.
+`--reviewed-ranked-core-text` adds reviewed ranked mission and core stat text
+as `reviewed_ui_fields_v43`.
 
 Once the plaintext staging tree has been generated separately:
 
