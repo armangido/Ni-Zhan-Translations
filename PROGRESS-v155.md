@@ -599,3 +599,7 @@ The original handoff remains the scope and safety reference.
 ## Batch 92 — documentation organization (28 November 2026)
 
 - Moved the README's batch 4–14 historical narrative verbatim to `docs/v155-review-history.md` and linked it from the README. Operational instructions and the current progress record remain in place. No translation or package changed.
+
+## Batch 93 — current README status (28 November 2026)
+
+- Preserved the historical 27 November status and batch 15–38 notes verbatim in `docs/v155-review-history.md`. Replaced their former README tail with the current review count, verification limits and links to the authoritative progress record. No translation or package changed.

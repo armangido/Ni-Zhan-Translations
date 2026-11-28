@@ -307,132 +307,21 @@ Test the workflow with synthetic fixtures:
 
     python -m unittest discover -s tests -v
 
-## v155 status (Linux F4 export, 2026-11-27)
+## Current v155 status
 
-The original v155 installation remains protected: 390 TGame F4 resources
-and 428 binary UI resources are inventoried in versions/v155/manifest.json.
-Using the recovered decoder on the read-only Linux copy, 382 of 390 TGame
-F4 inputs and all 23 additional Engine F4 inputs were exported. Eight
-very small TGame containers failed decoder integrity checks; two additional
-decoded files did not pass strict plaintext classification. The separate
-plaintext exports are under ignored local/ and **are not committed**.
+The original v154 data is preserved under `archive/v154/` and by the
+`v154-final` tag. The v155 work is on `translation/v155-framework`; the
+installed client has not been modified.
 
-Earlier simple INI audit for TGame: 50,185 Chinese-bearing source occurrences,
-including 30,341 safe reviewed-glossary matches, 19,528 missing, and 316
-strict-format reviews. The read-only structured-field inventory has 83,074
-more occurrences, of which 63,738 match current glossary suggestions,
-52 have reviewed numeric-equivalence suggestions, and 19,284 are missing.
-Most compound records are candidate-only; the opt-in mission-field writer
-described above covers one narrow schema. Engine has another 4,632 parsed rows,
-mostly editor localization.
+Of the original 19,757 distinct v155 review sources, 7,019 are accepted and
+12,738 remain for review, including 97 strict-format holds. This queue count
+is not a measure of visible in-game coverage. See
+`reports/v155-review-batch83-coverage.json` for the latest review count and
+[PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
-The original exact-source queue had 19,757 distinct missing/review phrases.
-The new 1,099 accepted mappings reduce it to 18,816, as detailed above.
-Read-only, encrypted staging from the reviewed glossary produced 30,341
-replacements in 137 TGame files and 112 replacements in four Engine files.
-Original source hashes still match. See reports/v155-f4-coverage.json for
-metadata-only extraction and staging results.
-
-The Linux game copy, installed Windows client and original F4 inputs were
-not patched. Private F4 re-encoding passed byte-for-byte source roundtrip
-and decoded-output verification; 134 TGame and four Engine files were
-prepared in isolated, ignored staging only. No client installation or
-gameplay test was attempted. In-game UI QA, binary UI extraction, remaining
-translations and a v155 release tag are still outstanding.
-
-Do not commit game files, decrypted resource contents, plaintext exports,
-backups, private review queues or staged data. Commit only reviewed
-exact-source mappings, audit utilities/tests and hash-only metadata.
-
-Batch 15 adds 143 reviewed source translations across 479 occurrences. The
-private uninstalled package is `local/v155-f4-private-packed-batch15-20261127/`;
-see `reports/v155-f4-batch15-staging.json` for verification and limits.
-
-Batch 16 reviews 115 UI sources across 239 occurrences; 2 are staged by the
-current writer. See `reports/v155-f4-batch16-staging.json` for limitations.
-The uninstalled package is `local/v155-f4-private-packed-batch16-20261127/`.
-
-Batch 17 stages 108 more reviewed mission fields with the restricted writer;
-see `reports/v155-f4-batch17-mission-staging.json`. The uninstalled package is
-`local/v155-f4-private-packed-batch17-20261127/`.
-
-Batch 18 reviews 95 rank labels; their records are not yet written by the
-current staging tools. See `reports/v155-batch18-rank-staging.json`.
-
-Batch 19 stages 95 reviewed rank names using an opt-in schema-restricted writer.
-See `reports/v155-f4-batch19-rank-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch19-20261127/`.
-
-Batch 20 adds 107 reviewed gameplay translations across 321 occurrences.
-See `reports/v155-f4-batch20-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch20-20261127/`.
-
-Batch 21 adds 179 reviewed gameplay translations across 372 occurrences.
-See `reports/v155-f4-batch21-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch21-20261127/`.
-
-Batch 22 adds 148 reviewed gameplay translations across 285 occurrences.
-See `reports/v155-f4-batch22-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch22-20261127/`.
-
-Batch 23 adds 40 reviewed gameplay translations across 84 occurrences.
-See `reports/v155-f4-batch23-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch23-20261127/`.
-
-Batch 24 adds 130 reviewed combat translations across 260 occurrences.
-See `reports/v155-f4-batch24-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch24-20261127/`.
-
-Batch 25 adds 118 reviewed gameplay translations across 236 occurrences.
-See `reports/v155-f4-batch25-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch25-20261127/`.
-
-Batch 26 corrects a damage-count description; see
-`reports/v155-f4-batch26-correction.json`. The uninstalled package is
-`local/v155-f4-private-packed-batch26-20261127/`.
-
-Batch 27 adds 102 reviewed gameplay translations across 204 occurrences.
-See `reports/v155-f4-batch27-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch27-20261127/`.
-
-Batch 28 reviews 86 wing and character descriptions; their records are not yet
-written by the current staging tools. See `reports/v155-batch28-ui-staging.json`.
-
-Batch 29 stages 347 reviewed skill descriptions using an opt-in restricted
-writer; see `reports/v155-f4-batch29-skill-staging.json`. The uninstalled
-package is `local/v155-f4-private-packed-batch29-20261127/`.
-
-Batch 30 reviews 27 UI sources; their mission fields are not yet included in
-the staging allowlist. See `reports/v155-batch30-ui-staging.json`.
-
-Batch 31 stages 36 additional reviewed mission fields; see
-`reports/v155-f4-batch31-mission-staging.json`. The uninstalled package is
-`local/v155-f4-private-packed-batch31-20261127/`.
-
-Batch 32 adds 105 reviewed gameplay translations across 210 occurrences.
-See `reports/v155-f4-batch32-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch32-20261127/`.
-
-Batch 33 reviews 66 UI sources; two occurrences are staged by the current
-writer. See `reports/v155-f4-batch33-staging.json`. The uninstalled package is
-`local/v155-f4-private-packed-batch33-20261127/`.
-
-Batch 34 stages 34 reviewed pet descriptions; see
-`reports/v155-f4-batch34-pet-staging.json`. The uninstalled package is
-`local/v155-f4-private-packed-batch34-20261127/`.
-
-Batch 35 adds 105 reviewed gameplay translations across 210 occurrences.
-See `reports/v155-f4-batch35-staging.json`; the uninstalled package is
-`local/v155-f4-private-packed-batch35-20261127/`.
-
-Batch 36 resolves 89 format-held translations and preserves their previous
-wording in provenance. See `reports/v155-f4-batch36-staging.json`; the
-uninstalled package is `local/v155-f4-private-packed-batch36-20261127/`.
-
-Batch 37 resolves 48 format-held translations and preserves previous wording
-in provenance. See `reports/v155-f4-batch37-staging.json`; the uninstalled
-package is `local/v155-f4-private-packed-batch37-20261127/`.
-
-Batch 38 resolves 46 format-held translations and preserves prior wording
-in provenance. See `reports/v155-f4-batch38-staging.json`; the uninstalled
-package is `local/v155-f4-private-packed-batch38-20261127/`.
+The latest offline package includes 205 TGame outputs and four Engine outputs;
+all 382 TGame originals were round-tripped during packing and 109 tests passed
+at batch 91. The package is private, uninstalled and not tested in game. Binary
+UI extraction, remaining translations and in-game QA remain open; no v155
+release tag has been created. Historical checkpoints are preserved in
+[v155 review history](docs/v155-review-history.md).
