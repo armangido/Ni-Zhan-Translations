@@ -133,6 +133,8 @@ only `ItemChineseName` and `Description`; identifiers and other fields remain
 intact. `--reviewed-all` selects this mode as well.
 `--reviewed-more-item-fields` adds reviewed v155 item names as mode
 `reviewed_ui_fields_v20` and is included in `--reviewed-all`.
+`--reviewed-context-item-fields` adds exact v154 item-specific names that differ
+from general glossary meanings as mode `reviewed_ui_fields_v21`.
 
 Once the plaintext staging tree has been generated separately:
 
