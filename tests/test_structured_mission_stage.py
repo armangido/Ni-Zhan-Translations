@@ -154,7 +154,7 @@ class StructuredMissionStageTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             base=Path(td); repo=base/'repo'; src=base/'source'; export=base/'export'
             (repo/'glossary').mkdir(parents=True); (repo/'overrides').mkdir()
-            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello','一等兵一级':'Private First Class - Grade One','再见':'Goodbye','谢谢':'Thanks','你好 value1':'Hello value1','另外':'Another','额外':'Extra','其他':'Other','另一':'Different'}),encoding='utf-8')
+            (repo/'glossary/test.json').write_text(json.dumps({'你好':'Hello','一等兵一级':'Private First Class - Grade One','再见':'Goodbye','谢谢':'Thanks','你好 value1':'Hello value1','另外':'Another','额外':'Extra','其他':'Other','另一':'Different','新':'New'}),encoding='utf-8')
             (repo/'overrides/bindings.json').write_text('[]',encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch13.json').write_text(json.dumps({'你好':'Hello'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch16.json').write_text(json.dumps({}),encoding='utf-8')
@@ -182,6 +182,7 @@ class StructuredMissionStageTests(unittest.TestCase):
             (repo/'overrides/v155_ui_manual_batch63_item_names.json').write_text(json.dumps({'额外':'Extra Item'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch64_item_names.json').write_text(json.dumps({'其他':'Other'}),encoding='utf-8')
             (repo/'overrides/v155_ui_manual_batch64_item_descriptions.json').write_text(json.dumps({'另一':'Different'}),encoding='utf-8')
+            (repo/'overrides/v155_ui_manual_batch65_item_descriptions.json').write_text(json.dumps({'新':'New'}),encoding='utf-8')
             (repo/'archive/v154').mkdir(parents=True)
             (repo/'archive/v154/item-name-glossary-v72.json').write_text(json.dumps({'names':{'额外':'Extra Item'}}),encoding='utf-8')
             rel='Config/DefaultUI.ini'; rank='.RankInfo=(Name="一等兵一级",Exp=360,Node="x",Skill="y",Level=2)\r\n'; skill='.SwallowMiniPetMaps=(HostMiniPetItemID=1,IconPath="x",MiniPetItemID=2,Description="你好")\r\n'; pet='.SwallowPetMaps=(HostPetItemID=1,IconPath="x",PetItemID=2,Description="谢谢",Param1=0,Param2=0,StrengthenParam1=0,StrengthenParam2=0,MainWeaponItemIDMaps=(1,2))\r\n'; talent='.TGMassacreTalentList=(nTalentID=1,nGunType=0,nItemID=2,nTalentType=0,nTalentLevel=1,nSubTalentLevel=1,nTalentName="你好",nTalentDescription="你好")\r\n'; talent2=talent.replace('nTalentDescription="你好"','nTalentDescription="再见"'); trap='.TGATDGrowSystemDataArrayEx=(ToolId=1,ToolName="你好",ToolDescription="你好",GainPath="x",TechnologyPoint=2,UpdateMaxTime=3,QuickFinishCost=0,PiecesId=0)\r\n'; plain=('[UI]\r\n'+RECORD+RECORD.replace('你好','再见')+RECORD.replace('你好','谢谢')+RECORD.replace('你好','另外')+rank+skill+skill.replace('Description="你好"','Description="另外"')+skill.replace('Description="你好"','Description="额外"')+pet+talent+talent2+talent.replace('nTalentDescription="你好"','nTalentDescription="谢谢"')+trap+trap.replace('ToolName="你好",ToolDescription="你好"','ToolName="再见",ToolDescription="谢谢"')+'.SeasonTaskDescriptionMaps=(TaskID=1,GroupID=2,TaskDescription="你好 value1",GoBtnType=0)\r\n.SeasonTaskDescriptionMaps=(TaskID=2,GroupID=2,TaskDescription="你好",GoBtnType=0)\r\n').encode(); packed=codec.encode(plain)
@@ -189,7 +190,7 @@ class StructuredMissionStageTests(unittest.TestCase):
             (src/rel).write_bytes(packed); (export/rel).write_bytes(plain)
             item_rel='Config/DefaultItemLibrary.ini'
             item_line='ItemDatas=(ItemName="你好",nItemID=1,ResID1=2,ResID2=3,bDefaultItem=true,bDroppable=false,bCanDonate=false,Location=-1,ItemChineseName="你好",Description="再见",bHasUniqueness=false,bHidden=true)\r\n'
-            item_plain=('[Items]\r\n'+item_line+item_line.replace('ItemChineseName="你好"','ItemChineseName="另外"')+item_line.replace('ItemChineseName="你好"','ItemChineseName="额外"')+item_line.replace('ItemChineseName="你好",Description="再见"','ItemChineseName="其他",Description="另一"')).encode()
+            item_plain=('[Items]\r\n'+item_line+item_line.replace('ItemChineseName="你好"','ItemChineseName="另外"')+item_line.replace('ItemChineseName="你好"','ItemChineseName="额外"')+item_line.replace('ItemChineseName="你好",Description="再见"','ItemChineseName="其他",Description="另一"')+item_line.replace('Description="再见"','Description="新"')).encode()
             item_packed=codec.encode(item_plain)
             (src/item_rel).write_bytes(item_packed); (export/item_rel).write_bytes(item_plain)
             ref=base/'reference.json'; digest=lambda b:hashlib.sha256(b).hexdigest()
@@ -344,11 +345,12 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertIn('ItemChineseName="Hello",Description="Goodbye"',item_result)
                 packer.pack(src,export,base/'allreviewedstage',ref,base/'allreviewedpacked',verify_all=True)
                 item_manifest=tr.load(base/'allreviewedpacked/private-f4-manifest.json')
-                self.assertEqual(item_manifest['structured_mode'],'reviewed_ui_fields_v22')
-                self.assertEqual(item_manifest['files'][item_rel]['structured_replacements'],8)
+                self.assertEqual(item_manifest['structured_mode'],'reviewed_ui_fields_v23')
+                self.assertEqual(item_manifest['files'][item_rel]['structured_replacements'],10)
                 self.assertIn('ItemChineseName="Another",Description="Goodbye"',item_result)
                 self.assertIn('ItemChineseName="Extra Item",Description="Goodbye"',item_result)
                 self.assertIn('ItemChineseName="Other",Description="Different"',item_result)
+                self.assertIn('ItemChineseName="Hello",Description="New"',item_result)
                 self.assertEqual(codec.decode((base/'allreviewedpacked'/item_rel).read_bytes()),(base/'allreviewedstage'/item_rel).read_bytes())
                 self.assertIn('谢谢',(base/'morestage'/rel).read_text(encoding='utf-8'))
                 stage_manifest=tr.load(base/'stage/staged-manifest.json')
