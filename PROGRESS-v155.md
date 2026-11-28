@@ -638,3 +638,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **20** exact descriptions across **30** original queue occurrences. The original queue has **7,087 accepted / 12,670 remaining**, including 97 format holds; see `reports/v155-review-batch100-coverage.json`.
 - Opt-in mode `reviewed_ui_fields_v52` stages **20** additional season-store descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch100-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 101 — season weapon skill descriptions (28 November 2026)
+
+- Reviewed **15** exact descriptions across **55** original queue occurrences. The original queue has **7,102 accepted / 12,655 remaining**, including 97 format holds; see `reports/v155-review-batch101-coverage.json`.
+- Opt-in mode `reviewed_ui_fields_v53` stages **15** additional season-store descriptions. All **269** records matching the validated `LiZhanStoreConfig` schemas now have no Han characters in their staged descriptions; this does not establish translation completeness elsewhere or in-game quality. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch101-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
