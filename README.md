@@ -143,6 +143,8 @@ descriptions as mode `reviewed_ui_fields_v22`.
 `reviewed_ui_fields_v24`.
 `--reviewed-next-item-names` adds batch 67 names as mode
 `reviewed_ui_fields_v25`.
+`--reviewed-more-item-names` adds batch 68 names as mode
+`reviewed_ui_fields_v26`.
 
 Once the plaintext staging tree has been generated separately:
 
