@@ -121,6 +121,8 @@ descriptions as mode `reviewed_ui_fields_v15`.
 `reviewed_ui_fields_v16`.
 `--reviewed-extra-skill-fields` adds existing reviewed skill and pet descriptions
 as mode `reviewed_ui_fields_v17`.
+`--reviewed-latest-skill-fields` adds the batch 60 description allowlist as mode
+`reviewed_ui_fields_v18`.
 
 Once the plaintext staging tree has been generated separately:
 

@@ -431,3 +431,8 @@ The original handoff remains the scope and safety reference.
 
 - Applied **41** existing reviewed glossary phrases to **943** skill and pet description fields. This does not change the original review queue counts.
 - Opt-in structured mode `reviewed_ui_fields_v17` preserves earlier modes. Independent comparison found exactly 943 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch59-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**
+
+## Batch 60 — additional skill and pet descriptions (28 November 2026)
+
+- Reviewed **18** exact descriptions across **19** occurrences, using existing names where available. The original queue has **6,777 accepted / 12,980 remaining**, including 97 format holds; see `reports/v155-review-batch60-coverage.json`.
+- Opt-in structured mode `reviewed_ui_fields_v18` preserves earlier modes. Independent comparison found exactly 19 approved field changes in one file and no other line changes. All 382 TGame originals round-tripped and 198 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch60-20261128/`; it is not installed or gameplay tested. **93/93 tests pass.**
