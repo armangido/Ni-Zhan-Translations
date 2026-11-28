@@ -455,3 +455,8 @@ The original handoff remains the scope and safety reference.
 
 - Added **8** exact names from the preserved v154 item glossary where the general glossary has a different meaning, such as Backpack versus Loadout. They are applied only to `ItemChineseName` and do not change general translations. Opt-in mode `reviewed_ui_fields_v21` pins and validates the original item glossary; the original review queue count is unchanged.
 - Independent comparison found exactly 8 approved name changes in one file and no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch63-20261128/`; it is not installed or gameplay tested. **95/95 tests pass.**
+
+## Batch 64 — further existing reviewed item text (28 November 2026)
+
+- Applied **14** existing reviewed names and **85** existing reviewed descriptions to **19** name and **118** description fields. Context-sensitive `背包` was held rather than applying the general UI meaning. The original review queue count is unchanged.
+- Opt-in structured mode `reviewed_ui_fields_v22` preserves earlier modes. Independent comparison found exactly 137 approved field changes in one file and no other changes. All 382 TGame originals round-tripped and 199 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch64-20261128/`; it is not installed or gameplay tested. **95/95 tests pass.**

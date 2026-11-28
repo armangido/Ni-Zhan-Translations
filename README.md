@@ -135,6 +135,8 @@ intact. `--reviewed-all` selects this mode as well.
 `reviewed_ui_fields_v20` and is included in `--reviewed-all`.
 `--reviewed-context-item-fields` adds exact v154 item-specific names that differ
 from general glossary meanings as mode `reviewed_ui_fields_v21`.
+`--reviewed-extra-item-fields` adds further matching reviewed item names and
+descriptions as mode `reviewed_ui_fields_v22`.
 
 Once the plaintext staging tree has been generated separately:
 
