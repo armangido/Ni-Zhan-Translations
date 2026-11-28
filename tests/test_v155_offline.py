@@ -180,6 +180,7 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-localization-reviewed-batch71.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-item-reviewed-batch73.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-item-reviewed-batch74.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-gameplay-reviewed-batch75.json"))
         for source in set(preview)&set(existing):
             self.assertIn(source,new_reviews)
             self.assertTrue(ini.valid(source,existing[source]))
@@ -269,6 +270,7 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-localization-reviewed-batch71.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-item-reviewed-batch73.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-item-reviewed-batch74.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-gameplay-reviewed-batch75.json"))
         for row in rows:
             source=row["source"]
             if source in existing:

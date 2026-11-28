@@ -1,0 +1,79 @@
+[
+  {
+    "english": "2026 New Year Red Envelope",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2026新年红包",
+    "source_occurrences_in_v155": 33
+  },
+  {
+    "english": "Level 2 Apocalypse Chip Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2级天启芯片箱子",
+    "source_occurrences_in_v155": 44
+  },
+  {
+    "english": "Tower Defense Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "塔防宝箱",
+    "source_occurrences_in_v155": 42
+  },
+  {
+    "english": "Weapon Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器卡",
+    "source_occurrences_in_v155": 48
+  },
+  {
+    "english": "Special Premium Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "特别极品宝箱",
+    "source_occurrences_in_v155": 30
+  },
+  {
+    "english": "Blue",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蓝",
+    "source_occurrences_in_v155": 29
+  },
+  {
+    "english": "Gravity Reversal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "重力反转",
+    "source_occurrences_in_v155": 45
+  },
+  {
+    "english": "Gold Armor Chip Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "金色战甲芯片箱",
+    "source_occurrences_in_v155": 39
+  },
+  {
+    "english": "Lightning Divine Weapon Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷系神武宝箱",
+    "source_occurrences_in_v155": 45
+  },
+  {
+    "english": "Advanced Reincarnation Experience Stone",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级轮回经验石",
+    "source_occurrences_in_v155": 47
+  },
+  {
+    "english": "Qilin Divine Weapon Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "麒麟神武宝箱",
+    "source_occurrences_in_v155": 45
+  }
+]
