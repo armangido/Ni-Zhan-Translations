@@ -698,3 +698,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed and reused **38** existing exact commodity-description translations; **12** candidates were held for context or omitted details. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v64` stages **38** additional descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch112-20261128/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 113 — reviewed commodity descriptions (29 November 2026)
+
+- Reviewed and reused **37** existing exact commodity-description translations; **13** candidates were held for context or omitted details. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v65` stages **37** additional descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch113-20261129/`; it is not installed or gameplay tested. **112/112 tests pass.**
