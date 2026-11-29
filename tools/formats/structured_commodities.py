@@ -12,7 +12,7 @@ ARRAYS = {'MPReplaceNZArray','nPriceArray','nAvailPreiodArray','PeriodArrayForSu
 BOOLS = {'bIsPackage','bCartAdded','bGoodsAdded','bStackProp','bCanTryWeapon','bShowCommodity','bDisplayCommodity','bFestival','bTeamCommodity','bCanUpgradeToPermanent','bDisableUseDiscountCard','bGroupCommodity'}
 def pattern(field):
     value = Q if field in STRINGS else A if field in ARRAYS else B if field in BOOLS else I
-    return f'(?P<description>{value})' if field=='sItemDescription' else f'(?P<name>{value})' if field=='sItemName' else value
+    return f'(?P<description>{value})' if field=='sItemDescription' else f'(?P<name>{value})' if field=='sItemName' else f'(?P<path>{value})' if field=='sItemGetPath' else value
 RECORD = re.compile(r'^[ \t]*RawCommodityDatas[ \t]*=[ \t]*\('
     + r'[ \t]*,[ \t]*'.join(r'[ \t]*'+name+r'[ \t]*=[ \t]*'+pattern(name) for name in FIELDS)
     + r'[ \t]*\)[ \t]*$', re.I)
@@ -52,3 +52,17 @@ def replace_names(text, approved):
                 changed += 1
         result.append(body+ending)
     return ''.join(result), changed
+
+
+def replace_paths(text, approved):
+    result=[]; changed=0
+    for line in text.splitlines(keepends=True):
+        body=line.rstrip('\r\n'); ending=line[len(body):]
+        match=RECORD.fullmatch(body)
+        if match:
+            source=match.group('path')[1:-1]; target=approved.get(source)
+            if target is not None and ini.valid(source,target):
+                start,end=match.span('path')
+                body=body[:start+1]+target+body[end-1:]; changed+=1
+        result.append(body+ending)
+    return ''.join(result),changed

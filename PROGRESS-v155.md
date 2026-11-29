@@ -763,3 +763,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed the final **15** distinct weapon-skin descriptions, pinning each previous glossary value. All **931** records matching the validated schema now have no Han in `ItemChineseName` or `Description`; this is not proof of in-game quality or coverage of other fields. Independent comparison found only the intended descriptions changed. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v77` adds **15** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch125-20261129/`; it is not installed or gameplay tested. **113/113 tests pass.**
+
+## Batch 126 — commodity acquisition instructions (29 November 2026)
+
+- Reviewed **53** distinct acquisition instructions, including consistent fragment and item names, and pinned each prior glossary value. Added a strict writer limited to `sItemGetPath`. Independent comparison found **434** changed occurrences and no other changes. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v78` adds **434** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch126-20261129/`; it is not installed or gameplay tested. **113/113 tests pass.**

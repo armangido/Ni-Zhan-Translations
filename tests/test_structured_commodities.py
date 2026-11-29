@@ -23,5 +23,9 @@ class StructuredCommoditiesTests(unittest.TestCase):
         named, named_count=c.replace_names(text,{'名称':'Name'})
         self.assertEqual(named_count,1)
         self.assertEqual(named,text.replace('sItemName="名称"','sItemName="Name"',1))
+        paths,path_count=c.replace_paths(text,{'名称':'Path'})
+        self.assertEqual(path_count,1)
+        self.assertEqual(paths,text.replace('sItemGetPath="名称"','sItemGetPath="Path"',1))
+        self.assertEqual(c.replace_paths(row,{'名称':'Bad %s'}),(row,0))
 
 if __name__ == '__main__': unittest.main()
