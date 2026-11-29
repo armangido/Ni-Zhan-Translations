@@ -728,3 +728,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **22** commodity descriptions and aligned their pass, currency, and item names with the v155 display names; every override pins the previous glossary value. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v70` stages **22** additional descriptions. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch118-20261129/`; it is not installed or gameplay tested. **112/112 tests pass.**
+
+## Batch 119 — refined commodity descriptions (29 November 2026)
+
+- Corrected **22** commodity descriptions for names, missing details and wording; every override pins the previous glossary value. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v71` stages **23** additional description occurrences. Independent comparison found no other changes. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch119-20261129/`; it is not installed or gameplay tested. **112/112 tests pass.**

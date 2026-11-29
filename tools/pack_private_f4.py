@@ -84,7 +84,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     extra_review_commodity_map=tr.extra_review_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,67) else None
     final_review_commodity_map=tr.final_review_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,68) else None
     context_review_commodity_map=tr.context_review_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,69) else None
-    consistent_review_commodity_map=tr.consistent_review_commodity_description_mappings(glossary) if structured_mode=="reviewed_ui_fields_v70" else None
+    consistent_review_commodity_map=tr.consistent_review_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,70) else None
+    refined_review_commodity_map=tr.refined_review_commodity_description_mappings(glossary) if structured_mode=="reviewed_ui_fields_v71" else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -130,7 +131,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if f4.decode(original)!=plain or f4.encode(plain)!=original:
             raise ValueError("original F4 did not roundtrip exactly: "+rel)
         text,enc,bom=ini.decode(plain)
-        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map)
+        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map,refined_review_commodity_map)
         n=simple+structured
         if structured_mode and (row.get("simple_changes")!=simple or
                                 row.get("structured_changes")!=structured):
@@ -311,8 +312,10 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch116_commodity_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_final_descriptions_batch116.json")
         if tr.mode_at_least(structured_mode,69):
             manifest["structured_mapping_batch117_commodity_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_context_descriptions_batch117.json")
-        if structured_mode=="reviewed_ui_fields_v70":
+        if tr.mode_at_least(structured_mode,70):
             manifest["structured_mapping_batch118_commodity_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_consistent_descriptions_batch118.json")
+        if structured_mode=="reviewed_ui_fields_v71":
+            manifest["structured_mapping_batch119_commodity_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_refined_descriptions_batch119.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
