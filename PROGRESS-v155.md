@@ -1032,3 +1032,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **110** distinct rank names. All **200** originally Chinese names across **201** validated rank records now have no Han; independent comparison found **200** changed names and preserved levels, experience, skill strings and reward lists. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v129` adds **200** replacements. All 382 TGame originals round-tripped and 210 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch177-20261129/`; it is not installed or gameplay tested. **137/137 tests pass.**
+
+
+## Batch 178 — mech upgrade dialog (29 November 2026)
+
+- Reviewed **48** distinct names and **18** descriptions. All **60** validated records now have no Han in their name, tooltip name or description; independent comparison found **180** changed display fields and preserved item IDs and indices. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v130` adds **180** replacements. All 382 TGame originals round-tripped and 210 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch178-20261129/`; it is not installed or gameplay tested. **138/138 tests pass.**
