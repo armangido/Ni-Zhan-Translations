@@ -1050,3 +1050,9 @@ The original handoff remains the scope and safety reference.
 
 - Reused the existing translated item name for **9** additional suit labels after verifying the item ID and original name differ only by separator punctuation. **289 of 290** validated labels are translated; one conflicting source name remains held. Independent comparison found **9** changed names and preserved IDs, types and flags. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v132` adds **9** replacements. All 382 TGame originals round-tripped and 210 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch180-20261129/`; it is not installed or gameplay tested. **139/139 tests pass.**
+
+
+## Batch 181 — item-matched upgrade labels (29 November 2026)
+
+- Reused the existing translated item name for **693** upgrade-table labels after verifying both item ID and original label match the item library. Independent comparison found **254** exchange, **205** cost and **234** result names changed; IDs, amounts, upgrade type and acquisition text were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v133` adds **693** replacements. All 382 TGame originals round-tripped and 211 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch181-20261129/`; it is not installed or gameplay tested. **140/140 tests pass.**
