@@ -888,3 +888,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed the final **16** distinct legendary-weapon names. All **262** validated records now have no Han in `WeaponName` or `WeaponSource`; independent comparison found no changes to IDs, quality, stars or attribute fields. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v102` adds **16** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch150-20261129/`; it is not installed or gameplay tested. **124/124 tests pass.**
+
+## Batch 151 — legendary-set elemental attributes (29 November 2026)
+
+- Added a fail-closed parser for all **34** observed nested legendary-set records and reviewed **58** elemental-attack descriptions. Independent comparison found no changes to set IDs, weapon lists, star requirements or attribute groups. Other set-effect descriptions remain open. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v103` adds **58** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch151-20261129/`; it is not installed or gameplay tested. **125/125 tests pass.**
