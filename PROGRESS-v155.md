@@ -868,3 +868,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **25** distinct equipment-set descriptions and aligned selected weapon names. All **154** validated nested additions now have no Han in `AddDescription`; independent comparison found no changes to set IDs, commodity IDs, list structure or formatting tags. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v98` adds **72** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch146-20261129/`; it is not installed or gameplay tested. **121/121 tests pass.**
+
+## Batch 147 — Endless upgrade text (29 November 2026)
+
+- Added a fail-closed writer for Endless upgrade records and reviewed **7** distinct names and **8** descriptions. All **89** validated records now have no Han in the name or description; independent comparison found **178** changed fields and no changes to IDs, values, costs, tags or placeholders. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v99` adds **178** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch147-20261129/`; it is not installed or gameplay tested. **122/122 tests pass.**
