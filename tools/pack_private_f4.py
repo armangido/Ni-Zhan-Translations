@@ -119,7 +119,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     abyss_element_map=tr.abyss_element_mappings() if tr.mode_at_least(structured_mode,116) else None
     epic_collection_map=tr.epic_collection_mappings(additional=tr.mode_at_least(structured_mode,118)) if tr.mode_at_least(structured_mode,117) else None
     epic_collection_header_map=tr.epic_collection_header_mappings() if tr.mode_at_least(structured_mode,119) else None
-    cosmetic_label_map=tr.cosmetic_label_mappings() if structured_mode=="reviewed_ui_fields_v120" else None
+    cosmetic_label_map=tr.cosmetic_label_mappings() if tr.mode_at_least(structured_mode,120) else None
+    boss_chest_map=tr.boss_chest_mappings() if structured_mode=="reviewed_ui_fields_v121" else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -165,7 +166,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if f4.decode(original)!=plain or f4.encode(plain)!=original:
             raise ValueError("original F4 did not roundtrip exactly: "+rel)
         text,enc,bom=ini.decode(plain)
-        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map,refined_review_commodity_map,format_review_commodity_map,restored_review_commodity_map,complete_review_commodity_map,tr.mode_at_least(structured_mode,75),skin_extra_mappings,acquisition_map,season_entry_map,collection_hint_map,fragment_hint_map,mecha_chip_map,mecha_chip_stats_map,tr.mode_at_least(structured_mode,90),season_book_map,season_book_name_map,mecha_word_label_map,mecha_word_description_map,tactics_description_map,tactics_name_map,shop_suit_map,endless_grow_map,weapon_damage_map,legend_source_map,legend_extra_name_map,legend_suit_map,legend_suit_name_map,talent_name_map,pet_skill_name_map,favor_level_map,favor_reward_description_map,season_store_name_map,context_term_map,final_skill_description_map,abyss_element_map,epic_collection_map,epic_collection_header_map,cosmetic_label_map)
+        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map,refined_review_commodity_map,format_review_commodity_map,restored_review_commodity_map,complete_review_commodity_map,tr.mode_at_least(structured_mode,75),skin_extra_mappings,acquisition_map,season_entry_map,collection_hint_map,fragment_hint_map,mecha_chip_map,mecha_chip_stats_map,tr.mode_at_least(structured_mode,90),season_book_map,season_book_name_map,mecha_word_label_map,mecha_word_description_map,tactics_description_map,tactics_name_map,shop_suit_map,endless_grow_map,weapon_damage_map,legend_source_map,legend_extra_name_map,legend_suit_map,legend_suit_name_map,talent_name_map,pet_skill_name_map,favor_level_map,favor_reward_description_map,season_store_name_map,context_term_map,final_skill_description_map,abyss_element_map,epic_collection_map,epic_collection_header_map,cosmetic_label_map,boss_chest_map)
         n=simple+structured
         if structured_mode and (row.get("simple_changes")!=simple or
                                 row.get("structured_changes")!=structured):
@@ -448,10 +449,13 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if tr.mode_at_least(structured_mode,119):
             manifest["structured_mapping_batch167_epic_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_epic_collection_names_batch167.json")
             manifest["structured_mapping_batch167_epic_summaries_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_epic_collection_summaries_batch167.json")
-        if structured_mode=="reviewed_ui_fields_v120":
+        if tr.mode_at_least(structured_mode,120):
             manifest["structured_mapping_batch168_shop_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_shop_suit_names_batch168.json")
             manifest["structured_mapping_batch168_dye_suits_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_dye_suits_batch168.json")
             manifest["structured_mapping_batch168_dye_parts_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_dye_parts_batch168.json")
+        if structured_mode=="reviewed_ui_fields_v121":
+            manifest["structured_mapping_batch169_boss_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_boss_names_batch169.json")
+            manifest["structured_mapping_batch169_chest_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_chest_names_batch169.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)

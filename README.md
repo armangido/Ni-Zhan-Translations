@@ -333,6 +333,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v119`.
 `--reviewed-cosmetic-labels` adds reviewed dye and shop-set names as
 `reviewed_ui_fields_v120`.
+`--reviewed-boss-chests` adds reviewed boss and chest names as
+`reviewed_ui_fields_v121`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -468,8 +470,8 @@ is not a measure of visible in-game coverage. See
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 209 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 132 tests passed
-at batch 168. The package is private, uninstalled and not tested in game. Binary
+all 382 TGame originals were round-tripped during packing and 133 tests passed
+at batch 169. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).

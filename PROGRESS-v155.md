@@ -978,3 +978,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **16** dye-set names, **5** dye-part names and **4** shop-set names. All **80** validated dye records have no Han in their two display labels; independent comparison found **164** changed fields and no changes to IDs, slots, quality, weights or nested bonuses. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v120` adds **164** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch168-20261129/`; it is not installed or gameplay tested. **132/132 tests pass.**
+
+
+## Batch 169 — boss and chest display names (29 November 2026)
+
+- Reviewed **33** distinct boss names and **19** chest names in 40 validated nested records. Independent comparison found **38** boss and **19** chest display fields changed; map IDs, boss IDs, reward IDs and other structure were unchanged. Other names remain under review. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v121` adds **57** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch169-20261129/`; it is not installed or gameplay tested. **133/133 tests pass.**
