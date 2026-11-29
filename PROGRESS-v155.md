@@ -953,3 +953,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **5** talent descriptions and **1** pet skill description. The pet description covers **3** records; **5** talent descriptions with ambiguous source wording remain held. Independent comparison found no changes beyond those **8** descriptions, and the pet placeholder remains intact. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v115` adds **8** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch163-20261129/`; it is not installed or gameplay tested. **129/129 tests pass.**
+
+## Batch 164 — Abyss elemental labels (29 November 2026)
+
+- Added a fail-closed writer for the observed elemental-map schema and reviewed **5** shield names and **5** effect labels. All **81** validated records now have no Han in those two fields; independent comparison found no changes to map IDs, boss IDs, damage or defense values. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v116` adds **162** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch164-20261129/`; it is not installed or gameplay tested. **130/130 tests pass.**

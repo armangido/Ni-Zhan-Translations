@@ -115,7 +115,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     favor_reward_description_map=tr.favor_reward_description_mappings() if tr.mode_at_least(structured_mode,112) else None
     season_store_name_map=tr.season_store_name_mappings() if tr.mode_at_least(structured_mode,113) else None
     context_term_map=tr.context_term_mappings() if tr.mode_at_least(structured_mode,114) else None
-    final_skill_description_map=tr.final_skill_description_mappings() if structured_mode=="reviewed_ui_fields_v115" else None
+    final_skill_description_map=tr.final_skill_description_mappings() if tr.mode_at_least(structured_mode,115) else None
+    abyss_element_map=tr.abyss_element_mappings() if structured_mode=="reviewed_ui_fields_v116" else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -161,7 +162,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if f4.decode(original)!=plain or f4.encode(plain)!=original:
             raise ValueError("original F4 did not roundtrip exactly: "+rel)
         text,enc,bom=ini.decode(plain)
-        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map,refined_review_commodity_map,format_review_commodity_map,restored_review_commodity_map,complete_review_commodity_map,tr.mode_at_least(structured_mode,75),skin_extra_mappings,acquisition_map,season_entry_map,collection_hint_map,fragment_hint_map,mecha_chip_map,mecha_chip_stats_map,tr.mode_at_least(structured_mode,90),season_book_map,season_book_name_map,mecha_word_label_map,mecha_word_description_map,tactics_description_map,tactics_name_map,shop_suit_map,endless_grow_map,weapon_damage_map,legend_source_map,legend_extra_name_map,legend_suit_map,legend_suit_name_map,talent_name_map,pet_skill_name_map,favor_level_map,favor_reward_description_map,season_store_name_map,context_term_map,final_skill_description_map)
+        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map,refined_review_commodity_map,format_review_commodity_map,restored_review_commodity_map,complete_review_commodity_map,tr.mode_at_least(structured_mode,75),skin_extra_mappings,acquisition_map,season_entry_map,collection_hint_map,fragment_hint_map,mecha_chip_map,mecha_chip_stats_map,tr.mode_at_least(structured_mode,90),season_book_map,season_book_name_map,mecha_word_label_map,mecha_word_description_map,tactics_description_map,tactics_name_map,shop_suit_map,endless_grow_map,weapon_damage_map,legend_source_map,legend_extra_name_map,legend_suit_map,legend_suit_name_map,talent_name_map,pet_skill_name_map,favor_level_map,favor_reward_description_map,season_store_name_map,context_term_map,final_skill_description_map,abyss_element_map)
         n=simple+structured
         if structured_mode and (row.get("simple_changes")!=simple or
                                 row.get("structured_changes")!=structured):
@@ -431,9 +432,12 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch161_season_store_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_season_store_names_batch161.json")
         if tr.mode_at_least(structured_mode,114):
             manifest["structured_mapping_batch162_context_terms_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_context_terms_batch162.json")
-        if structured_mode=="reviewed_ui_fields_v115":
+        if tr.mode_at_least(structured_mode,115):
             manifest["structured_mapping_batch163_talent_descriptions_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_talent_descriptions_batch163.json")
             manifest["structured_mapping_batch163_pet_descriptions_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_pet_skill_descriptions_batch163.json")
+        if structured_mode=="reviewed_ui_fields_v116":
+            manifest["structured_mapping_batch164_element_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_elemental_names_batch164.json")
+            manifest["structured_mapping_batch164_element_effects_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_elemental_effects_batch164.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
