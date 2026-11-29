@@ -90,7 +90,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     restored_review_commodity_map=tr.restored_review_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,73) else None
     complete_review_commodity_map=tr.complete_review_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,74) else None
     skin_extra_mappings=tr.extra_skin_mappings(glossary,final=tr.mode_at_least(structured_mode,77)) if tr.mode_at_least(structured_mode,76) else None
-    acquisition_map=tr.commodity_acquisition_mappings(glossary,additional=tr.mode_at_least(structured_mode,79),further=tr.mode_at_least(structured_mode,80)) if tr.mode_at_least(structured_mode,78) else None
+    acquisition_map=tr.commodity_acquisition_mappings(glossary,additional=tr.mode_at_least(structured_mode,79),further=tr.mode_at_least(structured_mode,80),final=tr.mode_at_least(structured_mode,81)) if tr.mode_at_least(structured_mode,78) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -336,8 +336,10 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch126_acquisition_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_acquisition_batch126.json")
         if tr.mode_at_least(structured_mode,79):
             manifest["structured_mapping_batch127_acquisition_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_acquisition_batch127.json")
-        if structured_mode=="reviewed_ui_fields_v80":
+        if tr.mode_at_least(structured_mode,80):
             manifest["structured_mapping_batch128_acquisition_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_acquisition_batch128.json")
+        if structured_mode=="reviewed_ui_fields_v81":
+            manifest["structured_mapping_batch129_acquisition_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_commodity_acquisition_batch129.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)

@@ -778,3 +778,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **55** distinct acquisition instructions, with contextual corrections and pinned prior glossary values. Independent comparison found **94** changed occurrences and no other changes. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v80` adds **94** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch128-20261129/`; it is not installed or gameplay tested. **113/113 tests pass.**
+
+## Batch 129 — final commodity acquisition instructions (29 November 2026)
+
+- Reviewed the final **94** distinct acquisition instructions, with contextual corrections and pinned prior glossary values. All **2,202** validated commodity records now have no Han in `sItemName`, `sItemDescription` or `sItemGetPath`. Independent comparison found **94** changed occurrences and no other changes. This is not proof of in-game quality or coverage of other files. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v81` adds **94** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch129-20261129/`; it is not installed or gameplay tested. **113/113 tests pass.**
