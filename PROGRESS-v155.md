@@ -1020,3 +1020,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **70** distinct names and **39** descriptions. All **76** validated storage names have no Han; **39** descriptions were translated and **37** remain for review. Independent comparison found **115** changed display fields and preserved storage, icon and weapon IDs. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v127` adds **115** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch175-20261129/`; it is not installed or gameplay tested. **136/136 tests pass.**
+
+
+## Batch 176 — additional talent storage descriptions (29 November 2026)
+
+- Reviewed **18** additional distinct descriptions, including complete flavor text. **75 of 76** validated storage descriptions now have no Han; one malformed effect description remains held. Independent comparison found **36** changed descriptions and preserved names, IDs and all other fields. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v128` adds **36** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch176-20261129/`; it is not installed or gameplay tested. **136/136 tests pass.**

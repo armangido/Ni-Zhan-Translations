@@ -123,7 +123,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     boss_chest_map=tr.boss_chest_mappings(tr.mode_at_least(structured_mode,122),tr.mode_at_least(structured_mode,123),tr.mode_at_least(structured_mode,124)) if tr.mode_at_least(structured_mode,121) else None
     key_binding_map=tr.key_binding_mappings() if tr.mode_at_least(structured_mode,125) else None
     skill_name_map=tr.skill_name_mappings() if tr.mode_at_least(structured_mode,126) else None
-    storage_map=tr.storage_mappings() if tr.mode_at_least(structured_mode,127) else None
+    storage_map=tr.storage_mappings(tr.mode_at_least(structured_mode,128)) if tr.mode_at_least(structured_mode,127) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -475,6 +475,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if tr.mode_at_least(structured_mode,127):
             manifest["structured_mapping_batch175_storage_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_storage_names_batch175.json")
             manifest["structured_mapping_batch175_storage_descriptions_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_storage_descriptions_batch175.json")
+        if tr.mode_at_least(structured_mode,128):
+            manifest["structured_mapping_batch176_storage_descriptions_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_storage_descriptions_batch176.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
