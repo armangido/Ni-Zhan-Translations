@@ -94,7 +94,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     season_entry_map=tr.season_entry_mappings(additional=tr.mode_at_least(structured_mode,83)) if tr.mode_at_least(structured_mode,82) else None
     collection_hint_map=tr.collection_hint_mappings(glossary) if tr.mode_at_least(structured_mode,84) else None
     fragment_hint_map=tr.fragment_hint_mappings() if tr.mode_at_least(structured_mode,85) else None
-    mecha_chip_map=tr.mecha_chip_mappings() if structured_mode=="reviewed_ui_fields_v86" else None
+    mecha_chip_map=tr.mecha_chip_mappings(additional=tr.mode_at_least(structured_mode,87)) if tr.mode_at_least(structured_mode,86) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -352,8 +352,10 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch132_collection_hints_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_collection_hints_batch132.json")
         if tr.mode_at_least(structured_mode,85):
             manifest["structured_mapping_batch133_fragment_hints_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_fragment_hints_batch133.json")
-        if structured_mode=="reviewed_ui_fields_v86":
+        if tr.mode_at_least(structured_mode,86):
             manifest["structured_mapping_batch134_mecha_chip_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_mecha_chip_descriptions_batch134.json")
+        if structured_mode=="reviewed_ui_fields_v87":
+            manifest["structured_mapping_batch135_mecha_chip_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_mecha_chip_descriptions_batch135.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
