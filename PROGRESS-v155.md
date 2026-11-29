@@ -1104,3 +1104,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **46** distinct first-win reward names in context, changing **52** occurrences. **4** labels remain held for unclear wording. Independent comparison confirmed mode, map, item IDs and reward flags were preserved; these labels require in-game verification. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v141` adds **52** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch189-20261129/`; it is not installed or gameplay tested. **144/144 tests pass.**
+
+
+## Batch 190 — battle-pass task descriptions (29 November 2026)
+
+- Reviewed **41** distinct weekly and seasonal task descriptions across **42** validated records. All descriptions have no Han; independent comparison confirmed the `value1` placeholders, task IDs, types and navigation flags were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v142` adds **42** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch190-20261129/`; it is not installed or gameplay tested. **145/145 tests pass.**

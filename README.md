@@ -375,6 +375,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v140`.
 `--reviewed-further-first-win-names` adds contextual first-win reward names as
 `reviewed_ui_fields_v141`.
+`--reviewed-battle-pass-tasks` adds reviewed battle-pass task descriptions as
+`reviewed_ui_fields_v142`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -510,8 +512,8 @@ is not a measure of visible in-game coverage. See
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 212 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 144 tests passed
-at batch 189. The package is private, uninstalled and not tested in game. Binary
+all 382 TGame originals were round-tripped during packing and 145 tests passed
+at batch 190. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
