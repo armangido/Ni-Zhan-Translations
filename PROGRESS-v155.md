@@ -1146,3 +1146,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **8** Abyss boss names, changing **38** labels in validated records. **7** labels with unclear map-stage wording or spelling remain held. Independent comparison confirmed map IDs, boss IDs, element data and shield text were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v148` adds **38** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch196-20261129/`; it is not installed or gameplay tested. **150/150 tests pass.**
+
+
+## Batch 197 — help-page headings (29 November 2026)
+
+- Reviewed **21** distinct help-page headings. All **44** validated labels have no Han; independent comparison confirmed content lookup keys, dimensions and type identifiers were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v149` adds **44** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch197-20261129/`; it is not installed or gameplay tested. **151/151 tests pass.**
