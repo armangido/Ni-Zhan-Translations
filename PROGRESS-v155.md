@@ -1068,3 +1068,9 @@ The original handoff remains the scope and safety reference.
 
 - Reused translated item names for **40** first-win reward labels whose item IDs and source names match the item library after trimming surrounding whitespace. **56** names with other mismatches remain held. Independent comparison confirmed only those names changed; mode, map, IDs, reward flags and skin fields were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v135` adds **40** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch183-20261129/`; it is not installed or gameplay tested. **141/141 tests pass.**
+
+
+## Batch 184 — item-matched fragment rewards (29 November 2026)
+
+- Reused translated item names for **366** fragment reward labels whose IDs and source names exactly match the item library. **160** Chinese reward labels remain for review; fragment-type strings are untouched. Independent comparison confirmed only reward names changed; fragment types, IDs, chances, quantities and hints were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v136` adds **366** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch184-20261129/`; it is not installed or gameplay tested. **142/142 tests pass.**
