@@ -968,3 +968,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **31** distinct epic-collection item descriptions. All **105** validated nested items now have no Han in `EpicItemAddDescriptio`; independent comparison found no changes to suit IDs, item IDs, links or list structure. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v118` adds **38** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch166-20261129/`; it is not installed or gameplay tested. **131/131 tests pass.**
+
+## Batch 167 — epic-collection titles and summaries (29 November 2026)
+
+- Reviewed **15** epic-collection names and **13** summaries. All **15** validated records now have no Han in `EpicName` or `EpicDescription`, and all **105** nested item descriptions are translated. Independent comparison found no changes to IDs, links or list structure. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v119` adds **28** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch167-20261129/`; it is not installed or gameplay tested. **131/131 tests pass.**
