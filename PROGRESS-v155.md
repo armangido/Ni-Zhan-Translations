@@ -1038,3 +1038,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **48** distinct names and **18** descriptions. All **60** validated records now have no Han in their name, tooltip name or description; independent comparison found **180** changed display fields and preserved item IDs and indices. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v130` adds **180** replacements. All 382 TGame originals round-tripped and 210 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch178-20261129/`; it is not installed or gameplay tested. **138/138 tests pass.**
+
+
+## Batch 179 — item-matched suit labels (29 November 2026)
+
+- Reused the existing translated item name for **280** suit labels after verifying both item ID and original label match the item library. Ten labels with source-name mismatches remain held. Independent comparison found **280** changed names and preserved IDs, types and flags. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v131` adds **280** replacements. All 382 TGame originals round-tripped and 210 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch179-20261129/`; it is not installed or gameplay tested. **139/139 tests pass.**

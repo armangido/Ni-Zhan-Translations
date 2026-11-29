@@ -353,6 +353,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v129`.
 `--reviewed-upgrade-dialog` adds reviewed mech upgrade-dialog text as
 `reviewed_ui_fields_v130`.
+`--reviewed-suit-item-names` adds item-matched suit labels as
+`reviewed_ui_fields_v131`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -488,8 +490,8 @@ is not a measure of visible in-game coverage. See
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 210 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 138 tests passed
-at batch 178. The package is private, uninstalled and not tested in game. Binary
+all 382 TGame originals were round-tripped during packing and 139 tests passed
+at batch 179. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
