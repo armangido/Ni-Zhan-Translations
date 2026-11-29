@@ -883,3 +883,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed legendary-weapon writer, translated all **262** source labels, and reused **246** previously reviewed item names. Independent comparison found no changes to IDs, quality, stars or attribute fields; **16** weapon names remain Chinese. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v101` adds **508** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch149-20261129/`; it is not installed or gameplay tested. **124/124 tests pass.**
+
+## Batch 150 — remaining legendary weapon names (29 November 2026)
+
+- Reviewed the final **16** distinct legendary-weapon names. All **262** validated records now have no Han in `WeaponName` or `WeaponSource`; independent comparison found no changes to IDs, quality, stars or attribute fields. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v102` adds **16** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch150-20261129/`; it is not installed or gameplay tested. **124/124 tests pass.**
