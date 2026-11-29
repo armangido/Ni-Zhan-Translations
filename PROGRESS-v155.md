@@ -1134,3 +1134,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **7** inheritance descriptions and **8** Endless weapon names. All **56** inheritance and **48** Endless records have no Han in the validated display field; independent comparison found **104** changed labels and preserved item IDs, levels, damage values and progression data. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v146` adds **104** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch194-20261129/`; it is not installed or gameplay tested. **148/148 tests pass.**
+
+
+## Batch 195 — emote menu labels (29 November 2026)
+
+- Reviewed **8** group names and **27** distinct emote names. All **8** validated groups and **50** originally Chinese nested labels now have no Han; independent comparison found **58** changed display fields and preserved group IDs, permanent and timed item IDs and flags. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v147` adds **58** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch195-20261129/`; it is not installed or gameplay tested. **149/149 tests pass.**
