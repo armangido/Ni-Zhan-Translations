@@ -984,3 +984,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **33** distinct boss names and **19** chest names in 40 validated nested records. Independent comparison found **38** boss and **19** chest display fields changed; map IDs, boss IDs, reward IDs and other structure were unchanged. Other names remain under review. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v121` adds **57** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch169-20261129/`; it is not installed or gameplay tested. **133/133 tests pass.**
+
+
+## Batch 170 — additional boss and chest display names (29 November 2026)
+
+- Reviewed **49** additional distinct boss names and **26** chest names. Independent comparison found **49** boss and **26** chest display fields changed; map IDs, boss IDs, reward IDs and other structure were unchanged. Other names remain under review. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v122` adds **75** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch170-20261129/`; it is not installed or gameplay tested. **133/133 tests pass.**

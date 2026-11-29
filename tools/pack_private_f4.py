@@ -120,7 +120,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     epic_collection_map=tr.epic_collection_mappings(additional=tr.mode_at_least(structured_mode,118)) if tr.mode_at_least(structured_mode,117) else None
     epic_collection_header_map=tr.epic_collection_header_mappings() if tr.mode_at_least(structured_mode,119) else None
     cosmetic_label_map=tr.cosmetic_label_mappings() if tr.mode_at_least(structured_mode,120) else None
-    boss_chest_map=tr.boss_chest_mappings() if structured_mode=="reviewed_ui_fields_v121" else None
+    boss_chest_map=tr.boss_chest_mappings(tr.mode_at_least(structured_mode,122)) if tr.mode_at_least(structured_mode,121) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -453,9 +453,12 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch168_shop_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_shop_suit_names_batch168.json")
             manifest["structured_mapping_batch168_dye_suits_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_dye_suits_batch168.json")
             manifest["structured_mapping_batch168_dye_parts_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_dye_parts_batch168.json")
-        if structured_mode=="reviewed_ui_fields_v121":
+        if tr.mode_at_least(structured_mode,121):
             manifest["structured_mapping_batch169_boss_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_boss_names_batch169.json")
             manifest["structured_mapping_batch169_chest_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_chest_names_batch169.json")
+        if tr.mode_at_least(structured_mode,122):
+            manifest["structured_mapping_batch170_boss_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_boss_names_batch170.json")
+            manifest["structured_mapping_batch170_chest_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_chest_names_batch170.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
