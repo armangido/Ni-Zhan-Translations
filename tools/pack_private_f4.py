@@ -131,7 +131,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     first_win_name_map=tr.first_win_name_mappings(tr.mode_at_least(structured_mode,135)) if tr.mode_at_least(structured_mode,134) else None
     fragment_reward_name_map=tr.fragment_reward_name_mappings() if tr.mode_at_least(structured_mode,136) else None
     upgrade_path_map=tr.upgrade_path_mappings(tr.mode_at_least(structured_mode,138)) if tr.mode_at_least(structured_mode,137) else None
-    first_win_label_map=tr.first_win_label_mappings() if tr.mode_at_least(structured_mode,139) else None
+    first_win_label_map=tr.first_win_label_mappings(tr.mode_at_least(structured_mode,140)) if tr.mode_at_least(structured_mode,139) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -509,6 +509,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if tr.mode_at_least(structured_mode,139):
             manifest["structured_mapping_batch187_first_win_modes_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_first_win_modes_batch187.json")
             manifest["structured_mapping_batch187_first_win_maps_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_first_win_maps_batch187.json")
+        if tr.mode_at_least(structured_mode,140):
+            manifest["structured_mapping_batch188_first_win_maps_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_first_win_maps_batch188.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
