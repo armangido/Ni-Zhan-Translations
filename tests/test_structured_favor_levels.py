@@ -11,6 +11,8 @@ class FavorLevelTests(unittest.TestCase):
         expected=row.replace('FavorStageName="初识"','FavorStageName="First Meeting"').replace('ItemName="奖励"','ItemName="Reward"')
         self.assertEqual(favor.replace(row,{'初识':'First Meeting'},{'奖励':'Reward'}),(expected,2))
         self.assertEqual(favor.replace(row,{'初识':'Invalid %s'},{}),(row,0))
+        self.assertEqual(favor.replace_descriptions(row,{'说明':'Description'}),(row.replace('ItemDescribe="说明"','ItemDescribe="Description"'),1))
+        self.assertEqual(favor.replace_descriptions(row,{'说明':'Invalid %s'}),(row,0))
         for bad in (row.replace('FavorRoleId=1','FavorRoleId=1,Extra=2'),row.replace('ItemId=6','ItemId=bad'),row.replace('BreakthroughCostItem=(7,8)','BreakthroughCostItem=(bad)')):
             self.assertEqual(favor.replace(bad,{'初识':'First Meeting'},{'奖励':'Reward'}),(bad,0))
 
