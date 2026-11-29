@@ -918,3 +918,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **33** distinct legendary-set names. All **34** validated records now have no Han in `SuitName`, and all **159** validated nested attributes have no Han in `AttrDesc`; independent comparison found no changes to IDs, weapon lists, star requirements or attribute groups. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v108` adds **33** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch156-20261129/`; it is not installed or gameplay tested. **125/125 tests pass.**
+
+## Batch 157 — talent names (29 November 2026)
+
+- Reviewed **36** distinct talent names. All **180** validated records now have no Han in `nTalentName`; independent comparison found no changes to descriptions, IDs or levels. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v109` adds **180** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch157-20261129/`; it is not installed or gameplay tested. **126/126 tests pass.**

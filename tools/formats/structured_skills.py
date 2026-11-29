@@ -26,7 +26,7 @@ TALENT_RECORD=re.compile(
         r'[ \t]*'+name+r'[ \t]*=[ \t]*'+pattern
         for name,pattern in (
             ('nTalentID',I),('nGunType',I),('nItemID',I),('nTalentType',I),
-            ('nTalentLevel',I),('nSubTalentLevel',I),('nTalentName',Q),
+            ('nTalentLevel',I),('nSubTalentLevel',I),('nTalentName',r'(?P<name>'+Q+r')'),
             ('nTalentDescription',r'(?P<description>'+Q+r')')))
     + r'[ \t]*\)[ \t]*$')
 
@@ -40,6 +40,19 @@ def replace_talent(text,approved):
             if target is not None and ini.valid(source,target):
                 start,end=match.span('description')
                 body=body[:start+1]+target+body[end-1:]; changed+=1
+        result.append(body+ending)
+    return ''.join(result),changed
+
+def replace_talent_names(text,approved):
+    from . import catalog
+    result=[]; changed=0
+    for line in text.splitlines(keepends=True):
+        body=line.rstrip('\r\n'); ending=line[len(body):]
+        match=TALENT_RECORD.fullmatch(body)
+        if match:
+            source=match.group('name')[1:-1]; target=approved.get(source)
+            if target is not None and ini.valid(source,target) and catalog.assess(source,target) is None:
+                start,end=match.span('name');body=body[:start+1]+target+body[end-1:];changed+=1
         result.append(body+ending)
     return ''.join(result),changed
 
