@@ -13,5 +13,7 @@ class SeasonBookTests(unittest.TestCase):
         for bad in (row.replace('MapId=4','MapId=4,Extra=1'),row.replace('SeasonBookItemId=1','SeasonBookItemId=x'),row.replace('EntryList=()','EntryList=(')):
             self.assertEqual(book.replace(bad,{'伤害$num1$':'Damage $num1$'}),(bad,0))
         self.assertEqual(book.replace(row,{'伤害$num1$':'Damage $num2$'}),(row,0))
+        self.assertEqual(book.replace_names(row,{'名称':'Name'}),(row.replace('SeasonBookItemName="名称"','SeasonBookItemName="Name"'),1))
+        self.assertEqual(book.replace_names(row,{'名称':'Invalid %s'}),(row,0))
 
 if __name__=='__main__': unittest.main()

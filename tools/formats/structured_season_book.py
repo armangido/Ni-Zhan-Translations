@@ -14,6 +14,7 @@ map_record=r'\('+SEP.join((field('MapId',I),field('MapName',Q),field('WeaponList
 RECORD=re.compile(r'^[ \t]*\.?SeasonBookConfig[ \t]*=[ \t]*\('+SEP.join((field('SeasonId',I),field('MapArray',array(map_record))))+W+r'\)[ \t]*$',re.I)
 ITEM=re.compile(item,re.I)
 DESC=re.compile(r'(?P<prefix>MapItemDesc[ \t]*=[ \t]*)(?P<value>'+Q+r')',re.I)
+NAME=re.compile(r'(?P<prefix>SeasonBookItemName[ \t]*=[ \t]*)(?P<value>'+Q+r')',re.I)
 
 def replace(text,approved):
     out=[];count=0
@@ -26,6 +27,23 @@ def replace(text,approved):
                 source=desc.group('value')[1:-1];target=approved.get(source)
                 if target is not None and ini.valid(source,target) and catalog.assess(source,target) is None:
                     start,end=desc.span('value');edits.append((item_match.start()+start+1,item_match.start()+end-1,target))
+        for start,end,target in reversed(edits):
+            body=body[:start]+target+body[end:];count+=1
+        out.append(body+ending)
+    return ''.join(out),count
+
+
+def replace_names(text,approved):
+    out=[];count=0
+    for line in text.splitlines(keepends=True):
+        body=line.rstrip('\r\n');ending=line[len(body):];edits=[]
+        if RECORD.fullmatch(body):
+            for item_match in ITEM.finditer(body):
+                name=NAME.search(item_match.group())
+                if not name: continue
+                source=name.group('value')[1:-1];target=approved.get(source)
+                if target is not None and ini.valid(source,target) and catalog.assess(source,target) is None:
+                    start,end=name.span('value');edits.append((item_match.start()+start+1,item_match.start()+end-1,target))
         for start,end,target in reversed(edits):
             body=body[:start]+target+body[end:];count+=1
         out.append(body+ending)
