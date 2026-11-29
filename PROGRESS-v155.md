@@ -1014,3 +1014,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **29** distinct skill names. All **60** validated massacre and **90** natural-skill display names now have no Han; independent comparison found **150** changed names and preserved IDs, levels, positions and visibility flags. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v126` adds **150** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch174-20261129/`; it is not installed or gameplay tested. **135/135 tests pass.**
+
+
+## Batch 175 — talent storage names and effects (29 November 2026)
+
+- Reviewed **70** distinct names and **39** descriptions. All **76** validated storage names have no Han; **39** descriptions were translated and **37** remain for review. Independent comparison found **115** changed display fields and preserved storage, icon and weapon IDs. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v127` adds **115** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch175-20261129/`; it is not installed or gameplay tested. **136/136 tests pass.**
