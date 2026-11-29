@@ -1164,3 +1164,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **35** distinct category names. All **42** originally Chinese labels in **8** validated nested category records now have no Han; independent comparison confirmed numeric category types and hierarchy were preserved. These labels require in-game verification. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v151` adds **42** replacements. All 382 TGame originals round-tripped and 213 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch199-20261129/`; it is not installed or gameplay tested. **153/153 tests pass.**
+
+
+## Batch 200 — weapon handbook labels (29 November 2026)
+
+- Reviewed **10** handbook names, **2** source labels and **6** attribute descriptions. All **65** originally Chinese display fields in **10** validated records now have no Han; independent comparison confirmed mode strings, weapon lists, IDs, star levels and bonus values were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v152` adds **65** replacements. All 382 TGame originals round-tripped and 213 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch200-20261129/`; it is not installed or gameplay tested. **154/154 tests pass.**
