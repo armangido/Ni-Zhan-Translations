@@ -391,6 +391,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v148`.
 `--reviewed-help-labels` adds reviewed help-page headings as
 `reviewed_ui_fields_v149`.
+`--reviewed-heaven-rewards` adds reviewed Heaven Gate reward labels as
+`reviewed_ui_fields_v150`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -525,9 +527,9 @@ is not a measure of visible in-game coverage. See
 `reports/v155-review-batch104-coverage.json` for the latest review count and
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
-The latest offline package includes 212 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 151 tests passed
-at batch 197. The package is private, uninstalled and not tested in game. Binary
+The latest offline package includes 213 TGame outputs and four Engine outputs;
+all 382 TGame originals were round-tripped during packing and 152 tests passed
+at batch 198. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).

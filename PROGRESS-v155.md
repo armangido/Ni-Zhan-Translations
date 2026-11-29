@@ -1152,3 +1152,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **21** distinct help-page headings. All **44** validated labels have no Han; independent comparison confirmed content lookup keys, dimensions and type identifiers were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v149` adds **44** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch197-20261129/`; it is not installed or gameplay tested. **151/151 tests pass.**
+
+
+## Batch 198 — Heaven Gate reward labels (29 November 2026)
+
+- Reviewed **20** distinct reward labels. All **41** originally Chinese labels in **44** validated records now have no Han; independent comparison confirmed percentages, reward IDs, weights, quantities and durations were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v150` adds **41** replacements. All 382 TGame originals round-tripped and 213 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch198-20261129/`; it is not installed or gameplay tested. **152/152 tests pass.**
