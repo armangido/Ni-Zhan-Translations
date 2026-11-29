@@ -126,7 +126,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     storage_map=tr.storage_mappings(tr.mode_at_least(structured_mode,128)) if tr.mode_at_least(structured_mode,127) else None
     rank_name_map=tr.rank_name_mappings() if tr.mode_at_least(structured_mode,129) else None
     upgrade_dialog_map=tr.upgrade_dialog_mappings() if tr.mode_at_least(structured_mode,130) else None
-    suit_item_name_map=tr.suit_item_name_mappings() if tr.mode_at_least(structured_mode,131) else None
+    suit_item_name_map=tr.suit_item_name_mappings(tr.mode_at_least(structured_mode,132)) if tr.mode_at_least(structured_mode,131) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -487,6 +487,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch178_upgrade_descriptions_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_upgrade_descriptions_batch178.json")
         if tr.mode_at_least(structured_mode,131):
             manifest["structured_mapping_batch179_suit_item_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_suit_item_names_batch179.json")
+        if tr.mode_at_least(structured_mode,132):
+            manifest["structured_mapping_batch180_suit_item_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_suit_item_names_batch180.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
