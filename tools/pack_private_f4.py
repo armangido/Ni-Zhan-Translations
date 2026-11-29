@@ -107,7 +107,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     weapon_damage_map=tr.weapon_damage_mappings() if tr.mode_at_least(structured_mode,100) else None
     legend_source_map=tr.legend_source_mappings() if tr.mode_at_least(structured_mode,101) else None
     legend_extra_name_map=tr.legend_extra_name_mappings(glossary) if tr.mode_at_least(structured_mode,102) else None
-    legend_suit_map=tr.legend_suit_mappings() if structured_mode=="reviewed_ui_fields_v103" else None
+    legend_suit_map=tr.legend_suit_mappings(additional=tr.mode_at_least(structured_mode,104)) if tr.mode_at_least(structured_mode,103) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -398,8 +398,10 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch149_legend_sources_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_legend_sources_batch149.json")
         if tr.mode_at_least(structured_mode,102):
             manifest["structured_mapping_batch150_legend_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_legend_names_batch150.json")
-        if structured_mode=="reviewed_ui_fields_v103":
+        if tr.mode_at_least(structured_mode,103):
             manifest["structured_mapping_batch151_legend_suits_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_legend_suit_attributes_batch151.json")
+        if structured_mode=="reviewed_ui_fields_v104":
+            manifest["structured_mapping_batch152_legend_suits_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_legend_suit_attributes_batch152.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)

@@ -893,3 +893,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed parser for all **34** observed nested legendary-set records and reviewed **58** elemental-attack descriptions. Independent comparison found no changes to set IDs, weapon lists, star requirements or attribute groups. Other set-effect descriptions remain open. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v103` adds **58** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch151-20261129/`; it is not installed or gameplay tested. **125/125 tests pass.**
+
+## Batch 152 — additional legendary-set effects (29 November 2026)
+
+- Reviewed **40** distinct set-effect descriptions, preserving the original numbers, conditions and mode restrictions. Independent comparison found **41** changed occurrences and no changes to set IDs, weapon lists, star requirements or attribute groups. Other set-effect descriptions remain open. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v104` adds **41** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch152-20261129/`; it is not installed or gameplay tested. **125/125 tests pass.**

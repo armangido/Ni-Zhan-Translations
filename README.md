@@ -299,6 +299,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v102`.
 `--reviewed-legend-suits` adds reviewed legendary-set attributes as
 `reviewed_ui_fields_v103`.
+`--reviewed-more-legend-suits` adds more reviewed legendary-set effects as
+`reviewed_ui_fields_v104`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -435,7 +437,7 @@ is not a measure of visible in-game coverage. See
 
 The latest offline package includes 208 TGame outputs and four Engine outputs;
 all 382 TGame originals were round-tripped during packing and 125 tests passed
-at batch 151. The package is private, uninstalled and not tested in game. Binary
+at batch 152. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
