@@ -823,3 +823,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **64** distinct named-stat strings, retaining numeric ranges, punctuation and escaped line breaks. Independent comparison found **82** changed occurrences and no other changes; only **2** occurrences retain Chinese stat text, both sharing an unbalanced original value held for inspection. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v89` adds **82** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch137-20261129/`; it is not installed or gameplay tested. **117/117 tests pass.**
+
+## Batch 138 — armor-chip names (29 November 2026)
+
+- Reused reviewed item translations for **320** armor-chip names. All validated records now have no Han in `MecaChipsName` or `ChipDisInfosStr`. Independent comparison found no changes to IDs, categories, colors, paths or other fields. Two occurrences of a malformed original stat string remain held. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v90` adds **320** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch138-20261129/`; it is not installed or gameplay tested. **117/117 tests pass.**

@@ -14,5 +14,7 @@ class MechaChipTests(unittest.TestCase):
         self.assertEqual(chips.replace(row,{'描述':'Invalid %s'}),(row,0))
         self.assertEqual(chips.replace_stats(row,{'说明':'Stats'}),(row.replace('ChipWordDisStr="说明"','ChipWordDisStr="Stats"'),1))
         self.assertEqual(chips.replace_stats(row,{'说明':'Invalid %s'}),(row,0))
+        self.assertEqual(chips.replace_names(row,{'名称':'Name'}),(row.replace('MecaChipsName="名称"','MecaChipsName="Name"'),1))
+        self.assertEqual(chips.replace_names(row,{'名称':'Invalid %s'}),(row,0))
 
 if __name__=='__main__': unittest.main()
