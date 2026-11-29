@@ -873,3 +873,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed writer for Endless upgrade records and reviewed **7** distinct names and **8** descriptions. All **89** validated records now have no Han in the name or description; independent comparison found **178** changed fields and no changes to IDs, values, costs, tags or placeholders. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v99` adds **178** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch147-20261129/`; it is not installed or gameplay tested. **122/122 tests pass.**
+
+## Batch 148 — weapon-damage descriptions (29 November 2026)
+
+- Added a fail-closed weapon-damage writer and reviewed **30** distinct descriptions. All **65** validated records now have no Han in `DmgDscrib`; independent comparison found no changes to weapon types, levels, IDs, costs or damage scales. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v100` adds **65** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch148-20261129/`; it is not installed or gameplay tested. **123/123 tests pass.**
