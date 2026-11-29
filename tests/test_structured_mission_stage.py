@@ -397,7 +397,7 @@ class StructuredMissionStageTests(unittest.TestCase):
                 self.assertIn('ItemChineseName="Hello",Description="Goodbye"',item_result)
                 packer.pack(src,export,base/'allreviewedstage',ref,base/'allreviewedpacked',verify_all=True)
                 item_manifest=tr.load(base/'allreviewedpacked/private-f4-manifest.json')
-                self.assertEqual(item_manifest['structured_mode'],'reviewed_ui_fields_v74')
+                self.assertEqual(item_manifest['structured_mode'],'reviewed_ui_fields_v75')
                 self.assertEqual(item_manifest['files'][item_rel]['structured_replacements'],36)
                 self.assertIn('ItemChineseName="Another",Description="Goodbye"',item_result)
                 self.assertIn('ItemChineseName="Extra Item",Description="Goodbye"',item_result)

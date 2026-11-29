@@ -12,9 +12,9 @@ class StructuredModeVersionTests(unittest.TestCase):
             self.assertFalse(tr.mode_at_least('reviewed_mission_fields_v2', first))
             self.assertTrue(tr.mode_at_least('reviewed_mission_fields_v2', first, include_mission_v2=True))
     def test_unknown_versions_remain_rejected(self):
-        for mode in ('reviewed_ui_fields_v02','reviewed_ui_fields_v2','reviewed_ui_fields_v75','reviewed_ui_fields_v999','reviewed_ui_fields_vx','reviewed_mission_fields_v3',True):
+        for mode in ('reviewed_ui_fields_v02','reviewed_ui_fields_v2','reviewed_ui_fields_v76','reviewed_ui_fields_v999','reviewed_ui_fields_vx','reviewed_mission_fields_v3',True):
             self.assertFalse(tr.supported_structured_mode(mode),mode)
-        for mode in (None,'reviewed_mission_fields_v1','reviewed_mission_fields_v2','reviewed_ui_fields_v3','reviewed_ui_fields_v74'):
+        for mode in (None,'reviewed_mission_fields_v1','reviewed_mission_fields_v2','reviewed_ui_fields_v3','reviewed_ui_fields_v75'):
             self.assertTrue(tr.supported_structured_mode(mode),mode)
 
 if __name__=='__main__': unittest.main()

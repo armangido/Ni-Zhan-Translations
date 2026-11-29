@@ -241,6 +241,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v73`.
 `--reviewed-complete-review-commodity-text` adds the remaining reviewed commodity descriptions as
 `reviewed_ui_fields_v74`.
+`--reviewed-weapon-skin-fields` reuses reviewed item translations for strictly validated weapon-skin display fields as
+`reviewed_ui_fields_v75`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -376,8 +378,8 @@ is not a measure of visible in-game coverage. See
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 205 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 112 tests passed
-at batch 122. The package is private, uninstalled and not tested in game. Binary
+all 382 TGame originals were round-tripped during packing and 113 tests passed
+at batch 123. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
