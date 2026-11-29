@@ -281,6 +281,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v93`.
 `--reviewed-mecha-word-descriptions` adds reviewed armor-chip reference explanations as
 `reviewed_ui_fields_v94`.
+`--reviewed-tactics-descriptions` adds reviewed tactical-card descriptions as
+`reviewed_ui_fields_v95`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -416,8 +418,8 @@ is not a measure of visible in-game coverage. See
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 207 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 119 tests passed
-at batch 142. The package is private, uninstalled and not tested in game. Binary
+all 382 TGame originals were round-tripped during packing and 120 tests passed
+at batch 143. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
