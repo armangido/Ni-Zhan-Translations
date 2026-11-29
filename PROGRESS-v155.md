@@ -973,3 +973,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **15** epic-collection names and **13** summaries. All **15** validated records now have no Han in `EpicName` or `EpicDescription`, and all **105** nested item descriptions are translated. Independent comparison found no changes to IDs, links or list structure. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v119` adds **28** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch167-20261129/`; it is not installed or gameplay tested. **131/131 tests pass.**
+
+## Batch 168 — dye and shop-set labels (29 November 2026)
+
+- Reviewed **16** dye-set names, **5** dye-part names and **4** shop-set names. All **80** validated dye records have no Han in their two display labels; independent comparison found **164** changed fields and no changes to IDs, slots, quality, weights or nested bonuses. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v120` adds **164** replacements. All 382 TGame originals round-tripped and 209 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch168-20261129/`; it is not installed or gameplay tested. **132/132 tests pass.**

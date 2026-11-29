@@ -14,5 +14,7 @@ class ShopSuitTests(unittest.TestCase):
             self.assertEqual(suits.replace(bad,{source:target}),(bad,0))
         self.assertEqual(suits.replace(row,{source:'Damage<font>+6%</font>'}),(row,0))
         self.assertEqual(suits.replace(row,{source:'Damage +5%'}),(row,0))
+        self.assertEqual(suits.replace_names(row,{'套装':'Set'}),(row.replace('sSuitName="套装"','sSuitName="Set"'),1))
+        self.assertEqual(suits.replace_names(row,{'套装':'Invalid %s'}),(row,0))
 
 if __name__=='__main__': unittest.main()
