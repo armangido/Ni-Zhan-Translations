@@ -100,7 +100,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     season_book_name_map=tr.season_book_name_mappings() if tr.mode_at_least(structured_mode,92) else None
     mecha_word_label_map=tr.mecha_word_labels_mappings() if tr.mode_at_least(structured_mode,93) else None
     mecha_word_description_map=tr.mecha_word_descriptions_mappings() if tr.mode_at_least(structured_mode,94) else None
-    tactics_description_map=tr.tactics_description_mappings() if structured_mode=="reviewed_ui_fields_v95" else None
+    tactics_description_map=tr.tactics_description_mappings() if tr.mode_at_least(structured_mode,95) else None
+    tactics_name_map=tr.tactics_name_mappings() if structured_mode=="reviewed_ui_fields_v96" else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -146,7 +147,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if f4.decode(original)!=plain or f4.encode(plain)!=original:
             raise ValueError("original F4 did not roundtrip exactly: "+rel)
         text,enc,bom=ini.decode(plain)
-        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map,refined_review_commodity_map,format_review_commodity_map,restored_review_commodity_map,complete_review_commodity_map,tr.mode_at_least(structured_mode,75),skin_extra_mappings,acquisition_map,season_entry_map,collection_hint_map,fragment_hint_map,mecha_chip_map,mecha_chip_stats_map,tr.mode_at_least(structured_mode,90),season_book_map,season_book_name_map,mecha_word_label_map,mecha_word_description_map,tactics_description_map)
+        expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map,refined_review_commodity_map,format_review_commodity_map,restored_review_commodity_map,complete_review_commodity_map,tr.mode_at_least(structured_mode,75),skin_extra_mappings,acquisition_map,season_entry_map,collection_hint_map,fragment_hint_map,mecha_chip_map,mecha_chip_stats_map,tr.mode_at_least(structured_mode,90),season_book_map,season_book_name_map,mecha_word_label_map,mecha_word_description_map,tactics_description_map,tactics_name_map)
         n=simple+structured
         if structured_mode and (row.get("simple_changes")!=simple or
                                 row.get("structured_changes")!=structured):
@@ -374,8 +375,10 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch141_mecha_word_labels_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_mecha_word_labels_batch141.json")
         if tr.mode_at_least(structured_mode,94):
             manifest["structured_mapping_batch142_mecha_word_descriptions_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_mecha_word_descriptions_batch142.json")
-        if structured_mode=="reviewed_ui_fields_v95":
+        if tr.mode_at_least(structured_mode,95):
             manifest["structured_mapping_batch143_tactics_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_tactics_descriptions_batch143.json")
+        if structured_mode=="reviewed_ui_fields_v96":
+            manifest["structured_mapping_batch144_tactics_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_tactics_names_batch144.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)

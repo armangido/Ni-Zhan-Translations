@@ -853,3 +853,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed tactical-card writer and translated **90** distinct descriptions with their original numbers and conditions. All **245** validated records now have no Han in `TacticsCardDescribe`; independent comparison found **166** changed occurrences and no changes to card IDs, attributes or names. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v95` adds **166** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch143-20261129/`; it is not installed or gameplay tested. **120/120 tests pass.**
+
+## Batch 144 — tactical-card names (29 November 2026)
+
+- Reviewed **50** distinct tactical-card names. All **245** validated records now have no Han in `TacticsCardName` or `TacticsCardDescribe`; independent comparison found no changes to card IDs or attributes. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v96` adds **245** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch144-20261129/`; it is not installed or gameplay tested. **120/120 tests pass.**

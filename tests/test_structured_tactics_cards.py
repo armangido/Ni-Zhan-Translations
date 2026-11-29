@@ -11,6 +11,8 @@ class TacticsCardTests(unittest.TestCase):
         row='TacticsCardArray=('+','.join(name+'='+values[name] for name in cards.FIELDS)+')\r\n'
         self.assertEqual(cards.replace(row,{'伤害提高5%':'Damage increases by 5%'}),(row.replace('伤害提高5%','Damage increases by 5%'),1))
         self.assertEqual(cards.replace(row,{'伤害提高5%':'Damage increases by 6%'}),(row,0))
+        self.assertEqual(cards.replace_names(row,{'名称':'Name'}),(row.replace('TacticsCardName="名称"','TacticsCardName="Name"'),1))
+        self.assertEqual(cards.replace_names(row,{'名称':'Invalid %s'}),(row,0))
         for bad in (row.replace('TacticsCardID=0','TacticsCardID=0,Extra=1'),row.replace('TacticsAttributeNum1=(1,2)','TacticsAttributeNum1=(bad)')):
             self.assertEqual(cards.replace(bad,{'伤害提高5%':'Damage increases by 5%'}),(bad,0))
 
