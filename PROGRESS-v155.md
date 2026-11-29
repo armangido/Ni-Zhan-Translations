@@ -1062,3 +1062,9 @@ The original handoff remains the scope and safety reference.
 
 - Reused translated item names for **307** first-win reward labels after verifying item ID and original label match the item library; **96** names remain for review. Independent comparison confirmed only those names changed; mode, map, IDs, reward flags and skin fields were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v134` adds **307** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch182-20261129/`; it is not installed or gameplay tested. **141/141 tests pass.**
+
+
+## Batch 183 — whitespace-matched first-win rewards (29 November 2026)
+
+- Reused translated item names for **40** first-win reward labels whose item IDs and source names match the item library after trimming surrounding whitespace. **56** names with other mismatches remain held. Independent comparison confirmed only those names changed; mode, map, IDs, reward flags and skin fields were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v135` adds **40** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch183-20261129/`; it is not installed or gameplay tested. **141/141 tests pass.**
