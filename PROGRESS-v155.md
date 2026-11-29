@@ -1128,3 +1128,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **8** card names and **63** distinct descriptions. All **48** validated card records have no Han in their name or either description; independent comparison found **144** changed display fields and preserved IDs, prices, progression and markup sequences. Color rendering and effect wording still require in-game verification. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v145` adds **144** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch193-20261129/`; it is not installed or gameplay tested. **147/147 tests pass.**
+
+
+## Batch 194 — weapon inheritance and Endless labels (29 November 2026)
+
+- Reviewed **7** inheritance descriptions and **8** Endless weapon names. All **56** inheritance and **48** Endless records have no Han in the validated display field; independent comparison found **104** changed labels and preserved item IDs, levels, damage values and progression data. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v146` adds **104** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch194-20261129/`; it is not installed or gameplay tested. **148/148 tests pass.**
