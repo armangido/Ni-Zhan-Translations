@@ -913,3 +913,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **20** wind and special set effects, including escaped line breaks and numeric conditions. All **159** validated nested attributes now have no Han in `AttrDesc`; independent comparison found no changes to set IDs, weapon lists, star requirements or attribute groups. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v107` adds **21** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch155-20261129/`; it is not installed or gameplay tested. **125/125 tests pass.**
+
+## Batch 156 — legendary-set names (29 November 2026)
+
+- Reviewed **33** distinct legendary-set names. All **34** validated records now have no Han in `SuitName`, and all **159** validated nested attributes have no Han in `AttrDesc`; independent comparison found no changes to IDs, weapon lists, star requirements or attribute groups. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v108` adds **33** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch156-20261129/`; it is not installed or gameplay tested. **125/125 tests pass.**
