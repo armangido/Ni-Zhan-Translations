@@ -277,6 +277,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v91`.
 `--reviewed-season-book-names` adds reviewed nested season-book display names as
 `reviewed_ui_fields_v92`.
+`--reviewed-mecha-word-labels` adds reviewed armor-chip reference labels as
+`reviewed_ui_fields_v93`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -412,8 +414,8 @@ is not a measure of visible in-game coverage. See
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 207 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 118 tests passed
-at batch 140. The package is private, uninstalled and not tested in game. Binary
+all 382 TGame originals were round-tripped during packing and 119 tests passed
+at batch 141. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).

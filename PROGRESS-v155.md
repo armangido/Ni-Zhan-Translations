@@ -838,3 +838,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **27** distinct season-book names. All **270** validated nested items now have no Han in `SeasonBookItemName` or `MapItemDesc`; independent comparison found no changes to IDs, map names or list structure. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v92` adds **270** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch140-20261129/`; it is not installed or gameplay tested. **118/118 tests pass.**
+
+## Batch 141 — armor-chip reference labels (29 November 2026)
+
+- Added a fail-closed writer for the observed armor-chip stat-reference schema and translated **71** distinct labels. All **291** validated records now have no Han in `MecaChipWordDiscibtion`; independent comparison found no changes to IDs, types, skill slots or explanations. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v93` adds **291** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch141-20261129/`; it is not installed or gameplay tested. **119/119 tests pass.**
