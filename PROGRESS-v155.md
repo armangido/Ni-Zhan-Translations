@@ -793,3 +793,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **35** distinct season-entry descriptions, preserving placeholder order and numeric tokens. All **354** records matching the validated schema now have no Han in `EntryDesc`; entry names remain untouched pending clarity on their role. Independent comparison found **203** changed occurrences and no other changes. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v83` adds **203** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch131-20261129/`; it is not installed or gameplay tested. **114/114 tests pass.**
+
+## Batch 132 — collection hints (29 November 2026)
+
+- Added a fail-closed writer for the nested collection schema and reused **2** reviewed phrases across **2,612** hints. All **2,653** validated records now have no Han in `TipsMessage`; independent comparison found no other changes. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v84` adds **2,612** replacements. All 382 TGame originals round-tripped and 206 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch132-20261129/`; it is not installed or gameplay tested. **115/115 tests pass.**
