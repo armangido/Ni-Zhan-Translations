@@ -1086,3 +1086,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **79** distinct missing-item and upgrade messages using translated catalog names and the original acquisition wording; **99** message occurrences changed and **175** remain in Chinese. Independent comparison confirmed other upgrade fields were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v138` adds **99** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch186-20261129/`; it is not installed or gameplay tested. **143/143 tests pass.**
+
+
+## Batch 187 — first-win mode and map labels (29 November 2026)
+
+- Reviewed **2** mode and **40** map names. Independent comparison found **403** mode and **215** map labels changed; **188** map labels remain in Chinese. Mode and map IDs, rewards and flags were preserved. These display labels still require in-game verification. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v139` adds **618** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch187-20261129/`; it is not installed or gameplay tested. **144/144 tests pass.**
