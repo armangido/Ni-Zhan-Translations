@@ -758,3 +758,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **33** distinct skin names and **17** descriptions, with each override pinned to its existing glossary value. All **931** validated weapon-skin records now have no Han in `ItemChineseName`; **15** description occurrences remain. Independent comparison found only those display fields changed. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v76` adds **54** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch124-20261129/`; it is not installed or gameplay tested. **113/113 tests pass.**
+
+## Batch 125 — weapon-skin descriptions (29 November 2026)
+
+- Reviewed the final **15** distinct weapon-skin descriptions, pinning each previous glossary value. All **931** records matching the validated schema now have no Han in `ItemChineseName` or `Description`; this is not proof of in-game quality or coverage of other fields. Independent comparison found only the intended descriptions changed. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v77` adds **15** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch125-20261129/`; it is not installed or gameplay tested. **113/113 tests pass.**
