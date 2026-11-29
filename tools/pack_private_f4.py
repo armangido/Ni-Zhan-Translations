@@ -117,7 +117,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     context_term_map=tr.context_term_mappings() if tr.mode_at_least(structured_mode,114) else None
     final_skill_description_map=tr.final_skill_description_mappings() if tr.mode_at_least(structured_mode,115) else None
     abyss_element_map=tr.abyss_element_mappings() if tr.mode_at_least(structured_mode,116) else None
-    epic_collection_map=tr.epic_collection_mappings() if structured_mode=="reviewed_ui_fields_v117" else None
+    epic_collection_map=tr.epic_collection_mappings(additional=tr.mode_at_least(structured_mode,118)) if tr.mode_at_least(structured_mode,117) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -439,8 +439,10 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if tr.mode_at_least(structured_mode,116):
             manifest["structured_mapping_batch164_element_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_elemental_names_batch164.json")
             manifest["structured_mapping_batch164_element_effects_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_elemental_effects_batch164.json")
-        if structured_mode=="reviewed_ui_fields_v117":
+        if tr.mode_at_least(structured_mode,117):
             manifest["structured_mapping_batch165_epic_collection_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_epic_collection_descriptions_batch165.json")
+        if structured_mode=="reviewed_ui_fields_v118":
+            manifest["structured_mapping_batch166_epic_collection_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_epic_collection_descriptions_batch166.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
