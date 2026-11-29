@@ -1140,3 +1140,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **8** group names and **27** distinct emote names. All **8** validated groups and **50** originally Chinese nested labels now have no Han; independent comparison found **58** changed display fields and preserved group IDs, permanent and timed item IDs and flags. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v147` adds **58** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch195-20261129/`; it is not installed or gameplay tested. **149/149 tests pass.**
+
+
+## Batch 196 — Abyss boss labels (29 November 2026)
+
+- Reviewed **8** Abyss boss names, changing **38** labels in validated records. **7** labels with unclear map-stage wording or spelling remain held. Independent comparison confirmed map IDs, boss IDs, element data and shield text were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v148` adds **38** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch196-20261129/`; it is not installed or gameplay tested. **150/150 tests pass.**
