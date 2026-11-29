@@ -311,6 +311,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v108`.
 `--reviewed-talent-names` adds reviewed talent display names as
 `reviewed_ui_fields_v109`.
+`--reviewed-pet-skill-names` adds reviewed pet awakening skill names as
+`reviewed_ui_fields_v110`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -446,8 +448,8 @@ is not a measure of visible in-game coverage. See
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 208 TGame outputs and four Engine outputs;
-all 382 TGame originals were round-tripped during packing and 126 tests passed
-at batch 157. The package is private, uninstalled and not tested in game. Binary
+all 382 TGame originals were round-tripped during packing and 127 tests passed
+at batch 158. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
