@@ -257,6 +257,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v81`.
 `--reviewed-season-entries` adds reviewed season-entry descriptions as
 `reviewed_ui_fields_v82`.
+`--reviewed-more-season-entries` adds remaining reviewed season-entry descriptions as
+`reviewed_ui_fields_v83`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -393,7 +395,7 @@ is not a measure of visible in-game coverage. See
 
 The latest offline package includes 205 TGame outputs and four Engine outputs;
 all 382 TGame originals were round-tripped during packing and 114 tests passed
-at batch 130. The package is private, uninstalled and not tested in game. Binary
+at batch 131. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).

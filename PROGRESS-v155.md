@@ -788,3 +788,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed writer for the observed five-field season-entry schema and translated **32** distinct descriptions. Independent comparison found **151** changed occurrences and no other changes; placeholder order and numeric tokens are preserved. Entry names and remaining descriptions are still open. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v82` adds **151** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch130-20261129/`; it is not installed or gameplay tested. **114/114 tests pass.**
+
+## Batch 131 — remaining season-entry descriptions (29 November 2026)
+
+- Reviewed **35** distinct season-entry descriptions, preserving placeholder order and numeric tokens. All **354** records matching the validated schema now have no Han in `EntryDesc`; entry names remain untouched pending clarity on their role. Independent comparison found **203** changed occurrences and no other changes. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v83` adds **203** replacements. All 382 TGame originals round-tripped and 205 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch131-20261129/`; it is not installed or gameplay tested. **114/114 tests pass.**
