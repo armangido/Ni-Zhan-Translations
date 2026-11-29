@@ -948,3 +948,8 @@ The original handoff remains the scope and safety reference.
 
 - Corrected **14** exact previously staged English strings to align creature and item names with reviewed catalog terminology. Independent comparison found **9** commodity descriptions and **24** season-entry descriptions changed; numbers and placeholders are preserved. Earlier opt-in modes retain their historical outputs. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v114` adds **33** staged corrections. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch162-20261129/`; it is not installed or gameplay tested. **129/129 tests pass.**
+
+## Batch 163 — additional skill descriptions (29 November 2026)
+
+- Reviewed **5** talent descriptions and **1** pet skill description. The pet description covers **3** records; **5** talent descriptions with ambiguous source wording remain held. Independent comparison found no changes beyond those **8** descriptions, and the pet placeholder remains intact. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v115` adds **8** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch163-20261129/`; it is not installed or gameplay tested. **129/129 tests pass.**
