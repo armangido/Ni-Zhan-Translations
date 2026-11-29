@@ -128,7 +128,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     upgrade_dialog_map=tr.upgrade_dialog_mappings() if tr.mode_at_least(structured_mode,130) else None
     suit_item_name_map=tr.suit_item_name_mappings(tr.mode_at_least(structured_mode,132)) if tr.mode_at_least(structured_mode,131) else None
     upgrade_item_name_map=tr.upgrade_item_name_mappings() if tr.mode_at_least(structured_mode,133) else None
-    first_win_name_map=tr.first_win_name_mappings(tr.mode_at_least(structured_mode,135)) if tr.mode_at_least(structured_mode,134) else None
+    first_win_name_map=tr.first_win_name_mappings(tr.mode_at_least(structured_mode,135),tr.mode_at_least(structured_mode,141)) if tr.mode_at_least(structured_mode,134) else None
     fragment_reward_name_map=tr.fragment_reward_name_mappings() if tr.mode_at_least(structured_mode,136) else None
     upgrade_path_map=tr.upgrade_path_mappings(tr.mode_at_least(structured_mode,138)) if tr.mode_at_least(structured_mode,137) else None
     first_win_label_map=tr.first_win_label_mappings(tr.mode_at_least(structured_mode,140)) if tr.mode_at_least(structured_mode,139) else None
@@ -511,6 +511,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch187_first_win_maps_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_first_win_maps_batch187.json")
         if tr.mode_at_least(structured_mode,140):
             manifest["structured_mapping_batch188_first_win_maps_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_first_win_maps_batch188.json")
+        if tr.mode_at_least(structured_mode,141):
+            manifest["structured_mapping_batch189_first_win_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_first_win_names_batch189.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)
