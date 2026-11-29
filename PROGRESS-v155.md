@@ -813,3 +813,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **39** distinct armor-chip descriptions. All **320** validated records now have no Han in `ChipDisInfosStr`; independent comparison found **154** changed occurrences and no other changes. Chip names, categories, stat strings and icon paths are separate fields. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v87` adds **154** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch135-20261129/`; it is not installed or gameplay tested. **117/117 tests pass.**
+
+## Batch 136 — armor-chip stat labels (29 November 2026)
+
+- Reviewed **117** distinct stat strings and translated their labels while retaining numeric ranges, punctuation and escaped line breaks. Independent comparison found **236** changed occurrences and no other changes; **84** records retain Chinese stat text, including two occurrences with an unbalanced source value. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v88` adds **236** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch136-20261129/`; it is not installed or gameplay tested. **117/117 tests pass.**

@@ -12,5 +12,7 @@ class MechaChipTests(unittest.TestCase):
         for bad in (row.replace('MecaChipsID=1','MecaChipsID=1,Extra=2'),row.replace('DefaultNoSuitValue=0.2','DefaultNoSuitValue=bad'),row.replace('ChipWordDisStr="说明"','ChipWordDisStr="说明')):
             self.assertEqual(chips.replace(bad,{'描述':'Description'}),(bad,0))
         self.assertEqual(chips.replace(row,{'描述':'Invalid %s'}),(row,0))
+        self.assertEqual(chips.replace_stats(row,{'说明':'Stats'}),(row.replace('ChipWordDisStr="说明"','ChipWordDisStr="Stats"'),1))
+        self.assertEqual(chips.replace_stats(row,{'说明':'Invalid %s'}),(row,0))
 
 if __name__=='__main__': unittest.main()
