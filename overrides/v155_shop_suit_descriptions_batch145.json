@@ -1,0 +1,146 @@
+{
+  "主武器伤害<font color='#FF5C17'>+1</font><br>切枪换弹速度<font color='#FF5C17'>+10%</font>": {
+    "expected_glossary": "Primary weapon damage<font color='#FF5C17'>+1</font><br>Weapon switch and reload speed<font color='#FF5C17'>+10%</font>",
+    "target": "Primary weapon damage<font color='#FF5C17'>+1</font><br>Weapon switch and reload speed<font color='#FF5C17'>+10%</font>"
+  },
+  "主武器附加<font color='#FF5C17'>刺刀</font><br>换弹速度<font color='#FF5C17'>+10%</font>": {
+    "expected_glossary": "Primary weapon gains a<font color='#FF5C17'>bayonet</font><br>Reload speed<font color='#FF5C17'>+10%</font>",
+    "target": "Primary weapon gains a<font color='#FF5C17'>bayonet</font><br>Reload speed<font color='#FF5C17'>+10%</font>"
+  },
+  "主武器伤害<font color='#FF5C17'>+1</font>": {
+    "expected_glossary": "Primary weapon damage<font color='#FF5C17'>+1</font>",
+    "target": "Primary weapon damage<font color='#FF5C17'>+1</font>"
+  },
+  "副武器组合<font color='#FF5C17'>近战武器</font><br>换弹速度<font color='#FF5C17'>+10%</font>": {
+    "expected_glossary": "Secondary weapon combined with<font color='#FF5C17'>melee weapon</font><br>Reload speed<font color='#FF5C17'>+10%</font>",
+    "target": "Secondary weapon combined with<font color='#FF5C17'>melee weapon</font><br>Reload speed<font color='#FF5C17'>+10%</font>"
+  },
+  "副武器伤害<font color='#FF5C17'>+4</font>": {
+    "expected_glossary": "Secondary weapon damage<font color='#FF5C17'>+4</font>",
+    "target": "Secondary weapon damage<font color='#FF5C17'>+4</font>"
+  },
+  "近战武器伤害<font color='#FF5C17'>+5</font><br>攻击范围<font color='#FF5C17'>加大</font>": {
+    "expected_glossary": "Melee weapon damage<font color='#FF5C17'>+5</font><br>Attack range<font color='#FF5C17'>increased</font>",
+    "target": "Melee weapon damage<font color='#FF5C17'>+5</font><br>Attack range<font color='#FF5C17'>increased</font>"
+  },
+  "进入无敌状态，持护盾向目标发起冲锋<font color='#FF5C17'>": {
+    "expected_glossary": "Become invincible and charge the target with a shield<font color='#FF5C17'>",
+    "target": "Become invincible and charge the target with a shield<font color='#FF5C17'>"
+  },
+  "普通攻击附加闪电链<font color='#FF5C17'>": {
+    "expected_glossary": "Basic attacks apply chain lightning <font color='#FF5C17'>",
+    "target": "Basic attacks apply chain lightning <font color='#FF5C17'>"
+  },
+  "发射5枚高能追踪弹，可造成毁灭性创伤<font color='#FF5C17'>": {
+    "expected_glossary": "Fire 5 high-energy homing projectiles that inflict devastating damage<font color='#FF5C17'>",
+    "target": "Fire 5 high-energy homing projectiles that inflict devastating damage<font color='#FF5C17'>"
+  },
+  "可将单点榴弹发射变为连发模式<font color='#FF5C17'>": {
+    "expected_glossary": "Changes the single-shot grenade launcher to burst-fire mode<font color='#FF5C17'>",
+    "target": "Changes the single-shot grenade launcher to burst-fire mode<font color='#FF5C17'>"
+  },
+  "牵引目标并将其击飞<font color='#FF5C17'>": {
+    "expected_glossary": "Pull the target toward you and launch them away <font color='#FF5C17'>",
+    "target": "Pull the target toward you and launch them away <font color='#FF5C17'>"
+  },
+  "激活棱镜偏移所有伤害并自动攻击附近目标<font color='#FF5C17'>": {
+    "expected_glossary": "Activate a prism to deflect all damage and automatically attack nearby targets<font color='#FF5C17'>",
+    "target": "Activate a prism to deflect all damage and automatically attack nearby targets<font color='#FF5C17'>"
+  },
+  "时空重叠：概率造成额外伤害<font color='#FF5C17'>": {
+    "expected_glossary": "Space-Time Overlap: chance to deal additional damage<font color='#FF5C17'>",
+    "target": "Space-Time Overlap: chance to deal additional damage<font color='#FF5C17'>"
+  },
+  "异度空间：反弹榴弹类型伤害并击退敌人<font color='#FF5C17'>": {
+    "expected_glossary": "Dimensional Space: reflect grenade-type damage and knock back enemies<font color='#FF5C17'>",
+    "target": "Dimensional Space: reflect grenade-type damage and knock back enemies<font color='#FF5C17'>"
+  },
+  "空间之吻：命中或击杀怪物可掉落增益效果<font color='#FF5C17'>": {
+    "expected_glossary": "Spatial Kiss: hitting or killing monsters may drop beneficial effects<font color='#FF5C17'>",
+    "target": "Spatial Kiss: hitting or killing monsters may drop beneficial effects<font color='#FF5C17'>"
+  },
+  "异度空间，反弹榴弹类型伤害并击退敌人<font color='#FF5C17'>": {
+    "expected_glossary": "Dimensional Space: reflect grenade-type damage and knock back enemies<font color='#FF5C17'>",
+    "target": "Dimensional Space: reflect grenade-type damage and knock back enemies<font color='#FF5C17'>"
+  },
+  "时空幻境：牵引出目标的灵魂<font color='#FF5C17'>": {
+    "expected_glossary": "Space-Time Illusion: pull out the target's soul<font color='#FF5C17'>",
+    "target": "Space-Time Illusion: pull out the target's soul<font color='#FF5C17'>"
+  },
+  "时光缓滞：扭转时空的力量<font color='#FF5C17'>": {
+    "expected_glossary": "Time Dilation: harness the power to warp space and time<font color='#FF5C17'>",
+    "target": "Time Dilation: harness the power to warp space and time<font color='#FF5C17'>"
+  },
+  "时空穿梭：将目标怪物置身异次元空间异化<font color='#FF5C17'>": {
+    "expected_glossary": "Time-Space Travel: send the target monster into another dimension to mutate it<font color='#FF5C17'>",
+    "target": "Time-Space Travel: send the target monster into another dimension to mutate it<font color='#FF5C17'>"
+  },
+  "【诸神守护】激活末世重生右键技能，召唤诸神能量体环绕在玩家角色身边，对一定范围内的敌人造成伤害。<font color='#FF5C17'>": {
+    "expected_glossary": "Divine Protection: enable Rebirth at the End of Days right-click skill, summoning divine energy orbs around the player to damage nearby enemies<font color='#FF5C17'>",
+    "target": "Divine Protection: enable Rebirth at the End of Days right-click skill, summoning divine energy orbs around the player to damage nearby enemies<font color='#FF5C17'>"
+  },
+  "【诸神变幻】激活末世重生V键技能，根据共鸣武器不同末世重生可变换为不同的形态。<font color='#FF5C17'>": {
+    "expected_glossary": "Divine Metamorphosis: activate the Rebirth at the End of Days V skill to transform into different forms depending on the resonant weapon<font color='#FF5C17'>",
+    "target": "Divine Metamorphosis: activate the Rebirth at the End of Days V skill to transform into different forms depending on the resonant weapon<font color='#FF5C17'>"
+  },
+  "【黄昏之力】激活末世重生左键攻击效果，连续命中敌人时会获得伤害提升，且可以通过X键切换蓄力开火模式。<font color='#FF5C17'>": {
+    "expected_glossary": "Power of Twilight: enable Rebirth at the End of Days left-click effect. Consecutive hits boost damage; press X to switch to charged firing<font color='#FF5C17'>",
+    "target": "Power of Twilight: enable Rebirth at the End of Days left-click effect. Consecutive hits boost damage; press X to switch to charged firing<font color='#FF5C17'>"
+  },
+  "【诸神一击】激活鹰隼之劫右键技能，对敌人使用可召唤能量箭，将命中的第一只非boss敌人击飞并对路线上的敌人造成伤害；对队友使用可快速传送到队友身边，并为双方玩家恢复一定血量。<font color='#FF5C17'>": {
+    "expected_glossary": "Divine Strike: enable Falcon Calamity right-click. Target enemies to fire an energy arrow that knocks back the first non-boss hit and damages enemies along its path. Target allies to teleport to them and heal both players<font color='#FF5C17'>",
+    "target": "Divine Strike: enable Falcon Calamity right-click. Target enemies to fire an energy arrow that knocks back the first non-boss hit and damages enemies along its path. Target allies to teleport to them and heal both players<font color='#FF5C17'>"
+  },
+  "【命运审判】激活命运之轮V键技能，选择一片圆形区域，命运之轮会向区域飞出并造成范围爆炸伤害，有概率掉落金币加成buff。<font color='#FF5C17'>": {
+    "expected_glossary": "Judgment of Fate: activate Wheel of Fate V skill, choosing a circular area. The wheel flies into the area and explodes, with a chance to drop a coin bonus buff<font color='#FF5C17'>",
+    "target": "Judgment of Fate: activate Wheel of Fate V skill, choosing a circular area. The wheel flies into the area and explodes, with a chance to drop a coin bonus buff<font color='#FF5C17'>"
+  },
+  "【诸神战阵】激活雷神之力V键技能，将雷神之锤插立在身前并在地面形成一定范围的战阵印记，处于战阵印记范围内的玩家可以获得一个战阵效果。效果加成共3种，随机出现：射速增加、攻击吸血、攻击减速，玩家同一时间只会享受到一个战阵效果。<font color='#FF5C17'>": {
+    "expected_glossary": "Divine Battle Formation: activate Thunder God Power V skill, planting the hammer to create a battle formation. Players in range randomly gain one of 3 effects: increased fire rate, life steal on attack, or slowing attacks. Only one effect applies at a time<font color='#FF5C17'>",
+    "target": "Divine Battle Formation: activate Thunder God Power V skill, planting the hammer to create a battle formation. Players in range randomly gain one of 3 effects: increased fire rate, life steal on attack, or slowing attacks. Only one effect applies at a time<font color='#FF5C17'>"
+  },
+  "主武器+其他任意三件武器，可激活主武器全技能以及副刀雷全技能": {
+    "expected_glossary": "Equip a primary weapon and any three other weapons to activate all primary, secondary, melee, and grenade skills.",
+    "target": "Equip a primary weapon and any three other weapons to activate all primary, secondary, melee, and grenade skills."
+  },
+  "4件套激活主武器<font color='#FF5C17'>右键</font>及<font color='#FF5C17'>V键</font>技能": {
+    "expected_glossary": "The 4-piece set unlocks the primary weapon's <font color='#FF5C17'>right-click</font> and <font color='#FF5C17'>V-key</font> skills.",
+    "target": "The 4-piece set unlocks the primary weapon's <font color='#FF5C17'>right-click</font> and <font color='#FF5C17'>V-key</font> skills."
+  },
+  "主武器+副武器，激活副武器<font color='#FF5C17'>V键</font>技能": {
+    "expected_glossary": "Primary weapon + secondary weapon: activate the secondary weapon<font color='#FF5C17'>V key</font>skill",
+    "target": "Primary weapon + secondary weapon: activate the secondary weapon<font color='#FF5C17'>V key</font>skill"
+  },
+  "无额外加成": {
+    "expected_glossary": "No additional bonus",
+    "target": "No additional bonus"
+  },
+  "主武器+近战武器，激活近战武器<font color='#FF5C17'>V键</font>技能": {
+    "expected_glossary": "Primary weapon + melee weapon: activate the melee weapon<font color='#FF5C17'>V key</font>skill",
+    "target": "Primary weapon + melee weapon: activate the melee weapon<font color='#FF5C17'>V key</font>skill"
+  },
+  "主武器+投掷武器，激活投掷武器<font color='#FF5C17'>V键</font>技能": {
+    "expected_glossary": "Primary weapon + throwable weapon: activate the throwable weapon<font color='#FF5C17'>V key</font>skill",
+    "target": "Primary weapon + throwable weapon: activate the throwable weapon<font color='#FF5C17'>V key</font>skill"
+  },
+  "激活天鲲激光炮右键攻击，扇形高能水波冲击，缓慢前行一段时间后会在地面形成一个圆形范围伤害区域，持续造成伤害；扇形水波冲击会对小怪产生推后效果，直到水波前行停止，触碰到障碍则水波冲击直接形成圆形伤害区域。<font color='#FF5C17'>": {
+    "expected_glossary": "Enable the Sky Kun laser cannon right-click water shockwave. A fan-shaped high-energy wave travels forward, pushing small enemies back, then forms a circular damage zone. Hitting an obstacle creates the zone immediately<font color='#FF5C17'>",
+    "target": "Enable the Sky Kun laser cannon right-click water shockwave. A fan-shaped high-energy wave travels forward, pushing small enemies back, then forms a circular damage zone. Hitting an obstacle creates the zone immediately<font color='#FF5C17'>"
+  },
+  "激活天鲲激光炮攻击减速效果，对怪物造成伤害和减速效果。<font color='#FF5C17'>": {
+    "expected_glossary": "Activate the slowing effect of the Sky Kun laser cannon, dealing damage to monsters and slowing them<font color='#FF5C17'>",
+    "target": "Activate the slowing effect of the Sky Kun laser cannon, dealing damage to monsters and slowing them<font color='#FF5C17'>"
+  },
+  "激活天鲲激光炮爆炸伤害效果，激光遇到障碍物会产生小范围爆炸伤害，且激光长度翻倍。<font color='#FF5C17'>": {
+    "expected_glossary": "Enable the Sky Kun laser cannon explosion effect: the laser causes a small blast when it hits obstacles, and its range is doubled<font color='#FF5C17'>",
+    "target": "Enable the Sky Kun laser cannon explosion effect: the laser causes a small blast when it hits obstacles, and its range is doubled<font color='#FF5C17'>"
+  },
+  "光剑冲击：在装配天鲲副武器后，将会激活天鲲光剑的V键大招，手持天鲲光剑向前突刺一段距离，穿透敌人造成伤害，CD120s<font color='#FF5C17'>": {
+    "expected_glossary": "Lightsaber Rush: equipping the Sky Kun sidearm activates the Sky Kun Lightsaber V ultimate. Lunge forward with the sword, piercing enemies for damage. Cooldown: CD120s<font color='#FF5C17'>",
+    "target": "Lightsaber Rush: equipping the Sky Kun sidearm activates the Sky Kun Lightsaber V ultimate. Lunge forward with the sword, piercing enemies for damage. Cooldown: CD120s<font color='#FF5C17'>"
+  },
+  "在装备了天鲲近战武器后激活右键技能，将直接在脚下产生三圆环式爆炸伤害。<font color='#FF5C17'>": {
+    "expected_glossary": "With the Sky Kun melee weapon equipped, unlock a right-click skill that creates three concentric rings of explosive damage beneath you<font color='#FF5C17'>",
+    "target": "With the Sky Kun melee weapon equipped, unlock a right-click skill that creates three concentric rings of explosive damage beneath you<font color='#FF5C17'>"
+  }
+}
