@@ -6,7 +6,7 @@ Q = r'"(?:\\.|[^"\\\r\n])*"'
 I = r'[+-]?[0-9]+'
 ARRAY = r'\([ \t]*(?:'+I+r'(?:[ \t]*,[ \t]*'+I+r')*)?[ \t]*\)'
 FIELDS = (
-    ('StoreIndex', I), ('StoreId', I), ('SeasonId', I), ('StoreName', Q),
+    ('StoreIndex', I), ('StoreId', I), ('SeasonId', I), ('StoreName', f'(?P<name>{Q})'),
     ('ImgIconID', I), ('Description', f'(?P<description>{Q})'),
     ('RecycleBaseExp', I), ('SkillType', I), ('StoreType', I),
     ('CanQuickFlag', I), ('DefaultSkillId', ARRAY),
@@ -32,3 +32,16 @@ def replace(text, approved):
                 changed += 1
         result.append(body+ending)
     return ''.join(result), changed
+
+
+def replace_names(text, approved):
+    from . import catalog
+    result=[];changed=0
+    for line in text.splitlines(keepends=True):
+        body=line.rstrip('\r\n');ending=line[len(body):];match=RECORD.fullmatch(body)
+        if match:
+            source=match.group('name')[1:-1];target=approved.get(source)
+            if target is not None and ini.valid(source,target) and catalog.assess(source,target) is None:
+                start,end=match.span('name');body=body[:start+1]+target+body[end-1:];changed+=1
+        result.append(body+ending)
+    return ''.join(result),changed

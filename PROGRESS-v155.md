@@ -938,3 +938,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **31** distinct affection reward descriptions. All **200** validated records now have no Han in `FavorStageName`, `ItemName` or `ItemDescribe`; independent comparison found **56** changed descriptions and no changes to IDs, requirements, costs or names. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v112` adds **56** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch160-20261129/`; it is not installed or gameplay tested. **128/128 tests pass.**
+
+## Batch 161 — season-store names (29 November 2026)
+
+- Reviewed **107** distinct season-store names. All **269** validated records now have no Han in `StoreName` or `Description`; independent comparison found no changes to IDs, skill lists, core types or descriptions. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v113` adds **269** replacements. All 382 TGame originals round-tripped and 208 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch161-20261129/`; it is not installed or gameplay tested. **129/129 tests pass.**
