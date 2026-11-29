@@ -863,3 +863,8 @@ The original handoff remains the scope and safety reference.
 
 - Added a fail-closed parser for the nested shop-set schema and reviewed **36** distinct descriptions. Independent comparison found **82** changed occurrences and no changes to set IDs, commodity IDs, list structure or formatting tags. **72** description occurrences remain for review. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v97` adds **82** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch145-20261129/`; it is not installed or gameplay tested. **121/121 tests pass.**
+
+## Batch 146 — remaining equipment-set descriptions (29 November 2026)
+
+- Reviewed **25** distinct equipment-set descriptions and aligned selected weapon names. All **154** validated nested additions now have no Han in `AddDescription`; independent comparison found no changes to set IDs, commodity IDs, list structure or formatting tags. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v98` adds **72** replacements. All 382 TGame originals round-tripped and 207 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch146-20261129/`; it is not installed or gameplay tested. **121/121 tests pass.**

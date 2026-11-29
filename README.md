@@ -287,6 +287,8 @@ as `reviewed_ui_fields_v55`.
 `reviewed_ui_fields_v96`.
 `--reviewed-shop-suits` adds reviewed equipment-set descriptions as
 `reviewed_ui_fields_v97`.
+`--reviewed-more-shop-suits` adds remaining reviewed equipment-set descriptions as
+`reviewed_ui_fields_v98`.
 
 Once the plaintext staging tree has been generated separately:
 
@@ -423,7 +425,7 @@ is not a measure of visible in-game coverage. See
 
 The latest offline package includes 207 TGame outputs and four Engine outputs;
 all 382 TGame originals were round-tripped during packing and 121 tests passed
-at batch 145. The package is private, uninstalled and not tested in game. Binary
+at batch 146. The package is private, uninstalled and not tested in game. Binary
 UI extraction, remaining translations and in-game QA remain open; no v155
 release tag has been created. Historical checkpoints are preserved in
 [v155 review history](docs/v155-review-history.md).
