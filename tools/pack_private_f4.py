@@ -130,7 +130,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     upgrade_item_name_map=tr.upgrade_item_name_mappings() if tr.mode_at_least(structured_mode,133) else None
     first_win_name_map=tr.first_win_name_mappings(tr.mode_at_least(structured_mode,135)) if tr.mode_at_least(structured_mode,134) else None
     fragment_reward_name_map=tr.fragment_reward_name_mappings() if tr.mode_at_least(structured_mode,136) else None
-    upgrade_path_map=tr.upgrade_path_mappings() if tr.mode_at_least(structured_mode,137) else None
+    upgrade_path_map=tr.upgrade_path_mappings(tr.mode_at_least(structured_mode,138)) if tr.mode_at_least(structured_mode,137) else None
     reviewed_commodity_map=tr.reviewed_commodity_description_mappings(glossary) if tr.mode_at_least(structured_mode,62) else None
     context_commodity_names_map=tr.context_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,61) else None
     latest_commodity_names_map=tr.latest_commodity_name_mappings(glossary) if tr.mode_at_least(structured_mode,60) else None
@@ -503,6 +503,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch184_fragment_reward_names_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_fragment_reward_names_batch184.json")
         if tr.mode_at_least(structured_mode,137):
             manifest["structured_mapping_batch185_upgrade_paths_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_upgrade_paths_batch185.json")
+        if tr.mode_at_least(structured_mode,138):
+            manifest["structured_mapping_batch186_upgrade_paths_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_upgrade_paths_batch186.json")
     manifest_path=out/"private-f4-manifest.json"
     manifest_bytes=(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+"\n").encode("utf-8")
     durable_write(manifest_path,manifest_bytes)

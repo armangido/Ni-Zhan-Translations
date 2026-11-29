@@ -1080,3 +1080,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **44** distinct missing-item messages using translated catalog names and the original acquisition wording; **48** message occurrences changed and **274** remain in Chinese. Independent comparison confirmed other upgrade fields were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v137` adds **48** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch185-20261129/`; it is not installed or gameplay tested. **143/143 tests pass.**
+
+
+## Batch 186 — additional upgrade acquisition messages (29 November 2026)
+
+- Reviewed **79** distinct missing-item and upgrade messages using translated catalog names and the original acquisition wording; **99** message occurrences changed and **175** remain in Chinese. Independent comparison confirmed other upgrade fields were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v138` adds **99** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch186-20261129/`; it is not installed or gameplay tested. **143/143 tests pass.**
