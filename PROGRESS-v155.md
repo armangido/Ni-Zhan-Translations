@@ -1116,3 +1116,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **16** season talent names and **16** descriptions. Independent comparison found **32** changed display fields and preserved talent IDs and numeric effects; **25** records remain for review. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v143` adds **32** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch191-20261129/`; it is not installed or gameplay tested. **146/146 tests pass.**
+
+
+## Batch 192 — additional season talent text (29 November 2026)
+
+- Reviewed **21** additional distinct season talent names and **13** descriptions. All **41** validated records have no Han in their name or description. Independent comparison found **25** names and **25** descriptions changed and preserved talent IDs, escapes and numeric effects. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
+- Opt-in mode `reviewed_ui_fields_v144` adds **50** replacements. All 382 TGame originals round-tripped and 212 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch192-20261129/`; it is not installed or gameplay tested. **146/146 tests pass.**
