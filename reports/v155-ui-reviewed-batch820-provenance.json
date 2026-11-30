@@ -1,0 +1,226 @@
+[
+  {
+    "english": "UI Transformation Helmet Skill: Instantly Revive and Increase Movement Speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "UI幻化头盔技能立即复活并增加移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Boss-to-Character Skill - Increase Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss转角色技能-增加伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Boss-to-Character Skill - Peony Bloom",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss转角色技能-牡丹绽放",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Resonance of the Gods",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "众神共鸣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gift of the Gods",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "众神馈赠",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ice Phoenix Fire Ring - Upgraded Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰凤火凰戒-升级版技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ice Phoenix Fire Armor - Upgraded Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰凤火凰甲-升级版技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unstable Magic",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "动荡魔法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unstable Magic - Grand Elementalist",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "动荡魔法 大元素",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Donghuang Taiyi",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身东皇太一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Warlord",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身战争领主",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fallen Angel",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "堕天使",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Wingman Four Revival Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启四号僚机重生技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Wingman Four Knights Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启四号僚机骑士团技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pegasus Ring",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天马之戒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pegasus Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天马头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Arcane Erosion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "奥术侵蚀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Arcane Erosion - Epic Character",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "奥术侵蚀 史诗角色",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Arcane Erosion - Grand Elementalist",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "奥术侵蚀 大元素",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fortune Cat Backpack Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "富贵猫背包技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Little Zombie Girl Character Skill - Holy Nova",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "小僵尸娘角色技能-神圣新星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Little Zombie Girl Character Skill - Sigil Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "小僵尸娘角色技能-符印加持",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Little Zombie Girl Character Skill - Sigil Link",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "小僵尸娘角色技能-符印链接",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Xiaoman - Summer Party - Set Character Passive Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "小蛮-夏日派对-套装角色被动技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Frenzy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "心灵狂热",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Frenzy - Laser Version",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "心灵狂热激光版",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ultimate Rapid Frenzy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "急速狂热终极",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Warlord Damage Mitigation and Life Steal Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战争领主免伤吸血技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "War God Aura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战神光环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Battle Formation Mark",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战阵印记",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Boss-to-Character Hacker Girl + Code Man - Active Skill Charge Transformation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新Boss转角色黑客少女+代码人-主动技能充能变身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Boss-to-Character Hacker Girl + Code Man - Increase Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新Boss转角色黑客少女+代码人-增加伤害",
+    "source_occurrences_in_v155": 1
+  }
+]
