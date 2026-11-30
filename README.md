@@ -525,10 +525,10 @@ The original v154 data is preserved under `archive/v154/` and by the
 `v154-final` tag. The v155 work is on `translation/v155-framework`; the
 installed client has not been modified.
 
-Of the original 19,757 distinct v155 review sources, 7,145 are accepted and
-12,612 remain for review, including 97 strict-format holds. This queue count
+Of the original 19,757 distinct v155 review sources, 7,179 are accepted and
+12,578 remain for review, including 97 strict-format holds. This queue count
 is not a measure of visible in-game coverage. See
-`reports/v155-review-batch201-coverage.json` for the latest review count and
+`reports/v155-review-batch202-coverage.json` for the latest review count and
 [PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
 
 The latest offline package includes 213 TGame outputs and four Engine outputs;
