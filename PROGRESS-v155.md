@@ -1180,3 +1180,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **34** exact-source descriptions covering **757** occurrences. Independent comparison with batch 201 found exactly those 757 line changes in ten TGame files and confirmed all class identifiers before the semicolon remain unchanged. The original queue has **7,179 accepted / 12,578 remaining**, including 97 format holds. See `reports/v155-review-batch202-coverage.json`.
 - All 382 TGame originals round-tripped during packing; all 213 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch202-20261130/`; it is not installed or gameplay tested.
+
+## Batch 203 — additional boss-action comments (30 November 2026)
+
+- Reviewed **26** exact-source descriptions covering **327** occurrences. Independent comparison with batch 202 found exactly those 327 line changes in ten TGame files, preserving the class identifiers before the semicolon. The original queue has **7,205 accepted / 12,552 remaining**, including 97 format holds. See `reports/v155-review-batch203-coverage.json`.
+- All 382 TGame originals round-tripped during packing; all 213 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch203-20261130/`; it is not installed or gameplay tested.
