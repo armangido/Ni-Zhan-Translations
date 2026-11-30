@@ -259,7 +259,7 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Lock Armed Energy for 5 Seconds, Preventing Decay",
+    "english": "Lock Armament Charge for 5 Seconds, Preventing Decay",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "锁定武装聚能5秒，期间不衰减",
@@ -553,14 +553,14 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "(6) Increase Maximum Armed Energy Stacks to 4",
+    "english": "(6) Increase Maximum Armament Charge Stacks to 4",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "（6）武装聚能上限提升至4层",
     "source_occurrences_in_v155": 2
   },
   {
-    "english": "(6) Armed Energy Duration +6 Seconds",
+    "english": "(6) Armament Charge Duration +6 Seconds",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "（6）武装聚能持续时间+6秒",

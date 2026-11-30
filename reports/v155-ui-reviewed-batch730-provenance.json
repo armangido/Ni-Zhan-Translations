@@ -210,35 +210,35 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Increase Armed Damage by 10%",
+    "english": "Increase Armament Damage by 10%",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "武装伤害提升10%",
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Increase Total Armed Damage Bonus by $num1$%",
+    "english": "Increase Total Armament Damage Bonus by $num1$%",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "武装增伤总值提高$num1$%",
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Increase Armed Damage Bonus",
+    "english": "Increase Armament Damage Bonus",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "武装增伤提高",
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Increase Maximum Armed Energy Stacks to 4",
+    "english": "Increase Maximum Armament Charge Stacks to 4",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "武装聚能上限提升至4层",
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Extend Armed Energy Duration by 6 Seconds",
+    "english": "Extend Armament Charge Duration by 6 Seconds",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "武装聚能持续时间延长6秒",
@@ -252,21 +252,21 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Every 5 seconds, gain 1 Armed Energy stack",
+    "english": "Every 5 seconds, gain 1 Armament Charge stack",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "每5秒获得1层武装聚能",
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Each Armed Energy Stack Increases Armed Damage by 15%",
+    "english": "Each Armament Charge Stack Increases Armament Damage by 15%",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "每层武装聚能提升武装伤害15%",
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Each Armed Energy Stack Increases Armed Damage by 5%",
+    "english": "Each Armament Charge Stack Increases Armament Damage by 5%",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "每层武装聚能提升武装伤害5%",
@@ -651,7 +651,7 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Immediately Gain 1 Armed Energy Stack",
+    "english": "Immediately Gain 1 Armament Charge Stack",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "立即获得1层武装聚能",
@@ -798,7 +798,7 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "Gain 1 Armed Energy Stack and Dash Forward",
+    "english": "Gain 1 Armament Charge Stack and Dash Forward",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "获得1层武装聚能，并快速向前突进",

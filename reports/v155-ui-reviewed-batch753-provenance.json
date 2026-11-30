@@ -1,0 +1,135 @@
+[
+  {
+    "english": "Killstreak Skill Base Class",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "连杀技能基类",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Manifestation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "追猎法相",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Soul Pursuit Snipe",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "追魂狙击",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Iron Wall Aura Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "铁壁光环组件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Descending Holy Judgment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "降世圣裁",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Curator’s Treasure Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "馆长的藏宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghostflame Raikiri Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "鬼焰雷切碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soulbreak Demon Sorrow Skin Edition (1 Day)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "魂断魔殇换肤版（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soul Anchor Hunt",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "魂锚猎阵",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Golden RPK (10 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黄金RPK(10天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Bayonet AK47 (10 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黄金刺刀ak47（10天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Angel Blade Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑天使之刃碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black and White Angel",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑白天使",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Year of the Dragon Red Envelope*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙年红包*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Year of the Dragon Red Envelope Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙年红包碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon Radiance Crystal*10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙曜晶石*10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon Radiance Crystal*20",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙曜晶石*20",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dragon Radiance Crystal*40",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙曜晶石*40",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dragon Radiance Crystal*80",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙曜晶石*80",
+    "source_occurrences_in_v155": 1
+  }
+]
