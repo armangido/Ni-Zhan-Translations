@@ -1,0 +1,16 @@
+{
+  "accepted_new_sources": 55,
+  "accepted_occurrences": 68,
+  "by_priority": {
+    "gameplay_config": 55
+  },
+  "game_files_modified": 0,
+  "input_source_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "manual_entries": 55,
+  "manual_pairs_sha256": "bbb5e137bb3f2c8598f357f0468eefb51ed4cace43a375afa96449e5bb2d4951",
+  "rejected": 0,
+  "review_method": "manually_curated_exact_source",
+  "schema": 1,
+  "skipped": {},
+  "version": "v155"
+}

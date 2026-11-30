@@ -1,0 +1,198 @@
+[
+  {
+    "english": "Vanguard (Default)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "先锋(默认)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Angel of Light",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光明天使",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Public Ranked",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全民排位",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Frost effect increased by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰霜效果提升$num1$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ice Dragon Mask",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰龙面具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gel Pistol【Secondary Weapon】",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "凝胶手枪【副武器】",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gel Pistol Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "凝胶手枪碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kill Reward",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "击杀奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Melee Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "刀手排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Twin",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "双生",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Holy Light effect increased by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣光效果提升$num1$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Holy Judgment Nail Strike damage increased by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣裁钉击伤害提升$num1$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Holy Judgment Nail Strike damage increased (1%~5%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣裁钉击伤害提升（1%~5%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Here, traps and mechanisms matter more than marksmanship.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在这里，机关陷阱比枪法更重要。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tank Armor Brigade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坦克装甲旅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "City Tour Tournament",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "城市巡回赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summer Party - Crystal Bracelet increases movement speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夏日派对-水晶手环增加移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summer Party - Glasses increase health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夏日派对-眼镜增加血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhance Frost effect (30%~100%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化冰霜效果（30%~100%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhance Holy Light effect (30%~100%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化圣光效果（30%~100%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhance Dark Corrosion effect (30%~100%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化暗蚀效果（30%~100%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhance Burn effect (30%~100%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化灼烧效果（30%~100%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhance Lightning Arc effect (30%~100%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化雷弧效果（30%~100%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Armor Silver Coin*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战甲银币*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Own the Jin Princess to activate the bonus",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "拥有金国王妃即可激活加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Handheld Gun",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "掌上枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Handheld Gun PVP",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "掌上枪PVP",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Support",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "援护",
+    "source_occurrences_in_v155": 2
+  }
+]

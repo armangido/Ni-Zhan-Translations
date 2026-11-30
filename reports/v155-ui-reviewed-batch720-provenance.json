@@ -1,0 +1,877 @@
+[
+  {
+    "english": "10000 NZ Point Shopping Voucher (3 days)*2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000NZ点购物券（3天）*2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000 NZ Point Shopping Voucher (3 days)*4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000NZ点购物券（3天）*4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000 NZ Point Shopping Voucher (3 days)*8",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000NZ点购物券（3天）*8",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16-Player Mutation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "16人变异",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1、Exchange NZ Points for Trade Coins",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1、使用NZ点兑换交易币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1、Exchange Trade Coins for Bound Trade Coins",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1、使用交易币兑换绑定交易币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200.0 flight height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200.0飞行高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2、Exchange rate is 1:1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2、兑换比例为1:1",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Not logged in for 30 days",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30天未登陆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "32-Player Mutation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "32人变异",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3、Reverse exchange is unavailable",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3、不可反向兑换",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4、Trade Coins can only be used in the trading house system",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4、交易币仅作用在交易行系统中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4、Bound Trade Coins can only be used in the trading house system",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4、绑定交易币仅作用在交易行系统中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level 4 All-Element Scroll (1 day)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4级全元素卷轴（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level 4 All-Element Scroll (2 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4级全元素卷轴（2天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level 4 All-Element Scroll (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4级全元素卷轴（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level 4 All-Element Scroll (Permanent)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4级全元素卷轴（永久）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level 5 All-Element Scroll (1 day)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5级全元素卷轴（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level 5 All-Element Scroll (2 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5级全元素卷轴（2天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level 5 All-Element Scroll (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5级全元素卷轴（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level 5 All-Element Scroll (Permanent)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5级全元素卷轴（永久）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Not logged in for 60 days",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "60天未登陆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In AD27, movement speed increased by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "AD27内,移动速度提升20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVP Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "PVP武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Boss damage increased by an additional 10%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss伤害额外增加10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Boss armor increased by an additional 10%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss护甲额外增加10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Boss is invulnerable at this point",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss此时无敌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Boss health increased by an additional 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss血量额外增加20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Epic Set】Primary Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【史诗套】主武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Epic Set】Secondary Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【史诗套】副武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Epic Set】Throwable Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【史诗套】投掷武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Epic Set】Melee Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【史诗套】近战武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Play Chess",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "下棋",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Medal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽勋章",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_11",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_11",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_12",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_12",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_13",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_13",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_14",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_14",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_15",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_15",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_16",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_16",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_17",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_17",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_18",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_18",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_6",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_6",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_7",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_7",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_8",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_8",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R1_9",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R1_9",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_11",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_11",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_12",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_12",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_13",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_13",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_14",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_14",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_15",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_15",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_16",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_16",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_17",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_17",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_18",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_18",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_19",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_19",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_20",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_20",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_21",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_21",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_22",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_22",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_6",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_6",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_7",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_7",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_8",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_8",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R2_9",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R2_9",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_11",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_11",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_12",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_12",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_13",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_13",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_14",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_14",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_15",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_15",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_16",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_16",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_17",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_17",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_18",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_18",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_6",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_6",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_7",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_7",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_8",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_8",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R3_9",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R3_9",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_11",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_11",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_12",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_12",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_13",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_13",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_14",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_14",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_15",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_15",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_16",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_16",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_17",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_17",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_18",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_18",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_6",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_6",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_7",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_7",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_8",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_8",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immortal Divine Weapon Chest R4_9",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神兵宝箱R4_9",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Focus Ring",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "专注戒指",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Primary weapon reload speed increased by 100%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器换弹速度提升100%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase primary weapon fire rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器提升射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Primary weapon magazine capacity increased by 20 rounds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器载弹量提升20颗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Trading House Fee Waiver Coupon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "交易行免单券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Humanoid Disguise",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "人形伪装",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Today’s Spending Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "今日消费排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NZ Points Spent Today",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "今日消费的逆战点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Today’s EXP Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "今日经验排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EXP Earned Today",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "今日获得的经验值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gifted by Others",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "他人赠予",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mission Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "任务排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "休憩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "High Quality",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "优质",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Legendary",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "传奇",
+    "source_occurrences_in_v155": 2
+  }
+]

@@ -1,0 +1,667 @@
+[
+  {
+    "english": "Damage-to-gold conversion increased by 10%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伤害转化金币提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "低级头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Defense Battle Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "保卫战排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Tower Defense",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "僵尸塔防",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Hunt Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "僵尸猎场排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Slaying Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "僵尸猎杀排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Slaying Total Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "僵尸猎杀累积得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Realm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "僵尸秘境",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Training Level",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "僵尸训练关",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Aura Base Class",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光环基类",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Aura Fire Rate Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光环射速的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Aura Critical Chance Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光环暴击率的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Aura Movement Speed Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光环移动速度的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Aura Automatic Healing Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光环自动回血的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ray Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光线手雷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ray Gun",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光线枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Free Revival Coin",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "免费复活币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Exchange Coupon*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "兑换券*1",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All players lose 1% health;---Active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全员生命降低1%；---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All-Purpose Aura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全效光环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Public Epic Set - Primary Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全民史诗套-主武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Public Epic Set - Secondary Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全民史诗套-副武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Public Epic Set - Throwable Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全民史诗套-投掷武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Public Epic Set - Melee Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全民史诗套-近战武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All Zombie Hunt maps, Collective attack damage increased by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全猎场,联合体攻击伤害提升20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Other",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "其它",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pawn",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "典当",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Assaulter Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冲锋手排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the cost of refreshing skills",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "减少刷新技能的花费",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce revival wait time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "减少复活等待时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce skill CD time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "减少技能CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Movement speed increased by 60% when switching to a grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "切换到手雷移动速度增加60%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After switching weapons, refill the current weapon’s front magazine.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "切换武器后，补满当前武器前置弹夹。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary Weapon - Small Repeating Crossbow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器-小型连弩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary Weapon - Small Repeating Crossbow Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器-小型连弩碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Double the secondary weapon front magazine ammunition",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器前置弹夹子弹数翻倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Restore 2 rounds on a secondary weapon headshot",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器命中头部，恢复2颗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary weapon fire rate increased by 50%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器射速提升50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary weapon reload speed increased by 100%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器换弹速度提升100%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase secondary weapon fire rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器提升射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary weapon critical chance increased by 60%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器暴击率提高60%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary weapon magazine capacity increased by 3 rounds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器载弹量提升3颗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gatling Gun",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加特林",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gatling Gun (30 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加特林（30天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gatling Gun (7 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加特林（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Healing Aura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加血光环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Healing Aura Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加血光环组件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Speed Aura Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加速光环组件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Motion Sensor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "动作感应仪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Upgrade Orange Armament",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "升级橙色武装",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mark Badge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "印记徽章",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mark EXP",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "印记经验",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Double-Edged Long Blade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "双刃长刀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Anti-Detection Device",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "反侦测仪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受伤减免提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage reduction to $num1$%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受伤减免提高至$num1$%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage taken reduced by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受到伤害降低20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage taken reduced by 20%---Active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受到伤害降低20%---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage taken reduced by 50%---Active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受到伤害降低50%---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Healing received increased by 100%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受到治疗效果提升100%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mutant Legion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变异军团",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mutation Battle Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变异战排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mutation Battle Total Kills",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变异战累计杀敌数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mutation Frenzy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变异狂潮",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Transforming Arm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变形手臂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transforming Arm - Gilded",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变形手臂鎏金版",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Transformation Guide",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身指引",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summon Companion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "召唤宝宝",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Maximum stored right-click charges +$num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可积攒的右键储存数量+$num1$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Epic Set Pet",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "史诗套宠物",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Epic Set Pet Skin",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "史诗套宠物换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Epic Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "史诗碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Epic Fragment*10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "史诗碎片*10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Epic Fragment*5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "史诗碎片*5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Right-Click Unlock Card A",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "右键解锁卡A",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Right-Click Unlock Card B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "右键解锁卡B",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Team Morale increases attack speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "团队士气增加攻速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Morale increases critical chance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "团队士气增加暴击率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Siege Battle All-Time High Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "围剿战历史最高得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Siege Battle Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "围剿战排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Earthquake",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "地震",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ground Movement Speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "地面移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tank Battle Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坦克战排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tank Battle Total Kills",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坦克战累计杀敌数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tank Siege Battle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坦克攻城战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tower Defense All-Time High Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "塔防战历史最高得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tower Defense Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "塔防战排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tower Defense Honor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "塔防荣誉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase front magazine capacity by 100",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加100前置弹夹上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase aura duration; has CD",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加光环持续时间 有CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase permanent refresh count",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加永久刷新次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Double health on revival",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "复活生命值翻倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summer Limited Exchange Coupon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夏日限定兑换券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summer Limited Exchange Coupon Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夏日限定兑换券碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In City of Nightfall, gold gain increased by 10%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜阑之都内,金币增长提升10%",
+    "source_occurrences_in_v155": 1
+  }
+]

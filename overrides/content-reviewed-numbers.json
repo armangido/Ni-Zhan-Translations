@@ -765,8 +765,8 @@
     "source": "在机甲战中处于人类阵营在毁灭前的最后两秒内消灭机甲"
   },
   {
-    "english": "Win 10 Mech matches with over 15,000 HP remaining while piloting a mech",
-    "reason": "Over 15,000 HP and ten victories retained; comma formatting and order differ.",
+    "english": "Win 10 Mech matches while piloting a mech and keeping HP at or above 15,000.",
+    "reason": "At least 15,000 HP and ten victories retained; comma formatting and order differ.",
     "source": "在机甲战中操作机甲时保持血量在15000点以上并获得最终胜利，累积达成10次"
   },
   {
@@ -960,8 +960,8 @@
     "source": "拥有着倒转时空力量的神奇手环，在PVE模式下，当玩家血量降低至40%时，一次性恢复前10s中损失血量的50%，冷却时间150s。“如果时光倒流，你是否会赢下一切？”"
   },
   {
-    "english": "In the new ranked mode, maintain a K/D ratio above 1.5 after reaching over 2000 kills.",
-    "reason": "Over 2000 kills and K/D above 1.5 retained.",
+    "english": "In the new ranked mode, maintain a K/D ratio above 1.5 after reaching at least 2000 kills.",
+    "reason": "At least 2000 kills and K/D above 1.5 retained; the numeric order differs.",
     "source": "新排位赛中在杀敌数在达到2000人以上时，K/D比率高于1.5"
   },
   {

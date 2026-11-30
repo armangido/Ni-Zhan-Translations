@@ -1,0 +1,51 @@
+[
+  {
+    "english": "Variable Attendant - Exclusive Weapon Crate +1",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "变量侍者专属武器箱+1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Celestial",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天极",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Own the full Celestial Radiance series of epic weapons and the epic pet Mystic Radiance, and obtain 5 Ephemeral Spirit Creatures to activate the Z key function. During a match, press Z to use 【Shared Abyss】.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "拥有天耀系列全套史诗武器及史诗宠物玄耀灵汐后、同时获得5个蜉灵生物可激活Z键功能；局内主动按Z键释放【蜉生共渊】技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Own the complete Mountain and Sea epic set and epic pet, and embed four jade pendants to activate the Z key function. During a match, press Z to use 【Four Spirits Guard the World】.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "拥有山海系列全套史诗套及史诗宠物后，同时镶嵌四个玉佩，可激活Z键功能；局内主动按Z键主动释放【四灵镇世】技能；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Own the complete Star Ring series of epic weapons and the epic pet Yaoguang Spirit, and embed four core devices to activate the Z key function. During a match, press Z to use 【Star Orbit Protection】.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "拥有星寰系列全套史诗武器及史诗宠物瑶光灵仙后、同时镶嵌四个核心装置可激活Z键功能;局内主动按Z键主动释放【星轨庇护】技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate the new T+6: Ancient Gold Resonance: A weapon from the previous era shines anew in this era, lighting up the sky.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "激活全新T+6：铄古鸣金：上个纪元的武器，在这个纪元重焕光芒，照亮天空。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Scorpion Lizard",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "蝎虎",
+    "source_occurrences_in_v155": 1
+  }
+]

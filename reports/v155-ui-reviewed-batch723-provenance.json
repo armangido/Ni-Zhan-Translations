@@ -1,0 +1,387 @@
+[
+  {
+    "english": "Ladder Battle Power Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天梯战力排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Lost Town, movement speed increased by 8%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "失落小镇内,移动速度提升8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Helmet Upgrade - Low Tier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "头盔升级-低阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Contract",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "契约",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Goddess Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女神祝福",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Defense",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "守御",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Left Click - Sweet Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "左键·甜饮",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Left Click - Spicy Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "左键·辣饮",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Greatsword Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巨剑背包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Greatsword Backpack Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巨剑背包碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful Weapon Switch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强力换枪",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Powerful Flash Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强闪手雷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gunslinger Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快枪手排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Moving Angel",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有动天使",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Thousand-Feather Screen",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有千羽屏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Transforming Arm!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有变形手臂！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Holy Wing Phantom Duo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有圣翼魅影双姝",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Nether Phantom Sephilia",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有幽冥魅影塞菲莉娅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Space-Time Liluka-Radiance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有时空之莉露卡-耀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Starlight Cannon Magazine - Acceleration Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有星光炮弹匣-加速升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Starlight Cannon Magazine - Reinforcement Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有星光炮弹匣-强固升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Starlight Cannon Magazine - Air Wall Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有星光炮弹匣-空气墙升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Crystal Frost Fury",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有晶能寒天之怒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Crystal Void Mask-True White",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有晶能虚空假面-真我白",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Scholar Ningning-Radiance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有智识学者宁宁-耀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Vermilion Bird - Dragon Boat Festival!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有朱雀-端午！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Arctic Ice God - Gilded!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有极寒冰神-鎏金！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Dream Butterfly Ring",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有梦蝶幻戒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Desert Eagle - Infernal King!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有沙鹰-狱火之王！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Electromagnetic Cannon - Gilded!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有电磁加农炮-鎏金！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Electromagnetic Twin Blades - Gilded!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有电磁双刀-鎏金！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Electromagnetic Gun - Gilded!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有电磁枪-鎏金！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Electromagnetic Arm - Gilded!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有电磁臂-鎏金！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Holy-Crowned Belfiel",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有神冕圣翼贝露菲尔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Parting Fan",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有离合扇",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Jingjue Beast God",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有精绝兽神",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Crimson Feather",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有绯羽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Blue Feather Fan Duo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有蓝羽玄扇双姝",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Void Mask",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有虚空假面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Black-Gold Arbiter",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有黑金仲裁者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have Dragon Soul Seal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有龙魂之印",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Palm Chess Capture",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "手心夺棋",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Charm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "挂饰",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Gravedigger Character",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "掘墓者角色",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hold out until reinforcements arrive",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "支持到援军抵达",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heart Medicine",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "救心剂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Year Silhouette Pack A",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新年剪影礼包A",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Year Silhouette Pack B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新年剪影礼包B",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Year Paper-Cut Pack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新年剪纸礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spring Festival Coin*2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新春庆典币*2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Season Chat Bubble",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新赛季气泡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Square Shield Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "方盾背包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Square Shield Backpack Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "方盾背包碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Flag duration increased to 15s",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "旗帜持续时间增加至15s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "No Escape",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无路可逃",
+    "source_occurrences_in_v155": 2
+  }
+]

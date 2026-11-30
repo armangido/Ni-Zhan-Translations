@@ -1,0 +1,23 @@
+[
+  {
+    "english": "Shotgun form — Soul Hunt Altar\\nHold right-click to deploy a Soul Hunt collector. Release right-click to drop it into the target area, launching nearby enemies and releasing the continuously burning 【Soul Hunt Flame Tide】.\\nThe flame tide deals continuous soul damage and applies 【Soul Hunt Mark】. When marked targets are hit by shotgun attacks, soul absorption becomes more efficient and grants the benefit of 1 additional effective pellet.\\nElites and Bosses also enter 【Soul-Rending Suppression】 for a time, granting additional effective pellet benefits when hit by shotgun attacks.\\nEnemies killed during Soul Hunt Flame Tide become soul energy. The more souls collected, the more cooldown time is returned when the skill ends.\\n     \\nSniper form — Soul Judgment Boundary\\nFire Judgment Light, dealing soul damage and creating a persistent 【Judgment Lock Field】. The field continuously pursues the locked target and marks it for judgment. Hitting that target with 【Holy Judgment Declaration】 during this time always counts as weak-point damage. Higher-tier Spirit Rounds can further enhance the judgment effect.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "霰弹形态——猎魂圣坛\\n按住右键部署猎魂收集装置。松开右键后，装置坠落至目标区域，击飞周围敌人并释放持续燃烧的【猎魂焰潮】。\\n焰潮持续造成魂伤并附加【猎魂印】，被标记目标受到霰弹攻击时：吸魂效率提高，且额外获得1枚有效弹丸收益。\\n精英与Boss额外进入【裂魂压制】状态：持续一定时间，受到霰弹攻击时额外获得有效弹丸收益。\\n猎魂焰潮期间击杀的敌人将转化为灵魂能量。收集的灵魂越多，技能结束时返还的冷却时间越高。\\n     \\n狙击形态——裁魂定界\\n发射裁决之光，对目标造成魂伤并展开持续存在的【裁决锁界】。锁界会持续追击锁定目标，并将其标记为审判对象。期间使用【圣裁宣告】命中该目标时，将统一按弱点伤害结算。高阶灵序弹可进一步强化裁决效果。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shotgun form — Hunting Manifestation\\nSummon an angelic manifestation to the battlefield to assist in attacking enemies. It automatically pursues high-threat targets and strikes with holy spears. When the duration ends, the angel falls onto the battlefield, dealing finishing damage to enemies in the area. It can execute Bosses below 5% health.\\n       \\nSniper form — Holy Ark Tribunal\\nSummon an angelic manifestation to establish a tribunal and place the target on the final judgment list. It continuously attacks around the target to suppress it. If the target is executed, the tribunal automatically turns to another high-threat target. It can execute Bosses below 5% health.\\n       \\nWhile the skill is active, left-click hits on any target grant 1 stack of 【Soul Judgment Mark】, and skill damage grants 1 additional stack. Triggered when using F: after releasing the Soul Box, all 【Soul Judgment Marks】 become additional manifestation execution damage. More marks grant more additional executions, sustaining high-frequency suppression attacks on the target.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "霰弹形态——追猎法相\\n召唤天使法相降临战场，持续协助攻击敌人。法相会自动追猎高威胁目标并降下圣枪打击。持续时间结束时，天使坠落战场，对范围内敌人造成终结伤害。可斩杀 5% 血量以下 Boss。\\n       \\n狙击形态——圣柜裁庭\\n召唤天使法相展开裁庭，将目标列入最终审判名单。法相会持续围绕目标发动压制攻击。若目标被处决，裁庭将自动转向新的高威胁单位。可斩杀 5% 血量以下 Boss。\\n       \\n技能持续期间，左键命中任意目标可获得1层【裁魂刻印】，技能造成伤害时可额外获得1层，释放F时触发:释放魂匣后，将全部【裁魂刻印】化作法相追加处刑伤害，刻印越多，追加处刑次数越多，持续对目标进行高频压制攻击。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shotgun form — Soul Anchor Hunt\\nDeploy a 【Soul Hunt Anchor】 in the target area. Every 1 second it emits a 【Soul Hunt Flame Tide】, immediately dealing area soul damage and leaving a 【Soul Hunt Scorching Path】 on the ground. Every 0.5 seconds, the path deals continuous soul damage to enemies in range and applies 【Soul Hunt Mark】. A shotgun left-click hit on a marked target triggers an additional 【Holy Judgment Nail Strike】.\\n       \\nSniper form — Shattered Boundary Hunt\\nFire Judgment Light, dealing judgment damage on hit. If the attack kills its target, 【Soul Hunt Flame Tide】 spreads outward from the target and the skill cooldown refreshes. Once activated, the next several 【Spirit Rounds】 additionally trigger 【Shattered Boundary Judgment】: each hit deals increased damage and adds one 【Holy Judgment Nail Strike】.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "霰弹形态——魂锚猎阵\\n在目标区域释放一个【猎魂锚点】。锚点每隔1秒向周围发射【猎魂焰潮】，立即造成一次范围魂伤并在地面残留【猎魂灼径】。灼径每0.5秒对范围内敌人造成持续魂伤并附加【猎魂印】。使用霰弹左键命中带有【猎魂印】的目标时，会追加一次【圣裁钉击】。\\n       \\n狙击形态——碎界追猎\\n发射裁决之光，命中时造成裁决伤害。若该次攻击造成击杀，则以目标为原点向四周扩散【猎魂焰潮】并刷新技能冷却时间。技能开启后，后续数发【灵序弹】将额外触发【界碎裁决】：每次命中伤害额外提升，并追加一次【圣裁钉击】。",
+    "source_occurrences_in_v155": 1
+  }
+]
