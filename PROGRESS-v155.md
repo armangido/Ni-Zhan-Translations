@@ -1203,3 +1203,9 @@ The original handoff remains the scope and safety reference.
 - Reviewed **30** UI messages (30 occurrences) and **143** exact numeric parameter comments (291 occurrences). The original queue has **7,709 accepted / 12,048 remaining**, including 97 format holds. See `reports/v155-review-batch211-coverage.json`.
 - The 30 UI messages are not staged by the current writers: batch 209's staging manifest matches batch 208. Independent comparison of the numeric batches found exactly 133 and 158 staged line changes, preserving numeric parameters.
 - All 382 TGame originals round-tripped during packing; all 215 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch211-20261130/`, uninstalled and not gameplay tested.
+
+## Batches 212–215 — numeric parameters and UI text (30 November 2026)
+
+- Reviewed **196** numeric parameter sources (233 occurrences) and **18** UI messages (18 occurrences). The original queue has **7,923 accepted / 11,834 remaining**, including 97 format holds. See `reports/v155-review-batch215-coverage.json`.
+- Independent comparisons found exactly 106, 60 and 67 staged line changes in the numeric batches, preserving numeric parameters. Batch 214's 18 UI messages are not staged by current writers; its staging manifest matches batch 213.
+- All 382 TGame originals round-tripped during packing; all 217 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch215-20261130/`, uninstalled and not gameplay tested.

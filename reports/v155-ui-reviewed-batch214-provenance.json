@@ -1,0 +1,128 @@
+[
+  {
+    "english": "Using the T+6 skill grants 13% increased damage for 6S and restores full health.\\nUsing the T+6 skill increases movement speed for 7S.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T+6释放技能可获得13%增伤，持续6S，同时恢复满血状态\\nT+6释放技能获得移速提升，持续7S",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Using the T+6 skill increases Divine Arsenal AOE damage by 10%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T+6释放技能提升神武宝库AOE伤害10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On your next match clear, receive a level 3 Ice Element Scroll*3 days or a level 3 Wind Element Scroll*3 days. The blessing ends after receiving the scroll.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下一次通关对局时，可获得3级冰元素卷轴*3天 或 3级风元素卷轴*3天，获取卷轴后庇佑消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On your next match clear, receive a level 4 Ice Element Scroll*3 days or a level 4 Wind Element Scroll*3 days. The blessing ends after receiving the scroll.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下一次通关对局时，可获得4级冰元素卷轴*3天 或 4级风元素卷轴*3天，获取卷轴后庇佑消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On your next match clear, receive a level 5 Ice Element Scroll*3 days or a level 5 Wind Element Scroll*3 days. The blessing ends after receiving the scroll.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下一次通关对局时，可获得5级冰元素卷轴*3天 或 5级风元素卷轴*3天，获取卷轴后庇佑消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embed 4 or more spirits outside a match to switch linked equipment at any time in the match (press 1 or ALT+1-7 to switch).",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌满4个精魄以及以上，则可以在局内随时连携切换（按1切换或者ALT+1-7切换）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embed 4 or more spirits outside a match to switch linked equipment at any time in the match (press 1 or ALT+1-7 to switch). Switching also adds the corresponding floating cannon function.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌满4个精魄以及以上，则可以在局内随时连携切换（按1切换或者ALT+1-7切换）。切换后同时附加对应浮游炮功能。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each BOSS memory unlocked adds 5 all-element attack in Abyss Secret Realm, up to 20.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每解锁一个BOSS记忆，可增加5点深渊秘境全元素攻击力，最高增加20点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Because the rare prize pool has been removed, your Armory's rare item fragments*$num1$ have been automatically converted into equivalent Exceptional Fragments*$num2$ (rounded up). Check your Armory.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "由于稀有奖池下架，您仓库内的稀有道具碎片*$num1$，已自动兑换为等价卓越碎片*$num2$(已向上取整)，请前往仓库查看",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Because the rare prize pool has been removed, your Armory's rare item fragments*$num1$ have been automatically converted into equivalent Exceptional Fragments*$num3$ (rounded up). Check your Armory.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "由于稀有奖池下架，您仓库内的稀有道具碎片*$num1$，已自动兑换为等价卓越碎片*$num3$(已向上取整)，请前往仓库查看",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gain 1 instant respawn after death. After respawning, movement speed and fire rate +30% for 3 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获得1次死亡复活免等待，复活后移速和射速+30%，持续3秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Below 30% health, trigger a rage state that increases damage for 5S. Cooldown: 120S.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "血量低于30%触发狂暴状态，提升伤害，持续5S，冷却时间120S",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embed all 4 jade pendants to greatly improve epic weapon functions.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "镶嵌满4个玉佩，史诗武器功能有大幅提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Defense state maximum stacks increased to 10.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，最高叠加层数提高，10层。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Defense state maximum stacks increased to 2.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，最高叠加层数提高，2层。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Defense state maximum stacks increased to 4.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，最高叠加层数提高，4层。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Defense state maximum stacks increased to 6.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，最高叠加层数提高，6层。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Defense state maximum stacks increased to 8.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，最高叠加层数提高，8层。",
+    "source_occurrences_in_v155": 1
+  }
+]

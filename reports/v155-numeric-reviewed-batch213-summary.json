@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 51
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 51,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 51,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "2085cefda2127ea4a28d87e472746def300c7b856fbff92f1dc51bef25fa41c7",
+  "terms_in_lexicon": 53,
+  "top_comment_counts": {
+    "1个核心增伤": 1,
+    "伤害百分比升级": 1,
+    "冰冻星球普攻命中伤害降低1%": 1,
+    "判定可否连接的频率": 1,
+    "单次回血量[最大生命百分比": 1,
+    "吸血百分比（1%）": 1,
+    "塔防伤害缩放系数": 1,
+    "天赋2每层buff的增伤（百分比）": 1,
+    "概率百分比": 1,
+    "每次回血的最大血量百分比": 1,
+    "每次增加的攻击倍率": 1,
+    "玩家量子态移速降低2%": 1,
+    "眩晕百分比": 1,
+    "站立散发最小值": 1,
+    "腰带移动速度加成": 1,
+    "落雷概率百分比": 1,
+    "超限状态持续时间缩短0%": 1,
+    "配合模型材质初始点偏移": 1,
+    "降低的攻击倍率": 1,
+    "额外获得金币百分比": 1
+  },
+  "total_source_occurrences": 60,
+  "version": "v155"
+}

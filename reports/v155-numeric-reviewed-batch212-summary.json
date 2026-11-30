@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 78
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 78,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 78,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "39da6a7b9866bedc21b09fa1a3593e1aa9a7eb7be536423181eb0b1876c919ef",
+  "terms_in_lexicon": 78,
+  "top_comment_counts": {
+    "/ 二段移速": 1,
+    "V键移速": 1,
+    "初始角度,负值为向下发射，正值向上": 1,
+    "剑朝下出生位置": 1,
+    "变动值 0为在区域外1为在区域内": 1,
+    "复仇之力最小值": 1,
+    "天赋4神兽伤害降低": 1,
+    "射击速度": 1,
+    "扩散高度 - 低": 1,
+    "扩散高度 - 高": 1,
+    "普通伤害百分比  1级": 1,
+    "玩家pawn向前生成水龙卷的距离": 1,
+    "用来判断是否在下层的z轴值": 1,
+    "警示区通用偏移Z轴": 1,
+    "调整警示区及石头水晶的高度": 1,
+    "非弱点伤害百分比": 1,
+    "首个偏移角": 1,
+    "高度1预警高度": 1,
+    "高度2预警高度": 1,
+    "高度3预警高度": 1
+  },
+  "total_source_occurrences": 106,
+  "version": "v155"
+}
