@@ -1,0 +1,597 @@
+[
+  {
+    "english": "50;Incendiary projectile",
+    "exact_comment_source": "燃烧弹",
+    "method": "curated_parameter_comment",
+    "source": "50;燃烧弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Residue damage after rage",
+    "exact_comment_source": "狂暴后残留物伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50;狂暴后残留物伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Rage form laser thickness radius",
+    "exact_comment_source": "狂暴形态激光多粗 半径",
+    "method": "curated_parameter_comment",
+    "source": "50;狂暴形态激光多粗 半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Sniper right-click missile left offset",
+    "exact_comment_source": "狙击右键导弹左侧偏移",
+    "method": "curated_parameter_comment",
+    "source": "50;狙击右键导弹左侧偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Score multiplier when player is killed",
+    "exact_comment_source": "玩家被击杀的得分倍数",
+    "method": "curated_parameter_comment",
+    "source": "50;玩家被击杀的得分倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Spawn position height",
+    "exact_comment_source": "生成位置多高",
+    "method": "curated_parameter_comment",
+    "source": "50;生成位置多高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Electric ring spread speed",
+    "exact_comment_source": "电圈扩散速度",
+    "method": "curated_parameter_comment",
+    "source": "50;电圈扩散速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Imprisonment attack count",
+    "exact_comment_source": "禁锢攻击次数",
+    "method": "curated_parameter_comment",
+    "source": "50;禁锢攻击次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Light Shields required for one permanent shield at 43 stars",
+    "exact_comment_source": "积攒多少个光盾给一个永久43星",
+    "method": "curated_parameter_comment",
+    "source": "50;积攒多少个光盾给一个永久43星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Movement multiplier",
+    "exact_comment_source": "移动的倍率",
+    "method": "curated_parameter_comment",
+    "source": "50;移动的倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;First-stage damage sword aura spawn height relative to player",
+    "exact_comment_source": "第一段伤害剑气生成相对玩家高度",
+    "method": "curated_parameter_comment",
+    "source": "50;第一段伤害剑气生成相对玩家高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Arrow rain damage  charged arrow rain attack",
+    "exact_comment_source": "箭雨伤害  蓄力箭雨攻击",
+    "method": "curated_parameter_comment",
+    "source": "50;箭雨伤害  蓄力箭雨攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Mucus projectile explosion damage",
+    "exact_comment_source": "粘液弹爆炸伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50;粘液弹爆炸伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Player backward offset after synergy",
+    "exact_comment_source": "联动后玩家后移偏移",
+    "method": "curated_parameter_comment",
+    "source": "50;联动后玩家后移偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Energy orb damage",
+    "exact_comment_source": "能量球伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50;能量球伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Energy orb damage radius",
+    "exact_comment_source": "能量球伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "50;能量球伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Landing area radius",
+    "exact_comment_source": "落点范围半径",
+    "method": "curated_parameter_comment",
+    "source": "50;落点范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Virtual Empress height relative to character",
+    "exact_comment_source": "虚拟女帝距离人物的高度",
+    "method": "curated_parameter_comment",
+    "source": "50;虚拟女帝距离人物的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Piercing projectile",
+    "exact_comment_source": "贯穿弹",
+    "method": "curated_parameter_comment",
+    "source": "50;贯穿弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Initial damage range",
+    "exact_comment_source": "起始伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "50;起始伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Energy required to reach phase one",
+    "exact_comment_source": "达到第一阶段的能量值",
+    "method": "curated_parameter_comment",
+    "source": "50;达到第一阶段的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Melee monster",
+    "exact_comment_source": "近战怪",
+    "method": "curated_parameter_comment",
+    "source": "50;近战怪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Tracking projectile damage range",
+    "exact_comment_source": "追踪弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "50;追踪弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Except Zombie Hunt",
+    "exact_comment_source": "除猎场以外",
+    "method": "curated_parameter_comment",
+    "source": "50;除猎场以外",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "512;//Storm Fist attack distance",
+    "exact_comment_source": "风暴拳攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "512;//风暴拳攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "512;Distance to maximum slow",
+    "exact_comment_source": "到达最大减速的距离",
+    "method": "curated_parameter_comment",
+    "source": "512;到达最大减速的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "512;Chain radius",
+    "exact_comment_source": "连锁半径",
+    "method": "curated_parameter_comment",
+    "source": "512;连锁半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "512;Chain lightning search radius",
+    "exact_comment_source": "闪电链搜索半径",
+    "method": "curated_parameter_comment",
+    "source": "512;闪电链搜索半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "520;Indoor starship spawn height below ceiling",
+    "exact_comment_source": "室内场景星舰生成位置距离顶棚的高度",
+    "method": "curated_parameter_comment",
+    "source": "520;室内场景星舰生成位置距离顶棚的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "525000;V skill connection total damage",
+    "exact_comment_source": "V技能连线总伤害",
+    "method": "curated_parameter_comment",
+    "source": "525000;V技能连线总伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "53;Cooldown reduction time",
+    "exact_comment_source": "减少CD的时间",
+    "method": "curated_parameter_comment",
+    "source": "53;减少CD的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "546000;Attack damage against shield covering Boss",
+    "exact_comment_source": "罩住Boss的攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "546000;罩住Boss的攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5500;      //Basic shell speed",
+    "exact_comment_source": "初级炮弹速度",
+    "method": "curated_parameter_comment",
+    "source": "5500;      //初级炮弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5500;Gamma contamination damage",
+    "exact_comment_source": "伽马污染伤害",
+    "method": "curated_parameter_comment",
+    "source": "5500;伽马污染伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "550;//Falling attack damage",
+    "exact_comment_source": "下落攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "550;//下落攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "550;Movement speed while sprinting",
+    "exact_comment_source": "快跑状态下移速",
+    "method": "curated_parameter_comment",
+    "source": "550;快跑状态下移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "560;// V key visual normal movement speed",
+    "exact_comment_source": "V键表现常规移速",
+    "method": "curated_parameter_comment",
+    "source": "560;// V键表现常规移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;\t//Spawn interval for two first-wave tentacles",
+    "exact_comment_source": "触手第一波两个生成间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "5;\t//触手第一波两个生成间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;                         Maximum star positions present (active+passive)",
+    "exact_comment_source": "星位存在的最大数量（主动+被动）",
+    "method": "curated_parameter_comment",
+    "source": "5;                         星位存在的最大数量（主动+被动）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;     // Energy gained per instance",
+    "exact_comment_source": "每次增加能量",
+    "method": "curated_parameter_comment",
+    "source": "5;     // 每次增加能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;    //Basic attack pursuit duration",
+    "exact_comment_source": "普攻追击时间",
+    "method": "curated_parameter_comment",
+    "source": "5;    //普攻追击时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; Do not update wingman position when closer to player than this distance",
+    "exact_comment_source": "僚机与玩家小于此距离 不用更新位置",
+    "method": "curated_parameter_comment",
+    "source": "5; 僚机与玩家小于此距离 不用更新位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; Lingering ground damage area lifetime",
+    "exact_comment_source": "地面残留伤害域存在时间",
+    "method": "curated_parameter_comment",
+    "source": "5; 地面残留伤害域存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; Small black obelisk cooldown",
+    "exact_comment_source": "小黑方碑冷却时间CD",
+    "method": "curated_parameter_comment",
+    "source": "5; 小黑方碑冷却时间CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; Small black obelisk activation duration",
+    "exact_comment_source": "小黑方碑激活持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5; 小黑方碑激活持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;// Stigma Mark duration",
+    "exact_comment_source": "圣痕标记持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;// 圣痕标记持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;// Energy gained by special triangle",
+    "exact_comment_source": "特殊三角形获得能量值",
+    "method": "curated_parameter_comment",
+    "source": "5;// 特殊三角形获得能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;// Limit monster skill healing duration",
+    "exact_comment_source": "限制怪物技能回血时间",
+    "method": "curated_parameter_comment",
+    "source": "5;// 限制怪物技能回血时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;/// Skill duration (seconds)",
+    "exact_comment_source": "/ 技能持续时间（秒）",
+    "method": "curated_parameter_comment",
+    "source": "5;/// 技能持续时间（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Slow duration for 1 stack",
+    "exact_comment_source": "1层减速时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//1层减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//26 stars, Thunderstorm Paralysis maximum stacks",
+    "exact_comment_source": "26星，雷暴麻痹最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;//26星，雷暴麻痹最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//38 stars, Thunder Shield maximum stacks",
+    "exact_comment_source": "38星，雷盾的最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;//38星，雷盾的最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//41 stars, Thunder Shield stacks gained after using T+6",
+    "exact_comment_source": "41星，使用T+6后增加的雷盾层数",
+    "method": "curated_parameter_comment",
+    "source": "5;//41星，使用T+6后增加的雷盾层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//【Song of Ice and Fire Skill】maximum stacks",
+    "exact_comment_source": "【冰火之歌技能】最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;//【冰火之歌技能】最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Mission monster-kill target",
+    "exact_comment_source": "任务杀怪目标",
+    "method": "curated_parameter_comment",
+    "source": "5;//任务杀怪目标",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//State switch cooldown",
+    "exact_comment_source": "切换状态CD",
+    "method": "curated_parameter_comment",
+    "source": "5;//切换状态CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Spawn insects after X hits",
+    "exact_comment_source": "受击X次生成虫子",
+    "method": "curated_parameter_comment",
+    "source": "5;//受击X次生成虫子",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Summoned train loop animation count",
+    "exact_comment_source": "召唤列车loop动画次数",
+    "method": "curated_parameter_comment",
+    "source": "5;//召唤列车loop动画次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Treasure-spitting hook invulnerability duration",
+    "exact_comment_source": "吐宝钩锁无敌时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//吐宝钩锁无敌时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Maximum uses per tower defense match",
+    "exact_comment_source": "塔防单局最多使用次数",
+    "method": "curated_parameter_comment",
+    "source": "5;//塔防单局最多使用次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Light matter count for filling black fog",
+    "exact_comment_source": "填充黑雾光物质数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//填充黑雾光物质数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Conductive Mark duration",
+    "exact_comment_source": "导电标记持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//导电标记持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Maximum Little Fire Dragon count",
+    "exact_comment_source": "小火龙最大个数",
+    "method": "curated_parameter_comment",
+    "source": "5;//小火龙最大个数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Little Fire Dragon lifetime",
+    "exact_comment_source": "小火龙生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;//小火龙生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Delayed death time",
+    "exact_comment_source": "延迟死亡时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//延迟死亡时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Small obelisk delayed activation time",
+    "exact_comment_source": "延迟激活小方尖碑时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//延迟激活小方尖碑时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Skill field duration",
+    "exact_comment_source": "技能领域持续时长",
+    "method": "curated_parameter_comment",
+    "source": "5;//技能领域持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Rebirth Field revive cooldown",
+    "exact_comment_source": "新生领域复活CD",
+    "method": "curated_parameter_comment",
+    "source": "5;//新生领域复活CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Dark Space successful interaction healing",
+    "exact_comment_source": "暗空间交互成功加血",
+    "method": "curated_parameter_comment",
+    "source": "5;//暗空间交互成功加血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Dark Space failure health loss",
+    "exact_comment_source": "暗空间失败减血",
+    "method": "curated_parameter_comment",
+    "source": "5;//暗空间失败减血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Residue duration",
+    "exact_comment_source": "残留持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//残留持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Grant Y extra water droplets per X collected, X",
+    "exact_comment_source": "每获取X个则多给Y个水珠 X",
+    "method": "curated_parameter_comment",
+    "source": "5;//每获取X个则多给Y个水珠 X",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Magic circle count",
+    "exact_comment_source": "法阵数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//法阵数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Burn damage hitbox duration",
+    "exact_comment_source": "灼烧伤害盒持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//灼烧伤害盒持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Hunt effect maximum stacks",
+    "exact_comment_source": "猎杀效果最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;//猎杀效果最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Lifetime (including stationary duration)",
+    "exact_comment_source": "生命周期(包含原地持续时间)",
+    "method": "curated_parameter_comment",
+    "source": "5;//生命周期(包含原地持续时间)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Lifetime includes stationary duration",
+    "exact_comment_source": "生命周期包含原地持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//生命周期包含原地持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Light orb spawn count",
+    "exact_comment_source": "生成光球数",
+    "method": "curated_parameter_comment",
+    "source": "5;//生成光球数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Straight punch crystal count",
+    "exact_comment_source": "直拳水晶数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//直拳水晶数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Endpoint posts",
+    "exact_comment_source": "终点梅花桩",
+    "method": "curated_parameter_comment",
+    "source": "5;//终点梅花桩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Maximum corrosion stacks",
+    "exact_comment_source": "腐蚀最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;//腐蚀最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Bat swarm minimum health",
+    "exact_comment_source": "蝙蝠群生命最小值",
+    "method": "curated_parameter_comment",
+    "source": "5;//蝙蝠群生命最小值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Electrocution duration",
+    "exact_comment_source": "触电时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//触电时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Super waterspout lifetime.",
+    "exact_comment_source": "超级水龙卷生命周期.",
+    "method": "curated_parameter_comment",
+    "source": "5;//超级水龙卷生命周期.",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Dark matter conversion count",
+    "exact_comment_source": "转换黑暗物质数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//转换黑暗物质数量",
+    "source_occurrences_in_v155": 1
+  }
+]

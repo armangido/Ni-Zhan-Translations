@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 87
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 87,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 87,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "955f1445118fcffc4ad31002bf1c7d16d4ffa4ade8220c1974a8f55eef6900f9",
+  "terms_in_lexicon": 87,
+  "top_comment_counts": {
+    "0层以上的伤害间隔": 1,
+    "二段V技能播放人物前摇时间": 1,
+    "冰霜三费_极寒力场持续时间": 1,
+    "浮游炮剩余数量": 1,
+    "爆发后冰锥新目标数": 1,
+    "爆头伤害缩放": 1,
+    "玩家不可动时间": 1,
+    "玩家按AD的次数": 1,
+    "直线落点数量": 1,
+    "积攒球速度": 1,
+    "结晶锥攻击人数": 1,
+    "翅膀联动最大储存冲刺次数": 1,
+    "能量碎片被击碎生成能量弹数量": 1,
+    "触发攻速技能的品质": 1,
+    "释放V技能所需层数": 1,
+    "间隔时间": 1,
+    "陨石暴击cd时间": 1,
+    "需要操作的雕像数量": 1,
+    "鲨鱼数量": 1,
+    "黑屏时间": 1
+  },
+  "total_source_occurrences": 87,
+  "version": "v155"
+}

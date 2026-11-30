@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 96
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 96,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 96,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "9d711209bd0abbd5c221713066ad5b3eb613a17b1c44cefa23249f5fe22fc6cf",
+  "terms_in_lexicon": 96,
+  "top_comment_counts": {
+    "/* 左键射弹伤害半径 */": 1,
+    "V技能时左键射弹生成范围": 1,
+    "二次跳跃的效果2岩石-半径": 1,
+    "二段攻击的伤害值 float": 1,
+    "冲击音波速度": 1,
+    "冲锋距离": 1,
+    "判断玩家数量半径": 1,
+    "半径(Boss中心点)1": 1,
+    "右键伤害范围": 1,
+    "拍击伤害盒伤害": 1,
+    "检测区域半径": 1,
+    "残余能量爆炸伤害值": 1,
+    "火焰三费_水平距离（速度）": 1,
+    "石柱控制半径": 1,
+    "空间流动的移动的最小距离": 1,
+    "跑去充能速度": 1,
+    "陨石栅栏攻击范围": 1,
+    "陨石锥连射爆炸伤害值": 1,
+    "预警范围": 1,
+    "飞剑飞行速度": 1
+  },
+  "total_source_occurrences": 96,
+  "version": "v155"
+}

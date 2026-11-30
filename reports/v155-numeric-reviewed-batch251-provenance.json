@@ -1,0 +1,548 @@
+[
+  {
+    "english": "4000;V skill third flying sword damage",
+    "exact_comment_source": "V技能第三把飞剑伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000;V技能第三把飞剑伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Right-click set B damage increase",
+    "exact_comment_source": "右键B套增伤值",
+    "method": "curated_parameter_comment",
+    "source": "4000;右键B套增伤值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Blade damage over time",
+    "exact_comment_source": "叶片持续伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000;叶片持续伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Projectile damage wwww",
+    "exact_comment_source": "射弹伤害wwww",
+    "method": "curated_parameter_comment",
+    "source": "4000;射弹伤害wwww",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Grenade throw maximum speed",
+    "exact_comment_source": "手雷投掷最大速度",
+    "method": "curated_parameter_comment",
+    "source": "4000;手雷投掷最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Zombie Hunt V key tracking projectile flight speed",
+    "exact_comment_source": "猎场V键追踪弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "4000;猎场V键追踪弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Maximum damage accumulated within configured time",
+    "exact_comment_source": "配置时间内累积的最大伤害值",
+    "method": "curated_parameter_comment",
+    "source": "4000;配置时间内累积的最大伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45;//Crossbow bolt endpoint offset",
+    "exact_comment_source": "弩箭终点偏移",
+    "method": "curated_parameter_comment",
+    "source": "45;//弩箭终点偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45;Repair forward sector detection angle",
+    "exact_comment_source": "修理前方检测扇形区域角度",
+    "method": "curated_parameter_comment",
+    "source": "45;修理前方检测扇形区域角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45;Rear angle limit in degrees",
+    "exact_comment_source": "后角度限制度数",
+    "method": "curated_parameter_comment",
+    "source": "45;后角度限制度数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45;Skill cooldown (5 for testing, expected 45)",
+    "exact_comment_source": "技能CD时 （测试为5，预计为45）",
+    "method": "curated_parameter_comment",
+    "source": "45;技能CD时 （测试为5，预计为45）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45;Repair device spawn time",
+    "exact_comment_source": "维修装置刷新时间",
+    "method": "curated_parameter_comment",
+    "source": "45;维修装置刷新时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "46000;Anchor damage per instance",
+    "exact_comment_source": "船锚单次伤害",
+    "method": "curated_parameter_comment",
+    "source": "46000;船锚单次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4600;Anchor curse buff damage per instance",
+    "exact_comment_source": "船锚诅咒buff每次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "4600;船锚诅咒buff每次伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4800.0;Rabbit area damage per instance",
+    "exact_comment_source": "兔子每次的范围伤害",
+    "method": "curated_parameter_comment",
+    "source": "4800.0;兔子每次的范围伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "48000;Sniper projectile damage",
+    "exact_comment_source": "狙击射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "48000;狙击射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4800;//Light tier two_projectile damage",
+    "exact_comment_source": "光二费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4800;//光二费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4800;//Frost tier two_projectile damage",
+    "exact_comment_source": "冰霜二费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4800;//冰霜二费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4800;//Flame tier two_explosive projectile damage",
+    "exact_comment_source": "火焰二费_爆炸射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4800;//火焰二费_爆炸射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4800;//Flame tier two_explosive projectile damage_single",
+    "exact_comment_source": "火焰二费_爆炸射弹伤害_单一",
+    "method": "curated_parameter_comment",
+    "source": "4800;//火焰二费_爆炸射弹伤害_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4800;//Corrosion tier two_projectile damage",
+    "exact_comment_source": "腐蚀二费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4800;//腐蚀二费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4800;//Lightning tier two_projectile damage",
+    "exact_comment_source": "雷二费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "4800;//雷二费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "480;V skill thunder position above",
+    "exact_comment_source": "V技能雷霆上方位置",
+    "method": "curated_parameter_comment",
+    "source": "480;V技能雷霆上方位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "48433;// Maximum damage at full bow draw",
+    "exact_comment_source": "最大伤害，对应拉满弓弦时",
+    "method": "curated_parameter_comment",
+    "source": "48433;// 最大伤害，对应拉满弓弦时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;                   //Missiles fired per volley",
+    "exact_comment_source": "一轮发射导弹的数量",
+    "method": "curated_parameter_comment",
+    "source": "4;                   //一轮发射导弹的数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Chance value -100 means 4%",
+    "exact_comment_source": "-100的概率是4%",
+    "method": "curated_parameter_comment",
+    "source": "4;-100的概率是4%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Phase 1 attack player count",
+    "exact_comment_source": "1阶段攻击人数",
+    "method": "curated_parameter_comment",
+    "source": "4;//1阶段攻击人数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//; Player control duration",
+    "exact_comment_source": ";玩家受控时长",
+    "method": "curated_parameter_comment",
+    "source": "4;//;玩家受控时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Zone A Boss task cattle count",
+    "exact_comment_source": "A区Boss 任务牛数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//A区Boss 任务牛数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//QTE duration",
+    "exact_comment_source": "QTE时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//QTE时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//V skill effect duration per stage",
+    "exact_comment_source": "V技能每段效果持续时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//V技能每段效果持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Damage area duration",
+    "exact_comment_source": "伤害域持续时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//伤害域持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Damage increase damage=base damage*damage increase",
+    "exact_comment_source": "加伤 伤害=原伤害*加伤",
+    "method": "curated_parameter_comment",
+    "source": "4;//加伤 伤害=原伤害*加伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Flying swords summoned",
+    "exact_comment_source": "召唤飞剑数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//召唤飞剑数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Players attacked",
+    "exact_comment_source": "攻击人数",
+    "method": "curated_parameter_comment",
+    "source": "4;//攻击人数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Delay from warning to damage each round",
+    "exact_comment_source": "每轮预警到伤害的延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//每轮预警到伤害的延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Crystal count per crystal barrier wall",
+    "exact_comment_source": "水晶隔离墙每一堵的水晶个数",
+    "method": "curated_parameter_comment",
+    "source": "4;//水晶隔离墙每一堵的水晶个数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Rocket count",
+    "exact_comment_source": "火箭数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//火箭数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Turret firing interval below full energy",
+    "exact_comment_source": "炮台不满能量射击间隔",
+    "method": "curated_parameter_comment",
+    "source": "4;//炮台不满能量射击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Time for player to enter letters",
+    "exact_comment_source": "玩家输入字母的时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//玩家输入字母的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Movement restriction duration",
+    "exact_comment_source": "禁止移动时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//禁止移动时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Wing synergy dash accumulation count",
+    "exact_comment_source": "翅膀联动冲刺积攒数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//翅膀联动冲刺积攒数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Damage to veteran and higher monsters multiplied by 4",
+    "exact_comment_source": "资深以上怪物伤害4倍",
+    "method": "curated_parameter_comment",
+    "source": "4;//资深以上怪物伤害4倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Route count",
+    "exact_comment_source": "路线数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//路线数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Chain duration",
+    "exact_comment_source": "锁链时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//锁链时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Meteor bomb count",
+    "exact_comment_source": "陨石炸弹数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//陨石炸弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Initial green tile count",
+    "exact_comment_source": "首次绿色格子数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//首次绿色格子数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Tornado count",
+    "exact_comment_source": "龙卷数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//龙卷数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;31 stars, maximum Fox Fireballs stored",
+    "exact_comment_source": "31星，狐火球最大存储数量",
+    "method": "curated_parameter_comment",
+    "source": "4;31星，狐火球最大存储数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;31 stars, maximum Lightning Orbs stored",
+    "exact_comment_source": "31星，雷电球最大存储数量",
+    "method": "curated_parameter_comment",
+    "source": "4;31星，雷电球最大存储数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Stacks required for V skill",
+    "exact_comment_source": "V技能所需层数",
+    "method": "curated_parameter_comment",
+    "source": "4;V技能所需层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Marks consumed by V skill",
+    "exact_comment_source": "V技能消耗印记",
+    "method": "curated_parameter_comment",
+    "source": "4;V技能消耗印记",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Phase one right platform break time",
+    "exact_comment_source": "一阶段右平台破碎时间",
+    "method": "curated_parameter_comment",
+    "source": "4;一阶段右平台破碎时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Area indicator posts",
+    "exact_comment_source": "代表区域梅花桩",
+    "method": "curated_parameter_comment",
+    "source": "4;代表区域梅花桩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Repair cooldown",
+    "exact_comment_source": "修理CD",
+    "method": "curated_parameter_comment",
+    "source": "4;修理CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;buff expiration after stopping attacks 1.5s",
+    "exact_comment_source": "停止攻击buff掉落时间 1.5s",
+    "method": "curated_parameter_comment",
+    "source": "4;停止攻击buff掉落时间 1.5s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Light orb storage count nine-piece set",
+    "exact_comment_source": "光球存储数量九件套",
+    "method": "curated_parameter_comment",
+    "source": "4;光球存储数量九件套",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Radiance Mark maximum stacks 41 stars",
+    "exact_comment_source": "光辉印记最大层数41星",
+    "method": "curated_parameter_comment",
+    "source": "4;光辉印记最大层数41星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Slow internal cooldown",
+    "exact_comment_source": "减速内置CD",
+    "method": "curated_parameter_comment",
+    "source": "4;减速内置CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Slow area spread duration",
+    "exact_comment_source": "减速区域扩散时长",
+    "method": "curated_parameter_comment",
+    "source": "4;减速区域扩散时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Time from vortex to first warning area",
+    "exact_comment_source": "出漩涡到出第一个警示区的时间",
+    "method": "curated_parameter_comment",
+    "source": "4;出漩涡到出第一个警示区的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Warning area appearance time",
+    "exact_comment_source": "出预警区时间",
+    "method": "curated_parameter_comment",
+    "source": "4;出预警区时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Scattered axe stay duration after flight",
+    "exact_comment_source": "分散斧子飞行后停留时间",
+    "method": "curated_parameter_comment",
+    "source": "4;分散斧子飞行后停留时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Sword Dance cooldown",
+    "exact_comment_source": "剑舞CD时间",
+    "method": "curated_parameter_comment",
+    "source": "4;剑舞CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Players selectable per half",
+    "exact_comment_source": "半场可选择玩家数量",
+    "method": "curated_parameter_comment",
+    "source": "4;半场可选择玩家数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Maximum accumulated mark stacks",
+    "exact_comment_source": "印记最大积攒层数",
+    "method": "curated_parameter_comment",
+    "source": "4;印记最大积攒层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Right-click shield count 4",
+    "exact_comment_source": "右键护盾个数4",
+    "method": "curated_parameter_comment",
+    "source": "4;右键护盾个数4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Right-click mode burst count",
+    "exact_comment_source": "右键模式连射次数",
+    "method": "curated_parameter_comment",
+    "source": "4;右键模式连射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Maximum right-click synergy wings",
+    "exact_comment_source": "右键联动翅膀最大数",
+    "method": "curated_parameter_comment",
+    "source": "4;右键联动翅膀最大数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Blade count",
+    "exact_comment_source": "叶片数量",
+    "method": "curated_parameter_comment",
+    "source": "4;叶片数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Backward distance",
+    "exact_comment_source": "后退距离",
+    "method": "curated_parameter_comment",
+    "source": "4;后退距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Pull duration",
+    "exact_comment_source": "吸力持续时间",
+    "method": "curated_parameter_comment",
+    "source": "4;吸力持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Flamethrower energy consumed per instance",
+    "exact_comment_source": "喷火器单次消耗能量",
+    "method": "curated_parameter_comment",
+    "source": "4;喷火器单次消耗能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Flamethrower energy consumed per instance every 0.2s",
+    "exact_comment_source": "喷火器单次消耗能量每0.2s",
+    "method": "curated_parameter_comment",
+    "source": "4;喷火器单次消耗能量每0.2s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Large crystal skill cooldown",
+    "exact_comment_source": "大水晶技能CD",
+    "method": "curated_parameter_comment",
+    "source": "4;大水晶技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Talent 5 trigger condition count",
+    "exact_comment_source": "天赋5触发条件数量",
+    "method": "curated_parameter_comment",
+    "source": "4;天赋5触发条件数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Immobilization duration",
+    "exact_comment_source": "定身时长",
+    "method": "curated_parameter_comment",
+    "source": "4;定身时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Left-click preloaded magazine cap (this weapon only)",
+    "exact_comment_source": "左键前置弹夹上限(本武器专用)",
+    "method": "curated_parameter_comment",
+    "source": "4;左键前置弹夹上限(本武器专用)",
+    "source_occurrences_in_v155": 1
+  }
+]

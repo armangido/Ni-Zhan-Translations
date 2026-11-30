@@ -1,0 +1,695 @@
+[
+  {
+    "english": "5000;Split warhead tracking acceleration",
+    "exact_comment_source": "分裂弹头追踪加速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;分裂弹头追踪加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Damage per instance to monsters in area",
+    "exact_comment_source": "区域内怪物每次伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;区域内怪物每次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Explosion damage per attack",
+    "exact_comment_source": "单次攻击爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;单次攻击爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Selects only players in range, applies to clone and main body",
+    "exact_comment_source": "只会选定范围内的玩家 分身本体通用",
+    "method": "curated_parameter_comment",
+    "source": "5000;只会选定范围内的玩家 分身本体通用",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Right-click hit damage",
+    "exact_comment_source": "右键命中伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;右键命中伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Right-click lava damage over time",
+    "exact_comment_source": "右键熔岩持续伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;右键熔岩持续伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Large snowball knockback force",
+    "exact_comment_source": "大雪球击退力道",
+    "method": "curated_parameter_comment",
+    "source": "5000;大雪球击退力道",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Shadow attack radius",
+    "exact_comment_source": "影子攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "5000;影子攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Fist enemy search range",
+    "exact_comment_source": "拳头寻敌范围",
+    "method": "curated_parameter_comment",
+    "source": "5000;拳头寻敌范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Attack damage",
+    "exact_comment_source": "攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Turn acceleration toward Boss",
+    "exact_comment_source": "朝Boss去时的改变方向的加速度大小",
+    "method": "curated_parameter_comment",
+    "source": "5000;朝Boss去时的改变方向的加速度大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Maximum speed toward Boss",
+    "exact_comment_source": "朝Boss去时的最大速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;朝Boss去时的最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Secondary ion cluster damage per attack",
+    "exact_comment_source": "次级离子团每次攻击的伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;次级离子团每次攻击的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Angle between each line",
+    "exact_comment_source": "每条间隔角度",
+    "method": "curated_parameter_comment",
+    "source": "5000;每条间隔角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Maximum damage increase per second",
+    "exact_comment_source": "每秒增加伤害上限",
+    "method": "curated_parameter_comment",
+    "source": "5000;每秒增加伤害上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Scale",
+    "exact_comment_source": "比例尺",
+    "method": "curated_parameter_comment",
+    "source": "5000;比例尺",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Fireball maximum flight distance",
+    "exact_comment_source": "炎球最大飞行距离",
+    "method": "curated_parameter_comment",
+    "source": "5000;炎球最大飞行距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Landing damage",
+    "exact_comment_source": "落地的伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;落地的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Connection range",
+    "exact_comment_source": "连线范围",
+    "method": "curated_parameter_comment",
+    "source": "5000;连线范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Tracking turn acceleration",
+    "exact_comment_source": "追踪的改变方向的加速度大小",
+    "method": "curated_parameter_comment",
+    "source": "5000;追踪的改变方向的加速度大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Maximum tracking speed",
+    "exact_comment_source": "追踪的最大速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;追踪的最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Lightning orb chain damage",
+    "exact_comment_source": "雷电球连锁伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;雷电球连锁伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Shotgun explosive projectile initial flight speed",
+    "exact_comment_source": "霰弹爆炸射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;霰弹爆炸射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;\t\t//Turret rotation speed",
+    "exact_comment_source": "炮台旋转速度",
+    "method": "curated_parameter_comment",
+    "source": "500;\t\t//炮台旋转速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;\t//\tc. Dive attack range;",
+    "exact_comment_source": "c. 俯冲攻击的范围；",
+    "method": "curated_parameter_comment",
+    "source": "500;\t//\tc. 俯冲攻击的范围；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;                 //Missile explosion damage",
+    "exact_comment_source": "导弹爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;                 //导弹爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;    //Jump animation distance",
+    "exact_comment_source": "跳跃动画距离",
+    "method": "curated_parameter_comment",
+    "source": "500;    //跳跃动画距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;  //Beak peck damage area length (rectangle)",
+    "exact_comment_source": "鸟喙啄伤害范围长度（矩形）",
+    "method": "curated_parameter_comment",
+    "source": "500;  //鸟喙啄伤害范围长度（矩形）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500; Explosion height above arena center",
+    "exact_comment_source": "在场地中心上方多高爆炸",
+    "method": "curated_parameter_comment",
+    "source": "500; 在场地中心上方多高爆炸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;// Shield value per stack",
+    "exact_comment_source": "每层护盾值",
+    "method": "curated_parameter_comment",
+    "source": "500;// 每层护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;// Backward offset distance",
+    "exact_comment_source": "身后偏移距离",
+    "method": "curated_parameter_comment",
+    "source": "500;// 身后偏移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//b. Dive distance (fixed);",
+    "exact_comment_source": "b. 俯冲的距离（固定）；",
+    "method": "curated_parameter_comment",
+    "source": "500;//b. 俯冲的距离（固定）；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Second-stage attack check range",
+    "exact_comment_source": "二段攻击判定范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//二段攻击判定范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Light tier one_projectile acceleration",
+    "exact_comment_source": "光一费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//光一费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Light tier three_projectile acceleration",
+    "exact_comment_source": "光三费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//光三费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Light tier two_projectile acceleration",
+    "exact_comment_source": "光二费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//光二费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Frost tier one_projectile acceleration",
+    "exact_comment_source": "冰霜一费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//冰霜一费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Frost tier three_projectile acceleration",
+    "exact_comment_source": "冰霜三费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//冰霜三费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Frost tier two_projectile acceleration",
+    "exact_comment_source": "冰霜二费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//冰霜二费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Distance check for releasing extra dash",
+    "exact_comment_source": "判定是否释放额外冲刺距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//判定是否释放额外冲刺距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Single fire wall length",
+    "exact_comment_source": "单个火墙的长度",
+    "method": "curated_parameter_comment",
+    "source": "500;//单个火墙的长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Mark range",
+    "exact_comment_source": "印记范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//印记范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Minimum distance for jumping slam",
+    "exact_comment_source": "可放跳跃砸击的最短距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//可放跳跃砸击的最短距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Wall connection break check",
+    "exact_comment_source": "墙断线判定",
+    "method": "curated_parameter_comment",
+    "source": "500;//墙断线判定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Large lightning orb explosion range",
+    "exact_comment_source": "大雷球爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//大雷球爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Ray sector damage hitbox damage",
+    "exact_comment_source": "射线扇形伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;//射线扇形伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Little Fire Dragon explosion range",
+    "exact_comment_source": "小火龙爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//小火龙爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Little Fire Dragon rage movement speed",
+    "exact_comment_source": "小火龙狂暴移动速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//小火龙狂暴移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Left-click projectile knockback force",
+    "exact_comment_source": "左键射弹击退力度",
+    "method": "curated_parameter_comment",
+    "source": "500;//左键射弹击退力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Bouncing projectile enemy search range",
+    "exact_comment_source": "弹跳射弹索敌范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//弹跳射弹索敌范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Sector inner radius",
+    "exact_comment_source": "扇形半径内圈",
+    "method": "curated_parameter_comment",
+    "source": "500;//扇形半径内圈",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Minimum skill activation distance",
+    "exact_comment_source": "放技能最小距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//放技能最小距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Basic attack hit explosion damage",
+    "exact_comment_source": "普攻命中爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;//普攻命中爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Minimum charge distance",
+    "exact_comment_source": "最小冲锋距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//最小冲锋距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Water droplet self-destruct damage radius",
+    "exact_comment_source": "水珠自爆伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "500;//水珠自爆伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Flame tier one_explosive projectile acceleration",
+    "exact_comment_source": "火焰一费_爆炸射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//火焰一费_爆炸射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Flame tier three_horizontal distance (speed)_single",
+    "exact_comment_source": "火焰三费_水平距离（速度）_单一",
+    "method": "curated_parameter_comment",
+    "source": "500;//火焰三费_水平距离（速度）_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Flame tier three_explosive projectile acceleration",
+    "exact_comment_source": "火焰三费_爆炸射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//火焰三费_爆炸射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Flame tier two_explosive projectile acceleration",
+    "exact_comment_source": "火焰二费_爆炸射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//火焰二费_爆炸射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Spawned light orb explosion attack",
+    "exact_comment_source": "生成光球爆炸攻击力",
+    "method": "curated_parameter_comment",
+    "source": "500;//生成光球爆炸攻击力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Shield Knight actual placement distance",
+    "exact_comment_source": "盾骑士实际放置距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//盾骑士实际放置距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Movement range",
+    "exact_comment_source": "移动范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//移动范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Corrosion tier one_projectile acceleration",
+    "exact_comment_source": "腐蚀一费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//腐蚀一费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Corrosion tier three_projectile acceleration",
+    "exact_comment_source": "腐蚀三费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//腐蚀三费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Corrosion tier two_projectile acceleration",
+    "exact_comment_source": "腐蚀二费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//腐蚀二费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Passive skill range",
+    "exact_comment_source": "被动技能范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//被动技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Connection check",
+    "exact_comment_source": "连接判定",
+    "method": "curated_parameter_comment",
+    "source": "500;//连接判定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Doorpost placement distance",
+    "exact_comment_source": "门柱放置距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//门柱放置距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Meteor fence explosion damage",
+    "exact_comment_source": "陨石栅栏爆炸伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;//陨石栅栏爆炸伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Meteor bomb attack range",
+    "exact_comment_source": "陨石炸弹攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//陨石炸弹攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Meteor cone rapid-fire attack range",
+    "exact_comment_source": "陨石锥连射攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//陨石锥连射攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Meteor cone rapid-fire piercing damage",
+    "exact_comment_source": "陨石锥连射贯穿伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;//陨石锥连射贯穿伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Lightning tier one_projectile acceleration",
+    "exact_comment_source": "雷一费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//雷一费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Lightning tier three_projectile acceleration",
+    "exact_comment_source": "雷三费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//雷三费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Lightning tier two_projectile acceleration",
+    "exact_comment_source": "雷二费_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//雷二费_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Thunderstorm damage radius",
+    "exact_comment_source": "雷暴伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "500;//雷暴伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Storm Fist attack",
+    "exact_comment_source": "风暴拳攻击",
+    "method": "curated_parameter_comment",
+    "source": "500;//风暴拳攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Bone needle landing damage",
+    "exact_comment_source": "骨针落地的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;//骨针落地的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Black Tide damage",
+    "exact_comment_source": "黑潮伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;//黑潮伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;; Dash launch height",
+    "exact_comment_source": ";冲刺击飞高度",
+    "method": "curated_parameter_comment",
+    "source": "500;;冲刺击飞高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;AOE damage range configuration",
+    "exact_comment_source": "AOE伤害范围配置",
+    "method": "curated_parameter_comment",
+    "source": "500;AOE伤害范围配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;BOSS dive distance",
+    "exact_comment_source": "BOSS下潜距离",
+    "method": "curated_parameter_comment",
+    "source": "500;BOSS下潜距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Buff1/2 radius 500",
+    "exact_comment_source": "Buff1/2半径500",
+    "method": "curated_parameter_comment",
+    "source": "500;Buff1/2半径500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;EMP bomb check radius",
+    "exact_comment_source": "EMP炸弹判定半径",
+    "method": "curated_parameter_comment",
+    "source": "500;EMP炸弹判定半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;V skill ATD22 debuff range-level 3",
+    "exact_comment_source": "V技能ATD22减益范围-3级",
+    "method": "curated_parameter_comment",
+    "source": "500;V技能ATD22减益范围-3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;V skill laser device position",
+    "exact_comment_source": "V技能激光装置位置",
+    "method": "curated_parameter_comment",
+    "source": "500;V技能激光装置位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;v skill range",
+    "exact_comment_source": "v技能范围",
+    "method": "curated_parameter_comment",
+    "source": "500;v技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Gold gain from one secondary bracelet",
+    "exact_comment_source": "一个副手环加金币",
+    "method": "curated_parameter_comment",
+    "source": "500;一个副手环加金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;One-time beam damage",
+    "exact_comment_source": "一次性光束伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;一次性光束伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Three-tailed cat projectile flight distance",
+    "exact_comment_source": "三尾猫射弹飞行距离",
+    "method": "curated_parameter_comment",
+    "source": "500;三尾猫射弹飞行距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Three-tailed cat basic attack radius",
+    "exact_comment_source": "三尾猫普工半径",
+    "method": "curated_parameter_comment",
+    "source": "500;三尾猫普工半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Third transformation spherical damage",
+    "exact_comment_source": "三转球形伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;三转球形伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Third transformation spherical damage range",
+    "exact_comment_source": "三转球形伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;三转球形伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Area damage distance on active upgrade",
+    "exact_comment_source": "主动升级时范围伤害距离",
+    "method": "curated_parameter_comment",
+    "source": "500;主动升级时范围伤害距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Nine-Tailed Fox run distance",
+    "exact_comment_source": "九尾狐跑动距离",
+    "method": "curated_parameter_comment",
+    "source": "500;九尾狐跑动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Second-stage V skill damage range",
+    "exact_comment_source": "二段V技能伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;二段V技能伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Damage hitbox width",
+    "exact_comment_source": "伤害盒宽",
+    "method": "curated_parameter_comment",
+    "source": "500;伤害盒宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Maximum health restored by wingman",
+    "exact_comment_source": "僚机恢复血量的最大值",
+    "method": "curated_parameter_comment",
+    "source": "500;僚机恢复血量的最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Wingman maximum flight speed range lower limit",
+    "exact_comment_source": "僚机最大飞行速度区间下限",
+    "method": "curated_parameter_comment",
+    "source": "500;僚机最大飞行速度区间下限",
+    "source_occurrences_in_v155": 1
+  }
+]

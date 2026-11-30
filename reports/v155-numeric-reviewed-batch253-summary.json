@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 99
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 99,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 99,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "34023e22a2681da993aab3fc1b10456dcb6fba3e7f6ba78fd6828a3d6d56b602",
+  "terms_in_lexicon": 99,
+  "top_comment_counts": {
+    "分裂弹头追踪加速度": 1,
+    "区域内怪物每次伤害": 1,
+    "单次攻击爆炸伤害": 1,
+    "只会选定范围内的玩家 分身本体通用": 1,
+    "右键命中伤害": 1,
+    "右键熔岩持续伤害": 1,
+    "大雪球击退力道": 1,
+    "影子攻击半径": 1,
+    "拳头寻敌范围": 1,
+    "攻击伤害": 1,
+    "朝Boss去时的改变方向的加速度大小": 1,
+    "朝Boss去时的最大速度": 1,
+    "次级离子团每次攻击的伤害": 1,
+    "每条间隔角度": 1,
+    "每秒增加伤害上限": 1,
+    "比例尺": 1,
+    "炎球最大飞行距离": 1,
+    "落地的伤害": 1,
+    "连线范围": 1,
+    "追踪的改变方向的加速度大小": 1
+  },
+  "total_source_occurrences": 99,
+  "version": "v155"
+}

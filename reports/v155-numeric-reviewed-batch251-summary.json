@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 78
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 78,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 78,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "af7c64eb56c3ebb5d74fa73695a828044c6551346d5f715af92ccfea91704aeb",
+  "terms_in_lexicon": 78,
+  "top_comment_counts": {
+    "V技能第三把飞剑伤害": 1,
+    "修理前方检测扇形区域角度": 1,
+    "光二费_射弹伤害": 1,
+    "兔子每次的范围伤害": 1,
+    "冰霜二费_射弹伤害": 1,
+    "右键B套增伤值": 1,
+    "叶片持续伤害": 1,
+    "后角度限制度数": 1,
+    "射弹伤害wwww": 1,
+    "弩箭终点偏移": 1,
+    "手雷投掷最大速度": 1,
+    "技能CD时 （测试为5，预计为45）": 1,
+    "火焰二费_爆炸射弹伤害": 1,
+    "火焰二费_爆炸射弹伤害_单一": 1,
+    "狙击射弹伤害": 1,
+    "猎场V键追踪弹飞行速度": 1,
+    "维修装置刷新时间": 1,
+    "船锚单次伤害": 1,
+    "船锚诅咒buff每次伤害值": 1,
+    "配置时间内累积的最大伤害值": 1
+  },
+  "total_source_occurrences": 78,
+  "version": "v155"
+}

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 85
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 85,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 85,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "06c674d553231e79dff2969d3c62632f473ba01bb416ba5ad27f95217b283203",
+  "terms_in_lexicon": 85,
+  "top_comment_counts": {
+    "燃烧弹": 1,
+    "狂暴后残留物伤害值": 1,
+    "狂暴形态激光多粗 半径": 1,
+    "狙击右键导弹左侧偏移": 1,
+    "玩家被击杀的得分倍数": 1,
+    "生成位置多高": 1,
+    "电圈扩散速度": 1,
+    "禁锢攻击次数": 1,
+    "积攒多少个光盾给一个永久43星": 1,
+    "移动的倍率": 1,
+    "第一段伤害剑气生成相对玩家高度": 1,
+    "箭雨伤害  蓄力箭雨攻击": 1,
+    "粘液弹爆炸伤害值": 1,
+    "联动后玩家后移偏移": 1,
+    "能量球伤害值": 1,
+    "能量球伤害半径": 1,
+    "落点范围半径": 1,
+    "虚拟女帝距离人物的高度": 1,
+    "贯穿弹": 1,
+    "起始伤害范围": 1
+  },
+  "total_source_occurrences": 85,
+  "version": "v155"
+}
