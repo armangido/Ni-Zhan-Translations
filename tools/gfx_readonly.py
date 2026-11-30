@@ -75,17 +75,7 @@ def edit_text(payload):
     return EditText(character_id, variable, initial)
 
 
-def movie_tags(data):
-    """Iterate top-level tags in a length-bounded uncompressed FWS/GFX movie."""
-    if len(data) < 8 or data[:3] not in (b'FWS', b'GFX'):
-        raise FormatError('unsupported movie signature')
-    size = struct.unpack_from('<I', data, 4)[0]
-    if size != len(data) or size < 8:
-        raise FormatError('movie size mismatch')
-    at = _rect_end(data, 8, size)
-    if at + 4 > size:
-        raise FormatError('truncated frame header')
-    at += 4
+def _tags(data, at, size):
     while at + 2 <= size:
         rec = struct.unpack_from('<H', data, at)[0]
         at += 2
@@ -105,3 +95,37 @@ def movie_tags(data):
             return
         yield tag, payload
     raise FormatError('missing End tag')
+
+
+def movie_tags(data):
+    """Iterate top-level tags in a length-bounded uncompressed FWS/GFX movie."""
+    if len(data) < 8 or data[:3] not in (b'FWS', b'GFX'):
+        raise FormatError('unsupported movie signature')
+    size = struct.unpack_from('<I', data, 4)[0]
+    if size != len(data) or size < 8:
+        raise FormatError('movie size mismatch')
+    at = _rect_end(data, 8, size)
+    if at + 4 > size:
+        raise FormatError('truncated frame header')
+    yield from _tags(data, at + 4, size)
+
+
+def nested_tags(data, max_depth=32):
+    """Yield (sprite-ID path, tag, payload), including DefineSprite children.
+
+    Each sprite's tag stream must terminate within its own payload. The depth
+    limit prevents malicious or malformed nesting from exhausting the stack.
+    """
+    if max_depth < 0:
+        raise ValueError('max_depth must be nonnegative')
+    def walk(tags, path):
+        for tag, payload in tags:
+            yield path, tag, payload
+            if tag == 39:  # DefineSprite: character ID, frame count, tags
+                if len(payload) < 4:
+                    raise FormatError('truncated DefineSprite header')
+                if len(path) >= max_depth:
+                    raise FormatError('sprite nesting limit exceeded')
+                sprite_id = int.from_bytes(payload[:2], 'little')
+                yield from walk(_tags(payload, 4, len(payload)), path + (sprite_id,))
+    yield from walk(movie_tags(data), ())

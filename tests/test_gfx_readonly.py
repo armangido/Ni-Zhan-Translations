@@ -12,6 +12,20 @@ def movie(payload):
 
 
 class GfxReaderTests(unittest.TestCase):
+    def test_nested_sprites_and_bounds(self):
+        def tag(code, body):
+            return struct.pack('<H', code << 6 | len(body)) + body
+        text = b'\x01\x00\x08\x00\x80\x00name\x00hello\x00'
+        sprite = struct.pack('<HH', 42, 1) + tag(37, text) + b'\x00\x00'
+        tags = list(gfx.nested_tags(movie(tag(39, sprite))))
+        self.assertEqual([(path, code) for path, code, _ in tags], [((), 39), ((42,), 37)])
+        self.assertEqual(gfx.edit_text(tags[1][2]).initial_text, 'hello')
+        for bad in (b'\x01', sprite[:-2], sprite + b'\x00'):
+            with self.assertRaises(gfx.FormatError):
+                list(gfx.nested_tags(movie(tag(39, bad))))
+        with self.assertRaises(gfx.FormatError):
+            list(gfx.nested_tags(movie(tag(39, sprite)), max_depth=0))
+
     def test_edit_text_and_empty_initial_text(self):
         body = b'\x01\x00\x08\x00\x80\x00name\x00hello\x00'
         tag = struct.pack('<H', 37 << 6 | len(body)) + body
