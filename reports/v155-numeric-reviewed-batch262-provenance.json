@@ -1,0 +1,464 @@
+[
+  {
+    "english": "500;Right-click range",
+    "exact_comment_source": "右键范围",
+    "method": "curated_parameter_comment",
+    "source": "500;右键范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Blade damage range",
+    "exact_comment_source": "叶片伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;叶片伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Blade damage-over-time range",
+    "exact_comment_source": "叶片持续伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;叶片持续伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Life steal-restores up to 500",
+    "exact_comment_source": "吸血-最多恢复500点",
+    "method": "curated_parameter_comment",
+    "source": "500;吸血-最多恢复500点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Boomerang tracking acceleration",
+    "exact_comment_source": "回旋镖追踪加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;回旋镖追踪加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Health gained by rewind",
+    "exact_comment_source": "回溯增加血量",
+    "method": "curated_parameter_comment",
+    "source": "500;回溯增加血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Circle radius used to determine damage reduction",
+    "exact_comment_source": "圈的半径,用来判定是否减伤",
+    "method": "curated_parameter_comment",
+    "source": "500;圈的半径,用来判定是否减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Starting gold added in tower defense mode",
+    "exact_comment_source": "塔防模式下初始增加的金币",
+    "method": "curated_parameter_comment",
+    "source": "500;塔防模式下初始增加的金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Tycoon-maximum 500 gold in tower defense",
+    "exact_comment_source": "大富翁-塔防最高可得500金币",
+    "method": "curated_parameter_comment",
+    "source": "500;大富翁-塔防最高可得500金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Large axe damage range",
+    "exact_comment_source": "大斧子伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;大斧子伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Large bat swarm landing damage",
+    "exact_comment_source": "大蝙蝠群落地伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;大蝙蝠群落地伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Projectile damage radius",
+    "exact_comment_source": "射弹伤害范围半径",
+    "method": "curated_parameter_comment",
+    "source": "500;射弹伤害范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Projectile explosion range",
+    "exact_comment_source": "射弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;射弹爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Left-click forward impulse",
+    "exact_comment_source": "左键向前冲量",
+    "method": "curated_parameter_comment",
+    "source": "500;左键向前冲量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Pounce normal damage",
+    "exact_comment_source": "扑杀普通伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;扑杀普通伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Throw area damage",
+    "exact_comment_source": "扔出去范围伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;扔出去范围伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Skill damage radius",
+    "exact_comment_source": "技能伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "500;技能伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Javelin spawn distance in front of player when no enemy is found",
+    "exact_comment_source": "投枪未找到敌人时在玩家前方多远处生成",
+    "method": "curated_parameter_comment",
+    "source": "500;投枪未找到敌人时在玩家前方多远处生成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Damage-over-time range",
+    "exact_comment_source": "持续伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;持续伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Gain one Thunder Curse stack per X player critical damage",
+    "exact_comment_source": "玩家每拥有X点暴击伤害，提供一层雷鸣咒",
+    "method": "curated_parameter_comment",
+    "source": "50;//玩家每拥有X点暴击伤害，提供一层雷鸣咒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Blink distance difference",
+    "exact_comment_source": "闪现距离差",
+    "method": "curated_parameter_comment",
+    "source": "50;//闪现距离差",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Lightning damage radius",
+    "exact_comment_source": "闪电伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "50;//闪电伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Lightning damage",
+    "exact_comment_source": "闪电伤害大小",
+    "method": "curated_parameter_comment",
+    "source": "50;//闪电伤害大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Buff damage level one",
+    "exact_comment_source": "Buff伤害一级",
+    "method": "curated_parameter_comment",
+    "source": "50;Buff伤害一级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;V key skill cooldown in seconds",
+    "exact_comment_source": "V键技能CD 单位秒",
+    "method": "curated_parameter_comment",
+    "source": "50;V键技能CD 单位秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Number of initial primary weapon bullets meeting condition, integer",
+    "exact_comment_source": "主武器满足条件的前多少颗子弹数，整数",
+    "method": "curated_parameter_comment",
+    "source": "50;主武器满足条件的前多少颗子弹数，整数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Kill count to Score conversion multiplier",
+    "exact_comment_source": "人头数换算成Score倍率",
+    "method": "curated_parameter_comment",
+    "source": "50;人头数换算成Score倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Damage box width",
+    "exact_comment_source": "伤害合宽",
+    "method": "curated_parameter_comment",
+    "source": "50;伤害合宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Damage area height",
+    "exact_comment_source": "伤害域高度",
+    "method": "curated_parameter_comment",
+    "source": "50;伤害域高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Wingman corpse explosion trigger chance 50%",
+    "exact_comment_source": "僚机触发尸爆的概率 50%",
+    "method": "curated_parameter_comment",
+    "source": "50;僚机触发尸爆的概率 50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Wingman flight stop check radius",
+    "exact_comment_source": "僚机飞行停止判定半径",
+    "method": "curated_parameter_comment",
+    "source": "50;僚机飞行停止判定半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Invasion duration",
+    "exact_comment_source": "入侵时长",
+    "method": "curated_parameter_comment",
+    "source": "50;入侵时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Energy gained by destroying enemy mech",
+    "exact_comment_source": "击杀敌方机甲增加的能量",
+    "method": "curated_parameter_comment",
+    "source": "50;击杀敌方机甲增加的能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Secondary cannon idle",
+    "exact_comment_source": "副炮待机",
+    "method": "curated_parameter_comment",
+    "source": "50;副炮待机",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Health added",
+    "exact_comment_source": "加血值",
+    "method": "curated_parameter_comment",
+    "source": "50;加血值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Health added",
+    "exact_comment_source": "加血量",
+    "method": "curated_parameter_comment",
+    "source": "50;加血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Randomly select a target position within radius X1 meters",
+    "exact_comment_source": "半径X1米范围内的随机选择一个位置作为目标位置",
+    "method": "curated_parameter_comment",
+    "source": "50;半径X1米范围内的随机选择一个位置作为目标位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Single water blade damage hitbox damage",
+    "exact_comment_source": "单个水刃伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;单个水刃伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Maximum life steal per instance",
+    "exact_comment_source": "单次最大吸血",
+    "method": "curated_parameter_comment",
+    "source": "50;单次最大吸血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Right-click target search radius (horizontal radius of cylinder along crosshair ray)",
+    "exact_comment_source": "右键目标检索半径(以准星射线为轴的圆柱横向半径)",
+    "method": "curated_parameter_comment",
+    "source": "50;右键目标检索半径(以准星射线为轴的圆柱横向半径)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Side length of subsequent Cupid random cube",
+    "exact_comment_source": "后续丘比特的随机正方体的棱长",
+    "method": "curated_parameter_comment",
+    "source": "50;后续丘比特的随机正方体的棱长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Fixed damage on monster hit",
+    "exact_comment_source": "命中怪物的固定伤害值",
+    "method": "curated_parameter_comment",
+    "source": "50;命中怪物的固定伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Health restored per teammate passed through in angel laser mode (original value)",
+    "exact_comment_source": "天使激光模式每次穿过队友的加血的量(原始值)",
+    "method": "curated_parameter_comment",
+    "source": "50;天使激光模式每次穿过队友的加血的量(原始值)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Health restored to self each time in angel laser mode (original value)",
+    "exact_comment_source": "天使激光模式每次给自己加血的量(原始值)",
+    "method": "curated_parameter_comment",
+    "source": "50;天使激光模式每次给自己加血的量(原始值)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Projectile size, effective value is after X2",
+    "exact_comment_source": "射弹大小,生效值为X2后的",
+    "method": "curated_parameter_comment",
+    "source": "50;射弹大小,生效值为X2后的",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Projectile turn parameter",
+    "exact_comment_source": "射弹转向参数",
+    "method": "curated_parameter_comment",
+    "source": "50;射弹转向参数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Small crystal instant-kill radius on spawn",
+    "exact_comment_source": "小水晶出生时直死半径",
+    "method": "curated_parameter_comment",
+    "source": "50;小水晶出生时直死半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Little bat swarm damage radius",
+    "exact_comment_source": "小蝙蝠群伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "50;小蝙蝠群伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Minimum energy required to use Rock Wall skill",
+    "exact_comment_source": "岩石墙技能可以使用的最小能量值",
+    "method": "curated_parameter_comment",
+    "source": "50;岩石墙技能可以使用的最小能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Boulder contact damage",
+    "exact_comment_source": "巨石自身触碰伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;巨石自身触碰伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Shadow Wheel damage height range",
+    "exact_comment_source": "影轮伤害高度范围",
+    "method": "curated_parameter_comment",
+    "source": "50;影轮伤害高度范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;War banner detection range",
+    "exact_comment_source": "战旗检测范围",
+    "method": "curated_parameter_comment",
+    "source": "50;战旗检测范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Bracelet starting health increase (Zombie Hunt)",
+    "exact_comment_source": "手环增加的初始血量(猎场)",
+    "method": "curated_parameter_comment",
+    "source": "50;手环增加的初始血量(猎场)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Make model translucent when camera-to-person distance is below this value",
+    "exact_comment_source": "摄像机到人的距离小于此值时模型半透明",
+    "method": "curated_parameter_comment",
+    "source": "50;摄像机到人的距离小于此值时模型半透明",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Mechanical charge damage area thickness",
+    "exact_comment_source": "机械充能伤害区厚度",
+    "method": "curated_parameter_comment",
+    "source": "50;机械充能伤害区厚度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;50 per second",
+    "exact_comment_source": "每秒50点",
+    "method": "curated_parameter_comment",
+    "source": "50;每秒50点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Venom projectile",
+    "exact_comment_source": "毒液弹",
+    "method": "curated_parameter_comment",
+    "source": "50;毒液弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Water blade explosion damage",
+    "exact_comment_source": "水刃爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;水刃爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Contact damage after water spout enhancement",
+    "exact_comment_source": "水柱强化后的触碰伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;水柱强化后的触碰伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "57135;//Stone and crystal spawn area, in order x y w h",
+    "exact_comment_source": "石头和水晶可生成区域 依次为x y w h",
+    "method": "curated_parameter_comment",
+    "source": "57135;//石头和水晶可生成区域 依次为x y w h",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;// V skill refreshes fixed buff/summon duration",
+    "exact_comment_source": "V 技能刷新 buff/召唤物的固定持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;// V 技能刷新 buff/召唤物的固定持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Shadow Prison trigger condition (minimum prisons in arena)",
+    "exact_comment_source": "暗影囚笼触发条件（场内囚笼的数量下限）",
+    "method": "curated_parameter_comment",
+    "source": "5;//暗影囚笼触发条件（场内囚笼的数量下限）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//T1 trajectory-only parameter, number of rays for attack detection",
+    "exact_comment_source": "此为T1弹道专用参数，攻击检测时打多少个射线检测",
+    "method": "curated_parameter_comment",
+    "source": "5;//此为T1弹道专用参数，攻击检测时打多少个射线检测",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Gain one Thunder Curse stack per X player armament damage increase",
+    "exact_comment_source": "玩家每拥有X点武装增伤，提供一层雷鸣咒",
+    "method": "curated_parameter_comment",
+    "source": "5;//玩家每拥有X点武装增伤，提供一层雷鸣咒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Right-click spear form skill cooldown increased by 5s (deprecated)",
+    "exact_comment_source": "右键长枪形态技能CD增加5s (废弃)",
+    "method": "curated_parameter_comment",
+    "source": "5;右键长枪形态技能CD增加5s (废弃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Spread wave interval//must not be less than spread wave lifetime",
+    "exact_comment_source": "扩散波间隔//不要低于扩散波的生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;扩散波间隔//不要低于扩散波的生命周期",
+    "source_occurrences_in_v155": 1
+  }
+]

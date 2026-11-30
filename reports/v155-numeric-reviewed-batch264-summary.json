@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 27
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 27,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 27,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "ab0691aab2e91ac8b1c72266e9c2f7f32482795a1414ade6de7268779e647f43",
+  "terms_in_lexicon": 28,
+  "top_comment_counts": {
+    "45星，T+6期间每打出的狐火球数量阈值": 1,
+    "Z轴方向速度检测小于该值时切换为滞空状态": 1,
+    "三尾猫普工角度": 1,
+    "东皇钟顶位置偏移(用作双龙飞行目的地)": 1,
+    "减速Debuff持续时间  蓄力箭雨攻击": 1,
+    "双星离子团产生次级离子团概率提升(整数):5%": 1,
+    "右键击中陀螺增加的旋转动能（增加的陀螺的能量值）": 1,
+    "恶魔形态下，左键攻击献祭目标引发爆炸的伤害": 1,
+    "战甲可滞空的安全高度（超过安全高度会强制降低）": 1,
+    "拾取地面上的感电余烬可以恢复电力值减少:5": 1,
+    "持续时间(不支持带小数的数，例如5.1)": 1,
+    "普通飞雷神可用次数HUD位置长方向屏幕位置，像素值": 1,
+    "潜行/弧线冲刺 技能：粘液伤害盒伤害值": 1,
+    "玄霜剑AOE伤害检测半径": 1,
+    "玄霜剑联动CD时间": 1,
+    "玩家每拥有X点暴击伤害，提供一层焚天咒": 1,
+    "玩家每拥有X点武装增伤，提供一层焚天咒": 1,
+    "精绝女王切3P视角玩家摄像机位置横向偏移大小": 1,
+    "老虎寻怪时起点坐标和敌人坐标射线检测Z轴偏移量": 1,
+    "飞雷神生命周期，未打中怪，这个时间后自动销毁": 1
+  },
+  "total_source_occurrences": 27,
+  "version": "v155"
+}
