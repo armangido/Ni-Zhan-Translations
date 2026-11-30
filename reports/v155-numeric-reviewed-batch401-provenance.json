@@ -1,0 +1,415 @@
+[
+  {
+    "english": "10;// Cooldown for repeatedly obtaining the immunity buff from the infection prevention system",
+    "exact_comment_source": "感染预防机制获取的免疫buff重复获取时的限制时间",
+    "method": "curated_parameter_comment",
+    "source": "10;// 感染预防机制获取的免疫buff重复获取时的限制时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;/// Right-click skill reserve ammo consumption",
+    "exact_comment_source": "/ 右键技能消耗备弹",
+    "method": "curated_parameter_comment",
+    "source": "10;/// 右键技能消耗备弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//F key character release duration",
+    "exact_comment_source": "F键释放角色时长",
+    "method": "curated_parameter_comment",
+    "source": "10;//F键释放角色时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//X form weapon ammunition capacity",
+    "exact_comment_source": "X形态武器载弹量",
+    "method": "curated_parameter_comment",
+    "source": "10;//X形态武器载弹量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Total buff duration",
+    "exact_comment_source": "buff总存在时长",
+    "method": "curated_parameter_comment",
+    "source": "10;//buff总存在时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Matter consumed per second while the player activates Light/Dark Moment",
+    "exact_comment_source": "人物主动光暗时刻时消耗物质量(每秒的量)",
+    "method": "curated_parameter_comment",
+    "source": "10;//人物主动光暗时刻时消耗物质量(每秒的量)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Diving Rotor skill CD",
+    "exact_comment_source": "俯冲旋翼技能CD",
+    "method": "curated_parameter_comment",
+    "source": "10;//俯冲旋翼技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Gatepost retrieval crosshair alignment angle (degrees)",
+    "exact_comment_source": "回收门柱准星对准角度（度）",
+    "method": "curated_parameter_comment",
+    "source": "10;//回收门柱准星对准角度（度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Party wipe duration",
+    "exact_comment_source": "团灭时长",
+    "method": "curated_parameter_comment",
+    "source": "10;//团灭时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Gain n energy after m normal attacks; this is n",
+    "exact_comment_source": "普攻m次加n个能量，这个是n",
+    "method": "curated_parameter_comment",
+    "source": "10;//普攻m次加n个能量，这个是n",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Maximum hits that can be taken (health)",
+    "exact_comment_source": "最大可受击数(血量)",
+    "method": "curated_parameter_comment",
+    "source": "10;//最大可受击数(血量)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Wither Buff maximum stacks",
+    "exact_comment_source": "枯萎Buff最大层数",
+    "method": "curated_parameter_comment",
+    "source": "10;//枯萎Buff最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Water column duration; keep it active when the boss is due to appear",
+    "exact_comment_source": "水柱持续时间 不要让boss该出现时水柱已经没有了",
+    "method": "curated_parameter_comment",
+    "source": "10;//水柱持续时间 不要让boss该出现时水柱已经没有了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Fuxi CD",
+    "exact_comment_source": "伏羲CD",
+    "method": "curated_parameter_comment",
+    "source": "10;伏羲CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Right-click spear form skill CD increase 10s (deprecated)",
+    "exact_comment_source": "右键长枪形态技能CD增加10s (废弃)",
+    "method": "curated_parameter_comment",
+    "source": "10;右键长枪形态技能CD增加10s (废弃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Kan Trigram healing CD",
+    "exact_comment_source": "坎卦回血CD",
+    "method": "curated_parameter_comment",
+    "source": "10;坎卦回血CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Tianyao knight summon cd",
+    "exact_comment_source": "天耀召唤骑士cd",
+    "method": "curated_parameter_comment",
+    "source": "10;天耀召唤骑士cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Queen affects luck",
+    "exact_comment_source": "女王影响幸运",
+    "method": "curated_parameter_comment",
+    "source": "10;女王影响幸运",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Number of floating money events per extra money award (National Day bracelet effect)",
+    "exact_comment_source": "每几次飘钱可获得额外加钱(国庆手链附带功能)",
+    "method": "curated_parameter_comment",
+    "source": "10;每几次飘钱可获得额外加钱(国庆手链附带功能)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Number of mud rain instances generated each time",
+    "exact_comment_source": "每次产生多少个泥雨",
+    "method": "curated_parameter_comment",
+    "source": "10;每次产生多少个泥雨",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Health restored per second",
+    "exact_comment_source": "每秒回血值",
+    "method": "curated_parameter_comment",
+    "source": "10;每秒回血值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Radius increase per second",
+    "exact_comment_source": "每秒增加半径",
+    "method": "curated_parameter_comment",
+    "source": "10;每秒增加半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Energy gained per second",
+    "exact_comment_source": "每秒增长能量值",
+    "method": "curated_parameter_comment",
+    "source": "10;每秒增长能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Every 10 seconds",
+    "exact_comment_source": "每隔10秒",
+    "method": "curated_parameter_comment",
+    "source": "10;每隔10秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Notify player x seconds after the match starts",
+    "exact_comment_source": "游戏开局x秒后提示玩家",
+    "method": "curated_parameter_comment",
+    "source": "10;游戏开局x秒后提示玩家",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Fire arrow duration; also configure above; affects hud display",
+    "exact_comment_source": "火焰箭矢持续时间 记得上面也配一遍 影响hud显示",
+    "method": "curated_parameter_comment",
+    "source": "10;火焰箭矢持续时间 记得上面也配一遍 影响hud显示",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Player idle duration required to trigger the pickup-view animation",
+    "exact_comment_source": "玩家触发捡视动作需要的呆滞时长",
+    "method": "curated_parameter_comment",
+    "source": "10;玩家触发捡视动作需要的呆滞时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12.0;Time for available normal Flying Thunder God count to accumulate from 0 to 1 (seconds)",
+    "exact_comment_source": "可用普通飞雷神个数从0累积到1的时间(单位秒）",
+    "method": "curated_parameter_comment",
+    "source": "12.0;可用普通飞雷神个数从0累积到1的时间(单位秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12.0;Time for available normal Flying Thunder God count to accumulate from 1 to 2 (seconds)",
+    "exact_comment_source": "可用普通飞雷神个数从1累积到2的时间(单位秒）",
+    "method": "curated_parameter_comment",
+    "source": "12.0;可用普通飞雷神个数从1累积到2的时间(单位秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12.0;Time for available normal Flying Thunder God count to accumulate from 2 to 3 (seconds)",
+    "exact_comment_source": "可用普通飞雷神个数从2累积到3的时间(单位秒）",
+    "method": "curated_parameter_comment",
+    "source": "12.0;可用普通飞雷神个数从2累积到3的时间(单位秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12.0;Time for available normal Flying Thunder God count to accumulate from 3 to max (seconds)",
+    "exact_comment_source": "可用普通飞雷神个数从3累积到max的时间(单位秒）",
+    "method": "curated_parameter_comment",
+    "source": "12.0;可用普通飞雷神个数从3累积到max的时间(单位秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120.0;Client shield icon x offset (old version; reference 80)",
+    "exact_comment_source": "客户端护盾图标x偏移(旧版-参考80)",
+    "method": "curated_parameter_comment",
+    "source": "120.0;客户端护盾图标x偏移(旧版-参考80)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;//Room A Task2 contribution points - destroy shield",
+    "exact_comment_source": "房间A Task2 贡献分 - 摧毁护盾",
+    "method": "curated_parameter_comment",
+    "source": "1200;//房间A Task2 贡献分 - 摧毁护盾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000000;//Shattered Moon Meteor Crystal health restoration",
+    "exact_comment_source": "碎月陨晶回复生命值",
+    "method": "curated_parameter_comment",
+    "source": "15000000;//碎月陨晶回复生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Spawn offset; use this temporarily and change only the z axis; use a socket later",
+    "exact_comment_source": "生成偏移 暂时用这个 只改z轴 后面用插槽",
+    "method": "curated_parameter_comment",
+    "source": "150;//生成偏移 暂时用这个 只改z轴 后面用插槽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Azure Dragon Soul Z-axis offset",
+    "exact_comment_source": "苍龙之魂Z轴偏移量",
+    "method": "curated_parameter_comment",
+    "source": "150;苍龙之魂Z轴偏移量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Skill cd if someone in the field carries the White Snake Sword",
+    "exact_comment_source": "如场上有人携带白蛇剑-技能cd",
+    "method": "curated_parameter_comment",
+    "source": "15;如场上有人携带白蛇剑-技能cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1600;//Adjust ascent speed; smaller values make the jump higher w",
+    "exact_comment_source": "调整上升速度，值越小跳得越高w",
+    "method": "curated_parameter_comment",
+    "source": "1600;//调整上升速度，值越小跳得越高w",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16;Default power value",
+    "exact_comment_source": "电力值默认值",
+    "method": "curated_parameter_comment",
+    "source": "16;电力值默认值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Target selection logic weight (first entry has no debuff)",
+    "exact_comment_source": "选择目标逻辑的权重(第一项是没有debuff)",
+    "method": "curated_parameter_comment",
+    "source": "1;//选择目标逻辑的权重(第一项是没有debuff)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Time in a movement mode during active skill before gaining one extra Buff stack",
+    "exact_comment_source": "主动技能时移动方式多久增加一层额外Buff",
+    "method": "curated_parameter_comment",
+    "source": "1;主动技能时移动方式多久增加一层额外Buff",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Ammo consumed per shot; originally 3, apparently ineffective",
+    "exact_comment_source": "单次射击扣除弹药数量，原本为3疑似不生效",
+    "method": "curated_parameter_comment",
+    "source": "1;单次射击扣除弹药数量，原本为3疑似不生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Epic set pet extra super V accumulation rate per second",
+    "exact_comment_source": "史诗套宠物额外每秒积攒超V速度",
+    "method": "curated_parameter_comment",
+    "source": "1;史诗套宠物额外每秒积攒超V速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Epic set character extra main weapon right-click skill accumulation amount",
+    "exact_comment_source": "史诗套角色多积攒主武器右键技能数量",
+    "method": "curated_parameter_comment",
+    "source": "1;史诗套角色多积攒主武器右键技能数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Extra Taiyi apparitions accumulated beyond the limit (integer)",
+    "exact_comment_source": "太一虚影超限累计的额外虚影个数(整数)",
+    "method": "curated_parameter_comment",
+    "source": "1;太一虚影超限累计的额外虚影个数(整数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Time stationary during skill before gaining one extra Buff stack",
+    "exact_comment_source": "技能期间停止移动多久增加一层额外Buff",
+    "method": "curated_parameter_comment",
+    "source": "1;技能期间停止移动多久增加一层额外Buff",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Tesla electromagnetic tower storage capacity increased by 1 (integer)",
+    "exact_comment_source": "特斯拉电磁塔储存数量额外增加1(整数)",
+    "method": "curated_parameter_comment",
+    "source": "1;特斯拉电磁塔储存数量额外增加1(整数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Maximum simultaneous Shock Embers in the power system increased by 1",
+    "exact_comment_source": "电力系统同时存在的最大感电余烬数额外增加:1个",
+    "method": "curated_parameter_comment",
+    "source": "1;电力系统同时存在的最大感电余烬数额外增加:1个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Ground slam triggers camera shake (ground slam screen shake speed)",
+    "exact_comment_source": "砸地触发摄像机shake（砸地震屏速度）",
+    "method": "curated_parameter_comment",
+    "source": "1;砸地触发摄像机shake（砸地震屏速度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Maximum Thunder debuff stacks in the electromagnetic field",
+    "exact_comment_source": "雷鸣debuff在电磁领域的叠加数量最大值",
+    "method": "curated_parameter_comment",
+    "source": "1;雷鸣debuff在电磁领域的叠加数量最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Health restored per weapon hit when the Dragon Scale Shawl triggers",
+    "exact_comment_source": "龙鳞披肩触发时武器命中时单次的回血效果",
+    "method": "curated_parameter_comment",
+    "source": "1;龙鳞披肩触发时武器命中时单次的回血效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;//Female agent size",
+    "exact_comment_source": "女特工大小",
+    "method": "curated_parameter_comment",
+    "source": "2.0;//女特工大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;//Lena size",
+    "exact_comment_source": "莱娜大小",
+    "method": "curated_parameter_comment",
+    "source": "2.0;//莱娜大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;V key Holy Magic Circle",
+    "exact_comment_source": "V键神圣魔法阵",
+    "method": "curated_parameter_comment",
+    "source": "2.0;V键神圣魔法阵",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Time to look back for the position to return to",
+    "exact_comment_source": "回退到多久之前的位置",
+    "method": "curated_parameter_comment",
+    "source": "2.0;回退到多久之前的位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Fallback configuration value; actual value depends on the V key skill",
+    "exact_comment_source": "配置值仅兜底，真实值由不同的V键技能决定",
+    "method": "curated_parameter_comment",
+    "source": "2.0;配置值仅兜底，真实值由不同的V键技能决定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Fallback configuration value; actual value depends on the right-click skill",
+    "exact_comment_source": "配置值仅兜底，真实值由不同的右键技能决定",
+    "method": "curated_parameter_comment",
+    "source": "2.0;配置值仅兜底，真实值由不同的右键技能决定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;//Evil Shelter movement speed setting (scale ratio)",
+    "exact_comment_source": "邪恶庇护移动速度设定（缩放比）",
+    "method": "curated_parameter_comment",
+    "source": "2.5;//邪恶庇护移动速度设定（缩放比）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Contribution points added",
+    "exact_comment_source": "增加的贡献分",
+    "method": "curated_parameter_comment",
+    "source": "2000;增加的贡献分",
+    "source_occurrences_in_v155": 1
+  }
+]

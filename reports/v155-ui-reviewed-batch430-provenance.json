@@ -1,0 +1,149 @@
+[
+  {
+    "english": "Exclusive Aura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "专属光环",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "Elite Elemental Monster Spawn Chance <font color='#62C609'>+$num1$%</font>",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "元素怪精英刷新概率 <font color='#62C609'>+$num1$%</font>",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "Dance of Light and Electricity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光电之舞",
+    "source_occurrences_in_v155": 28
+  },
+  {
+    "english": "Ice Shock",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰震",
+    "source_occurrences_in_v155": 28
+  },
+  {
+    "english": "Force Impact",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "原力冲坠",
+    "source_occurrences_in_v155": 32
+  },
+  {
+    "english": "One Heart",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "同心",
+    "source_occurrences_in_v155": 110
+  },
+  {
+    "english": "Jet Height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "喷射高度",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "My Results",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的成绩",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Maximum Equipped Tactics Increased <font color='#62C609'>+$num1$</font>",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战术可装备上限提升 <font color='#62C609'>+$num1$</font>",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "Flammable Flames",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "易燃烈焰",
+    "source_occurrences_in_v155": 28
+  },
+  {
+    "english": "Star Position Anchor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星位锚定",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "Burst Propulsion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "爆发推进",
+    "source_occurrences_in_v155": 39
+  },
+  {
+    "english": "Health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生命",
+    "source_occurrences_in_v155": 28
+  },
+  {
+    "english": "Sky-Splitting Axe",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "破空之斧",
+    "source_occurrences_in_v155": 28
+  },
+  {
+    "english": "Divine Dragon Speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神龙之速",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "Green",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "绿",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "Surging Stars",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "群星涌动",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "Limit-Breaking Critical Hit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "超限暴击",
+    "source_occurrences_in_v155": 28
+  },
+  {
+    "english": "Thunder Shadow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷影",
+    "source_occurrences_in_v155": 29
+  },
+  {
+    "english": "Flight Speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "飞行速度",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "Boss Stage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "首领关卡",
+    "source_occurrences_in_v155": 22
+  }
+]

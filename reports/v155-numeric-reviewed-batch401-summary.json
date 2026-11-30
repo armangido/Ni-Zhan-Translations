@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 59
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 59,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 59,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "7dd57b8067d1ff5ed7866887bd91d76f10dc02ca15760466e1a8e16ee28f87b4",
+  "terms_in_lexicon": 61,
+  "top_comment_counts": {
+    "/ 右键技能消耗备弹": 1,
+    "F键释放角色时长": 1,
+    "X形态武器载弹量": 1,
+    "buff总存在时长": 1,
+    "人物主动光暗时刻时消耗物质量(每秒的量)": 1,
+    "伏羲CD": 1,
+    "俯冲旋翼技能CD": 1,
+    "右键长枪形态技能CD增加10s (废弃)": 1,
+    "回收门柱准星对准角度（度）": 1,
+    "团灭时长": 1,
+    "坎卦回血CD": 1,
+    "天耀召唤骑士cd": 1,
+    "女王影响幸运": 1,
+    "感染预防机制获取的免疫buff重复获取时的限制时间": 1,
+    "普攻m次加n个能量，这个是n": 1,
+    "最大可受击数(血量)": 1,
+    "枯萎Buff最大层数": 1,
+    "每几次飘钱可获得额外加钱(国庆手链附带功能)": 1,
+    "每次产生多少个泥雨": 1,
+    "水柱持续时间 不要让boss该出现时水柱已经没有了": 1
+  },
+  "total_source_occurrences": 59,
+  "version": "v155"
+}

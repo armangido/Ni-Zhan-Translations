@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 57
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 57,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 57,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "7426fbeb832923bfd52a5dd87d3a50a5d06dfdf43ccb1e4604ca4974655e97b6",
+  "terms_in_lexicon": 59,
+  "top_comment_counts": {
+    "-100的钱": 1,
+    "1层减速比率 0为不减速,1为减速100%": 1,
+    "Buff5经济时获得30%增幅": 1,
+    "一个溢价": 1,
+    "三个溢价": 1,
+    "三件套，多个人移速最大12%": 1,
+    "两个溢价": 1,
+    "冷静头脑1级消耗当前杀戮值20%": 1,
+    "冷静头脑2级消耗当前杀戮值20%": 1,
+    "冷静头脑3级消耗当前杀戮值20%": 1,
+    "减速效果，减少了多少！！！！！！！": 1,
+    "四个溢价": 1,
+    "天使之箭触发1级消耗当前杀戮值的50%": 1,
+    "天使之箭触发2级消耗当前杀戮值的50%": 1,
+    "天使之箭触发3级消耗当前杀戮值的50%": 1,
+    "急速杀戮1级获取杀戮值提升50%": 1,
+    "急速杀戮2级获取杀戮值提升50%": 1,
+    "急速杀戮3级获取杀戮值提升50%": 1,
+    "拥有Agent女特工": 1,
+    "鱼数<EscapeThreshold时的跑鱼概率": 1
+  },
+  "total_source_occurrences": 57,
+  "version": "v155"
+}

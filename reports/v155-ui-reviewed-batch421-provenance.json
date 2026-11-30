@@ -1,0 +1,625 @@
+[
+  {
+    "english": "Apocalypse Assassin (105278) First Frost - Upper Body",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启刺客(105278) 初霜-上身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Assassin (105278) First Frost - Hands",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启刺客(105278) 初霜-手部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Assassin (105279) Grand Elementalist - Upper Body",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启刺客(105279) 大元素使-上身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Assassin (105279) Grand Elementalist - Hands",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启刺客(105279) 大元素使-手部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Assassin (105280) Motherly Love - Upper Body",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启刺客(105280) 母爱至上-上身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Assassin (105280) Motherly Love - Hands",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启刺客(105280) 母爱至上-手部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Guardian Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵守卫皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Enforcer - Halloween - Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵战警-万圣节-换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Enforcer - Cool White (Skin Card)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵战警-冷白（换肤卡）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Enforcer Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵战警升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Enforcer Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵战警皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Enforcer Tournament Edition - Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵战警赛事版-换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Agent - Pinnacle Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵特工-巅峰换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Agent - Thunder Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵特工-惊雷换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Agent - Purple Gold Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵特工-紫金换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Agent Sagittarius Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "心灵特工射手座换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Treasure Hunting Charm (Tier One) Function",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "摸金符（一阶）功能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Treasure Hunting Charm (Tier Three) Function",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "摸金符（三阶）功能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Treasure Hunting Charm (Tier Two) Function",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "摸金符（二阶）功能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Year M107 - Chaos Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "新春M107-混沌换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cheongsam Outlaw",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "旗袍匪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cheongsam Officer",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "旗袍警",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Drone Woman - Nordic Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "无人机女-北欧换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spring Festival Starlight Cannon Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "春节星光炮 换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spring Festival Vermilion Bird Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "春节朱雀 换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spring Festival Chaos Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "春节混沌 换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spring Festival World Destroyer Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "春节灭世者 换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spring Festival Black Tortoise Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "春节玄武  换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vermilion Bird SCAR - Summer Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "朱雀SCAR-夏日换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vermilion Bird Fantasy - Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "朱雀梦幻-换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vermilion Bird Doll Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "朱雀玩偶换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Polar Night Twins - Christmas Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "极夜双星-圣诞换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Polar Night Star Soul - Halloween Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "极夜星魂-万圣节换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Polar Night Star Soul - Halloween Skin - Advanced",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "极夜星魂-万圣节换肤-高级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Polar Night Star Soul - Christmas Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "极夜星魂-圣诞换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cherry Blossom AR15 Qilin Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "樱花AR15麒麟换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cherry Blossom Golden Wings Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "樱花黄金之翼换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Poison Trap Cherry Blossom Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "毒煞陷阱樱花皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dual Mausers - Thunder Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "毛瑟双枪-惊雷换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Titan Twins - Summer Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "泰坦双星-夏日换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Radiance - Vermilion Bird Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "流光-朱雀换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Radiance - Black Tortoise Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "流光-玄武换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Radiance - White Tiger Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "流光-白虎换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "World Destroyer Christmas Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "灭世者圣诞枪芯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Tortoise - Halloween Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "玄武-万圣节枪芯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crazy Popcorn - Steampunk Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "疯狂爆米花-蒸汽朋克换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crazy Popcorn Tournament Edition - Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "疯狂爆米花赛事版-换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "White Tiger - Verdant Blood Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "白虎-碧血枪芯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "White Tiger Fantasy - Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "白虎梦幻-换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jingjue Beast God - Cherry Blossom Weapon Core Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "精绝兽神-樱花枪芯碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jingjue Beast God - Steampunk Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "精绝兽神-蒸汽朋克换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Era Star - Cool White (Skin Card)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "纪元之辰-冷白（换肤卡）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Era Star - Steampunk Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "纪元之辰-蒸汽朋克换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Paper Kite Weapon Core - Extreme Frost Ice God",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "纸鸢枪芯-极寒冰神",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Paper Kite Weapon Core - Light of Era",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "纸鸢枪芯-纪元之光",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Paper Kite Weapon Core - Golden Wings",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "纸鸢枪芯-黄金之翼",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Veteran Weapon Core - Hell Shura",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "老兵枪芯-地狱修罗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Shadow Lv1 Tournament Edition - Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "能源之影Lv1赛事版-换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Shadow Lv2 Tournament Edition - Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "能源之影Lv2赛事版-换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Shadow Lv3 Tournament Edition - Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "能源之影Lv3赛事版-换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Sword Wind (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄剑风（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Ink Rhyme (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄墨韵（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Grand Magister - Red Lotus (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄大魔导师-红莲（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Ranger - Unit One (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄游侠-初号机（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Ranger - Tiga (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄游侠-迪迦（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Fury - Unit Two (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄狂怒-二号机（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Fury - Basic Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄狂怒-换肤低阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Fury - Advanced Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄狂怒-换肤高阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Liyuan (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄璃鸢(时限版)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Paint Spirit (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄画灵（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Xiyu - Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄羲禹-换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Xiyu (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄羲禹（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Iron Guard - Unit Zero (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄铁卫-零号机（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Lord - Frost (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄领主-寒霜（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Lord - Sea Dragon King (Time-limited Edition)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄领主-海龙王（时限版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Abandoned City Inferno Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "荒废都市炼狱宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Glory Meteor Contract",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "荣耀陨星契约",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Scorpion Tiger Transformation Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "蝎虎变身道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Awakened Compound Bow Spray",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "觉醒复合弓喷漆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ni Attitude Spray",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "逆态度喷漆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jin Zaiyun",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "金在云",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Green Dragon - Halloween Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "青龙-万圣节枪芯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hurricane God - Gold Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "飓风之神-黄金换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hurricane God Happy New Year Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "飓风之神新年快乐换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hurricane God Veteran Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "飓风之神老玩家换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Qilin - Halloween Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "麒麟-万圣节枪芯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Wings S2 Season Reward Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "黄金之翼S2赛季奖励枪芯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Gold Arbiter Upgrade Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "黑金仲裁者升级枪芯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Gold Arbiter Christmas Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "黑金仲裁者圣诞枪芯",
+    "source_occurrences_in_v155": 1
+  }
+]
