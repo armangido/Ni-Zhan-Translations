@@ -94,7 +94,7 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     season_entry_map=tr.season_entry_mappings(additional=tr.mode_at_least(structured_mode,83)) if tr.mode_at_least(structured_mode,82) else None
     collection_hint_map=tr.collection_hint_mappings(glossary) if tr.mode_at_least(structured_mode,84) else None
     fragment_hint_map=tr.fragment_hint_mappings() if tr.mode_at_least(structured_mode,85) else None
-    mecha_chip_map=tr.mecha_chip_mappings(additional=tr.mode_at_least(structured_mode,87)) if tr.mode_at_least(structured_mode,86) else None
+    mecha_chip_map=tr.mecha_chip_mappings(additional=tr.mode_at_least(structured_mode,87), latest=tr.mode_at_least(structured_mode,153)) if tr.mode_at_least(structured_mode,86) else None
     mecha_chip_stats_map=tr.mecha_chip_stats_mappings(additional=tr.mode_at_least(structured_mode,89)) if tr.mode_at_least(structured_mode,88) else None
     season_book_map=tr.season_book_mappings() if tr.mode_at_least(structured_mode,91) else None
     season_book_name_map=tr.season_book_name_mappings() if tr.mode_at_least(structured_mode,92) else None
@@ -403,6 +403,8 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             manifest["structured_mapping_batch134_mecha_chip_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_mecha_chip_descriptions_batch134.json")
         if tr.mode_at_least(structured_mode,87):
             manifest["structured_mapping_batch135_mecha_chip_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_mecha_chip_descriptions_batch135.json")
+        if tr.mode_at_least(structured_mode,153):
+            manifest["structured_mapping_batch501_mecha_reconciled_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_mecha_chip_descriptions_batch501_reconciled.json")
         if tr.mode_at_least(structured_mode,88):
             manifest["structured_mapping_batch136_mecha_stats_sha256"]=tr.filehash(tr.ROOT/"overrides/v155_mecha_chip_stats_batch136.json")
         if tr.mode_at_least(structured_mode,89):

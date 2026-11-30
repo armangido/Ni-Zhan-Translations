@@ -1,0 +1,205 @@
+[
+  {
+    "english": "Shanghai",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "上海",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Chess Handshake",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "下棋握手",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Florence",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "佛罗伦萨",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Repair Shop",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "修理厂",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Free Refresh",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "免费刷新",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ice and Snow Park",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰雪乐园",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Blade Wave Storm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "刀波暴风",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "No Man’s Land",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无人区",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Island Camp",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "海岛营地",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Scorching Sun Plaza",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "烈日广场",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Maya Garden",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玛雅花园",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Lightning Dash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "电掣穿梭",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Gale Dragon Soar",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "疾风龙腾",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "True Sight Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "真视模式",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Stun Duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "眩晕时长",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Dock",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "码头",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Statue Amulet Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神像护符升级道具",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Divine Speed Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神速充能",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Divine Speed Stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神速层数",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Divine Dragon Speed Stack Time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神龙之速叠层时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Divine Dragon Speed Stack Cap",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神龙之速层数上限",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Research Ship",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "科考船",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Mick City",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "米克城",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Memorial Statue Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "纪念雕像升级道具",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Landing Distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "落点距离",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Western World",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "西部世界",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Drilling Platform",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "钻井平台",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Thunder Shadow Blade Wave Duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷影刀波持续时间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Black Hole Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑洞模式",
+    "source_occurrences_in_v155": 4
+  }
+]

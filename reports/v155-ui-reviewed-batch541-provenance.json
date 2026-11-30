@@ -1,0 +1,310 @@
+[
+  {
+    "english": "Companion Spirit High-Tier Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伴生灵高阶宝箱",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "All-Element Scroll",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全元素卷轴",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Collector Emblem",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "典藏徽记",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Ice Element Scroll",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰元素卷轴",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Knockback Distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "击退距离",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Ascension Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "升华模式",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Antimatter Tide",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "反物质潮汐",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Heroine Transformation - Low Tier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身女英雄低配",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Hero Transformation - Sarah",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身英雄莎拉",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Combined Upgrade Version",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "合体升级版",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Recovery Activation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "回复启动",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Helmet High-Tier Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "头盔高阶宝箱",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Periodic Shield Maintenance Value",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "定期维护护盾值",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Periodic Health Maintenance Value",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "定期维护生命值",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Periodic Energy Maintenance Value",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "定期维护能量值",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Passenger Terminal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "客运中心",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Enhanced Charging",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化充能",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Enhanced Health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化生命",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Hover Energy Cost",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "悬停能耗",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Shield Cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "护盾冷却",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Endless Time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽时光",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Shadow Descent",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暗影降临",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Death Echo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "死神回响",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Hunting Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎杀卡",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Cat and Mouse Drop",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猫鼠掉落",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Prince Greatsword",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "王子大刀",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Divine Protection Damage Reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神佑减免",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Divine Speed Decay",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神速衰减",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Ion Lightsaber",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "离子光剑",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Era Light Weapon Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "纪元之光武器宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Old Town",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "老城区",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Pulsar Projectile",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "脉冲星弹",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Bloody Assault",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "血腥突击",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Rift Prism",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "裂隙棱镜",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Rift Anchor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "裂隙锚点",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Training Ground",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "训练场",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Superstring Pulse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "超弦脉冲",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Lightning Element Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷元素盾",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Thunder Shadow Right-Click Blade Wave Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷影右键刀波伤害",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Wind Element Scroll",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "风元素卷轴",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Wind Element Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "风元素盾",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Wind Erosion Field",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "风蚀领域",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Eagle King Hook",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "鹰王勾",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Eagle King Pistol Supply Crate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "鹰王手枪补给箱",
+    "source_occurrences_in_v155": 6
+  }
+]

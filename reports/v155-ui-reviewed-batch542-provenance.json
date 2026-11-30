@@ -1,0 +1,254 @@
+[
+  {
+    "english": "Chess Idle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "下棋待机",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Holy Crown Set Inlay Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣冕套装镶嵌部件",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Heavenly Radiance Set Inlay Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天耀套装镶嵌部件",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Rest Idle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "小憩待机",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Permanent Ascension State",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "常驻升华状态",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Permanent Confinement State",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "常驻幽禁状态",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Permanent True Sight State",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "常驻真视状态",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Permanent Black Hole State",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "常驻黑洞状态",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Confinement Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽禁模式",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Previous Cycles",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "往期轮回",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Ring High-Tier Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "戒指高阶宝箱",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Shield Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "护盾增强",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Handheld Gun Mystery Box",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "掌上枪盲盒",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "New Ice Factory",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新冰工厂",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "New Train Station",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新火车站",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "New Mick City",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新米克城",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "No Right-Click Skill Card Equipped",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "未装备右键技能卡",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "No Left-Click Skill Card Equipped",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "未装备左键技能卡",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Extreme Frost Ice God Weapon Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "极寒冰神武器宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Block Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "格挡增强",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Death Hunter Weapon Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "死神猎手武器宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Amusement Park",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "游乐园",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Fire Element Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "火元素盾",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Star Point Stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "点星层数",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Lava Meteor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "熔岩陨石",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Molten Crisis",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "熔火危机",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Frenzied Assault",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狂袭",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Hunting Card Abyss Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎杀卡秘境宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Predator Weapon Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎食者武器宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Gale Rush",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "疾风突进",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Gale Throwing Axe",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "疾风飞斧",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Research Center",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "研究中心",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Divine Protection Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神佑充能",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Divine Guard Set Inlay Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神御套装镶嵌部件",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Divine Dragon Protection Charge Time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神龙之佑充能时间",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Divine Dragon Protection Damage Reduction Ratio",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神龙之佑减伤比率",
+    "source_occurrences_in_v155": 6
+  }
+]

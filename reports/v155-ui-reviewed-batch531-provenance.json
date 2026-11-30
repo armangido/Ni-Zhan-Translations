@@ -1,0 +1,191 @@
+[
+  {
+    "english": "0.2;/** Extra trigger chance from statue skill bonus */",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.2;/** 雕像技能加成的额外触发概率 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;/** Extra damage trigger chance (0.0~1.0) */",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.2;/** 额外伤害触发概率（0.0~1.0） */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Only when this character is present 20",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.2;//只有该角色的条件下20",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5f;Time slow percentage (speed after slow=original speed*x), affects both movement and attack speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5f;时间变慢百分比(减速后速度=原始速度*x),对移速攻速都有效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Maximum healing percentage; stop healing and enter CD at this value, 0.7=70%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.9;回血的最大百分比，达到该值，停止回血走CD 0.7=70%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Crystal Cut phase one bullet rotation angle 65536 is 360° (1° is 182)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;//晶面切割一阶段子弹的旋转角度65536为360°（1°为182）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;/** Critical damage ratio RealDamage = Damage * CriticalDamageScale*/",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.1;/** 暴击伤害比例 RealDamage = Damage * CriticalDamageScale*/",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;/** Extra damage value (fixed amount added to original damage) */",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000;/** 额外伤害数值（固定值，叠加到原伤害上） */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Boss wave virtual Empress rotation speed (minimum) (0-360°==1-65535)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000;Boss幕虚拟女帝旋转速度(最小值)(0-360°==1-65535)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;/** Skill point position random range (xyz)*/",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;/** 技能点位置随机范围（xyz）*/",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;/** Combine when Boss time is exceeded*/",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "120;/** Boss时间超过时合体*/",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Instant-kill explosion effect 1600 spawn delay",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;//直死爆炸特1600出现延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Boss wave virtual Empress rotation speed (maximum) (0-360°==1-65535)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20000;Boss幕虚拟女帝旋转速度(最大值)(0-360°==1-65535)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;/// Skill height filter threshold",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "250;/// 技能高度过滤阈值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "262;//Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "262;//冲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Spawn delay measured from the start of arrow rain spawning (cannot exceed the interval between arrow rains",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3;//从箭雨生成开始算的生成延迟 (不可以高于两次箭雨的间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400//;Radius for detecting nearby monsters",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "400//;检测周围怪物的半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//35 stars: monsters affected by the Thunderstorm debuff for over x seconds trigger Thunderstorm on death",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4;//35星，受到超过x秒雷暴负面影响的怪死亡时会触发雷暴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Wonton Moment trap health increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "50;//馄饨时刻陷阱血量增加",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//“Dewdrop” debuff CD",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5;//“露珠”debuff CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Rapid Frenzy talent filter parameter?",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5;//急速狂热天赋的筛选参数？",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "800//Demon Spider moves to target position on web (Evil Sanctuary);",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "800//魔蛛在蛛网移动到目标位置 （邪恶庇护）;",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000=1600.0;Energy projectile flight acceleration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "8000=1600.0;能量弹飞行加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Wonton Moment entry condition",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "80;//馄饨时刻进入条件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "false;Whether execution is periodic; requires a non-instant type (bInstant == false)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;是否是周期性执行，要求不是瞬时执行的类型（bInstant == false)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "true;Whether execution is periodic; requires a non-instant type (bInstant == false)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;是否是周期性执行，要求不是瞬时执行的类型（bInstant == false)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chance to evade damage 1=1%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受到伤害闪避的概率 1=1%",
+    "source_occurrences_in_v155": 4
+  }
+]

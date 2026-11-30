@@ -1,0 +1,331 @@
+[
+  {
+    "english": "London",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伦敦",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Companion Spirit Low-Tier Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伴生灵低阶宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Light Element Attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光元素攻击力",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Ice Element Attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰元素攻击力",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Ice Factory",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰工厂",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Sword Energy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "剑气",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Twin Ring",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "双生戒指",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Heroine Transformation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身女英雄",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Heroine Transformation Character Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身女英雄角色卡",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Jet Energy Cost",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "喷射能耗",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Boomerang",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "回旋镖",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Returning Wheel",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "回旋飞轮",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Slam Energy Cost",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坠击能耗",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Increase Armor Shield Capacity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加战甲护盾上限",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Helmet Low-Tier Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "头盔低阶宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Blade of Judgment Weapon Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "审判之刃武器宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Missile",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "导弹",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Ring Low-Tier Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "戒指低阶宝箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Maximum Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "护盾上限",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "New Snow World",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新冰雪世界",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "New Seaside Town",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新海滨小镇",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Star Position Anchor Stack Cap",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星位锚定层数上限",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Interstellar Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星际碎片",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Normal Armament",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "普通武装",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Dark Element Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暗元素盾",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Desert Bazaar",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沙漠集市",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Fire Element Attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "火元素攻击力",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Train Station",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "火车站",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Maximum Health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生命上限",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Health Recovery",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生命回复",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Prison",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "监狱",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Deadly Critical Hit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "致命暴击",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Swift Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "迅捷狂涛",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Movement Energy Cost",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "运动能耗",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Rapid-Fire Heart",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "连射之心",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Speed Burst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "速度爆发",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Ironclad Defense",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "铜墙铁骨",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Evasion Counterattack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "闪避反击",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Evasion Technique",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "闪避技巧",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Power of the Statue",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雕像之力",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Lightning Element Attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷元素攻击力",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Wind Element Attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "风元素攻击力",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Flight Energy Cost",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "飞行能耗",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "High-Energy Nuclear Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高能核武",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Eagle King Pistol",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "鹰王手枪",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Eagle King Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "鹰王手雷",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Default Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "默认模式",
+    "source_occurrences_in_v155": 8
+  }
+]
