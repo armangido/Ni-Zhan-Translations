@@ -1284,3 +1284,8 @@ In five hash-verified v155 UI packages, an on-host research audit found 374 SwfM
 
 - Reviewed **437 exact sources** across **489 occurrences**: 255 numeric comments, 33 UI sources, and 149 item labels. The original queue now has **13,217 accepted / 6,540 remaining**, including 72 format holds. See `reports/v155-review-batch351-coverage.json`.
 - Independent comparison against batch 311 found **260 changed lines in 35 files**, all matching reviewed mappings. All **382 TGame originals** round-tripped; **223 TGame outputs** were packed and verified. Four Engine outputs and their manifest were copied and hash-matched to batch 311. **157/157 tests pass.** The private package is `local/v155-f4-private-packed-batch351-20261130/`, uninstalled and not gameplay tested. Some reviewed sources remain outside validated writer scopes.
+
+## Batches 360–391 — numeric comments and catalog labels (30 November 2026)
+
+- Reviewed **399 exact sources** across **468 occurrences**: 183 numeric comments and 216 item labels. The original queue now has **13,616 accepted / 6,141 remaining**, including 72 format holds. See `reports/v155-review-batch391-coverage.json`.
+- Independent comparison against batch 351 found **191 changed lines in 31 files**, all matching reviewed mappings. All **382 TGame originals** round-tripped; **223 TGame outputs** were packed and verified. Four Engine outputs and their manifest were copied and hash-matched to batch 351. **157/157 tests pass.** The private package is `local/v155-f4-private-packed-batch391-20261130/`, uninstalled and not gameplay tested. Some reviewed sources remain outside validated writer scopes.

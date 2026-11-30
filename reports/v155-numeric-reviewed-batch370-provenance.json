@@ -1,0 +1,513 @@
+[
+  {
+    "english": "0.01;Five-piece set: each additional Ash Heir or Phantom Realm primary weapon adds +1% damage",
+    "exact_comment_source": "五件套,每多一个灭烬之嗣或者幻域主武器，伤害额外+1%",
+    "method": "curated_parameter_comment",
+    "source": "0.01;五件套,每多一个灭烬之嗣或者幻域主武器，伤害额外+1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Four-piece set: every 2 seconds increase damage by 1%",
+    "exact_comment_source": "四件套，每2秒提升伤害1%",
+    "method": "curated_parameter_comment",
+    "source": "0.01;四件套，每2秒提升伤害1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Damage coefficient per stack with Hongyi",
+    "exact_comment_source": "有虹衣每层层伤害系数",
+    "method": "curated_parameter_comment",
+    "source": "0.02;有虹衣每层层伤害系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Demon Descent extra damage percentage in demon form level 1 (0.5 means damage * 1.5)",
+    "exact_comment_source": "恶魔降临恶魔形态下额外伤害百分比1级(0.5为伤害*1.5)",
+    "method": "curated_parameter_comment",
+    "source": "0.03;恶魔降临恶魔形态下额外伤害百分比1级(0.5为伤害*1.5)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Annihilation Strike extra execution health percentage (added to the original execution percentage) level 1",
+    "exact_comment_source": "湮灭一击额外斩杀血量百分比(加在原本斩杀百分比之上)1级",
+    "method": "curated_parameter_comment",
+    "source": "0.03;湮灭一击额外斩杀血量百分比(加在原本斩杀百分比之上)1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Ignite BUFF: 3% damage vulnerability (all damage bonuses greatly reduced after adding Devour)",
+    "exact_comment_source": "点燃BUFF:易伤3%伤害（因加了吞噬功能所有增伤大幅下调）",
+    "method": "curated_parameter_comment",
+    "source": "0.03;点燃BUFF:易伤3%伤害（因加了吞噬功能所有增伤大幅下调）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Energy returned per Empress Mark stack when using V key, 0.05=5%",
+    "exact_comment_source": "每层女帝印记在释放V键时返还的能量百分比0.05=5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;每层女帝印记在释放V键时返还的能量百分比0.05=5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Soul Devour extra healing from consuming soul balls level 1 (added directly to the original healing percentage)",
+    "exact_comment_source": "食髓知味吃灵魂球额外增加回血1级(直接加在原来的回血百分比上)",
+    "method": "curated_parameter_comment",
+    "source": "0.05;食髓知味吃灵魂球额外增加回血1级(直接加在原来的回血百分比上)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Soul Devour extra movement speed percentage from consuming soul balls level 1 (added directly to the original movement speed increase percentage)",
+    "exact_comment_source": "食髓知味吃灵魂球额外增加移速百分比1级(直接加在原来的移速增加百分比上)",
+    "method": "curated_parameter_comment",
+    "source": "0.05;食髓知味吃灵魂球额外增加移速百分比1级(直接加在原来的移速增加百分比上)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.07;Demon Descent extra damage percentage in demon form level 3",
+    "exact_comment_source": "恶魔降临恶魔形态下额外伤害百分比3级",
+    "method": "curated_parameter_comment",
+    "source": "0.07;恶魔降临恶魔形态下额外伤害百分比3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Happy Farming level 3: revolver damage increased by 8% during ultimate",
+    "exact_comment_source": "快乐刷图3级，大招期间左轮武器伤害提升8%",
+    "method": "curated_parameter_comment",
+    "source": "0.08;快乐刷图3级，大招期间左轮武器伤害提升8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Infinite Soul level 1 damage increase cap 0.08=8%",
+    "exact_comment_source": "无限之魂1级伤害增加上限0.08=8%",
+    "method": "curated_parameter_comment",
+    "source": "0.08;无限之魂1级伤害增加上限0.08=8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Soul Devour extra movement speed percentage from consuming soul balls level 2 (added directly to the original movement speed increase percentage)",
+    "exact_comment_source": "食髓知味吃灵魂球额外增加移速百分比2级(直接加在原来的移速增加百分比上)",
+    "method": "curated_parameter_comment",
+    "source": "0.08;食髓知味吃灵魂球额外增加移速百分比2级(直接加在原来的移速增加百分比上)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Dark Soul Power level 1 special Dark Soul bullet damage bonus, 0.08=increase 8%",
+    "exact_comment_source": "黑魂之力1级特殊黑魂子弹的伤害加成，0.08=提高8%",
+    "method": "curated_parameter_comment",
+    "source": "0.08;黑魂之力1级特殊黑魂子弹的伤害加成，0.08=提高8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.09;On subsequent skill uses, base damage also increases by 9% in addition to extra damage",
+    "exact_comment_source": "后续使用技能时除追加伤害外，原伤害也增幅9%",
+    "method": "curated_parameter_comment",
+    "source": "0.09;后续使用技能时除追加伤害外，原伤害也增幅9%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.09;Dark Soul Power level 2 special Dark Soul bullet damage bonus, 0.09=increase 9%",
+    "exact_comment_source": "黑魂之力2级特殊黑魂子弹的伤害加成，0.09=提高9%",
+    "method": "curated_parameter_comment",
+    "source": "0.09;黑魂之力2级特殊黑魂子弹的伤害加成，0.09=提高9%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.10;Godslaying Shot level 1: each buff stack increases the next explosive round damage by 10%",
+    "exact_comment_source": "一发弑神1级，每层buff能让下一发高爆弹伤害增加10%",
+    "method": "curated_parameter_comment",
+    "source": "0.10;一发弑神1级，每层buff能让下一发高爆弹伤害增加10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.10;Swift Killer level 1: Cross Blade final flurry damage increased by 10%",
+    "exact_comment_source": "迅捷杀手1级，十字刃最终乱舞伤害提升10%",
+    "method": "curated_parameter_comment",
+    "source": "0.10;迅捷杀手1级，十字刃最终乱舞伤害提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Infinite Soul level 3 damage increase cap 0.12=12%",
+    "exact_comment_source": "无限之魂3级伤害增加上限0.12=12%",
+    "method": "curated_parameter_comment",
+    "source": "0.12;无限之魂3级伤害增加上限0.12=12%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Corrosion chip level 2 sacrifice explosion damage bonus 0.12=increase 12%",
+    "exact_comment_source": "腐蚀芯片2级增加的献祭爆炸伤害加成0.12=增加12%",
+    "method": "curated_parameter_comment",
+    "source": "0.12;腐蚀芯片2级增加的献祭爆炸伤害加成0.12=增加12%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Godslaying Shot level 2: each buff stack increases the next explosive round damage by 15%",
+    "exact_comment_source": "一发弑神2级，每层buff能让下一发高爆弹伤害增加15%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;一发弑神2级，每层buff能让下一发高爆弹伤害增加15%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Corrosion chip level 3 sacrifice explosion damage bonus 0.15=increase 15%",
+    "exact_comment_source": "腐蚀芯片3级增加的献祭爆炸伤害加成0.15=增加15%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;腐蚀芯片3级增加的献祭爆炸伤害加成0.15=增加15%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Swift Killer level 2: Cross Blade final flurry damage increased by 15%",
+    "exact_comment_source": "迅捷杀手2级，十字刃最终乱舞伤害提升15%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;迅捷杀手2级，十字刃最终乱舞伤害提升15%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;// Stigma damage increase percentage",
+    "exact_comment_source": "圣痕增伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.1;// 圣痕增伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;// Power of Holy Judgment damage increase percentage, single target",
+    "exact_comment_source": "圣裁之力增伤百分比_单一",
+    "method": "curated_parameter_comment",
+    "source": "0.1;// 圣裁之力增伤百分比_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//“Tenacity” effect health percentage",
+    "exact_comment_source": "“坚韧”效果血量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//“坚韧”效果血量百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Soul Lamp Storage own total damage increase percentage level 3",
+    "exact_comment_source": "冥灯贮魂增加自身所有输出百分比3级",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冥灯贮魂增加自身所有输出百分比3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Damage increase ratio (third stack grants 10% damage attack)",
+    "exact_comment_source": "增加的伤害比率（第三层获得10%伤害攻击）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;增加的伤害比率（第三层获得10%伤害攻击）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Demon Descent explosion range increase percentage level 1 (0.5 means range * 1.5)",
+    "exact_comment_source": "恶魔降临扩大爆炸范围百分比1级(0.5为范围*1.5)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;恶魔降临扩大爆炸范围百分比1级(0.5为范围*1.5)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Demon Descent explosion range increase percentage level 2",
+    "exact_comment_source": "恶魔降临扩大爆炸范围百分比2级",
+    "method": "curated_parameter_comment",
+    "source": "0.1;恶魔降临扩大爆炸范围百分比2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Demon Descent explosion range increase percentage level 3",
+    "exact_comment_source": "恶魔降临扩大爆炸范围百分比3级",
+    "method": "curated_parameter_comment",
+    "source": "0.1;恶魔降临扩大爆炸范围百分比3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Infinite Soul level 2 damage increase cap 0.1=10%",
+    "exact_comment_source": "无限之魂2级伤害增加上限0.1=10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;无限之魂2级伤害增加上限0.1=10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Detached Transcendence damage increase ratio 0.3=30%",
+    "exact_comment_source": "淡漠超然增加的伤害比例0.3=30%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;淡漠超然增加的伤害比例0.3=30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Stealth / curved dash skill: mucus damage box frequency (greater than 0)",
+    "exact_comment_source": "潜行/弧线冲刺 技能：粘液伤害盒频率(大于0)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;潜行/弧线冲刺 技能：粘液伤害盒频率(大于0)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Magnetic Storm Slash left-click healing percentage",
+    "exact_comment_source": "磁暴斩击左键回血数值百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.1;磁暴斩击左键回血数值百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Corrosion chip level 1 sacrifice explosion damage bonus 0.1=increase 10%",
+    "exact_comment_source": "腐蚀芯片1级增加的献祭爆炸伤害加成0.1=增加10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;腐蚀芯片1级增加的献祭爆炸伤害加成0.1=增加10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Set 0.1 to reduce damage by 10%; final damage = damage * (1-MiniPetLeopardGirlGete_DecreaseDamagePercent)",
+    "exact_comment_source": "配置0.1，就是伤害减少10%，算法是最终伤害=伤害乘以(1-MiniPetLeopardGirlGete_DecreaseDamagePercent)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;配置0.1，就是伤害减少10%，算法是最终伤害=伤害乘以(1-MiniPetLeopardGirlGete_DecreaseDamagePercent)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Soul Devour extra movement speed percentage from consuming soul balls level 3 (added directly to the original movement speed increase percentage)",
+    "exact_comment_source": "食髓知味吃灵魂球额外增加移速百分比3级(直接加在原来的移速增加百分比上)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;食髓知味吃灵魂球额外增加移速百分比3级(直接加在原来的移速增加百分比上)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Kun movement speed multiplier",
+    "exact_comment_source": "鲲 移速倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;鲲 移速倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Dark Soul Power level 3 special Dark Soul bullet damage bonus, 0.1=increase 10%",
+    "exact_comment_source": "黑魂之力3级特殊黑魂子弹的伤害加成，0.1=提高10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;黑魂之力3级特殊黑魂子弹的伤害加成，0.1=提高10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.20;Godslaying Shot level 3: each buff stack increases the next explosive round damage by 20%",
+    "exact_comment_source": "一发弑神3级，每层buff能让下一发高爆弹伤害增加20%",
+    "method": "curated_parameter_comment",
+    "source": "0.20;一发弑神3级，每层buff能让下一发高爆弹伤害增加20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.20;Swift Killer level 3: Cross Blade final flurry damage increased by 20%",
+    "exact_comment_source": "迅捷杀手3级，十字刃最终乱舞伤害提升20%",
+    "method": "curated_parameter_comment",
+    "source": "0.20;迅捷杀手3级，十字刃最终乱舞伤害提升20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;Li trigram damage reduction shared with teammates percentage",
+    "exact_comment_source": "离卦减伤分享队友百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.25;离卦减伤分享队友百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;// Stigma damage increase percentage, single target",
+    "exact_comment_source": "圣痕增伤百分比_单一",
+    "method": "curated_parameter_comment",
+    "source": "0.2;// 圣痕增伤百分比_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Wither Buff slow percentage",
+    "exact_comment_source": "枯萎Buff减速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//枯萎Buff减速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Corrosion detonation extra percentage damage - Judgment: Annihilation",
+    "exact_comment_source": "腐蚀引爆额外百分比伤害-裁决·湮灭",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//腐蚀引爆额外百分比伤害-裁决·湮灭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Movement speed reduction percentage during V key; 0.2 means speed is reduced to 20% of normal",
+    "exact_comment_source": "V键期间移动速度降低的百分比 0.2表示移动速度降低为平时速度的20%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;V键期间移动速度降低的百分比 0.2表示移动速度降低为平时速度的20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Weak Point Break level 2: weak point damage increased by 10%",
+    "exact_comment_source": "击破弱点2级弱点伤害提升10%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;击破弱点2级弱点伤害提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Angel Arrow extra damage percentage level 1 (0.5 means damage * 1.5)",
+    "exact_comment_source": "天使之箭额外伤害百分比1级(0.5为伤害*1.5)",
+    "method": "curated_parameter_comment",
+    "source": "0.2;天使之箭额外伤害百分比1级(0.5为伤害*1.5)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Percentage in detonation formula: detonation damage = base damage * card stacks * (1+20%*card stacks)",
+    "exact_comment_source": "引爆公式里的百分比:引爆伤害=基础伤害*卡牌层数*(1+20%*卡牌层数)",
+    "method": "curated_parameter_comment",
+    "source": "0.2;引爆公式里的百分比:引爆伤害=基础伤害*卡牌层数*(1+20%*卡牌层数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Mech gun damage reduction scaling coefficient above threshold (excluding superweapons)",
+    "exact_comment_source": "机甲枪械伤害缩减超过阈值缩放系数（非大杀器）",
+    "method": "curated_parameter_comment",
+    "source": "0.2;机甲枪械伤害缩减超过阈值缩放系数（非大杀器）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.325;Extra damage multiplier against Boss weak points, 1.5=1.5 times original; cannot be below 1 or damage decreases; floating point, decimals allowed",
+    "exact_comment_source": "对Boss弱点造成的额外伤害倍率，1.5=变为原来的1.5倍，不能小于1，否则伤害会降低，浮点型，可为小数",
+    "method": "curated_parameter_comment",
+    "source": "0.325;对Boss弱点造成的额外伤害倍率，1.5=变为原来的1.5倍，不能小于1，否则伤害会降低，浮点型，可为小数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Ice projectile damage bonus while frozen 30%",
+    "exact_comment_source": "冻结期间对寒冰系射弹的伤害加成30%",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//冻结期间对寒冰系射弹的伤害加成30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Weak Point Break level 3: weak point damage increased by 10%",
+    "exact_comment_source": "击破弱点3级弱点伤害提升10%",
+    "method": "curated_parameter_comment",
+    "source": "0.3;击破弱点3级弱点伤害提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Energy returned when using V key at maximum Empress Mark stacks, 0.4=40%",
+    "exact_comment_source": "女帝印记达到最大层数时释放V键返还的能量百分比0.4=40%",
+    "method": "curated_parameter_comment",
+    "source": "0.3;女帝印记达到最大层数时释放V键返还的能量百分比0.4=40%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Rifle headshot or weak point damage correction multiplier (4.0 * 0.3 = 1.2)",
+    "exact_comment_source": "步枪打头或弱点伤害修正倍率(4.0 * 0.3 = 1.2)",
+    "method": "curated_parameter_comment",
+    "source": "0.3;步枪打头或弱点伤害修正倍率(4.0 * 0.3 = 1.2)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;//General damage reduction (damage reduction ratio, damage = original damage *(1 - WeaknessRang))",
+    "exact_comment_source": "通用减伤（减伤比例，伤害值 = 原伤害值*(1 - WeaknessRang)）",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//通用减伤（减伤比例，伤害值 = 原伤害值*(1 - WeaknessRang)）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Angel Arrow extra damage percentage level 2",
+    "exact_comment_source": "天使之箭额外伤害百分比2级",
+    "method": "curated_parameter_comment",
+    "source": "0.4;天使之箭额外伤害百分比2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Fallen Pierce level 1 damage falloff after penetration 0.5=50% of original damage",
+    "exact_comment_source": "堕落穿刺1级穿透后伤害衰减比例0.5=变为原来伤害的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.5;堕落穿刺1级穿透后伤害衰减比例0.5=变为原来伤害的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Fallen Pierce level 2 damage falloff after penetration 0.5=50% of original damage",
+    "exact_comment_source": "堕落穿刺2级穿透后伤害衰减比例0.5=变为原来伤害的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.5;堕落穿刺2级穿透后伤害衰减比例0.5=变为原来伤害的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Fallen Pierce level 3 damage falloff after penetration 0.5=50% of original damage",
+    "exact_comment_source": "堕落穿刺3级穿透后伤害衰减比例0.5=变为原来伤害的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.5;堕落穿刺3级穿透后伤害衰减比例0.5=变为原来伤害的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Overall maximum damage bonus multiplier (total limit across level progression)",
+    "exact_comment_source": "总的最大伤害加成倍率值（随等级成长总限制）",
+    "method": "curated_parameter_comment",
+    "source": "0.5;总的最大伤害加成倍率值（随等级成长总限制）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Li trigram damage reduction percentage",
+    "exact_comment_source": "离卦减伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;离卦减伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;//Evil Sanctuary separated-state damage reduction ratio (actual damage=original damage*(1-general reduction)*(1-evil reduction))",
+    "exact_comment_source": "邪恶庇护分离状态减伤比例（实际受伤=原伤害值*（1-通用减伤）*(1-邪恶减伤））",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//邪恶庇护分离状态减伤比例（实际受伤=原伤害值*（1-通用减伤）*(1-邪恶减伤））",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Angel Arrow extra damage percentage level 3",
+    "exact_comment_source": "天使之箭额外伤害百分比3级",
+    "method": "curated_parameter_comment",
+    "source": "0.6;天使之箭额外伤害百分比3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;\t\t\tRogue Rabbit damage reduction percentage",
+    "exact_comment_source": "流氓兔减伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.8;\t\t\t流氓兔减伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                        Divine Dragon Blessing reduction percentage Damage * (1 - n)",
+    "exact_comment_source": "神龙之佑减免百分比 Damage * (1 - n)",
+    "method": "curated_parameter_comment",
+    "source": "0;                        神龙之佑减免百分比 Damage * (1 - n)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.10;Third-stage Vengeance Power basic attack multiplier during second-stage V (Sacrifice)",
+    "exact_comment_source": "二段V(献祭)期间三段复仇之力普攻增强倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.10;二段V(献祭)期间三段复仇之力普攻增强倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.15;Apocalypse pet extra bullet percentage",
+    "exact_comment_source": "天启宠物增加子弹百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.15;天启宠物增加子弹百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Boss damage increase percentage",
+    "exact_comment_source": "Boss增伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.1;Boss增伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Zhen trigram movement speed increase percentage shared with teammates",
+    "exact_comment_source": "震卦分享队友加移速百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.1;震卦分享队友加移速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Zhen trigram movement speed increase percentage",
+    "exact_comment_source": "震卦加移速百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.2;震卦加移速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.50;Movement speed cap; this skill no longer adds speed if other bonuses exceed this multiplier",
+    "exact_comment_source": "移速上限，其他移速加成总和超过这个倍率则此技能不再加移速",
+    "method": "curated_parameter_comment",
+    "source": "1.50;移速上限，其他移速加成总和超过这个倍率则此技能不再加移速",
+    "source_occurrences_in_v155": 1
+  }
+]

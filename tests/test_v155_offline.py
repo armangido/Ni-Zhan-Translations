@@ -283,6 +283,13 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch340.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch350.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch351.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch360.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch361.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch370.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch390.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch391.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch380.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch381.json"))
         for source in set(preview)&set(existing):
             self.assertIn(source,new_reviews)
             self.assertTrue(ini.valid(source,existing[source]))
@@ -475,6 +482,13 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch340.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch350.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch351.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch360.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch361.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch370.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch390.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch391.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch380.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch381.json"))
         for row in rows:
             source=row["source"]
             if source in existing:

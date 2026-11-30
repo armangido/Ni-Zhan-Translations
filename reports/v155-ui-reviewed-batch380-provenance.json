@@ -1,0 +1,849 @@
+[
+  {
+    "english": "(107085) Ultraman Male - Upper Body",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "(107085)奥特曼男-上身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "(107085) Ultraman Male - Hands",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "(107085)奥特曼男-手部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "(107086) Ultraman Female - Upper Body",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "(107086)奥特曼女-上身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "(107086) Ultraman Female - Hands",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "(107086)奥特曼女-手部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1/5 Premium Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "1/5极品碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1/8 Premium Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "1/8极品碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1/Unlimited",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "1/无限",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "15/Unlimited",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "15/无限",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4/Unlimited",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "4/无限",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Class C Super Mecha License",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "C级超级机甲执照",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DJ Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "DJ腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVE Growth Armory",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "PVE成长仓库",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "X-1 Mecha",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "X-1机甲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "X-2 Mecha",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "X-2机甲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Y-1 Mecha",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Y-1机甲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Y-2 Mecha",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Y-2机甲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Z-1 Mecha",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Z-1机甲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ZJ03 Hands",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "ZJ03 手部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "m4 Animated Spray",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "m4动态喷漆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "pve Lucky Bag",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "pve福袋",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "pvp Lucky Bag",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "pvp福袋",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Third Anniversary Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "三周年庆宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jungle Satchel",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "丛林挎包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level Two Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "二级头",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Level Two Armor",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "二级甲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Deposit Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "保证金卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Wingman Recovery Aura",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "僚机回复光环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Wingman Critical Hit Aura",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "僚机暴击光环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Wingman Movement Speed Aura",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "僚机移速光环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Recharge Rebate Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "充值返利卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Public PK Reward Medal",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "全民PK兑奖牌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Open Beta Red Packet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "公测红包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Beast Mask Backpack Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "兽面背包碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Arms Crate Cracker",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "军火箱破解器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bayonet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "刺刀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Animated Spray",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "动态喷漆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Labor Day Box Voucher",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "劳动节盒子兑换券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dual SMG Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "双持冲锋枪升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Twin Ring Supply Crate",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "双生戒指补给箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transformation Heroine Basic Version",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "变身女英雄初级版",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transformation Heroine Supply Crate",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "变身女英雄补给箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transformation Heroine Deluxe Version",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "变身女英雄豪华版",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transformation Heroine (Low-spec)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "变身女英雄（低配）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transformation Heroine (High-spec)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "变身女英雄（高配）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Epic Frame",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "史诗边框",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jet Gun Skin 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "喷射枪皮肤1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jetpack Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "喷气背包碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tank Item Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "坦克道具卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gene Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "基因增强",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tower Defense Hero Amplifier",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "塔防英雄增幅器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lobby Background - Concert Stage",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "大厅背景-演唱会舞台",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lobby Background - Basic",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "大厅背景低级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cyber Lobby Background - Basic - 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "大厅背景赛博低级-3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cyber Lobby Background - Advanced - 4",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "大厅背景赛博高级-4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lobby Background - Advanced",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "大厅背景高级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Weapon Voucher",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启武器兑换券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Skin 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启皮肤1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Skin 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启皮肤2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Skin Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启皮肤升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heavenly Emperor Contract",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天帝契约",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Celestial Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天极皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Divine Awakening Exclusive Frame",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天神觉醒专属边框",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Divine Awakening Chat Color",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天神觉醒聊天变色",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Olympics Spray A",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "奥运喷漆A",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Olympics Spray B",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "奥运喷漆B",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Olympics Spray C",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "奥运喷漆C",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Olympics Spray D",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "奥运喷漆D",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pet Awakening Material A",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "宠物觉醒材料A",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pet Awakening Material B",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "宠物觉醒材料B",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pet Awakening Material C",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "宠物觉醒材料C",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Valentine Frame",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "情人节边框",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Drop Exclusive",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "掉落专属",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Prize Pool Draw Ticket",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "新奖池抽奖券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Prize Pool Crystal",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "新奖池水晶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Beginner Talent Acceleration Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "新手天赋加速卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Strong Shield Branch 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮坚盾分支1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Strong Shield Branch 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮坚盾分支2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Strong Shield Branch 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮坚盾分支3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Rapid Branch 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮极速分支1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Rapid Branch 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮极速分支2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Rapid Branch 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮极速分支3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Air Wall",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮空气墙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Air Wall Branch 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮空气墙分支1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Air Wall Branch 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮空气墙分支2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Air Wall Branch 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮空气墙分支3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Trap Acceleration",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮陷阱加速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Trap Reinforcement",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星光炮陷阱强固",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unknown Premium Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "未知极品道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mecha Basic Kit",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "机甲基础套件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Happy Defense Expert Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "欢乐防线专家卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weapon Synthesis Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "武器合成碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weapon Experience Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "武器经验卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crystal*1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "水晶*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Haonan Baseball Cap",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "浩南的棒球帽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chaos Ring (Deprecated)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "混沌戒指（弃用）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Annihilation Core Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "湮灭之核皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Laser Glove (Skin) Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "激光手套（换肤）碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Flame Bow Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "火焰弯弓碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soul Ninja",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "灵魂忍者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Flame Essence",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "烈焰精魄",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Smoke Grenade Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "烟雾榴弹碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Special Premium Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "特殊极品宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds Chest Multiplier Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场宝箱多倍卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Predator Weapon Box",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎食者武器盒子",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon Hunter Sacred Key ",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎魔圣匙 ",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon Hunter Sacred Key - Hunting Grounds 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎魔圣匙-猎场2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon Hunter Sacred Key - Hunting Grounds 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎魔圣匙-猎场3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon Hunter Sacred Key - Hunting Grounds 4",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎魔圣匙-猎场4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cat Charm",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猫挂饰",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fang Dual Blades Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "獠牙双刀碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Princess Redemption Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "王妃兑换卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment Treasure Box",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片宝盒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fortune Star Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "福星宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fine Fortune Star Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "精良福星宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Elimination",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "肃清",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Supreme Apocalypse Contract",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "至尊天启契约",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Supreme Heavenly Emperor Contract",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "至尊天帝契约",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Supreme Heavenly Emperor Contract - Eastern Emperor",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "至尊天帝契约-东皇",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Support",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "辅助",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "Damage",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "输出",
+    "source_occurrences_in_v155": 30
+  }
+]
