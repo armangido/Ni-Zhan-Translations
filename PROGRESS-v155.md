@@ -1185,3 +1185,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **26** exact-source descriptions covering **327** occurrences. Independent comparison with batch 202 found exactly those 327 line changes in ten TGame files, preserving the class identifiers before the semicolon. The original queue has **7,205 accepted / 12,552 remaining**, including 97 format holds. See `reports/v155-review-batch203-coverage.json`.
 - All 382 TGame originals round-tripped during packing; all 213 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch203-20261130/`; it is not installed or gameplay tested.
+
+## Batches 204–206 — action comments, numeric parameters and UI text (30 November 2026)
+
+- Reviewed **68** exact boss-action comments (522 occurrences), **40** numeric parameter comments (40 occurrences), and **45** player-facing UI messages (45 occurrences). The original queue has **7,358 accepted / 12,399 remaining**, including 97 format holds. See `reports/v155-review-batch206-coverage.json`.
+- Independent comparisons found exactly 522 and 40 staged line changes respectively, preserving class identifiers and numeric parameters. All 382 TGame originals round-tripped during packing; all 213 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The latest private package is `local/v155-f4-private-packed-batch205-20261130/`, uninstalled and not gameplay tested.
+- The 45 batch 206 UI messages are not staged by the current writers: the resulting staging manifest matches batch 205. Their record schemas require separate validation before writing.

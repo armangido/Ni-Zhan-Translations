@@ -1,0 +1,478 @@
+[
+  {
+    "english": "TGAD20BossRemodelMechaI_AICmd_Action_Ebomb;Electromagnetic",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD20BossRemodelMechaI_AICmd_Action_Ebomb;电磁",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD20BossRemodelMechaI_AICmd_Action_Strafing;Strafing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD20BossRemodelMechaI_AICmd_Action_Strafing;扫射",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD24BossHoriRobo_AICmd_Action_ThrowStone;Shovel Stone Throw",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossHoriRobo_AICmd_Action_ThrowStone;铁铲投石",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD24BossHoriRobo_AICmd_Action_ThrowStone;Shovel Stone Throw;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossHoriRobo_AICmd_Action_ThrowStone;铁铲投石;",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD24BossMechaCrow_AICmd_Action_WingStrike;Single Target_Wing Strike_Wind",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossMechaCrow_AICmd_Action_WingStrike;单体_翅膀打击_风",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD25BossDGodServent_AICmd_Action_MonsterCreate;Awaken Servants",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD25BossDGodServent_AICmd_Action_MonsterCreate;唤醒奴仆",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "TGAD26BossBrokenGuard_AICmd_Action_CloseShot;Close-Range Shooting",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD26BossBrokenGuard_AICmd_Action_CloseShot;近身射击",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD26BossBrokenGuard_AICmd_Action_RushAttack;Charging Hook",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD26BossBrokenGuard_AICmd_Action_RushAttack;冲刺摆拳",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "TGAD26BossBrokenGuard_AICmd_Action_ShootLoadElectricBall;Charged Light Orb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD26BossBrokenGuard_AICmd_Action_ShootLoadElectricBall;负载光球",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "TGAD26BossBrokenGuard_AICmd_Action_ShootSparkBomb;Electric Projectile Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD26BossBrokenGuard_AICmd_Action_ShootSparkBomb;电光弹射击",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD26BossBrokenGuard_AICmd_Action_SparkBlade;Electric Blade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD26BossBrokenGuard_AICmd_Action_SparkBlade;电光刃",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "TGAD28BossApe_AICmd_Action_Sweep;Skill 6_Pursuit Sweep",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossApe_AICmd_Action_Sweep;技能6_追击横扫",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD28BossNightmare_AICmd_Action_NightBurst;Skill 9_Night Burst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossNightmare_AICmd_Action_NightBurst;技能9_暗夜爆发",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "TGAD28BossWaniGeneral_AICmd_Action_HookLock;Hook and Chain Sweep",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossWaniGeneral_AICmd_Action_HookLock;钩锁横劈",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD28BossWaniGeneral_AICmd_Action_SawAttack;Chainsaw Thrust",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossWaniGeneral_AICmd_Action_SawAttack;电锯突刺",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD29BossCaptain_AICmd_Action_InstableBomb;Skill 9_Unstable Liquid Bombardment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossCaptain_AICmd_Action_InstableBomb;技能9_不稳定液弹轰炸",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_Attack1;Water Droplet Burst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_Attack1;水珠炸裂",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_Attack2;Vortex Explosion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_Attack2;漩涡爆炸",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_DarkClouds;//Dark Clouds and Heavy Rain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_DarkClouds;//乌云暴雨",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_Trident;//Rapid Trident Shots",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_Trident;//三叉戟爆射",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_WaterTeleport;Water Spout Movement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_WaterTeleport;水柱位移",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_Waterspout;//Waterspout Pursuit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_Waterspout;//水龙卷追击",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "TGAD30BossDreamweaver_AICmd_Action_Attack;Tentacle Sweep",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30BossDreamweaver_AICmd_Action_Attack;触手横扫",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "TGAD30BossDreamweaver_AICmd_Action_Barrier;Neuron Barrier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30BossDreamweaver_AICmd_Action_Barrier;神经元壁垒",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD30BossDreamweaver_AICmd_Action_Inferno;Hellfire Eruption",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30BossDreamweaver_AICmd_Action_Inferno;业火喷发",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD30BossDreamweaver_AICmd_Action_Psionic;Psionic Explosion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30BossDreamweaver_AICmd_Action_Psionic;灵能爆炸",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD30BossDreamweaver_AICmd_Action_Tentacle;Nightmare Tentacles",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30BossDreamweaver_AICmd_Action_Tentacle;梦魇触手",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "TGAD30Boss_BrokenGiant_AICmd_Action_EnergyRay;//Energy Beam",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_BrokenGiant_AICmd_Action_EnergyRay;//能量光束",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "TGAD30Boss_BrokenGiant_AICmd_Action_VineCluster;//Thorn Flower Formation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_BrokenGiant_AICmd_Action_VineCluster;//荆棘花阵",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "TGAD30Boss_SpiderFlyer_AICmd_GroundThorn;//Spider Demon Ground Spikes",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderFlyer_AICmd_GroundThorn;//蜘魔地刺",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD30Boss_SpiderFlyer_AICmd_ShadowTrap;//Shadow Trap",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderFlyer_AICmd_ShadowTrap;//暗影陷阱",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "TGAD30Boss_SpiderSummoner_AIAction_Soul_Shackles;//Soul Shackles",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderSummoner_AIAction_Soul_Shackles;//灵魂枷锁",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD30Boss_SpiderSummoner_AIAction_Summon_Rappellers;//Descending Spider",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderSummoner_AIAction_Summon_Rappellers;//垂丝蜘蛛",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "TGAD30Boss_SpiderSummoner_AIAction_Summon_Terrorist;//Insect Swarm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderSummoner_AIAction_Summon_Terrorist;//虫潮",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_AttachDebuff;//Electromagnetic Thunder Swamp",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_AttachDebuff;//电磁雷沼",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_ElectricFence;//Combined Electric Net",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_ElectricFence;//联合电网",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_Gunburst;//Machine Gun Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_Gunburst;//机枪扫射",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_RotateShell;//Spinning Shell",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_RotateShell;//旋转外壳",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_RushShell;//Shield Rush",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_RushShell;//举盾冲刺",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_ShockingWave;//Shockwave",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_ShockingWave;//震荡波",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD31Boss_GiantComputer_Arm_AICmd_ArmSweep;//Arm Sweep",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_GiantComputer_Arm_AICmd_ArmSweep;//手臂横扫",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD31Boss_GiantComputer_Arm_AICmd_EngeryEmergence;//Energy Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_GiantComputer_Arm_AICmd_EngeryEmergence;//能量涌现",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD31Boss_GiantComputer_Arm_AICmd_FingerRay;//Finger Ray",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_GiantComputer_Arm_AICmd_FingerRay;//手指射线",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "TGAD31Boss_GiantComputer_Arm_AICmd_PalmCenterExhale;//Palm Breath",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_GiantComputer_Arm_AICmd_PalmCenterExhale;//掌心吐息",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD32BossMoonGuardianII_AICmd_Action_MoonChop;Skill 10_Moon Slash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardianII_AICmd_Action_MoonChop;技能10_月轮斩",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD32BossMoonGuardianII_AICmd_Action_MoonlightField;Skill 6_Moonlight Field",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardianII_AICmd_Action_MoonlightField;技能6_月光领域",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD32BossMoonGuardian_AICmd_Action_SickleRuling;Skill 4_Flying Scythe Judgment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardian_AICmd_Action_SickleRuling;技能4_飞镰裁决",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "TGAD32BossMoonGuardian_AICmd_Action_SickleSweep;Skill 1_Flying Scythe Sweep",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardian_AICmd_Action_SickleSweep;技能1_飞镰横扫",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "TGAD32BossMoonGuardian_AICmd_Action_Sweep;Skill 2_Sweeping Light Blade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardian_AICmd_Action_Sweep;技能2_横扫光刃",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "TGAD32BossSunGuardian_AICmd_Action_ArrowsRain_SP;Arrow Rain sp",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossSunGuardian_AICmd_Action_ArrowsRain_SP;箭雨sp",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD34BossLionDance_AICmd_Action_Retread;Consecutive Stomps",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD34BossLionDance_AICmd_Action_Retread;连续重踏",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "TGAD36BossArbiterTank_AICmd_Action_LaserLaunch;Spinning Laser",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossArbiterTank_AICmd_Action_LaserLaunch;旋转激光",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD36BossArbiterTank_AICmd_Action_MissileLaunch;Missile Launch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossArbiterTank_AICmd_Action_MissileLaunch;导弹发射",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD36BossArbiterTank_AICmd_Action_Strafe;Machine Gun Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossArbiterTank_AICmd_Action_Strafe;机枪扫射",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD36BossIceSupervisor_AICmd_Action_Fist;Ice Crystal Fist",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossIceSupervisor_AICmd_Action_Fist;冰晶神拳",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "TGAD36BossIceSupervisor_AICmd_Action_Rotate;Ice Crystal Spin",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossIceSupervisor_AICmd_Action_Rotate;冰晶旋转",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "TGAD36BossIceSupervisor_AICmd_Action_Scourge;Whip Strikes",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossIceSupervisor_AICmd_Action_Scourge;鞭挞",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD36BossIceSupervisor_AICmd_Action_Scourge_SP;Whip Strikes Phase Two",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossIceSupervisor_AICmd_Action_Scourge_SP;鞭挞二阶段",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "TGAD36BossIceSupervisor_AICmd_Action_Whip_SP;Surrounding Whip Strikes Phase Two",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossIceSupervisor_AICmd_Action_Whip_SP;周身鞭挞二阶段",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD36BossTruncheon_AICmd_Action_AnnularThrow;Circular Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossTruncheon_AICmd_Action_AnnularThrow;环射",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD38BossDispatcher_AICmd_Action_HomeRun_SP;//Home Run",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossDispatcher_AICmd_Action_HomeRun_SP;//全垒打",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD38BossDispatcher_AICmd_Action_Shockwave;//Shockwave",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossDispatcher_AICmd_Action_Shockwave;//震荡波",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD38BossDispatcher_AICmd_Action_Shockwave_SP;//Shockwave",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossDispatcher_AICmd_Action_Shockwave_SP;//震荡波",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD38BossTrainMaster_AICmd_Action_PtBreak;Fixed-Point Breakthrough 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossTrainMaster_AICmd_Action_PtBreak;定点突破2",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD38BossTrainMaster_AICmd_Action_Rain;Crystal Needle Rain 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossTrainMaster_AICmd_Action_Rain;结晶针雨4",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD38BossTrainMaster_AICmd_Action_Remake;Crystal Case Transformation 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossTrainMaster_AICmd_Action_Remake;晶匣改造3",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "TGAD38BossTrainMaster_AICmd_Action_ThreeHit;Triple Case Strike 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossTrainMaster_AICmd_Action_ThreeHit;三连匣击1",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD40BossKnight_AICmd_Action_MeleeCombo;Melee Slash Combo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKnight_AICmd_Action_MeleeCombo;近战连斩",
+    "source_occurrences_in_v155": 8
+  }
+]

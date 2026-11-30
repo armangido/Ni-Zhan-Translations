@@ -1,0 +1,317 @@
+[
+  {
+    "english": "[Server-wide Notice]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[全服通知]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Stranger]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[陌生人]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "_Squad Chat_",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "_小队聊天_",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} taunts {To}",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}向{To}挑衅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} salutes {To}",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}向{To}敬礼",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} bows to {To}",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}向{To}鞠躬",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} rejects a teammate's idea",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}否决了队友的想法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} cries",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}哭了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} gives {To} a fist-and-palm salute",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}对{To}抱拳",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} is greeting {To}",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}正在和{To}打招呼",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} is talking to {To}",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}正在和{To}说话",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} is performing martial arts",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}正在表演武术",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} is dancing",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}正在跳舞",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} laughs",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}笑了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} looks confused",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}表示很困惑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} feels helpless",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}表示很无奈",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} doesn't mind",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}表示无所谓",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} says: Stop!!",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}说:停!!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} says: Spread out!!",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}说:散开!!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} says: Move!!",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}说:行动!!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{From} says Yes",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{From}说Yes",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "{To} is scorned by {From}",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "{To}被{From}鄙视了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【F】+Left Mouse Button",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "【F】+鼠标左键",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team up with a cheater",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "与作弊者组队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Expert Cards allow use of powerful expert traps; Gold Cards increase starting gold.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "专家卡可使用强大的专家陷阱，金币卡可增加初始金币数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use the Armory function filter to quickly find items by function.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "仓库功能筛选按钮可以快速筛选出不同功能的道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report use of a speed hack",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用加速外挂投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After use, teleports you to a random location on the map.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用后会在地图上进行瞬间移动，地点随机。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After use, creates a cloud of smoke to cover you and your teammates.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用后制造一团烟雾，以掩护自己和队友。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After use, greatly increases damage for several seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用后可以大幅提高伤害，持续数秒。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After use, reveals the locations of mice on the map.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用后可以探测到地图上老鼠的位置。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After use, greatly increases cage opening speed.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用后开牢笼的速度获得极大提升。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After use, greatly increases cheese digging speed.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用后挖奶酪的速度获得极大提升。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After use, creates a shield that reduces most incoming damage.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用后生成一个护盾，减少受到的大部分伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After use, greatly increases movement speed for several seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用后能大幅提高移动速度，持续数秒。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report use of an instant-kill hack",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用秒杀外挂投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report use of an automatic firing hack",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用自动开枪外挂投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report use of an aim hack",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用自动瞄准外挂投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report use of a mouse macro",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用鼠标宏投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Max out all prerequisite talents to unlock Awakening.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "前置天赋全部升满后解锁觉醒功能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complete value1 matches in any seasonal mode.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在赛季任意模式中通关value1局",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increases damage to the Zone C boss's weak point.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对C区BOSS弱点伤害提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increases damage to all bosses.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对所有boss伤害提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face a cage holding a fellow mouse and hold 【E】 to open it and rescue them.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对着关有老鼠同伴的笼子，持续按住【E】键来打开笼子，救出同伴。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face a pile of cheese and hold 【E】 to dig for cheese.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对着奶酪堆持续按住【E】键，挖取奶酪。",
+    "source_occurrences_in_v155": 1
+  }
+]
