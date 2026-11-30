@@ -1,0 +1,660 @@
+[
+  {
+    "english": "300;Attack 1 attack check range",
+    "exact_comment_source": "攻击1攻击判定范围",
+    "method": "curated_parameter_comment",
+    "source": "300;攻击1攻击判定范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Attack 2 check range",
+    "exact_comment_source": "攻击2判定范围",
+    "method": "curated_parameter_comment",
+    "source": "300;攻击2判定范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Attack radius",
+    "exact_comment_source": "攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "300;攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Spin attack range",
+    "exact_comment_source": "旋转攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "300;旋转攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Maximum displayed z-axis distance",
+    "exact_comment_source": "显示z轴的最大距离",
+    "method": "curated_parameter_comment",
+    "source": "300;显示z轴的最大距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Maximum mech pre-placement landing distance",
+    "exact_comment_source": "最远机甲预放置降落点距离",
+    "method": "curated_parameter_comment",
+    "source": "300;最远机甲预放置降落点距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Leaf illumination duration",
+    "exact_comment_source": "树叶点亮时长",
+    "method": "curated_parameter_comment",
+    "source": "300;树叶点亮时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Detection range radius",
+    "exact_comment_source": "检测范围半径",
+    "method": "curated_parameter_comment",
+    "source": "300;检测范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Water spout collapse damage",
+    "exact_comment_source": "水柱崩溃伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;水柱崩溃伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Magic circle launch height (three-piece set)",
+    "exact_comment_source": "法阵击飞高度(三件套)",
+    "method": "curated_parameter_comment",
+    "source": "300;法阵击飞高度(三件套)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Flame spread coefficient: larger value means wider angle",
+    "exact_comment_source": "火焰分散系数越大角度越大",
+    "method": "curated_parameter_comment",
+    "source": "300;火焰分散系数越大角度越大",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Burning area radius",
+    "exact_comment_source": "灼烧区域半径",
+    "method": "curated_parameter_comment",
+    "source": "300;灼烧区域半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Burning Sky fireball speed",
+    "exact_comment_source": "焚天炎球速度",
+    "method": "curated_parameter_comment",
+    "source": "300;焚天炎球速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Incendiary projectile flight speed",
+    "exact_comment_source": "燃烧弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "300;燃烧弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Burst fireball splash range",
+    "exact_comment_source": "爆燃火球溅射范围",
+    "method": "curated_parameter_comment",
+    "source": "300;爆燃火球溅射范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Currently unset because boss has its own damage hitbox",
+    "exact_comment_source": "目前未设置，因boss本身自带伤害盒",
+    "method": "curated_parameter_comment",
+    "source": "300;目前未设置，因boss本身自带伤害盒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Stone slab pile interaction radius",
+    "exact_comment_source": "石板堆的交互半径",
+    "method": "curated_parameter_comment",
+    "source": "300;石板堆的交互半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Ground slam damage",
+    "exact_comment_source": "砸地伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;砸地伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Ground slam damage range",
+    "exact_comment_source": "砸地伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;砸地伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Maximum distance for preventing ordinary monster movement",
+    "exact_comment_source": "禁止小怪移动的最大距离",
+    "method": "curated_parameter_comment",
+    "source": "300;禁止小怪移动的最大距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;First-stage damage sword aura spawn position in front of player",
+    "exact_comment_source": "第一段伤害剑气生成相对玩家前方的位置",
+    "method": "curated_parameter_comment",
+    "source": "300;第一段伤害剑气生成相对玩家前方的位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Mucus projectile landing arc radius",
+    "exact_comment_source": "粘液弹的落点弧线半径",
+    "method": "curated_parameter_comment",
+    "source": "300;粘液弹的落点弧线半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Energy orb speed",
+    "exact_comment_source": "能量球速度",
+    "method": "curated_parameter_comment",
+    "source": "300;能量球速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Energy shield radius",
+    "exact_comment_source": "能量罩半径",
+    "method": "curated_parameter_comment",
+    "source": "300;能量罩半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Health increase when equipped with one armband or Gun Spirit",
+    "exact_comment_source": "装备一个臂章或枪灵加血",
+    "method": "curated_parameter_comment",
+    "source": "300;装备一个臂章或枪灵加血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Synergy effect trigger range",
+    "exact_comment_source": "触发连携特效的范围",
+    "method": "curated_parameter_comment",
+    "source": "300;触发连携特效的范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Minimum leap-down distance",
+    "exact_comment_source": "跃下最小距离",
+    "method": "curated_parameter_comment",
+    "source": "300;跃下最小距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Pursuit damage",
+    "exact_comment_source": "追击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;追击伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Pursuit damage range",
+    "exact_comment_source": "追击伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;追击伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Speed multiplier",
+    "exact_comment_source": "速度倍数",
+    "method": "curated_parameter_comment",
+    "source": "300;速度倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Lightning Wolf area damage length",
+    "exact_comment_source": "闪电狼区域伤害长",
+    "method": "curated_parameter_comment",
+    "source": "300;闪电狼区域伤害长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Lightning Wolf final hit damage range",
+    "exact_comment_source": "闪电狼最后一击伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;闪电狼最后一击伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Lightning Storm melee attack range",
+    "exact_comment_source": "闪电风暴近战攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "300;闪电风暴近战攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Meteor explosion radius",
+    "exact_comment_source": "陨石爆炸范围半径",
+    "method": "curated_parameter_comment",
+    "source": "300;陨石爆炸范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Flying object size",
+    "exact_comment_source": "飞行体大小",
+    "method": "curated_parameter_comment",
+    "source": "300;飞行体大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Flying dragon spawn position offset",
+    "exact_comment_source": "飞龙生成位置偏移量",
+    "method": "curated_parameter_comment",
+    "source": "300;飞龙生成位置偏移量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Black hole stage one explosion damage range",
+    "exact_comment_source": "黑洞一阶爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;黑洞一阶爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Black hole continuous stage one damage range",
+    "exact_comment_source": "黑洞持续一阶伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;黑洞持续一阶伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30500;42 stars",
+    "exact_comment_source": "42星",
+    "method": "curated_parameter_comment",
+    "source": "30500;42星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "305;Movement speed while rotating",
+    "exact_comment_source": "旋转时移动速度",
+    "method": "curated_parameter_comment",
+    "source": "305;旋转时移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;          //Basic missile collision damage",
+    "exact_comment_source": "初级导弹碰撞伤害",
+    "method": "curated_parameter_comment",
+    "source": "30;          //初级导弹碰撞伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30; Blood Thorn Piercing stagger damage increase percentage",
+    "exact_comment_source": "血荆棘穿刺僵直增伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "30; 血荆棘穿刺僵直增伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;/* Cooldown */",
+    "exact_comment_source": "/* 冷却时间 */",
+    "method": "curated_parameter_comment",
+    "source": "30;/* 冷却时间 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;/** Skill cooldown*/",
+    "exact_comment_source": "/** 技能CD*/",
+    "method": "curated_parameter_comment",
+    "source": "30;/** 技能CD*/",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;/// Skill effect cone angle (horizontal plane)",
+    "exact_comment_source": "/ 技能作用锥形角度（水平面）",
+    "method": "curated_parameter_comment",
+    "source": "30;/// 技能作用锥形角度（水平面）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Phase transition after a set time in phases two and four",
+    "exact_comment_source": "二四阶段一定时间后转阶段",
+    "method": "curated_parameter_comment",
+    "source": "30;//二四阶段一定时间后转阶段",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Right-click doorpost cooldown",
+    "exact_comment_source": "右键门柱CD",
+    "method": "curated_parameter_comment",
+    "source": "30;//右键门柱CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Descending spider model backward offset distance",
+    "exact_comment_source": "垂丝蜘蛛 模型向后偏移距离",
+    "method": "curated_parameter_comment",
+    "source": "30;//垂丝蜘蛛 模型向后偏移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Final body part explosion countdown",
+    "exact_comment_source": "最后一个部位的爆炸倒计时",
+    "method": "curated_parameter_comment",
+    "source": "30;//最后一个部位的爆炸倒计时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Model backward offset distance",
+    "exact_comment_source": "模型向后偏移距离",
+    "method": "curated_parameter_comment",
+    "source": "30;//模型向后偏移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Sacrifice ritual total duration",
+    "exact_comment_source": "献祭仪式总时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//献祭仪式总时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Shield Knight lifetime",
+    "exact_comment_source": "盾骑士存在时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//盾骑士存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//buff cooldown after passing through the porch",
+    "exact_comment_source": "穿越门廊后buff冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//穿越门廊后buff冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Bat swarm upward flight angle",
+    "exact_comment_source": "蝙蝠群向上飞行角度",
+    "method": "curated_parameter_comment",
+    "source": "30;//蝙蝠群向上飞行角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Trigger cooldown",
+    "exact_comment_source": "触发CD",
+    "method": "curated_parameter_comment",
+    "source": "30;//触发CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Evil Protection duration",
+    "exact_comment_source": "邪恶庇护持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//邪恶庇护持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Phase five death time",
+    "exact_comment_source": "阶段五死亡时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//阶段五死亡时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Meteor fence lifetime",
+    "exact_comment_source": "陨石栅栏生存时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//陨石栅栏生存时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Bone needle bat swarm launch angle",
+    "exact_comment_source": "骨针发射蝙蝠群的夹角",
+    "method": "curated_parameter_comment",
+    "source": "30;//骨针发射蝙蝠群的夹角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Tome weak point recovery time",
+    "exact_comment_source": "魔典弱点回复时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//魔典弱点回复时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Demon Spider charge energy projectile angle",
+    "exact_comment_source": "魔蛛冲撞能量弹能量弹夹角",
+    "method": "curated_parameter_comment",
+    "source": "30;//魔蛛冲撞能量弹能量弹夹角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Black egg duration",
+    "exact_comment_source": "黑蛋持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;//黑蛋持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Chance value 10 means 30",
+    "exact_comment_source": "10的概率是30",
+    "method": "curated_parameter_comment",
+    "source": "30;10的概率是30",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;41-star T+6 Light Shield duration",
+    "exact_comment_source": "41星T+6光盾持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;41星T+6光盾持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;43-star permanent shield cap",
+    "exact_comment_source": "43星永久护盾上限",
+    "method": "curated_parameter_comment",
+    "source": "30;43星永久护盾上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Loop damage detection angle",
+    "exact_comment_source": "Loop伤害检测角度",
+    "method": "curated_parameter_comment",
+    "source": "30;Loop伤害检测角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;T+6 light orb replenishment duration",
+    "exact_comment_source": "T+6补充光球持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;T+6补充光球持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;T6 duration",
+    "exact_comment_source": "T6持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;T6持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;V skill guaranteed cooldown",
+    "exact_comment_source": "V技能保底CD",
+    "method": "curated_parameter_comment",
+    "source": "30;V技能保底CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;V skill shotgun pellet count",
+    "exact_comment_source": "V技能霰弹子弹数量",
+    "method": "curated_parameter_comment",
+    "source": "30;V技能霰弹子弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;V key energy ray damage radius",
+    "exact_comment_source": "V键能量射线伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "30;V键能量射线伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;V key energy ray height",
+    "exact_comment_source": "V键能量射线高度",
+    "method": "curated_parameter_comment",
+    "source": "30;V键能量射线高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;boss combat interval",
+    "exact_comment_source": "boss战斗间隔",
+    "method": "curated_parameter_comment",
+    "source": "30;boss战斗间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;v skill cooldown",
+    "exact_comment_source": "v技能CD",
+    "method": "curated_parameter_comment",
+    "source": "30;v技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;v skill original cooldown",
+    "exact_comment_source": "v技能原始cd",
+    "method": "curated_parameter_comment",
+    "source": "30;v技能原始cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Interval between teleports",
+    "exact_comment_source": "两次传送之间的间隔",
+    "method": "curated_parameter_comment",
+    "source": "30;两次传送之间的间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Nine-Tailed Fox charm cooldown",
+    "exact_comment_source": "九尾狐魅惑CD",
+    "method": "curated_parameter_comment",
+    "source": "30;九尾狐魅惑CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Second-stage V cooldown",
+    "exact_comment_source": "二段V CD",
+    "method": "curated_parameter_comment",
+    "source": "30;二段V CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Second-stage V skill cooldown",
+    "exact_comment_source": "二段V技能CD",
+    "method": "curated_parameter_comment",
+    "source": "30;二段V技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Level two HP recovery value",
+    "exact_comment_source": "二级HP恢复值",
+    "method": "curated_parameter_comment",
+    "source": "30;二级HP恢复值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Teleport point active duration",
+    "exact_comment_source": "传送点有效时长",
+    "method": "curated_parameter_comment",
+    "source": "30;传送点有效时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Range for wingman reaching monster death position",
+    "exact_comment_source": "僚机走到怪死亡位置范围",
+    "method": "curated_parameter_comment",
+    "source": "30;僚机走到怪死亡位置范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Wingman flight height",
+    "exact_comment_source": "僚机飞行的高度",
+    "method": "curated_parameter_comment",
+    "source": "30;僚机飞行的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Death prevention duration",
+    "exact_comment_source": "免死持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;免死持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;buff refresh time",
+    "exact_comment_source": "刷新buff时间",
+    "method": "curated_parameter_comment",
+    "source": "30;刷新buff时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Preloaded magazine capacity",
+    "exact_comment_source": "前置弹夹容量",
+    "method": "curated_parameter_comment",
+    "source": "30;前置弹夹容量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Forward angle limit in degrees",
+    "exact_comment_source": "前角度限制度数",
+    "method": "curated_parameter_comment",
+    "source": "30;前角度限制度数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Health restored by sword aura enemy kills",
+    "exact_comment_source": "剑气击杀敌人回复的血量",
+    "method": "curated_parameter_comment",
+    "source": "30;剑气击杀敌人回复的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Original skill cooldown",
+    "exact_comment_source": "原始技能cd",
+    "method": "curated_parameter_comment",
+    "source": "30;原始技能cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Cannot transform again for a period after transformation ends",
+    "exact_comment_source": "变身结束一段时间内不能再次变身",
+    "method": "curated_parameter_comment",
+    "source": "30;变身结束一段时间内不能再次变身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Summoned mudman lifetime",
+    "exact_comment_source": "召唤泥人生命周期",
+    "method": "curated_parameter_comment",
+    "source": "30;召唤泥人生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Right-click shield lifetime 60",
+    "exact_comment_source": "右键护盾存在时间60",
+    "method": "curated_parameter_comment",
+    "source": "30;右键护盾存在时间60",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Life steal-health restored per instance",
+    "exact_comment_source": "吸血-每次回血量",
+    "method": "curated_parameter_comment",
+    "source": "30;吸血-每次回血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Restore 50Hp",
+    "exact_comment_source": "回复50Hp",
+    "method": "curated_parameter_comment",
+    "source": "30;回复50Hp",
+    "source_occurrences_in_v155": 1
+  }
+]

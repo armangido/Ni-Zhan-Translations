@@ -1,0 +1,695 @@
+[
+  {
+    "english": "3000;//Flame tier one_explosive projectile damage",
+    "exact_comment_source": "火焰一费_爆炸射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;//火焰一费_爆炸射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Flame tier two_explosive projectile maximum speed",
+    "exact_comment_source": "火焰二费_爆炸射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//火焰二费_爆炸射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Flame tier two_explosive projectile initial flight speed",
+    "exact_comment_source": "火焰二费_爆炸射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//火焰二费_爆炸射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Corrosion tier one_projectile damage",
+    "exact_comment_source": "腐蚀一费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;//腐蚀一费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Corrosion tier two_projectile maximum speed",
+    "exact_comment_source": "腐蚀二费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//腐蚀二费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Corrosion tier two_projectile initial flight speed",
+    "exact_comment_source": "腐蚀二费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//腐蚀二费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Lightning tier one_projectile damage",
+    "exact_comment_source": "雷一费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;//雷一费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Lightning tier two_projectile maximum speed",
+    "exact_comment_source": "雷二费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//雷二费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Lightning tier two_projectile initial flight speed",
+    "exact_comment_source": "雷二费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//雷二费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;V skill basic attack damage increase",
+    "exact_comment_source": "V技能增加普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;V技能增加普攻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;V skill first flying sword damage",
+    "exact_comment_source": "V技能第一把飞剑伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;V技能第一把飞剑伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Mech entry offset effect value",
+    "exact_comment_source": "上机甲偏移效果的偏移值",
+    "method": "curated_parameter_comment",
+    "source": "3000;上机甲偏移效果的偏移值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Radiance Mark extra damage 26 stars",
+    "exact_comment_source": "光辉印记额外伤害26星",
+    "method": "curated_parameter_comment",
+    "source": "3000;光辉印记额外伤害26星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Subsequent damage per hit on the same target",
+    "exact_comment_source": "同一目标后续每次伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;同一目标后续每次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Bullet initial flight speed",
+    "exact_comment_source": "子弹初始飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;子弹初始飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Bullet maximum flight speed cap",
+    "exact_comment_source": "子弹最大飞行速度上限",
+    "method": "curated_parameter_comment",
+    "source": "3000;子弹最大飞行速度上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Projectile damage radius",
+    "exact_comment_source": "射弹伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "3000;射弹伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Left-click projectile flight speed 3000",
+    "exact_comment_source": "射弹左键飞行速度3000",
+    "method": "curated_parameter_comment",
+    "source": "3000;射弹左键飞行速度3000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Ricochet projectile acceleration",
+    "exact_comment_source": "弹射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;弹射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Ricochet projectile maximum speed",
+    "exact_comment_source": "弹射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;弹射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Grenade base speed",
+    "exact_comment_source": "手雷基础速度值",
+    "method": "curated_parameter_comment",
+    "source": "3000;手雷基础速度值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Skill 2 laser speed",
+    "exact_comment_source": "技能2激光速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;技能2激光速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Lunging slash distance",
+    "exact_comment_source": "突进斩击的距离",
+    "method": "curated_parameter_comment",
+    "source": "3000;突进斩击的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Gold initially added by character:",
+    "exact_comment_source": "角色初始加入的金币数：",
+    "method": "curated_parameter_comment",
+    "source": "3000;角色初始加入的金币数：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Heavy attack damage",
+    "exact_comment_source": "重击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "3000;重击伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Extra damage (inactive)",
+    "exact_comment_source": "额外伤害（不生效）",
+    "method": "curated_parameter_comment",
+    "source": "3000;额外伤害（不生效）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;Dragon projectile damage radius",
+    "exact_comment_source": "龙射弹伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "3000;龙射弹伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; // Shield-raised push force against others on XY axes",
+    "exact_comment_source": "举盾推别人的XY轴力度",
+    "method": "curated_parameter_comment",
+    "source": "300; // 举盾推别人的XY轴力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; // Shield-raised push force against others on Z axis",
+    "exact_comment_source": "举盾推别人的Z轴力度",
+    "method": "curated_parameter_comment",
+    "source": "300; // 举盾推别人的Z轴力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Second jump effect 1 shockwave spawn radius",
+    "exact_comment_source": "二次跳跃的效果1冲击波产生半径",
+    "method": "curated_parameter_comment",
+    "source": "300; 二次跳跃的效果1冲击波产生半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Slow range",
+    "exact_comment_source": "减速范围",
+    "method": "curated_parameter_comment",
+    "source": "300; 减速范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Rock Break floor stomp damage",
+    "exact_comment_source": "碎岩破踩地板伤害",
+    "method": "curated_parameter_comment",
+    "source": "300; 碎岩破踩地板伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Do not summon ordinary monsters within this range",
+    "exact_comment_source": "该范围内不召唤小怪",
+    "method": "curated_parameter_comment",
+    "source": "300; 该范围内不召唤小怪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Range from Boss",
+    "exact_comment_source": "距离Boss范围",
+    "method": "curated_parameter_comment",
+    "source": "300; 距离Boss范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300; Range for checking player count during skill activation",
+    "exact_comment_source": "释放技能时判断玩家数量的范围",
+    "method": "curated_parameter_comment",
+    "source": "300; 释放技能时判断玩家数量的范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;/* Left-click projectile acceleration */",
+    "exact_comment_source": "/* 左键射弹加速度 */",
+    "method": "curated_parameter_comment",
+    "source": "300;/* 左键射弹加速度 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//\tBeak peck damage  float",
+    "exact_comment_source": "鸟喙啄伤害值  float",
+    "method": "curated_parameter_comment",
+    "source": "300;//\t鸟喙啄伤害值  float",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;// V key radius",
+    "exact_comment_source": "V键半径",
+    "method": "curated_parameter_comment",
+    "source": "300;// V键半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;// Dash damage detection range",
+    "exact_comment_source": "冲刺伤害检测范围",
+    "method": "curated_parameter_comment",
+    "source": "300;// 冲刺伤害检测范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//V skill enhanced bullet explosion range",
+    "exact_comment_source": "V技能强化子弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//V技能强化子弹爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Projectile rotation height limit in V skill tornado field",
+    "exact_comment_source": "V技能龙卷力场中射弹的转动高度限制",
+    "method": "curated_parameter_comment",
+    "source": "300;//V技能龙卷力场中射弹的转动高度限制",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//boss takeoff distance from center on land",
+    "exact_comment_source": "boss在陆地上离中心点距离起飞",
+    "method": "curated_parameter_comment",
+    "source": "300;//boss在陆地上离中心点距离起飞",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//d. Dive attack damage;",
+    "exact_comment_source": "d. 俯冲攻击的伤害值；",
+    "method": "curated_parameter_comment",
+    "source": "300;//d. 俯冲攻击的伤害值；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//【Spatial Flow】speed",
+    "exact_comment_source": "【空间流动】速度",
+    "method": "curated_parameter_comment",
+    "source": "300;//【空间流动】速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Frost tier three_projectile damage range",
+    "exact_comment_source": "冰霜三费_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//冰霜三费_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Ordinary monster spawn range",
+    "exact_comment_source": "制造小怪生成范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//制造小怪生成范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Right-click projectile explosion range",
+    "exact_comment_source": "右键射弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//右键射弹爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Right-click skill anchor projectile acceleration",
+    "exact_comment_source": "右键技能 船锚射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "300;//右键技能 船锚射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Wall connection check",
+    "exact_comment_source": "墙连线判定",
+    "method": "curated_parameter_comment",
+    "source": "300;//墙连线判定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Small crystal distribution range",
+    "exact_comment_source": "小水晶分布范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//小水晶分布范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Little Fire Dragon movement speed",
+    "exact_comment_source": "小火龙移动速度",
+    "method": "curated_parameter_comment",
+    "source": "300;//小火龙移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Detonation damage range",
+    "exact_comment_source": "引爆伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//引爆伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Bouncing projectile flight speed",
+    "exact_comment_source": "弹跳射跳的飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "300;//弹跳射跳的飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Finger Ray movement speed",
+    "exact_comment_source": "手指射线的移动速度",
+    "method": "curated_parameter_comment",
+    "source": "300;//手指射线的移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Rebirth Field radius",
+    "exact_comment_source": "新生领域半径",
+    "method": "curated_parameter_comment",
+    "source": "300;//新生领域半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Minimum roll distance;",
+    "exact_comment_source": "最短翻滚距离;",
+    "method": "curated_parameter_comment",
+    "source": "300;//最短翻滚距离;",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Final size",
+    "exact_comment_source": "最终尺寸",
+    "method": "curated_parameter_comment",
+    "source": "300;//最终尺寸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Mark explosion radius",
+    "exact_comment_source": "标记爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "300;//标记爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Flame tier three_explosive projectile damage range",
+    "exact_comment_source": "火焰三费_爆炸射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//火焰三费_爆炸射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Spawned light orb distance from explosion point",
+    "exact_comment_source": "生成光球距爆炸点范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//生成光球距爆炸点范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Straight punch attack",
+    "exact_comment_source": "直拳攻击",
+    "method": "curated_parameter_comment",
+    "source": "300;//直拳攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Straight punch attack distance",
+    "exact_comment_source": "直拳攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "300;//直拳攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Amethyst Ray attack range",
+    "exact_comment_source": "紫晶射线攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//紫晶射线攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Amethyst Ray movement speed",
+    "exact_comment_source": "紫晶射线移动速度",
+    "method": "curated_parameter_comment",
+    "source": "300;//紫晶射线移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Red tile damage",
+    "exact_comment_source": "红格子伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;//红格子伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Corrosion tier two_explosion splash corrosion radius",
+    "exact_comment_source": "腐蚀二费_爆炸溅射腐蚀半径",
+    "method": "curated_parameter_comment",
+    "source": "300;//腐蚀二费_爆炸溅射腐蚀半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Distance for finding player center when jumping back into arena",
+    "exact_comment_source": "跳回场中获取玩家的中心点距离",
+    "method": "curated_parameter_comment",
+    "source": "300;//跳回场中获取玩家的中心点距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Jump length",
+    "exact_comment_source": "跳跃长度",
+    "method": "curated_parameter_comment",
+    "source": "300;//跳跃长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Heavy hammer landing damage",
+    "exact_comment_source": "重锤落地的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;//重锤落地的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Maximum spacing between doorposts forming a porch",
+    "exact_comment_source": "门柱组成门廊最大间隔",
+    "method": "curated_parameter_comment",
+    "source": "300;//门柱组成门廊最大间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Meteor bomb explosion damage",
+    "exact_comment_source": "陨石炸弹爆炸伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;//陨石炸弹爆炸伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Lightning tier three_ring spread radius",
+    "exact_comment_source": "雷三费_圆环扩散半径",
+    "method": "curated_parameter_comment",
+    "source": "300;//雷三费_圆环扩散半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Lightning chain trigger distance",
+    "exact_comment_source": "雷链触发距离",
+    "method": "curated_parameter_comment",
+    "source": "300;//雷链触发距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Demon Spider charge damage",
+    "exact_comment_source": "魔蛛冲撞伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;//魔蛛冲撞伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Demon Spider charge damage width (Evil Protection)",
+    "exact_comment_source": "魔蛛冲撞伤害宽度（邪恶庇护）",
+    "method": "curated_parameter_comment",
+    "source": "300;//魔蛛冲撞伤害宽度（邪恶庇护）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Demon Spider charge energy projectile damage",
+    "exact_comment_source": "魔蛛冲撞能量弹能量弹伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;//魔蛛冲撞能量弹能量弹伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Demon Spider charge energy projectile damage range",
+    "exact_comment_source": "魔蛛冲撞能量弹能量弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//魔蛛冲撞能量弹能量弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Whale spawn distance in opposite direction",
+    "exact_comment_source": "鲸鱼出现反方向距离",
+    "method": "curated_parameter_comment",
+    "source": "300;//鲸鱼出现反方向距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Chirp effect range (three-stack distance setting);",
+    "exact_comment_source": "鸣叫的效果范围（三层距离设置）；",
+    "method": "curated_parameter_comment",
+    "source": "300;//鸣叫的效果范围（三层距离设置）；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Tornado reselect range",
+    "exact_comment_source": "龙卷再次选择范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//龙卷再次选择范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;DOT damage area radius",
+    "exact_comment_source": "DOT伤害域半径",
+    "method": "curated_parameter_comment",
+    "source": "300;DOT伤害域半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Zone D BOSS fight hook player ascent speed",
+    "exact_comment_source": "D区BOSS战钩锁玩家上升速度",
+    "method": "curated_parameter_comment",
+    "source": "300;D区BOSS战钩锁玩家上升速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;V skill damage over time",
+    "exact_comment_source": "V技能持续伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;V技能持续伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;V skill thunder forward position",
+    "exact_comment_source": "V技能雷霆前方位置",
+    "method": "curated_parameter_comment",
+    "source": "300;V技能雷霆前方位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;buff radius",
+    "exact_comment_source": "buff半径",
+    "method": "curated_parameter_comment",
+    "source": "300;buff半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Tier three recovery amount",
+    "exact_comment_source": "三档恢复量",
+    "method": "curated_parameter_comment",
+    "source": "300;三档恢复量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Tier three range",
+    "exact_comment_source": "三档范围",
+    "method": "curated_parameter_comment",
+    "source": "300;三档范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Secondary attack check range",
+    "exact_comment_source": "二次攻击判断范围",
+    "method": "curated_parameter_comment",
+    "source": "300;二次攻击判断范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Second transformation spherical damage",
+    "exact_comment_source": "二转球形伤害",
+    "method": "curated_parameter_comment",
+    "source": "300;二转球形伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Infection range",
+    "exact_comment_source": "传染范围",
+    "method": "curated_parameter_comment",
+    "source": "300;传染范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Damage range width",
+    "exact_comment_source": "伤害范围 宽度",
+    "method": "curated_parameter_comment",
+    "source": "300;伤害范围 宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Damage range depth",
+    "exact_comment_source": "伤害范围 深度",
+    "method": "curated_parameter_comment",
+    "source": "300;伤害范围 深度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Damage range height",
+    "exact_comment_source": "伤害范围 高度",
+    "method": "curated_parameter_comment",
+    "source": "300;伤害范围 高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Wingman projectile damage range",
+    "exact_comment_source": "僚机发射的射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;僚机发射的射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Ice burst radius",
+    "exact_comment_source": "冰爆半径",
+    "method": "curated_parameter_comment",
+    "source": "300;冰爆半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Ice surface spawn distance",
+    "exact_comment_source": "冰面生成距离",
+    "method": "curated_parameter_comment",
+    "source": "300;冰面生成距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Dash collision check radius",
+    "exact_comment_source": "冲刺碰撞判定半径",
+    "method": "curated_parameter_comment",
+    "source": "300;冲刺碰撞判定半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Water emergence position X-meter range",
+    "exact_comment_source": "出水位置X米范围",
+    "method": "curated_parameter_comment",
+    "source": "300;出水位置X米范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Scattered axe flight distance",
+    "exact_comment_source": "分散斧子飞行距离",
+    "method": "curated_parameter_comment",
+    "source": "300;分散斧子飞行距离",
+    "source_occurrences_in_v155": 1
+  }
+]

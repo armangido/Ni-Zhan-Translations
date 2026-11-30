@@ -1,0 +1,569 @@
+[
+  {
+    "english": "3;//Seconds in normal state before player health deduction starts",
+    "exact_comment_source": "正常状态多少秒后开始扣除玩家血量",
+    "method": "curated_parameter_comment",
+    "source": "3;//正常状态多少秒后开始扣除玩家血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Grant Y extra water droplets per X collected, Y",
+    "exact_comment_source": "每获取X个则多给Y个水珠 Y",
+    "method": "curated_parameter_comment",
+    "source": "3;//每获取X个则多给Y个水珠 Y",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Shots required to activate skill",
+    "exact_comment_source": "激活技能所需射击次数",
+    "method": "curated_parameter_comment",
+    "source": "3;//激活技能所需射击次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Fire tier three fire pillar duration",
+    "exact_comment_source": "火三费 火柱持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//火三费 火柱持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Burn duration_single",
+    "exact_comment_source": "灼烧持续时间_单一",
+    "method": "curated_parameter_comment",
+    "source": "3;//灼烧持续时间_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Maximum burn stacks",
+    "exact_comment_source": "灼烧最大层数",
+    "method": "curated_parameter_comment",
+    "source": "3;//灼烧最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Number of letters player must enter",
+    "exact_comment_source": "玩家需要输入的字母数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//玩家需要输入的字母数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Spawned light orb explosion time",
+    "exact_comment_source": "生成光球爆炸时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//生成光球爆炸时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Number of open eyes",
+    "exact_comment_source": "睁眼数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//睁眼数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Death time after failed decryption",
+    "exact_comment_source": "破解失败死亡时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//破解失败死亡时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Shattered Moon Crystal volley count",
+    "exact_comment_source": "碎月陨晶发射轮数",
+    "method": "curated_parameter_comment",
+    "source": "3;//碎月陨晶发射轮数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Spatial Stasis effect duration",
+    "exact_comment_source": "空间停滞效果时长",
+    "method": "curated_parameter_comment",
+    "source": "3;//空间停滞效果时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//First round animation attack time",
+    "exact_comment_source": "第一轮动作的出招时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//第一轮动作的出招时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Weakness duration",
+    "exact_comment_source": "虚弱时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//虚弱时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Spider Demon ground spike residue duration",
+    "exact_comment_source": "蜘魔地刺残留时长",
+    "method": "curated_parameter_comment",
+    "source": "3;//蜘魔地刺残留时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Ground stomp count",
+    "exact_comment_source": "踏地次数",
+    "method": "curated_parameter_comment",
+    "source": "3;//踏地次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//First laser outlet during phase transition",
+    "exact_comment_source": "转阶段第一个激光口",
+    "method": "curated_parameter_comment",
+    "source": "3;//转阶段第一个激光口",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Round",
+    "exact_comment_source": "轮次",
+    "method": "curated_parameter_comment",
+    "source": "3;//轮次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Round count",
+    "exact_comment_source": "轮次数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//轮次数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Selected player count",
+    "exact_comment_source": "选择人数",
+    "method": "curated_parameter_comment",
+    "source": "3;//选择人数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Charge growth duration after release",
+    "exact_comment_source": "释放后蓄力变大时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//释放后蓄力变大时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Release count",
+    "exact_comment_source": "释放数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//释放数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Heavy hammer release loop count",
+    "exact_comment_source": "释放重锤的循环次数",
+    "method": "curated_parameter_comment",
+    "source": "3;//释放重锤的循环次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Heavy object invulnerability after recovery",
+    "exact_comment_source": "重物恢复后的无敌时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//重物恢复后的无敌时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Lightning tier two_maximum ricochets",
+    "exact_comment_source": "雷二费_最大跳射次数",
+    "method": "curated_parameter_comment",
+    "source": "3;//雷二费_最大跳射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Thunderstorm Paralysis duration",
+    "exact_comment_source": "雷暴麻痹时长",
+    "method": "curated_parameter_comment",
+    "source": "3;//雷暴麻痹时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Sonic wave count",
+    "exact_comment_source": "音波波次",
+    "method": "curated_parameter_comment",
+    "source": "3;//音波波次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Sonic wave interval",
+    "exact_comment_source": "音波间隔",
+    "method": "curated_parameter_comment",
+    "source": "3;//音波间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Pounce attack loop count",
+    "exact_comment_source": "飞扑攻击循环次数",
+    "method": "curated_parameter_comment",
+    "source": "3;//飞扑攻击循环次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Bone needle bat swarm volley count",
+    "exact_comment_source": "骨针发射蝙蝠群的波次",
+    "method": "curated_parameter_comment",
+    "source": "3;//骨针发射蝙蝠群的波次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;35 stars, Fire Shield maximum stacks",
+    "exact_comment_source": "35星，火盾最大层数",
+    "method": "curated_parameter_comment",
+    "source": "3;35星，火盾最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;41-star Light Shield duration",
+    "exact_comment_source": "41星光盾持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;41星光盾持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;41 stars, Fox Fireball acquisition interval",
+    "exact_comment_source": "41星，狐火球的获取间隔",
+    "method": "curated_parameter_comment",
+    "source": "3;41星，狐火球的获取间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;41 stars, Lightning Orb acquisition interval",
+    "exact_comment_source": "41星，雷电球的获取间隔",
+    "method": "curated_parameter_comment",
+    "source": "3;41星，雷电球的获取间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;9-piece set, maximum Fox Fireballs stored",
+    "exact_comment_source": "9件套，狐火球最大存储数量",
+    "method": "curated_parameter_comment",
+    "source": "3;9件套，狐火球最大存储数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;9-piece set, maximum Lightning Orbs stored",
+    "exact_comment_source": "9件套，雷电球最大存储数量",
+    "method": "curated_parameter_comment",
+    "source": "3;9件套，雷电球最大存储数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Boss entry interval",
+    "exact_comment_source": "Boss入场间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "3;Boss入场间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;EMP bomb Debuff duration",
+    "exact_comment_source": "EMP炸弹Debuff时间",
+    "method": "curated_parameter_comment",
+    "source": "3;EMP炸弹Debuff时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;V skill assimilated monster count cap",
+    "exact_comment_source": "V技能同化怪物数量上限",
+    "method": "curated_parameter_comment",
+    "source": "3;V技能同化怪物数量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;V skill projectile lifetime",
+    "exact_comment_source": "V技能射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "3;V技能射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;V skill maximum dash count",
+    "exact_comment_source": "V技能最多冲刺次数",
+    "method": "curated_parameter_comment",
+    "source": "3;V技能最多冲刺次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;sp count",
+    "exact_comment_source": "sp数量",
+    "method": "curated_parameter_comment",
+    "source": "3;sp数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Stage one and two shark count",
+    "exact_comment_source": "一二段鲨鱼数量",
+    "method": "curated_parameter_comment",
+    "source": "3;一二段鲨鱼数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Synergy trigger cap per match",
+    "exact_comment_source": "一局联动触发上限",
+    "method": "curated_parameter_comment",
+    "source": "3;一局联动触发上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Phase one effect playback cooldown",
+    "exact_comment_source": "一阶段特效播放cd",
+    "method": "curated_parameter_comment",
+    "source": "3;一阶段特效播放cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Three-piece set, activate speed increase after 3 seconds",
+    "exact_comment_source": "三件套，3秒后激活加速",
+    "method": "curated_parameter_comment",
+    "source": "3;三件套，3秒后激活加速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Three-tailed cat attack interval",
+    "exact_comment_source": "三尾猫攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "3;三尾猫攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Nine-Tailed Fox tracking projectile acceleration",
+    "exact_comment_source": "九尾狐追踪弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "3;九尾狐追踪弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Nine-Tailed Fox tracking projectile count",
+    "exact_comment_source": "九尾狐追踪弹数量",
+    "method": "curated_parameter_comment",
+    "source": "3;九尾狐追踪弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Nine-Tailed Fox tornado duration",
+    "exact_comment_source": "九尾狐龙卷风持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;九尾狐龙卷风持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Interaction object required to trigger door opening in task 1",
+    "exact_comment_source": "任务1触发开门所需的交互物",
+    "method": "curated_parameter_comment",
+    "source": "3;任务1触发开门所需的交互物",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Required hits on guardian statue in task",
+    "exact_comment_source": "任务重护法雕像需要被攻击的次数",
+    "method": "curated_parameter_comment",
+    "source": "3;任务重护法雕像需要被攻击的次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Wound damage multiplier",
+    "exact_comment_source": "伤口处伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "3;伤口处伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum accumulated damage object releases (integer)",
+    "exact_comment_source": "伤害体的最大积累可释放次数(整数)",
+    "method": "curated_parameter_comment",
+    "source": "3;伤害体的最大积累可释放次数(整数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Gamma contamination damage maximum stacks",
+    "exact_comment_source": "伽马污染伤害最大层数",
+    "method": "curated_parameter_comment",
+    "source": "3;伽马污染伤害最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Erosion buff duration",
+    "exact_comment_source": "侵蚀buff时间",
+    "method": "curated_parameter_comment",
+    "source": "3;侵蚀buff时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Light orb storage count",
+    "exact_comment_source": "光球存储数量",
+    "method": "curated_parameter_comment",
+    "source": "3;光球存储数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Number of photoelectric attacks required to trigger Light Flash",
+    "exact_comment_source": "光电攻击几次触发光闪",
+    "method": "curated_parameter_comment",
+    "source": "3;光电攻击几次触发光闪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Radiance Mark duration on monster",
+    "exact_comment_source": "光辉印记在怪身上持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;光辉印记在怪身上持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Radiance Mark maximum stacks 26 stars",
+    "exact_comment_source": "光辉印记最大层数26星",
+    "method": "curated_parameter_comment",
+    "source": "3;光辉印记最大层数26星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Health restored after damaging one monster following resonance",
+    "exact_comment_source": "共鸣后单个怪物伤害后，恢复血量",
+    "method": "curated_parameter_comment",
+    "source": "3;共鸣后单个怪物伤害后，恢复血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Train count",
+    "exact_comment_source": "列车数量",
+    "method": "curated_parameter_comment",
+    "source": "3;列车数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Add Queen passive stacks",
+    "exact_comment_source": "加皇后被动层数",
+    "method": "curated_parameter_comment",
+    "source": "3;加皇后被动层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Speed increase duration",
+    "exact_comment_source": "加速的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;加速的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Wait time before healing resumes after being interrupted by damage",
+    "exact_comment_source": "受到伤害被打断后再继续回血的等待时间",
+    "method": "curated_parameter_comment",
+    "source": "3;受到伤害被打断后再继续回血的等待时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum summoned mutant count",
+    "exact_comment_source": "召唤出来的变异体最大数量",
+    "method": "curated_parameter_comment",
+    "source": "3;召唤出来的变异体最大数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum right-click warheads spawned",
+    "exact_comment_source": "右键弹头生成最大个数",
+    "method": "curated_parameter_comment",
+    "source": "3;右键弹头生成最大个数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Right-click explosion delay",
+    "exact_comment_source": "右键爆炸延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "3;右键爆炸延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum accumulated right-click count",
+    "exact_comment_source": "右键积攒最大个数",
+    "method": "curated_parameter_comment",
+    "source": "3;右键积攒最大个数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Health restored",
+    "exact_comment_source": "回复血量值",
+    "method": "curated_parameter_comment",
+    "source": "3;回复血量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;How far back to rewind",
+    "exact_comment_source": "回溯多久以前",
+    "method": "curated_parameter_comment",
+    "source": "3;回溯多久以前",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Circular landing point count",
+    "exact_comment_source": "圆周落点数量",
+    "method": "curated_parameter_comment",
+    "source": "3;圆周落点数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Number of cover objects in scene",
+    "exact_comment_source": "场景中的掩体个数",
+    "method": "curated_parameter_comment",
+    "source": "3;场景中的掩体个数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Collapse cannon burst count",
+    "exact_comment_source": "坍缩炮几连发",
+    "method": "curated_parameter_comment",
+    "source": "3;坍缩炮几连发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Damage increase duration reduction",
+    "exact_comment_source": "增伤缩短时间",
+    "method": "curated_parameter_comment",
+    "source": "3;增伤缩短时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum times war banner duration can be increased",
+    "exact_comment_source": "增加战旗时间的最大次数",
+    "method": "curated_parameter_comment",
+    "source": "3;增加战旗时间的最大次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Critical rate increase duration",
+    "exact_comment_source": "增加暴击率持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;增加暴击率持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Time window for photoelectric attacks to trigger Light Flash",
+    "exact_comment_source": "多少时间内受到光电攻击触发光闪",
+    "method": "curated_parameter_comment",
+    "source": "3;多少时间内受到光电攻击触发光闪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Projectile synergy damage increase count (5)",
+    "exact_comment_source": "射弹连携伤害提升个数(5个)",
+    "method": "curated_parameter_comment",
+    "source": "3;射弹连携伤害提升个数(5个)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Rock projectile spawn cooldown",
+    "exact_comment_source": "岩石射弹生成CD",
+    "method": "curated_parameter_comment",
+    "source": "3;岩石射弹生成CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Colossus Axe lifetime",
+    "exact_comment_source": "巨神斧生命周期时间",
+    "method": "curated_parameter_comment",
+    "source": "3;巨神斧生命周期时间",
+    "source_occurrences_in_v155": 1
+  }
+]
