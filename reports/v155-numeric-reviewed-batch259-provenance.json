@@ -1,0 +1,618 @@
+[
+  {
+    "english": "750000;//Shield projectile damage",
+    "exact_comment_source": "盾射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "750000;//盾射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "75000;Flame explosion damage",
+    "exact_comment_source": "火焰爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "75000;火焰爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "75000;First axe projectile damage",
+    "exact_comment_source": "第一个斧子射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "75000;第一个斧子射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "750;//V key enhanced Little Fire Dragon explosion range",
+    "exact_comment_source": "V键强化小火龙爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "750;//V键强化小火龙爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "750;//Crystal cone speed",
+    "exact_comment_source": "结晶锥速度",
+    "method": "curated_parameter_comment",
+    "source": "750;//结晶锥速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "750;Relative dragon offset in scene",
+    "exact_comment_source": "场景内龙相对偏移距离",
+    "method": "curated_parameter_comment",
+    "source": "750;场景内龙相对偏移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "750;Ricochet flight speed",
+    "exact_comment_source": "弹射飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "750;弹射飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "75;Wingman return landing check radius",
+    "exact_comment_source": "僚机返回到着陆判定半径",
+    "method": "curated_parameter_comment",
+    "source": "75;僚机返回到着陆判定半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "75;Advanced version health increase",
+    "exact_comment_source": "高级版加血量",
+    "method": "curated_parameter_comment",
+    "source": "75;高级版加血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "768;Damage radius  tusk sweep",
+    "exact_comment_source": "伤害半径  象牙横扫",
+    "method": "curated_parameter_comment",
+    "source": "768;伤害半径  象牙横扫",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "784;//Dark matter pull detection distance",
+    "exact_comment_source": "黑暗物质吸附检测距离",
+    "method": "curated_parameter_comment",
+    "source": "784;//黑暗物质吸附检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;                                        // Skill animation duration, pet does not move during this time",
+    "exact_comment_source": "技能动画时间，这个时间内宠物不会移动",
+    "method": "curated_parameter_comment",
+    "source": "7;                                        // 技能动画时间，这个时间内宠物不会移动",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;//Damage hitbox lifetime",
+    "exact_comment_source": "伤害盒生命周期",
+    "method": "curated_parameter_comment",
+    "source": "7;//伤害盒生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;//Fire end",
+    "exact_comment_source": "火结束",
+    "method": "curated_parameter_comment",
+    "source": "7;//火结束",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;AOE maximum count configuration",
+    "exact_comment_source": "AOE最大数量配置",
+    "method": "curated_parameter_comment",
+    "source": "7;AOE最大数量配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Light orb storage count 43 stars",
+    "exact_comment_source": "光球存储数量43星",
+    "method": "curated_parameter_comment",
+    "source": "7;光球存储数量43星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Time from train doors opening to closing",
+    "exact_comment_source": "列车门从开到关的时间",
+    "method": "curated_parameter_comment",
+    "source": "7;列车门从开到关的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Direction change count",
+    "exact_comment_source": "变向次数",
+    "method": "curated_parameter_comment",
+    "source": "7;变向次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Monster transformation",
+    "exact_comment_source": "变怪",
+    "method": "curated_parameter_comment",
+    "source": "7;变怪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Damage increase duration 7",
+    "exact_comment_source": "增伤存在时间7",
+    "method": "curated_parameter_comment",
+    "source": "7;增伤存在时间7",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Demon form duration",
+    "exact_comment_source": "恶魔形态持续时间",
+    "method": "curated_parameter_comment",
+    "source": "7;恶魔形态持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Delay after slap skill before left floating stone group 1 spawns",
+    "exact_comment_source": "浮石左1组在拍击技能后多久生成",
+    "method": "curated_parameter_comment",
+    "source": "7;浮石左1组在拍击技能后多久生成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Green snake lifetime",
+    "exact_comment_source": "绿蛇生命周期",
+    "method": "curated_parameter_comment",
+    "source": "7;绿蛇生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.0;Crossbow projectile lifetime",
+    "exact_comment_source": "弩枪射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8.0;弩枪射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.0;Energy fragment lifetime",
+    "exact_comment_source": "能量碎片存活时间",
+    "method": "curated_parameter_comment",
+    "source": "8.0;能量碎片存活时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.0;Anchor lifetime",
+    "exact_comment_source": "船锚生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8.0;船锚生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.0;Dragon lifetime",
+    "exact_comment_source": "龙生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8.0;龙生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.4;Enhanced downward thrust instant-kill hitbox spread radius every xx seconds",
+    "exact_comment_source": "强化下戳直死伤害盒每xx秒扩散半径",
+    "method": "curated_parameter_comment",
+    "source": "8.4;强化下戳直死伤害盒每xx秒扩散半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8.4;Laser duration",
+    "exact_comment_source": "激光持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8.4;激光持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80.0;Crossbow form projectile damage",
+    "exact_comment_source": "弩形态射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "80.0;弩形态射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800.0;//Knockback force when full ammunition is consumed",
+    "exact_comment_source": "满弹药消耗时的击退力度",
+    "method": "curated_parameter_comment",
+    "source": "800.0;//满弹药消耗时的击退力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800.0;//Lightning tier three_ricochet search radius",
+    "exact_comment_source": "雷三费_跳射搜索半径",
+    "method": "curated_parameter_comment",
+    "source": "800.0;//雷三费_跳射搜索半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000.000000;Left-click instant ray maximum damage",
+    "exact_comment_source": "左键即时射线伤害最大值",
+    "method": "curated_parameter_comment",
+    "source": "8000.000000;左键即时射线伤害最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000.000000;Left-click instant ray minimum damage",
+    "exact_comment_source": "左键即时射线伤害最小值",
+    "method": "curated_parameter_comment",
+    "source": "8000.000000;左键即时射线伤害最小值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800000;Ordinary monster damage",
+    "exact_comment_source": "小怪伤害",
+    "method": "curated_parameter_comment",
+    "source": "800000;小怪伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800000;Ordinary monster curtain damage",
+    "exact_comment_source": "小怪幕伤害",
+    "method": "curated_parameter_comment",
+    "source": "800000;小怪幕伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80000;//Ice shard damage_single",
+    "exact_comment_source": "碎冰伤害_单一",
+    "method": "curated_parameter_comment",
+    "source": "80000;//碎冰伤害_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80000;Nine-Tailed Fox tracking projectile damage",
+    "exact_comment_source": "九尾狐追踪弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "80000;九尾狐追踪弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80000;Flurry projectile hit damage (no AOE)",
+    "exact_comment_source": "乱舞射弹击中伤害(无AOE)",
+    "method": "curated_parameter_comment",
+    "source": "80000;乱舞射弹击中伤害(无AOE)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80000;Super explosion damage",
+    "exact_comment_source": "超级爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "80000;超级爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000;//Projectile rotation speed in V skill tornado field",
+    "exact_comment_source": "V技能龙卷力场中射弹的转动速度",
+    "method": "curated_parameter_comment",
+    "source": "8000;//V技能龙卷力场中射弹的转动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000;X key skill damage",
+    "exact_comment_source": "X键技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "8000;X键技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000;Twin Star ion cluster damage",
+    "exact_comment_source": "双星离子团伤害",
+    "method": "curated_parameter_comment",
+    "source": "8000;双星离子团伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000;Right shoulder weak point health",
+    "exact_comment_source": "右肩弱点血量",
+    "method": "curated_parameter_comment",
+    "source": "8000;右肩弱点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000;Flamethrower damage 100",
+    "exact_comment_source": "喷火器伤害100",
+    "method": "curated_parameter_comment",
+    "source": "8000;喷火器伤害100",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;\t//\td. Laser activation check distance;",
+    "exact_comment_source": "d. 激光释放的判定距离；",
+    "method": "curated_parameter_comment",
+    "source": "800;\t//\td. 激光释放的判定距离；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;\t//\tg. Laser movement distance",
+    "exact_comment_source": "g. 激光的移动距离",
+    "method": "curated_parameter_comment",
+    "source": "800;\t//\tg. 激光的移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;\t//a. Target check distance;",
+    "exact_comment_source": "a. 目标判定距离；",
+    "method": "curated_parameter_comment",
+    "source": "800;\t//a. 目标判定距离；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//\ta. Minimum dash distance;",
+    "exact_comment_source": "a. 最小冲刺距离；",
+    "method": "curated_parameter_comment",
+    "source": "800;//\ta. 最小冲刺距离；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//BOSS flight speed?",
+    "exact_comment_source": "BOSS飞行速度?",
+    "method": "curated_parameter_comment",
+    "source": "800;//BOSS飞行速度?",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Check radius",
+    "exact_comment_source": "判断半径",
+    "method": "curated_parameter_comment",
+    "source": "800;//判断半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Slap damage",
+    "exact_comment_source": "拍击伤害",
+    "method": "curated_parameter_comment",
+    "source": "800;//拍击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Connection break check",
+    "exact_comment_source": "断线判定",
+    "method": "curated_parameter_comment",
+    "source": "800;//断线判定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Crystal detonation range",
+    "exact_comment_source": "晶石引爆范围",
+    "method": "curated_parameter_comment",
+    "source": "800;//晶石引爆范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Distance for displaying crystal white outline",
+    "exact_comment_source": "水晶显示白边距离",
+    "method": "curated_parameter_comment",
+    "source": "800;//水晶显示白边距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Claw strike damage",
+    "exact_comment_source": "爪击伤害",
+    "method": "curated_parameter_comment",
+    "source": "800;//爪击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Ray damage after breaking Sacrifice enhancement",
+    "exact_comment_source": "献祭强化打破后的射线伤害",
+    "method": "curated_parameter_comment",
+    "source": "800;//献祭强化打破后的射线伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Distance for checking player count near heavy object during skill activation",
+    "exact_comment_source": "释放技能时重物附近判定玩家数量的距离",
+    "method": "curated_parameter_comment",
+    "source": "800;//释放技能时重物附近判定玩家数量的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Black Tide erosion speed",
+    "exact_comment_source": "黑潮侵蚀速度",
+    "method": "curated_parameter_comment",
+    "source": "800;//黑潮侵蚀速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;/speed",
+    "exact_comment_source": "/速度",
+    "method": "curated_parameter_comment",
+    "source": "800;/速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Begin launch speed",
+    "exact_comment_source": "Begin起跳速度",
+    "method": "curated_parameter_comment",
+    "source": "800;Begin起跳速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Nine-Tailed Fox tracking projectile initial speed",
+    "exact_comment_source": "九尾狐追踪弹初始速度",
+    "method": "curated_parameter_comment",
+    "source": "800;九尾狐追踪弹初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Second-stage V skill laser position without boss",
+    "exact_comment_source": "二段V技能无boss激光位置",
+    "method": "curated_parameter_comment",
+    "source": "800;二段V技能无boss激光位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Second-stage damage radius",
+    "exact_comment_source": "二段伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "800;二段伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Damage height",
+    "exact_comment_source": "伤害高度",
+    "method": "curated_parameter_comment",
+    "source": "800;伤害高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Ordinary monster summon range",
+    "exact_comment_source": "召唤小怪范围",
+    "method": "curated_parameter_comment",
+    "source": "800;召唤小怪范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Right-click set B damage increase range",
+    "exact_comment_source": "右键B套增伤范围",
+    "method": "curated_parameter_comment",
+    "source": "800;右键B套增伤范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Right-click maximum placement distance",
+    "exact_comment_source": "右键最远放置距离",
+    "method": "curated_parameter_comment",
+    "source": "800;右键最远放置距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Talent 3 Divine Tree AOE damage range",
+    "exact_comment_source": "天赋3神树AOE伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "800;天赋3神树AOE伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Bullet flight speed",
+    "exact_comment_source": "子弹的飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "800;子弹的飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Left-click knockback force",
+    "exact_comment_source": "左键击退力度",
+    "method": "curated_parameter_comment",
+    "source": "800;左键击退力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Greatsword maximum distance",
+    "exact_comment_source": "巨剑最大距离",
+    "method": "curated_parameter_comment",
+    "source": "800;巨剑最大距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Enhanced lunging slash damage (extra)",
+    "exact_comment_source": "强化突进斩击的伤害(额外)",
+    "method": "curated_parameter_comment",
+    "source": "800;强化突进斩击的伤害(额外)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Attack speed Frost Sword flight speed",
+    "exact_comment_source": "攻速玄霜剑飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "800;攻速玄霜剑飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Laser movement distance",
+    "exact_comment_source": "激光的移动距离",
+    "method": "curated_parameter_comment",
+    "source": "800;激光的移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Flame flight distance",
+    "exact_comment_source": "火焰飞行距离",
+    "method": "curated_parameter_comment",
+    "source": "800;火焰飞行距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Lunging slash damage hitbox width",
+    "exact_comment_source": "突进斩击的伤害盒宽",
+    "method": "curated_parameter_comment",
+    "source": "800;突进斩击的伤害盒宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Second round",
+    "exact_comment_source": "第二轮",
+    "method": "curated_parameter_comment",
+    "source": "800;第二轮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Winning score",
+    "exact_comment_source": "获胜分数",
+    "method": "curated_parameter_comment",
+    "source": "800;获胜分数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Snake mist damage range",
+    "exact_comment_source": "蛇雾伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "800;蛇雾伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Damage sources beyond this distance cannot deal damage",
+    "exact_comment_source": "距离外伤害源无法造成伤害",
+    "method": "curated_parameter_comment",
+    "source": "800;距离外伤害源无法造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Meteor maximum detection distance",
+    "exact_comment_source": "陨石最远检测距离",
+    "method": "curated_parameter_comment",
+    "source": "800;陨石最远检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Bird general flight speed",
+    "exact_comment_source": "鸟飞行通用速度",
+    "method": "curated_parameter_comment",
+    "source": "800;鸟飞行通用速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80; Damage per attack",
+    "exact_comment_source": "一次攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "80; 一次攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Impact sonic wave width",
+    "exact_comment_source": "冲击音波宽度",
+    "method": "curated_parameter_comment",
+    "source": "80;//冲击音波宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Thickness",
+    "exact_comment_source": "厚度",
+    "method": "curated_parameter_comment",
+    "source": "80;//厚度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Pounding instant-kill range",
+    "exact_comment_source": "捶打直死范围",
+    "method": "curated_parameter_comment",
+    "source": "80;//捶打直死范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Normal self-destruct damage",
+    "exact_comment_source": "普通自爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "80;//普通自爆伤害",
+    "source_occurrences_in_v155": 1
+  }
+]

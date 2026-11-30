@@ -1,0 +1,562 @@
+[
+  {
+    "english": "5;//Round interval duration",
+    "exact_comment_source": "轮次间隔时长",
+    "method": "curated_parameter_comment",
+    "source": "5;//轮次间隔时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Blink damage attenuation duration",
+    "exact_comment_source": "闪现伤害衰减持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//闪现伤害衰减持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Meteor cone rapid-fire count",
+    "exact_comment_source": "陨石锥连射数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//陨石锥连射数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Lightning tier two_maximum ricochets_single",
+    "exact_comment_source": "雷二费_最大跳射次数_单一",
+    "method": "curated_parameter_comment",
+    "source": "5;//雷二费_最大跳射次数_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Chain lightning hit that triggers Thunderstorm",
+    "exact_comment_source": "雷暴触发于第几次连锁闪电",
+    "method": "curated_parameter_comment",
+    "source": "5;//雷暴触发于第几次连锁闪电",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Thunder Shield lifetime",
+    "exact_comment_source": "雷盾的生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;//雷盾的生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Firecracker count",
+    "exact_comment_source": "鞭炮数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//鞭炮数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//San deducted by bone needle bat swarm",
+    "exact_comment_source": "骨针发射蝙蝠群的扣除san值",
+    "method": "curated_parameter_comment",
+    "source": "5;//骨针发射蝙蝠群的扣除san值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Bone needle bat swarm launch interval",
+    "exact_comment_source": "骨针发射蝙蝠群的间隔",
+    "method": "curated_parameter_comment",
+    "source": "5;//骨针发射蝙蝠群的间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Bone needle bat swarm flight duration",
+    "exact_comment_source": "骨针发射蝙蝠群的飞行持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//骨针发射蝙蝠群的飞行持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Demon Spider charge energy projectile count",
+    "exact_comment_source": "魔蛛冲撞能量弹个数",
+    "method": "curated_parameter_comment",
+    "source": "5;//魔蛛冲撞能量弹个数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Black fog health damage amount",
+    "exact_comment_source": "黑雾伤血数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//黑雾伤血数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Chance value 1000 means 10%",
+    "exact_comment_source": "1000的概率是10%",
+    "method": "curated_parameter_comment",
+    "source": "5;1000的概率是10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Cooldown reducible by monster kills within 1s",
+    "exact_comment_source": "1s内可通过杀怪减少的CD",
+    "method": "curated_parameter_comment",
+    "source": "5;1s内可通过杀怪减少的CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;26-star maximum burn stacks",
+    "exact_comment_source": "26星灼伤最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;26星灼伤最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;38 stars, Fire Shield maximum stacks",
+    "exact_comment_source": "38星，火盾最大层数",
+    "method": "curated_parameter_comment",
+    "source": "5;38星，火盾最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;41 stars, shield stacks gained from T+6",
+    "exact_comment_source": "41星，T+6增加的盾层数",
+    "method": "curated_parameter_comment",
+    "source": "5;41星，T+6增加的盾层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;43 stars, maximum Fox Fireballs stored",
+    "exact_comment_source": "43星，狐火球最大存储数量",
+    "method": "curated_parameter_comment",
+    "source": "5;43星，狐火球最大存储数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;43 stars, maximum Lightning Orbs stored",
+    "exact_comment_source": "43星，雷电球最大存储数量",
+    "method": "curated_parameter_comment",
+    "source": "5;43星，雷电球最大存储数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Buff maximum stacks",
+    "exact_comment_source": "Buff最大叠加层数",
+    "method": "curated_parameter_comment",
+    "source": "5;Buff最大叠加层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Cd duration",
+    "exact_comment_source": "Cd时间",
+    "method": "curated_parameter_comment",
+    "source": "5;Cd时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;EMP duration",
+    "exact_comment_source": "EMP时间",
+    "method": "curated_parameter_comment",
+    "source": "5;EMP时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;V form switch cooldown 1s",
+    "exact_comment_source": "V切换形态冷却时间 1s",
+    "method": "curated_parameter_comment",
+    "source": "5;V切换形态冷却时间 1s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Time without accumulating energy before decrease starts",
+    "exact_comment_source": "不积攒能量多久后开始下降",
+    "method": "curated_parameter_comment",
+    "source": "5;不积攒能量多久后开始下降",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Poison duration",
+    "exact_comment_source": "中毒时长",
+    "method": "curated_parameter_comment",
+    "source": "5;中毒时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Nine-Tailed Fox tracking projectile tracking acceleration",
+    "exact_comment_source": "九尾狐追踪弹追踪加速度",
+    "method": "curated_parameter_comment",
+    "source": "5;九尾狐追踪弹追踪加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Phase two floating stone group 6 break time",
+    "exact_comment_source": "二阶段浮石6组破碎时间",
+    "method": "curated_parameter_comment",
+    "source": "5;二阶段浮石6组破碎时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Damage instance count",
+    "exact_comment_source": "伤害次数",
+    "method": "curated_parameter_comment",
+    "source": "5;伤害次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Gamma contamination damage duration",
+    "exact_comment_source": "伽马污染伤害持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;伽马污染伤害持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Wingman healing duration",
+    "exact_comment_source": "僚机加血持续的时间",
+    "method": "curated_parameter_comment",
+    "source": "5;僚机加血持续的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Aura extra duration",
+    "exact_comment_source": "光环额外增加时间",
+    "method": "curated_parameter_comment",
+    "source": "5;光环额外增加时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Light orb storage count 31 stars",
+    "exact_comment_source": "光球存储数量31星",
+    "method": "curated_parameter_comment",
+    "source": "5;光球存储数量31星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Radiance Mark maximum stacks 45 stars",
+    "exact_comment_source": "光辉印记最大层数45星",
+    "method": "curated_parameter_comment",
+    "source": "5;光辉印记最大层数45星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Light Flash duration",
+    "exact_comment_source": "光闪持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;光闪持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Six-piece set,5% chance",
+    "exact_comment_source": "六件套,5%概率",
+    "method": "curated_parameter_comment",
+    "source": "5;六件套,5%概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Six-piece set,5s",
+    "exact_comment_source": "六件套,5s",
+    "method": "curated_parameter_comment",
+    "source": "5;六件套,5s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Freeze internal cooldown",
+    "exact_comment_source": "冰冻内置CD",
+    "method": "curated_parameter_comment",
+    "source": "5;冰冻内置CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Freeze internal duration",
+    "exact_comment_source": "冰冻内置持续",
+    "method": "curated_parameter_comment",
+    "source": "5;冰冻内置持续",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Freezing wave lifetime",
+    "exact_comment_source": "冰冻浪头存在时间",
+    "method": "curated_parameter_comment",
+    "source": "5;冰冻浪头存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Damage reduction duration",
+    "exact_comment_source": "减伤的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;减伤的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Slow duration",
+    "exact_comment_source": "减速持续时长",
+    "method": "curated_parameter_comment",
+    "source": "5;减速持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Damage appearance time",
+    "exact_comment_source": "出伤害时间",
+    "method": "curated_parameter_comment",
+    "source": "5;出伤害时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Inner ring explosion appearance time",
+    "exact_comment_source": "出内圈爆炸的时间",
+    "method": "curated_parameter_comment",
+    "source": "5;出内圈爆炸的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Chance to generate Electrocution Ember on enemy kill increased by:5%",
+    "exact_comment_source": "击杀敌人产生感电余烬概率提升:5%",
+    "method": "curated_parameter_comment",
+    "source": "5;击杀敌人产生感电余烬概率提升:5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Split beam count",
+    "exact_comment_source": "分裂光束数量",
+    "method": "curated_parameter_comment",
+    "source": "5;分裂光束数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Split warhead count",
+    "exact_comment_source": "分裂弹头数量",
+    "method": "curated_parameter_comment",
+    "source": "5;分裂弹头数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Energy gained when secondary weapon fires",
+    "exact_comment_source": "副武器开火增加能量",
+    "method": "curated_parameter_comment",
+    "source": "5;副武器开火增加能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Area duration (seconds)",
+    "exact_comment_source": "区域持续时间（秒）",
+    "method": "curated_parameter_comment",
+    "source": "5;区域持续时间（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum shell count per instance",
+    "exact_comment_source": "单次炮弹最大数量",
+    "method": "curated_parameter_comment",
+    "source": "5;单次炮弹最大数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Missile launch count",
+    "exact_comment_source": "发射导弹的次数",
+    "method": "curated_parameter_comment",
+    "source": "5;发射导弹的次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Damage taken cooldown",
+    "exact_comment_source": "受伤害冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "5;受伤害冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Stack duration",
+    "exact_comment_source": "叠层时间",
+    "method": "curated_parameter_comment",
+    "source": "5;叠层时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Summon cap (maximum mudmen present at once)",
+    "exact_comment_source": "召唤上限(泥人同时存在最大数量)",
+    "method": "curated_parameter_comment",
+    "source": "5;召唤上限(泥人同时存在最大数量)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Summon interval",
+    "exact_comment_source": "召唤间隔",
+    "method": "curated_parameter_comment",
+    "source": "5;召唤间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Right-click skill cooldown (seconds)",
+    "exact_comment_source": "右键技能CD时长（秒）",
+    "method": "curated_parameter_comment",
+    "source": "5;右键技能CD时长（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Right-click lava lifetime",
+    "exact_comment_source": "右键熔岩生命时长",
+    "method": "curated_parameter_comment",
+    "source": "5;右键熔岩生命时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Right-click missile health",
+    "exact_comment_source": "右键飞弹的生命值",
+    "method": "curated_parameter_comment",
+    "source": "5;右键飞弹的生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Blade damage-over-time duration",
+    "exact_comment_source": "叶片持续伤害时间",
+    "method": "curated_parameter_comment",
+    "source": "5;叶片持续伤害时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Healing skill duration:",
+    "exact_comment_source": "回血技能的时间：",
+    "method": "curated_parameter_comment",
+    "source": "5;回血技能的时间：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Circular area damage duration",
+    "exact_comment_source": "圆形范围伤害持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;圆形范围伤害持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Cooldown increased by 5S outside the electromagnetic field.",
+    "exact_comment_source": "在非电磁领域内CD增加5S。",
+    "method": "curated_parameter_comment",
+    "source": "5;在非电磁领域内CD增加5S。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;EMP duration after damage increase Buff ends",
+    "exact_comment_source": "增伤Buff结束后的EMP持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;增伤Buff结束后的EMP持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Increase value",
+    "exact_comment_source": "增加值",
+    "method": "curated_parameter_comment",
+    "source": "5;增加值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Fire rate increase duration",
+    "exact_comment_source": "增加射速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;增加射速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Talent 2&entry 7 buff stack duration",
+    "exact_comment_source": "天赋2&词条7buff叠层持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;天赋2&词条7buff叠层持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Talent 4 divine beast buff duration",
+    "exact_comment_source": "天赋4神兽buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;天赋4神兽buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Talent 5 divine beast buff duration",
+    "exact_comment_source": "天赋5神兽buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;天赋5神兽buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Missile cooldown",
+    "exact_comment_source": "导弹cd",
+    "method": "curated_parameter_comment",
+    "source": "5;导弹cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Projectile lifetime 5",
+    "exact_comment_source": "射弹存活时间5",
+    "method": "curated_parameter_comment",
+    "source": "5;射弹存活时间5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Ordinary monster curtain maximum targets searched",
+    "exact_comment_source": "小怪幕最大寻敌数量",
+    "method": "curated_parameter_comment",
+    "source": "5;小怪幕最大寻敌数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Stack count",
+    "exact_comment_source": "层数",
+    "method": "curated_parameter_comment",
+    "source": "5;层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Left and right attack money gain cooldown",
+    "exact_comment_source": "左右攻击加钱CD时间",
+    "method": "curated_parameter_comment",
+    "source": "5;左右攻击加钱CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Colossus Axe synergy cooldown",
+    "exact_comment_source": "巨神斧联动CD时间",
+    "method": "curated_parameter_comment",
+    "source": "5;巨神斧联动CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Weak current cooldown",
+    "exact_comment_source": "弱电流cd",
+    "method": "curated_parameter_comment",
+    "source": "5;弱电流cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Shadow Wheel duration",
+    "exact_comment_source": "影轮持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;影轮持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Skill healing duration",
+    "exact_comment_source": "技能回血时间",
+    "method": "curated_parameter_comment",
+    "source": "5;技能回血时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Skill duration",
+    "exact_comment_source": "技能持续时长",
+    "method": "curated_parameter_comment",
+    "source": "5;技能持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Skill pursuit duration",
+    "exact_comment_source": "技能追击时间",
+    "method": "curated_parameter_comment",
+    "source": "5;技能追击时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Third gear return animation playback duration",
+    "exact_comment_source": "播放第三个齿轮转回动画时长",
+    "method": "curated_parameter_comment",
+    "source": "5;播放第三个齿轮转回动画时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Attack speed reduction Buff duration",
+    "exact_comment_source": "攻击减攻速的Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;攻击减攻速的Buff持续时间",
+    "source_occurrences_in_v155": 1
+  }
+]

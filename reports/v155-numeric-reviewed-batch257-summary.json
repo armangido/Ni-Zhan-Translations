@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 84
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 84,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 84,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "81f9de48cb9372dc48e839d4814230a5c551a4c7fdfef87637c6866b3b86cad9",
+  "terms_in_lexicon": 85,
+  "top_comment_counts": {
+    "; 周期护盾持续时间": 1,
+    "AOE伤害配置": 1,
+    "Buff过期后开始计算CD": 1,
+    "一把长枪伤害": 1,
+    "光三费_圣光屏障持续时间": 1,
+    "右键熔岩命中伤害": 1,
+    "大雪球伤害": 1,
+    "女特工技能飞镖爆炸时间": 1,
+    "延迟,攻击时间": 1,
+    "引爆一层伤害_单一": 1,
+    "扇形攻击击飞的速度": 1,
+    "护盾生命周期": 1,
+    "灼烧一次伤害_单一": 1,
+    "雷鸣debuff最大持有时间": 1,
+    "震慑时间": 1,
+    "骨刺扫射技能超时时间": 1,
+    "鲨鱼爆炸伤害": 1,
+    "黑洞出现时间间隔": 1,
+    "黑洞升级三阶需要攻击次数": 1,
+    "黑洞升级二阶需要攻击次数": 1
+  },
+  "total_source_occurrences": 84,
+  "version": "v155"
+}
