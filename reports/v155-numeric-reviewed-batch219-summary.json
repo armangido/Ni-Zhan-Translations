@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 66
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 66,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 66,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "6abdb96b0e6610e73a608ca4141180f449acaf8319517d842549fb04dfdb17d7",
+  "terms_in_lexicon": 67,
+  "top_comment_counts": {
+    "1P光环特效整体缩放": 1,
+    "V键期间玩家移速增加百分比": 1,
+    "beam伤害间隔": 1,
+    "光球触发概率": 1,
+    "六件套,狂暴-暴击概率": 1,
+    "六件套,疾行-移速提升30%": 1,
+    "出生间隔": 1,
+    "削减小怪伤害（百分比）": 1,
+    "右键A套伤害降低倍率": 1,
+    "右键推怪后检测时间": 1,
+    "后摇动画时间": 1,
+    "普通状态减伤倍率": 1,
+    "火焰间隔": 1,
+    "献祭仪式触发条件（血量百分比）": 1,
+    "穿越门廊后增加移速百分比": 1,
+    "行走时地面残留伤害域产生间隔": 1,
+    "连携技能分身延迟生成时间": 1,
+    "门柱伤害范围减速时间": 1,
+    "闪电伤害间隔": 1,
+    "黑雾移速下降": 1
+  },
+  "total_source_occurrences": 66,
+  "version": "v155"
+}

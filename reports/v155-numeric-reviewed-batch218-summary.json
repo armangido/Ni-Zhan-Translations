@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 87
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 87,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 87,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "a9fbe1e819e6b46201bb3818ee2e965d8f90410a87c7cb22ef766dbe5c43135f",
+  "terms_in_lexicon": 87,
+  "top_comment_counts": {
+    "20%概率触发技能双倍伤害": 1,
+    "2级穿甲系数": 1,
+    "; 结界扫描间隔": 1,
+    "Boss转到三阶段需扣血量百分比": 1,
+    "D区BOSS战钩锁玩家上升延迟": 1,
+    "Loop伤害频率": 1,
+    "V技能开火间隔": 1,
+    "V键大招攻击动作时间": 1,
+    "V键技能冲浪攻击间隔": 1,
+    "三级增加伤害": 1,
+    "中毒debuff伤害间隔（秒）": 1,
+    "二段增加暴击率": 1,
+    "残留伤害频率": 1,
+    "每次标枪间隔时间": 1,
+    "火墙频率": 1,
+    "生成虫子的间隔": 1,
+    "直拳水晶生成间隔": 1,
+    "第一次轻击后多长时间造成伤害": 1,
+    "紫晶射线伤害间隔": 1,
+    "陨石栅栏逐级变大变化量": 1
+  },
+  "total_source_occurrences": 87,
+  "version": "v155"
+}

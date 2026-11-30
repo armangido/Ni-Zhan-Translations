@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 76
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 76,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 76,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "4008c07ed77120087fab87769dfcc499950b2d02f8a6417f4806315d01bc946d",
+  "terms_in_lexicon": 76,
+  "top_comment_counts": {
+    "Boss落地延迟时间": 1,
+    "V技能最大可以吸收能量的比率": 1,
+    "V技能龙卷力场中对怪的减速百分比": 1,
+    "boss待机时间": 1,
+    "j. 伤害域的伤害频率": 1,
+    "不追踪时间": 1,
+    "减免伤害的百分比": 1,
+    "同意跳过区域的比率": 1,
+    "后摇时间": 1,
+    "对怪减速比率": 1,
+    "左键第二下延时": 1,
+    "检测流血敌人进行回复的间隔": 1,
+    "滞空掉落返还星星数量的概率": 1,
+    "点星释放CD，用于防连按": 1,
+    "烛台弱点减伤比例": 1,
+    "笛子弱点减伤比例": 1,
+    "转入第三阶段剩余血量比例": 1,
+    "闪电追踪持续伤害攻击间隔": 1,
+    "闪电风暴近战攻击间隔": 1,
+    "魔典弱点减伤比例": 1
+  },
+  "total_source_occurrences": 76,
+  "version": "v155"
+}

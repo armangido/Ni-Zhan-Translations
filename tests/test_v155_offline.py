@@ -211,6 +211,12 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch213.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch214.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch215.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch216.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch217.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch218.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch219.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch220.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch221.json"))
         for source in set(preview)&set(existing):
             self.assertIn(source,new_reviews)
             self.assertTrue(ini.valid(source,existing[source]))
@@ -331,6 +337,12 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch213.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch214.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch215.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch216.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch217.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch218.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch219.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch220.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-numeric-reviewed-batch221.json"))
         for row in rows:
             source=row["source"]
             if source in existing:

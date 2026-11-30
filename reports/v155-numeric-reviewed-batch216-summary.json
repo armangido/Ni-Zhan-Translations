@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 59
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 59,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 59,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "3bc776cb1c5dca96f11656d8d1e8a5e3f55318ec469124bd60483fb41865c67a",
+  "terms_in_lexicon": 59,
+  "top_comment_counts": {
+    "10%血量": 1,
+    "10%额外金币收入": 1,
+    "一级增加攻速": 1,
+    "二次伤害域的伤害间隔": 1,
+    "冲刺伤害检测间隔时间0.1": 1,
+    "冲刺时间3": 1,
+    "冲刺时间（无用参数）": 1,
+    "冲刺碰撞检测间隔（秒）": 1,
+    "冲锋箭雨伤害间隔": 1,
+    "击杀单个怪减少的CD": 1,
+    "击破弱点1级弱点伤害提升10%": 1,
+    "分裂光束伤害提升比例10%": 1,
+    "分裂弹头叠加伤害": 1,
+    "列车自毁倒计时": 1,
+    "加速比例": 1,
+    "猎杀效果-换弹速-每层增加比率": 1,
+    "猎杀效果-移速-每层增加比率": 1,
+    "转换黑暗物质间隔": 1,
+    "阶段四到阶段五时血量": 1,
+    "面具受击间隔": 1
+  },
+  "total_source_occurrences": 59,
+  "version": "v155"
+}
