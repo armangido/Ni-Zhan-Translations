@@ -1170,3 +1170,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **10** handbook names, **2** source labels and **6** attribute descriptions. All **65** originally Chinese display fields in **10** validated records now have no Han; independent comparison confirmed mode strings, weapon lists, IDs, star levels and bonus values were preserved. The original review queue remains **7,127 accepted / 12,630 remaining**, including 97 format holds.
 - Opt-in mode `reviewed_ui_fields_v152` adds **65** replacements. All 382 TGame originals round-tripped and 213 packed outputs were verified. The unchanged four Engine outputs and 23 originals were verified earlier. The copied package matches at `local/v155-f4-private-packed-batch200-20261129/`; it is not installed or gameplay tested. **154/154 tests pass.**
+
+## Batch 201 — gameplay skill labels (30 November 2026)
+
+- Reviewed **18** exact-source skill labels, covering **37** occurrences. Independent comparison against batch 200 found exactly those 37 line changes in five TGame files. The original review queue has **7,145 accepted / 12,612 remaining**, including 97 format holds. See `reports/v155-review-batch201-coverage.json`.
+- All 382 TGame originals round-tripped during packing; all 213 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch201-20261130/`; it is not installed or gameplay tested.

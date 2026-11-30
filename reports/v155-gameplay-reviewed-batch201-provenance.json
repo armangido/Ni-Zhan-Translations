@@ -1,0 +1,128 @@
+[
+  {
+    "english": "Increase Maximum Health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加生命上限",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Plentiful Ammunition",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "弹药充沛",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Quick Weapon Switch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速换枪",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Fast Movement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速移动",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Grenade Protection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "手雷防护",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon Expert Level 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器专家1级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon Expert Level 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器专家2级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon Expert Level 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器专家3级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon Expert Level 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器专家4级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon Expert Level 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器专家5级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Smoke Grenade Protection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "烟雾弹防护",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Improved Accuracy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精度提升",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Automatic Health Recovery",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自动加血",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Melee Life Steal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "近战吸血",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Increased Melee Range",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "近战距离强化",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flashbang Protection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "闪光弹防护",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Protective Vest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护衣",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Master of Stealth",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "隐匿大师",
+    "source_occurrences_in_v155": 2
+  }
+]
