@@ -1,0 +1,555 @@
+[
+  {
+    "english": "50000;Greatsword explosion damage",
+    "exact_comment_source": "巨剑爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;巨剑爆炸伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;Dash path damage",
+    "exact_comment_source": "冲刺路径伤害值",
+    "method": "curated_parameter_comment",
+    "source": "5000;冲刺路径伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;Area burn damage",
+    "exact_comment_source": "区域燃烧伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;区域燃烧伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;Starship bomb flight speed",
+    "exact_comment_source": "星舰投弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;星舰投弹飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;Range around the player",
+    "exact_comment_source": "玩家周围多远的范围内",
+    "method": "curated_parameter_comment",
+    "source": "5000;玩家周围多远的范围内",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;Wind magic circle damage",
+    "exact_comment_source": "风法阵伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;风法阵伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;        // Damage range horizontal distance",
+    "exact_comment_source": "伤害范围左右距离",
+    "method": "curated_parameter_comment",
+    "source": "500;        // 伤害范围左右距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500; //Sword Soul Shield explosion range",
+    "exact_comment_source": "剑魂盾爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500; //剑魂盾爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Character release distance for the F key",
+    "exact_comment_source": "F键释放角色距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//F键释放角色距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Missile launch target search range",
+    "exact_comment_source": "导弹发射目标索敌范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//导弹发射目标索敌范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Left-click enhanced projectile--damage radius",
+    "exact_comment_source": "左键强化射弹--伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//左键强化射弹--伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Projectile ricochet distance when equipped with a secondary weapon",
+    "exact_comment_source": "拥有副武器，射弹弹射距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//拥有副武器，射弹弹射距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Basic attack chain lightning transfer distance",
+    "exact_comment_source": "普攻闪电链传递距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//普攻闪电链传递距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Energy required for weapon upgrade level two",
+    "exact_comment_source": "武器升级二级所需能量",
+    "method": "curated_parameter_comment",
+    "source": "500;//武器升级二级所需能量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Magnetic storm damage radius-rage",
+    "exact_comment_source": "磁暴伤害半径-狂暴",
+    "method": "curated_parameter_comment",
+    "source": "500;//磁暴伤害半径-狂暴",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Outgoing flight speed,",
+    "exact_comment_source": "飞出速度，",
+    "method": "curated_parameter_comment",
+    "source": "500;//飞出速度，",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Return flight speed",
+    "exact_comment_source": "飞回速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//飞回速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Phase one projectile flight speed",
+    "exact_comment_source": "一阶段射弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "500;一阶段射弹飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Active wave explosion radius",
+    "exact_comment_source": "主动波爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;主动波爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Active wave flight speed while turning",
+    "exact_comment_source": "主动波转向时飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "500;主动波转向时飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Right-click egg damage radius",
+    "exact_comment_source": "右键虫卵伤害范围半径",
+    "method": "curated_parameter_comment",
+    "source": "500;右键虫卵伤害范围半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Distance the ground damage hitbox moves forward per second",
+    "exact_comment_source": "地面伤害盒每秒向前移动的距离",
+    "method": "curated_parameter_comment",
+    "source": "500;地面伤害盒每秒向前移动的距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Distance at maximum damage increase",
+    "exact_comment_source": "增伤最大时候的距离",
+    "method": "curated_parameter_comment",
+    "source": "500;增伤最大时候的距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Ricochet projectile speed",
+    "exact_comment_source": "弹射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "500;弹射弹速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Enemy search range",
+    "exact_comment_source": "搜寻敌人的范围",
+    "method": "curated_parameter_comment",
+    "source": "500;搜寻敌人的范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Distance from player to starship damage object spawn position",
+    "exact_comment_source": "星舰伤害体生成位置距离玩家的长度",
+    "method": "curated_parameter_comment",
+    "source": "500;星舰伤害体生成位置距离玩家的长度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Effective radius",
+    "exact_comment_source": "有效半径",
+    "method": "curated_parameter_comment",
+    "source": "500;有效半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Damage dealt each time",
+    "exact_comment_source": "每次造成的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "500;每次造成的伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Distance from player to water wall center",
+    "exact_comment_source": "水墙圆心距玩家距离",
+    "method": "curated_parameter_comment",
+    "source": "500;水墙圆心距玩家距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Maximum crystal spike speed",
+    "exact_comment_source": "水晶尖刺最大速度",
+    "method": "curated_parameter_comment",
+    "source": "500;水晶尖刺最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Soul impact orb maximum flight speed",
+    "exact_comment_source": "灵魂冲击球体飞行最大速度",
+    "method": "curated_parameter_comment",
+    "source": "500;灵魂冲击球体飞行最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Divine beast movement speed while seeking and attacking enemies",
+    "exact_comment_source": "神兽寻敌及攻击时移动速度",
+    "method": "curated_parameter_comment",
+    "source": "500;神兽寻敌及攻击时移动速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Initial energy cannon speed",
+    "exact_comment_source": "聚能炮初始速度",
+    "method": "curated_parameter_comment",
+    "source": "500;聚能炮初始速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;High-explosive projectile blast radius",
+    "exact_comment_source": "高爆弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;高爆弹爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;//Missile width",
+    "exact_comment_source": "导弹宽度",
+    "method": "curated_parameter_comment",
+    "source": "50;//导弹宽度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;//Chance to trigger increased damage when attacking a boss",
+    "exact_comment_source": "攻击boss 触发增伤概率",
+    "method": "curated_parameter_comment",
+    "source": "50;//攻击boss 触发增伤概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;//Chance for a Buff to drop when killing an enemy",
+    "exact_comment_source": "杀敌人有概率掉落Buff",
+    "method": "curated_parameter_comment",
+    "source": "50;//杀敌人有概率掉落Buff",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;//Pierce count",
+    "exact_comment_source": "穿透数量",
+    "method": "curated_parameter_comment",
+    "source": "50;//穿透数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Downward acid thrust attack damage",
+    "exact_comment_source": "下戳酸液攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;下戳酸液攻击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Active wave explosion detection radius",
+    "exact_comment_source": "主动波爆炸检测范围",
+    "method": "curated_parameter_comment",
+    "source": "50;主动波爆炸检测范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Forelimb acid attack damage",
+    "exact_comment_source": "前肢酸液攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;前肢酸液攻击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Phase four kill count",
+    "exact_comment_source": "四阶段杀人数",
+    "method": "curated_parameter_comment",
+    "source": "50;四阶段杀人数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Chance of spore spread",
+    "exact_comment_source": "孢子扩散产生的概率",
+    "method": "curated_parameter_comment",
+    "source": "50;孢子扩散产生的概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Damage to players",
+    "exact_comment_source": "对玩家伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;对玩家伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Projectile offset to the right",
+    "exact_comment_source": "射弹向右偏移",
+    "method": "curated_parameter_comment",
+    "source": "50;射弹向右偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Projectile offset to the left",
+    "exact_comment_source": "射弹向左偏移",
+    "method": "curated_parameter_comment",
+    "source": "50;射弹向左偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Health restored by collecting spores",
+    "exact_comment_source": "拾取孢子恢复的血量",
+    "method": "curated_parameter_comment",
+    "source": "50;拾取孢子恢复的血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Normal PVE mode (tower defense, etc.)",
+    "exact_comment_source": "普通PVE模式(塔防等)",
+    "method": "curated_parameter_comment",
+    "source": "50;普通PVE模式(塔防等)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Robot health",
+    "exact_comment_source": "机器人的血量",
+    "method": "curated_parameter_comment",
+    "source": "50;机器人的血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Electromagnetic field energy restored over time",
+    "exact_comment_source": "电磁领域能量值时间恢复量",
+    "method": "curated_parameter_comment",
+    "source": "50;电磁领域能量值时间恢复量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Contact damage detection radius",
+    "exact_comment_source": "触碰伤害检测半径",
+    "method": "curated_parameter_comment",
+    "source": "50;触碰伤害检测半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Tracking projectile acceleration",
+    "exact_comment_source": "追踪弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "50;追踪弹加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Maximum number of tracking targets scanned",
+    "exact_comment_source": "追踪最大扫描目标数量",
+    "method": "curated_parameter_comment",
+    "source": "50;追踪最大扫描目标数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5461;Driver 1P view vertical angle range (30 degrees)",
+    "exact_comment_source": "主驾1P视角上下角度范围(30度)",
+    "method": "curated_parameter_comment",
+    "source": "5461;主驾1P视角上下角度范围(30度)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5; Freeze chance (percentage)",
+    "exact_comment_source": "冰冻概率(百分比)",
+    "method": "curated_parameter_comment",
+    "source": "5; 冰冻概率(百分比)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5; Corrosion damage duration",
+    "exact_comment_source": "腐蚀伤害持续时长",
+    "method": "curated_parameter_comment",
+    "source": "5; 腐蚀伤害持续时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;//Sword Soul Shield healing cooldown after level 2",
+    "exact_comment_source": "剑魂盾2级后回血CD",
+    "method": "curated_parameter_comment",
+    "source": "5;//剑魂盾2级后回血CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;//Sword Soul Shield generated energy sword--spawn cooldown",
+    "exact_comment_source": "剑魂盾生成能量剑--生成CD",
+    "method": "curated_parameter_comment",
+    "source": "5;//剑魂盾生成能量剑--生成CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;//Maximum enemies damaged per hit",
+    "exact_comment_source": "单次最多伤害敌人个数",
+    "method": "curated_parameter_comment",
+    "source": "5;//单次最多伤害敌人个数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;//Right-click grenade burn split count",
+    "exact_comment_source": "右键榴弹灼烧分裂个数",
+    "method": "curated_parameter_comment",
+    "source": "5;//右键榴弹灼烧分裂个数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;//Ammunition restored on a weak point hit",
+    "exact_comment_source": "命中弱点恢复的子弹数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//命中弱点恢复的子弹数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;//Maximum burn duration from basic attack hits",
+    "exact_comment_source": "普攻命中灼烧最大时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//普攻命中灼烧最大时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;//Basic attack chain lightning transfer count",
+    "exact_comment_source": "普攻闪电链传递数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//普攻闪电链传递数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;//Damage absorbed per 1 energy point",
+    "exact_comment_source": "每1点能量值抵扣伤害值",
+    "method": "curated_parameter_comment",
+    "source": "5;//每1点能量值抵扣伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;BUFF duration (seconds)",
+    "exact_comment_source": "BUFF 持续时间（秒）",
+    "method": "curated_parameter_comment",
+    "source": "5;BUFF 持续时间（秒）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Maximum DOT stacks",
+    "exact_comment_source": "DOT最大叠加数量",
+    "method": "curated_parameter_comment",
+    "source": "5;DOT最大叠加数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Active wave lifetime",
+    "exact_comment_source": "主动波存在时间",
+    "method": "curated_parameter_comment",
+    "source": "5;主动波存在时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Phase two kill count",
+    "exact_comment_source": "二阶段杀人数",
+    "method": "curated_parameter_comment",
+    "source": "5;二阶段杀人数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Right-click tracking projectile lifetime",
+    "exact_comment_source": "右键追踪弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;右键追踪弹生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Maximum buffs present at the same time",
+    "exact_comment_source": "同一时间最多存在多少个buff",
+    "method": "curated_parameter_comment",
+    "source": "5;同一时间最多存在多少个buff",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Angular velocity at projectile end",
+    "exact_comment_source": "射弹结束时的角速度",
+    "method": "curated_parameter_comment",
+    "source": "5;射弹结束时的角速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Fire rate increase duration",
+    "exact_comment_source": "射速增加时间",
+    "method": "curated_parameter_comment",
+    "source": "5;射速增加时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Normal projectile lifetime",
+    "exact_comment_source": "常态射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;常态射弹生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Total damage-over-time duration",
+    "exact_comment_source": "持续伤害总时长",
+    "method": "curated_parameter_comment",
+    "source": "5;持续伤害总时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Interval between crystal spike volleys",
+    "exact_comment_source": "水晶尖刺每轮间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "5;水晶尖刺每轮间隔时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Wave lifetime",
+    "exact_comment_source": "波存在时间",
+    "method": "curated_parameter_comment",
+    "source": "5;波存在时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Maximum brand stacks",
+    "exact_comment_source": "烙印最大叠加层数",
+    "method": "curated_parameter_comment",
+    "source": "5;烙印最大叠加层数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Fixed damage dealt when the dog is hit",
+    "exact_comment_source": "狗受击的固定伤害值",
+    "method": "curated_parameter_comment",
+    "source": "5;狗受击的固定伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Player damage increase switching time",
+    "exact_comment_source": "玩家增伤切换时间",
+    "method": "curated_parameter_comment",
+    "source": "5;玩家增伤切换时间",
+    "source_occurrences_in_v155": 2
+  }
+]

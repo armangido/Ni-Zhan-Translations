@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 64
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 64,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 64,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "1a8db2db5547b8bada8172582ef03431e6bcc089dd1bbc7c5b92d9567ca6fdb7",
+  "terms_in_lexicon": 64,
+  "top_comment_counts": {
+    "临终大招弱点尺寸": 1,
+    "元素卷轴增伤1级": 1,
+    "元素卷轴增伤2级": 1,
+    "元素卷轴增伤3级": 1,
+    "元素卷轴增伤4级": 1,
+    "元素卷轴增伤5级": 1,
+    "冲刺击飞高度200": 1,
+    "分身距离": 1,
+    "单次攻击吸血最大值": 1,
+    "右键击中地面伤害范围": 1,
+    "同水平能打多远": 1,
+    "喷火器伤害范围高": 1,
+    "回血200点": 1,
+    "左键附属射弹--伤害范围": 1,
+    "强力buff触发冷却时间为300s。": 1,
+    "怪物静止范围半径": 1,
+    "最后一击的爆炸半径，100=1人高": 1,
+    "电磁领域生效范围": 1,
+    "跟踪弹生效范围": 1,
+    "追踪弹追踪加速度": 1
+  },
+  "total_source_occurrences": 133,
+  "version": "v155"
+}

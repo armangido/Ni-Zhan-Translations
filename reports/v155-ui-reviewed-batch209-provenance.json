@@ -1,0 +1,212 @@
+[
+  {
+    "english": "(Season S10-S12)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "(S10-S12赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "+2 Chest Drop Card (time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "+2宝箱掉落卡(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "+4 Chest Drop Card (time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "+4宝箱掉落卡(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000 NZ Point Shopping Voucher (time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "1000NZ点购物券(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000 NZ Point Discount Voucher (time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "2000NZ点折扣券(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increases damage to the Zone D boss's weak point.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "D区boss弱点伤害增加",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increases AOE damage in the T+6 state.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T+6状态AOE伤害提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After using the T+6 skill, gain increased fire rate for 5S and recover health every second for 10S.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T+6释放技能时候获得射速提升，持续5S，同时每秒获得回血，持续10S",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When using the T+6 skill, -5 health per second, +1% damage, up to +10%, for 10 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T+6释放技能时，每秒-5点血，+1%伤害，最高+10%，持续10秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Using the t+6 skill grants 5% increased damage for 3S and restores some health.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "t+6释放技能可获得5%增伤，持续3S，同时恢复一定血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On your next Zombie Hunt clear, chest drops +10. The blessing ends after you collect the chests.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下一次通关猎场时，宝箱掉落数量+10，获取宝箱后庇佑消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On your next Zombie Hunt clear, chest drops +3. The blessing ends after you collect the chests.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下一次通关猎场时，宝箱掉落数量+3，获取宝箱后庇佑消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On your next Zombie Hunt clear, chest drops +5. The blessing ends after you collect the chests.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下一次通关猎场时，宝箱掉落数量+5，获取宝箱后庇佑消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire a hook from your left hand. If it hits a mouse, it hooks the mouse and pulls it back.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "从左手发射出一枚钩子，如果钩子碰到老鼠就会将其勾住并拉回。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starting health -50, starting attack +100%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "初始血量-50，初始攻击力+100%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Place a mousetrap on the ground. A passing mouse is caught for several seconds and its position is revealed.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在地上放置一个捕鼠夹，当老鼠经过时会被夹住数秒，同时暴露其位置。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage to boss weak points +20%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对boss弱点造成伤害+20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embed 1 jade pendant outside a match to improve epic weapons somewhat.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌1个玉佩，史诗武器有一定提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embed 2 jade pendants outside a match to improve epic weapons somewhat.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌2个玉佩，史诗武器有一定提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embed 3 jade pendants outside a match to improve epic weapons somewhat.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌3个玉佩，史诗武器有一定提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Try one collector artifact draw for free. Complete growth objectives to earn more collector artifact tickets.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "您可以免费体验一次典藏神器抽取，完成成长目标任务还可获取更多的典藏神器券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select a challenge type to change modes and use the difficulty setting on the right to change difficulty. Clear Normal first to unlock higher difficulties.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "点击闯关类型即可切换不同的玩法，点击右侧难度设置即可切换难度，需先通关普通难度后才可选择更高难度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A skill exclusive to the Cat King. Use it to see the locations of mice on the map.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "猫王特有技能，使用后可以透视到地图上老鼠的位置。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increases critical damage when Rock Power triggers a critical hit.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "磐岩之力状态触发暴击的暴击伤害提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use the Hero Deployment Device to deploy or remove heroes. Deployed tower defense heroes can be used in battle.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "英雄部署装置可以部署和卸载英雄，部署后即可在战斗中使用强力塔防英雄",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Equipped skills improve combat attributes. Make sure enough skill slots are free for each skill.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "装备技能可以强化战斗中的属性，注意技能格空余位置需满足技能占位所需格数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Equipped skills provide powerful bonuses.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "装备技能可以提供强力加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Awaken and max out all talents to complete progression.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒并升满全部天赋即可毕业",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Awaken and max out all talents to unlock the secondary pet skill.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒并升满全部天赋后解锁副宠技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Training Ground: Train again and again to become a gun god!",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "训练场：在一次次训练中成就枪神！",
+    "source_occurrences_in_v155": 1
+  }
+]
