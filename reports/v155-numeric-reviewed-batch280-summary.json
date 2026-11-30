@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 66
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 47,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 66,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "b943f4a1b1df1266b05587e89c4cc07cca4856f5aeafb275834cad147fa4c716",
+  "terms_in_lexicon": 65,
+  "top_comment_counts": {
+    "不动如山芯片1级增伤间隔增加的伤害百分比，0.02=增加2%": 1,
+    "乐技能_1Loop次数": 2,
+    "乐技能_2Loop次数": 2,
+    "乐技能_3Loop次数": 2,
+    "乐技能_4Loop次数": 2,
+    "能量值10-19增伤": 2,
+    "能量值100增伤": 2,
+    "能量值20-29增伤": 2,
+    "能量值30-39增伤": 2,
+    "能量值40-49增伤": 2,
+    "能量值50-59增伤": 2,
+    "能量值60-69增伤": 2,
+    "能量值70-79增伤": 2,
+    "能量值80-89增伤": 2,
+    "能量值99-90增伤": 2,
+    "邪魅伤害间隔": 2,
+    "邪魅折射攻击敌人个数": 2,
+    "邪魅普通伤害": 2,
+    "邪魅暴击伤害": 2,
+    "邪魅暴击几率": 2
+  },
+  "total_source_occurrences": 118,
+  "version": "v155"
+}

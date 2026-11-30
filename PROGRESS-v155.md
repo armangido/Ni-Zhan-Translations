@@ -1274,3 +1274,8 @@ The original handoff remains the scope and safety reference.
 ### Binary UI read-only research (30 November 2026)
 
 In five hash-verified v155 UI packages, an on-host research audit found 374 SwfMovie exports. Of these, 370 contained bounded uncompressed GFX movies whose top-level tag streams parsed through End; 20,814 DefineEditText bodies decoded, including 9,673 with Han in initial text. Four exports remain unexplained. `tools/gfx_readonly.py` provides a bounded movie/tag and DefineEditText reader with synthetic tests; the private package extraction audit and text remain local. This five-package sample does not cover nested sprites or other text types, and establishes neither a complete inventory nor a safe binary writer or in-game rendering.
+
+## Batches 280–311 — numeric comments, UI and item labels (30 November 2026)
+
+- Reviewed **647 exact sources** across **976 occurrences**: 279 numeric configuration comments, 300 UI labels, and 68 item labels. The original queue now has **12,780 accepted / 6,977 remaining**, including 72 format holds. See `reports/v155-review-batch311-coverage.json`.
+- Independent staged comparison against batch 273 found **624 changed lines in 26 files**, all matching reviewed mappings. All **382 TGame originals** round-tripped; **223 TGame outputs** were packed and verified. Four Engine outputs and their manifest were copied and hash-matched to batch 273. **157/157 tests pass.** The private package is `local/v155-f4-private-packed-batch311-20261130/`, uninstalled and not gameplay tested. Some reviewed sources remain outside validated writer scopes.

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 48
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 48,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 48,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "5da350aeca89e56fa17a48c2b380211bfce23d5a7acea68c08c2871334e8fca9",
+  "terms_in_lexicon": 48,
+  "top_comment_counts": {
+    "/* 左键射弹初始速度 */": 1,
+    "/* 左键射弹最大速度 */": 1,
+    "/* 飞行速度 */": 1,
+    "/**蝙蝠群向上飞行时间*/": 1,
+    "不变身打死怪召唤变异体概率": 1,
+    "东皇太一左键普攻射弹飞行延迟": 1,
+    "乌列尔_射弹飞行初速度": 1,
+    "加百列_射弹飞行初速度": 1,
+    "女帝形态左键普攻射弹飞行延迟": 1,
+    "射弹间隔": 1,
+    "弹跳射弹和附加导电标记的概率": 1,
+    "弹跳射弹和附加导电标记的概率_单一": 1,
+    "技能冷却时间增加5%。": 1,
+    "技能飞行动量": 1,
+    "拉斐尔_射弹飞行初速度": 1,
+    "拉结尔_射弹飞行初速度": 1,
+    "玄霜剑飞行速度": 1,
+    "米迦勒_射弹飞行初速度": 1,
+    "飞行多久变成影轮": 1,
+    "飞雷神飞行动量": 1
+  },
+  "total_source_occurrences": 48,
+  "version": "v155"
+}

@@ -1,0 +1,35 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 39
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 17,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 39,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "94f3c336c61ffde2521413c8f9fd07ae75a7a67358f87e56bba3122390171c5f",
+  "terms_in_lexicon": 18,
+  "top_comment_counts": {
+    "乐技能3第一组可被攻击的木偶随机最大值": 2,
+    "乐技能3第一组可被攻击的木偶随机最小值": 2,
+    "乐技能3第三组可被攻击的木偶随机最大值": 2,
+    "乐技能3第三组可被攻击的木偶随机最小值": 2,
+    "乐技能3第二组可被攻击的木偶随机最大值": 3,
+    "乐技能3第二组可被攻击的木偶随机最小值": 3,
+    "乐技能3第四组可被攻击的木偶随机最大值": 2,
+    "乐技能3第四组可被攻击的木偶随机最小值": 2,
+    "乐技能4 第一组可被攻击的木偶随机最小值": 2,
+    "乐技能4第一组可被攻击的木偶随机最大值": 3,
+    "乐技能4第三组可被攻击的木偶随机最大值": 3,
+    "乐技能4第三组可被攻击的木偶随机最小值": 2,
+    "乐技能4第二组可被攻击的木偶随机最大值": 3,
+    "乐技能4第二组可被攻击的木偶随机最小值": 2,
+    "乐技能4第四组可被攻击的木偶随机最大值": 3,
+    "乐技能4第四组可被攻击的木偶随机最小值": 2,
+    "弱化乐技能4木偶血量": 1
+  },
+  "total_source_occurrences": 65,
+  "version": "v155"
+}
