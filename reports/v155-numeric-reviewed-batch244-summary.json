@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 86
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 86,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 86,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "fcda42a65f938f840257544c21d459182350912a4a23fc01cb206be67c2fc098",
+  "terms_in_lexicon": 86,
+  "top_comment_counts": {
+    "Buff的基本持续时间": 1,
+    "F技能最大蓄力时间": 1,
+    "V技能持续伤害总时长": 1,
+    "激活动画时间": 1,
+    "激活间隔": 1,
+    "点燃BUFF持续时间": 1,
+    "生成射弹CD": 1,
+    "白屏时间": 1,
+    "积攒球速度38星": 1,
+    "等待服务器时间": 1,
+    "联动的生命周期": 1,
+    "获得攻击牌数量": 1,
+    "蓄力动作循环次数": 1,
+    "蚁卵生效持续时间": 1,
+    "转向完等待时间冲刺": 1,
+    "载具发射飞行时间": 1,
+    "钩锁速度（按距离从小到大）": 1,
+    "需瞄准目标时长": 1,
+    "预警持续时间": 1,
+    "额外消耗子弹数": 1
+  },
+  "total_source_occurrences": 86,
+  "version": "v155"
+}

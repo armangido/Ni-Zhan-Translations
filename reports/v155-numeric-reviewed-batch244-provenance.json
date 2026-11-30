@@ -1,0 +1,604 @@
+[
+  {
+    "english": "2;Activation interval",
+    "exact_comment_source": "激活间隔",
+    "method": "curated_parameter_comment",
+    "source": "2;激活间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Ignite BUFF duration",
+    "exact_comment_source": "点燃BUFF持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;点燃BUFF持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Projectile spawn cooldown",
+    "exact_comment_source": "生成射弹CD",
+    "method": "curated_parameter_comment",
+    "source": "2;生成射弹CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;White screen duration",
+    "exact_comment_source": "白屏时间",
+    "method": "curated_parameter_comment",
+    "source": "2;白屏时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Orb accumulation speed 38 stars",
+    "exact_comment_source": "积攒球速度38星",
+    "method": "curated_parameter_comment",
+    "source": "2;积攒球速度38星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Server wait time",
+    "exact_comment_source": "等待服务器时间",
+    "method": "curated_parameter_comment",
+    "source": "2;等待服务器时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Synergy lifetime",
+    "exact_comment_source": "联动的生命周期",
+    "method": "curated_parameter_comment",
+    "source": "2;联动的生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Number of attack cards obtained",
+    "exact_comment_source": "获得攻击牌数量",
+    "method": "curated_parameter_comment",
+    "source": "2;获得攻击牌数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Charge animation loop count",
+    "exact_comment_source": "蓄力动作循环次数",
+    "method": "curated_parameter_comment",
+    "source": "2;蓄力动作循环次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Ant egg active duration",
+    "exact_comment_source": "蚁卵生效持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;蚁卵生效持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Wait time after turning before dash",
+    "exact_comment_source": "转向完等待时间冲刺",
+    "method": "curated_parameter_comment",
+    "source": "2;转向完等待时间冲刺",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Vehicle launch flight time",
+    "exact_comment_source": "载具发射飞行时间",
+    "method": "curated_parameter_comment",
+    "source": "2;载具发射飞行时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Hook speed (ordered by distance from small to large)",
+    "exact_comment_source": "钩锁速度（按距离从小到大）",
+    "method": "curated_parameter_comment",
+    "source": "2;钩锁速度（按距离从小到大）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Required target aim duration",
+    "exact_comment_source": "需瞄准目标时长",
+    "method": "curated_parameter_comment",
+    "source": "2;需瞄准目标时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Warning duration",
+    "exact_comment_source": "预警持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;预警持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Extra ammunition consumed",
+    "exact_comment_source": "额外消耗子弹数",
+    "method": "curated_parameter_comment",
+    "source": "2;额外消耗子弹数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0; Activation animation duration",
+    "exact_comment_source": "激活动画时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0; 激活动画时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;//F skill maximum charge time",
+    "exact_comment_source": "F技能最大蓄力时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;//F技能最大蓄力时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Buff base duration",
+    "exact_comment_source": "Buff的基本持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;Buff的基本持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;V skill total damage-over-time duration",
+    "exact_comment_source": "V技能持续伤害总时长",
+    "method": "curated_parameter_comment",
+    "source": "3.0;V技能持续伤害总时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Throw duration",
+    "exact_comment_source": "丢出去时长",
+    "method": "curated_parameter_comment",
+    "source": "3.0;丢出去时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Split warhead flight time",
+    "exact_comment_source": "分裂弹头飞行时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;分裂弹头飞行时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Spray skill ground duration",
+    "exact_comment_source": "喷射技能地面持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;喷射技能地面持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Power of Revenge gained by crossbow basic attack",
+    "exact_comment_source": "弩枪普攻复仇之力增加的值",
+    "method": "curated_parameter_comment",
+    "source": "3.0;弩枪普攻复仇之力增加的值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Suspension duration",
+    "exact_comment_source": "挂起时长",
+    "method": "curated_parameter_comment",
+    "source": "3.0;挂起时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Puppet movement time",
+    "exact_comment_source": "木偶移动时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;木偶移动时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Ice cone new cooldown after burst",
+    "exact_comment_source": "爆发后冰锥新CD",
+    "method": "curated_parameter_comment",
+    "source": "3.0;爆发后冰锥新CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0;Gods' End skill cooldown increased by 3 seconds",
+    "exact_comment_source": "诸神终焉技能CD时间增加3秒",
+    "method": "curated_parameter_comment",
+    "source": "3.0;诸神终焉技能CD时间增加3秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.1;V key skill surfing duration 2",
+    "exact_comment_source": "V键技能冲浪持续时间2",
+    "method": "curated_parameter_comment",
+    "source": "3.1;V键技能冲浪持续时间2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.36;Laser Gun level 1 damage multiplier",
+    "exact_comment_source": "激光枪1级伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "3.36;激光枪1级伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.3;//Phase transition laser appearance interval",
+    "exact_comment_source": "转阶段激光出现间隔",
+    "method": "curated_parameter_comment",
+    "source": "3.3;//转阶段激光出现间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.3;//Phase five damage coefficient",
+    "exact_comment_source": "阶段五伤害系数",
+    "method": "curated_parameter_comment",
+    "source": "3.3;//阶段五伤害系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.3;V key skill surfing start time 1",
+    "exact_comment_source": "V键技能冲浪开始时间1",
+    "method": "curated_parameter_comment",
+    "source": "3.3;V键技能冲浪开始时间1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.4333;Right-click end delay",
+    "exact_comment_source": "右键结束延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "3.4333;右键结束延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.5;//Shockwave lifetime",
+    "exact_comment_source": "冲击波生命周期",
+    "method": "curated_parameter_comment",
+    "source": "3.5;//冲击波生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.5;//Waterspout missile time",
+    "exact_comment_source": "水龙卷导弹时间",
+    "method": "curated_parameter_comment",
+    "source": "3.5;//水龙卷导弹时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.5;//Auto-aim camera follow speed",
+    "exact_comment_source": "自瞄镜头跟随速度",
+    "method": "curated_parameter_comment",
+    "source": "3.5;//自瞄镜头跟随速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.5;DOT damage area duration",
+    "exact_comment_source": "DOT伤害域持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3.5;DOT伤害域持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.5;Weapon damage increase against ordinary monsters (multiplier)",
+    "exact_comment_source": "武器对小怪增伤（按倍率）",
+    "method": "curated_parameter_comment",
+    "source": "3.5;武器对小怪增伤（按倍率）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.5;Orb accumulation speed 31 stars",
+    "exact_comment_source": "积攒球速度31星",
+    "method": "curated_parameter_comment",
+    "source": "3.5;积攒球速度31星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.75;//Teleport skill delay",
+    "exact_comment_source": "传送技能延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "3.75;//传送技能延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.7;Phase three right platform break time",
+    "exact_comment_source": "三阶段右平台破碎时间",
+    "method": "curated_parameter_comment",
+    "source": "3.7;三阶段右平台破碎时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.7;Phase three left platform break time",
+    "exact_comment_source": "三阶段左平台破碎时间",
+    "method": "curated_parameter_comment",
+    "source": "3.7;三阶段左平台破碎时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Right-click attack half-angle (unused)",
+    "exact_comment_source": "右键攻击半角(没用)",
+    "method": "curated_parameter_comment",
+    "source": "30.0;右键攻击半角(没用)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Reserve ammunition rotation radius",
+    "exact_comment_source": "备弹旋转半径",
+    "method": "curated_parameter_comment",
+    "source": "30.0;备弹旋转半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Shield duration s",
+    "exact_comment_source": "护盾持续时间s",
+    "method": "curated_parameter_comment",
+    "source": "30.0;护盾持续时间s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Starship entry time",
+    "exact_comment_source": "星舰入场时间",
+    "method": "curated_parameter_comment",
+    "source": "30.0;星舰入场时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Red anchor radius increase per instance",
+    "exact_comment_source": "红色船锚每次扩大半径",
+    "method": "curated_parameter_comment",
+    "source": "30.0;红色船锚每次扩大半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Tiger lifetime",
+    "exact_comment_source": "老虎生命周期",
+    "method": "curated_parameter_comment",
+    "source": "30.0;老虎生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Energy projectile self damage",
+    "exact_comment_source": "能量弹对己伤害",
+    "method": "curated_parameter_comment",
+    "source": "30.0;能量弹对己伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Energy fragment flight speed",
+    "exact_comment_source": "能量碎片飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "30.0;能量碎片飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Landing damage",
+    "exact_comment_source": "落地伤害",
+    "method": "curated_parameter_comment",
+    "source": "30.0;落地伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Blue anchor radius change per instance",
+    "exact_comment_source": "蓝色船锚每次半径改变值",
+    "method": "curated_parameter_comment",
+    "source": "30.0;蓝色船锚每次半径改变值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;//Frost tier three_Extreme Cold Field radius",
+    "exact_comment_source": "冰霜三费_极寒力场半径",
+    "method": "curated_parameter_comment",
+    "source": "300.0;//冰霜三费_极寒力场半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;//Corrosion tier three_Dark Erosion Field radius",
+    "exact_comment_source": "腐蚀三费_暗蚀力场半径",
+    "method": "curated_parameter_comment",
+    "source": "300.0;//腐蚀三费_暗蚀力场半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;Rabbit damage radius",
+    "exact_comment_source": "兔子伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "300.0;兔子伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;Damage reduction skill application detection radius",
+    "exact_comment_source": "减伤技能添加检测半径",
+    "method": "curated_parameter_comment",
+    "source": "300.0;减伤技能添加检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;Boomerang initial speed",
+    "exact_comment_source": "回旋镖初速度",
+    "method": "curated_parameter_comment",
+    "source": "300.0;回旋镖初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;Boomerang acceleration",
+    "exact_comment_source": "回旋镖加速度",
+    "method": "curated_parameter_comment",
+    "source": "300.0;回旋镖加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;Hover upward speed (upward force)",
+    "exact_comment_source": "滞空向上速度（向上的推力）",
+    "method": "curated_parameter_comment",
+    "source": "300.0;滞空向上速度（向上的推力）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;Chain lightning target-lock radius",
+    "exact_comment_source": "闪电链锁敌半径",
+    "method": "curated_parameter_comment",
+    "source": "300.0;闪电链锁敌半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000.0;V key energy ray distance",
+    "exact_comment_source": "V键能量射线距离",
+    "method": "curated_parameter_comment",
+    "source": "3000.0;V键能量射线距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000.0;Blue anchor explosion damage",
+    "exact_comment_source": "蓝色船锚爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000.0;蓝色船锚爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300000.0;V key AOE damage",
+    "exact_comment_source": "V键AOE伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300000.0;V键AOE伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000000;//Turret 1 energy damage",
+    "exact_comment_source": "炮台1能量伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000000;//炮台1能量伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000000;//Sacrifice enhanced shield health",
+    "exact_comment_source": "献祭强化护罩血量",
+    "method": "curated_parameter_comment",
+    "source": "3000000;//献祭强化护罩血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000000;Colossus Axe critical damage",
+    "exact_comment_source": "巨神斧暴击伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000000;巨神斧暴击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000000;Synergy damage",
+    "exact_comment_source": "联动伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000000;联动伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000000;Synergy skill damage",
+    "exact_comment_source": "联动技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000000;联动技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300000;Charge attack interruption health",
+    "exact_comment_source": "充能攻击中断血量",
+    "method": "curated_parameter_comment",
+    "source": "300000;充能攻击中断血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;//V skill enhanced bullet explosion damage",
+    "exact_comment_source": "V技能强化子弹爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;//V技能强化子弹爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;//Large lightning orb damage to directly contacted monsters",
+    "exact_comment_source": "大雷球对于直接接触的怪物伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;//大雷球对于直接接触的怪物伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;//Extra damage per Thunderstorm Paralysis stack",
+    "exact_comment_source": "每层雷暴麻痹的额外伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;//每层雷暴麻痹的额外伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;//Thunderstorm damage",
+    "exact_comment_source": "雷暴伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;//雷暴伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;41 stars",
+    "exact_comment_source": "41星",
+    "method": "curated_parameter_comment",
+    "source": "30000;41星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Buff1 monster health+",
+    "exact_comment_source": "Buff1怪物血量+",
+    "method": "curated_parameter_comment",
+    "source": "30000;Buff1怪物血量+",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Buff2 monster health-",
+    "exact_comment_source": "Buff2怪物血量-",
+    "method": "curated_parameter_comment",
+    "source": "30000;Buff2怪物血量-",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Freezing wave ice storm damage",
+    "exact_comment_source": "冰冻浪头冰暴伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;冰冻浪头冰暴伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Right-click warhead explosion damage",
+    "exact_comment_source": "右键弹头爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;右键弹头爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Burn damage",
+    "exact_comment_source": "灼伤伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;灼伤伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Blast flame damage",
+    "exact_comment_source": "爆焰伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;爆焰伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Rage form laser damage",
+    "exact_comment_source": "狂暴形态激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;狂暴形态激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Red anchor attack damage",
+    "exact_comment_source": "红色船锚攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;红色船锚攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Lena fixed damage",
+    "exact_comment_source": "莱娜固定伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;莱娜固定伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000;Black hole stage three explosion damage",
+    "exact_comment_source": "黑洞三阶爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;黑洞三阶爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000; Maximum dash distance",
+    "exact_comment_source": "最大冲刺距离",
+    "method": "curated_parameter_comment",
+    "source": "3000; 最大冲刺距离",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1225,3 +1225,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **804** exact numeric parameter sources (804 occurrences). The original queue has **9,797 accepted / 9,960 remaining**, including 97 format holds. See `reports/v155-review-batch239-coverage.json`.
 - Independent comparisons found exactly 81, 81, 76, 71, 84, 87, 81, 82, 83 and 78 staged line changes in the ten batches, preserving numeric parameters. All 382 TGame originals round-tripped during packing; all 221 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch239-20261130/`, uninstalled and not gameplay tested.
+
+## Batches 240–244 — numeric parameter comments (30 November 2026)
+
+- Reviewed **425** exact numeric parameter sources (425 occurrences). The original queue has **10,222 accepted / 9,535 remaining**, including 97 format holds. See `reports/v155-review-batch244-coverage.json`.
+- Independent comparisons found exactly 88, 85, 87, 79 and 86 staged line changes in the five batches, preserving numeric parameters. All 382 TGame originals round-tripped during packing; all 221 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch244-20261130/`, uninstalled and not gameplay tested.
