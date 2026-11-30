@@ -1,0 +1,107 @@
+[
+  {
+    "english": "PVE form: Flexible blade whip. Gain weapon-switch speed and life steal buffs; light attacks strike horizontally in an area, and heavy attacks slash vertically directly ahead. Space-Time Transit: Throw the whip blade to bind an enemy and open a space-time tunnel that carries it through for mutation.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "PVE形态：软刃鞭，获得切枪加速及吸血buff；轻击造成横向水平范围攻击，重击造成正前方纵向劈砍伤害；时空穿梭：甩出鞭刃缠绕敌人并打开时空隧道使其穿梭异化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Active skill [Phantom Foam], activated with T+2: Summon the sealed memories within the little jellyfish onto the battlefield to attack the target with explosive damage. Also grants a Tianyao set weapon damage bonus for 10s.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主动技能【幻沫】T+2释放：将小水母中禁锢的尘封记忆召唤到战场中发动技能，对目标造成爆炸伤害。并且提供持续10s的天耀套武器增伤效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Monsters affected by the “Light Flash” debuff for more than 4 seconds also trigger “Light Flash” on death. Light ball generation interval -0.5 seconds; every 6 “Light Flash” triggers remove 1 Dark Debuff stack. Active in: Abyss Hunting Grounds (including Abyssal Realm).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受“光闪”负面效果影响超过4秒的怪物在死亡时也会触发“光闪”，生成光球的间隔-0.5秒，每触发6次“光闪”，减少1层暗Debuff。生效模式:深渊猎场(含深渊秘境)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Monsters affected by the “Thunder Burst” debuff for more than 4 seconds trigger “Thunder Burst” (2 stacks) on death. Gain stackable “Thunder Shield”, up to 3 stacks; each increases the damage multiplier by 1%, up to 3% increased damage. Active in: Abyssal Realm.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受“雷爆”负面效果影响超过4秒的怪物在死亡时会触发“雷爆”（2层）。可获得“雷护之盾”叠层效果，最多可叠加3层，每层提升1%伤害倍率，最高可获得3%增伤。生效模式：深渊秘境",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Set effect: During T+6, every 5 foxfire balls fired reduce the T+6 active skill cooldown by 1 second and display the Fire Spirit. Foxfire ball generation interval is reduced by another 1 second. Active in: Abyssal Realm.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "套装效果：T+6持续期间，每打出5发狐火球为T+6主动技能减少1秒冷却时间并获得火之精灵灵影展示；生成狐火球的间隔再减少1秒。生效模式：深渊秘境",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Set effect: Breaking an elemental shield immediately triggers “Blazing Burst”. Foxfire ball attack attributes improve, firing chance increases to 50%, and up to 4 foxfire balls can be stored. Active in: Abyssal Realm.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "套装效果：击破元素护盾会立即触发“爆焰”效果；狐火球攻击属性全面提升，发射概率提升至50%，狐火球存储数量最多4个。生效模式：深渊秘境",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Set effect: Monsters affected by the Blazing Burst debuff for more than 4 seconds also trigger Blazing Burst on death. Fire elemental shield maximum stacks increase to 3, each increasing the damage multiplier. Active in: Abyssal Realm.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "套装效果：受爆焰负面效果影响超过4秒的怪物在死亡时也会触发爆焰；火元素防护盾最大叠加层数提升至3层，每层提升一定伤害倍率。生效模式：深渊秘境",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Set effect: Every 5 Explosive Fireball triggers cause an additional “Blazing Burst” at the impact point, dealing fire damage over a wide area and burning monsters within it. Burn lasts 5 seconds and deals continuous fire damage each second; later Blazing Bursts refresh its duration. Active in: all Hunting Grounds (including seasonal modes).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "套装效果：每触发5次爆燃火球后，会在命中点额外触发“爆焰“，造成大范围火系伤害并使范围内怪物进入灼伤状态，灼伤持续5秒并每秒受到持续火系伤害。灼伤状态可被后续爆焰刷新持续时间。生效模式：全猎场（含赛季）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Set effect: Burn inflicted by Blazing Burst stacks up to 5 times. Each stack increases subsequent damage the monster takes from the Fire Fox set; this extra damage depends on Burning Sky Curse stacks. Active in: Abyssal Realm.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "套装效果：爆焰造成的灼伤负面效果最多可叠加5层，每层使怪物后续受到来自火狐焚天套装的伤害额外增加，该额外伤害受焚天咒层数影响。生效模式：深渊秘境",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Set effect: On entering a match, foxfire balls form around the spirit every 4 seconds, up to 2. When the player damages a monster, there is a 30% chance generated foxfire balls fly toward it and fire Explosive Fireballs that deal splash damage on hit. Active in: all Hunting Grounds (including seasonal modes).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "套装效果：进入对战后，会在精灵位置生成狐火球围绕。狐火球生成间隔4秒，数量最多2个。在玩家对怪物造成伤害时有一定概率30%已生成的狐火球会飞向目标并发射爆燃火球，命中后造成小范围溅射伤害。生效模式：全猎场（含赛季）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At full health, the next healing item increases maximum health for this match by the amount exceeding current maximum health, up to $SkillValue$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "当你满血时，下一次使用道具恢复的血量中，超过当前血量最大值的部分将在本局中一次性提高血量上限，最高提升上限为$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After hovering, move in any direction. The “Stargazing” system adds player control to automatic cruising, allowing the “Airborne” armor to move slowly forward, backward, left and right while airborne.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "悬停于空中后，可移动方向。在开启“观星”系统的自动巡航功能基础上进一步添加用户输入权限。“凌空”战甲在滞空状态时可进行前后左右缓慢移动",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In combat, gain a stacking damage increase every 25 seconds, up to 3 stacks. Each stack provides 2% increased damage for 30 seconds; adding a stack refreshes the duration. Switching weapons clears all damage increases from this engraving.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战斗中每25秒获得可叠加的伤害增加，最高3层，每层提供2%的伤害增加，持续30秒，叠加层数刷新持续时间。切换武器时清空所有这个刻痕带来伤害增加效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "During combat, player damage is converted into energy and stored in the War Stomp reservoir. When full, release a shockwave once per second with gradually increasing damage and range for 6 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战斗中，玩家造成的伤害将转化为能量，存入「战争践踏储能池」。当能量充满后，每秒释放一次震荡冲击波，伤害与范围逐步提升，持续 6 秒。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate the Sky Kun Laser Cannon right-click attack to send a fan-shaped high-energy water wave forward. After moving slowly for a time, it forms a circular ground area that deals continuous damage. The wave pushes minor monsters back until it stops; hitting an obstacle immediately creates the circular damage area.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活天鲲激光炮右键攻击，扇形高能水波冲击，缓慢前行一段时间后会在地面形成一个圆形范围伤害区域，持续造成伤害；扇形水波冲击会对小怪产生推后效果，直到水波前行停止，触碰到障碍则水波冲击直接形成圆形伤害区域",
+    "source_occurrences_in_v155": 2
+  }
+]

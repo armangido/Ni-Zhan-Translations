@@ -1,0 +1,464 @@
+[
+  {
+    "english": "0.5;Combo count screen effect horizontal position ratio (left is 0, right is 1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;Combo次数屏幕特效位置宽屏幕占比(左边为0，右边为1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Combo count screen effect vertical position ratio (top is 0, bottom is 1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.6;Combo次数屏幕特效位置高屏幕占比(上边为0，下边为1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Cosine of half the maximum horizontal enemy-search deviation angle>>>>>>> .r75319",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.8;寻敌最大水平方向偏向角的一半的cos值>>>>>>> .r75319",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;/Damage delay measured from crystal appearance; must exceed warning area delay",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.5;/伤害延迟 从出现晶石开始算 必须比警示区延迟时间长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16500;14 stars",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "16500;14星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180.0f;Fuxi",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "180.0f;伏羲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180.0f;Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "180.0f;卡牌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180.0f;Crystal Device back accessory phase one healing effect trigger CD",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "180.0f;晶石装置背饰一阶段回血效果触发的CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Player movement speed in tornado (calculated differently from missile speed; same value produces different speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1800;龙卷风内玩家移动速度(和导弹速度计算方式不同同样值不同速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Minimum per-frame movement check for stationary state (movement below this value does not interrupt healing check)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;没移动的每帧最小判定（每帧移动小于该值则不打断回血判定）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Soul Devour extra movement speed duration from consuming soul balls level 1 (added directly to original movement speed duration)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;食髓知味吃灵魂球额外增加移速持续时间1级(直接加在原来的移速持续时间上)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0f; Stun duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2.0f; 眩晕时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.1f;Sword Dance Storm lifetime, currently unused",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2.1f;剑舞风暴生命周期 暂时没用到",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;Synergy health-to-shield conversion ratio; multiplicative, x health becomes 3x shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2.5;联动生命值护盾转换比例 乘法计算 即x 生命转3x护盾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5f;Sword Dance lifetime, currently unused",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2.5f;剑舞生命周期 暂时没用到",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.f;Rotation time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2.f;旋转时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200.0f;Damage object width",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200.0f;伤害体宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Fortune Tycoon - up to 2000 gold per Tower Defense match",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;大富翁-塔防单局最高可得2000金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Bracelet bonus starting gold (Tower Defense)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2000;手环增加的初始金币(塔防)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Two-piece set, starting health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200;二件套，初始血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20; Blood Burst damage reduction percentage while casting",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20; 血液迸发施法时减伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Recovery amount",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;回复量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Rewind CD",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;回溯CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Fixed life steal amount",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;固定吸血值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Seconds needed to accumulate one",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;多少秒积攒一个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Orochi vehicle luck increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;大蛇载具增加幸运值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Angel Mark health increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;天使印记增加血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Clear train corrosion after delay",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;延迟后清除列车侵蚀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Health restored per second when healing begins",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;开始回血时每秒恢复的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Water wall rotation speed (50 means 1S changes 50 degrees)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;水墙旋转速度(50相当于1S改变50度)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Eternal Spear activates at 80 electricity (reduced by 20)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "20;永恒之枪80点电力值就可激活(减少了20点)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25.f;Dragon bracelet health increase per stack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "25.f;龙手环每层增加的生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Vermilion Bird starting gold increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2500;朱雀增加初始金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;White Tiger starting gold increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2500;白虎增加初始金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;When two players wearing male and female couple bracelets are less than 3m apart, a light magpie flies between their bracelets.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "256;佩戴男女情侣手环的两个玩家距离小于3m时，会触发光喜鹊在两人手环间飞来飞去。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Kan trigram healing shared with teammates",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "25;坎卦分享队友回血值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Egyptian Empress affects damage reduction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2;埃及艳后影响受伤减免",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Queen affects life steal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2;女王影响生命偷取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Little Overlord Salamander health increase multiplier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2;小霸王蝾螈血量增加倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Long Nether Lamp soul lamp extra duration level 1 (added directly to original duration)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2;长冥之灯魂灯额外持续时间1级(直接加在原来的持续时间上)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2f;Kill elemental monster to gain 200% weapon damage increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2f;击杀元素怪 获得200%武器增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0f; Slow duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3.0f; 减速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0f; Water emergence time (seconds after player burns before water appears)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3.0f; 出水时间(玩家灼烧后多少秒开始出水)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.0f;Damage area duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3.0f;伤害域持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.1f;Vibration wave duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3.1f;振动波持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.f;Dragon and Phoenix Power health increase per stack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30.f;龙凤之力每层增加的生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0f;Damage object length",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300.0f;伤害体长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000.0f; Active skill damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30000.0f; 主动技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Health recovered per second",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30;每秒回复的血量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Mark countdown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30;烙印倒计时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Health multiplier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30;血量倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Soul Flow reduces soul lamp CD (cannot be below SoulLightSpawnTime)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3;魂引千流减魂灯CD(不能低于SoulLightSpawnTime)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Monsters affected by Flash debuff for over 4 seconds also trigger Flash on death, 35 stars",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4;受光闪负面效果影响超过4秒的怪物在死亡时也会触发光闪35星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0f;Damage area damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "500.0f;伤害域伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0f;Target detection area width",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "500.0f;目标判定区域宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0f;Target detection area length",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "500.0f;目标判定区域长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Air wall explosion push force on already airborne minor monsters (do not change unless the effect looks wrong)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "500;空气墙爆炸产生的对已经浮起的小怪推力的大小（除非表现不好否则不建议修改）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Kan trigram healing amount",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "50;坎卦回血值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Phoenix bracelet maximum stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5;凤手环的最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Thousand Souls extra drop chance on kill level 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5;千魂万引击杀额外掉落概率1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Dragon bracelet maximum stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5;龙手环的最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.4f;Spawned Queen main body lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "6.4f;生成女王本体生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60.f;Bind duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "60.f;禁锢时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;1 minute increases maximum health by 20",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "60;1分钟增加20点血量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Thousand Souls extra drop chance on kill level 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "8;千魂万引击杀额外掉落概率2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Thunder Pool split count",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "8;雷泽分裂数量",
+    "source_occurrences_in_v155": 1
+  }
+]

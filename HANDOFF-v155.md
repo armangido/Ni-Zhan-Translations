@@ -3,17 +3,17 @@
 ## Current checkpoint — 30 November 2026
 
 The current branch is `translation/v155-framework`; the latest checkpoint is
-batch 544. The design and step list below are the original
+batch 580. The design and step list below are the original
 27 November handoff, not the current progress. Read `PROGRESS-v155.md` from
 its end and the current-status section of `README.md` before continuing.
 
-- The original review queue has 14,819 accepted sources and 4,938 remaining,
+- The original review queue has 15,346 accepted sources and 4,411 remaining,
   including 72 strict-format holds. Context-specific structured-field reviews
   are additional work and do not necessarily change that queue count.
 - The latest verified private, uninstalled package is
-  `local/v155-f4-private-packed-batch544-20261130/`. It contains 224 TGame and
-  four Engine outputs. Batch 544 verified 382 TGame original roundtrips and
-  all 224 TGame packed outputs; the four Engine outputs were copied and hash-checked against batch 511. The reviewed UI messages in batches 206, 208, 209
+  `local/v155-f4-private-packed-batch580-20261130/`. It contains 224 TGame and
+  four Engine outputs. Batch 580 verified 382 TGame original roundtrips and
+  all 224 TGame packed outputs; the four Engine outputs were copied and hash-checked against batch 544. The reviewed UI messages in batches 206, 208, 209
   214 and 229 are not staged by the current writers. No in-game validation is recorded.
 - Continue reviewing exact source text and its context, preserving runtime
   identifiers, format tokens and numeric meaning. Review the 72 format holds

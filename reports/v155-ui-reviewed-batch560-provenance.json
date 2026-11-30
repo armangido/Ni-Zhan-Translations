@@ -1,0 +1,485 @@
+[
+  {
+    "english": "0.012f;Dragon and Phoenix Power damage increase per stack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.012f;龙凤之力每层增加的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.012f;Dragon and Phoenix Power movement speed increase per stack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.012f;龙凤之力每层增加的移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01f;Phoenix bracelet movement speed increase per stack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.01f;凤手环每层增加的移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.04;;Extra damage chance upgrade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.04;;额外伤害概率升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.06f;;6% maximum health damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.06f;;6%最大血量伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.0;Behind-target dot product threshold (default 0 treats the 180° behind Victim as behind; 0.5 narrows the angle to 120°)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.0;背后判断阈值点积（默认0，表示Victim后方180°范围内均视为背后；调为0.5可收紧为120°夹角）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Worldview bracelet maximum extra money ratio",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.15;世界观手链额外金钱最大比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Soul Devour extra healing from consuming soul balls level 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.15;食髓知味吃灵魂球额外增加回血3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Crystal Device back accessory phase one healing amount ratio per activation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1;晶石装置背饰一阶段单次恢复生命的数值比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Soul Devour extra healing from consuming soul balls level 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1;食髓知味吃灵魂球额外增加回血2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1f;Damage vulnerability",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f;易伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1f;Machine gun maximum bonus (150%); lower values increase fire rate. Example: 0.4 gives maximum fire rate 160%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f;机枪最高加成 (150%) 值越小射速越快 例子：0.4最高射速就是160%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.28f;Delayed damage time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.28f;延时伤害时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Crystal Device back accessory phase one attack healing trigger health ratio",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.2;晶石装置背饰一阶段攻回血的触发血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2f;Machine gun speed increase multiplier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.2f;机枪增速倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.35;!!!This value is the falloff coefficient for the second target penetrated",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.35;!!!此数值为穿透的第二个目标的衰减系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3f; Damage area damage frequency",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.3f; 伤害域伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5f;Pounce instant-kill stop time after each jump",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5f;扑杀直死每次跳跃完停止时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5f;Synergy damage delay to match the visual effect",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5f;联动伤害延时，为了和特效能对的上",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5f;Damage ratio, xx% of player maximum health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5f;造成伤害比例，占玩家最大生命值的xx%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;BOSS swimming dash speed; animation duration originally 0.7S when changed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.7;BOSS游动冲刺速度，更改动作播放时长原时长0.7S",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7f; Deceleration rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.7f; 减速速率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.8f;Slow ratio        original speed*x",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.8f;减速比例        原速度*x",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;Test whether on target map; 1 means TGAD42Game, set to 0 after testing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0;测试用是否处于目标地图，1为处于TGAD42Game，测试结束改为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.01f;Gain 1% movement speed while primary/secondary weapon is equipped",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.01f;当前装备主武器/副武器时，获得1%的移速增幅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.02f;Gain 2% movement speed while melee/throwable weapon is equipped",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.02f;当前装备近战武器/投掷武器时，获得2%的移速增幅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Freeze duration (keep consistent with IceSpike.FreezeDuration)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0;冰冻持续时长(与IceSpike.FreezeDuration保持一致)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0f;   Damage frequency",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0f;   伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0f; Missile launch delay (animation)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0f; 发射导弹延后时间(动画)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0f; Stun duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0f; 眩晕时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0f;Boss slow duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0f;Boss减速时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.34;Magnetic bomb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.34;磁吸炸弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Third-stage Vengeance Power passive shark lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.0;复仇之力三段被动鲨鱼生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0f;   Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.0f;   伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0f; Freezing projectile freeze duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.0f; 冰冻弹冰冻时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0f; Rock wall disappearance time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.0f; 岩石墙消失时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0f; Stone pillar disappearance time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.0f; 石柱消失时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0f;Boomerang lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.0f;回旋镖生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100.0f;Right-click blade wave damage box width",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100.0f;右键刀波伤害盒宽",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100.0f;Position to spawn the Queen's main body",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100.0f;生成女王本体的位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100.0f;Target detection distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100.0f;目标判定距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100.0f;Default target distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100.0f;默认目标距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000.0;Third-stage Vengeance Power passive shark enemy search radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000.0;复仇之力三段被动鲨鱼寻敌半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000.0f; Damage box radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000.0f; 伤害盒子半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000.0f; Damage box height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000.0f; 伤害盒子高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000.0f; Allowed error on reaching explosion point",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10000.0f; 到达爆炸点的容许误差",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; Trap trigger radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100; 陷阱触发半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Player health checked and set when using second-stage V (Sacrifice)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;二段V(献祭)使用时判定和设置的玩家血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Azure Dragon Soul forward offset",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;苍龙之魂前方偏移量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Kills required for first-stage Vengeance Power to trigger AOE during second-stage V (Sacrifice) (integer)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;二段V(献祭)期间一段复仇之力触发AOE的杀敌数量(整数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Thousand Souls extra drop chance on kill level 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;千魂万引击杀额外掉落概率3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Backlash random ratio (if backlash is 10%, enslavement is 90%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;反噬随机比率（如果反噬出现10%,那奴役就是90%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13000.0f; Passive skill damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13000.0f; 被动技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1300;！！！Four dragons' speed; do not adjust casually as effects will break; code must be changed to match speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1300;！！！四龙速度，不可随意调整，会导致特效异常，需要程序根据速度改代码来配合效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "14500;;Damage value, Leopard Girl direct attack damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "14500;;伤害值豹女直接的攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0f;Crystal Device back accessory phase one attack healing duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "15.0f;晶石装置背饰一阶段攻回血的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0f;Energy ball hold time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "15.0f;能量球持有时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "150.0f;Damage object height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150.0f;伤害体高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150.0f;Right-click blade wave damage box length",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150.0f;右键刀波伤害盒长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "15000;;Damage value, Leopard Girl direct attack damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "15000;;伤害值豹女直接的攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Overlimit accumulation count cap (Taiyi apparition accumulates overlimit and count stops increasing when reached)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150;超限累计计数上限(到达后太一虚影超限累计,且计数不再增加)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0f;Right-click blade wave duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2.0f;右键刀波持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2.0f;Use this value if a bug occurs later; currently unused",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "2.0f;这个值如果以后有bug再用 目前没用到",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200.0f;Right-click blade wave damage box height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200.0f;右键刀波伤害盒高",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4.5;Phase two time limit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4.5;二阶段限制时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Tracking acceleration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5;踪加速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "6.0;Phase one turning acceleration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "6.0;第一阶段转向加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "6.5;Phase one time limit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "6.5;一阶段限制时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "60;Wingman lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "60;僚机声明周期",
+    "source_occurrences_in_v155": 3
+  }
+]

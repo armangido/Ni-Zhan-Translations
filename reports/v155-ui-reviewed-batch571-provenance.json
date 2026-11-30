@@ -1,0 +1,1450 @@
+[
+  {
+    "english": "Knockback Distance:(+150~160) \\nStun Duration:(+2.1~3.1)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "击退距离:(+150~160) \\n眩晕时长:(+2.1~3.1)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Knockback Distance:(+150~200)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "击退距离:(+150~200)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Knockback Distance:(+160)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "击退距离:(+160)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Knockback Distance:(+50~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "击退距离:(+50~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Knockback Distance:(160)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "击退距离:(160)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Blade Wave Storm:(+1) \\nSky-Shaking Blade:(+1500)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "刀波暴风:(+1) \\n刀威震天:(+1500)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Blade Wave Storm:(+1~3) \\nSky-Shaking Blade:(+100~1500)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "刀波暴风:(+1~3) \\n刀威震天:(+100~1500)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Transformation Energy Cost:(-100~300)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "变身能耗:(-100~300)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Transformation Energy Cost:(-1100~1500)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "变身能耗:(-1100~1500)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Transformation Energy Cost:(-1200)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "变身能耗:(-1200)",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Transformation Energy Cost:(-400~700)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "变身能耗:(-400~700)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Transformation Energy Cost:(-800~1000)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "变身能耗:(-800~1000)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Transformation Energy Cost:(-850)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "变身能耗:(-850)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Energy Cost:(-10~40)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射能耗:(-10~40)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Energy Cost:(-50~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射能耗:(-50~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Energy Cost:(-50~76) \\nJet Height:(+71~86)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射能耗:(-50~76) \\n喷射高度:(+71~86)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Height:(+50) \\nFlight Speed:(+50)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射高度:(+50) \\n飞行速度:(+50)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Height:(+50~60)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射高度:(+50~60)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Height:(+52~60) \\nFlight Speed:(+42~50)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射高度:(+52~60) \\n飞行速度:(+42~50)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Height:(+61~70)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射高度:(+61~70)",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Height:(+71~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射高度:(+71~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Height:(+71~90) \\nJet Energy Cost:(-54~80)\\nDive Energy Cost:(-50~70)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射高度:(+71~90) \\n喷射能耗:(-54~80)\\n坠击能耗:(-50~70)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Height:(+72~80) \\nFlight Speed:(+52~60)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射高度:(+72~80) \\n飞行速度:(+52~60)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Jet Height:(+90)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "喷射高度:(+90)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Recovery Start:(-0.1~0.6)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "回复启动:(-0.1~0.6)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Recovery Start:(-0.7~1.2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "回复启动:(-0.7~1.2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Recovery Start:(-1.3~2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "回复启动:(-1.3~2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Recovery Start:(-2.1~3)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "回复启动:(-2.1~3)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Recovery Start:(-2.2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "回复启动:(-2.2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Dive Energy Cost:(-10~40)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "坠击能耗:(-10~40)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Dive Energy Cost:(-50~70) \\nJet Energy Cost:(-54~80)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "坠击能耗:(-50~70) \\n喷射能耗:(-54~80)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Dive Energy Cost:(-50~80)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "坠击能耗:(-50~80)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Dive Energy Cost:(-75)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "坠击能耗:(-75)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Dive Impact Range:(+100~150)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "坠击范围:(+100~150)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Dive Impact Range:(+50~90)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "坠击范围:(+50~90)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Guardian Light:(+0.01~0.1) \\nEndless Time:(+1~3)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "守护之光:(+0.01~0.1) \\n无尽时光:(+1~3)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Guardian Light:(+0.1) \\nEndless Time:(+2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "守护之光:(+0.1) \\n无尽时光:(+2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Enhanced Health:(+160~180) \\nEnhanced Shield:(+20~60) \\nEnhanced Charge:(+20~60)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "强化生命:(+160~180) \\n强化护盾:(+20~60) \\n强化充能:(+20~60)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Enhanced Health:(+180~200) \\nEnhanced Shield:(+80~100) \\nEnhanced Charge:(+80~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "强化生命:(+180~200) \\n强化护盾:(+80~100) \\n强化充能:(+80~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Enhanced Health:(+185) \\nEnhanced Shield:(+85) \\nEnhanced Charge:(+85)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "强化生命:(+185) \\n强化护盾:(+85) \\n强化充能:(+85)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Enhanced Health:(+190) \\nEnhanced Shield:(+90) \\nEnhanced Charge:(+90) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "强化生命:(+190) \\n强化护盾:(+90) \\n强化充能:(+90) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Energy Cost:(-10~50)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停能耗:(-10~50)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Energy Cost:(-60~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停能耗:(-60~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+10~50)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+10~50)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+52~60) \\nJet Height:(+52~60)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+52~60) \\n喷射高度:(+52~60)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+52~60) \\nFlight Speed:(+42~50)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+52~60) \\n飞行速度:(+42~50)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+56) \\nJet Height:(+56)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+56) \\n喷射高度:(+56)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+56) \\nFlight Speed:(+46)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+56) \\n飞行速度:(+46)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+60~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+60~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+60~70) \\nHover Energy Cost:(-60~80)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+60~70) \\n悬停能耗:(-60~80)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+72~80) \\nJet Height:(+72~80)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+72~80) \\n喷射高度:(+72~80)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+72~80) \\nFlight Speed:(+52~60)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+72~80) \\n飞行速度:(+52~60)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+76) \\nJet Height:(+76)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+76) \\n喷射高度:(+76)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+76) \\nFlight Speed:(+56)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+76) \\n飞行速度:(+56)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Hover Height:(+85)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "悬停高度:(+85)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Shield:(+10~30)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾上限:(+10~30)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Shield:(+35~50)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾上限:(+35~50)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Shield:(+55~80)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾上限:(+55~80)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Shield:(+85)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾上限:(+85)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Shield:(+90~110)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾上限:(+90~110)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Shield Cooldown:(-0.05~0.3)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾冷却:(-0.05~0.3)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Shield Cooldown:(-0.4~0.7)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾冷却:(-0.4~0.7)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Shield Cooldown:(-0.8~1.3)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾冷却:(-0.8~1.3)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Shield Cooldown:(-1.5~2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾冷却:(-1.5~2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Shield Enhancement:(+150~180) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾增强:(+150~180) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Shield Enhancement:(+260~300) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾增强:(+260~300) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Shield Enhancement:(+280)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "护盾增强:(+280)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Sky-Severing Slash:(+2000)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "断空斩击:(+2000)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Sky-Severing Slash:(+500~2500) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "断空斩击:(+500~2500) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Endless Time:(+1~2) \\nGale Dash:(+1~2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "无尽时光:(+1~2) \\n疾风突进:(+1~2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Endless Time:(+2) \\nGale Dash:(+2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "无尽时光:(+2) \\n疾风突进:(+2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Position Duration:(+0.1~0.5) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "星位周期:(+0.1~0.5) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Position Duration:(+0.6~1.5) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "星位周期:(+0.6~1.5) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Position Duration:(+1.6~2) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "星位周期:(+1.6~2) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Position Duration:(+2.1~3) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "星位周期:(+2.1~3) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Block Enhancement:(+1.1~1.5) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "格挡增强:(+1.1~1.5) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Block Enhancement:(+1.6~2) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "格挡增强:(+1.6~2) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Block Enhancement:(+1.8)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "格挡增强:(+1.8)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Star Point Charge:(-0.2~-0.1) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星充能:(-0.2~-0.1) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Charge:(-0.5~-0.3) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星充能:(-0.5~-0.3) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Charge:(-0.7~-0.7) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星充能:(-0.7~-0.7) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Charge:(-1~-0.6) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星充能:(-1~-0.6) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Stacks:(+1) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星层数:(+1) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Stacks:(+1) \\nStar Position Duration:(+0.6~1.5)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星层数:(+1) \\n星位周期:(+0.6~1.5)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Stacks:(+1) \\nStar Position Duration:(+1.6~2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星层数:(+1) \\n星位周期:(+1.6~2)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Stacks:(+1) \\nStar Position Duration:(+2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星层数:(+1) \\n星位周期:(+2)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Stacks:(+2) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星层数:(+2) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Stacks:(+2) \\nStar Position Duration:(+2.1~3)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星层数:(+2) \\n星位周期:(+2.1~3)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Star Point Stacks:(+2) \\nStar Position Duration:(+2.5)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "点星层数:(+2) \\n星位周期:(+2.5)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Max Health:(+100~150)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命上限:(+100~150)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Health:(+160~200)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命上限:(+160~200)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Health:(+220~300)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命上限:(+220~300)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Health:(+220~380) \\nMax Shield:(+55~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命上限:(+220~380) \\n护盾上限:(+55~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Health:(+280)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命上限:(+280)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Health:(+330)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命上限:(+330)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Health:(+350~450)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命上限:(+350~450)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Health Recovery:(+11~20)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命回复:(+11~20)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Health Recovery:(+1~10)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命回复:(+1~10)",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Health Recovery:(+21~35)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命回复:(+21~35)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Health Recovery:(+25~40) \\nShield Cooldown:(-1.2~1.8)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命回复:(+25~40) \\n护盾冷却:(-1.2~1.8)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Health Recovery:(+40)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "生命回复:(+40)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Lightning Dash:(+0.05~0.2) \\nGale Dash:(+1~2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "电掣穿梭:(+0.05~0.2) \\n疾风突进:(+1~2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Lightning Dash:(+0.05~0.25) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "电掣穿梭:(+0.05~0.25) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Lightning Dash:(+0.1) \\nGale Dash:(+1)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "电掣穿梭:(+0.1) \\n疾风突进:(+1)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Gale Dash:(+1~3)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "疾风突进:(+1~3)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Stun Duration:(+1~2)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "眩晕时长:(+1~2)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Stun Duration:(+2.1~4)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "眩晕时长:(+2.1~4)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Dragon Blessing Charge:(+0.1~1) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑充能:(+0.1~1) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Charge:(+1.1~2) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑充能:(+1.1~2) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Charge:(+2.1~3.5) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑充能:(+2.1~3.5) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Charge:(+3) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑充能:(+3) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Charge:(+3.6~5) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑充能:(+3.6~5) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Charge:(-4)\\nDragon Blessing Reduction:(+0.06)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑充能:(-4)\\n神佑减免:(+0.06)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Reduction:(+0.01~0.02) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑减免:(+0.01~0.02) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Reduction:(+0.03~0.04) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑减免:(+0.03~0.04) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Reduction:(+0.05~0.06) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑减免:(+0.05~0.06) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Reduction:(+0.07~0.1) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑减免:(+0.07~0.1) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Blessing Stacks:(+1) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神佑层数:(+1) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Charge:(-0.006~-0.001) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速充能:(-0.006~-0.001) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Charge:(-0.02~-0.013) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速充能:(-0.02~-0.013) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Charge:(-0.03~-0.021) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速充能:(-0.03~-0.021) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Charge:(-0.07~-0.012) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速充能:(-0.07~-0.012) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Stacks:(+0.1~1) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速层数:(+0.1~1) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Stacks:(+1.1~2) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速层数:(+1.1~2) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Stacks:(+2.1~3) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速层数:(+2.1~3) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Stacks:(+3.1~4) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速层数:(+3.1~4) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Decay:(+0.01~0.02) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速衰减:(+0.01~0.02) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Decay:(+0.03~0.04) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速衰减:(+0.03~0.04) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Decay:(+0.05~0.08) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速衰减:(+0.05~0.08) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Decay:(+0.09~0.12) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速衰减:(+0.09~0.12) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Dragon Speed Decay:(+0.1) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "神速衰减:(+0.1) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-0.7~-0.1) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-0.7~-0.1) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-1.5~-0.8) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-1.5~-0.8) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-1.5~-0.8) \\nStar Point Charge:(-0.2~-0.1)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-1.5~-0.8) \\n点星充能:(-0.2~-0.1)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-2.2) \\nStar Point Charge:(-0.4)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-2.2) \\n点星充能:(-0.4)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-2.5~-1.6) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-2.5~-1.6) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-2.5~-1.6) \\nStar Point Charge:(-0.5~-0.3)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-2.5~-1.6) \\n点星充能:(-0.5~-0.3)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-3) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-3) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-3.2) \\nStar Point Charge:(-0.8)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-3.2) \\n点星充能:(-0.8)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-3.5)\\nStar Point Charge:(-0.7)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-3.5)\\n点星充能:(-0.7)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-4~-2.6) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-4~-2.6) ",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Surging Stars Interval:(-4~-2.6) \\nStar Point Charge:(-1~-0.6)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "群星周期:(-4~-2.6) \\n点星充能:(-1~-0.6)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Max Energy:(+10000)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量上限:(+10000)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Energy:(+1400~2800)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量上限:(+1400~2800)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Energy:(+3000~4000)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量上限:(+3000~4000)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Energy:(+4000~8000) \\nEnergy Recovery:(+150~250)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量上限:(+4000~8000) \\n能量回复:(+150~250)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Energy:(+5000~9000)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量上限:(+5000~9000)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Energy:(+5500)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量上限:(+5500)",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Energy:(+800~1300)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量上限:(+800~1300)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Max Energy:(+8500)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量上限:(+8500)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Energy Recovery:(+10~50)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量回复:(+10~50)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Energy Recovery:(+110~200)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量回复:(+110~200)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Energy Recovery:(+210~300)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量回复:(+210~300)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Energy Recovery:(+21~25) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量回复:(+21~25) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Energy Recovery:(+36~40) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量回复:(+36~40) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Energy Recovery:(+38) ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量回复:(+38) ",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Energy Recovery:(+60~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "能量回复:(+60~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Landing Distance:(+100~200)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "落点距离:(+100~200)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Landing Distance:(+120)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "落点距离:(+120)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Landing Distance:(+20~70)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "落点距离:(+20~70)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Landing Distance:(120)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "落点距离:(120)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Movement Energy Cost:(-11~15)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "运动能耗:(-11~15)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Movement Energy Cost:(-12~18) \\nTransformation Energy Cost:(-800~1380)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "运动能耗:(-12~18) \\n变身能耗:(-800~1380)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Movement Energy Cost:(-14)\\nMax Energy:(+7000)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "运动能耗:(-14)\\n能量上限:(+7000)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Movement Energy Cost:(-16)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "运动能耗:(-16)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Movement Energy Cost:(-16~20)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "运动能耗:(-16~20)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Movement Energy Cost:(-1~5)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "运动能耗:(-1~5)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Movement Energy Cost:(-6~10)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "运动能耗:(-6~10)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Sunpiercing Rainbow:(+1000~10000) \\nSky-Shaking Blade:(+100~1500)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "长虹贯日:(+1000~10000) \\n刀威震天:(+100~1500)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Sunpiercing Rainbow:(+8000) \\nSky-Shaking Blade:(+1000)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "长虹贯日:(+8000) \\n刀威震天:(+1000)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch137.json"
+  },
+  {
+    "english": "Flight Energy Cost:(-10~20)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行能耗:(-10~20)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Energy Cost:(-25~40) \\nFlight Speed:(+40~60)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行能耗:(-25~40) \\n飞行速度:(+40~60)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Energy Cost:(-30~50)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行能耗:(-30~50)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Speed:(+100~150) \\nFlight Energy Cost:(+60~100)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行速度:(+100~150) \\n飞行能耗:(+60~100)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Speed:(+10~30)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行速度:(+10~30)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Speed:(+40~60) \\nFlight Energy Cost:(-25~50)\\nHover Energy Cost:(-60~70)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行速度:(+40~60) \\n飞行能耗:(-25~50)\\n悬停能耗:(-60~70)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Speed:(+40~80)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行速度:(+40~80)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Speed:(+45)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行速度:(+45)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Speed:(+60)\\nFlight Energy Cost:(-40)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行速度:(+60)\\n飞行能耗:(-40)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Speed:(+70)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行速度:(+70)",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  },
+  {
+    "english": "Flight Speed:(45)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飞行速度:(45)",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_mecha_chip_stats_batch136.json"
+  }
+]

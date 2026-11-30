@@ -1,0 +1,219 @@
+[
+  {
+    "english": "Helmet Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "头盔升级道具",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Nüwa Back Accessory",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女娲背饰",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Light of Protection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "守护之光",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Diagonal Interaction Level One",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对角线一级交互",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Diagonal Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对角线悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ammunition Depot",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "弹药库",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ninja Soul Downgrade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "忍者之魂降级",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Chess Contemplation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "思索下棋",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Demon Claw",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "恶魔之爪",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Fan Interaction Level One",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "扇扇子一级交互",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Fan Follow-up",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "扇扇子后续",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Fan Complete",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "扇扇子完成",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Fan Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "扇扇子悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Projectile Gun Mutation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "投射枪变异",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bed Tap Interaction Level One",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "拍床一级交互",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Chess Piece Interaction Level One",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "拿棋一级交互",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hand Press Interaction Level One",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按手一级交互",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hand Press Follow-up",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按手后续",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hand Press Complete",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按手完成",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hand Press Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按手悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Back Press Interaction Level One",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按背一级交互",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Back Press Follow-up",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按背后续",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Back Press Complete",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按背完成",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Back Press Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按背悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Leg Tap Start",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "捶腿开始",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Leg Tap Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "捶腿悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Increase Armor Ground-Slam Landing Distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升战甲砸地落点距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Void-Splitting Slash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "断空斩击",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Nowhere to Hide",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无所遁形",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Mech Battle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机甲对战",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Chess Piece Falls",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "棋子滑落",
+    "source_occurrences_in_v155": 3
+  }
+]
