@@ -1299,3 +1299,8 @@ In five hash-verified v155 UI packages, an on-host research audit found 374 SwfM
 
 - Reviewed **272 exact sources** across **553 occurrences**: 146 numeric comments, 96 item labels and 30 gameplay labels. Corrected two previously reviewed hero names to match established terminology. The original queue now has **14,271 accepted / 5,486 remaining**, including 72 format holds. See `reports/v155-review-batch471-coverage.json`.
 - Independent comparison against batch 430 found **149 changed lines in 27 files**, all matching reviewed mappings or terminology corrections. All **382 TGame originals** round-tripped; **223 TGame outputs** were packed and verified. Four Engine outputs and their manifest were copied and hash-matched to batch 430. **157/157 tests pass.** The private package is `local/v155-f4-private-packed-batch471-20261130/`, uninstalled and not gameplay tested. Some reviewed sources remain outside validated writer scopes.
+
+## Batches 480–511 — gameplay names and descriptions (30 November 2026)
+
+- Reviewed **221 exact gameplay sources** across **2,067 occurrences**. The original queue now has **14,492 accepted / 5,265 remaining**, including 72 format holds. See `reports/v155-review-batch511-coverage.json`.
+- The staged manifest matches batch 471: these reviewed sources are not within current validated writer scopes. All **382 TGame originals** round-tripped; **223 TGame outputs** were packed and verified. Four Engine outputs and their manifest were copied and hash-matched to batch 471. **157/157 tests pass.** The private package is `local/v155-f4-private-packed-batch511-20261130/`, uninstalled and not gameplay tested.

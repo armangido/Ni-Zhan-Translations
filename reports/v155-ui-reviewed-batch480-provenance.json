@@ -1,0 +1,366 @@
+[
+  {
+    "english": "Benevolent Beast: Maximum stored right-click uses +$num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "仁兽：可积攒的右键储存数量+$num1$",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Immortal Trail: Right-click skill energy cost reduced by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "仙踪：右键技能能量消耗减少$num1$点",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Erosion Mark: [Erosion] damage increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "侵蚀烙印：【侵蚀】伤害提升$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Double Infusion: [Shadow Infusion] normal attack damage bonus increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加倍灌注：【暗影灌注】为普攻增伤提高$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Rush Order: Reload time is reduced by $num1$; firing rate increases by $num2$ for 5S after reloading",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加急订单：换弹时间减少$num1$，换弹后5S内射速提升$num2$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Master Chef: Damage from all effects increases by an additional $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "厨神极意：各种效果伤害额外提高$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Less Grease, More Flavor: Replace butter in the blender with chili and increase burn damage by an additional $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "去油增香：将搅拌机中的黄油换成辣椒，并额外提升灼烧伤害$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Enhanced Taste: Weak point damage affected by hallucination increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "味觉增强：致幻效果影响的弱点伤害增强$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Balanced Mix: Load $num1$ portions each of chili, mushrooms and butter into the blender",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "均衡配比：搅拌机中装填辣椒、蘑菇、黄油各$num1$份",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Collapse: Energy required to use the V skill is reduced by $num1$, but skill damage is reduced by $num2$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坍缩：释放V技能所需的能量值减少$num1$，但技能伤害减少$num2$",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Collapse: Energy required to use the V skill is reduced, but skill damage is reduced",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坍缩：释放V技能所需的能量值减少，但技能伤害减少",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Accumulation: Maximum stored right-click uses +$num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "堆积：可积攒的右键储存数量+$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Accumulation: Energy required to use right-click is reduced",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "堆积：释放右键所需的能量值减少",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Accumulation: Energy required to use right-click is reduced by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "堆积：释放右键所需的能量值减少$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Assault: Cuicuiqi attack frequency increases by $num1$, but attack power decreases by $num2$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "奔袭：翠翠麒攻击频率提升$num1$，但攻击力降低$num2$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Mystic Method: Right-click duration +$num1$ seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "妙法：右键持续时间+$num1$秒",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Perfect Timing: Duration of all effects increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "完美火候：各种效果持续时间增加$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Parallel Vines: The skill can recharge in the backpack at $num1$ of the normal recharge rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "平行枝蔓 ：技能能够在背包充能，速度为普通充能的$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Delayed Shutoff: V skill duration +$num1$ seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "延迟关火：V技能持续时间+$num1$秒",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Shadow Blade Resonance: Attack frequency increases by $num1$ when bullets are Shadowbinding Thorns",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "影刃共鸣：子弹为缚影棘时，攻击频率提升$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Quick Packing: The skill can recharge in the backpack at $num1$ of the normal recharge rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速打包：技能能够在背包充能，速度为普通充能的$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Blessing: Divine Tree attack frequency increases by $num1$, but attack power decreases by $num2$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "恩泽：神树的攻击频率提升$num1$，但攻击力降低$num2$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Enhanced Flavor: When a monster in the field has a status effect, normal attack damage increases by an additional $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提味增鲜：当场上有怪物被施加状态时，额外提升普攻伤害$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Endless Tear: Shadowbinding Thorn critical hit chance increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽撕裂：缚影棘暴击概率提升$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Endless Strangle: Shadowbinding Thorn critical damage increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽绞杀：缚影棘暴击伤害提升$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Deliverance: Cuicuiqi attack and bonus ranges increase by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "普渡：翠翠麒攻击范围及加成范围增加$num1$",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Rapid Packing: The skill can recharge in the background at $num1$ of the normal recharge rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "极速打包：技能能够在后台充能，速度为普通充能的$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Standard Product: Attack speed increases by $num1$ and normal attack damage decreases by $num2$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "标准制品：攻击速度提高$num1$，普攻伤害减少$num2$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Nuclear Collapse: Damage dealt briefly after changing forms increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "核力崩解：切换形态后短时间内造成的伤害提升$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Mixed Juice: Applied effects also affect nearby units within $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "混合果汁：施加效果时会同时作用在相邻单位上，作用范围$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Fortune Surge: Chance to apply all effects increases by an additional $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激运：施加各种效果的概率额外提升$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Practice Makes Perfect: Energy required to use right-click is reduced by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "熟能生巧：释放右键所需的能量值减少$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Auspicious Sign: V skill duration +$num1$ seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "瑞兆：V技能持续时间+$num1$秒",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Rain: Cuicuiqi restores $num1$ right-click energy on attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "甘霖：翠翠麒攻击时回复右键能量$num1$点",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Phase: Energy required to use right-click is reduced by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "相位：释放右键所需的能量值减少$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Divine Might: Cuicuiqi attack power increases by $num1$, but attack frequency decreases by $num2$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神威：翠翠麒攻击力提升$num1$，但攻击频率降低$num2$",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Divine Speed: Movement speed while holding a weapon increases by $num1$ for $num2$ seconds after switching weapons",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神速：切枪后短时间内持枪移速提升$num1$，持续$num2$秒",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Particle Entropy: Energy projectiles deal an additional $num1$ damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "粒子熵增：能量弹造成额外伤害$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Particle Swarm: When Space-Time Rift opens, the number of energy projectiles it fires increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "粒子蜂群：时空裂痕开启时，从中发射的能量弹数量增加$num1$",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Particle Fission: Energy projectile damage range increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "粒子裂变：能量弹造成的伤害范围增加$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Mushroom Lover: Load $num1$ extra portions of mushrooms into the blender",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蘑菇爱好者：搅拌机额外装填$num1$份蘑菇",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Void Devour: Shadow Devour damage increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "虚空吞噬：暗影吞噬伤害提升$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Decay Contact: Space-Time Rift lasts an additional $num1$ seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "衰变媒触：时空裂痕会额外存在$num1$秒",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Superstring Resonance: The normal attack lightning chain damages $num1$ additional targets",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "超弦谐振：普攻附带的闪电链会额外对$num1$个目标造成伤害",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Transcendence: The skill can recharge in the backpack at only $num1$ of the normal rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "超脱：技能能够在背包充能，速度仅有普通充能$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Chili Lover: Load $num1$ extra portions of chili into the blender",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "辣椒爱好者：搅拌机额外装填$num1$份辣椒",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Rapid Fire: Attack speed increases by $num1$ and normal attack damage decreases by $num2$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "连射：攻击速度提高$num1$，普攻伤害降低$num2$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Prepared Drink: Energy required to use the V skill is reduced by $num1$, but skill damage decreases by $num2$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "预制饮品：释放V技能所需的能量值减少$num1$，但技能伤害降低$num2$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Domain Collapse: Shadow Domain damage increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "领域坍缩：暗影领域伤害提升$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Extra Ingredients: Stored right-click uses +$num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "额外食材：右键储存数量+$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Thirst: The skill can recharge in the backpack at $num1$ of the normal rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "饥渴：技能能够在背包充能，速度为普通充能的$num1$",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Butter Lover: Load $num1$ extra portions of butter into the blender",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黄油爱好者：搅拌机额外装填$num1$份黄油",
+    "source_occurrences_in_v155": 5
+  }
+]
