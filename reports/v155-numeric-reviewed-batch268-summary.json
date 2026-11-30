@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 60
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 60,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 60,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "d5c9b94c37920b6a06082f7b7178c030d7cd2eca6a0a9b2e762059170be556f7",
+  "terms_in_lexicon": 63,
+  "top_comment_counts": {
+    "临终大招下戳直死伤害盒 X轴": 1,
+    "临终大招下戳直死伤害盒 Y轴": 1,
+    "主动波初始速度": 1,
+    "主动波爆炸伤害": 1,
+    "冰元素法阵范围": 1,
+    "冲刺速度(正常走路的几倍)": 1,
+    "初始飞行速度": 1,
+    "只能叠加被动层数为1层的时间": 1,
+    "圣洁生命周期": 1,
+    "大龙技能动画播放时间": 1,
+    "孢子扩散场上最大个数": 1,
+    "弱点击破CD（秒）": 1,
+    "拥有副武器，射弹生命周期": 1,
+    "撞击冲击波速度": 1,
+    "暴风雪冰冻概率（=当前值-暴风雪减速概率）": 1,
+    "联动技能范围": 1,
+    "被动狂暴时间": 1,
+    "被动狂暴最大过热值": 1,
+    "转向灵敏度": 1,
+    "风法阵范围": 1
+  },
+  "total_source_occurrences": 120,
+  "version": "v155"
+}

@@ -1260,3 +1260,8 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **109** exact numeric parameter sources. The original queue has **11,979 accepted / 7,778 remaining**, including 97 format holds. See `reports/v155-review-batch267-coverage.json`.
 - Independent comparisons found exactly 33, 13 and 63 staged line changes, preserving numeric parameters. All 382 TGame originals round-tripped during packing; all 223 TGame and four Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch267-20261130/`, uninstalled and not gameplay tested.
+
+## Batch 268 — numeric parameter comments (30 November 2026)
+
+- Reviewed **60** exact numeric parameter sources covering **120** occurrences. The original queue has **12,039 accepted / 7,718 remaining**, including 97 format holds. See `reports/v155-review-batch268-coverage.json`.
+- Independent comparison against batch 267 found **120 changed lines in 14 files**, all matching the batch mappings. All **382 TGame originals** round-tripped; **223 TGame outputs** were packed and verified. Four previously verified Engine outputs and their manifest were copied and hash-matched to batch 267. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch268-20261130/`, uninstalled and not gameplay tested.
