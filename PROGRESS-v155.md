@@ -1214,3 +1214,9 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **441** exact numeric parameter sources (441 occurrences). The original queue has **8,364 accepted / 11,393 remaining**, including 97 format holds. See `reports/v155-review-batch221-coverage.json`.
 - Independent comparisons found exactly 59, 57, 87, 66, 76 and 96 staged line changes in the six batches, preserving numeric parameters. All 382 TGame originals round-tripped during packing; all 220 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch221-20261130/`, uninstalled and not gameplay tested.
+
+## Batches 222–229 — numeric parameters and chest labels (30 November 2026)
+
+- Reviewed **594** exact numeric parameter sources (594 occurrences) and **35** chest and item labels (687 occurrences). The original queue has **8,993 accepted / 10,764 remaining**, including 97 format holds. See `reports/v155-review-batch229-coverage.json`.
+- Independent comparisons found exactly 76, 77, 82, 84, 86, 94 and 95 staged line changes in the numeric batches, preserving numeric parameters. Batch 229's reviewed labels are not staged by the current writers; its staging manifest matches batch 228.
+- All 382 TGame originals round-tripped during packing; all 220 TGame and four copied Engine packed outputs were decoded and hash-checked. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch229-20261130/`, uninstalled and not gameplay tested.

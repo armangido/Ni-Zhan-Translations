@@ -1,0 +1,660 @@
+[
+  {
+    "english": "1000;//Gold gain cap",
+    "exact_comment_source": "加金币上限",
+    "method": "curated_parameter_comment",
+    "source": "1000;//加金币上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Right-click projectile knockback force",
+    "exact_comment_source": "右键射弹击退力度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//右键射弹击退力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Right-click projectile explosion damage",
+    "exact_comment_source": "右键射弹爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;//右键射弹爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Force applied to the spinning top by right-click attack",
+    "exact_comment_source": "右键攻击对陀螺施加的力",
+    "method": "curated_parameter_comment",
+    "source": "1000;//右键攻击对陀螺施加的力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Pull radius",
+    "exact_comment_source": "吸附半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;//吸附半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Surrounding push force",
+    "exact_comment_source": "周围推力",
+    "method": "curated_parameter_comment",
+    "source": "1000;//周围推力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Projectile launch speed",
+    "exact_comment_source": "射弹发射速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//射弹发射速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Little Fire Dragon enemy search range",
+    "exact_comment_source": "小火龙寻敌范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;//小火龙寻敌范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Maximum shield gained under venom corrosion",
+    "exact_comment_source": "毒液腐蚀下可增加最大的护盾值",
+    "method": "curated_parameter_comment",
+    "source": "1000;//毒液腐蚀下可增加最大的护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Auto-aim trigger distance",
+    "exact_comment_source": "自瞄触发距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;//自瞄触发距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Heavy hammer landing height",
+    "exact_comment_source": "重锤落地的高度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//重锤落地的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Meteor bomb launch speed",
+    "exact_comment_source": "陨石炸弹发射速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//陨石炸弹发射速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Bone needle flight speed",
+    "exact_comment_source": "骨针飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//骨针飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;1000 money",
+    "exact_comment_source": "1000的钱",
+    "method": "curated_parameter_comment",
+    "source": "1000;1000的钱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Buff damage level three",
+    "exact_comment_source": "Buff伤害三级",
+    "method": "curated_parameter_comment",
+    "source": "1000;Buff伤害三级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Horizontal distance from character to V ordinary monster curtain",
+    "exact_comment_source": "V小怪幕距离人物的水平距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;V小怪幕距离人物的水平距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;V skill damage range-level 2",
+    "exact_comment_source": "V技能伤害范围-2级",
+    "method": "curated_parameter_comment",
+    "source": "1000;V技能伤害范围-2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;V skill healing range-level 2",
+    "exact_comment_source": "V技能加血范围-2级",
+    "method": "curated_parameter_comment",
+    "source": "1000;V技能加血范围-2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;V skill detection distance",
+    "exact_comment_source": "V技能检测距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;V技能检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;X key skill damage impulse",
+    "exact_comment_source": "X键技能伤害冲量",
+    "method": "curated_parameter_comment",
+    "source": "1000;X键技能伤害冲量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;X key skill damage radius",
+    "exact_comment_source": "X键技能伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;X键技能伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Nine-Tailed Fox tracking projectile enemy search radius",
+    "exact_comment_source": "九尾狐追踪弹寻敌半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;九尾狐追踪弹寻敌半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Damage value",
+    "exact_comment_source": "伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "1000;伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Damage hitbox length",
+    "exact_comment_source": "伤害盒长",
+    "method": "curated_parameter_comment",
+    "source": "1000;伤害盒长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Damage height range",
+    "exact_comment_source": "伤害高度范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;伤害高度范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Wingman projectile acceleration",
+    "exact_comment_source": "僚机发射的射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;僚机发射的射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Wingman maximum flight speed range upper limit",
+    "exact_comment_source": "僚机最大飞行速度区间上限",
+    "method": "curated_parameter_comment",
+    "source": "1000;僚机最大飞行速度区间上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Wingman-triggered corpse explosion damage",
+    "exact_comment_source": "僚机触发尸爆的爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;僚机触发尸爆的爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Wingman airborne enemy search radius check",
+    "exact_comment_source": "僚机飞行寻敌的半径判定",
+    "method": "curated_parameter_comment",
+    "source": "1000;僚机飞行寻敌的半径判定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Wingman flight acceleration",
+    "exact_comment_source": "僚机飞行时的加速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;僚机飞行时的加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Beam damage detection length",
+    "exact_comment_source": "光束伤害检测长度",
+    "method": "curated_parameter_comment",
+    "source": "1000;光束伤害检测长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Split warhead flight momentum",
+    "exact_comment_source": "分裂弹头飞行动量",
+    "method": "curated_parameter_comment",
+    "source": "1000;分裂弹头飞行动量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Split projectile monster search range",
+    "exact_comment_source": "分裂弹寻怪范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;分裂弹寻怪范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Twin Star ion cluster acceleration",
+    "exact_comment_source": "双星离子团加速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;双星离子团加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Initial launch speed",
+    "exact_comment_source": "发射初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;发射初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Right-click initial speed",
+    "exact_comment_source": "右键初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;右键初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Right-click shield value 1000",
+    "exact_comment_source": "右键护盾数值1000",
+    "method": "curated_parameter_comment",
+    "source": "1000;右键护盾数值1000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Right-click missile maximum speed",
+    "exact_comment_source": "右键飞弹的最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;右键飞弹的最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Blade flight speed",
+    "exact_comment_source": "叶片飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;叶片飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Increase tower defense starting gold",
+    "exact_comment_source": "增加塔防初始金币",
+    "method": "curated_parameter_comment",
+    "source": "1000;增加塔防初始金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Increase Zombie Hunt starting gold",
+    "exact_comment_source": "增加猎场初始金币",
+    "method": "curated_parameter_comment",
+    "source": "1000;增加猎场初始金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Bullet maximum flight speed",
+    "exact_comment_source": "子弹的最大飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;子弹的最大飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Missile horizontal speed",
+    "exact_comment_source": "导弹水平速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;导弹水平速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Right-click projectile flight speed 1000",
+    "exact_comment_source": "射弹右键飞行速度1000",
+    "method": "curated_parameter_comment",
+    "source": "1000;射弹右键飞行速度1000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Rock projectile damage",
+    "exact_comment_source": "岩石射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;岩石射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Rock projectile initial speed",
+    "exact_comment_source": "岩石射弹初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;岩石射弹初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Rock projectile maximum speed",
+    "exact_comment_source": "岩石射弹最快速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;岩石射弹最快速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Left-click energy attack knockback force",
+    "exact_comment_source": "左键能量攻击击退力度",
+    "method": "curated_parameter_comment",
+    "source": "1000;左键能量攻击击退力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Left-click energy attack interval damage",
+    "exact_comment_source": "左键能量攻击间隔伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;左键能量攻击间隔伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Sector detection radius",
+    "exact_comment_source": "扇形检测半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;扇形检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Scan radius, used to configure Beam effect endpoint",
+    "exact_comment_source": "扫描半径,用来配置Beam特效终点",
+    "method": "curated_parameter_comment",
+    "source": "1000;扫描半径,用来配置Beam特效终点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Shield cap",
+    "exact_comment_source": "护盾上限",
+    "method": "curated_parameter_comment",
+    "source": "1000;护盾上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Available fist count (ammo count)",
+    "exact_comment_source": "拳头可使用数量(弹药数)",
+    "method": "curated_parameter_comment",
+    "source": "1000;拳头可使用数量(弹药数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Damage-over-time value",
+    "exact_comment_source": "持续伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1000;持续伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Attack speed Frost Sword maximum detection range",
+    "exact_comment_source": "攻速玄霜剑最大检测范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;攻速玄霜剑最大检测范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Enemy mech stealth range detection radius",
+    "exact_comment_source": "敌人机甲隐身范围检测半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;敌人机甲隐身范围检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Normal armament uses common damage, this setting is inactive",
+    "exact_comment_source": "普通武装走的是通用伤害 此配置不生效",
+    "method": "curated_parameter_comment",
+    "source": "1000;普通武装走的是通用伤害 此配置不生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Final shot damage range",
+    "exact_comment_source": "最后一发 伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;最后一发 伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Maximum detection distance",
+    "exact_comment_source": "最远检测距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;最远检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Mechanical charge damage",
+    "exact_comment_source": "机械充能伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;机械充能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Forward half of detection range",
+    "exact_comment_source": "检测范围前向一半",
+    "method": "curated_parameter_comment",
+    "source": "1000;检测范围前向一半",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Fun Tower Defense gold gain cap",
+    "exact_comment_source": "欢乐塔防加金币上限",
+    "method": "curated_parameter_comment",
+    "source": "1000;欢乐塔防加金币上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Common base armament damage",
+    "exact_comment_source": "武装通用基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;武装通用基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Poison damage per instance",
+    "exact_comment_source": "每次中毒伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;每次中毒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Piercing damage per instance",
+    "exact_comment_source": "每次穿透伤害的大小",
+    "method": "curated_parameter_comment",
+    "source": "1000;每次穿透伤害的大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Damage increase per second",
+    "exact_comment_source": "每秒增加伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;每秒增加伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Venom projectile flight speed",
+    "exact_comment_source": "毒液弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;毒液弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Bleed effect damage",
+    "exact_comment_source": "流血效果伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;流血效果伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Laser ground movement speed",
+    "exact_comment_source": "激光地面移动速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;激光地面移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Flame damage range",
+    "exact_comment_source": "火焰伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;火焰伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Ignite BUFF: burn 1000 damage",
+    "exact_comment_source": "点燃BUFF:灼烧 1000点伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;点燃BUFF:灼烧 1000点伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Burst fireball flight speed",
+    "exact_comment_source": "爆燃火球飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;爆燃火球飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Zombie Hunt mode exclusive",
+    "exact_comment_source": "猎场模式专属",
+    "method": "curated_parameter_comment",
+    "source": "1000;猎场模式专属",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Charge speed used during ground slam",
+    "exact_comment_source": "砸地时使用的冲锋速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;砸地时使用的冲锋速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;First axe projectile speed",
+    "exact_comment_source": "第一个斧子射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;第一个斧子射弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Arrow flight speed",
+    "exact_comment_source": "箭飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;箭飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Accumulated movement distance",
+    "exact_comment_source": "累计移动距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;累计移动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Synergy detection distance",
+    "exact_comment_source": "联动检测距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;联动检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Tongue-tip thrust skill damage",
+    "exact_comment_source": "舌尖突刺技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;舌尖突刺技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Horizontal distance from character to Virtual Empress",
+    "exact_comment_source": "虚拟女帝距离人物的水平距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;虚拟女帝距离人物的水平距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Piercing projectile flight speed",
+    "exact_comment_source": "贯穿弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;贯穿弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Super explosion range",
+    "exact_comment_source": "超级爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;超级爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Initial tracking speed",
+    "exact_comment_source": "追踪的初速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;追踪的初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Setting inactive (vertical height)",
+    "exact_comment_source": "配置不生效（上下高度）",
+    "method": "curated_parameter_comment",
+    "source": "1000;配置不生效（上下高度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Heavy object health",
+    "exact_comment_source": "重物血量",
+    "method": "curated_parameter_comment",
+    "source": "1000;重物血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Sonic cannon missile radius for checking nearby player count",
+    "exact_comment_source": "音波炮导弹判定周围玩家数量的半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;音波炮导弹判定周围玩家数量的半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Pounce attack damage",
+    "exact_comment_source": "飞扑攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "1000;飞扑攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Bone spike flight speed",
+    "exact_comment_source": "骨刺飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;骨刺飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Black hole range",
+    "exact_comment_source": "黑洞的范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;黑洞的范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;\t\t\t\t//Push distance",
+    "exact_comment_source": "推动距离",
+    "method": "curated_parameter_comment",
+    "source": "100;\t\t\t\t//推动距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;                      Minimum star activation distance",
+    "exact_comment_source": "点星释放最近距离",
+    "method": "curated_parameter_comment",
+    "source": "100;                      点星释放最近距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;                    //Missile health",
+    "exact_comment_source": "导弹自身血量",
+    "method": "curated_parameter_comment",
+    "source": "100;                    //导弹自身血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;          //Advanced missile collision damage",
+    "exact_comment_source": "高级导弹碰撞伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;          //高级导弹碰撞伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;      //Right-click maximum energy",
+    "exact_comment_source": "右键最大能量值",
+    "method": "curated_parameter_comment",
+    "source": "100;      //右键最大能量值",
+    "source_occurrences_in_v155": 1
+  }
+]

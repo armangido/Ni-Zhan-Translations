@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 84
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 84,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 84,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "79ef10928091a84f9232c9c8c28b473cd093c414e866a9b1197c1b94f7a376a0",
+  "terms_in_lexicon": 84,
+  "top_comment_counts": {
+    "Boss爆头加成": 1,
+    "R技能移速增加比例": 1,
+    "僚机增加造成流血的伤害值": 1,
+    "四个射弹连携伤害提升比例20%": 1,
+    "增加移速的比率": 1,
+    "套装所有武器增益效果额外乘数": 1,
+    "射弹重力系数1.2": 1,
+    "带2个晶石伤害加成": 1,
+    "带3个晶石伤害加成": 1,
+    "带4个晶石伤害加成": 1,
+    "带5个晶石伤害加成": 1,
+    "技能释放间隔最大时间": 1,
+    "断尾后移动速度倍率": 1,
+    "暴击伤害加成": 1,
+    "暴击效果比例": 1,
+    "武神攻击范围增加10%": 1,
+    "玩家跑步速度": 1,
+    "移速增加量": 1,
+    "等待期间移速加成比例": 1,
+    "陨石直死范围": 1
+  },
+  "total_source_occurrences": 84,
+  "version": "v155"
+}

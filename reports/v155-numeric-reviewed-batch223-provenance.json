@@ -1,0 +1,541 @@
+[
+  {
+    "english": "0.8;Burning area slow multiplier",
+    "exact_comment_source": "灼烧区域减速倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.8;灼烧区域减速倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Climbing phase damage reduction",
+    "exact_comment_source": "爬升阶段减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.8;爬升阶段减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Poison swamp spread speed after rage",
+    "exact_comment_source": "狂暴后毒气沼泽扩散速度",
+    "method": "curated_parameter_comment",
+    "source": "0.8;狂暴后毒气沼泽扩散速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;White snake damage delay",
+    "exact_comment_source": "白蛇伤害延时",
+    "method": "curated_parameter_comment",
+    "source": "0.8;白蛇伤害延时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Score percentage from second state to third state",
+    "exact_comment_source": "第二状态刀第三状态的积分百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.8;第二状态刀第三状态的积分百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Virtual Empress attack frequency",
+    "exact_comment_source": "虚拟女帝的攻击频率",
+    "method": "curated_parameter_comment",
+    "source": "0.8;虚拟女帝的攻击频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Health ratio that triggers the drone",
+    "exact_comment_source": "触发无人机的血量比例",
+    "method": "curated_parameter_comment",
+    "source": "0.8;触发无人机的血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Remaining health ratio when entering phase two",
+    "exact_comment_source": "转入第二阶段剩余血量比例",
+    "method": "curated_parameter_comment",
+    "source": "0.8;转入第二阶段剩余血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.90;Flying Thunder God HUD effect configurable X position",
+    "exact_comment_source": "飞雷神HUD特效可配置位置X",
+    "method": "curated_parameter_comment",
+    "source": "0.90;飞雷神HUD特效可配置位置X",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.94500000;Range attenuation coefficient",
+    "exact_comment_source": "随射程衰减系数",
+    "method": "curated_parameter_comment",
+    "source": "0.94500000;随射程衰减系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.95;  Distance attenuation",
+    "exact_comment_source": "距离衰减",
+    "method": "curated_parameter_comment",
+    "source": "0.95;  距离衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.97;Duration reduced per successful combo",
+    "exact_comment_source": "每次连击成功减少的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.97;每次连击成功减少的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.995;//Damage reduction ratio during spider combination",
+    "exact_comment_source": "蜘蛛合体过程中的减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.995;//蜘蛛合体过程中的减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.99;Frontal damage reduction",
+    "exact_comment_source": "正面减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.99;正面减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;//Cooldown after one dash",
+    "exact_comment_source": "冲刺一次后冷却CD",
+    "method": "curated_parameter_comment",
+    "source": "0.9;//冲刺一次后冷却CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;//Delay after the second light attack before dealing damage",
+    "exact_comment_source": "第二次轻击后多长时间造成伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.9;//第二次轻击后多长时间造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;//Arm damage reduction during black hole",
+    "exact_comment_source": "黑洞时手臂减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.9;//黑洞时手臂减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Damage decrease ratio with links",
+    "exact_comment_source": "伴随链接，伤害的递减比率",
+    "method": "curated_parameter_comment",
+    "source": "0.9;伴随链接，伤害的递减比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Final battle sound effect score percentage",
+    "exact_comment_source": "最终决战音效分数百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.9;最终决战音效分数百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Freeze chance with Kung Fu Panda pet",
+    "exact_comment_source": "有功夫熊猫宠物时冰冻概率",
+    "method": "curated_parameter_comment",
+    "source": "0.9;有功夫熊猫宠物时冰冻概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Laser Gun level 2 camera rotation multiplier",
+    "exact_comment_source": "激光枪2级镜头旋转倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.9;激光枪2级镜头旋转倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Mask shatter health percentage",
+    "exact_comment_source": "面具碎裂血量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.9;面具碎裂血量百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                             Divine Dragon Blessing maximum stacks",
+    "exact_comment_source": "神龙之佑最大层数",
+    "method": "curated_parameter_comment",
+    "source": "0;                             神龙之佑最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                             Movement speed maximum stacks",
+    "exact_comment_source": "移速最大层数",
+    "method": "curated_parameter_comment",
+    "source": "0;                             移速最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                            Star position lifetime",
+    "exact_comment_source": "星位生命周期",
+    "method": "curated_parameter_comment",
+    "source": "0;                            星位生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                            Automatic spawn interval",
+    "exact_comment_source": "自动生成的时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "0;                            自动生成的时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                           Star activation stack cap",
+    "exact_comment_source": "点星层数上限",
+    "method": "curated_parameter_comment",
+    "source": "0;                           点星层数上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                           Time to gain each star activation stack",
+    "exact_comment_source": "点星每层获取时间",
+    "method": "curated_parameter_comment",
+    "source": "0;                           点星每层获取时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                         Divine Dragon Blessing stack gain interval",
+    "exact_comment_source": "神龙之佑层数增加时间",
+    "method": "curated_parameter_comment",
+    "source": "0;                         神龙之佑层数增加时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                         Movement speed stack gain check interval",
+    "exact_comment_source": "移速层数增加检测时间",
+    "method": "curated_parameter_comment",
+    "source": "0;                         移速层数增加检测时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;                      Movement speed stack loss check interval",
+    "exact_comment_source": "移速层数减少检测时间",
+    "method": "curated_parameter_comment",
+    "source": "0;                      移速层数减少检测时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Phase two and four shield size",
+    "exact_comment_source": "二四阶段护盾大小",
+    "method": "curated_parameter_comment",
+    "source": "0;//二四阶段护盾大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Light tier three_caster shield value",
+    "exact_comment_source": "光三费_施法者护盾值",
+    "method": "curated_parameter_comment",
+    "source": "0;//光三费_施法者护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Light tier three_teammate shield value",
+    "exact_comment_source": "光三费_队友护盾值",
+    "method": "curated_parameter_comment",
+    "source": "0;//光三费_队友护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Solo test Dream 0 random 1 nightmare 2 seal 3 sacrifice",
+    "exact_comment_source": "单人测试梦境0随机1梦魇2封印3献祭",
+    "method": "curated_parameter_comment",
+    "source": "0;//单人测试梦境0随机1梦魇2封印3献祭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Crystal barrier deflection angle from y-axis",
+    "exact_comment_source": "水晶隔离墙与y轴偏转角度",
+    "method": "curated_parameter_comment",
+    "source": "0;//水晶隔离墙与y轴偏转角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Corrosion damage coefficient 1 stack",
+    "exact_comment_source": "腐蚀伤害系数 1 层",
+    "method": "curated_parameter_comment",
+    "source": "0;//腐蚀伤害系数 1 层",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;V skill extra damage percentage",
+    "exact_comment_source": "V技能额外伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0;V技能额外伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;V skill height offset",
+    "exact_comment_source": "V技能高度偏移",
+    "method": "curated_parameter_comment",
+    "source": "0;V技能高度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;V key thundercloud release height above player feet",
+    "exact_comment_source": "V键雷云释放位置距离玩家脚下高度",
+    "method": "curated_parameter_comment",
+    "source": "0;V键雷云释放位置距离玩家脚下高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Last game login time",
+    "exact_comment_source": "上次登录游戏时间",
+    "method": "curated_parameter_comment",
+    "source": "0;上次登录游戏时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Central damage overlap area width",
+    "exact_comment_source": "中心伤害重叠区域宽度",
+    "method": "curated_parameter_comment",
+    "source": "0;中心伤害重叠区域宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Central damage interval width",
+    "exact_comment_source": "中心伤害间隔宽度",
+    "method": "curated_parameter_comment",
+    "source": "0;中心伤害间隔宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Double jump energy cost",
+    "exact_comment_source": "二段跳 能量消耗",
+    "method": "curated_parameter_comment",
+    "source": "0;二段跳 能量消耗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Damage attenuation debuff effect",
+    "exact_comment_source": "伤害衰减debuff 效果",
+    "method": "curated_parameter_comment",
+    "source": "0;伤害衰减debuff 效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Initial energy",
+    "exact_comment_source": "初始能量值",
+    "method": "curated_parameter_comment",
+    "source": "0;初始能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Gravity coefficient",
+    "exact_comment_source": "受重力系数",
+    "method": "curated_parameter_comment",
+    "source": "0;受重力系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Right-click reserve magazine cap (this weapon only)",
+    "exact_comment_source": "右键后备弹夹上限(本武器专用)",
+    "method": "curated_parameter_comment",
+    "source": "0;右键后备弹夹上限(本武器专用)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Reserve magazine concept, must be set to 0",
+    "exact_comment_source": "后背弹夹概念，需要设置为0",
+    "method": "curated_parameter_comment",
+    "source": "0;后背弹夹概念，需要设置为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Ground bounce coefficient",
+    "exact_comment_source": "地面反弹系数",
+    "method": "curated_parameter_comment",
+    "source": "0;地面反弹系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Wall bounce coefficient",
+    "exact_comment_source": "墙反弹系数",
+    "method": "curated_parameter_comment",
+    "source": "0;墙反弹系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Attack increase 1",
+    "exact_comment_source": "增加的攻击力1",
+    "method": "curated_parameter_comment",
+    "source": "0;增加的攻击力1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Electrocution Ember field lifetime reduction:0s",
+    "exact_comment_source": "感电余烬场上存在的时间减少:0s",
+    "method": "curated_parameter_comment",
+    "source": "0;感电余烬场上存在的时间减少:0s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Maximum hover height for armor",
+    "exact_comment_source": "战甲可滞空最高高度",
+    "method": "curated_parameter_comment",
+    "source": "0;战甲可滞空最高高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Minimum height above ground to trigger armor hover",
+    "exact_comment_source": "战甲可触发滞空的最低离地高度",
+    "method": "curated_parameter_comment",
+    "source": "0;战甲可触发滞空的最低离地高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Grenade bounce coefficient on hitting a pawn",
+    "exact_comment_source": "手雷命中pawn时的弹跳系数",
+    "method": "curated_parameter_comment",
+    "source": "0;手雷命中pawn时的弹跳系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Grenade bounce coefficient on hitting the ground",
+    "exact_comment_source": "手雷命中地面时的弹跳系数",
+    "method": "curated_parameter_comment",
+    "source": "0;手雷命中地面时的弹跳系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Grenade bounce coefficient on hitting a wall",
+    "exact_comment_source": "手雷命中墙面时的弹跳系数",
+    "method": "curated_parameter_comment",
+    "source": "0;手雷命中墙面时的弹跳系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Light energy required to activate skill (defaults to generation parameter)",
+    "exact_comment_source": "技能释放需要的光能（默认为世代参数）",
+    "method": "curated_parameter_comment",
+    "source": "0;技能释放需要的光能（默认为世代参数）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Shadow energy required to activate skill",
+    "exact_comment_source": "技能释放需要的影能",
+    "method": "curated_parameter_comment",
+    "source": "0;技能释放需要的影能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Skill gravity scale",
+    "exact_comment_source": "技能重力缩放",
+    "method": "curated_parameter_comment",
+    "source": "0;技能重力缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Palm Breath gravity",
+    "exact_comment_source": "掌心吐息重力",
+    "method": "curated_parameter_comment",
+    "source": "0;掌心吐息重力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Visibility from enemy view",
+    "exact_comment_source": "敌人视角可见度",
+    "method": "curated_parameter_comment",
+    "source": "0;敌人视角可见度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Stargate damage",
+    "exact_comment_source": "星门伤害",
+    "method": "curated_parameter_comment",
+    "source": "0;星门伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Puppet movement speed",
+    "exact_comment_source": "木偶移动速度",
+    "method": "curated_parameter_comment",
+    "source": "0;木偶移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Kill value reduced per weapon switch",
+    "exact_comment_source": "每次切换武器减少的杀戮值",
+    "method": "curated_parameter_comment",
+    "source": "0;每次切换武器减少的杀戮值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Magic circle reduction per second",
+    "exact_comment_source": "法阵每秒减少数值",
+    "method": "curated_parameter_comment",
+    "source": "0;法阵每秒减少数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Test inventory secondary bracelet count, change to 0 after testing",
+    "exact_comment_source": "测试用仓检副手环个数，测试结束改为0",
+    "method": "curated_parameter_comment",
+    "source": "0;测试用仓检副手环个数，测试结束改为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Test rank, change to 0 after testing",
+    "exact_comment_source": "测试用等阶，测试结束改为0",
+    "method": "curated_parameter_comment",
+    "source": "0;测试用等阶，测试结束改为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Energy consumed while hovering (consumed at intervals)",
+    "exact_comment_source": "滞空状态消耗能量值（每一定时间消耗）",
+    "method": "curated_parameter_comment",
+    "source": "0;滞空状态消耗能量值（每一定时间消耗）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Hover movement speed",
+    "exact_comment_source": "滞空移动速度",
+    "method": "curated_parameter_comment",
+    "source": "0;滞空移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Energy gained per sniper attack",
+    "exact_comment_source": "狙击攻击一次增加能量",
+    "method": "curated_parameter_comment",
+    "source": "0;狙击攻击一次增加能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Spawn position distance in front of player",
+    "exact_comment_source": "生成位置在玩家前方多远",
+    "method": "curated_parameter_comment",
+    "source": "0;生成位置在玩家前方多远",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Spawn height adjustment",
+    "exact_comment_source": "生成高度调整",
+    "method": "curated_parameter_comment",
+    "source": "0;生成高度调整",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Stun range",
+    "exact_comment_source": "眩晕范围",
+    "method": "curated_parameter_comment",
+    "source": "0;眩晕范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Ground slam knockback range",
+    "exact_comment_source": "砸地击飞范围",
+    "method": "curated_parameter_comment",
+    "source": "0;砸地击飞范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Ground slam knockback speed",
+    "exact_comment_source": "砸地击飞速度",
+    "method": "curated_parameter_comment",
+    "source": "0;砸地击飞速度",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,667 @@
+[
+  {
+    "english": "100;//Fire insect damage",
+    "exact_comment_source": "火虫伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//火虫伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Zombie Hunt reserve ammunition",
+    "exact_comment_source": "猎场备弹",
+    "method": "curated_parameter_comment",
+    "source": "100;//猎场备弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Spawned light orb explosion range",
+    "exact_comment_source": "生成光球爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "100;//生成光球爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Electric current damage",
+    "exact_comment_source": "电流伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//电流伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Shield taunt radius",
+    "exact_comment_source": "盾嘲讽半径",
+    "method": "curated_parameter_comment",
+    "source": "100;//盾嘲讽半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Convergence damage range",
+    "exact_comment_source": "聚合伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "100;//聚合伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Automatic pickup radius",
+    "exact_comment_source": "自动拾取半径",
+    "method": "curated_parameter_comment",
+    "source": "100;//自动拾取半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Spider Demon ground spike damage",
+    "exact_comment_source": "蜘魔地刺伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;//蜘魔地刺伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Distance between two meteor fence stones",
+    "exact_comment_source": "陨石栅栏两个石头间距",
+    "method": "curated_parameter_comment",
+    "source": "100;//陨石栅栏两个石头间距",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Meteor cone rapid-fire explosion range",
+    "exact_comment_source": "陨石锥连射爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "100;//陨石锥连射爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Flight width of bat swarm launched by bone needle",
+    "exact_comment_source": "骨针发射蝙蝠群的飞行宽度",
+    "method": "curated_parameter_comment",
+    "source": "100;//骨针发射蝙蝠群的飞行宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//High shockwave z-axis offset",
+    "exact_comment_source": "高的冲击波z轴偏移",
+    "method": "curated_parameter_comment",
+    "source": "100;//高的冲击波z轴偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Forward offset of beak peck damage range",
+    "exact_comment_source": "鸟喙啄伤害范围的前移距离",
+    "method": "curated_parameter_comment",
+    "source": "100;//鸟喙啄伤害范围的前移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Black Tide erosion width",
+    "exact_comment_source": "黑潮侵蚀宽度",
+    "method": "curated_parameter_comment",
+    "source": "100;//黑潮侵蚀宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;100 money",
+    "exact_comment_source": "100的钱",
+    "method": "curated_parameter_comment",
+    "source": "100;100的钱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Buff damage level two",
+    "exact_comment_source": "Buff伤害二级",
+    "method": "curated_parameter_comment",
+    "source": "100;Buff伤害二级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;DOT damage value",
+    "exact_comment_source": "DOT伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;DOT伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;DOT damage value (against Boss, same below)",
+    "exact_comment_source": "DOT伤害值（对Boss，下同）",
+    "method": "curated_parameter_comment",
+    "source": "100;DOT伤害值（对Boss，下同）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Height of V ordinary monster curtain relative to character",
+    "exact_comment_source": "V小怪幕距离人物的高度",
+    "method": "curated_parameter_comment",
+    "source": "100;V小怪幕距离人物的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;V skill Boss effect multiplier",
+    "exact_comment_source": "V技能Boss特效倍数",
+    "method": "curated_parameter_comment",
+    "source": "100;V技能Boss特效倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Second-stage V skill animation playback position",
+    "exact_comment_source": "二段V技能动画播放位置",
+    "method": "curated_parameter_comment",
+    "source": "100;二段V技能动画播放位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Second-stage V skill laser effect multiplier with boss",
+    "exact_comment_source": "二段V技能有boss激光特效倍数",
+    "method": "curated_parameter_comment",
+    "source": "100;二段V技能有boss激光特效倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Double jump upward impulse",
+    "exact_comment_source": "二段跳 向上冲量",
+    "method": "curated_parameter_comment",
+    "source": "100;二段跳 向上冲量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Wingman health restored per instance",
+    "exact_comment_source": "僚机每次次恢复血量的值",
+    "method": "curated_parameter_comment",
+    "source": "100;僚机每次次恢复血量的值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Wingman execute trigger chance 50%",
+    "exact_comment_source": "僚机触发斩杀的概率 50%",
+    "method": "curated_parameter_comment",
+    "source": "100;僚机触发斩杀的概率 50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Light projectile area radius",
+    "exact_comment_source": "光弹范围半径",
+    "method": "curated_parameter_comment",
+    "source": "100;光弹范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Distance for deciding whether to blink",
+    "exact_comment_source": "决定是否要闪现的距离",
+    "method": "curated_parameter_comment",
+    "source": "100;决定是否要闪现的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Preloaded ammunition",
+    "exact_comment_source": "前置弹药",
+    "method": "curated_parameter_comment",
+    "source": "100;前置弹药",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Energy required for the next level",
+    "exact_comment_source": "升到下一级需要能量",
+    "method": "curated_parameter_comment",
+    "source": "100;升到下一级需要能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Right-click Shadow Wheel Blade damage detection height",
+    "exact_comment_source": "右键影轮刃伤害检测高度",
+    "method": "curated_parameter_comment",
+    "source": "100;右键影轮刃伤害检测高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Right-click shield pickup distance 100",
+    "exact_comment_source": "右键护盾拾取距离100",
+    "method": "curated_parameter_comment",
+    "source": "100;右键护盾拾取距离100",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Right-click missile initial speed",
+    "exact_comment_source": "右键飞弹的初始速度",
+    "method": "curated_parameter_comment",
+    "source": "100;右键飞弹的初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Nearby player count range",
+    "exact_comment_source": "周围玩家人数范围",
+    "method": "curated_parameter_comment",
+    "source": "100;周围玩家人数范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Minimum distance from boss",
+    "exact_comment_source": "和boss的最小距离",
+    "method": "curated_parameter_comment",
+    "source": "100;和boss的最小距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Spray skill damage per instance",
+    "exact_comment_source": "喷射技能每次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;喷射技能每次伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Poison spray tentacle damage radius",
+    "exact_comment_source": "喷毒触手伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "100;喷毒触手伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Poison spray tentacle damage per instance",
+    "exact_comment_source": "喷毒触手每次的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;喷毒触手每次的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Poison spray tentacle explosion damage",
+    "exact_comment_source": "喷毒触手爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;喷毒触手爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Increase maximum health",
+    "exact_comment_source": "增加最大生命值",
+    "method": "curated_parameter_comment",
+    "source": "100;增加最大生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Maximum health increase",
+    "exact_comment_source": "增加的最大生命值",
+    "method": "curated_parameter_comment",
+    "source": "100;增加的最大生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Archangel spawn distance from boss position",
+    "exact_comment_source": "大天使生成距离boss位置",
+    "method": "curated_parameter_comment",
+    "source": "100;大天使生成距离boss位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Tycoon-gain 100 gold for killing ordinary monsters in tower defense",
+    "exact_comment_source": "大富翁-塔防击杀小怪获得100金币",
+    "method": "curated_parameter_comment",
+    "source": "100;大富翁-塔防击杀小怪获得100金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Large crystal instant-kill radius on spawn",
+    "exact_comment_source": "大水晶出生时直死半径",
+    "method": "curated_parameter_comment",
+    "source": "100;大水晶出生时直死半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Width arbitrary, do not set too low",
+    "exact_comment_source": "宽度 随意,不要太低",
+    "method": "curated_parameter_comment",
+    "source": "100;宽度 随意,不要太低",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Push force against monsters",
+    "exact_comment_source": "对怪的推力",
+    "method": "curated_parameter_comment",
+    "source": "100;对怪的推力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Projectile synergy distance 100",
+    "exact_comment_source": "射弹可连携距离100",
+    "method": "curated_parameter_comment",
+    "source": "100;射弹可连携距离100",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Left-click upward impulse",
+    "exact_comment_source": "左键向上冲量",
+    "method": "curated_parameter_comment",
+    "source": "100;左键向上冲量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Left-click attack range increase",
+    "exact_comment_source": "左键增加攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "100;左键增加攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Colossus Axe AOE damage detection radius",
+    "exact_comment_source": "巨神斧AOE伤害检测半径",
+    "method": "curated_parameter_comment",
+    "source": "100;巨神斧AOE伤害检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Billboard health",
+    "exact_comment_source": "广告牌血量",
+    "method": "curated_parameter_comment",
+    "source": "100;广告牌血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Crossbow projectile damage hitbox width",
+    "exact_comment_source": "弩枪射弹伤害盒子宽",
+    "method": "curated_parameter_comment",
+    "source": "100;弩枪射弹伤害盒子宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Skill enhancement ratio",
+    "exact_comment_source": "强化技能比例",
+    "method": "curated_parameter_comment",
+    "source": "100;强化技能比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Extra explosion radius from skill enhancement",
+    "exact_comment_source": "技能强化额外造成爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "100;技能强化额外造成爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Protection-health",
+    "exact_comment_source": "护佑-血量",
+    "method": "curated_parameter_comment",
+    "source": "100;护佑-血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Shield increase",
+    "exact_comment_source": "护盾增加值",
+    "method": "curated_parameter_comment",
+    "source": "100;护盾增加值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Slap sector attack damage",
+    "exact_comment_source": "拍击扇形攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;拍击扇形攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Shockwave stage 1 skill radius",
+    "exact_comment_source": "振动波1段技能半径",
+    "method": "curated_parameter_comment",
+    "source": "100;振动波1段技能半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Energy gained by reloading",
+    "exact_comment_source": "换弹积攒能量",
+    "method": "curated_parameter_comment",
+    "source": "100;换弹积攒能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Palm Breath damage radius",
+    "exact_comment_source": "掌心吐息伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "100;掌心吐息伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Time rift radius",
+    "exact_comment_source": "时间裂缝半径范围",
+    "method": "curated_parameter_comment",
+    "source": "100;时间裂缝半径范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Energy gained by basic attack hits",
+    "exact_comment_source": "普攻命中目标增加能量",
+    "method": "curated_parameter_comment",
+    "source": "100;普攻命中目标增加能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Mechanical charge instant damage on landing",
+    "exact_comment_source": "机械充能落地时的瞬间伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;机械充能落地时的瞬间伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Life-steal health cap per damaging attack",
+    "exact_comment_source": "每次攻击造成伤害的吸血血量上限",
+    "method": "curated_parameter_comment",
+    "source": "100;每次攻击造成伤害的吸血血量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Life-steal health per damage instance",
+    "exact_comment_source": "每次造成伤害的吸血血量",
+    "method": "curated_parameter_comment",
+    "source": "100;每次造成伤害的吸血血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Power per stage",
+    "exact_comment_source": "每段多少电量",
+    "method": "curated_parameter_comment",
+    "source": "100;每段多少电量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;100 per second, doubled for boss",
+    "exact_comment_source": "每秒100点boss翻倍",
+    "method": "curated_parameter_comment",
+    "source": "100;每秒100点boss翻倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Maximum radius increase per second",
+    "exact_comment_source": "每秒增加半径上限",
+    "method": "curated_parameter_comment",
+    "source": "100;每秒增加半径上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Magic circle cooldown",
+    "exact_comment_source": "法阵冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "100;法阵冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Damage multiplier from health spent",
+    "exact_comment_source": "消耗血量的伤害倍数",
+    "method": "curated_parameter_comment",
+    "source": "100;消耗血量的伤害倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Flame damage-over-time detection range",
+    "exact_comment_source": "火焰持续伤害检测范围",
+    "method": "curated_parameter_comment",
+    "source": "100;火焰持续伤害检测范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Sniper right-click missile forward offset",
+    "exact_comment_source": "狙击右键导弹前方偏移",
+    "method": "curated_parameter_comment",
+    "source": "100;狙击右键导弹前方偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Player health recovery",
+    "exact_comment_source": "玩家回血",
+    "method": "curated_parameter_comment",
+    "source": "100;玩家回血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Piercing attack damage",
+    "exact_comment_source": "穿刺攻击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;穿刺攻击伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;First group speed",
+    "exact_comment_source": "第一组速度",
+    "method": "curated_parameter_comment",
+    "source": "100;第一组速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Second, third and fourth group speed",
+    "exact_comment_source": "第二，三，四组速度",
+    "method": "curated_parameter_comment",
+    "source": "100;第二，三，四组速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Maximum energy bar value",
+    "exact_comment_source": "能量条最大值",
+    "method": "curated_parameter_comment",
+    "source": "100;能量条最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Splash damage after weakening",
+    "exact_comment_source": "虚弱后溅射伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;虚弱后溅射伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Ant egg damage",
+    "exact_comment_source": "蚁卵伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;蚁卵伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Reduce damage taken when health is below this value",
+    "exact_comment_source": "血量低于此数值时减少受到的伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;血量低于此数值时减少受到的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Restore health when it is below this value",
+    "exact_comment_source": "血量低于此数值时回复生命值",
+    "method": "curated_parameter_comment",
+    "source": "100;血量低于此数值时回复生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Energy required to reach phase two",
+    "exact_comment_source": "达到第二阶段的能量值",
+    "method": "curated_parameter_comment",
+    "source": "100;达到第二阶段的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Chain lightning damage radius",
+    "exact_comment_source": "闪电链伤害范围半径",
+    "method": "curated_parameter_comment",
+    "source": "100;闪电链伤害范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Trap area trigger radius",
+    "exact_comment_source": "陷阱区域的触发半径",
+    "method": "curated_parameter_comment",
+    "source": "100;陷阱区域的触发半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Advanced projectile size, effective value is after X2",
+    "exact_comment_source": "高阶射弹大小,生效值为X2后的",
+    "method": "curated_parameter_comment",
+    "source": "100;高阶射弹大小,生效值为X2后的",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1024;//Phase one and three shield size",
+    "exact_comment_source": "一三阶段护盾大小",
+    "method": "curated_parameter_comment",
+    "source": "1024;//一三阶段护盾大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10500.000000;Rifle ray detection range",
+    "exact_comment_source": "步枪射线检测射程",
+    "method": "curated_parameter_comment",
+    "source": "10500.000000;步枪射线检测射程",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10500;First hit damage",
+    "exact_comment_source": "首次击中伤害",
+    "method": "curated_parameter_comment",
+    "source": "10500;首次击中伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "106888;Health cap",
+    "exact_comment_source": "血上限",
+    "method": "curated_parameter_comment",
+    "source": "106888;血上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "106889;Attack slow",
+    "exact_comment_source": "攻击减速",
+    "method": "curated_parameter_comment",
+    "source": "106889;攻击减速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10875;Tracking egg damage",
+    "exact_comment_source": "追踪蛋伤害",
+    "method": "curated_parameter_comment",
+    "source": "10875;追踪蛋伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "109240;Damage increase",
+    "exact_comment_source": "增加伤害",
+    "method": "curated_parameter_comment",
+    "source": "109240;增加伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;           //buffer damage",
+    "exact_comment_source": "buffer伤害",
+    "method": "curated_parameter_comment",
+    "source": "10;           //buffer伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;          //Missile pod volley interval",
+    "exact_comment_source": "导弹舱一轮间隔",
+    "method": "curated_parameter_comment",
+    "source": "10;          //导弹舱一轮间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10; //Maximum energy bars in the scene",
+    "exact_comment_source": "场景中最多几个能量棒",
+    "method": "curated_parameter_comment",
+    "source": "10; //场景中最多几个能量棒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10; Stone pillar health",
+    "exact_comment_source": "石柱生命值",
+    "method": "curated_parameter_comment",
+    "source": "10; 石柱生命值",
+    "source_occurrences_in_v155": 1
+  }
+]

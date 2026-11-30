@@ -1,0 +1,576 @@
+[
+  {
+    "english": "0;Ground slam acceleration",
+    "exact_comment_source": "砸地加速度",
+    "method": "curated_parameter_comment",
+    "source": "0;砸地加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Ground slam forward distance",
+    "exact_comment_source": "砸地向前距离",
+    "method": "curated_parameter_comment",
+    "source": "0;砸地向前距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Ground slam energy cost",
+    "exact_comment_source": "砸地能量消耗",
+    "method": "curated_parameter_comment",
+    "source": "0;砸地能量消耗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Lunging slash damage attenuation",
+    "exact_comment_source": "突进斩击的伤害衰减",
+    "method": "curated_parameter_comment",
+    "source": "0;突进斩击的伤害衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Health range lower limit",
+    "exact_comment_source": "血量区间下限",
+    "method": "curated_parameter_comment",
+    "source": "0;血量区间下限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Knockback momentum from dragon explosion",
+    "exact_comment_source": "被龙炸飞动量",
+    "method": "curated_parameter_comment",
+    "source": "0;被龙炸飞动量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Snowflake effect value",
+    "exact_comment_source": "雪花特效值",
+    "method": "curated_parameter_comment",
+    "source": "0;雪花特效值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Energy gained per shotgun attack",
+    "exact_comment_source": "霰弹攻击一次增加能量",
+    "method": "curated_parameter_comment",
+    "source": "0;霰弹攻击一次增加能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Flight duration before speed change",
+    "exact_comment_source": "飞行多久变速",
+    "method": "curated_parameter_comment",
+    "source": "0;飞行多久变速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Flying Thunder God gravity scale",
+    "exact_comment_source": "飞雷神重力缩放",
+    "method": "curated_parameter_comment",
+    "source": "0;飞雷神重力缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Default HP recovery value",
+    "exact_comment_source": "默认HP恢复值",
+    "method": "curated_parameter_comment",
+    "source": "0;默认HP恢复值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.00;Branch selection maximum energy (decimal)",
+    "exact_comment_source": "分支选择能量值最大值(小数)",
+    "method": "curated_parameter_comment",
+    "source": "1.00;分支选择能量值最大值(小数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.00;Branch selection energy recovery per second (decimal)",
+    "exact_comment_source": "分支选择能量值每秒恢复量(小数)",
+    "method": "curated_parameter_comment",
+    "source": "1.00;分支选择能量值每秒恢复量(小数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.00;Rifle distance attenuation coefficient",
+    "exact_comment_source": "步枪距离衰减系数",
+    "method": "curated_parameter_comment",
+    "source": "1.00;步枪距离衰减系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.01;Tower defense mode movement speed bonus ratio",
+    "exact_comment_source": "塔防模式移速加成比例",
+    "method": "curated_parameter_comment",
+    "source": "1.01;塔防模式移速加成比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.01;Petrification duration",
+    "exact_comment_source": "石化持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.01;石化持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.02;Wing synergy damage increase 2%",
+    "exact_comment_source": "翅膀连携增伤2%",
+    "method": "curated_parameter_comment",
+    "source": "1.02;翅膀连携增伤2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0333;V skill transformation time",
+    "exact_comment_source": "V技能变形时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0333;V技能变形时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0333;Equip time",
+    "exact_comment_source": "装备时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0333;装备时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.033;Time to switch weapon from rifle to bow on V key",
+    "exact_comment_source": "按V键武器从步枪切换到弓箭的时间",
+    "method": "curated_parameter_comment",
+    "source": "1.033;按V键武器从步枪切换到弓箭的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.03;3% movement speed",
+    "exact_comment_source": "3%移速",
+    "method": "curated_parameter_comment",
+    "source": "1.03;3%移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.05;// Skill projectile gravity scale",
+    "exact_comment_source": "技能射弹重力缩放",
+    "method": "curated_parameter_comment",
+    "source": "1.05;// 技能射弹重力缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.05;Attack card damage increase percentage",
+    "exact_comment_source": "攻击牌伤害增加百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.05;攻击牌伤害增加百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.08;Second-stage Power of Revenge extra damage multiplier on weak point hit",
+    "exact_comment_source": "二段复仇之力命中弱点额外伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.08;二段复仇之力命中弱点额外伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.08;Skill acceleration effect",
+    "exact_comment_source": "技能加速效果",
+    "method": "curated_parameter_comment",
+    "source": "1.08;技能加速效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.08;Movement speed increase 8%",
+    "exact_comment_source": "移速增幅8%",
+    "method": "curated_parameter_comment",
+    "source": "1.08;移速增幅8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0; //Shield break effect duration",
+    "exact_comment_source": "护盾破碎特效时长",
+    "method": "curated_parameter_comment",
+    "source": "1.0; //护盾破碎特效时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0; Critical hit chance 1 means one hundred percent",
+    "exact_comment_source": "暴击概率 1 百分百",
+    "method": "curated_parameter_comment",
+    "source": "1.0; 暴击概率 1 百分百",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;// Minimum damage interval",
+    "exact_comment_source": "伤害最小间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;// 伤害最小间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Delay from initial warning area to freeze",
+    "exact_comment_source": "从初警示区到冰冻延迟",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//从初警示区到冰冻延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Trigger cooldown for passing through the same pair of porches",
+    "exact_comment_source": "同一对门廊穿越触发冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//同一对门廊穿越触发冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Shake",
+    "exact_comment_source": "抖动",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//抖动",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Attack cooldown",
+    "exact_comment_source": "攻击冷却",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//攻击冷却",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Update interval",
+    "exact_comment_source": "更新间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//更新间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Shattered Moon Crystal volley interval",
+    "exact_comment_source": "碎月陨晶轮次间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//碎月陨晶轮次间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Damage increase percentage after passing through the porch",
+    "exact_comment_source": "穿越门廊后增加伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//穿越门廊后增加伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Damage range increase percentage after passing through the porch",
+    "exact_comment_source": "穿越门廊后增加伤害范围百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//穿越门廊后增加伤害范围百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Damage multiplier with 1 trap",
+    "exact_comment_source": "1个陷阱时伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.0;1个陷阱时伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Boss skill screen shake",
+    "exact_comment_source": "Boss技能震屏",
+    "method": "curated_parameter_comment",
+    "source": "1.0;Boss技能震屏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Duration extended by killing monsters while Buff is active",
+    "exact_comment_source": "Buff有效期内击杀怪物延长时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;Buff有效期内击杀怪物延长时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;V skill damage-over-time interval",
+    "exact_comment_source": "V技能持续伤害时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;V技能持续伤害时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;V key AOE damage interval",
+    "exact_comment_source": "V键AOE伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;V键AOE伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;V key ultimate recovery animation duration",
+    "exact_comment_source": "V键大招后摇动作时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;V键大招后摇动作时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;First-stage Power of Revenge extra damage multiplier on weak point hit",
+    "exact_comment_source": "一段复仇之力命中弱点额外伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.0;一段复仇之力命中弱点额外伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Minimum interval between two activations",
+    "exact_comment_source": "两次激活的最少时长",
+    "method": "curated_parameter_comment",
+    "source": "1.0;两次激活的最少时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Character damage increase check interval",
+    "exact_comment_source": "人物增伤检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;人物增伤检测间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Damage storage ratio %",
+    "exact_comment_source": "伤害储存率%",
+    "method": "curated_parameter_comment",
+    "source": "1.0;伤害储存率%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Damage interval (s)",
+    "exact_comment_source": "伤害间隔(s)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;伤害间隔(s)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Damage interval s",
+    "exact_comment_source": "伤害间隔s",
+    "method": "curated_parameter_comment",
+    "source": "1.0;伤害间隔s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Damage interval duration",
+    "exact_comment_source": "伤害间隔时长",
+    "method": "curated_parameter_comment",
+    "source": "1.0;伤害间隔时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Freeze duration (client countdown)",
+    "exact_comment_source": "冰冻持续时长(客户端倒计时)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;冰冻持续时长(客户端倒计时)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Time from yellow warning area to vortex appearance",
+    "exact_comment_source": "出黄色警示区到出漩涡的时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;出黄色警示区到出漩涡的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Automatic firing slow duration at timeout",
+    "exact_comment_source": "到时自动发射减速时长",
+    "method": "curated_parameter_comment",
+    "source": "1.0;到时自动发射减速时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Automatic firing mark duration at timeout",
+    "exact_comment_source": "到时自动发射标记时长",
+    "method": "curated_parameter_comment",
+    "source": "1.0;到时自动发射标记时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Forelimb crystal normal-state brightness",
+    "exact_comment_source": "前肢晶石常态亮度",
+    "method": "curated_parameter_comment",
+    "source": "1.0;前肢晶石常态亮度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Right-click warhead rage spawn cooldown",
+    "exact_comment_source": "右键弹头狂暴生成CD时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;右键弹头狂暴生成CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Right-click magic circle",
+    "exact_comment_source": "右键魔法阵",
+    "method": "curated_parameter_comment",
+    "source": "1.0;右键魔法阵",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Health recovery frequency",
+    "exact_comment_source": "回血频率",
+    "method": "curated_parameter_comment",
+    "source": "1.0;回血频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Damage increase check interval",
+    "exact_comment_source": "增伤检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;增伤检测间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Value increased/decreased per second when Power of Revenge is not 0",
+    "exact_comment_source": "复仇之力不为0时每秒增加/减少的值",
+    "method": "curated_parameter_comment",
+    "source": "1.0;复仇之力不为0时每秒增加/减少的值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Head damage multiplier",
+    "exact_comment_source": "头部伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.0;头部伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Monster search interval",
+    "exact_comment_source": "寻怪间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;寻怪间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Projectile spread angle",
+    "exact_comment_source": "射弹散射角度",
+    "method": "curated_parameter_comment",
+    "source": "1.0;射弹散射角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Left-click skill early end time",
+    "exact_comment_source": "左键技能提前结束时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;左键技能提前结束时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Maximum 100% damage increase",
+    "exact_comment_source": "最大100%增伤",
+    "method": "curated_parameter_comment",
+    "source": "1.0;最大100%增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Maximum stacked damage reduction percentage",
+    "exact_comment_source": "最大叠加减伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.0;最大叠加减伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Water spout spawn interval",
+    "exact_comment_source": "水柱生成间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;水柱生成间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Magic circle damage increase check interval",
+    "exact_comment_source": "法阵增伤检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;法阵增伤检测间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Hover gravity coefficient",
+    "exact_comment_source": "滞空 受重力影响系数",
+    "method": "curated_parameter_comment",
+    "source": "1.0;滞空 受重力影响系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Laser/normal attack switch animation duration",
+    "exact_comment_source": "激光/正常攻击切换动画播放时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;激光/正常攻击切换动画播放时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Laser Gun level 1 camera rotation multiplier",
+    "exact_comment_source": "激光枪1级镜头旋转倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.0;激光枪1级镜头旋转倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Laser effect thickness level 1",
+    "exact_comment_source": "激光特效粗细1级",
+    "method": "curated_parameter_comment",
+    "source": "1.0;激光特效粗细1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Laser effect thickness level 2",
+    "exact_comment_source": "激光特效粗细2级",
+    "method": "curated_parameter_comment",
+    "source": "1.0;激光特效粗细2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Laser effect thickness level 3",
+    "exact_comment_source": "激光特效粗细3级",
+    "method": "curated_parameter_comment",
+    "source": "1.0;激光特效粗细3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Overall effect Z-axis offset (prevents burial in ground)",
+    "exact_comment_source": "特效整体Z轴偏移（防止被地面掩埋）",
+    "method": "curated_parameter_comment",
+    "source": "1.0;特效整体Z轴偏移（防止被地面掩埋）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Petrification duration",
+    "exact_comment_source": "石化时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;石化时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Sharpshooter damage coefficient",
+    "exact_comment_source": "神枪手伤害系数",
+    "method": "curated_parameter_comment",
+    "source": "1.0;神枪手伤害系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Energy recovery interval",
+    "exact_comment_source": "能量恢复间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;能量恢复间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Anchor check interval",
+    "exact_comment_source": "船锚检测间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;船锚检测间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Anchor curse buff damage interval",
+    "exact_comment_source": "船锚诅咒buff伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;船锚诅咒buff伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Delay from blue anchor spawn to explosion",
+    "exact_comment_source": "蓝色船锚生成多久后爆炸",
+    "method": "curated_parameter_comment",
+    "source": "1.0;蓝色船锚生成多久后爆炸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Decal duration",
+    "exact_comment_source": "贴画持续时长",
+    "method": "curated_parameter_comment",
+    "source": "1.0;贴画持续时长",
+    "source_occurrences_in_v155": 1
+  }
+]

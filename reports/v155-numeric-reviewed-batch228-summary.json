@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 95
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 95,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 95,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "227ef122d706eef83168ebcb58d7e9b5aa1e6bc48e46d3761c3983c4d39d249f",
+  "terms_in_lexicon": 95,
+  "top_comment_counts": {
+    "100的钱": 1,
+    "Buff伤害二级": 1,
+    "DOT伤害值": 1,
+    "DOT伤害值（对Boss，下同）": 1,
+    "V小怪幕距离人物的高度": 1,
+    "V技能Boss特效倍数": 1,
+    "火虫伤害": 1,
+    "猎场备弹": 1,
+    "生成光球爆炸范围": 1,
+    "电流伤害": 1,
+    "盾嘲讽半径": 1,
+    "聚合伤害范围": 1,
+    "自动拾取半径": 1,
+    "蜘魔地刺伤害值": 1,
+    "陨石栅栏两个石头间距": 1,
+    "陨石锥连射爆炸范围": 1,
+    "骨针发射蝙蝠群的飞行宽度": 1,
+    "高的冲击波z轴偏移": 1,
+    "鸟喙啄伤害范围的前移距离": 1,
+    "黑潮侵蚀宽度": 1
+  },
+  "total_source_occurrences": 95,
+  "version": "v155"
+}
