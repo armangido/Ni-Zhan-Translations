@@ -1265,3 +1265,12 @@ The original handoff remains the scope and safety reference.
 
 - Reviewed **60** exact numeric parameter sources covering **120** occurrences. The original queue has **12,039 accepted / 7,718 remaining**, including 97 format holds. See `reports/v155-review-batch268-coverage.json`.
 - Independent comparison against batch 267 found **120 changed lines in 14 files**, all matching the batch mappings. All **382 TGame originals** round-tripped; **223 TGame outputs** were packed and verified. Four previously verified Engine outputs and their manifest were copied and hash-matched to batch 267. **154/154 tests pass.** The private package is `local/v155-f4-private-packed-batch268-20261130/`, uninstalled and not gameplay tested.
+
+## Batches 270–273 — numeric comments, format corrections and UI (30 November 2026)
+
+- Reviewed **24 numeric sources** (96 occurrences) and **45 UI sources** (51 occurrences); corrected unsafe quote characters in **25 existing translations** (27 occurrences). The original queue has **12,133 accepted / 7,624 remaining**, including 72 format holds. See `reports/v155-review-batch273-coverage.json`.
+- Independent comparison with batch 268 found **127 changed lines**, all matching the reviewed mappings or format corrections. All **382 TGame originals** round-tripped; **223 TGame outputs** were packed and verified. Four Engine outputs and their manifest were copied and hash-matched to batch 268. **157/157 tests pass.** The private package is `local/v155-f4-private-packed-batch273-20261130/`, uninstalled and not gameplay tested. Some reviewed UI phrases remain outside validated writer scopes.
+
+### Binary UI read-only research (30 November 2026)
+
+In five hash-verified v155 UI packages, an on-host research audit found 374 SwfMovie exports. Of these, 370 contained bounded uncompressed GFX movies whose top-level tag streams parsed through End; 20,814 DefineEditText bodies decoded, including 9,673 with Han in initial text. Four exports remain unexplained. `tools/gfx_readonly.py` provides a bounded movie/tag and DefineEditText reader with synthetic tests; the private package extraction audit and text remain local. This five-package sample does not cover nested sprites or other text types, and establishes neither a complete inventory nor a safe binary writer or in-game rendering.
