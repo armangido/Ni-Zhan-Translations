@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 78
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 78,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 78,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "c5d96a0623aac4a21fc7d0b8d4efbd261d1b647eafe33f780fc9b225a5876fcb",
+  "terms_in_lexicon": 78,
+  "top_comment_counts": {
+    "中级导弹范围": 1,
+    "初级炮弹范围": 1,
+    "刷怪距离": 1,
+    "泥雨在多大范围内产生": 1,
+    "激光枪1级射程": 1,
+    "激光枪2级射程": 1,
+    "激光枪3级射程": 1,
+    "炮台激光伤害": 1,
+    "猎场V键追踪弹飞行加速度": 1,
+    "生成光柱最大范围": 1,
+    "短边长": 1,
+    "腰带初始加入的金币数：": 1,
+    "蚁卵产生范围(长边)": 1,
+    "追踪弹寻敌范围": 1,
+    "释放右键增加护盾值": 1,
+    "长枪伤害半径": 1,
+    "长边长": 1,
+    "闪电狼区域伤害": 1,
+    "高级导弹范围": 1,
+    "龙的检测距离": 1
+  },
+  "total_source_occurrences": 78,
+  "version": "v155"
+}

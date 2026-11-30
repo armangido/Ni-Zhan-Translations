@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 81
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 81,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 81,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "dd3452dc311ce269bd3de4a874d9258afe60099f7bf0896bf42a1cca18f99c92",
+  "terms_in_lexicon": 81,
+  "top_comment_counts": {
+    "10000的概率是1%": 1,
+    "1层光盾抵挡暗元素伤害比例": 1,
+    "1的钱": 1,
+    "38星，狐火球触发概率": 1,
+    "3层棱晶技能释放间隔": 1,
+    "41星光闪生成光盾": 1,
+    "第二个波延迟": 1,
+    "系数指数": 1,
+    "蝙蝠群伤害间隔": 1,
+    "蝙蝠群受到伤害固定值": 1,
+    "蝙蝠群最小数量": 1,
+    "行走时地面残留伤害域伤害间隔": 1,
+    "被踩死造成的伤害": 1,
+    "警示区到出伤害的延迟": 1,
+    "转阶段减伤": 1,
+    "重锤的锁定时间": 1,
+    "额外增加穿透数量_单一": 1,
+    "鸟动画的生命周期 不要长于动画时间": 1,
+    "黑洞时导弹发射间隔": 1,
+    "黑潮侵蚀生成的虫子数量": 1
+  },
+  "total_source_occurrences": 81,
+  "version": "v155"
+}

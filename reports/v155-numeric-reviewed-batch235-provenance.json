@@ -1,0 +1,611 @@
+[
+  {
+    "english": "17000;15 stars",
+    "exact_comment_source": "15星",
+    "method": "curated_parameter_comment",
+    "source": "17000;15星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "170;Mech firearm damage reduction threshold (excluding heavy weapons)",
+    "exact_comment_source": "机甲枪械伤害缩减阈值（非大杀器）",
+    "method": "curated_parameter_comment",
+    "source": "170;机甲枪械伤害缩减阈值（非大杀器）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1728;Airborne enemy search range",
+    "exact_comment_source": "空中敌人索敌范围",
+    "method": "curated_parameter_comment",
+    "source": "1728;空中敌人索敌范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "17500;16 stars",
+    "exact_comment_source": "16星",
+    "method": "curated_parameter_comment",
+    "source": "17500;16星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "17500;King card deck damage",
+    "exact_comment_source": "国王卡组伤害",
+    "method": "curated_parameter_comment",
+    "source": "17500;国王卡组伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800.0;V key damage radius during second-stage V (Sacrifice)",
+    "exact_comment_source": "二段V(献祭)期间V键伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "1800.0;二段V(献祭)期间V键伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180000;Detonation damage",
+    "exact_comment_source": "引爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "180000;引爆伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "18000;17 stars",
+    "exact_comment_source": "17星",
+    "method": "curated_parameter_comment",
+    "source": "18000;17星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "18000;EMP bomb damage",
+    "exact_comment_source": "EMP炸弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "18000;EMP炸弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "18000;Scan ray rotation speed",
+    "exact_comment_source": "扫描光线旋转的速度",
+    "method": "curated_parameter_comment",
+    "source": "18000;扫描光线旋转的速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Right-click lava flight speed",
+    "exact_comment_source": "右键熔岩飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1800;右键熔岩飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Monster search range",
+    "exact_comment_source": "寻怪范围",
+    "method": "curated_parameter_comment",
+    "source": "1800;寻怪范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Ordinary monster damage range",
+    "exact_comment_source": "小怪伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1800;小怪伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Ordinary monster curtain damage range",
+    "exact_comment_source": "小怪幕伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1800;小怪幕伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Left-click bullet flight speed",
+    "exact_comment_source": "左键子弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1800;左键子弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Lightning strike stage three radius",
+    "exact_comment_source": "落雷三段半径",
+    "method": "curated_parameter_comment",
+    "source": "1800;落雷三段半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Ant egg spawn range (short side)",
+    "exact_comment_source": "蚁卵产生范围(短边)",
+    "method": "curated_parameter_comment",
+    "source": "1800;蚁卵产生范围(短边)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;//V skill cooldown",
+    "exact_comment_source": "V技能冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "180;//V技能冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;//Crystal cone damage range",
+    "exact_comment_source": "结晶锥伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "180;//结晶锥伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;//Crystal cone knockback range",
+    "exact_comment_source": "结晶锥击退范围",
+    "method": "curated_parameter_comment",
+    "source": "180;//结晶锥击退范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Buff4 self and nearby players movement speed +180",
+    "exact_comment_source": "Buff4自身及周围玩家移速+180",
+    "method": "curated_parameter_comment",
+    "source": "180;Buff4自身及周围玩家移速+180",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;slomo skill global cooldown",
+    "exact_comment_source": "slomo技能全局CD时间",
+    "method": "curated_parameter_comment",
+    "source": "180;slomo技能全局CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Healing duration",
+    "exact_comment_source": "加血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "180;加血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Internal cooldown when transformed into other skills",
+    "exact_comment_source": "幻化其他技能时的内置cd",
+    "method": "curated_parameter_comment",
+    "source": "180;幻化其他技能时的内置cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Bouncing mode height",
+    "exact_comment_source": "弹弹乐用高度",
+    "method": "curated_parameter_comment",
+    "source": "180;弹弹乐用高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Sector central angle",
+    "exact_comment_source": "扇形圆心角",
+    "method": "curated_parameter_comment",
+    "source": "180;扇形圆心角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Time Reversal skill global cooldown",
+    "exact_comment_source": "时光倒流技能全局CD时间",
+    "method": "curated_parameter_comment",
+    "source": "180;时光倒流技能全局CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "180;Stealth mark sector angle",
+    "exact_comment_source": "隐身标记扇形角度",
+    "method": "curated_parameter_comment",
+    "source": "180;隐身标记扇形角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "18500;18 stars",
+    "exact_comment_source": "18星",
+    "method": "curated_parameter_comment",
+    "source": "18500;18星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1860;//boss area ground height",
+    "exact_comment_source": "boss区地面高度",
+    "method": "curated_parameter_comment",
+    "source": "1860;//boss区地面高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "18;//Character synergy cooldown",
+    "exact_comment_source": "角色联动CD",
+    "method": "curated_parameter_comment",
+    "source": "18;//角色联动CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "18;Delay after spawn before countdown appears",
+    "exact_comment_source": "出生几秒后出现倒计时",
+    "method": "curated_parameter_comment",
+    "source": "18;出生几秒后出现倒计时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "19000;19 stars",
+    "exact_comment_source": "19星",
+    "method": "curated_parameter_comment",
+    "source": "19000;19星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "191;//Minimum height after connection",
+    "exact_comment_source": "连线后最低高度",
+    "method": "curated_parameter_comment",
+    "source": "191;//连线后最低高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "19500;20 stars",
+    "exact_comment_source": "20星",
+    "method": "curated_parameter_comment",
+    "source": "19500;20星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;         //Missile launch time",
+    "exact_comment_source": "导弹的飞起时间",
+    "method": "curated_parameter_comment",
+    "source": "1;         //导弹的飞起时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;   //Shockwave spread duration",
+    "exact_comment_source": "冲击波扩散时间",
+    "method": "curated_parameter_comment",
+    "source": "1;   //冲击波扩散时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1; Level 1 fires 1",
+    "exact_comment_source": "1级发射1个",
+    "method": "curated_parameter_comment",
+    "source": "1; 1级发射1个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1; >0  Enable Abyss Tower Defense damage scaling",
+    "exact_comment_source": ">0  开启深渊塔防伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "1; >0  开启深渊塔防伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1; Right-click first attack delay",
+    "exact_comment_source": "右键第一下延时",
+    "method": "curated_parameter_comment",
+    "source": "1; 右键第一下延时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1; Right-click second attack delay",
+    "exact_comment_source": "右键第二下延时",
+    "method": "curated_parameter_comment",
+    "source": "1; 右键第二下延时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1; Activation time",
+    "exact_comment_source": "激活时间",
+    "method": "curated_parameter_comment",
+    "source": "1; 激活时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1; Nearby player count when activating skill",
+    "exact_comment_source": "释放技能时周围玩家数量",
+    "method": "curated_parameter_comment",
+    "source": "1; 释放技能时周围玩家数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;*Lightning Storm ranged attack interval*",
+    "exact_comment_source": "*闪电风暴远程攻击间隔*",
+    "method": "curated_parameter_comment",
+    "source": "1;*闪电风暴远程攻击间隔*",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;/* Lifetime 5 */",
+    "exact_comment_source": "/* 存活时间5 */",
+    "method": "curated_parameter_comment",
+    "source": "1;/* 存活时间5 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//0 effect spawn wait time,",
+    "exact_comment_source": "0出特效等待时间,",
+    "method": "curated_parameter_comment",
+    "source": "1;//0出特效等待时间,",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Damage above 0 stacks",
+    "exact_comment_source": "0层以上的伤害",
+    "method": "curated_parameter_comment",
+    "source": "1;//0层以上的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//1 wait time from effect completion to action",
+    "exact_comment_source": "1出完特效出动作等待时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//1出完特效出动作等待时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Damage above 20 stacks",
+    "exact_comment_source": "20层以上的伤害",
+    "method": "curated_parameter_comment",
+    "source": "1;//20层以上的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//26 stars, Thunder Shield maximum stacks",
+    "exact_comment_source": "26星，雷盾的最大层数",
+    "method": "curated_parameter_comment",
+    "source": "1;//26星，雷盾的最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//38 stars, Lightning Orb trigger chance",
+    "exact_comment_source": "38星，雷电球触发概率",
+    "method": "curated_parameter_comment",
+    "source": "1;//38星，雷电球触发概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//buff active duration",
+    "exact_comment_source": "buff生效时长",
+    "method": "curated_parameter_comment",
+    "source": "1;//buff生效时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Downward slam delay, match damage to animation",
+    "exact_comment_source": "下砸延迟 配合动画出伤害",
+    "method": "curated_parameter_comment",
+    "source": "1;//下砸延迟 配合动画出伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Shield-raising transition duration",
+    "exact_comment_source": "举盾切换时长",
+    "method": "curated_parameter_comment",
+    "source": "1;//举盾切换时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Base damage coefficient",
+    "exact_comment_source": "伤害系数基数",
+    "method": "curated_parameter_comment",
+    "source": "1;//伤害系数基数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Use count range",
+    "exact_comment_source": "使用次数范围",
+    "method": "curated_parameter_comment",
+    "source": "1;//使用次数范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Stay duration (minimum)",
+    "exact_comment_source": "停留时间（最小值）",
+    "method": "curated_parameter_comment",
+    "source": "1;//停留时间（最小值）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Freeze damage interval",
+    "exact_comment_source": "冰冻伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;//冰冻伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Freeze duration (maximum stacks)",
+    "exact_comment_source": "冻结时间（满层数）",
+    "method": "curated_parameter_comment",
+    "source": "1;//冻结时间（满层数）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Delay before player water spout appears",
+    "exact_comment_source": "出玩家水柱的延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//出玩家水柱的延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Delay before target water spout appears",
+    "exact_comment_source": "出目标水柱的延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//出目标水柱的延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//State switch use count",
+    "exact_comment_source": "切换状态使用次数",
+    "method": "curated_parameter_comment",
+    "source": "1;//切换状态使用次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Initial energy",
+    "exact_comment_source": "初始能量",
+    "method": "curated_parameter_comment",
+    "source": "1;//初始能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Player count check",
+    "exact_comment_source": "判定人数",
+    "method": "curated_parameter_comment",
+    "source": "1;//判定人数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Crystals spawned per instance",
+    "exact_comment_source": "单次生成晶石数量",
+    "method": "curated_parameter_comment",
+    "source": "1;//单次生成晶石数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Insect count per wave",
+    "exact_comment_source": "单波虫子数量",
+    "method": "curated_parameter_comment",
+    "source": "1;//单波虫子数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Stationary duration",
+    "exact_comment_source": "原地持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//原地持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Fire N volleys",
+    "exact_comment_source": "发射N轮",
+    "method": "curated_parameter_comment",
+    "source": "1;//发射N轮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Spawn Y insects when hit",
+    "exact_comment_source": "受击生成Y个虫子",
+    "method": "curated_parameter_comment",
+    "source": "1;//受击生成Y个虫子",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Number summoned",
+    "exact_comment_source": "召唤几个",
+    "method": "curated_parameter_comment",
+    "source": "1;//召唤几个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Right-click projectile field chill debuff stacking interval",
+    "exact_comment_source": "右键射弹领域叠加寒气debuff间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;//右键射弹领域叠加寒气debuff间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Right-click skill V key charge per second",
+    "exact_comment_source": "右键技能 每秒V键充能",
+    "method": "curated_parameter_comment",
+    "source": "1;//右键技能 每秒V键充能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Boomerang lock-on time",
+    "exact_comment_source": "回旋镖的锁定时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//回旋镖的锁定时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Fall lock-on time",
+    "exact_comment_source": "坠的锁定时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//坠的锁定时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Growth duration",
+    "exact_comment_source": "增长持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//增长持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Chance for elemental monsters to spawn in current level",
+    "exact_comment_source": "当前关卡能够生成元素怪的概率",
+    "method": "curated_parameter_comment",
+    "source": "1;//当前关卡能够生成元素怪的概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Expansion duration",
+    "exact_comment_source": "扩大时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//扩大时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Minimum remaining ammunition required for skill",
+    "exact_comment_source": "技能可用的最小剩余弹药",
+    "method": "curated_parameter_comment",
+    "source": "1;//技能可用的最小剩余弹药",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Skill wave count",
+    "exact_comment_source": "技能波次",
+    "method": "curated_parameter_comment",
+    "source": "1;//技能波次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Skill effect component scale",
+    "exact_comment_source": "技能特效组件缩放",
+    "method": "curated_parameter_comment",
+    "source": "1;//技能特效组件缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Skill orb maximum radius",
+    "exact_comment_source": "技能球体最大半径",
+    "method": "curated_parameter_comment",
+    "source": "1;//技能球体最大半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Attack warning appearance interval",
+    "exact_comment_source": "攻击预警出现间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//攻击预警出现间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Crystal Surface Cut lock-on time",
+    "exact_comment_source": "晶面切割的锁定时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//晶面切割的锁定时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Laser lifetime extension",
+    "exact_comment_source": "激光生命周期延长",
+    "method": "curated_parameter_comment",
+    "source": "1;//激光生命周期延长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Laser lifetime adjustment",
+    "exact_comment_source": "激光生命周期调节",
+    "method": "curated_parameter_comment",
+    "source": "1;//激光生命周期调节",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Player count",
+    "exact_comment_source": "玩家数量",
+    "method": "curated_parameter_comment",
+    "source": "1;//玩家数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Shield projectile launch interval",
+    "exact_comment_source": "盾射弹发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;//盾射弹发射间隔",
+    "source_occurrences_in_v155": 1
+  }
+]

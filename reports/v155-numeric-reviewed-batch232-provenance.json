@@ -1,0 +1,534 @@
+[
+  {
+    "english": "120;Belt speed skill cooldown",
+    "exact_comment_source": "腰带速度技能CD时间",
+    "method": "curated_parameter_comment",
+    "source": "120;腰带速度技能CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "125000;Large axe damage",
+    "exact_comment_source": "大斧子伤害",
+    "method": "curated_parameter_comment",
+    "source": "125000;大斧子伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12500;6 stars",
+    "exact_comment_source": "6星",
+    "method": "curated_parameter_comment",
+    "source": "12500;6星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "125;Missile damage range",
+    "exact_comment_source": "导弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "125;导弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "128;EMP range",
+    "exact_comment_source": "EMP范围",
+    "method": "curated_parameter_comment",
+    "source": "128;EMP范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;      // Ammunition count",
+    "exact_comment_source": "载弹数量",
+    "method": "curated_parameter_comment",
+    "source": "12;      // 载弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12; Water flow spawn frequency",
+    "exact_comment_source": "水流生成频率",
+    "method": "curated_parameter_comment",
+    "source": "12; 水流生成频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;/** Skill duration*/",
+    "exact_comment_source": "/** 技能持续时间*/",
+    "method": "curated_parameter_comment",
+    "source": "12;/** 技能持续时间*/",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;//V skill placed object lifetime",
+    "exact_comment_source": "V技能放置物生命周期",
+    "method": "curated_parameter_comment",
+    "source": "12;//V技能放置物生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;//Number of Hunting Web silk projectiles fired",
+    "exact_comment_source": "狩猎蛛网蛛丝弹的发射数量",
+    "method": "curated_parameter_comment",
+    "source": "12;//狩猎蛛网蛛丝弹的发射数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;//Lingering ground damage area lifetime while walking",
+    "exact_comment_source": "行走时地面残留伤害域生命周期",
+    "method": "curated_parameter_comment",
+    "source": "12;//行走时地面残留伤害域生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;Charge interval",
+    "exact_comment_source": "充电间隔",
+    "method": "curated_parameter_comment",
+    "source": "12;充电间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;Charge arrow rain activation count 1800",
+    "exact_comment_source": "冲锋箭雨释放次数1800",
+    "method": "curated_parameter_comment",
+    "source": "12;冲锋箭雨释放次数1800",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;Large bat swarm San deduction",
+    "exact_comment_source": "大蝙蝠群扣除San值",
+    "method": "curated_parameter_comment",
+    "source": "12;大蝙蝠群扣除San值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;Little bat swarm maximum health",
+    "exact_comment_source": "小蝙蝠群最大血量",
+    "method": "curated_parameter_comment",
+    "source": "12;小蝙蝠群最大血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12;Spawn one attack-speed skill projectile per 12 projectiles",
+    "exact_comment_source": "每12个射弹生成一个攻速技能射弹",
+    "method": "curated_parameter_comment",
+    "source": "12;每12个射弹生成一个攻速技能射弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13000;7 stars",
+    "exact_comment_source": "7星",
+    "method": "curated_parameter_comment",
+    "source": "13000;7星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13000;Laser mode laser damage",
+    "exact_comment_source": "激光模式激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "13000;激光模式激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1300;   //Laser linear speed",
+    "exact_comment_source": "激光线速度",
+    "method": "curated_parameter_comment",
+    "source": "1300;   //激光线速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "130;//Melee attack decal rotation angle left-click first attack",
+    "exact_comment_source": "近战攻击贴花旋转角度 左键第一下",
+    "method": "curated_parameter_comment",
+    "source": "130;//近战攻击贴花旋转角度 左键第一下",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13444.0;Crossbow damage in V key mount state changed to",
+    "exact_comment_source": "V键坐骑状态下弩枪伤害修改为",
+    "method": "curated_parameter_comment",
+    "source": "13444.0;V键坐骑状态下弩枪伤害修改为",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13444;Crossbow projectile damage per instance",
+    "exact_comment_source": "弩枪射弹每次伤害",
+    "method": "curated_parameter_comment",
+    "source": "13444;弩枪射弹每次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13500;8 stars",
+    "exact_comment_source": "8星",
+    "method": "curated_parameter_comment",
+    "source": "13500;8星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1350;              //Sword flight speed",
+    "exact_comment_source": "剑飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1350;              //剑飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1350;Distance from center at which shark immediately explodes",
+    "exact_comment_source": "鲨鱼离中心点多远直接爆炸",
+    "method": "curated_parameter_comment",
+    "source": "1350;鲨鱼离中心点多远直接爆炸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13;Mechanic three support train warning duration",
+    "exact_comment_source": "机制三支援列车预警时间",
+    "method": "curated_parameter_comment",
+    "source": "13;机制三支援列车预警时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "14.0;Lifetime after landing",
+    "exact_comment_source": "落地后的生命周期",
+    "method": "curated_parameter_comment",
+    "source": "14.0;落地后的生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1400.000000;Left-click instant ray damage",
+    "exact_comment_source": "左键即时射线伤害",
+    "method": "curated_parameter_comment",
+    "source": "1400.000000;左键即时射线伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "14000;9 stars",
+    "exact_comment_source": "9星",
+    "method": "curated_parameter_comment",
+    "source": "14000;9星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1400;         //Movement distance Y bridge",
+    "exact_comment_source": "移动距离Y舰桥",
+    "method": "curated_parameter_comment",
+    "source": "1400;         //移动距离Y舰桥",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1400;//Ray speed after breaking Sacrifice enhancement",
+    "exact_comment_source": "献祭强化打破后的射线速度",
+    "method": "curated_parameter_comment",
+    "source": "1400;//献祭强化打破后的射线速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1400;Tracking projectile maximum speed",
+    "exact_comment_source": "跟踪弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1400;跟踪弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "140;Maximum camera offset to the left",
+    "exact_comment_source": "相机向左偏移最大数值",
+    "method": "curated_parameter_comment",
+    "source": "140;相机向左偏移最大数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "14500;10 stars",
+    "exact_comment_source": "10星",
+    "method": "curated_parameter_comment",
+    "source": "14500;10星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1499999;Sword Dance Storm damage",
+    "exact_comment_source": "剑舞风暴伤害",
+    "method": "curated_parameter_comment",
+    "source": "1499999;剑舞风暴伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "14;Dragon Wing bullet wound range",
+    "exact_comment_source": "龙翼子弹伤口范围",
+    "method": "curated_parameter_comment",
+    "source": "14;龙翼子弹伤口范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Buff4 duration 15",
+    "exact_comment_source": "Buff4持续时间15",
+    "method": "curated_parameter_comment",
+    "source": "15.0;Buff4持续时间15",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Three-line monster lock detection offset",
+    "exact_comment_source": "三线锁怪检测偏移",
+    "method": "curated_parameter_comment",
+    "source": "15.0;三线锁怪检测偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Donghuang Bell lifetime",
+    "exact_comment_source": "东皇钟生命周期",
+    "method": "curated_parameter_comment",
+    "source": "15.0;东皇钟生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Damage cap against driver",
+    "exact_comment_source": "攻击驾驶员伤害上限",
+    "method": "curated_parameter_comment",
+    "source": "15.0;攻击驾驶员伤害上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150.000000;Damage impulse",
+    "exact_comment_source": "伤害冲量",
+    "method": "curated_parameter_comment",
+    "source": "150.000000;伤害冲量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150.0;Power of Revenge maximum",
+    "exact_comment_source": "复仇之力最大值",
+    "method": "curated_parameter_comment",
+    "source": "150.0;复仇之力最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150.0;Blue anchor explosion radius",
+    "exact_comment_source": "蓝色船锚爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "150.0;蓝色船锚爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500.0;V key AOE damage radius",
+    "exact_comment_source": "V键AOE伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "1500.0;V键AOE伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500.0;V key thundercloud release forward distance from player",
+    "exact_comment_source": "V键雷云释放位置距离玩家的前向距离",
+    "method": "curated_parameter_comment",
+    "source": "1500.0;V键雷云释放位置距离玩家的前向距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500.0;Crossbow form projectile flight speed",
+    "exact_comment_source": "弩形态射弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500.0;弩形态射弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150000;/// Right-click skill damage",
+    "exact_comment_source": "/ 右键技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "150000;/// 右键技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150000;Tycoon-maximum 150000 gold per match",
+    "exact_comment_source": "大富翁-单局最高可得150000金币",
+    "method": "curated_parameter_comment",
+    "source": "150000;大富翁-单局最高可得150000金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;//Large lightning orb damage",
+    "exact_comment_source": "大雷球伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;//大雷球伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;//Little Fire Dragon explosion damage",
+    "exact_comment_source": "小火龙爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;//小火龙爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;//Corrosion detonation damage 1 stack damage",
+    "exact_comment_source": "腐蚀引爆伤害 1层伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;//腐蚀引爆伤害 1层伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;11 stars",
+    "exact_comment_source": "11星",
+    "method": "curated_parameter_comment",
+    "source": "15000;11星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;V skill area damage-over-time value",
+    "exact_comment_source": "V技能范围性质的持续伤害值",
+    "method": "curated_parameter_comment",
+    "source": "15000;V技能范围性质的持续伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Damage per punch during V key duration",
+    "exact_comment_source": "V键持续期间每拳的伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;V键持续期间每拳的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Scattered axe damage",
+    "exact_comment_source": "分散斧子伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;分散斧子伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Right-click base damage",
+    "exact_comment_source": "右键基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;右键基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Right-click lightning strike damage",
+    "exact_comment_source": "右键落雷伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;右键落雷伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Holy damage",
+    "exact_comment_source": "圣洁伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;圣洁伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Burning ground area damage",
+    "exact_comment_source": "燃地火场伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;燃地火场伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Hammer damage range",
+    "exact_comment_source": "锤子伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "15000;锤子伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Black hole continuous stage one damage",
+    "exact_comment_source": "黑洞持续一阶伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;黑洞持续一阶伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Dragon body damage collision damage",
+    "exact_comment_source": "龙身伤害碰撞伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;龙身伤害碰撞伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500; //Right-click activation distance",
+    "exact_comment_source": "右键释放距离",
+    "method": "curated_parameter_comment",
+    "source": "1500; //右键释放距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500; //Buoyancy generated by super waterspout",
+    "exact_comment_source": "超级水龙卷产生的浮力",
+    "method": "curated_parameter_comment",
+    "source": "1500; //超级水龙卷产生的浮力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Projectile maximum travel distance",
+    "exact_comment_source": "射弹最大行走距离",
+    "method": "curated_parameter_comment",
+    "source": "1500;//射弹最大行走距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Water droplet self-destruct damage",
+    "exact_comment_source": "水珠自爆伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1500;//水珠自爆伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Bleed damage per second",
+    "exact_comment_source": "流血 每秒伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1500;//流血 每秒伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Shield projectile maximum speed",
+    "exact_comment_source": "盾射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//盾射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Shattered Moon Crystal flight speed",
+    "exact_comment_source": "碎月陨晶飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//碎月陨晶飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Energy orb flight speed",
+    "exact_comment_source": "能量绣球飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//能量绣球飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Maximum porch traversal teleport distance",
+    "exact_comment_source": "门廊穿越传送最大距离",
+    "method": "curated_parameter_comment",
+    "source": "1500;//门廊穿越传送最大距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Maximum F key placement distance",
+    "exact_comment_source": "F键可放置最远距离",
+    "method": "curated_parameter_comment",
+    "source": "1500;F键可放置最远距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;V skill damage range-level 3",
+    "exact_comment_source": "V技能伤害范围-3级",
+    "method": "curated_parameter_comment",
+    "source": "1500;V技能伤害范围-3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;V skill healing range-level 3",
+    "exact_comment_source": "V技能加血范围-3级",
+    "method": "curated_parameter_comment",
+    "source": "1500;V技能加血范围-3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;V skill left-click attack damage",
+    "exact_comment_source": "V技能左键攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "1500;V技能左键攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35000;Holy damage",
+    "exact_comment_source": "圣洁伤害",
+    "method": "curated_parameter_comment",
+    "source": "35000;圣洁伤害",
+    "source_occurrences_in_v155": 1
+  }
+]

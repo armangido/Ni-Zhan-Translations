@@ -1,0 +1,569 @@
+[
+  {
+    "english": "10;//Laser countdown",
+    "exact_comment_source": "激光倒计时",
+    "method": "curated_parameter_comment",
+    "source": "10;//激光倒计时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Fire wall damage",
+    "exact_comment_source": "火墙伤害",
+    "method": "curated_parameter_comment",
+    "source": "10;//火墙伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Fire wall duration",
+    "exact_comment_source": "火墙的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//火墙的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Flame tier two_spread angle smaller value means smaller angle",
+    "exact_comment_source": "火焰二费_散射角度数值越小角度越小",
+    "method": "curated_parameter_comment",
+    "source": "10;//火焰二费_散射角度数值越小角度越小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Fire insect self-destruct duration",
+    "exact_comment_source": "火虫自爆时长",
+    "method": "curated_parameter_comment",
+    "source": "10;//火虫自爆时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Number of rays after breaking Sacrifice enhancement",
+    "exact_comment_source": "献祭强化打破后的射线数量",
+    "method": "curated_parameter_comment",
+    "source": "10;//献祭强化打破后的射线数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//First monster spawn",
+    "exact_comment_source": "第一次怪物刷新",
+    "method": "curated_parameter_comment",
+    "source": "10;//第一次怪物刷新",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Second monster spawn (time after previous spawn)",
+    "exact_comment_source": "第二次怪物刷新（上一次刷后时间）",
+    "method": "curated_parameter_comment",
+    "source": "10;//第二次怪物刷新（上一次刷后时间）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Corrosion tier two_spread angle",
+    "exact_comment_source": "腐蚀二费_散射角度",
+    "method": "curated_parameter_comment",
+    "source": "10;//腐蚀二费_散射角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Bat swarm maximum lifetime",
+    "exact_comment_source": "蝙蝠群生命最大周期",
+    "method": "curated_parameter_comment",
+    "source": "10;//蝙蝠群生命最大周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Phase transition time",
+    "exact_comment_source": "转阶段时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//转阶段时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Lightning tier two_spread angle smaller value means smaller angle",
+    "exact_comment_source": "雷二费_散射角度数值越小角度越小",
+    "method": "curated_parameter_comment",
+    "source": "10;//雷二费_散射角度数值越小角度越小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Damage received in Black Tide state",
+    "exact_comment_source": "黑潮状态下收到的伤害",
+    "method": "curated_parameter_comment",
+    "source": "10;//黑潮状态下收到的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;10 money",
+    "exact_comment_source": "10的钱",
+    "method": "curated_parameter_comment",
+    "source": "10;10的钱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;41-star T+6 light shield maximum stacks",
+    "exact_comment_source": "41星T+6光盾最大层数",
+    "method": "curated_parameter_comment",
+    "source": "10;41星T+6光盾最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Buff stacks",
+    "exact_comment_source": "Buff层数",
+    "method": "curated_parameter_comment",
+    "source": "10;Buff层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Loop mouse sensitivity limit",
+    "exact_comment_source": "Loop鼠标灵敏度限制",
+    "method": "curated_parameter_comment",
+    "source": "10;Loop鼠标灵敏度限制",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;V skill maximum airborne lifetime",
+    "exact_comment_source": "V技能不落地最大生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;V技能不落地最大生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;V skill maximum orb count",
+    "exact_comment_source": "V技能最大球数量",
+    "method": "curated_parameter_comment",
+    "source": "10;V技能最大球数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;buff duration (10 seconds)",
+    "exact_comment_source": "buff持续时间（10秒）",
+    "method": "curated_parameter_comment",
+    "source": "10;buff持续时间（10秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;v skill cooldown increase per passive stack",
+    "exact_comment_source": "v技能每层被动增加CD",
+    "method": "curated_parameter_comment",
+    "source": "10;v技能每层被动增加CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Stage one",
+    "exact_comment_source": "一阶",
+    "method": "curated_parameter_comment",
+    "source": "10;一阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Stage three",
+    "exact_comment_source": "三阶",
+    "method": "curated_parameter_comment",
+    "source": "10;三阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Nine-Tailed Fox tracking projectile turn speed",
+    "exact_comment_source": "九尾狐追踪弹转向速度",
+    "method": "curated_parameter_comment",
+    "source": "10;九尾狐追踪弹转向速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Stage two",
+    "exact_comment_source": "二阶",
+    "method": "curated_parameter_comment",
+    "source": "10;二阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Damage area San deduction",
+    "exact_comment_source": "伤害域扣除San值",
+    "method": "curated_parameter_comment",
+    "source": "10;伤害域扣除San值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Damage count cap",
+    "exact_comment_source": "伤害数量上限",
+    "method": "curated_parameter_comment",
+    "source": "10;伤害数量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Damage attenuation debuff duration",
+    "exact_comment_source": "伤害衰减debuff 持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;伤害衰减debuff 持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Wingman Soul Orb drop chance 50%",
+    "exact_comment_source": "僚机掉落灵魂球的概率 50%",
+    "method": "curated_parameter_comment",
+    "source": "10;僚机掉落灵魂球的概率 50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Wingman outgoing flight time",
+    "exact_comment_source": "僚机飞出的时间",
+    "method": "curated_parameter_comment",
+    "source": "10;僚机飞出的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Damage immunity effect duration",
+    "exact_comment_source": "免伤效果持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;免伤效果持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Eight-projectile synergy self damage increase duration 10",
+    "exact_comment_source": "八个射弹连携自身增伤时间10",
+    "method": "curated_parameter_comment",
+    "source": "10;八个射弹连携自身增伤时间10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Six-piece set,10% chance",
+    "exact_comment_source": "六件套,10%概率",
+    "method": "curated_parameter_comment",
+    "source": "10;六件套,10%概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Six-piece set,10s",
+    "exact_comment_source": "六件套,10s",
+    "method": "curated_parameter_comment",
+    "source": "10;六件套,10s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Six-piece set, Vulnerability-health lost per second",
+    "exact_comment_source": "六件套,易伤-每秒减少血量",
+    "method": "curated_parameter_comment",
+    "source": "10;六件套,易伤-每秒减少血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Six-piece set, Vulnerability-minimum health",
+    "exact_comment_source": "六件套,易伤-血量下限",
+    "method": "curated_parameter_comment",
+    "source": "10;六件套,易伤-血量下限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Teleport crystal deduction reduction multiplier (based on round difference)",
+    "exact_comment_source": "减少传送扣晶体倍数（根据回合相差数）",
+    "method": "curated_parameter_comment",
+    "source": "10;减少传送扣晶体倍数（根据回合相差数）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Reduce Divine Arsenal active skill cooldown",
+    "exact_comment_source": "减少神武宝库主动技能CD",
+    "method": "curated_parameter_comment",
+    "source": "10;减少神武宝库主动技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Money gained per monster kill",
+    "exact_comment_source": "击杀怪物获得钱数",
+    "method": "curated_parameter_comment",
+    "source": "10;击杀怪物获得钱数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Energy gained by destroying enemy machine gun tower",
+    "exact_comment_source": "击杀敌方机枪塔增加的能量",
+    "method": "curated_parameter_comment",
+    "source": "10;击杀敌方机枪塔增加的能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Speed increase duration",
+    "exact_comment_source": "加速时长",
+    "method": "curated_parameter_comment",
+    "source": "10;加速时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Life-steal cap per instance",
+    "exact_comment_source": "单次吸血上限",
+    "method": "curated_parameter_comment",
+    "source": "10;单次吸血上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Energy gained per left-click hit",
+    "exact_comment_source": "单次左键命中增加的能量值",
+    "method": "curated_parameter_comment",
+    "source": "10;单次左键命中增加的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Transformation duration",
+    "exact_comment_source": "变形时长",
+    "method": "curated_parameter_comment",
+    "source": "10;变形时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Triggerable time window and trigger chance",
+    "exact_comment_source": "可触发时间段，触发概率",
+    "method": "curated_parameter_comment",
+    "source": "10;可触发时间段，触发概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Right-click skill cooldown",
+    "exact_comment_source": "右键技能使用的CD时间",
+    "method": "curated_parameter_comment",
+    "source": "10;右键技能使用的CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Right-click duration",
+    "exact_comment_source": "右键持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;右键持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Breath damage",
+    "exact_comment_source": "吐息伤害",
+    "method": "curated_parameter_comment",
+    "source": "10;吐息伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Stacks granted on hit",
+    "exact_comment_source": "命中后给予层数",
+    "method": "curated_parameter_comment",
+    "source": "10;命中后给予层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Number of hits required to release one sword aura",
+    "exact_comment_source": "命中多少次可以释放一次剑气",
+    "method": "curated_parameter_comment",
+    "source": "10;命中多少次可以释放一次剑气",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Store open duration",
+    "exact_comment_source": "商店打开时长",
+    "method": "curated_parameter_comment",
+    "source": "10;商店打开时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Poison spray tentacle duration",
+    "exact_comment_source": "喷毒触手持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;喷毒触手持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Healing link return speed",
+    "exact_comment_source": "回血链接飞回来的速度",
+    "method": "curated_parameter_comment",
+    "source": "10;回血链接飞回来的速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Movement speed increase duration",
+    "exact_comment_source": "增加移速时间",
+    "method": "curated_parameter_comment",
+    "source": "10;增加移速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Barrier lifetime must not be configured to allow two barriers at once",
+    "exact_comment_source": "壁垒生命周期不要配出能有俩壁垒的配置",
+    "method": "curated_parameter_comment",
+    "source": "10;壁垒生命周期不要配出能有俩壁垒的配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Ultraman lifetime",
+    "exact_comment_source": "奥特曼存在时间",
+    "method": "curated_parameter_comment",
+    "source": "10;奥特曼存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Little Angel spawn cooldown",
+    "exact_comment_source": "小天使生成cd",
+    "method": "curated_parameter_comment",
+    "source": "10;小天使生成cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Little bat swarm maximum health loss",
+    "exact_comment_source": "小蝙蝠群生命最大损耗",
+    "method": "curated_parameter_comment",
+    "source": "10;小蝙蝠群生命最大损耗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Bow duration",
+    "exact_comment_source": "弓持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;弓持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Recovery cooldown",
+    "exact_comment_source": "恢复CD",
+    "method": "curated_parameter_comment",
+    "source": "10;恢复CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Recovery count",
+    "exact_comment_source": "恢复次数",
+    "method": "curated_parameter_comment",
+    "source": "10;恢复次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Energy consumed per second in glove state",
+    "exact_comment_source": "手套状态每秒消耗能量",
+    "method": "curated_parameter_comment",
+    "source": "10;手套状态每秒消耗能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill 1-kill count",
+    "exact_comment_source": "技能1-击杀数量",
+    "method": "curated_parameter_comment",
+    "source": "10;技能1-击杀数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill 2-kill count",
+    "exact_comment_source": "技能2-击杀数量",
+    "method": "curated_parameter_comment",
+    "source": "10;技能2-击杀数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill 3-cooldown time",
+    "exact_comment_source": "技能3-CD时间",
+    "method": "curated_parameter_comment",
+    "source": "10;技能3-CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill cooldown mech 3 human form spread signal flare",
+    "exact_comment_source": "技能CD 3号机甲人形态 散射信号弹",
+    "method": "curated_parameter_comment",
+    "source": "10;技能CD 3号机甲人形态 散射信号弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill cooldown mech 3 concussion projectile",
+    "exact_comment_source": "技能CD 3号机甲震荡弹",
+    "method": "curated_parameter_comment",
+    "source": "10;技能CD 3号机甲震荡弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill cooldown",
+    "exact_comment_source": "技能使用的CD时间",
+    "method": "curated_parameter_comment",
+    "source": "10;技能使用的CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Skill duration",
+    "exact_comment_source": "技能的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;技能的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Shield chance",
+    "exact_comment_source": "护盾概率",
+    "method": "curated_parameter_comment",
+    "source": "10;护盾概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Card draw energy reduction",
+    "exact_comment_source": "抽卡能量减少",
+    "method": "curated_parameter_comment",
+    "source": "10;抽卡能量减少",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Increasing duration by 5 seconds is equivalent to adding 10 bullets",
+    "exact_comment_source": "持续时间增加5秒相当于增加10颗子弹",
+    "method": "curated_parameter_comment",
+    "source": "10;持续时间增加5秒相当于增加10颗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Hide the model completely when camera-to-person distance is below this value",
+    "exact_comment_source": "摄像机到人的距离小于此值时模型全隐藏",
+    "method": "curated_parameter_comment",
+    "source": "10;摄像机到人的距离小于此值时模型全隐藏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Maximum enemies attacked",
+    "exact_comment_source": "攻击最大敌人数量",
+    "method": "curated_parameter_comment",
+    "source": "10;攻击最大敌人数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Crystal breath exposure duration",
+    "exact_comment_source": "晶石承受吐息时间",
+    "method": "curated_parameter_comment",
+    "source": "10;晶石承受吐息时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Critical hit duration",
+    "exact_comment_source": "暴击持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;暴击持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Critical effect duration",
+    "exact_comment_source": "暴击效果持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;暴击效果持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Maximum attack bonus stacks",
+    "exact_comment_source": "最大攻击力加成层次",
+    "method": "curated_parameter_comment",
+    "source": "10;最大攻击力加成层次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Maximum attack duration",
+    "exact_comment_source": "最大攻击力持续时长",
+    "method": "curated_parameter_comment",
+    "source": "10;最大攻击力持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Maximum keys present",
+    "exact_comment_source": "最大钥匙存在数量",
+    "method": "curated_parameter_comment",
+    "source": "10;最大钥匙存在数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Rifle maximum penetration count",
+    "exact_comment_source": "步枪最大穿透次数",
+    "method": "curated_parameter_comment",
+    "source": "10;步枪最大穿透次数",
+    "source_occurrences_in_v155": 1
+  }
+]

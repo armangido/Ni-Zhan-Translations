@@ -1,0 +1,590 @@
+[
+  {
+    "english": "150;Skill internal cooldown",
+    "exact_comment_source": "技能内置的CD时间",
+    "method": "curated_parameter_comment",
+    "source": "150;技能内置的CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Shadow energy required for skill activation (defaults to generation parameter)",
+    "exact_comment_source": "技能释放需要的影能（默认为世代参数）",
+    "method": "curated_parameter_comment",
+    "source": "150;技能释放需要的影能（默认为世代参数）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Upward launch speed when pushing monsters away",
+    "exact_comment_source": "推开怪物的上抛速度",
+    "method": "curated_parameter_comment",
+    "source": "150;推开怪物的上抛速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Forward offset for checking whether players are in the area",
+    "exact_comment_source": "检测区域是否有玩家向前偏移距离",
+    "method": "curated_parameter_comment",
+    "source": "150;检测区域是否有玩家向前偏移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Movement distance before health deduction begins",
+    "exact_comment_source": "每移动多长距离开始扣血",
+    "method": "curated_parameter_comment",
+    "source": "150;每移动多长距离开始扣血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Water spout collapse damage range",
+    "exact_comment_source": "水柱崩溃伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150;水柱崩溃伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Laser damage hitbox damage",
+    "exact_comment_source": "激光伤害盒伤害值",
+    "method": "curated_parameter_comment",
+    "source": "150;激光伤害盒伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Fireball spawn initial height offset",
+    "exact_comment_source": "炎球生成初始高度偏移",
+    "method": "curated_parameter_comment",
+    "source": "150;炎球生成初始高度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Minimum height above ground to trigger ground slam",
+    "exact_comment_source": "砸地可触发最低的离地高度",
+    "method": "curated_parameter_comment",
+    "source": "150;砸地可触发最低的离地高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Distance from top of monster's head",
+    "exact_comment_source": "离怪物头顶距离",
+    "method": "curated_parameter_comment",
+    "source": "150;离怪物头顶距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;First ring damage range",
+    "exact_comment_source": "第一圈伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150;第一圈伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Green snake movement speed",
+    "exact_comment_source": "绿蛇移动速度",
+    "method": "curated_parameter_comment",
+    "source": "150;绿蛇移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Energy orb launch angle",
+    "exact_comment_source": "能量球发射夹角",
+    "method": "curated_parameter_comment",
+    "source": "150;能量球发射夹角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Restore 150 health per instance",
+    "exact_comment_source": "血量单次恢复150",
+    "method": "curated_parameter_comment",
+    "source": "150;血量单次恢复150",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Angle  60 on each side",
+    "exact_comment_source": "角度  左右各60",
+    "method": "curated_parameter_comment",
+    "source": "150;角度  左右各60",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Energy required to reach phase three",
+    "exact_comment_source": "达到第三阶段的能量值",
+    "method": "curated_parameter_comment",
+    "source": "150;达到第三阶段的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Setting inactive (forward thickness)",
+    "exact_comment_source": "配置不生效（向前厚度）",
+    "method": "curated_parameter_comment",
+    "source": "150;配置不生效（向前厚度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15500;12 stars",
+    "exact_comment_source": "12星",
+    "method": "curated_parameter_comment",
+    "source": "15500;12星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15500;Flying Thunder God hit damage",
+    "exact_comment_source": "飞雷神击中伤害",
+    "method": "curated_parameter_comment",
+    "source": "15500;飞雷神击中伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15; HUD notification duration",
+    "exact_comment_source": "HUD提示时间",
+    "method": "curated_parameter_comment",
+    "source": "15; HUD提示时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15; Billboard damage",
+    "exact_comment_source": "广告牌伤害",
+    "method": "curated_parameter_comment",
+    "source": "15; 广告牌伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;// Shadow Clone skill cooldown",
+    "exact_comment_source": "影分身技能cd",
+    "method": "curated_parameter_comment",
+    "source": "15;// 影分身技能cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Left-click projectile height offset during V skill",
+    "exact_comment_source": "V技能时左键射弹高度偏移",
+    "method": "curated_parameter_comment",
+    "source": "15;//V技能时左键射弹高度偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Little Fire Dragon rotation speed",
+    "exact_comment_source": "小火龙旋转速度",
+    "method": "curated_parameter_comment",
+    "source": "15;//小火龙旋转速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Execute effect lifetime",
+    "exact_comment_source": "斩杀类生命周期",
+    "method": "curated_parameter_comment",
+    "source": "15;//斩杀类生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Shadow Prison skill cooldown",
+    "exact_comment_source": "暗影囚笼技能CD",
+    "method": "curated_parameter_comment",
+    "source": "15;//暗影囚笼技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Maximum insect count",
+    "exact_comment_source": "最大虫子数量",
+    "method": "curated_parameter_comment",
+    "source": "15;//最大虫子数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Special mark removal time",
+    "exact_comment_source": "特殊印记解除时间",
+    "method": "curated_parameter_comment",
+    "source": "15;//特殊印记解除时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//buff duration after passing through the porch",
+    "exact_comment_source": "穿越门廊后buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;//穿越门廊后buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Interval between skill activations",
+    "exact_comment_source": "释放技能的间隔",
+    "method": "curated_parameter_comment",
+    "source": "15;//释放技能的间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Meteor cone rapid-fire angle",
+    "exact_comment_source": "陨石锥连射夹角",
+    "method": "curated_parameter_comment",
+    "source": "15;//陨石锥连射夹角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//San deduction percentage when bone needle lands",
+    "exact_comment_source": "骨针落地的San值扣除百分比",
+    "method": "curated_parameter_comment",
+    "source": "15;//骨针落地的San值扣除百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;//Dark matter ground residue duration",
+    "exact_comment_source": "黑暗物质地面残留时间",
+    "method": "curated_parameter_comment",
+    "source": "15;//黑暗物质地面残留时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;V skill extra orb lifetime",
+    "exact_comment_source": "V技能额外球存在时间",
+    "method": "curated_parameter_comment",
+    "source": "15;V技能额外球存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;V key cooldown",
+    "exact_comment_source": "V键CD时间",
+    "method": "curated_parameter_comment",
+    "source": "15;V键CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Burn effect countdown duration",
+    "exact_comment_source": "“灼烧”效果的倒计时长",
+    "method": "curated_parameter_comment",
+    "source": "15;“灼烧”效果的倒计时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Three-tailed cat duration",
+    "exact_comment_source": "三尾猫持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;三尾猫持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;All damage increased by 15%",
+    "exact_comment_source": "全伤害增幅15%",
+    "method": "curated_parameter_comment",
+    "source": "15;全伤害增幅15%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Six-piece set,15% chance",
+    "exact_comment_source": "六件套,15%概率",
+    "method": "curated_parameter_comment",
+    "source": "15;六件套,15%概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Reduce active skill cooldown",
+    "exact_comment_source": "减主动技能CD",
+    "method": "curated_parameter_comment",
+    "source": "15;减主动技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Bullet lifetime after bounce",
+    "exact_comment_source": "反弹后子弹生命时长",
+    "method": "curated_parameter_comment",
+    "source": "15;反弹后子弹生命时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Tower defense duration of increased gold per monster kill",
+    "exact_comment_source": "塔防增加杀怪金币时间",
+    "method": "curated_parameter_comment",
+    "source": "15;塔防增加杀怪金币时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Ultimate duration",
+    "exact_comment_source": "大招持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;大招持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Left-click spray angle",
+    "exact_comment_source": "左键喷射角度",
+    "method": "curated_parameter_comment",
+    "source": "15;左键喷射角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Detonation delay",
+    "exact_comment_source": "引爆延迟",
+    "method": "curated_parameter_comment",
+    "source": "15;引爆延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Crossbow projectile damage hitbox length",
+    "exact_comment_source": "弩枪射弹伤害盒子长",
+    "method": "curated_parameter_comment",
+    "source": "15;弩枪射弹伤害盒子长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Crossbow projectile damage hitbox height",
+    "exact_comment_source": "弩枪射弹伤害盒子高",
+    "method": "curated_parameter_comment",
+    "source": "15;弩枪射弹伤害盒子高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Skill damage-over-time duration",
+    "exact_comment_source": "技能持续伤害时间",
+    "method": "curated_parameter_comment",
+    "source": "15;技能持续伤害时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Attack damage increase Buff duration",
+    "exact_comment_source": "攻击增伤的Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;攻击增伤的Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Chance-to-freeze-on-attack Buff duration",
+    "exact_comment_source": "攻击时概率冰冻的Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;攻击时概率冰冻的Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Maximum teleport crystal deduction reduction",
+    "exact_comment_source": "最大减少传送扣晶体数",
+    "method": "curated_parameter_comment",
+    "source": "15;最大减少传送扣晶体数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Mechanic three support train self-destruct time",
+    "exact_comment_source": "机制三支援列车自毁时间",
+    "method": "curated_parameter_comment",
+    "source": "15;机制三支援列车自毁时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Cooldown reduced by killing a human player",
+    "exact_comment_source": "杀死人类玩家减少的冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "15;杀死人类玩家减少的冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Failed block cooldown",
+    "exact_comment_source": "格挡失败的CD",
+    "method": "curated_parameter_comment",
+    "source": "15;格挡失败的CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Weapon damage stacks up to 15 times",
+    "exact_comment_source": "武器伤害最大累计15层",
+    "method": "curated_parameter_comment",
+    "source": "15;武器伤害最大累计15层",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Health deducted per instance",
+    "exact_comment_source": "每次扣除的血量",
+    "method": "curated_parameter_comment",
+    "source": "15;每次扣除的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Floating cannon duration",
+    "exact_comment_source": "浮游炮持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;浮游炮持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Accumulated count",
+    "exact_comment_source": "累计次数",
+    "method": "curated_parameter_comment",
+    "source": "15;累计次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Maximum number of falling anchors",
+    "exact_comment_source": "船锚最大下落数量",
+    "method": "curated_parameter_comment",
+    "source": "15;船锚最大下落数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Virtual Empress lifetime",
+    "exact_comment_source": "虚拟女帝的生命周期",
+    "method": "curated_parameter_comment",
+    "source": "15;虚拟女帝的生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Passive lifetime",
+    "exact_comment_source": "被动生命周期",
+    "method": "curated_parameter_comment",
+    "source": "15;被动生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Record debuff time",
+    "exact_comment_source": "记录debuff时间",
+    "method": "curated_parameter_comment",
+    "source": "15;记录debuff时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;15 in front",
+    "exact_comment_source": "身前15",
+    "method": "curated_parameter_comment",
+    "source": "15;身前15",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Combo duration",
+    "exact_comment_source": "连击持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;连击持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Respawn time",
+    "exact_comment_source": "重生时间",
+    "method": "curated_parameter_comment",
+    "source": "15;重生时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Lightning Wolf lifetime",
+    "exact_comment_source": "闪电狼存活时间",
+    "method": "curated_parameter_comment",
+    "source": "15;闪电狼存活时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Phase duration",
+    "exact_comment_source": "阶段时间",
+    "method": "curated_parameter_comment",
+    "source": "15;阶段时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1600000;       //Laser length",
+    "exact_comment_source": "激光长度",
+    "method": "curated_parameter_comment",
+    "source": "1600000;       //激光长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "160000;Backlash damage value",
+    "exact_comment_source": "反噬伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "160000;反噬伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "160000;Blazing burst impact center damage",
+    "exact_comment_source": "烈火爆裂冲击中心伤害",
+    "method": "curated_parameter_comment",
+    "source": "160000;烈火爆裂冲击中心伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16000;//Ice shard damage",
+    "exact_comment_source": "碎冰伤害",
+    "method": "curated_parameter_comment",
+    "source": "16000;//碎冰伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16000;13 stars",
+    "exact_comment_source": "13星",
+    "method": "curated_parameter_comment",
+    "source": "16000;13星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16000;Wingman projectile damage",
+    "exact_comment_source": "僚机发射的射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "16000;僚机发射的射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16000;Divine Fire damage",
+    "exact_comment_source": "神火伤害",
+    "method": "curated_parameter_comment",
+    "source": "16000;神火伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16000;Chain lightning damage",
+    "exact_comment_source": "闪电链伤害值",
+    "method": "curated_parameter_comment",
+    "source": "16000;闪电链伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1600;Loop damage",
+    "exact_comment_source": "Loop伤害",
+    "method": "curated_parameter_comment",
+    "source": "1600;Loop伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1600;Left-click spray damage",
+    "exact_comment_source": "左键喷射伤害",
+    "method": "curated_parameter_comment",
+    "source": "1600;左键喷射伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "160; Dynamic Path length",
+    "exact_comment_source": "动态Path长",
+    "method": "curated_parameter_comment",
+    "source": "160; 动态Path长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "160;//Distance between the two crystal barrier crystals",
+    "exact_comment_source": "水晶隔离墙两个水晶间距",
+    "method": "curated_parameter_comment",
+    "source": "160;//水晶隔离墙两个水晶间距",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "160;//Melee attack decal rotation angle left-click second attack",
+    "exact_comment_source": "近战攻击贴花旋转角度 左键第二下",
+    "method": "curated_parameter_comment",
+    "source": "160;//近战攻击贴花旋转角度 左键第二下",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "160;//Meteor fence explosion range",
+    "exact_comment_source": "陨石栅栏爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "160;//陨石栅栏爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "160;Ascent speed",
+    "exact_comment_source": "上升速度",
+    "method": "curated_parameter_comment",
+    "source": "160;上升速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "160;Minimum rotation angle",
+    "exact_comment_source": "旋转角度最小",
+    "method": "curated_parameter_comment",
+    "source": "160;旋转角度最小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "16380;\t\t\t\t//1820 means 10 degrees",
+    "exact_comment_source": "1820 为 10度",
+    "method": "curated_parameter_comment",
+    "source": "16380;\t\t\t\t//1820 为 10度",
+    "source_occurrences_in_v155": 1
+  }
+]

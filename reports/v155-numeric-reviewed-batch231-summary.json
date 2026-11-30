@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 81
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 81,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 81,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "97f956fc29fa400eb45ca5d5ec743315b353282db50825bb5432a7f6d5d19bc7",
+  "terms_in_lexicon": 82,
+  "top_comment_counts": {
+    "爆炸间隔": 1,
+    "特效小鸟飞一次的总时长": 1,
+    "狂热持续时间": 1,
+    "猎场吸血时间": 1,
+    "猎场武器射速时间": 1,
+    "球存在时间": 1,
+    "电力值初始值(整数)": 1,
+    "碰撞最大伤害次数": 1,
+    "磁性雷CD": 1,
+    "神火BUFF持续时间": 1,
+    "移速持续时间": 1,
+    "空间信标持续时间": 1,
+    "第一个敌人加的血量绝对值": 1,
+    "精英怪出生CD": 1,
+    "结束出水时间": 1,
+    "维修装置广播提示时间": 1,
+    "落雷范围持续时间": 1,
+    "蔓延目标数": 1,
+    "蛇雾伤害持续时间": 1,
+    "蛋持续时间": 1
+  },
+  "total_source_occurrences": 81,
+  "version": "v155"
+}

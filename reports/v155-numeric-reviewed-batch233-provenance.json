@@ -1,0 +1,499 @@
+[
+  {
+    "english": "1500;Gold gain from three secondary bracelets (does not stack)",
+    "exact_comment_source": "三个副手环加金币（不叠加）",
+    "method": "curated_parameter_comment",
+    "source": "1500;三个副手环加金币（不叠加）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Nine-Tailed Fox tracking projectile maximum speed",
+    "exact_comment_source": "九尾狐追踪弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;九尾狐追踪弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Entry landing explosion damage range",
+    "exact_comment_source": "入场坠地爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1500;入场坠地爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Sharing distance",
+    "exact_comment_source": "共享距离",
+    "method": "curated_parameter_comment",
+    "source": "1500;共享距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Right-click projectile flight speed",
+    "exact_comment_source": "右键射弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;右键射弹飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Right-click warhead initial flight speed",
+    "exact_comment_source": "右键弹头初始飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;右键弹头初始飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Right-click target selection detection radius",
+    "exact_comment_source": "右键目标选择检测半径",
+    "method": "curated_parameter_comment",
+    "source": "1500;右键目标选择检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Forward offset",
+    "exact_comment_source": "向前偏移",
+    "method": "curated_parameter_comment",
+    "source": "1500;向前偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Arena vortex pull force",
+    "exact_comment_source": "场中漩涡吸力",
+    "method": "curated_parameter_comment",
+    "source": "1500;场中漩涡吸力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Ordinary monster curtain maximum enemy search distance",
+    "exact_comment_source": "小怪幕寻敌最大距离",
+    "method": "curated_parameter_comment",
+    "source": "1500;小怪幕寻敌最大距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Small snowball speed",
+    "exact_comment_source": "小雪球速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;小雪球速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Left-click initial fire rate",
+    "exact_comment_source": "左键初始射速",
+    "method": "curated_parameter_comment",
+    "source": "1500;左键初始射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Colossus Axe maximum attack distance",
+    "exact_comment_source": "巨神斧最远攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "1500;巨神斧最远攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Crossbow projectile flight acceleration",
+    "exact_comment_source": "弩枪射弹飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;弩枪射弹飞行加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Ricochet projectile initial speed",
+    "exact_comment_source": "弹射弹初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;弹射弹初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Throw speed",
+    "exact_comment_source": "扔出去速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;扔出去速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Tail sweep radius",
+    "exact_comment_source": "扫尾半径",
+    "method": "curated_parameter_comment",
+    "source": "1500;扫尾半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Skill range",
+    "exact_comment_source": "技能射程",
+    "method": "curated_parameter_comment",
+    "source": "1500;技能射程",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Skill maximum speed",
+    "exact_comment_source": "技能最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;技能最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Skill flight speed",
+    "exact_comment_source": "技能飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;技能飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Laser mode weapon range",
+    "exact_comment_source": "激光模式武器射程",
+    "method": "curated_parameter_comment",
+    "source": "1500;激光模式武器射程",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Flame flight speed",
+    "exact_comment_source": "火焰飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;火焰飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Divine beast enemy search distance",
+    "exact_comment_source": "神兽寻敌距离",
+    "method": "curated_parameter_comment",
+    "source": "1500;神兽寻敌距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;First axe projectile acceleration",
+    "exact_comment_source": "第一个斧子射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;第一个斧子射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Tiger monster search range",
+    "exact_comment_source": "老虎寻怪范围",
+    "method": "curated_parameter_comment",
+    "source": "1500;老虎寻怪范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Virtual Empress attack radius",
+    "exact_comment_source": "虚拟女帝的攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "1500;虚拟女帝的攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Tracking projectile initial speed",
+    "exact_comment_source": "追踪弹初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;追踪弹初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Chain initial speed",
+    "exact_comment_source": "锁链初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;锁链初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Flight distance before stopping",
+    "exact_comment_source": "飞行多远停下",
+    "method": "curated_parameter_comment",
+    "source": "1500;飞行多远停下",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Flying Thunder God flight speed",
+    "exact_comment_source": "飞雷神飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;飞雷神飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;                       //Spawn when player is no higher than this height",
+    "exact_comment_source": "玩家不高于该高度则产生",
+    "method": "curated_parameter_comment",
+    "source": "150;                       //玩家不高于该高度则产生",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; Second jump effect 2 damage",
+    "exact_comment_source": "二次跳跃的效果2伤害",
+    "method": "curated_parameter_comment",
+    "source": "150; 二次跳跃的效果2伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; Wingman movement speed",
+    "exact_comment_source": "僚机移动速度大小",
+    "method": "curated_parameter_comment",
+    "source": "150; 僚机移动速度大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; Shockwave damage",
+    "exact_comment_source": "冲击波伤害值",
+    "method": "curated_parameter_comment",
+    "source": "150; 冲击波伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; Small black obelisk activation range",
+    "exact_comment_source": "小黑方碑激活范围",
+    "method": "curated_parameter_comment",
+    "source": "150; 小黑方碑激活范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; Hammer swing damage",
+    "exact_comment_source": "挥锤伤害",
+    "method": "curated_parameter_comment",
+    "source": "150; 挥锤伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; First jump damage",
+    "exact_comment_source": "首次跳跃的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "150; 首次跳跃的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;// Damage radius",
+    "exact_comment_source": "伤害的半径大小",
+    "method": "curated_parameter_comment",
+    "source": "150;// 伤害的半径大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//buff area volume",
+    "exact_comment_source": "buff区体积",
+    "method": "curated_parameter_comment",
+    "source": "150;//buff区体积",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Initial size",
+    "exact_comment_source": "初始尺寸",
+    "method": "curated_parameter_comment",
+    "source": "150;//初始尺寸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Single fire wall width",
+    "exact_comment_source": "单个火墙的宽度",
+    "method": "curated_parameter_comment",
+    "source": "150;//单个火墙的宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Pull radius",
+    "exact_comment_source": "吸力半径",
+    "method": "curated_parameter_comment",
+    "source": "150;//吸力半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Pounding normal damage range",
+    "exact_comment_source": "捶打普通伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150;//捶打普通伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Javelin spacing distance",
+    "exact_comment_source": "标枪间隔距离",
+    "method": "curated_parameter_comment",
+    "source": "150;//标枪间隔距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Distance between straight punch crystal and boss",
+    "exact_comment_source": "直拳水晶与boss距离",
+    "method": "curated_parameter_comment",
+    "source": "150;//直拳水晶与boss距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Jump damage",
+    "exact_comment_source": "起跳伤害值",
+    "method": "curated_parameter_comment",
+    "source": "150;//起跳伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Porch traversal detection height including half-height",
+    "exact_comment_source": "门廊穿越检测高度带半高",
+    "method": "curated_parameter_comment",
+    "source": "150;//门廊穿越检测高度带半高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Doorpost damage range",
+    "exact_comment_source": "门柱伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150;//门柱伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Bone needle forward-backward offset",
+    "exact_comment_source": "骨针偏移距离前后",
+    "method": "curated_parameter_comment",
+    "source": "150;//骨针偏移距离前后",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;//Bone needle left-right offset",
+    "exact_comment_source": "骨针偏移距离左右",
+    "method": "curated_parameter_comment",
+    "source": "150;//骨针偏移距离左右",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Buff3, 4 radius 150",
+    "exact_comment_source": "Buff3、4半径150",
+    "method": "curated_parameter_comment",
+    "source": "150;Buff3、4半径150",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;V skill movement speed",
+    "exact_comment_source": "V技能移速",
+    "method": "curated_parameter_comment",
+    "source": "150;V技能移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Radius for checking whether boss receives buff",
+    "exact_comment_source": "boss吃到buff的判断半径",
+    "method": "curated_parameter_comment",
+    "source": "150;boss吃到buff的判断半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Nine-Tailed Fox tornado damage radius",
+    "exact_comment_source": "九尾狐龙卷风伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "150;九尾狐龙卷风伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Repair forward detection radius",
+    "exact_comment_source": "修理前方检测半径",
+    "method": "curated_parameter_comment",
+    "source": "150;修理前方检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Health restored to tower defense trap",
+    "exact_comment_source": "修理塔防陷阱血量",
+    "method": "curated_parameter_comment",
+    "source": "150;修理塔防陷阱血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Wingman takeoff speed",
+    "exact_comment_source": "僚机起飞速度",
+    "method": "curated_parameter_comment",
+    "source": "150;僚机起飞速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Dash collision damage radius",
+    "exact_comment_source": "冲刺碰撞伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "150;冲刺碰撞伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Knockback detection height",
+    "exact_comment_source": "击退检测高度",
+    "method": "curated_parameter_comment",
+    "source": "150;击退检测高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Distance between sword and player",
+    "exact_comment_source": "剑与玩家的距离",
+    "method": "curated_parameter_comment",
+    "source": "150;剑与玩家的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Maximum energy accumulation per stack",
+    "exact_comment_source": "单层能量积攒最大值",
+    "method": "curated_parameter_comment",
+    "source": "150;单层能量积攒最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Right-click damage object release distance",
+    "exact_comment_source": "右键伤害体释放距离",
+    "method": "curated_parameter_comment",
+    "source": "150;右键伤害体释放距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Right-click attack range increase",
+    "exact_comment_source": "右键增加攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "150;右键增加攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Right-click attack distance",
+    "exact_comment_source": "右键攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "150;右键攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Right-click missile explosion range",
+    "exact_comment_source": "右键飞弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "150;右键飞弹爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Circle radius",
+    "exact_comment_source": "圆半径",
+    "method": "curated_parameter_comment",
+    "source": "150;圆半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Large bat swarm damage range",
+    "exact_comment_source": "大蝙蝠群伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150;大蝙蝠群伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Left-click attack distance",
+    "exact_comment_source": "左键攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "150;左键攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Colossus Axe damage radius",
+    "exact_comment_source": "巨神斧伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "150;巨神斧伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Skill 1 single laser damage range",
+    "exact_comment_source": "技能1一发激光伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "150;技能1一发激光伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Skill cooldown duration",
+    "exact_comment_source": "技能cd时长",
+    "method": "curated_parameter_comment",
+    "source": "150;技能cd时长",
+    "source_occurrences_in_v155": 1
+  }
+]

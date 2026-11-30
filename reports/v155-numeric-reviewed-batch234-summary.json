@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 84
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 84,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 84,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "e65ce657d5a425a51cbc304438e4fdcf120988a3ffd961a0c91d34c93725d7ba",
+  "terms_in_lexicon": 84,
+  "top_comment_counts": {
+    "12星": 1,
+    "HUD提示时间": 1,
+    "技能内置的CD时间": 1,
+    "技能释放需要的影能（默认为世代参数）": 1,
+    "推开怪物的上抛速度": 1,
+    "检测区域是否有玩家向前偏移距离": 1,
+    "每移动多长距离开始扣血": 1,
+    "水柱崩溃伤害范围": 1,
+    "激光伤害盒伤害值": 1,
+    "炎球生成初始高度偏移": 1,
+    "砸地可触发最低的离地高度": 1,
+    "离怪物头顶距离": 1,
+    "第一圈伤害范围": 1,
+    "绿蛇移动速度": 1,
+    "能量球发射夹角": 1,
+    "血量单次恢复150": 1,
+    "角度  左右各60": 1,
+    "达到第三阶段的能量值": 1,
+    "配置不生效（向前厚度）": 1,
+    "飞雷神击中伤害": 1
+  },
+  "total_source_occurrences": 84,
+  "version": "v155"
+}
