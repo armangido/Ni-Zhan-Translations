@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 33
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 33,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 33,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "a51462714824710805142f0c81dce4c9f50f01b200b23149506bc9469003d0b4",
+  "terms_in_lexicon": 33,
+  "top_comment_counts": {
+    "43星": 1,
+    "44星": 1,
+    "45星": 1,
+    "V键表现静步移速": 1,
+    "e. 激光的半径；": 1,
+    "乌列尔_射弹伤害": 1,
+    "二段V(献祭)期间一段复仇之力AOE伤害值": 1,
+    "加百列_射弹伤害": 1,
+    "拉斐尔_射弹伤害": 1,
+    "拉结尔_射弹伤害": 1,
+    "最大速度 (超过4000会因服务器帧率错过目标，即没有伤害": 1,
+    "次级离子团攻击半径(同时也是检测感电余烬半径)": 1,
+    "正面角度": 1,
+    "火焰持续伤害值": 1,
+    "米迦勒_射弹伤害": 1,
+    "落雷伤害": 1,
+    "蜘魔地刺第一段伤害伤害值": 1,
+    "蜘魔地刺首次伤害值": 1,
+    "随伤害起的值": 1,
+    "预扣的能量值": 1
+  },
+  "total_source_occurrences": 33,
+  "version": "v155"
+}

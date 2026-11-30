@@ -1,0 +1,233 @@
+[
+  {
+    "english": "30;Value increasing with damage",
+    "exact_comment_source": "随伤害起的值",
+    "method": "curated_parameter_comment",
+    "source": "30;随伤害起的值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Energy deducted in advance",
+    "exact_comment_source": "预扣的能量值",
+    "method": "curated_parameter_comment",
+    "source": "30;预扣的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "31000;43 stars",
+    "exact_comment_source": "43星",
+    "method": "curated_parameter_comment",
+    "source": "31000;43星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "31200;//Uriel_projectile damage",
+    "exact_comment_source": "乌列尔_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "31200;//乌列尔_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "31200;//Gabriel_projectile damage",
+    "exact_comment_source": "加百列_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "31200;//加百列_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "31200;//Raphael_projectile damage",
+    "exact_comment_source": "拉斐尔_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "31200;//拉斐尔_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "31200;//Raziel_projectile damage",
+    "exact_comment_source": "拉结尔_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "31200;//拉结尔_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "31200;//Michael_projectile damage",
+    "exact_comment_source": "米迦勒_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "31200;//米迦勒_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "31500;44 stars",
+    "exact_comment_source": "44星",
+    "method": "curated_parameter_comment",
+    "source": "31500;44星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "32000;//Lightning strike damage",
+    "exact_comment_source": "落雷伤害",
+    "method": "curated_parameter_comment",
+    "source": "32000;//落雷伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "32000;45 stars",
+    "exact_comment_source": "45星",
+    "method": "curated_parameter_comment",
+    "source": "32000;45星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3200;First-stage Power of Revenge AOE damage during second-stage V (Sacrifice)",
+    "exact_comment_source": "二段V(献祭)期间一段复仇之力AOE伤害值",
+    "method": "curated_parameter_comment",
+    "source": "3200;二段V(献祭)期间一段复仇之力AOE伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "32767;//Frontal angle",
+    "exact_comment_source": "正面角度",
+    "method": "curated_parameter_comment",
+    "source": "32767;//正面角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "32;\t\t//\te. Laser radius;",
+    "exact_comment_source": "e. 激光的半径；",
+    "method": "curated_parameter_comment",
+    "source": "32;\t\t//\te. 激光的半径；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "33000;//Flame damage-over-time value",
+    "exact_comment_source": "火焰持续伤害值",
+    "method": "curated_parameter_comment",
+    "source": "33000;//火焰持续伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "330;// V key visual walk movement speed",
+    "exact_comment_source": "V键表现静步移速",
+    "method": "curated_parameter_comment",
+    "source": "330;// V键表现静步移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "330;//Spider Demon ground spike first-stage damage",
+    "exact_comment_source": "蜘魔地刺第一段伤害伤害值",
+    "method": "curated_parameter_comment",
+    "source": "330;//蜘魔地刺第一段伤害伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "330;//Spider Demon ground spike initial damage",
+    "exact_comment_source": "蜘魔地刺首次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "330;//蜘魔地刺首次伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;Maximum speed (above 4000 server frame rate may cause missed targets and no damage",
+    "exact_comment_source": "最大速度 (超过4000会因服务器帧率错过目标，即没有伤害",
+    "method": "curated_parameter_comment",
+    "source": "3500;最大速度 (超过4000会因服务器帧率错过目标，即没有伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Secondary ion cluster attack radius (also Electrocution Ember detection radius)",
+    "exact_comment_source": "次级离子团攻击半径(同时也是检测感电余烬半径)",
+    "method": "curated_parameter_comment",
+    "source": "350;次级离子团攻击半径(同时也是检测感电余烬半径)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35;//Skill cooldown must not be configured to allow two devices at once",
+    "exact_comment_source": "技能 CD不要配出可能出现两个装置的cd",
+    "method": "curated_parameter_comment",
+    "source": "35;//技能 CD不要配出可能出现两个装置的cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;                             Maximum star collection state timeout, prevents getting stuck when hook cannot reach a point",
+    "exact_comment_source": "摘星状态最长时间，超时时间，用于防止勾不到点位卡死",
+    "method": "curated_parameter_comment",
+    "source": "3;                             摘星状态最长时间，超时时间，用于防止勾不到点位卡死",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; //Control attenuation refresh time (special configuration for heroine crossbow slow ratio attenuation)",
+    "exact_comment_source": "控制衰减刷新时间(女英雄弩箭减速比率衰减特殊配置)",
+    "method": "curated_parameter_comment",
+    "source": "3; //控制衰减刷新时间(女英雄弩箭减速比率衰减特殊配置)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; Boss appearance time on second floor (from departure to appearance)",
+    "exact_comment_source": "Boss在二楼出现的时间(从离开到出现)",
+    "method": "curated_parameter_comment",
+    "source": "3; Boss在二楼出现的时间(从离开到出现)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;// Immunity buff duration gained from infection prevention mechanism",
+    "exact_comment_source": "感染预防机制获取的免疫buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;// 感染预防机制获取的免疫buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Empress Mark maximum energy; reaching this value accumulates one Empress Mark stack",
+    "exact_comment_source": "女帝印记能量值最大值，当前能量达到该值后积攒一层女帝印记",
+    "method": "curated_parameter_comment",
+    "source": "400;女帝印记能量值最大值，当前能量达到该值后积攒一层女帝印记",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Duration conversion ratio using division, remaining time x becomes x/3",
+    "exact_comment_source": "持续时间转换比例 除法计算 即x剩余时间 转x/3剩余时间",
+    "method": "curated_parameter_comment",
+    "source": "4;持续时间转换比例 除法计算 即x剩余时间 转x/3剩余时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;\t\t//Turret health easy normal hard eval",
+    "exact_comment_source": "炮台血量 easy normal hard eval",
+    "method": "curated_parameter_comment",
+    "source": "500;\t\t//炮台血量 easy normal hard eval",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Falling rock health easy normal hard eval",
+    "exact_comment_source": "落石血量 easy normal hard eval",
+    "method": "curated_parameter_comment",
+    "source": "500;//落石血量 easy normal hard eval",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//After releasing fire, cooldown starts after n milliseconds (resets recoil calculation after cooldown)",
+    "exact_comment_source": "松开开火时，n毫秒后开始冷却(冷却后重置后坐力计算)",
+    "method": "curated_parameter_comment",
+    "source": "50;//松开开火时，n毫秒后开始冷却(冷却后重置后坐力计算)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Normal Flying Thunder God available count HUD horizontal screen position in pixels",
+    "exact_comment_source": "普通飞雷神可用次数HUD位置宽方向屏幕位置，像素值",
+    "method": "curated_parameter_comment",
+    "source": "50;普通飞雷神可用次数HUD位置宽方向屏幕位置，像素值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Lightning tier two_scatter projectile count (overrides LMB_ProjMaxNum)",
+    "exact_comment_source": "雷二费_散射弹数（覆盖LMB_ProjMaxNum）",
+    "method": "curated_parameter_comment",
+    "source": "5;//雷二费_散射弹数（覆盖LMB_ProjMaxNum）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Healing wait time (seconds without damage before first healing or healing after damage)",
+    "exact_comment_source": "回血等待时间（首次/受伤后多少秒未受到伤害才开始回血）",
+    "method": "curated_parameter_comment",
+    "source": "5;回血等待时间（首次/受伤后多少秒未受到伤害才开始回血）",
+    "source_occurrences_in_v155": 1
+  }
+]
