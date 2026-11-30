@@ -1,0 +1,1906 @@
+[
+  {
+    "english": "[Immortal]Benevolent Beast",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]仁兽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Immortal Steps",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]仙踪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]奔袭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Mystic Art",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]妙法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]恩泽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Deliverance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]普渡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Auspicious Sign",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]瑞兆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Sweet Rain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]甘霖",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Divine Might",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]神威",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Godspeed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]神速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Pack Tactics",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]群居",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]See Through",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]识破",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]True Hearing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]谛听",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Detachment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]超然",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Transcendence",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]超脱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Trample",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]践踏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Light Footfall",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]轻履",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Immortal]Rapid Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[不朽]连射",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]One Throw",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]一掷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Benevolent Beast",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]仁兽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Immortal Steps",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]仙踪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Corrosion Mark",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]侵蚀烙印",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Double Infusion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]加倍灌注",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Urgent Order",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]加急订单",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Loading",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]加载",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "[Orange]Master Chef Technique",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]厨神极意",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Remove Oil, Add Aroma",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]去油增香",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Enhanced Taste",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]味觉增强",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Balanced Proportions",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]均衡配比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]坍缩",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "[Orange]Accumulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]堆积",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "[Orange]Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]奔袭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Mystic Art",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]妙法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Perfect Cooking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]完美火候",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Parallel Branches ",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]平行枝蔓 ",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Delayed Heat Off",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]延迟关火",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Shadow Blade Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]影刃共鸣",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Quick Packing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]快速打包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]恩泽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Flavor Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]提味增鲜",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Endless Rending",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]无尽撕裂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Endless Strangulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]无尽绞杀",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Deliverance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]普渡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Rapid Packing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]极速打包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Standard Product",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]标准制品",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Nuclear Disintegration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]核力崩解",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Reaper Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]死神激荡",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Eternity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]永恒",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "[Orange]Mixed Juice",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]混合果汁",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Fortune Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]激运",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]World-End Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]灭世激荡",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Practice Makes Perfect",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]熟能生巧",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Extra Spicy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]特辣",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Auspicious Sign",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]瑞兆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Sweet Rain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]甘霖",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Phase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]相位",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Divine Might",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]神威",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Godspeed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]神速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Particle Entropy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]粒子熵增",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Particle Swarm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]粒子蜂群",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Particle Fission",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]粒子裂变",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Particle Burst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]粒子迸发",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Terminal Ripple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]终止波纹",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "[Orange]Pack Tactics",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]群居",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Mushroom Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]蘑菇爱好者",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Void Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]虚空吞噬",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Siphon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]虹吸",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "[Orange]Decay Catalyst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]衰变媒触",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]See Through",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]识破",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]True Hearing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]谛听",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Superstring Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]超弦谐振",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Detachment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]超然",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Transcendence",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]超脱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Trample",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]践踏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Light Footfall",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]轻履",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Chili Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]辣椒爱好者",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Overload",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]过载",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "[Orange]Rapid Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]连射",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Orange]Prepared Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]预制饮品",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Domain Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]领域坍缩",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Extra Ingredients",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]额外食材",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Hurricane Dragon Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]飓龙激荡",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Thirst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]饥渴",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Orange]Butter Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[橙]黄油爱好者",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Purple]One Throw",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]一掷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Benevolent Beast",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]仁兽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Immortal Steps",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]仙踪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Corrosion Mark",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]侵蚀烙印",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Double Infusion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]加倍灌注",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Urgent Order",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]加急订单",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Loading",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]加载",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Purple]Master Chef Technique",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]厨神极意",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Remove Oil, Add Aroma",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]去油增香",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Enhanced Taste",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]味觉增强",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Balanced Proportions",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]均衡配比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]坍缩",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Purple]Accumulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]堆积",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Purple]Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]奔袭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Mystic Art",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]妙法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Perfect Cooking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]完美火候",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Parallel Branches ",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]平行枝蔓 ",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Delayed Heat Off",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]延迟关火",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Shadow Blade Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]影刃共鸣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Quick Packing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]快速打包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]恩泽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Flavor Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]提味增鲜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Endless Rending",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]无尽撕裂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Endless Strangulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]无尽绞杀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Deliverance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]普渡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Rapid Packing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]极速打包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Standard Product",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]标准制品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Nuclear Disintegration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]核力崩解",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Reaper Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]死神激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Eternity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]永恒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Purple]Mixed Juice",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]混合果汁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Fortune Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]激运",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]World-End Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]灭世激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Practice Makes Perfect",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]熟能生巧",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Extra Spicy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]特辣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Auspicious Sign",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]瑞兆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Sweet Rain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]甘霖",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Phase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]相位",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Divine Might",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]神威",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Godspeed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]神速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Particle Entropy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]粒子熵增",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Particle Swarm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]粒子蜂群",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Particle Fission",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]粒子裂变",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Particle Burst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]粒子迸发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Terminal Ripple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]终止波纹",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Purple]Pack Tactics",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]群居",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Mushroom Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]蘑菇爱好者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Void Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]虚空吞噬",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Siphon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]虹吸",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Purple]Decay Catalyst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]衰变媒触",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]See Through",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]识破",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]True Hearing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]谛听",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Superstring Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]超弦谐振",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Detachment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]超然",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Transcendence",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]超脱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Trample",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]践踏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Light Footfall",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]轻履",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Chili Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]辣椒爱好者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Overload",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]过载",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Purple]Rapid Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]连射",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Prepared Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]预制饮品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Domain Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]领域坍缩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Extra Ingredients",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]额外食材",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Hurricane Dragon Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]飓龙激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Thirst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]饥渴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Purple]Butter Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[紫]黄油爱好者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Corrosion Mark",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]侵蚀烙印",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Double Infusion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]加倍灌注",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Urgent Order",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]加急订单",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Loading",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]加载",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Red]Master Chef Technique",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]厨神极意",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Remove Oil, Add Aroma",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]去油增香",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Enhanced Taste",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]味觉增强",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Balanced Proportions",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]均衡配比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]坍缩",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Red]Accumulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]堆积",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Red]Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]奔袭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Perfect Cooking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]完美火候",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Parallel Branches ",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]平行枝蔓 ",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Delayed Heat Off",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]延迟关火",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Shadow Blade Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]影刃共鸣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Quick Packing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]快速打包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]恩泽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Flavor Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]提味增鲜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Endless Rending",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]无尽撕裂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Endless Strangulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]无尽绞杀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Rapid Packing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]极速打包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Standard Product",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]标准制品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Nuclear Disintegration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]核力崩解",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Reaper Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]死神激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Eternity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]永恒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Red]Mixed Juice",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]混合果汁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Fortune Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]激运",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]World-End Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]灭世激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Practice Makes Perfect",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]熟能生巧",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Extra Spicy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]特辣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Auspicious Sign",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]瑞兆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Phase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]相位",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Divine Might",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]神威",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Red]Particle Entropy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]粒子熵增",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Particle Swarm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]粒子蜂群",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Particle Fission",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]粒子裂变",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Particle Burst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]粒子迸发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Terminal Ripple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]终止波纹",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Red]Pack Tactics",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]群居",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Mushroom Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]蘑菇爱好者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Void Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]虚空吞噬",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Siphon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]虹吸",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Red]Decay Catalyst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]衰变媒触",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]See Through",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]识破",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]True Hearing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]谛听",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Superstring Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]超弦谐振",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Transcendence",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]超脱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Chili Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]辣椒爱好者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Overload",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]过载",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Red]Rapid Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]连射",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Prepared Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]预制饮品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Domain Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]领域坍缩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Extra Ingredients",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]额外食材",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Hurricane Dragon Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]飓龙激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Thirst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]饥渴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Red]Butter Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[红]黄油爱好者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]One Throw",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]一掷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Benevolent Beast",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]仁兽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Immortal Steps",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]仙踪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Corrosion Mark",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]侵蚀烙印",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Double Infusion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]加倍灌注",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Urgent Order",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]加急订单",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Loading",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]加载",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Blue]Master Chef Technique",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]厨神极意",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Remove Oil, Add Aroma",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]去油增香",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Enhanced Taste",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]味觉增强",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Balanced Proportions",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]均衡配比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]坍缩",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Blue]Accumulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]堆积",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Blue]Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]奔袭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Mystic Art",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]妙法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Perfect Cooking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]完美火候",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Parallel Branches ",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]平行枝蔓 ",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Delayed Heat Off",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]延迟关火",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Shadow Blade Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]影刃共鸣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Quick Packing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]快速打包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]恩泽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Flavor Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]提味增鲜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Endless Rending",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]无尽撕裂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Endless Strangulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]无尽绞杀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Deliverance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]普渡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Rapid Packing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]极速打包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Standard Product",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]标准制品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Nuclear Disintegration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]核力崩解",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Reaper Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]死神激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Eternity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]永恒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Blue]Mixed Juice",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]混合果汁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Fortune Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]激运",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]World-End Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]灭世激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Practice Makes Perfect",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]熟能生巧",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Extra Spicy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]特辣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Auspicious Sign",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]瑞兆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Sweet Rain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]甘霖",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Phase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]相位",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Divine Might",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]神威",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Godspeed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]神速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Particle Entropy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]粒子熵增",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Particle Swarm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]粒子蜂群",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Particle Fission",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]粒子裂变",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Particle Burst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]粒子迸发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Terminal Ripple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]终止波纹",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Blue]Pack Tactics",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]群居",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Mushroom Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]蘑菇爱好者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Void Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]虚空吞噬",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Siphon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]虹吸",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Blue]Decay Catalyst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]衰变媒触",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]See Through",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]识破",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]True Hearing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]谛听",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Superstring Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]超弦谐振",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Detachment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]超然",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Transcendence",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]超脱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Trample",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]践踏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Light Footfall",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]轻履",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Chili Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]辣椒爱好者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Overload",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]过载",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "[Blue]Rapid Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]连射",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Prepared Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]预制饮品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Domain Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]领域坍缩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Extra Ingredients",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]额外食材",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Hurricane Dragon Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]飓龙激荡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Thirst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]饥渴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Blue]Butter Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "[蓝]黄油爱好者",
+    "source_occurrences_in_v155": 1
+  }
+]

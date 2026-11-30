@@ -1,0 +1,499 @@
+[
+  {
+    "english": "1000GP Redemption Voucher",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1000GP兑换券",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "13th Anniversary Long Night Advanced Ring Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜 高级戒指宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "13th Anniversary Long Night - Basic Companion Spirit Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜-初级伴生灵宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "DE - Tiger Shark (6 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "DE-虎鲨（6天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "DE - Backfire. Third Anniversary",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "DE-逆火.三周年",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "M4A1 - Backfire. Third Anniversary",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "M4A1-逆火.三周年",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "V Key Unlock Card A",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "V键解锁卡A",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "V Key Unlock Card B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "V键解锁卡B",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Z-Type Rifle Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Z型步枪碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Z Rifle Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Z步枪碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "scar - Heavenly King (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "scar-天王（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Light Element Chest 1 Green",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光元素宝箱1绿",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Light Element Chest 2 Purple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光元素宝箱2紫",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Light Element Chest 3 Red",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光元素宝箱3红",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sage Skull Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣人头颅碎片*1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sage Skull Fragment*3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣人头颅碎片*3",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sage Skull Fragment*5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣人头颅碎片*5",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Revive Coin*5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "复活币*5",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Revive Coin X10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "复活币X10",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Revive Coin ×3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "复活币×3",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Apocalypse 3-1 - Chip lv1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启3-1-芯片lv1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Apocalypse 3-2 - Chip lv1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启3-2-芯片lv1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Apocalypse 3-3 - Chip lv1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启3-3-芯片lv1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Apocalypse 3-4 - Chip lv1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启3-4-芯片lv1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Apocalypse 4-1 - Chip lv1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启4-1-芯片lv1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Apocalypse 4-2 - Chip lv1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启4-2-芯片lv1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Apocalypse 4-3 - Chip lv1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启4-3-芯片lv1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Apocalypse 4-4 - Chip lv1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天启4-4-芯片lv1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Confinement state in regular-enemy rooms; Ascension state in BOSS rooms",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "小怪房幽禁状态，BOSS房升华状态",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Black Hole state in regular-enemy rooms; True Sight state in BOSS rooms",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "小怪房黑洞状态，BOSS房真视状态",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Weakening Trap Unlock Card (-1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "弱化陷阱解锁卡（-1）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "You do not have the Time Fragment upgrade item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具时之碎片",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You do not have the Starlight Magazine - Strong Shield upgrade item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有星光弹匣-坚盾升级道具",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You do not have the Starlight Magazine - Rapid upgrade item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有星光弹匣-极速升级道具",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You do not have the Starlight Magazine - Wind Escape upgrade item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有星光弹匣-风遁升级道具",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You do not own Ghost Shadow Raizo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有鬼影雷藏",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You do not own the Dragon Emperor Weapon Core. It can be purchased on the official website!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有龙皇枪芯，可在官网购买获得！",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Anti-Tank Gun Unlock Card (-1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战防炮解锁卡（-1）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Year Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新春宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Starlight Magazine - Strong Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星光弹匣-坚盾",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Starlight Magazine - Rapid",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星光弹匣-极速",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Starlight Magazine - Wind Escape",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星光弹匣-风遁",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Jace Gauntlet Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "杰斯拳套碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Permanent Redemption Voucher ×1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "永久兑换卷×1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Flame Wheel Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "烈火轮碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Teddy Bear Backpack Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玩具熊背包碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Eyeball Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "眼球手雷",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Eyeball Grenade (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "眼球手雷（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Eyeball Axe",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "眼球斧",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Energy Shadow LV3 (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能源之影LV3（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Wrist Ball Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "腕力球碎片",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Selectable Item Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自选道具碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Selectable Item Reset Card (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自选道具重置卡（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Blade of Horus Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荷鲁斯之刃碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Lena Active Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "莱娜主动技能",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Serpent Staff",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蛇杖",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Serpent Staff (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蛇杖（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Salamander Gauntlet Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蝾螈拳套碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bloodstone Longsword Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "血岩长剑碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Protective Helmet + Bulletproof Vest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护头盔+防弹背心",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Lightning Orange Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷系橙色宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Lightning Purple Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷系紫色宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Lightning Green Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷系绿色宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Knight Dual Blades Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "骑士双刃碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ghost Dance Long Blade Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "鬼舞长刀碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Demon Eye Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "魔眼碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Qilin Orange Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "麒麟橙色宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Qilin Purple Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "麒麟紫色宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Qilin Green Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "麒麟绿色宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Black Angel Blade Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑天使之刃碎片（1个）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Dragon Soul Imperial Seal Fragment (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙魂玉玺碎片（1个）",
+    "source_occurrences_in_v155": 3
+  }
+]

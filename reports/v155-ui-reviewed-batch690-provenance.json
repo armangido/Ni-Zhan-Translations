@@ -1,0 +1,461 @@
+[
+  {
+    "english": "Z Rifle",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "Z步枪",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113809"
+  },
+  {
+    "english": "Proof of the Final Battle",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "决战之证",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113244"
+  },
+  {
+    "english": "Slow Trap Skin (Lost Web)",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "减速陷阱换肤（蛛网迷失）",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113855"
+  },
+  {
+    "english": "Tianji - Rose Style Skin",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天极-玫瑰风格换肤",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113499"
+  },
+  {
+    "english": "Sky Net - Thunder Eye",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天网-雷眼",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "107718"
+  },
+  {
+    "english": "Sky Net Skin - Divine Punishment",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天网皮肤-天罚",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "102910"
+  },
+  {
+    "english": "Empress Wa's Heaven-and-Earth Axe",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "娲皇乾坤钺",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "111933"
+  },
+  {
+    "english": "Small Repeating Crossbow",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "小型连弩",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "112513"
+  },
+  {
+    "english": "Drop - Rose Bracelet",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "掉落 玫瑰手环",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113500"
+  },
+  {
+    "english": "Drop - White Porcelain Blossoms",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "掉落-白瓷生花",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113497"
+  },
+  {
+    "english": "Blood Severance",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "断血",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113233"
+  },
+  {
+    "english": "Star Chart Ritual Bracelet",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "星图祭手环",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "108116"
+  },
+  {
+    "english": "Crystal Energy Control Bracelet",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "晶能掌控手环",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "110735"
+  },
+  {
+    "english": "Mechanical Halberd",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "机械长戟",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "108114"
+  },
+  {
+    "english": "Brahma Fire Grenade",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "梵火手雷",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "108112"
+  },
+  {
+    "english": "Venomous Insect Pistol",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "毒虫手枪",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "114072"
+  },
+  {
+    "english": "Eternal Spiral",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "永恒螺旋",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "110909"
+  },
+  {
+    "english": "Bubble Gun",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "泡泡枪",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113803"
+  },
+  {
+    "english": "Spirit Trails - Five-Spirit Beast ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "灵踪-五灵幻兽 ",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_first_win_names_batch183.json",
+    "previous_record_id": "109327"
+  },
+  {
+    "english": "Spirit Trails - Gold Transmutation Ring ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "灵踪-化金戒指 ",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_first_win_names_batch183.json",
+    "previous_record_id": "109325"
+  },
+  {
+    "english": "Spirit Trails - Shadow Hairpin ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "灵踪-潜影发簪 ",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_first_win_names_batch183.json",
+    "previous_record_id": "109435"
+  },
+  {
+    "english": "Spirit Trails - Sacred Water Chest ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "灵踪-神水宝匣 ",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_first_win_names_batch183.json",
+    "previous_record_id": "109323"
+  },
+  {
+    "english": "Spirit Trails - Heaven-Gazing Mirror ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "灵踪-窥天之镜 ",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_first_win_names_batch183.json",
+    "previous_record_id": "109428"
+  },
+  {
+    "english": "Spirit Trails - Pine Straw Hat ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "灵踪-苍松斗笠 ",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_first_win_names_batch183.json",
+    "previous_record_id": "109321"
+  },
+  {
+    "english": "Spirit Trails - Roaring Flame God ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "灵踪-鸣咤炎神 ",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_first_win_names_batch183.json",
+    "previous_record_id": "109329"
+  },
+  {
+    "english": "Spirit Walker Xiyao - Yishuihan ",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "灵踪行者兮瑶-易水寒 ",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_first_win_names_batch183.json",
+    "previous_record_id": "109397"
+  },
+  {
+    "english": "Blazing War God - Azure",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "ui_config",
+    "source": "烈焰战神-湛",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_suit_item_names_batch180.json",
+    "previous_record_id": "113069"
+  },
+  {
+    "english": "Blazing War God - Crimson",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "ui_config",
+    "source": "烈焰战神-绯",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_suit_item_names_batch180.json",
+    "previous_record_id": "113067"
+  },
+  {
+    "english": "Blazing War God - Radiance",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "ui_config",
+    "source": "烈焰战神-耀",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_suit_item_names_batch180.json",
+    "previous_record_id": "113065"
+  },
+  {
+    "english": "Explosive Dagger",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "爆裂匕首",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "108110"
+  },
+  {
+    "english": "Beetle Backpack",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "甲虫背包",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113852"
+  },
+  {
+    "english": "Rectangular Lock",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "矩形锁",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "110389"
+  },
+  {
+    "english": "Auspicious Cloud Golden Staff",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "祥云金箍棒",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "109768"
+  },
+  {
+    "english": "Light of the Era - Azure",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "ui_config",
+    "source": "纪元之光-湛",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_suit_item_names_batch180.json",
+    "previous_record_id": "113075"
+  },
+  {
+    "english": "Light of the Era - Crimson",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "ui_config",
+    "source": "纪元之光-绯",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_suit_item_names_batch180.json",
+    "previous_record_id": "113073"
+  },
+  {
+    "english": "Light of the Era - Radiance",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "ui_config",
+    "source": "纪元之光-耀",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_suit_item_names_batch180.json",
+    "previous_record_id": "113071"
+  },
+  {
+    "english": "Nano Planetary Envoy",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "纳米行星使者",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "106405"
+  },
+  {
+    "english": "Jade Vine Antlers",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "翠藤树角",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "109085"
+  },
+  {
+    "english": "Treasure Platform - Treasure Lantern",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "聚宝地台-聚宝灯笼",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "112510"
+  },
+  {
+    "english": "Wrist Ball",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "腕力球",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "113805"
+  },
+  {
+    "english": "Spider Backpack",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "蜘蛛背包",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "108108"
+  },
+  {
+    "english": "Bat Blade",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "蝠刃",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "110729"
+  },
+  {
+    "english": "Bat Crossbow",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "蝠弩",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "110731"
+  },
+  {
+    "english": "Quantum Defense Tower - Black Mire Trap Unlock Card",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "量子防御塔-黑沼陷阱解锁卡",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "107949"
+  },
+  {
+    "english": "Mountain Guardian Bracelet",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "镇岳手环",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "112511"
+  },
+  {
+    "english": "Asteria's Heart",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "阿斯特莉亚之心",
+    "source_occurrences_in_v155": 7,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "260111"
+  },
+  {
+    "english": "Thor's Ring",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "雷神之戒",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "111362"
+  },
+  {
+    "english": "Thor's Hammer",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "雷神之锤",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "111364"
+  },
+  {
+    "english": "Frost Sorrow Bracelet",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "霜之哀手镯",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "106196"
+  },
+  {
+    "english": "Bronze Sword",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "青铜剑",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "108106"
+  },
+  {
+    "english": "Ghost-Eye Long Spear",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "鬼眼长枪",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_first_win_names_batch189.json",
+    "previous_record_id": "101101"
+  }
+]

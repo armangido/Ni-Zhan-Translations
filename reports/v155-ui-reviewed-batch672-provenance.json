@@ -1,0 +1,429 @@
+[
+  {
+    "english": "In AD27, Area C Boss weak point damage increases by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "AD27内,C区Boss弱点伤害提升20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Boss-applied player firing-rate slow buff",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Boss给玩家加的减慢射速的buff",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "boss damage increases by an extra 10% --- active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss伤害额外增加10%---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "boss armor increases by an extra 10% --- active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss护甲额外增加10% ---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When boss health is above 50%, damage taken decreases by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss血量大于50%，受到伤害降低20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When boss health is above 80%, damage taken decreases by 50%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss血量大于80%，受到伤害降低50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When boss health is below 10%, damage taken decreases by 90%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss血量小于10%，受到伤害降低90%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When boss health is below 10%, damage taken decreases by 90% --- active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss血量小于10%，受到伤害降低90%---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When boss health is below 50%, damage taken decreases by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss血量小于50%，受到伤害降低20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "boss health increases by an extra 20% --- active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss血量额外增加20% ---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "· After accumulating 200 points, a draw guarantees a Legendary (gold) or higher reward.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "·累计200点数后，抽取必出传说（金色）或以上奖励。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Grant the character extra health: each 1 attribute point adds 1 health.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "为角色额外提供生命值，每1点属性提升1点生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The first 50 rounds in the main weapon front magazine deal 20% more damage.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器前置弹夹前50发子弹，伤害提升20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The final 50 rounds in the main weapon front magazine deal 50% more damage.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器前置弹夹最后50发子弹，伤害提升50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Main weapon limb hits deal 7% more damage for that shot.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器命中四肢，伤害提升7%，本次射击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Main weapon head hits deal 7% more damage for that shot.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器命中头部，伤害提升7%，本次射击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Main weapon torso hits deal 7% more damage for that shot.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器命中躯干，伤害提升7%，本次射击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After the main weapon reloads, firing rate increases by 10% for 10 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器换弹后，10秒内，射速提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Main weapon attacks have a 5% chance to restore 1 round.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器攻击时，5%的概率回复1颗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce damage received this time by 1% per 1 attribute point, up to 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "使本次受到的伤害减少，每1点属性减少1%，上限20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Highest historical score in a single Defense match (all maps and difficulties)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "保卫战单局历史最高得分(不区分地图和难度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Highest historical score in a single Zombie Hunting Grounds match (all maps and difficulties)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "僵尸猎场单局历史最高得分(不区分地图和难度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All Hunting Grounds: In T+6 state, AOE damage increases by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全猎场,T+6状态 AOE伤害提升20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce main weapon front magazine capacity by 50% and increase firing rate by 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "减少主武器前置弹夹子弹上限50%，提升20%射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce armament firing interval by 1% per 1 attribute point, up to 500 points.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "减少武装发射间隔，每1点属性减少1%，上限500点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When switching weapons within the set, briefly increase movement speed by $num1$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "切换套装内武器时，短暂增加移速$num1$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When switching weapons within the set, briefly increase movement speed (2%~10%).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "切换套装内武器时，短暂增加移速（2%~10%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Switching weapons within the set automatically reloads the magazine. Cooldown: $num1$s.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "切换套装内武器时，自动装填弹夹，冷却时间$num1$s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The fewer Spirit Rounds in the front magazine, the higher the damage (checked when fired).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "前置弹夹中灵序弹数量越少，造成的伤害越高（打出时判定）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary weapon hits have an 80% chance not to consume ammunition.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器命中目标，有80%概率不消耗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After secondary weapon reload, its firing rate increases by 50% for 10 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器换弹后，副武器射速提升50%，持续10秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary weapon reload speed increases by 100% (configurable).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器换弹速度提升100%（可配置）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enable match recording; view recordings in match history afterward.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "勾选后开启对局录像功能，赛后可以在战绩中查看",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Attacking has a chance to restore health; the effect enters cooldown after triggering.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "发动攻击时有概率恢复一定生命值，触发后进入冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When taking damage, have a chance to evade that hit, capped at 11%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受到伤害时有一定几率躲避这次伤害，上限11%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Taking damage grants temporary damage reduction; the effect enters cooldown after triggering.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受到伤害时获得一定时间的减伤效果，触发后进入冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Firing an armament with right-click grants 1 Charge stack, with a chance to gain 2 stacks.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "右键发射武装获得1层聚能，概率获得2层聚能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weak point hit damage increases by 50%, while non-weak-point hit damage decreases by 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "命中弱点伤害提升50%，同时命中非弱点伤害降低20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All crystal enhancement effects are carried by default in Crystal Journey.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在异轨晶途中默认携带所有晶石强化效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Base damage decreases by 10%, while critical damage increases by 25%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "基础伤害降低10%，同时提升25%暴击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Critical chance increases by 80%, while base damage decreases by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加80%暴击率，同时降低5%基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Lost Town, damage to boss weak points increases by 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "失落小镇内,对boss弱点造成伤害提升20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage to boss torsos increases by an additional $SkillValue$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对boss躯干伤害额外增加$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All active skills on the corresponding key last 3 seconds longer.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对应按键的所有主动技能持续时间延长3秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Against units below 30% health, firing rate increases by 30%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对生命值低于30%的单位，射速增加30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Against units below 30% health, critical damage increases by 60%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对生命值低于30%的单位，暴击伤害增加60%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Against units below 30% health, critical chance increases by 60%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对生命值低于30%的单位，暴击率增加60%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Deal an additional 30% damage to units below 30% health.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对生命值低于30%的单位，造成额外30%伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Firing rate increases by 10%; the effect doubles in “Divine Movement” state.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "射击速度提升10%，进入“神行状态”效果翻倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Firing rate decreases by 10%, while critical damage increases by 25%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "射速降低10%，同时提升25%暴击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The overall leaderboard updates every 1 hour and the daily leaderboard every 5 minutes.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "总榜每1小时更新一次，日榜每5分钟更新一次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When the mode is off, the Immortal Soul effect will not activate in boss battles.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模式关闭后，boss战中将不激活不死灵魂效果。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "When the mode is on, the Immortal Soul effect activates in boss battles.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模式启用后，boss战中将激活不死灵魂效果。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Test affix unlock function -- test unlock $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "测试词条解锁功能--测试解锁$num1$",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "(2) Tactical attributes with the corresponding tag increase by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（2）携带对应标签的战术属性提高20%",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "(4) Tactical attributes with the corresponding tag increase by another 40%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（4）携带对应标签的战术属性再次提高40%",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "(6) Standing still for more than 2S increases current total critical damage by 15%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（6）原地不动超过2S可以使当前的暴击伤害总值提升15%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "(6) Moving increases current total armament damage bonus by 25%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（6）处于移动状态可以使当前武装增伤总值提升25%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "(6) Press 3 to consume all Armament Charge; each stack grants the team tactical attributes +3% for 20S. Cooldown: 25S",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（6）按3键消耗全部武装聚能，每层使全队战术属性+3%，持续20S，冷却25S",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "(6) Press 3 to consume all Armament Charge and fire many enhanced current armaments; each stack grants damage +25%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（6）按3键耗全部武装聚能，发射大量强化当前武装，每层武装聚能使伤害+25%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "(6) Armament damage against targets above 70% health increases by 25%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（6）武装对生命百分比高于70%的目标造成伤害提高25%",
+    "source_occurrences_in_v155": 2
+  }
+]

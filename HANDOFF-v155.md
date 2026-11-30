@@ -3,23 +3,23 @@
 ## Current checkpoint — 30 November 2026
 
 The current branch is `translation/v155-framework`; the latest checkpoint is
-batch 660. The design and step list below are the original
+batch 701. The design and step list below are the original
 27 November handoff, not the current progress. Read `PROGRESS-v155.md` from
 its end and the current-status section of `README.md` before continuing.
 
-- The original review queue has 16,406 accepted sources and 3,351 remaining,
+- The original review queue has 17,210 accepted sources and 2,547 remaining,
   including 72 strict-format holds. Context-specific structured-field reviews
   are additional work and do not necessarily change that queue count.
 - The latest verified private, uninstalled package is
-  `local/v155-f4-private-packed-batch660-20261130/`. It contains 225 TGame and
-  four Engine outputs. Batch 660 verified 382 TGame original roundtrips and
-  all 225 TGame packed outputs; the four Engine outputs were copied and hash-checked against batch 620. The reviewed UI messages in batches 206, 208, 209
+  `local/v155-f4-private-packed-batch701-20261130/`. It contains 228 TGame and
+  four Engine outputs. Batch 701 verified 382 TGame original roundtrips and
+  all 228 TGame packed outputs; the four Engine outputs were copied and hash-checked against batch 660. The reviewed UI messages in batches 206, 208, 209
   214 and 229 are not staged by the current writers. No in-game validation is recorded.
 - Continue reviewing exact source text and its context, preserving runtime
   identifiers, format tokens and numeric meaning. Review the 72 format holds
   individually; do not degrade correct English merely to pass a mechanical
   check. Stage only through validated field writers, then independently verify
-  and pack to a new private directory. Binary UI research has decoded top-level DefineEditText tags in a five-package sample; complete extraction and a safe writer remain open. See PROGRESS-v155.md.
+  and pack to a new private directory. Review the 26 existing map-name differences between the glossary and first-win field overrides, and the Loading/Thirst/Domain Collapse terminology across ability descriptions, with context before changing either. Binary UI research has decoded top-level DefineEditText tags in a five-package sample; complete extraction and a safe writer remain open. See PROGRESS-v155.md.
 - Do not install to the real client without owner approval. In-game checking
   and the v155 release tag remain outstanding. Never commit game assets,
   decrypted files or private working data.

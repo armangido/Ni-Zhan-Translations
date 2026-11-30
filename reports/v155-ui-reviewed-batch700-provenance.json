@@ -1,0 +1,121 @@
+[
+  {
+    "english": "Reward on Mission Completion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "任务完成时奖励",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Idle Energy Consumption",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "待机能量消耗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Completed Mission Count",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我完成的任务数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Leg Tap Follow-up 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "捶腿后续1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Leg Tap Follow-up 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "捶腿后续2",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Level Five Follow-up 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴五级后续1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Level Five Follow-up 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴五级后续2",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Level Five Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴五级悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Level Eight Follow-up 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴八级后续1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Level Eight Follow-up 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴八级后续2",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Level Eight Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴八级悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Follow-up 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴后续1",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Follow-up 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴后续2",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bath Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗浴悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sky Hunt Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎空悬停",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Total Completed Mission Count",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "累计完成的任务数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chess Placement Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "落棋悬停",
+    "source_occurrences_in_v155": 3
+  }
+]

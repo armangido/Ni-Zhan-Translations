@@ -1,0 +1,226 @@
+[
+  {
+    "english": "For every 10 rounds spent from the main weapon magazine, gain 5% main weapon damage, up to 30%. Reloading clears the buff.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器弹夹每减少10颗，增加5%主武器伤害，最多提升30%，换弹后buff清空",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "For every 10 rounds spent from the main weapon magazine, gain 5% main weapon firing rate, up to 30%. Reloading clears the buff.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器弹夹每减少10颗，增加5%主武器射速，最多提升30%，换弹后buff清空",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "For every 5 rounds spent from the main weapon magazine, gain 2% movement speed, up to 40%. Reloading clears the buff.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器弹夹每减少5颗子弹，移速提升2%，最多提升40%，换弹后buff清空",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each main weapon reload grants a random buff, which ends on the next reload or death.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器每次更换弹夹可获得随机buff，buff在再一次换弹或者死亡后消失",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Melee weapon hits grant “Survival” for 10 seconds. This effect can trigger once every 80 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "使用近战武器命中目标，可获得10秒的“劫后余生”效果，该效果80秒可触发一次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Throw floating blades in sequence to slash enemies in a fan-shaped arc. Blades enlarge after leaving the hand, then bounce back and shrink on hit.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "依次投出浮游刃，呈弧形扇面切割敌人；飞刃离手后放大，命中后弹回手中缩小。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Secondary weapon hits have a 10% chance to grant an energy shield that absorbs damage equal to current maximum health. Repeated triggers refresh its value.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器命中时，有10%的概率，为自身生成能量护盾，可吸收当前生命上限的伤害，重复触发刷新护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On fatal damage, negate that hit and retain a small amount of health (does not negate Crimson). Can trigger only twice per Hunting Grounds match.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "受到致命伤害时免疫此次伤害并保留微弱生命值（无法免疫深红），单猎场内仅可触发两次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate the exclusive mark level display in the friends list, room and loading screen. It takes effect automatically without equipping.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可激活好友列表、房间、loading界面中的专属印记等级展示,激活后自动生效无需装备",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unique passive: At full health, your pet helps collect gold, increasing money gained by $SkillValue$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "唯一被动，当你满血时，你的宠物将有余力帮你拾取金币，你获取的金钱将增加$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Within 10 seconds, land 10 critical hits to trigger Fury for 10 seconds (critical damage +40%). Cooldown: 30 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在10秒内，累计暴击10次，触发暴怒效果，持续10秒：（暴击伤害+40%），冷却时间30秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Within 10 seconds, land 5 critical hits to trigger Swiftness for 15 seconds (movement speed +80%). Cooldown: 30 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在10秒内，累计暴击5次，触发迅捷效果，持续15秒：（移速+80%），冷却时间30秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Insect Song Plaza, each active skill use grants an extra 500 gold and 1% movement speed. Usable $num1$ times per match.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在虫鸣广场中使用主动技能后，每次使用额外获得500金币，提升1%移速，每局游戏可使用$num1$次",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "In Tower Defense, the first non-hero trap placed starts at maximum level. Teammates share this effect, but it does not stack.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "塔防模式中，放下的第一个非英雄陷阱默认为满级陷阱，队友共享此效果，但无法叠加生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In City of Nightfall, using the T+6 skill costs 10 health per second and increases damage by 1%, up to 10%, for 10 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜阑之都内,T+6释放技能时,每秒掉10点血,提升1%伤害,最高提升10%,持续10秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire all held floating blades simultaneously in a fan, slashing in a surrounding arc. They return automatically when the skill ends.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "将手中所有浮游刃同时呈扇形射出，形成全方位弧形切割，技能结束后自动回收。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "After attacking continuously for 60s, disrupt nearby enemies and reduce their attack power by $SkillValue$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "当你在攻击状态下持续60s，你将使周围的敌人行为受到干扰从而攻击力降低$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On healing, damage enemies within a 3-meter radius of yourself, up to a damage cap. Internal cooldown: 3 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "恢复生命值时，对自身半径3米的周围敌人造成伤害，伤害存在上限，内置冷却3秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Consecutive hits build charge. At 6 stacks, gain 35% damage for 15 seconds. Cooldown: 15 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "持续命中获得充能，充能达到6层时，获得伤害增加35%，持续15秒，冷却时间15秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Consecutive hits build charge. At 8 stacks, gain 70% critical chance for 15 seconds. Cooldown: 15 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "持续命中获得充能，充能达到8层时，获得70%暴击率，持续15秒，冷却时间15秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase the chance of obtaining blue, purple and orange abilities: each 1 point raises the random chance by 1%, up to 300 points.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升蓝、紫、橙色能力的获取概率，每1点值，提升随机概率的1%，上限300点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Star Position Anchor+: Increase the [Star Point] stack cap, shorten stack accumulation time and extend [Star Position] duration.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星位锚定+：【点星】层数上限提升，缩短层数累积的时间，【星位】持续时间增加。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Moon Disorder, gain 1 instant revival after death; after revival, movement and firing speed increase by 30% for 3 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "月球乱序内,获得1次死亡复活免等待,复活后移速和射速提升30%,持续3秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each 1 attribute point grants a 1% chance for damage dealt to restore 1 health, up to 10 health per second.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每1点属性有1%的概率，造成的所有伤害均有概率回复1点生命，每秒最多回复10点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Every 10 bullets fired add 1 damage stack, up to 15, each granting +2% damage. Stopping fire ends the effect.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每射击10颗子弹，叠加1层伤害，最多叠加15层，每层+2%伤害，停止射击则效果中断",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Every 10 bullets fired add 1 firing rate stack, up to 15, each granting +2% firing rate. Stopping fire ends the effect.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每射击10颗子弹，叠加1层射速，最多叠加15层，每层+2%射速，停止射击则效果中断",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At the start of each boss battle, if you have no revival coins, gain $SkillValue$ free revival coins.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每次boss战开始，若你没有复活币，你将获得$SkillValue$枚免费的复活币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Movement speed +10% in Hunting Grounds and Tower Defense; the effect ends on taking or dealing damage. Teammates share it, but it does not stack.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场与塔防中移动速度+10%，受到伤害或造成伤害时效果消失，队友共享此效果，但无法叠加生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds attack cap +50% extra (store-purchased BUFF). Active in: all Hunting Grounds (including seasonal modes).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场攻击上限额外+50%(商店购买BUFF)。生效模式：全猎场(含赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Hunting Grounds, firearm attacks have a 100% critical chance and deal 108% critical damage. Teammates share this effect, but it does not stack.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场模式中，玩家枪械攻击有100%的概率暴击造成108%的暴击伤害，队友共享此效果，但无法叠加生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Equip four pieces from the Holy Crown set main, secondary, thrown and melee weapons and pet to use right-click and V key skills in a match.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "装备圣冕套主武器、副武器、投掷武器、近战武器及宠物中的四件，可在游戏内使用右键技能和V键技能",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Equip the Night Hunt set main, secondary, thrown and melee weapons to use the right-click and V key skills in a match.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "装备夜狩套主武器、副武器、投掷武器、近战武器，可在游戏内使用右键技能和V键技能",
+    "source_occurrences_in_v155": 4
+  }
+]

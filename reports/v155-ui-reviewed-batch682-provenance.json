@@ -1,0 +1,506 @@
+[
+  {
+    "english": "lv1 Aura - Elemental Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-元素之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Soul Lamp Storage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-冥灯贮魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Calm Mind",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-冷静头脑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Weak Point Break",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-击破弱点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Creation Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-创世之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Thousand Souls",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-千魂万引",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Angel Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-天使之箭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Divine Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-天神之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Sky Kun Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-天鲲之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Ready Armament",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-常备武装",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Rapid Slaughter",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-急速杀戮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Rapid Tracking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-急速追踪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Demon Descent",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-恶魔降临",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Killing Threat",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-杀戮威胁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Reaper Eye",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-死神之眼",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Reaper Companion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-死神相随",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Reaper Awakening",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-死神觉醒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Eternal Purgatory",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-永恒炼狱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Annihilation Strike",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-湮灭一击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Steady as a Rock",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-稳如磐石",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Soul of the Gods",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-诸神之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Long Nether Lamp",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-长冥之灯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Soul Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-食髓知味",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv1 Aura - Soul Flow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv1光环-魂引千流",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv2 Aura - Elemental Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-元素之魂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Soul Lamp Storage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-冥灯贮魂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Calm Mind",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-冷静头脑",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Weak Point Break",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-击破弱点",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Creation Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-创世之魂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Thousand Souls",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-千魂万引",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Angel Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-天使之箭",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Divine Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-天神之魂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Sky Kun Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-天鲲之魂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Ready Armament",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-常备武装",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Rapid Slaughter",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-急速杀戮",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Rapid Tracking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-急速追踪",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Demon Descent",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-恶魔降临",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Killing Threat",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-杀戮威胁",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Reaper Eye",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-死神之眼",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Reaper Companion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-死神相随",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Reaper Awakening",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-死神觉醒",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Eternal Purgatory",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-永恒炼狱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Annihilation Strike",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-湮灭一击",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Steady as a Rock",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-稳如磐石",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Soul of the Gods",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-诸神之魂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Long Nether Lamp",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-长冥之灯",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Soul Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-食髓知味",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv2 Aura - Soul Flow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv2光环-魂引千流",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "lv3 Aura - Elemental Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-元素之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Soul Lamp Storage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-冥灯贮魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Calm Mind",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-冷静头脑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Weak Point Break",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-击破弱点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Creation Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-创世之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Thousand Souls",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-千魂万引",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Angel Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-天使之箭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Divine Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-天神之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Sky Kun Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-天鲲之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Ready Armament",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-常备武装",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Rapid Slaughter",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-急速杀戮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Rapid Tracking",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-急速追踪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Demon Descent",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-恶魔降临",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Killing Threat",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-杀戮威胁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Reaper Eye",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-死神之眼",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Reaper Companion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-死神相随",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Reaper Awakening",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-死神觉醒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Eternal Purgatory",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-永恒炼狱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Annihilation Strike",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-湮灭一击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Steady as a Rock",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-稳如磐石",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Soul of the Gods",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-诸神之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Long Nether Lamp",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-长冥之灯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Soul Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-食髓知味",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "lv3 Aura - Soul Flow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "lv3光环-魂引千流",
+    "source_occurrences_in_v155": 1
+  }
+]

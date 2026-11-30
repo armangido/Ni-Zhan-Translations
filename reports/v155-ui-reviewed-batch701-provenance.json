@@ -1,0 +1,268 @@
+[
+  {
+    "english": "Primary Weapon Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "主武器提升伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Aura Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伤害光环组件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increased Damage Bonus",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伤害增幅提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Aura Percentage Damage Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光环百分比伤害的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary Weapon Increased Ammo Cost and Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器增加子弹消耗提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Secondary Weapon Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器提升伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Morale Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "团队士气增加伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhanced Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增强护盾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shield Value",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Critical Chance for Front Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升正面伤害暴击率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Total Front Attack Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升正面攻击总伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Front Critical Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升正面暴击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Total Rear Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升背后总伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Rear Critical Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升背后暴击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Reduction While Carrying a Melee Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "携带近战武器减免伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shotgun Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "散弹枪提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Space-Time Energy Orb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "时空能量球",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Space-Time Energy Orb Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "时空能量球碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Critical Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暴击伤害提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Machine Gun Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机枪提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Increase After a Successful Block",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "格挡成功后伤害提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weapon Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器伤害提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage Increase per Living Teammate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每存活一个队友提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Laser Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激光伤害提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate Aura Percentage Damage Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活光环百分比伤害的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate Shield Aura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活护盾光环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sniper Rifle Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狙击枪提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Percentage Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "百分比伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Value",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Launch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量弹射",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Energy Wave Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量波伤害提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量盾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Overload",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量过载",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Close-Range Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "近程伤害提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Long-Range Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "远程伤害提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tracking Projectile Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "追踪弹伤害提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heavy Attack Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "重击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Reduce Damage Taken",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "降低自身受到的伤害",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "english": "Build9 core skill random buff1: Increase own critical chance by 30%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Build9核心技能随机buff1:提升自身30%暴击率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Build9 core skill random buff2: Gain a shield that absorbs damage equal to 80% of maximum health (configurable)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Build9核心技能随机buff2:获得护盾，可抵挡自身生命上限80%(可配置)的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Build9 core skill random buff3: Increase own movement speed by 60%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Build9核心技能随机buff3:提升自身60%移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Build9 core skill random buff4: Increase own attack power by 30%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Build9核心技能随机buff4:提升自身30%攻击力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Build9 core skill random buff5: Increase own attack speed by 30%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Build9核心技能随机buff5:提升自身30%攻击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "· Spend Glory Gold/Silver Coins to draw prizes and accumulate separate progress points.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "·消耗荣耀金币/银币可进行奖品抽取，分别可累计进度点数。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Grant the character additional shield shown on the health bar; damage reduces the shield (not implemented in phase 1).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "为角色额外提供护盾属性，显示在血条，每次受到伤害扣除护盾值（1期没做）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Players within the aura gain a shield stack every 1 second. Each blocks 100 damage, up to 3 stacks.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光环效果内玩家，每1秒获得一层护盾，可抵挡100伤害，最多叠加3层。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Switching weapons within the set automatically reloads the magazine. Cooldown: 120s~60s.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "切换套装内武器时，自动装填弹夹，冷却时间（120s~60s）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After switching weapons, firing rate increases by 30% for 20 seconds. Repeated triggers refresh the duration.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "切换武器后，射速增加30%，持续20秒，如果重复触发则刷新持续时间。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After switching weapons, movement speed increases by 60% for 20 seconds. Repeated triggers refresh the duration.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "切换武器后，移速增加60%，持续20秒，如果重复触发则刷新持续时间。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 5 secondary weapon hits, deal 50 times damage for 15 seconds. Cooldown: 15 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "副武器累计命中5次，可造成50倍伤害，持续15秒，冷却时间15秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survival: Fatal damage leaves you alive with 1 health. Cooldown: 30 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "劫后余生，受到致死伤害不死，血量保留1点，冷却时间30秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After upgrading, tactical equipment cap increases by <font color='#62C609'>+1</font>.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "升级后可使战术装备上限提升 <font color='#62C609'>+1</font>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All active skills on the corresponding key have 2 seconds less cooldown, to a minimum of 1 second.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对应按键的所有主动技能冷却时间缩短2秒（最低不低于1秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Disruption upgraded! Slow nearby enemies by $SkillValue$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "干扰效果升级！你将减速周围的敌人$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In combat, reduce nearby enemies defense by $SkillValue$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战斗状态下，你将降低周围敌人的防御$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In combat, healing received increases by $SkillValue$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战斗状态下，你得到的血量恢复效果将得到增加$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When a skill hits an enemy, summon a laser that deals single-target damage. Cooldown: 2 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "技能命中敌人时会召唤一道激光射向敌人，造成单体伤害，冷却时间2秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reload time reduced by $num1$; for 5s after reloading, firing rate increases by $num2$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "换弹时间减少$num1$，换弹后5s内射速提升$num2$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reload time reduced by 20%; firing rate increases for 5s after reloading (5%~12%).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "换弹时间减少20%，换弹后5s内射速提升（5%~12%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tip: Converting Trading Coins to Bound Coins is irreversible. Failed bids refund Bound Trading Coins.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提示：交易币兑换成绑定币后不可逆，如果商品竞拍失败，将退还绑定交易币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Attacks have a 20% chance to deal 2 times damage on one shot. The effect doubles in “Divine Movement” state.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "攻击有20%概率获得单发2倍伤害，进入“神行状态”效果翻倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Star Attraction: At maximum jump height, press space again to rise farther.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星引万象：跳跃至最高高度后再次点击空格，继续上升一段高度。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A normal attack hitting an enemy beyond 1500 yards fires an energy wave at it, dealing area damage. Cooldown: 5 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "普攻命中1500码距离外的敌人时，会向其发射一道能量波，造成范围伤害，冷却时间5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Armaments have a chance to critically hit. Each 1 attribute point increases chance by 1%, up to 45%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武装有一定概率产生暴击，每1点属性提升1%概率，上限45%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each Armament Charge stack adds 10% Hunting Grounds attack power, up to 30%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每层武装聚能增加10%额外猎场攻击力，最高可叠加至30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "For every 400 yards moved continuously, speed increases by 10%, up to 50%; stopping or jumping",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每持续移动400码，速度提升10%，最多提升50%，停止移动或跳跃",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Every 60 seconds, gain a shield that absorbs damage equal to 50% of current maximum health.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每隔60秒获得一个护盾，护盾可抵挡当前最大生命值50%的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate machine gun form to use the Eternal Spear Absolute Penetration skill. Charged left-click attacks can critically hit.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活机枪形态，可释放永恒之枪绝对贯穿技能，左键蓄力攻击有概率暴击",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Activate machine gun form to use the Eternal Shield Eternal Glory skill. Charged left-click attacks can cause Tear.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活机枪形态，可释放永恒之盾永恒辉煌技能，左键蓄力攻击有概率撕裂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Starting gold +1000 in Hunting Grounds and Tower Defense matches. Teammates share this effect, but it does not stack.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场与塔防对局的初始金币+1000，队友共享此效果，但无法叠加生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Hunting Grounds, Hunting Grounds attack power increases by 50%. Teammates share this effect, but it does not stack.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场模式中，猎场攻击力提升50%，队友共享此效果，但无法叠加生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Hunting Grounds, automatically gain a shield every 3 minutes that blocks 200 damage. Active in: all Hunting Grounds (including seasonal modes).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场每3分钟自动获得护盾:抵御200点伤害。生效模式：全猎场(含赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The first Hunting Grounds clear each day grants double chests. Active in: all Hunting Grounds (including seasonal modes).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场每天首次通关，获得宝箱翻倍。生效模式：全猎场(含赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After successfully restoring health, gain 30% damage for 15 seconds. Cooldown: 30 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玩家成功恢复生命后，伤害提升30%，持续15秒，冷却时间30秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On player death, create an aura at that position that increases damage by 30% for 10 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玩家死亡后，会在原地生成一个光环，伤害提升30%，持续10秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On player death, create an aura at that position that increases firing rate by 30% for 10 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玩家死亡后，会在原地生成一个光环，射速提升30%，持续10秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On player death, create an aura at that position that refills the current weapon magazine once, lasting 15 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玩家死亡后，会在原地生成一个光环，补满一次玩家当前武器弹夹，持续15秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Divine Armory universal skill: automatically gain a shield every 3 minutes that blocks 200 damage.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神武宝库通用技能-每3分钟自动获得护盾可抵御200点伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "While standing still, restore $SkillValue$ health every 2 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "站立不动时，你将每2秒恢复$SkillValue$点血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "$SeasonName$ Reincarnation Divine Weapon: Use the Overlimit Device to escape the cycle of reincarnation and remain in the world.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "第$SeasonName$轮回神兵：通过超限器脱离六道轮回，长留世间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The particle cannon also attacks: on hitting an enemy, it deals $SkillValue$ damage.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "粒子炮将兼具攻击效果，若命中敌人，则将对敌人造成$SkillValue$伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gain permanent health recovery: every 3 seconds, restore 5 health. Inactive while transformed into a hero.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "获得常驻的生命恢复，每3秒恢复5点生命值。变身英雄期间不生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When equipped in Zombie Hunting Grounds, reduce player revival wait time by 30% (excluding revival coin wait time).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "装备后，僵尸猎场模式中，减少玩家复活等待的时间（非复活币等待时间）30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When equipped in Zombie Hunting Grounds, using a revival coin has a chance not to consume it.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "装备后，僵尸猎场模式中，玩家使用复活币时有几率不扣复活币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Overlimit weapons cannot remain stable and automatically lose $LossNum$ experience each day.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "超限武器无法保持稳定状态，每天会自动流失$LossNum$经验值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage increases with distance from the boss: every 200 yards grants 4%, up to 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "距离boss越远伤害越大，每200码提升4%，最大提升20%",
+    "source_occurrences_in_v155": 1
+  }
+]
