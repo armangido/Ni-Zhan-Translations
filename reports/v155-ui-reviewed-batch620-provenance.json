@@ -1,0 +1,107 @@
+[
+  {
+    "english": "Undying Will Shield Gain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不灭意志获取护盾量",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Single Dash Duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "单次冲刺时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Epic Set Forging",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "史诗套铸炼",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sit on Bed Hover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坐床悬停",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Slam Range",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坠击范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Tower Defense Beginner Stage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "塔防新手关",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Increase Armor Health Recovery",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加战甲生命回复量",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Increase Armor Energy Recovery",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加战甲能量回复量",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Shield Recovery",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "护盾回复",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Armor Double-Jump Height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升战甲二段跳高度",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Increase Armor Maximum Hover Height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升战甲滞空高度上限",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Increase Armor Ground-Slam Knockback Distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升战甲砸地击退距离",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Energy Restored per Hit to",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每次击中回复的能量至",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Divine Dragon Speed Stack Decay Time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神龙之速层数衰减时间",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Advanced Hunting Card Abyss Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级猎杀卡秘境宝箱",
+    "source_occurrences_in_v155": 4
+  }
+]

@@ -1,0 +1,1066 @@
+[
+  {
+    "english": "You do not own Type 95 - War God!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有95式-武神！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own AK - Reborn Tiger!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有AK-浴火之虎！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own AK White Tiger - Cold Light",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有AK白虎-寒光",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own AR15 - War God!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有AR15-武神！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own M416 Blazing Demon - Snow Wind",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有M416炽鬼-雪风",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own M4A1 - Reborn Dragon!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有M4A1-浴火之龙！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own MSR - War God!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有MSR-武神！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own SCAR - Reborn Vermilion Bird!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有SCAR-浴火朱雀！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own War God Core - Xuanwu required to upgrade Type 95 - Black Tortoise. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级95式-玄武的武神枪芯-玄武，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Lava Gun Core - Type 95 required to upgrade Type 95 - Ion Storm. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级95式-离子风暴的熔岩枪芯-95式，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own War God Core - Qilin required to upgrade AR15 - Qilin. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级AR15-麒麟的武神枪芯-麒麟，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own War God Gun Core - Xingtian required to upgrade MSR - Xingtian. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级MSR-刑天的武神枪芯-刑天，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Eagle King Core - Xingtian required to upgrade MSR - Xingtian!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级MSR-刑天的鹰王枪芯-刑天！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Lightning Gun Core - Heavenly King required to upgrade SCAR - Heavenly King. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级SCAR-天王的电光枪芯-天王，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Heavenly King Gun Core required to upgrade SCAR - Nebula. Available in the shop!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级SCAR-星云的天王枪芯，可在商城购买获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Nebula Gun Core required to upgrade SCAR - Stardust. Available in the shop!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级SCAR-星尘的星云枪芯，可在商城购买获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Eagle King Core - Holy Light required to upgrade Holy Judgment!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级圣光裁决的鹰王枪芯-圣光！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Spirit Monkey Heart required to upgrade Sea-Stabilizing Needle. Available in the shop!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级定海神针的灵猴之心，可在商城购买获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own War God Core - Judgment required to upgrade Blade of Judgment. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级审判之刃的武神枪芯-审判，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Ice God Gun Core required to upgrade Arctic Iceflame. Available in the shop!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级极寒冰焰的冰神枪芯，可在商城购买获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Ice God Armor required to upgrade Arctic Ice God. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级极寒冰神的冰神护甲，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Beast God Armor required to upgrade Jingjue Beast God. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级精绝兽神的兽神护甲，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Critical Module upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具临界模块",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Light and Shadow upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具光影交错",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Soaring Phoenix Bracelet upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具凤翔手环",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Antique Bronze Pocket Watch upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具古铜怀表",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Dice of Fate upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具命运之骰",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Thunder-Calling Divine Wings upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具唤雷神翼",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Four-Dimensional Energy Core upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具四维超能晶核",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Judgment Sands of Time upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具审判时之沙",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Frost Core upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具寒霜核心",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Wind-Calming Mountain Pearl upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具山云镇风珠",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Superstar Yingcai Outfit upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具当红巨星-瑛彩的服饰升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Flow-State Cube upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具心流魔方",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Sound of the Heart upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具心灵之音",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Sands of Time upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具时间之砂",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Light and Shadow Orb upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具明晦宝珠",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Between Light and Dark upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具明灭之间",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Star Essence Stone upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具星元之石",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Star Palace Treasure upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具星宫秘宝",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Starweaver Spindle upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具星辉纺轮",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Star Falcon Component upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具星隼组件",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Lattice Component upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具晶格组件",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Crystal Shard upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具晶石碎片",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Shadow Crystal upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具暗影结晶",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Dark Tide Gem upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具暗潮宝石",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Opal Cute Watch upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具欧泊萌表",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Eternal Night Stardust upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具永暗星尘",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Ocean Pearl upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具沧海宝珠",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Azure Sea Crystal Dragon upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具沧海璃龙",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Sea Crystal Dragon - Vast Ocean upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具沧海璃龙-瀚海",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Hela New Era upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具海拉新纪元升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Sea Dragon Heart upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具海龙之心",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Wenxuan Spirit upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具温玄之灵",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Patent Leather Handbag upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具漆皮手包",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Bond Token upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具灵犀之证",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Custom Drink Pickup Device upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具特调取餐器",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Yingcai Outfit - Supernova upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具瑛彩服饰-超新星升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Akimo New Era upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具秋本新纪元升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Pink Teddy Bear upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具粉色小熊",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Violet Realm Eye upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具紫寰晶瞳",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Zixuan Spirit upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具紫轩之灵",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Green Jade Orb upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具绿翡宝珠",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Emerald Treasure Dragon upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具绿翡珍龙",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Emerald Dragon - Xiaomu upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具绿翡珍龙-萧木",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Radiant Sun Crystal upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具耀阳晶石升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Energy Shadow Core upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具能源之影核心",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Energy Shadow Ultimate Core upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具能源之影终极核心",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Aibei Cat Paw upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具艾蓓喵爪",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Ancient Jade upgrade item. Purchase it in the season store",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具苍古之翡，请在赛季商城中购买",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Crimson Flame New Era upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具赤炎新纪元升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Red Dragon Core upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具赤龙之核升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Silver Flame New Era upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具银焰新纪元升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Heart of Arya upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具阿尔亚之心升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Frost and Snow New Era upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具霜雪新纪元升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Innovative Giant Fin upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具革新巨鳍",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Innovation Crystal upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具革新水晶",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Black Star Flame Crystal upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具黑星焰晶",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Dark Gold Runestone upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具黯金纹石",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Soaring Dragon Bracelet upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具龙腾手环",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Thunder-Cut Broken Blade required to upgrade Ghost Warrior Long Blade. Available in Hunting Grounds!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级鬼武长刀的雷切残刃，可在猎场中获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Golden Eye required to upgrade Golden Wings!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有升级黄金之翼的黄金之瞳！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own Infernal Asura - Santa Hat",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有地狱修罗-圣诞帽",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Hell Asura Core. Available in the shop!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有地狱修罗枪芯，可在商城购买获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Infernal Asura Veteran Edition!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有地狱修罗老兵版！",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Xiahuai - Wenxuan",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有夏槐-温玄",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Xiahuai - Zixuan",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有夏槐-紫轩",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Tianshu Radiance Ring",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有天枢照曜戒指",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Judgment - War God!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有审判-武神！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Blade of Judgment - Cold Light",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有审判之刃-寒光",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Ninja Soul",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有忍者之魂",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Liluka of Space-Time spirit",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有时空之莉露卡伴生灵",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Space-Time Scholar Twins",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有时空智识双子",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Scholar Ninging spirit",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有智识学者宁宁伴生灵",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Storm Chip upgrade item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有暴风芯片升级道具",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Vermilion Bird SCAR - Blood Scorpion",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有朱雀SCAR-碧血之蝎",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Titan Twin Stars - Purple Cloud",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有泰坦双星-紫云",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Lively Liluka spirit",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有活力少女莉露卡伴生灵",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Energetic City Twins",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有活力都市双子",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Reborn War God!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有浴火战神！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Blazing Reaper!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有浴火死神！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Reborn Hurricane!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有浴火飓风！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Chaos - Blood Scorpion",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有混沌-碧血之蝎",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own World Destroyer - Happy Grip",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有灭世者-幸福之握",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Crystal Dragon - Shen and Shang",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有珍璃威龙-参商",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Lightning Champion!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有电光王者！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own White Tiger AK - Blood Scorpion",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有白虎AK-碧血之蝎",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Space Ripper - Golden Soul",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有空间撕裂者-金魂",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Jingjue Beast God - Gilded!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有精绝兽神-鎏金！",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Violet Flame Shadow Bow. Available through official website events!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有紫焰影弓，可通过官网活动获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Wings of Freedom",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有自由之翼",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Soul-Rending Bow. Available in the shop!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有裂魂极弓，可在商城购买获得！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own the Light Essence awakening item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有觉醒道具光精魄",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Frozen Sky Essence awakening item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有觉醒道具寒天冰魄",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Shadow Essence awakening item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有觉醒道具影精魄",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Fire Qilin Fruit awakening item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有觉醒道具火麟之实",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own the Stellar Flame Light awakening item",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有觉醒道具辰火之光",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch186.json"
+  },
+  {
+    "english": "You do not own City Lady Ninging spirit",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有都市丽人宁宁伴生灵",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Platinum Wings!",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有铂金之翼！",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Golden Wings - Cold Light",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有黄金之翼-寒光",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Golden Wings - Paper Kite",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有黄金之翼-纸鸢",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Black-Gold Arbiter - Christmas",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有黑金仲裁者-圣诞",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "You do not own Dragon and Phoenix Ring",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "您未持有龙凤之环",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_upgrade_paths_batch185.json"
+  },
+  {
+    "english": "108 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍108个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "158 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍158个",
+    "source_occurrences_in_v155": 8,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "1888 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍1888个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "18 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍18个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "2888 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍2888个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "288 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍288个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "38 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍38个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "488 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍488个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "58 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍58个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  },
+  {
+    "english": "888 Glory Tomes",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍888个",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_upgrade_names_batch178.json"
+  }
+]
