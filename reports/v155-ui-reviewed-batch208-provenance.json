@@ -1,0 +1,282 @@
+[
+  {
+    "english": "Lucky Prize Pool Ticket",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幸运奖池券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Traffic-diverting advertising",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "引流广告",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report deliberate bug abuse",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "恶意利用BUG投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clan announcement violation",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "战队公告违规",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clan name violation",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "战队名称违规",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Further increases movement speed while holding a melee weapon.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "手持近战武器时，移动速度额外提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked Credit Score",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "排位信用分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked Match Rules",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "排位赛规则",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 210%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升210%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 220%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升220%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 230%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升230%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 240%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升240%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 250%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升250%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 260%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升260%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 270%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升270%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 280%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升280%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 290%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升290%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Basic attack damage increased by 300%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升300%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dyeing Rules",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "染色规则说明",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Every 5 minutes, 100 points",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每5分钟100点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Every 5 minutes, 10 points",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每5分钟10点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Every 5 minutes, 5 points",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每5分钟5点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activity Expert",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "活动达人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select to open the Secret Realm Supply Crate.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "点击可开启秘境补给箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select a tower defense hero eligible for a skin, then select the skin button to change it.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "点击可换肤的塔防英雄，再点击换肤按钮即可换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select to view the new hero event details.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "点击查看新英雄活动详情",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Hunt starting gold +500",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "猎场初始金币+500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Hunt attack cap +50% extra (shop-purchased BUFF)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "猎场攻击上限额外+50%(商店购买BUFF)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Automatically gain a shield every 3 minutes in Zombie Hunt: blocks 200 damage.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "猎场每3分钟自动获得护盾:抵御200点伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Double the chests earned on the first Zombie Hunt clear each day.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "猎场每天首次通关，获得宝箱翻倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Hunt movement speed +3%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "猎场移动速度+3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Divine Arsenal cooldown -15 seconds",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "神武宝库冷却时间-15秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Movement speed +8%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "移动速度+8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Movement speed increased by 5%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "移速增加5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Green/purple infection cap reduced to 1",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "绿色/紫色感染上限降低为1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mice eat cheese to strengthen themselves and gain experience to level up.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "老鼠吃掉奶酪来强化自己，获得经验值，从而提升等级。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mice can spend cheese to build a cheese wall that temporarily blocks cats. The wall can be destroyed.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "老鼠消耗奶酪来制造一堵奶酪墙，可以暂时挡住猫。奶酪墙可以被摧毁。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mice gain this skill at maximum level (level 4). Use it to transform into a powerful Cat-Eating Mouse.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "老鼠达到满级（4级）时，拥有该技能，使用后变身为强大的“吃猫鼠”。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In a custom room, choose the mode and difficulty freely and invite friends to fight alongside you.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "自建房间可以自由选择模式和难度，也可拉上好友共同作战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sexual or vulgar content",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "色情低俗",
+    "source_occurrences_in_v155": 1
+  }
+]
