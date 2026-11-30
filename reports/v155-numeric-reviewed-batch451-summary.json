@@ -1,0 +1,36 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 18
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 18,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 18,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "e51e90cbe0d378319f4af2d4763950e1c7474d710c5ccd41a4cd2fcf1892dd53",
+  "terms_in_lexicon": 21,
+  "top_comment_counts": {
+    "45星 T+6释放期间，每打出x发雷球就会为T+6主动技能减少1秒的冷却时间": 1,
+    "T+6释放期间，每打出5发光球就会为T+6主动技能减少1秒的冷却时间 45星": 1,
+    "V技能强化子弹数量": 1,
+    "V键技能冲浪冲量": 1,
+    "一般为警示区延迟+伤害持续时间,特效时间长就多改点": 1,
+    "乐技能3延迟,启动3.4组": 1,
+    "乐技能3延迟,销毁1.3.4组": 1,
+    "乐技能3延迟出生3.4组时间": 1,
+    "乐技能3第一组速度": 1,
+    "乐技能3第二组速度": 1,
+    "二段V技能激光时长": 1,
+    "伤害(几层就配几个": 1,
+    "伤害比例 1为原始超出1的为增伤 (几层就配几个": 1,
+    "喷火器伤害（每0.2s结算1次）": 1,
+    "极速技能比例（0-100随机数，触发技能的数字区间，0-40，40%）": 1,
+    "每PerExtraMoneyTime次攻击额外获得的金钱倍率(国庆手链附带功能)": 1,
+    "物资箱选择范围 BOSS选择身周X米外距离最近物资箱的对应位置作为技能释放位置 如身周X米外无物资箱可选择则在身周X米内选择最远的物资箱作为技能释放位置": 1,
+    "累计拾取Lv2数量水珠： 主动技能的“坚韧”buff血量阈值提升（%）": 1
+  },
+  "total_source_occurrences": 18,
+  "version": "v155"
+}

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 25
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 24,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 25,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "e1069c5e5626ede1284905e2a21c157336fbb4e6a8d3a9b1d25984aac5e898ad",
+  "terms_in_lexicon": 27,
+  "top_comment_counts": {
+    "boss待机时间 为播完动作Start等待x秒 开始播放End动画": 1,
+    "下面的动画循环次数 * 2.5，显示进度条用": 1,
+    "东皇太一摄像机位置纵向偏移大小": 1,
+    "冲刺侧面挂件张开动画时间（不要长于冲刺持续+CD时长）": 1,
+    "击杀敌方步兵增加的能量": 1,
+    "单次左键爆头命中增加的能量值": 1,
+    "双人载具1P玩家摄像机位置横向偏移大小（+摄像机越靠后；-摄像机越靠前）": 1,
+    "双人载具1P玩家摄像机位置纵向偏移大小（+摄像机越靠右；-摄像机越靠左）": 1,
+    "右键技能功能生效延迟(动画开始后经该秒数在中间节点触发服务器技能生效，须小于动画时长)": 1,
+    "右键技能动画时长(禁火窗口，暂用重刺动画WeaponStab占位，美术专属动画到位后调整)": 1,
+    "堕落之蚀1级天使形态献祭爆炸的概率20=20%(整数)": 1,
+    "堕落之蚀2级天使形态献祭爆炸的CD时间，单位秒": 1,
+    "堕落之蚀2级天使形态献祭爆炸的概率40=30%(整数)": 1,
+    "堕落之蚀3级天使形态献祭爆炸的CD时间，单位秒": 1,
+    "左击施展磁暴消耗的能量点数": 1,
+    "技能CD 3号机甲Q技能 极霜弹 大招技能以能量为准": 1,
+    "换弹时间，此值是根据动画实际播放时长配置，不可随意更改。如要更改换弹速度还需要修改 PlayClipChangeAnimRate 参数，如果PlayClipChangeAnimRate改为2，此处值需要改为一半": 2,
+    "炮台满能量射击间隔 根据难度配置 easy normal hard eval": 1,
+    "能量球弹道大小": 1,
+    "能量碎片血量×/命中次数√": 1
+  },
+  "total_source_occurrences": 27,
+  "version": "v155"
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "english": "0.01;Minimum duration to continue Combo (after a successful Combo, end Combo state if the next duration is less than or equal to this value)",
+    "exact_comment_source": "可进行Combo最小的持续时间(Combo成功后下次持续时间小于等于此值则结束Combo状态)",
+    "method": "curated_parameter_comment",
+    "source": "0.01;可进行Combo最小的持续时间(Combo成功后下次持续时间小于等于此值则结束Combo状态)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.0;Rapid Frenzy: time window limiting the number of targets hit (<=0 uses Rapid Frenzy own setting)",
+    "exact_comment_source": "急速狂热:限制命中目标数量的时间窗口(<=0 使用急速狂热自身配置值)",
+    "method": "curated_parameter_comment",
+    "source": "0.0;急速狂热:限制命中目标数量的时间窗口(<=0 使用急速狂热自身配置值)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.10;Small Gains Add Up level 1: on a successful right-click Flying Thunder God Combo, reduce each decay interval by 0.10 seconds",
+    "exact_comment_source": "积少成多1级，右键飞雷神Combo成功时，每次衰减的时间减少0.10秒",
+    "method": "curated_parameter_comment",
+    "source": "0.10;积少成多1级，右键飞雷神Combo成功时，每次衰减的时间减少0.10秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Small Gains Add Up level 2: on a successful right-click Flying Thunder God Combo, reduce each decay interval by 0.15 seconds",
+    "exact_comment_source": "积少成多2级，右键飞雷神Combo成功时，每次衰减的时间减少0.15秒",
+    "method": "curated_parameter_comment",
+    "source": "0.15;积少成多2级，右键飞雷神Combo成功时，每次衰减的时间减少0.15秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Collapse Cannon N-shot firing interval (shots beyond VN_ContinuousCount * VN_ProjectileInterval > VN_FireInterval are ineffective)",
+    "exact_comment_source": "坍缩炮N连发发射时间间隔 (VN_ContinuousCount * VN_ProjectileInterval > VN_FireInterval 的超出连射次数无效)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;坍缩炮N连发发射时间间隔 (VN_ContinuousCount * VN_ProjectileInterval > VN_FireInterval 的超出连射次数无效)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.20;Small Gains Add Up level 3: on a successful right-click Flying Thunder God Combo, reduce each decay interval by 0.20 seconds",
+    "exact_comment_source": "积少成多3级，右键飞雷神Combo成功时，每次衰减的时间减少0.20秒",
+    "method": "curated_parameter_comment",
+    "source": "0.20;积少成多3级，右键飞雷神Combo成功时，每次衰减的时间减少0.20秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;Burst firing interval (this value multiplied by burst count must be less than Flying Thunder God firing interval FireInterval)",
+    "exact_comment_source": "多连发时间间隔(注意此项乘连发次数需要小于飞雷神开火间隔 FireInterval)",
+    "method": "curated_parameter_comment",
+    "source": "0.25;多连发时间间隔(注意此项乘连发次数需要小于飞雷神开火间隔 FireInterval)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Shattered Moon Meteor Crystal firing interval (add 1 by default for warning display; too short prevents the warning from appearing)",
+    "exact_comment_source": "碎月陨晶发射间隔(默认加1 给预警留时间 不能太短 会造成预警显示不出)",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//碎月陨晶发射间隔(默认加1 给预警留时间 不能太短 会造成预警显示不出)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Meteor spawn delay after the ignite BUFF ends or the monster dies",
+    "exact_comment_source": "陨石生成延迟时间，即点燃 BUFF 结束或怪物死亡后多久生成陨石",
+    "method": "curated_parameter_comment",
+    "source": "0.5;陨石生成延迟时间，即点燃 BUFF 结束或怪物死亡后多久生成陨石",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.75;Duration of the force from the air wall explosion (do not change unless behavior is unsatisfactory)",
+    "exact_comment_source": "空气墙爆炸产生的推力的效果持续时间（除非表现不好否则不建议修改）",
+    "method": "curated_parameter_comment",
+    "source": "0.75;空气墙爆炸产生的推力的效果持续时间（除非表现不好否则不建议修改）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7; Night Parade first wave / warning area / warning time (0-1 seconds; over 1 second causes an error!)",
+    "exact_comment_source": "百鬼夜行第一波/预警区/预警时间(0-1秒,超过1秒会报错！)",
+    "method": "curated_parameter_comment",
+    "source": "0.7; 百鬼夜行第一波/预警区/预警时间(0-1秒,超过1秒会报错！)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7; Night Parade second wave / warning area / warning time (0-1 seconds; over 1 second causes an error!)",
+    "exact_comment_source": "百鬼夜行第二波/预警区/预警时间(0-1秒,超过1秒会报错！)",
+    "method": "curated_parameter_comment",
+    "source": "0.7; 百鬼夜行第二波/预警区/预警时间(0-1秒,超过1秒会报错！)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Time blocked within 1 pathfinding interval; exceeding this value triggers return-to-character logic",
+    "exact_comment_source": "1次寻路间隔内被阻挡的时间长度，超过这个值会触发返回角色身边逻辑",
+    "method": "curated_parameter_comment",
+    "source": "0.8;1次寻路间隔内被阻挡的时间长度，超过这个值会触发返回角色身边逻辑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Rapid Frenzy: maximum valid targets hit within the time window (<=0 uses Rapid Frenzy own setting)",
+    "exact_comment_source": "急速狂热:时间窗口内最多命中多少个有效目标(<=0 使用急速狂热自身配置值)",
+    "method": "curated_parameter_comment",
+    "source": "0;急速狂热:时间窗口内最多命中多少个有效目标(<=0 使用急速狂热自身配置值)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;After successful retrieval, firing briefly cools down and the client plays the effect (dart retrieval animation duration)",
+    "exact_comment_source": "回收成功后，开火冷却一小段时间，客户端要做表现(回收飞镖动作时长)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;回收成功后，开火冷却一小段时间，客户端要做表现(回收飞镖动作时长)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Subtract 0.1 seconds return-to-idle time from animation duration; this is the time from the second light slash to the next first light slash",
+    "exact_comment_source": "在动作时间上扣掉0.1秒的回idle时间，也就是轻刀第二刀接下一次轻刀第一刀的时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;在动作时间上扣掉0.1秒的回idle时间，也就是轻刀第二刀接下一次轻刀第一刀的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Monster poison debuff duration (seconds); health loss continues after leaving the area",
+    "exact_comment_source": "怪物中毒debuff持续时间（秒），离开区域仍持续掉血",
+    "method": "curated_parameter_comment",
+    "source": "10;怪物中毒debuff持续时间（秒），离开区域仍持续掉血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Laser mode cooldown, counted from the end of each right-click laser mode use",
+    "exact_comment_source": "激光模式冷却时间，从每次右键激光模式使用结束开始计时",
+    "method": "curated_parameter_comment",
+    "source": "20;激光模式冷却时间，从每次右键激光模式使用结束开始计时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;          // Cooldown (mutant version = 30, now adjusted by the user)",
+    "exact_comment_source": "冷却时间(变异版=30, 现在变异由使用者自行调整)",
+    "method": "curated_parameter_comment",
+    "source": "30;          // 冷却时间(变异版=30, 现在变异由使用者自行调整)",
+    "source_occurrences_in_v155": 2
+  }
+]
