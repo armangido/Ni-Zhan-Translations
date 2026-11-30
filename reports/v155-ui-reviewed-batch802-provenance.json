@@ -1,0 +1,79 @@
+[
+  {
+    "english": "13th Anniversary Long Night?Basic Helmet Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜?初级头盔宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "13th Anniversary Long Night?Basic Ring Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜?初级戒指宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "13th Anniversary Long Night?Advanced Companion Spirit Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜?高级伴生灵宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "13th Anniversary Long Night · Advanced Companion Spirit Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜·高级伴生灵宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "13th Anniversary Long Night · Advanced Helmet Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜·高级头盔宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "13th Anniversary Long Night · Advanced Ring Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜·高级戒指宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "13th Anniversary Long Night Advanced Helmet Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13周年长夜高级头盔宝箱",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Soul Lantern Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "回魂灯碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Saint Helmet - Violet Flame Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣人头盔-紫焰碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Saint Helmet - Violet Flame Fragment*2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣人头盔-紫焰碎片*2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Saint Helmet - Violet Flame Fragment*3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣人头盔-紫焰碎片*3",
+    "source_occurrences_in_v155": 1
+  }
+]

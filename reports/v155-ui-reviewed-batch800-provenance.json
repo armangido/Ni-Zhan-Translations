@@ -1,0 +1,170 @@
+[
+  {
+    "english": "M233 Companion Spirit Awakening Upgrade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "M233伴生灵觉醒升级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "m233 Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "m233升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Umbrella Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伞升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Companion Spirit A - Robot Bear",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伴生灵A机器熊",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Companion Spirit B - Arcade Girl",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伴生灵B电玩少女",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Companion Spirit Upgrade Item - Ice Upgrade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伴生灵升级道具-冰升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Companion Spirit Upgrade Item - Snow Upgrade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伴生灵升级道具-雪升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Combined Companion Spirit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "伴生灵合体版",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Assassin Backpack Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "刺客背包升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Moving Angel Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "动天使升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Moving Angel Pet Awakening Upgrade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "动天使宠物觉醒升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chef Girl Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "厨娘升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transforming Arm - Gilded Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变形手臂鎏金版枪芯",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Infernal Asura Veteran Edition Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "地狱修罗老兵版枪芯",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Infernal Asura Gilded Edition Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "地狱修罗鎏金版枪芯",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Girl Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "少女升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Greatsword Backpack (Tier One)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巨剑背包（一阶）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Greatsword Backpack (Tier Three)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巨剑背包（三阶）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Greatsword Backpack (Tier Two)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巨剑背包（二阶）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Warbird Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战鸟升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fan Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "扇子升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spartan Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "斯巴达升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spartan Backpack Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "斯巴达背包升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nameless Dragon Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无名之龙升级道具",
+    "source_occurrences_in_v155": 1
+  }
+]

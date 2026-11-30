@@ -1,0 +1,107 @@
+[
+  {
+    "english": " +1 Chest Drop Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": " +1宝箱掉落卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": " +1 Chest Drop Card (3 hours)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": " +1宝箱掉落卡（3小时）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1/5 Universal Premium Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1/5极品通用碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1/5 Universal Premium Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1/5通用极品碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1/8 Universal Premium Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1/8极品通用碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1/8 Universal Premium Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1/8通用极品碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200 Monthly Voucher Card*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200月券卡*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Salted Fish Knife",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "咸鱼刀",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Salted Fish Knife (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "咸鱼刀（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dark Ruby - Dagger",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽暗红宝石-匕首",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dark Ruby - Dagger (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽暗红宝石-匕首（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dark Ruby - One-Handed Straight Sword",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽暗红宝石-单手直剑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dark Ruby - One-Handed Straight Sword (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽暗红宝石-单手直剑（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dark Ruby - Long Blade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽暗红宝石-长刀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dark Ruby - Long Blade (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽暗红宝石-长刀（3天）",
+    "source_occurrences_in_v155": 1
+  }
+]

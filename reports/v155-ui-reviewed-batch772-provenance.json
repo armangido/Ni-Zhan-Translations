@@ -1,0 +1,114 @@
+[
+  {
+    "english": "\tEnchantress-Chushuang I (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "\t魅惑女巫-初霜I（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "S18 Hunting Ground Damage Card-Grade A",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S18猎场增伤卡-A级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "S18 Hunting Ground Damage Card-Grade B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S18猎场增伤卡-B级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "S18 Secret Realm Damage Card-Grade A",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S18秘境增伤卡-A级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "S18 Secret Realm Damage Card-Grade B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S18秘境增伤卡-B级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "S20 Spartan Warrior (Basic)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S20 斯巴达勇士（初级版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "S20 Spartan War God (Upgraded)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S20 斯巴达战神（升级版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "S20 Backpack 1 Expedition Backpack (Basic)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S20背包1 远征背包（低级）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "S20 Backpack 2 Expedition Backpack (Advanced)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S20背包2 远征背包（高级）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Premium Shard*2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "卓越碎片*2",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Premium Shard*5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "卓越碎片*5",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Premium Shard Gift Box 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "卓越碎片礼盒1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Premium Shard Gift Box 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "卓越碎片礼盒2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Premium Shard Gift Box 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "卓越碎片礼盒3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Premium Shard Gift Box 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "卓越碎片礼盒4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Premium Shard Gift Box 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "卓越碎片礼盒5",
+    "source_occurrences_in_v155": 1
+  }
+]

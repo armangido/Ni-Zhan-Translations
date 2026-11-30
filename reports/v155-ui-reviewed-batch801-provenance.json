@@ -1,0 +1,30 @@
+[
+  {
+    "english": "V Key - Powerful Marinade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "V键·强效腌制",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "V Key - Super Blend",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "V键·超级搅拌",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Right-Click - Chili Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "右键·无辣不欢",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Right-Click - Sweet Tooth",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "右键·独爱甜食",
+    "source_occurrences_in_v155": 4
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "english": "After purchase, replace the primary weapon in the current loadout with “Popcorn”.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "购买后将当前背包主武器换成“爆米花”",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After purchase, replace the primary weapon in the current loadout with “Ragnarok - Odin's Fury”.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "购买后将当前背包主武器换成“诸神黄昏奥丁之怒”",
+    "source_occurrences_in_v155": 1
+  }
+]
