@@ -1,5 +1,31 @@
 # HANDOFF — Ni Zhan v155 translation rework (for ChatGPT)
 
+## Current checkpoint — 30 November 2026
+
+The current branch is `translation/v155-framework`; the latest checkpoint is
+batch 200, commit `e855bfb`. The design and step list below are the original
+27 November handoff, not the current progress. Read `PROGRESS-v155.md` from
+its end and the current-status section of `README.md` before continuing.
+
+- The original review queue has 7,127 accepted sources and 12,630 remaining,
+  including 97 strict-format holds. Context-specific structured-field reviews
+  are additional work and do not necessarily change that queue count.
+- The latest verified private, uninstalled package is
+  `local/v155-f4-private-packed-batch200-20261129/`. It contains 213 TGame and
+  four Engine outputs. The batch 200 report records 382 TGame originals
+  round-tripped, packed outputs verified and 154 tests passing. The test suite
+  was rerun on 30 November: 154 passed. No in-game validation is recorded.
+- Continue reviewing exact source text and its context, preserving runtime
+  identifiers, format tokens and numeric meaning. Review the 97 format holds
+  individually; do not degrade correct English merely to pass a mechanical
+  check. Stage only through validated field writers, then independently verify
+  and pack to a new private directory. Binary UI extraction remains open.
+- Do not install to the real client without owner approval. In-game checking
+  and the v155 release tag remain outstanding. Never commit game assets,
+  decrypted files or private working data.
+
+## Original design handoff — 27 November 2026
+
 Date: 2026-11-27. Owner approved this design in chat with Claude.
 
 ## Goal
