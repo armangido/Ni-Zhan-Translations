@@ -1,0 +1,436 @@
+[
+  {
+    "english": "0.8;//Lightning one-cost ricochet damage falloff",
+    "exact_comment_source": "雷一费_跳射伤害衰减",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//雷一费_跳射伤害衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Lightning three-cost ricochet damage falloff",
+    "exact_comment_source": "雷三费_跳射伤害衰减",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//雷三费_跳射伤害衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Lightning two-cost ricochet damage falloff",
+    "exact_comment_source": "雷二费_跳射伤害衰减",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//雷二费_跳射伤害衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9;Continuous damage area slow percentage 1 - MucusSwampProjZoneSlowRate",
+    "exact_comment_source": "持续伤害域的减速百分比 1 - MucusSwampProjZoneSlowRate",
+    "method": "curated_parameter_comment",
+    "source": "0.9;持续伤害域的减速百分比 1 - MucusSwampProjZoneSlowRate",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.08;Two-Handed Cooperation level 1: revolver damage increased by 8%",
+    "exact_comment_source": "双手合作1级，左轮伤害增加8%",
+    "method": "curated_parameter_comment",
+    "source": "1.08;双手合作1级，左轮伤害增加8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.08;Pincer Attack level 1: revolver bullet hit damage increased by 8% during the ultimate",
+    "exact_comment_source": "钳形攻势1级，大招阶段，左轮子弹的命中伤害提高8%",
+    "method": "curated_parameter_comment",
+    "source": "1.08;钳形攻势1级，大招阶段，左轮子弹的命中伤害提高8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.12;Two-Handed Cooperation level 2: revolver damage increased by 12%",
+    "exact_comment_source": "双手合作2级，左轮伤害增加12%",
+    "method": "curated_parameter_comment",
+    "source": "1.12;双手合作2级，左轮伤害增加12%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.14;Pincer Attack level 2: after the ultimate combo reaches stage 2 (double shot), revolver bullet hit damage increases by 14%",
+    "exact_comment_source": "钳形攻势2级，大招combo达到2阶（二连发）后，左轮子弹的命中伤害提高14%",
+    "method": "curated_parameter_comment",
+    "source": "1.14;钳形攻势2级，大招combo达到2阶（二连发）后，左轮子弹的命中伤害提高14%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.16;Two-Handed Cooperation level 3: revolver damage increased by 16%",
+    "exact_comment_source": "双手合作3级，左轮伤害增加16%",
+    "method": "curated_parameter_comment",
+    "source": "1.16;双手合作3级，左轮伤害增加16%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Eight-projectile synergy own damage increase ratio 10%",
+    "exact_comment_source": "八个射弹连携自身增伤比例10%",
+    "method": "curated_parameter_comment",
+    "source": "1.1;八个射弹连携自身增伤比例10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.20;Pincer Attack level 3: after the ultimate combo reaches stage 3 (triple shot), revolver bullet hit damage increases by 20%",
+    "exact_comment_source": "钳形攻势3级，大招combo达到3阶（三连发）后，左轮子弹的命中伤害提高20%",
+    "method": "curated_parameter_comment",
+    "source": "1.20;钳形攻势3级，大招combo达到3阶（三连发）后，左轮子弹的命中伤害提高20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Maximum damage bonus multiplier (total limit across level progression)",
+    "exact_comment_source": "最大伤害加成倍率值（随等级成长总限制）",
+    "method": "curated_parameter_comment",
+    "source": "1.5;最大伤害加成倍率值（随等级成长总限制）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;//Corrosion three-cost Dark Corrosion Field damage per Tick, single target",
+    "exact_comment_source": "腐蚀三费_暗蚀力场单次Tick伤害_单一",
+    "method": "curated_parameter_comment",
+    "source": "10000;//腐蚀三费_暗蚀力场单次Tick伤害_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Minimum secondary ion cluster spawn distance (do not spawn if the distance to a nearby secondary ion cluster is at or below this value)",
+    "exact_comment_source": "次级离子团的最小生成距离(要生成次级离子团时，如果距离周围的次级离子团小于等于该距离，则不生成)",
+    "method": "curated_parameter_comment",
+    "source": "100;次级离子团的最小生成距离(要生成次级离子团时，如果距离周围的次级离子团小于等于该距离，则不生成)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Tiger attack distance (distance from target at which the moving tiger stops to attack)",
+    "exact_comment_source": "老虎攻击距离（主要用于老虎移动时距离目标多少才开始停下攻击）",
+    "method": "curated_parameter_comment",
+    "source": "100;老虎攻击距离（主要用于老虎移动时距离目标多少才开始停下攻击）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;King damage box length",
+    "exact_comment_source": "伤害盒长国王",
+    "method": "curated_parameter_comment",
+    "source": "1200;伤害盒长国王",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150000;Lightning Wolf final hit damage, King card",
+    "exact_comment_source": "闪电狼最后一击伤害国王卡",
+    "method": "curated_parameter_comment",
+    "source": "150000;闪电狼最后一击伤害国王卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Three-Tailed Cat basic attack damage",
+    "exact_comment_source": "三尾猫普工伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;三尾猫普工伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;If the player is at or below this distance from the ceiling when cast, the ceiling is too low and the starship model is not spawned",
+    "exact_comment_source": "释放时玩家位置距离屋顶的高度小于等于该值时认为屋顶过矮不生成星舰模型",
+    "method": "curated_parameter_comment",
+    "source": "1500;释放时玩家位置距离屋顶的高度小于等于该值时认为屋顶过矮不生成星舰模型",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Damage box length commonTriggerBJ",
+    "exact_comment_source": "伤害盒子的长commonTriggerBJ",
+    "method": "curated_parameter_comment",
+    "source": "150;伤害盒子的长commonTriggerBJ",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150;Knockback range: add this value to CoverRadius\\",
+    "exact_comment_source": "击退范围，CoverRadius基础加上该值\\",
+    "method": "curated_parameter_comment",
+    "source": "150;击退范围，CoverRadius基础加上该值\\",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Within Flash range, remove 1 stack of the dark element debuff at 26 stars",
+    "exact_comment_source": "光闪范围内可以减少1层暗元素负面效果 26星",
+    "method": "curated_parameter_comment",
+    "source": "1;光闪范围内可以减少1层暗元素负面效果 26星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "216000;Donghuang Bell small monster wave attack damage",
+    "exact_comment_source": "东皇钟小怪幕的攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "216000;东皇钟小怪幕的攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "220;Scythe apparition AOE damage range Lv1",
+    "exact_comment_source": "镰刀虚影AOE伤害范围 Lv1",
+    "method": "curated_parameter_comment",
+    "source": "220;镰刀虚影AOE伤害范围 Lv1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Light one-cost projectile maximum speed",
+    "exact_comment_source": "光一费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//光一费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Light one-cost projectile initial flight speed",
+    "exact_comment_source": "光一费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//光一费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Frost one-cost projectile maximum speed",
+    "exact_comment_source": "冰霜一费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//冰霜一费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Frost one-cost projectile initial flight speed",
+    "exact_comment_source": "冰霜一费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//冰霜一费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Fire one-cost explosive projectile maximum speed",
+    "exact_comment_source": "火焰一费_爆炸射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//火焰一费_爆炸射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Fire one-cost explosive projectile initial flight speed",
+    "exact_comment_source": "火焰一费_爆炸射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//火焰一费_爆炸射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Corrosion one-cost projectile maximum speed",
+    "exact_comment_source": "腐蚀一费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//腐蚀一费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Corrosion one-cost projectile initial flight speed",
+    "exact_comment_source": "腐蚀一费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//腐蚀一费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Lightning one-cost projectile maximum speed",
+    "exact_comment_source": "雷一费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//雷一费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Lightning one-cost projectile initial flight speed",
+    "exact_comment_source": "雷一费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;//雷一费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;V skill ball damage",
+    "exact_comment_source": "V技能球伤害",
+    "method": "curated_parameter_comment",
+    "source": "2500;V技能球伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Damage to core",
+    "exact_comment_source": "对核心伤害",
+    "method": "curated_parameter_comment",
+    "source": "2500;对核心伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250; //Dash damage;",
+    "exact_comment_source": "冲刺伤害；",
+    "method": "curated_parameter_comment",
+    "source": "250; //冲刺伤害；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//V skill range radius",
+    "exact_comment_source": "V技能范围半径",
+    "method": "curated_parameter_comment",
+    "source": "250;//V技能范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Servant awakening distance per round",
+    "exact_comment_source": "唤醒奴仆每一轮唤醒距离",
+    "method": "curated_parameter_comment",
+    "source": "250;//唤醒奴仆每一轮唤醒距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Ground impact damage",
+    "exact_comment_source": "坠落地的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "250;//坠落地的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Pounding shockwave damage",
+    "exact_comment_source": "捶打冲击波伤害值",
+    "method": "curated_parameter_comment",
+    "source": "250;//捶打冲击波伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Rotating laser damage",
+    "exact_comment_source": "旋转激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "250;//旋转激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Wither right-click damage range",
+    "exact_comment_source": "枯萎右键伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "250;//枯萎右键伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Claw attack semicircular damage box damage",
+    "exact_comment_source": "爪击半圆形伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "250;//爪击半圆形伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Range for shielding nearby minor monsters",
+    "exact_comment_source": "给周围小怪加盾的范围",
+    "method": "curated_parameter_comment",
+    "source": "250;//给周围小怪加盾的范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Bat swarm damage",
+    "exact_comment_source": "蝙蝠群伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "250;//蝙蝠群伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Scythe apparition AOE damage range Lv2",
+    "exact_comment_source": "镰刀虚影AOE伤害范围 Lv2",
+    "method": "curated_parameter_comment",
+    "source": "250;镰刀虚影AOE伤害范围 Lv2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "26317;//Height range for generating warning area: smaller value first, larger value second",
+    "exact_comment_source": "可生成警示区的高度范围 小的放第一个大的放第二个",
+    "method": "curated_parameter_comment",
+    "source": "26317;//可生成警示区的高度范围 小的放第一个大的放第二个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "270000;Donghuang Bell attack damage to the covered Boss",
+    "exact_comment_source": "东皇钟对罩住Boss的攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "270000;东皇钟对罩住Boss的攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "28000;Bifang attack damage",
+    "exact_comment_source": "毕方攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "28000;毕方攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "28000;Zhulong sector damage",
+    "exact_comment_source": "烛龙扇形伤害",
+    "method": "curated_parameter_comment",
+    "source": "28000;烛龙扇形伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "280;Magnetic Storm Slash right-click normal attack damage",
+    "exact_comment_source": "磁暴斩击右键平砍伤害",
+    "method": "curated_parameter_comment",
+    "source": "280;磁暴斩击右键平砍伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2900;Flying Thunder God explosion damage after the first shot",
+    "exact_comment_source": "非第一发飞雷神爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "2900;非第一发飞雷神爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350000;Xuanyuan card area damage",
+    "exact_comment_source": "轩辕卡范围伤害",
+    "method": "curated_parameter_comment",
+    "source": "350000;轩辕卡范围伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Taiyi apparition damage range",
+    "exact_comment_source": "太一虚影伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;太一虚影伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "42000;Bifang King attack damage",
+    "exact_comment_source": "毕方国王攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "42000;毕方国王攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "43200;Taiyi apparition damage",
+    "exact_comment_source": "太一虚影伤害",
+    "method": "curated_parameter_comment",
+    "source": "43200;太一虚影伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Mystic Frost Sword AOE boss damage detection radius",
+    "exact_comment_source": "玄霜剑AOE伤害boss的检测半径",
+    "method": "curated_parameter_comment",
+    "source": "500;玄霜剑AOE伤害boss的检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Lightning Wolf final hit damage range, King card",
+    "exact_comment_source": "闪电狼最后一击伤害范围国王卡",
+    "method": "curated_parameter_comment",
+    "source": "500;闪电狼最后一击伤害范围国王卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Maximum distance for placing Taiyi apparition",
+    "exact_comment_source": "能够放置太一虚影的最远距离",
+    "method": "curated_parameter_comment",
+    "source": "700;能够放置太一虚影的最远距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "75000;Fuxi first axe projectile damage",
+    "exact_comment_source": "伏羲第一个斧子射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "75000;伏羲第一个斧子射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Mystic Frost Sword maximum detection distance when no monster is found",
+    "exact_comment_source": "玄霜剑找不到怪物 最远检测距离",
+    "method": "curated_parameter_comment",
+    "source": "800;玄霜剑找不到怪物 最远检测距离",
+    "source_occurrences_in_v155": 1
+  }
+]

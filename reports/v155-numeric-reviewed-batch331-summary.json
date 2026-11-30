@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 62
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 62,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 62,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "2d835cc88b3293d1af5bd8802cf92bd209eaa1dcc44dfa167d2fb471b3e93726",
+  "terms_in_lexicon": 62,
+  "top_comment_counts": {
+    "三尾猫普工伤害": 1,
+    "伤害盒子的长commonTriggerBJ": 1,
+    "伤害盒长国王": 1,
+    "八个射弹连携自身增伤比例10%": 1,
+    "双手合作1级，左轮伤害增加8%": 1,
+    "双手合作2级，左轮伤害增加12%": 1,
+    "双手合作3级，左轮伤害增加16%": 1,
+    "持续伤害域的减速百分比 1 - MucusSwampProjZoneSlowRate": 1,
+    "最大伤害加成倍率值（随等级成长总限制）": 1,
+    "次级离子团的最小生成距离(要生成次级离子团时，如果距离周围的次级离子团小于等于该距离，则不生成)": 1,
+    "老虎攻击距离（主要用于老虎移动时距离目标多少才开始停下攻击）": 1,
+    "腐蚀三费_暗蚀力场单次Tick伤害_单一": 1,
+    "释放时玩家位置距离屋顶的高度小于等于该值时认为屋顶过矮不生成星舰模型": 1,
+    "钳形攻势1级，大招阶段，左轮子弹的命中伤害提高8%": 1,
+    "钳形攻势2级，大招combo达到2阶（二连发）后，左轮子弹的命中伤害提高14%": 1,
+    "钳形攻势3级，大招combo达到3阶（三连发）后，左轮子弹的命中伤害提高20%": 1,
+    "闪电狼最后一击伤害国王卡": 1,
+    "雷一费_跳射伤害衰减": 1,
+    "雷三费_跳射伤害衰减": 1,
+    "雷二费_跳射伤害衰减": 1
+  },
+  "total_source_occurrences": 62,
+  "version": "v155"
+}

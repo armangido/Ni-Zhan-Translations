@@ -1,0 +1,548 @@
+[
+  {
+    "english": "0.0;Tesla electromagnetic tower skill CD increase: 0 seconds",
+    "exact_comment_source": "特斯拉电磁塔技能CD时间增加:0秒",
+    "method": "curated_parameter_comment",
+    "source": "0.0;特斯拉电磁塔技能CD时间增加:0秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.0;Electromagnetic tower skill CD increase: 0 seconds",
+    "exact_comment_source": "电磁塔技能CD时间增加:0秒",
+    "method": "curated_parameter_comment",
+    "source": "0.0;电磁塔技能CD时间增加:0秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Eternal Hell level 1 extends demon form duration by 20%",
+    "exact_comment_source": "永恒地狱1级恶魔形态延长时间20%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;永恒地狱1级恶魔形态延长时间20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Black mist light matter fill interval",
+    "exact_comment_source": "填充黑雾光物质间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//填充黑雾光物质间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Donghuang Taiyi left-click normal attack speed (firing interval)",
+    "exact_comment_source": "东皇太一左键普攻的攻速(开火间隔)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;东皇太一左键普攻的攻速(开火间隔)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Dash damage detection interval 0.1 (knockback interval)",
+    "exact_comment_source": "冲刺伤害检测间隔时间0.1（击退的时间间隔）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺伤害检测间隔时间0.1（击退的时间间隔）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Calm Mind level 1 reduces CD by 30%",
+    "exact_comment_source": "冷静头脑1级减少CD时间30%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冷静头脑1级减少CD时间30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Duration; instant skills need no configuration, but this value cannot be 0",
+    "exact_comment_source": "持续时间，瞬发技能无需配置，但是不可配置为0",
+    "method": "curated_parameter_comment",
+    "source": "0.1;持续时间，瞬发技能无需配置，但是不可配置为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;                      Reach for the Stars startup duration, used to match the animation",
+    "exact_comment_source": "空中摘星前摇时间，用于匹配动作",
+    "method": "curated_parameter_comment",
+    "source": "0.25;                      空中摘星前摇时间，用于匹配动作",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;Empress form left-click normal attack speed (firing interval)",
+    "exact_comment_source": "女帝形态左键普攻的攻速(开火间隔)",
+    "method": "curated_parameter_comment",
+    "source": "0.25;女帝形态左键普攻的攻速(开火间隔)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Effective attack interval",
+    "exact_comment_source": "有效攻击时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//有效攻击时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Nine-tailed fox tornado damage interval",
+    "exact_comment_source": "九尾狐龙卷风伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;九尾狐龙卷风伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Calm Mind level 2 reduces CD by 30%",
+    "exact_comment_source": "冷静头脑2级减少CD时间30%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;冷静头脑2级减少CD时间30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Enhanced downward thrust instant-kill damage box spread interval",
+    "exact_comment_source": "强化下戳直死伤害盒扩散间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;强化下戳直死伤害盒扩散间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Shadow Wheel damage interval",
+    "exact_comment_source": "影轮伤害间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;影轮伤害间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Minotaur pet death time reduction",
+    "exact_comment_source": "牛头人宠物减少死亡时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;牛头人宠物减少死亡时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Hunting Grounds V key tracking projectile firing interval",
+    "exact_comment_source": "猎场V键追踪弹发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;猎场V键追踪弹发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.39;Repeated right hook firing interval (anti-cheat)",
+    "exact_comment_source": "右勾拳连按开火间隔(反外挂)",
+    "method": "curated_parameter_comment",
+    "source": "0.39;右勾拳连按开火间隔(反外挂)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.39;Repeated left hook firing interval (anti-cheat)",
+    "exact_comment_source": "左勾拳连按开火间隔(反外挂)",
+    "method": "curated_parameter_comment",
+    "source": "0.39;左勾拳连按开火间隔(反外挂)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Nine-tailed fox tracking projectile firing interval",
+    "exact_comment_source": "九尾狐追踪弹开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;九尾狐追踪弹开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Calm Mind level 3 reduces CD by 30%",
+    "exact_comment_source": "冷静头脑3级减少CD时间30%",
+    "method": "curated_parameter_comment",
+    "source": "0.3;冷静头脑3级减少CD时间30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Normal attack startup duration (logic setting; must match animation duration)",
+    "exact_comment_source": "普攻前摇时间(逻辑配置)(需和动作时间匹配)",
+    "method": "curated_parameter_comment",
+    "source": "0.3;普攻前摇时间(逻辑配置)(需和动作时间匹配)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Eternal Hell level 2 extends demon form duration by 20%",
+    "exact_comment_source": "永恒地狱2级恶魔形态延长时间20%",
+    "method": "curated_parameter_comment",
+    "source": "0.3;永恒地狱2级恶魔形态延长时间20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Howl skill takeoff wait time",
+    "exact_comment_source": "技能哀嚎飞起等待时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;技能哀嚎飞起等待时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Eternal Hell level 3 extends demon form duration by 20%",
+    "exact_comment_source": "永恒地狱3级恶魔形态延长时间20%",
+    "method": "curated_parameter_comment",
+    "source": "0.5;永恒地狱3级恶魔形态延长时间20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Wolf continuous damage frequency",
+    "exact_comment_source": "狼 持续伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;狼 持续伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Boomerang 2X revolver firing interval",
+    "exact_comment_source": "飞去来器2X的左轮开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;飞去来器2X的左轮开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.65;Dash duration",
+    "exact_comment_source": "冲刺持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.65;冲刺持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Swift Killer level 1 shortens the cross blade recall window by 0.8 seconds",
+    "exact_comment_source": "迅捷杀手1级，十字刃回收时间窗口缩短0.8秒",
+    "method": "curated_parameter_comment",
+    "source": "0.8;迅捷杀手1级，十字刃回收时间窗口缩短0.8秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Swift Killer level 2 shortens the cross blade recall window by 0.8 seconds",
+    "exact_comment_source": "迅捷杀手2级，十字刃回收时间窗口缩短0.8秒",
+    "method": "curated_parameter_comment",
+    "source": "0.8;迅捷杀手2级，十字刃回收时间窗口缩短0.8秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Swift Killer level 3 shortens the cross blade recall window by 0.8 seconds",
+    "exact_comment_source": "迅捷杀手3级，十字刃回收时间窗口缩短0.8秒",
+    "method": "curated_parameter_comment",
+    "source": "0.8;迅捷杀手3级，十字刃回收时间窗口缩短0.8秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;//Female agent skill right dart release time",
+    "exact_comment_source": "女特工技能释放右边飞镖时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//女特工技能释放右边飞镖时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Immobilization duration for the locked monster",
+    "exact_comment_source": "锁定的怪物定身时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;锁定的怪物定身时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Maximum falling time during pounce",
+    "exact_comment_source": "飞扑下落的最大时间",
+    "method": "curated_parameter_comment",
+    "source": "1.0;飞扑下落的最大时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Dragon Wing bullet wound damage interval",
+    "exact_comment_source": "龙翼子弹击中伤口持续伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.0;龙翼子弹击中伤口持续伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;//Recall time",
+    "exact_comment_source": "收回时间",
+    "method": "curated_parameter_comment",
+    "source": "1.1;//收回时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Shadow attack frequency multiplier (relative to left-click firing interval)",
+    "exact_comment_source": "影子攻击频率倍率（相对于左键开火间隔）",
+    "method": "curated_parameter_comment",
+    "source": "1.2;影子攻击频率倍率（相对于左键开火间隔）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Boss sequence virtual Empress rotation speed change interval",
+    "exact_comment_source": "Boss幕虚拟女帝旋转速度改变一次的时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;Boss幕虚拟女帝旋转速度改变一次的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Combo time available to the player after hitting a monster (1X)",
+    "exact_comment_source": "击中怪物后留给玩家的Combo时间(1X)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;击中怪物后留给玩家的Combo时间(1X)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Combo time available to the player after hitting a monster (2X)",
+    "exact_comment_source": "击中怪物后留给玩家的Combo时间(2X)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;击中怪物后留给玩家的Combo时间(2X)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Combo time available to the player after hitting a monster (3X)",
+    "exact_comment_source": "击中怪物后留给玩家的Combo时间(3X)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;击中怪物后留给玩家的Combo时间(3X)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Buff duration in s",
+    "exact_comment_source": "Buff 持续时间s",
+    "method": "curated_parameter_comment",
+    "source": "10.0;Buff 持续时间s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Right-click warhead spawn CD",
+    "exact_comment_source": "右键弹头生成CD时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;右键弹头生成CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Healing on hit duration",
+    "exact_comment_source": "命中回血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;命中回血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;CD reduction from transformed character",
+    "exact_comment_source": "幻化角色减少的CD时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;幻化角色减少的CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Base skill duration",
+    "exact_comment_source": "技能基础持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;技能基础持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Skill effect duration",
+    "exact_comment_source": "技能效果持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;技能效果持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Normal attack damage buff duration",
+    "exact_comment_source": "普攻增伤持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;普攻增伤持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Maximum extension duration",
+    "exact_comment_source": "最大延长时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;最大延长时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;// Holy Judgment Power damage buff duration",
+    "exact_comment_source": "圣裁之力增伤持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;// 圣裁之力增伤持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//V skill duration = remaining portal time / this value",
+    "exact_comment_source": "V技能持续时间=门廊剩余时间/此值",
+    "method": "curated_parameter_comment",
+    "source": "10;//V技能持续时间=门廊剩余时间/此值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//“Tenacity” duration",
+    "exact_comment_source": "“坚韧”持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//“坚韧”持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Interval between subsequent monster spawns",
+    "exact_comment_source": "之后每一次怪物刷新间隔",
+    "method": "curated_parameter_comment",
+    "source": "10;//之后每一次怪物刷新间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Right-click CD",
+    "exact_comment_source": "右键CD时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//右键CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Continuous damage interval",
+    "exact_comment_source": "持续 伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "10;//持续 伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Maximum burn duration from a normal attack hit explosion",
+    "exact_comment_source": "普攻命中爆炸的灼烧最大时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//普攻命中爆炸的灼烧最大时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Time to detect first player capture",
+    "exact_comment_source": "检测人物首次占领时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//检测人物首次占领时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Water column duration",
+    "exact_comment_source": "水柱持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//水柱持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Kan Trigram healing duration",
+    "exact_comment_source": "坎卦回血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;坎卦回血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Starlight skill charge time",
+    "exact_comment_source": "星耀技能蓄力时间",
+    "method": "curated_parameter_comment",
+    "source": "10;星耀技能蓄力时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Normal attack ATD25 synergy freeze trigger interval",
+    "exact_comment_source": "普攻联动ATD25 触发冰冻间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "10;普攻联动ATD25 触发冰冻间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Currently unused; the following entry controls charge time",
+    "exact_comment_source": "暂时无用，目前是下面一条控制蓄力时间",
+    "method": "curated_parameter_comment",
+    "source": "10;暂时无用，目前是下面一条控制蓄力时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Maximum duration increase per second",
+    "exact_comment_source": "每秒增加持续时间上限",
+    "method": "curated_parameter_comment",
+    "source": "10;每秒增加持续时间上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Fire arrow duration; also configure it below",
+    "exact_comment_source": "火焰箭矢持续时间下面记得也配一遍",
+    "method": "curated_parameter_comment",
+    "source": "10;火焰箭矢持续时间下面记得也配一遍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "11;Gomora lifetime",
+    "exact_comment_source": "格莫拉存在时间",
+    "method": "curated_parameter_comment",
+    "source": "11;格莫拉存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12.0;Music skill 3 second group destruction time",
+    "exact_comment_source": "乐技能3第二组销毁时间",
+    "method": "curated_parameter_comment",
+    "source": "12.0;乐技能3第二组销毁时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15.0;Maximum duration (the logic selects a random time within this range)",
+    "exact_comment_source": "持续最长时间（逻辑是在这区间随机个时间）",
+    "method": "curated_parameter_comment",
+    "source": "15.0;持续最长时间（逻辑是在这区间随机个时间）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Landing damage bonus; longer time airborne increases damage",
+    "exact_comment_source": "落地伤害加成，在空中停留时间越长伤害越高",
+    "method": "curated_parameter_comment",
+    "source": "15000;落地伤害加成，在空中停留时间越长伤害越高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Double Nebula duration",
+    "exact_comment_source": "双重星云可持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;双重星云可持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Aloof Transcendence damage buff duration",
+    "exact_comment_source": "淡漠超然增伤持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;淡漠超然增伤持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Magellan duration",
+    "exact_comment_source": "麦哲伦持续时间",
+    "method": "curated_parameter_comment",
+    "source": "15;麦哲伦持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "17;//“Tenacity” trigger interval == active skill CD",
+    "exact_comment_source": "触发“坚韧”间隔时间 == 主动技能CD",
+    "method": "curated_parameter_comment",
+    "source": "17;//触发“坚韧”间隔时间 == 主动技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Backlash damage delay (the user also dies when time expires...)",
+    "exact_comment_source": "反噬伤害产生延时（时间到自己也会死。。。）",
+    "method": "curated_parameter_comment",
+    "source": "1;反噬伤害产生延时（时间到自己也会死。。。）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Kan Trigram healing interval",
+    "exact_comment_source": "坎卦回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;坎卦回血间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Taiyi apparition damage interval",
+    "exact_comment_source": "太一虚影伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;太一虚影伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Happy Grinding level 1 extends the cross blade recall window by 1 second",
+    "exact_comment_source": "快乐刷图1级，十字刃回收时间窗口延长1秒",
+    "method": "curated_parameter_comment",
+    "source": "1;快乐刷图1级，十字刃回收时间窗口延长1秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Happy Grinding level 2 extends the cross blade recall window by 1 second",
+    "exact_comment_source": "快乐刷图2级，十字刃回收时间窗口延长1秒",
+    "method": "curated_parameter_comment",
+    "source": "1;快乐刷图2级，十字刃回收时间窗口延长1秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Happy Grinding level 3 extends the cross blade recall window by 1 second",
+    "exact_comment_source": "快乐刷图3级，十字刃回收时间窗口延长1秒",
+    "method": "curated_parameter_comment",
+    "source": "1;快乐刷图3级，十字刃回收时间窗口延长1秒",
+    "source_occurrences_in_v155": 1
+  }
+]

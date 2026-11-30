@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 78
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 78,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 78,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "2902ec58504f69dd7a05438cee726a7d3c296be868ff67f485269802a99ed3d4",
+  "terms_in_lexicon": 82,
+  "top_comment_counts": {
+    "东皇太一左键普攻的攻速(开火间隔)": 1,
+    "九尾狐追踪弹开火间隔": 1,
+    "九尾狐龙卷风伤害间隔": 1,
+    "冲刺伤害检测间隔时间0.1（击退的时间间隔）": 1,
+    "冷静头脑1级减少CD时间30%": 1,
+    "冷静头脑2级减少CD时间30%": 1,
+    "右勾拳连按开火间隔(反外挂)": 1,
+    "填充黑雾光物质间隔": 1,
+    "女帝形态左键普攻的攻速(开火间隔)": 1,
+    "左勾拳连按开火间隔(反外挂)": 1,
+    "强化下戳直死伤害盒扩散间隔": 1,
+    "影轮伤害间隔时间": 1,
+    "持续时间，瞬发技能无需配置，但是不可配置为0": 1,
+    "有效攻击时间间隔": 1,
+    "永恒地狱1级恶魔形态延长时间20%": 1,
+    "牛头人宠物减少死亡时间": 1,
+    "特斯拉电磁塔技能CD时间增加:0秒": 1,
+    "猎场V键追踪弹发射间隔": 1,
+    "电磁塔技能CD时间增加:0秒": 1,
+    "空中摘星前摇时间，用于匹配动作": 1
+  },
+  "total_source_occurrences": 78,
+  "version": "v155"
+}
