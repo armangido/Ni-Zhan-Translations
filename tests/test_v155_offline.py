@@ -341,6 +341,15 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch614.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch615.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch620.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch630.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch631.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch632.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch633.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch640.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch641.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch650.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch651.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch660.json"))
         for source in set(preview)&set(existing):
             self.assertIn(source,new_reviews)
             self.assertTrue(ini.valid(source,existing[source]))
@@ -591,6 +600,15 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch614.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch615.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch620.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch630.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch631.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch632.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch633.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch640.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch641.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch650.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch651.json"))
+        new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch660.json"))
         for row in rows:
             source=row["source"]
             if source in existing:

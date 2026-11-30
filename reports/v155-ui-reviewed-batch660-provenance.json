@@ -1,0 +1,122 @@
+[
+  {
+    "english": "Unlock card for Windrider - Thunder Tamer armor. Owning this item unlocks the armor directly.",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "“腾风-御雷”战甲的解锁卡，拥有此道具可以直接解锁对应战甲。",
+    "source_occurrences_in_v155": 1,
+    "review_source": "overrides/v155_upgrade_descriptions_batch178.json"
+  },
+  {
+    "english": "Unlock card for Windrider - Crimson Dragon Valor armor. Owning this item unlocks the armor directly.",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "“腾风-赤胆龙威”战甲的解锁卡，拥有此道具可以直接解锁对应战甲。",
+    "source_occurrences_in_v155": 1,
+    "review_source": "overrides/v155_upgrade_descriptions_batch178.json"
+  },
+  {
+    "english": "Frozen Blade",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "冰封之刃",
+    "source_occurrences_in_v155": 6,
+    "review_source": "overrides/v155_weapon_card_names_batch193.json"
+  },
+  {
+    "english": "Primordial Disc",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "始源之盘",
+    "source_occurrences_in_v155": 6,
+    "review_source": "overrides/v155_weapon_card_names_batch193.json"
+  },
+  {
+    "english": "Arc Blade",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "弧光之刃",
+    "source_occurrences_in_v155": 6,
+    "review_source": "overrides/v155_weapon_card_names_batch193.json"
+  },
+  {
+    "english": "You do not have enough skill fragments. Open Female Hero Transformation Skill Boxes to obtain more fragments.",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "您当前的技能碎片不足，请开启变身女英雄技能盒以获得更多的碎片",
+    "source_occurrences_in_v155": 1,
+    "review_source": "overrides/v155_fragment_hints_batch133.json"
+  },
+  {
+    "english": "You do not have enough skill fragments. Open Hero Rita Transformation Skill Boxes to obtain more fragments.",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "您当前的技能碎片不足，请开启变身英雄丽塔技能盒以获得更多的碎片",
+    "source_occurrences_in_v155": 1,
+    "review_source": "overrides/v155_fragment_hints_batch133.json"
+  },
+  {
+    "english": "You do not have enough fragments. Open weapon supply crates or purchase the corresponding weapon (time-limited or permanent) to obtain more fragments.",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "您当前的碎片数目不足，请开启武器补给箱或购买对应武器（期限版或永久版）以获得更多的碎片",
+    "source_occurrences_in_v155": 7,
+    "review_source": "overrides/v155_fragment_hints_batch133.json"
+  },
+  {
+    "english": "Star Ash",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "ui_config",
+    "source": "星烬",
+    "source_occurrences_in_v155": 2,
+    "review_source": "overrides/v155_legend_suit_names_batch156.json"
+  },
+  {
+    "english": "Dark Veil - Erosion",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "暗隐·侵蚀",
+    "source_occurrences_in_v155": 6,
+    "review_source": "overrides/v155_elemental_effects_batch164.json"
+  },
+  {
+    "english": "Twilight Radiance",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "ui_config",
+    "source": "暮光神辉",
+    "source_occurrences_in_v155": 2,
+    "review_source": "overrides/v155_legend_suit_names_batch156.json"
+  },
+  {
+    "english": "Burn - Ground Fire",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "灼烧·地火",
+    "source_occurrences_in_v155": 6,
+    "review_source": "overrides/v155_elemental_effects_batch164.json"
+  },
+  {
+    "english": "A breakthrough chip developed by Aurora Industries and infused with the fierce fighting spirit of many warriors. Used to break through level limits for Skyborne armor.",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "由极光工业研发，融合了诸多战士强烈战斗意志的变革芯片，可用于“凌空”系列战甲等级突破。",
+    "source_occurrences_in_v155": 1,
+    "review_source": "overrides/v155_upgrade_descriptions_batch178.json"
+  },
+  {
+    "english": "Magnetic Storm - Lightning Bind",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "gameplay_config",
+    "source": "磁暴·雷锢",
+    "source_occurrences_in_v155": 6,
+    "review_source": "overrides/v155_elemental_effects_batch164.json"
+  },
+  {
+    "english": "Ancient Gold Resonance",
+    "method": "reuse_reviewed_field_mapping",
+    "priority": "ui_config",
+    "source": "铄古鸣金",
+    "source_occurrences_in_v155": 2,
+    "review_source": "overrides/v155_legend_suit_names_batch156.json"
+  }
+]

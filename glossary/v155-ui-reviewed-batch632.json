@@ -1,0 +1,13 @@
+{
+  "1：持有对应收集物，则可以获取对应的基础伤害倍率加成<br>2：某些系列收集物，拥有系列中任何一个收集物即可获得加成": "1: Own the corresponding collectible to gain its base damage multiplier bonus.<br>2: For some collectible series, owning any item in the series grants the bonus.",
+  "4：由于您仓库中拥有$ItemName$道具，所以晋升时武装能量消耗减少$ReducePercentValue$%": "4: Because $ItemName$ is in your Armory, armament energy consumed during promotion is reduced by $ReducePercentValue$%.",
+  "免费刷新次数 <font color='#62C609'>+$num1$</font>，该技能不可被重置": "Free refresh attempts <font color='#62C609'>+$num1$</font>; this skill cannot be reset.",
+  "圣冕主武器专属双形态，霰弹形态「圣冕·圣律终宣」/ 狙击形态「圣冕·圣羽裁决」，局内按「1」键即可自由切换。": "The Holy Crown main weapon has two exclusive forms: shotgun form “Holy Crown: Final Decree” and sniper form “Holy Crown: Sacred Feather Judgment”. Press “1” in a match to switch freely.",
+  "在10秒内，累计暴击8次，触发无限射击效果，持续10秒：（射速+30%，射击不消耗子弹），冷却时间30秒": "Within 10 seconds, land 8 critical hits to trigger infinite fire for 10 seconds (firing rate +30%, shots consume no ammo). Cooldown: 30 seconds.",
+  "强力弹药，主武器在更换弹夹后，接下来的15秒内，主武器伤害增加300%， 重复触发不可叠加，只刷新buff持续时间": "Powerful Ammo: After the main weapon reloads, for the next 15 seconds its damage increases by 300%. Repeated triggers do not stack; they only refresh the buff duration.",
+  "当你使用补给后，将在接下来的$SkillTime$秒内对非boss类敌人造成$SkillValue$的伤害加成": "After using a supply, for the next $SkillTime$ seconds gain $SkillValue$ damage against non-boss enemies.",
+  "战斗中对敌人造成伤害时，额外生成能量存入「神圣核心」。当能量充满后，回复100点生命值。CD为30秒。": "In combat, dealing damage to enemies generates extra energy stored in the “Sacred Core”. When full, restore 100 health. CD: 30 seconds.",
+  "拥有神御系列全套史诗武器及史诗宠物星梦幻灵后，同时获得5个神御幻相可激活Z键功能；局内主动按Z键释放【五相镇世】技能": "Own the full Divine Guard epic weapon set and Star Dream Spirit epic pet, then obtain 5 Divine Guard Illusions to activate the Z key function. Press Z in a match to use [Five Aspects Subdue the World].",
+  "根据局内存活玩家数量（含自身）动态提升自身造成的伤害：6~8人、5人、4人、3~2人分别提供（4%、5%、6%、7%）的伤害加成；仅自身存活时触发「孤军奋战」，伤害提升15%。": "Damage increases dynamically based on surviving players in the match, including yourself: 6~8, 5, 4 or 3~2 players grant 4%, 5%, 6% or 7% damage respectively. If only you survive, “Last Stand” increases damage by 15%.",
+  "长按空格，可起飞并于空中悬停。开启“观星”系统的自动巡航功能，燃熵装置进入“中和”状态，卡西米尔效应达到绝对稳定。在跳跃后按住space键，可使得“凌空”持续向上漂浮，松开space键或漂浮至最高高度时，可使“凌空”维持当前所在高度": "Hold space to take off and hover. “Stargazing” automatic cruising puts the entropy-burning device into “Neutralization”, stabilizing the Casimir effect. After jumping, hold space to keep “Airborne” rising; release space or reach maximum height to maintain the current altitude."
+}
