@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 87
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 87,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 87,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "8aae29f63a48f13fd7260687a183559bdaeae280201e82485a596ada6e85cd75",
+  "terms_in_lexicon": 87,
+  "top_comment_counts": {
+    "无敌5秒": 1,
+    "普攻增伤层数": 1,
+    "最多连杀提示": 1,
+    "最大可加怪物数": 1,
+    "最大可连续格挡次数": 1,
+    "最大球数量": 1,
+    "最大补充数量": 1,
+    "标枪最大数量": 1,
+    "检测时长": 1,
+    "检测血量增加攻速的间隔": 1,
+    "每次在几个位置出怪": 1,
+    "每次打水所需时长": 1,
+    "每次防御增加的能量值": 1,
+    "每秒增加的血量": 1,
+    "每秒自动增加右键能量": 1,
+    "没移动的判定时间": 1,
+    "火焰灼烧时长": 1,
+    "火盾生命周期": 1,
+    "灵魂生命时长": 1,
+    "灼烧区域持续时间": 1
+  },
+  "total_source_occurrences": 87,
+  "version": "v155"
+}

@@ -1,0 +1,611 @@
+[
+  {
+    "english": "5;Invulnerable for 5 seconds",
+    "exact_comment_source": "无敌5秒",
+    "method": "curated_parameter_comment",
+    "source": "5;无敌5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Basic attack damage increase stacks",
+    "exact_comment_source": "普攻增伤层数",
+    "method": "curated_parameter_comment",
+    "source": "5;普攻增伤层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum kill streak notification",
+    "exact_comment_source": "最多连杀提示",
+    "method": "curated_parameter_comment",
+    "source": "5;最多连杀提示",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum monsters that can be added",
+    "exact_comment_source": "最大可加怪物数",
+    "method": "curated_parameter_comment",
+    "source": "5;最大可加怪物数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum consecutive blocks",
+    "exact_comment_source": "最大可连续格挡次数",
+    "method": "curated_parameter_comment",
+    "source": "5;最大可连续格挡次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum orb count",
+    "exact_comment_source": "最大球数量",
+    "method": "curated_parameter_comment",
+    "source": "5;最大球数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum replenishment count",
+    "exact_comment_source": "最大补充数量",
+    "method": "curated_parameter_comment",
+    "source": "5;最大补充数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum javelin count",
+    "exact_comment_source": "标枪最大数量",
+    "method": "curated_parameter_comment",
+    "source": "5;标枪最大数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Detection duration",
+    "exact_comment_source": "检测时长",
+    "method": "curated_parameter_comment",
+    "source": "5;检测时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Interval for checking health-based attack speed increase",
+    "exact_comment_source": "检测血量增加攻速的间隔",
+    "method": "curated_parameter_comment",
+    "source": "5;检测血量增加攻速的间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Number of monster spawn locations per instance",
+    "exact_comment_source": "每次在几个位置出怪",
+    "method": "curated_parameter_comment",
+    "source": "5;每次在几个位置出怪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Duration required per water hit",
+    "exact_comment_source": "每次打水所需时长",
+    "method": "curated_parameter_comment",
+    "source": "5;每次打水所需时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Energy gained per defense",
+    "exact_comment_source": "每次防御增加的能量值",
+    "method": "curated_parameter_comment",
+    "source": "5;每次防御增加的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Health gained per second",
+    "exact_comment_source": "每秒增加的血量",
+    "method": "curated_parameter_comment",
+    "source": "5;每秒增加的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Right-click energy automatically gained per second",
+    "exact_comment_source": "每秒自动增加右键能量",
+    "method": "curated_parameter_comment",
+    "source": "5;每秒自动增加右键能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Stationary check time",
+    "exact_comment_source": "没移动的判定时间",
+    "method": "curated_parameter_comment",
+    "source": "5;没移动的判定时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Flame burn duration",
+    "exact_comment_source": "火焰灼烧时长",
+    "method": "curated_parameter_comment",
+    "source": "5;火焰灼烧时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Fire Shield lifetime",
+    "exact_comment_source": "火盾生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;火盾生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Soul lifetime",
+    "exact_comment_source": "灵魂生命时长",
+    "method": "curated_parameter_comment",
+    "source": "5;灵魂生命时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Burning area duration",
+    "exact_comment_source": "灼烧区域持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;灼烧区域持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Incendiary projectile burn duration",
+    "exact_comment_source": "燃烧弹燃烧时长",
+    "method": "curated_parameter_comment",
+    "source": "5;燃烧弹燃烧时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Duration after explosion",
+    "exact_comment_source": "爆炸后持续时长",
+    "method": "curated_parameter_comment",
+    "source": "5;爆炸后持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Fireball hits required to trigger Blast Flame",
+    "exact_comment_source": "爆焰触发所需的火球次数",
+    "method": "curated_parameter_comment",
+    "source": "5;爆焰触发所需的火球次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Burst fireball splash maximum targets",
+    "exact_comment_source": "爆燃火球溅射最大目标数",
+    "method": "curated_parameter_comment",
+    "source": "5;爆燃火球溅射最大目标数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Tesla electromagnetic tower power increase:2",
+    "exact_comment_source": "特斯拉电磁塔电力值增加:2",
+    "method": "curated_parameter_comment",
+    "source": "5;特斯拉电磁塔电力值增加:2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Wave duration after rage",
+    "exact_comment_source": "狂暴后每波持续多久",
+    "method": "curated_parameter_comment",
+    "source": "5;狂暴后每波持续多久",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Rage duration",
+    "exact_comment_source": "狂暴持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;狂暴持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Electromagnetic tower cooldown increased by 5 seconds",
+    "exact_comment_source": "电磁塔CD时间增加5秒",
+    "method": "curated_parameter_comment",
+    "source": "5;电磁塔CD时间增加5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Electromagnetic tower power increase:2",
+    "exact_comment_source": "电磁塔电力值增加:2",
+    "method": "curated_parameter_comment",
+    "source": "5;电磁塔电力值增加:2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Ground slam cooldown",
+    "exact_comment_source": "砸地CD",
+    "method": "curated_parameter_comment",
+    "source": "5;砸地CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Space beacon cooldown",
+    "exact_comment_source": "空间信标CD",
+    "method": "curated_parameter_comment",
+    "source": "5;空间信标CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Piercing attack activation interval",
+    "exact_comment_source": "穿刺攻击释放间隔",
+    "method": "curated_parameter_comment",
+    "source": "5;穿刺攻击释放间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;First axe projectile lifetime",
+    "exact_comment_source": "第一个斧子射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5;第一个斧子射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Mucus projectile underwater damage",
+    "exact_comment_source": "粘液弹水中伤害",
+    "method": "curated_parameter_comment",
+    "source": "5;粘液弹水中伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Energy projectile Reaper Strike required stacks",
+    "exact_comment_source": "能量弹 死神一击所需层数",
+    "method": "curated_parameter_comment",
+    "source": "5;能量弹 死神一击所需层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Energy bar points restored per interval",
+    "exact_comment_source": "能量条每间隔回复点数",
+    "method": "curated_parameter_comment",
+    "source": "5;能量条每间隔回复点数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Energy orb flight duration",
+    "exact_comment_source": "能量球飞行时长",
+    "method": "curated_parameter_comment",
+    "source": "5;能量球飞行时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Speed increase duration after escaping a stuck state",
+    "exact_comment_source": "脱离卡死提速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;脱离卡死提速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700.0;Blue anchor initial radius",
+    "exact_comment_source": "蓝色船锚初始半径",
+    "method": "curated_parameter_comment",
+    "source": "700.0;蓝色船锚初始半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700000;Flying Thunder God damage",
+    "exact_comment_source": "飞雷神伤害",
+    "method": "curated_parameter_comment",
+    "source": "700000;飞雷神伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000;V key skill surfing attack damage",
+    "exact_comment_source": "V键技能冲浪攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "7000;V键技能冲浪攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000;Right-click skill flame damage over time",
+    "exact_comment_source": "右键技能火焰持续伤害",
+    "method": "curated_parameter_comment",
+    "source": "7000;右键技能火焰持续伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000;Missile acceleration",
+    "exact_comment_source": "导弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "7000;导弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000;Poison damage per instance",
+    "exact_comment_source": "毒每次伤害",
+    "method": "curated_parameter_comment",
+    "source": "7000;毒每次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000;Dragon projectile damage wwww",
+    "exact_comment_source": "龙射弹伤害wwww",
+    "method": "curated_parameter_comment",
+    "source": "7000;龙射弹伤害wwww",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;//Second-stage attack length",
+    "exact_comment_source": "二段攻击长度",
+    "method": "curated_parameter_comment",
+    "source": "700;//二段攻击长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;//Slide distance;",
+    "exact_comment_source": "滑铲距离；",
+    "method": "curated_parameter_comment",
+    "source": "700;//滑铲距离；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;//Crystal cone damage",
+    "exact_comment_source": "结晶锥伤害",
+    "method": "curated_parameter_comment",
+    "source": "700;//结晶锥伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Right-click target search distance (along crosshair direction)",
+    "exact_comment_source": "右键目标检索距离(沿准星方向)",
+    "method": "curated_parameter_comment",
+    "source": "700;右键目标检索距离(沿准星方向)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Projectile maximum speed",
+    "exact_comment_source": "射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "700;射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Initial detection distance",
+    "exact_comment_source": "开始检测距离",
+    "method": "curated_parameter_comment",
+    "source": "700;开始检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Ricochet speed",
+    "exact_comment_source": "弹射速度",
+    "method": "curated_parameter_comment",
+    "source": "700;弹射速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Normal damage",
+    "exact_comment_source": "普通伤害",
+    "method": "curated_parameter_comment",
+    "source": "700;普通伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Mechanical charge expansion speed",
+    "exact_comment_source": "机械充能扩张速度",
+    "method": "curated_parameter_comment",
+    "source": "700;机械充能扩张速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Detection box length",
+    "exact_comment_source": "检测盒长",
+    "method": "curated_parameter_comment",
+    "source": "700;检测盒长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Detection distance",
+    "exact_comment_source": "检测距离",
+    "method": "curated_parameter_comment",
+    "source": "700;检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Passive range",
+    "exact_comment_source": "被动范围",
+    "method": "curated_parameter_comment",
+    "source": "700;被动范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;//Sacrifice enhancement phase damage reduction (percentage)",
+    "exact_comment_source": "献祭强化阶段减伤效果(百分比)",
+    "method": "curated_parameter_comment",
+    "source": "90;//献祭强化阶段减伤效果(百分比)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Charge arrow rain damage range",
+    "exact_comment_source": "冲锋箭雨伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "90;冲锋箭雨伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Support hero placement cooldown (seconds)",
+    "exact_comment_source": "助战英雄放置后的冷却时间（秒）",
+    "method": "curated_parameter_comment",
+    "source": "90;助战英雄放置后的冷却时间（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Stand-in state cooldown",
+    "exact_comment_source": "即替身状态CD",
+    "method": "curated_parameter_comment",
+    "source": "90;即替身状态CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Mech transformation cooldown",
+    "exact_comment_source": "变机甲冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "90;变机甲冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Icon coordinates",
+    "exact_comment_source": "图标坐标",
+    "method": "curated_parameter_comment",
+    "source": "90;图标坐标",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Total degrees of ray change",
+    "exact_comment_source": "射线改变的总度数",
+    "method": "curated_parameter_comment",
+    "source": "90;射线改变的总度数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Sector detection angle",
+    "exact_comment_source": "扇形检测角度",
+    "method": "curated_parameter_comment",
+    "source": "90;扇形检测角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Tail sweep angle",
+    "exact_comment_source": "扫尾角度",
+    "method": "curated_parameter_comment",
+    "source": "90;扫尾角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Synergy forward detection angle",
+    "exact_comment_source": "联动检测前面角度",
+    "method": "curated_parameter_comment",
+    "source": "90;联动检测前面角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Melee attack angle",
+    "exact_comment_source": "近战攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "90;近战攻击角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "920;Damage triggers mark",
+    "exact_comment_source": "伤害触发印记",
+    "method": "curated_parameter_comment",
+    "source": "920;伤害触发印记",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "950;Move Stargate-related elements forward",
+    "exact_comment_source": "星门相关整体前移",
+    "method": "curated_parameter_comment",
+    "source": "950;星门相关整体前移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "95;//Shattered Moon Crystal phase damage reduction (percentage)",
+    "exact_comment_source": "碎月陨晶阶段减伤效果(百分比)",
+    "method": "curated_parameter_comment",
+    "source": "95;//碎月陨晶阶段减伤效果(百分比)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "96000;// Ice shard tier three damage",
+    "exact_comment_source": "碎冰三档伤害",
+    "method": "curated_parameter_comment",
+    "source": "96000;// 碎冰三档伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "96000;Detonation base damage",
+    "exact_comment_source": "引爆基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "96000;引爆基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "96;//Offset value",
+    "exact_comment_source": "偏移值",
+    "method": "curated_parameter_comment",
+    "source": "96;//偏移值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "990;Procedurally generated warning area common height, absolute height",
+    "exact_comment_source": "程序生成警示区通用高度 绝对高度",
+    "method": "curated_parameter_comment",
+    "source": "990;程序生成警示区通用高度 绝对高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "999.0;Limit maximum shield value",
+    "exact_comment_source": "限制最大护盾值",
+    "method": "curated_parameter_comment",
+    "source": "999.0;限制最大护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "99999;buff duration",
+    "exact_comment_source": "buff时长",
+    "method": "curated_parameter_comment",
+    "source": "99999;buff时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "99999;Maximum player fall speed without health loss while skiing",
+    "exact_comment_source": "滑雪过程中玩家落下不掉血最大速度",
+    "method": "curated_parameter_comment",
+    "source": "99999;滑雪过程中玩家落下不掉血最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "999;Maximum state duration",
+    "exact_comment_source": "状态持续最大时长",
+    "method": "curated_parameter_comment",
+    "source": "999;状态持续最大时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "99;Maximum players per cover object",
+    "exact_comment_source": "掩体最多玩家数",
+    "method": "curated_parameter_comment",
+    "source": "99;掩体最多玩家数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;//Maximum bat swarm count",
+    "exact_comment_source": "蝙蝠群最大数量",
+    "method": "curated_parameter_comment",
+    "source": "9;//蝙蝠群最大数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Light orb storage count 45 stars",
+    "exact_comment_source": "光球存储数量45星",
+    "method": "curated_parameter_comment",
+    "source": "9;光球存储数量45星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Maximum simultaneous damage count",
+    "exact_comment_source": "同时最大伤害数量",
+    "method": "curated_parameter_comment",
+    "source": "9;同时最大伤害数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Energy required to activate energy shield",
+    "exact_comment_source": "开启能量罩所需能量",
+    "method": "curated_parameter_comment",
+    "source": "9;开启能量罩所需能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Duration per wave",
+    "exact_comment_source": "每波持续多久",
+    "method": "curated_parameter_comment",
+    "source": "9;每波持续多久",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Accumulated idle count (inactive)",
+    "exact_comment_source": "累计摸鱼次数（不生效）",
+    "method": "curated_parameter_comment",
+    "source": "9;累计摸鱼次数（不生效）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Alert state duration",
+    "exact_comment_source": "警戒状态持续的时间",
+    "method": "curated_parameter_comment",
+    "source": "9;警戒状态持续的时间",
+    "source_occurrences_in_v155": 1
+  }
+]

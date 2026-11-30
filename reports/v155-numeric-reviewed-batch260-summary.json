@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 81
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 81,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 81,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "3ca0b164ba14616782351d9e3758e639707dbbdcb8f2383bd0890ef566d58d3f",
+  "terms_in_lexicon": 81,
+  "top_comment_counts": {
+    "V技能召唤物存在时间": 1,
+    "V技能的最大飞行速度": 1,
+    "V技能的飞行速度": 1,
+    "V键技能冲浪冲量怪物垫高": 1,
+    "三档伤害": 1,
+    "九尾狐龙卷风伤害": 1,
+    "击中伤害值": 1,
+    "扫描光线每次伤害": 1,
+    "技能高度": 1,
+    "核心最低血量": 1,
+    "狂暴技能比例": 1,
+    "直拳水晶间隔距离": 1,
+    "紫晶射线伤害值": 1,
+    "能量柱伤害范围": 1,
+    "虫子特殊自爆伤害": 1,
+    "距离盒子中心正后方的偏移距离": 1,
+    "非第一发飞雷神击中伤害": 1,
+    "飞雷神爆炸伤害": 1,
+    "黑洞三阶爆炸伤害范围": 1,
+    "黑洞持续三阶伤害范围": 1
+  },
+  "total_source_occurrences": 81,
+  "version": "v155"
+}
