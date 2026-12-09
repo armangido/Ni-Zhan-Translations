@@ -1354,3 +1354,9 @@ In five hash-verified v155 UI packages, an on-host research audit found 374 SwfM
 
 - Reviewed **80 more exact sources**, including skill titles and chest labels, independently checked for meaning and context. The original queue has **18,581 accepted / 1,176 remaining**, including 72 strict INI holds; see `reports/v155-review-batch833-coverage.json`. Item-library IDs support the contextual Bone-Eater Wakizashi name in batch 833. The remaining queue includes potential location/map/fragment identifiers, unsupported quoted fields and unresolved names; not every remaining entry has been fully investigated.
 - The packer recomputed staged edits, verified **382 original TGame roundtrips**, and reopened **229 TGame outputs**. Five staged hashes changed from batch 813. Four Engine outputs and their manifest were copied and hash-checked. Private package: `local/v155-f4-private-packed-batch833-20261130/`; uninstalled and not tested in game. **163 tests passed.** Some accepted strings remain outside validated writer scopes.
+
+
+## Batch 834 — partial review (9 December 2026)
+
+- Accepted one exact source, `局` → `match`, in the task-unit context; 39 initial entries are held for the reasons in `reports/v155-review-batch834-holds.md`. Coverage is **18,582 accepted / 1,175 remaining**, including 72 strict-format holds. Not all remaining strings have been reviewed.
+- Catalog tests passed (15/15). The full suite ran 163 tests with one failure: `test_full_machine_draft_delivered_but_not_active_glossary` enumerates reviewed batches only through 833 and does not recognize batch 834. Resolve this test maintenance issue before claiming a passing suite or pushing the final result. No client files were changed.

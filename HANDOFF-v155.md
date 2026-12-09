@@ -2,12 +2,12 @@
 
 ## Current checkpoint — 30 November 2026
 
-The current branch is `translation/v155-framework`; the latest checkpoint is
-batch 833. The design and step list below are the original
+The current branch is `translation/v155-remaining-1176`; the latest checkpoint is
+batch 834 (partial review; full suite fails because the offline test hard-codes batch files through 833). The design and step list below are the original
 27 November handoff, not the current progress. Read `PROGRESS-v155.md` from
 its end and the current-status section of `README.md` before continuing.
 
-- The original review queue has 18,581 accepted sources and 1,176 remaining,
+- The original review queue has 18,582 accepted sources and 1,175 remaining,
   including 72 strict-format holds. Context-specific structured-field reviews
   are additional work and do not necessarily change that queue count.
 - The latest verified private, uninstalled package is
