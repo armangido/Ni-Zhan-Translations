@@ -1,0 +1,79 @@
+{
+  "active_glossary_total_keys": 56362,
+  "by_priority": {
+    "gameplay_config": {
+      "accepted": {
+        "occurrences": 31840,
+        "unique_sources": 15086
+      },
+      "not_accepted": {
+        "occurrences": 1169,
+        "unique_sources": 816
+      },
+      "strict_format_review": {
+        "occurrences": 0,
+        "unique_sources": 0
+      }
+    },
+    "item_catalog": {
+      "accepted": {
+        "occurrences": 2894,
+        "unique_sources": 1080
+      },
+      "not_accepted": {
+        "occurrences": 4,
+        "unique_sources": 3
+      },
+      "strict_format_review": {
+        "occurrences": 0,
+        "unique_sources": 0
+      }
+    },
+    "localization": {
+      "accepted": {
+        "occurrences": 1558,
+        "unique_sources": 1212
+      },
+      "not_accepted": {
+        "occurrences": 40,
+        "unique_sources": 25
+      },
+      "strict_format_review": {
+        "occurrences": 41,
+        "unique_sources": 40
+      }
+    },
+    "ui_config": {
+      "accepted": {
+        "occurrences": 3649,
+        "unique_sources": 1427
+      },
+      "not_accepted": {
+        "occurrences": 75,
+        "unique_sources": 68
+      },
+      "strict_format_review": {
+        "occurrences": 0,
+        "unique_sources": 0
+      }
+    }
+  },
+  "client_files_modified": 0,
+  "exact_source_count": 19757,
+  "machine_drafts_never_counted_as_accepted": true,
+  "manual_review_remaining": 952,
+  "occurrences_by_acceptance": {
+    "accepted": 39941,
+    "not_accepted": 1288,
+    "strict_format_review": 41
+  },
+  "schema": 1,
+  "scope": "original 19,757 distinct source strings",
+  "source_queue_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "unique_sources_by_acceptance": {
+    "accepted": 18805,
+    "not_accepted": 912,
+    "strict_format_review": 40
+  },
+  "version": "v155"
+}

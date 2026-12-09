@@ -1,6 +1,6 @@
 # v155 remaining reviewed holds — 9 December 2026
 
-All 902 held original-queue sources are represented below: 682 earlier holds, 180 additional contextual holds, and 40 strict-format holds. The coverage report counts 955 remaining sources, including 53 separately accepted complex strings without a validated writer; see `v155-accepted-no-writer-complex-20261209.json`. Fifteen potential player-like character handles are represented by SHA-256 rather than copied into Git; the owner can match the exact source locally. Map terminology conflicts outside the queue are tracked separately.
+All 899 held original-queue sources are represented below: 679 earlier holds, 180 additional contextual holds, and 40 strict-format holds. The coverage report counts 952 remaining sources, including 53 separately accepted complex strings without a validated writer; see `v155-accepted-no-writer-complex-20261209.json`. Fifteen potential player-like character handles are represented by SHA-256 rather than copied into Git; the owner can match the exact source locally. Map terminology conflicts outside the queue are tracked separately.
 
 | Primary hold category | Sources |
 | --- | ---: |
@@ -11,7 +11,7 @@ All 902 held original-queue sources are represented below: 682 earlier holds, 18
 | Possible personal handles (hashed) | 15 |
 | Strict-format mismatches | 40 |
 | Quoted or markup-related fields | 7 |
-| Item identity, terminology or other contextual ambiguity | 284 |
+| Item identity, terminology or other contextual ambiguity | 281 |
 
 These categories use each source's first recorded context; the individual entries state the specific evidence needed.
 
@@ -92,9 +92,6 @@ These categories use each source's first recorded context; the individual entrie
 - `科林亚斯` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Map name may be a runtime mapping key; establish all consumers and prove display-only use.
 - `强效腌制·樱花` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
 - `强效腌制·高级樱花` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
-- `夜狩安魂之箭` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
-- `夜狩罪枷之锋` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
-- `夜狩赎钟之鸣` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
 - `成女伴生灵-圣洁邪魅合体` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
 - `成女伴生灵系列-圣洁` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
 - `洗浴冷场` — `Config/DefaultAvatarFavor.ini [TGameGfxUI.GfxMovie_AvatarFavorSystem] RoleVoiceInfoConfig / VoiceName`: Clarify the contextual meaning and confirm display-only use before accepting a name.

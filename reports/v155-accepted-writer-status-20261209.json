@@ -1752,6 +1752,48 @@
         "file": "Config/DefaultPVECryptWeaponBox.ini",
         "key": "GameChestItemArray",
         "kind": "quoted_field",
+        "line": 4365,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Night Hunter - Requiem Arrow",
+      "source": "夜狩安魂之箭",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 4364,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Night Hunter - Shackled Sin Blade",
+      "source": "夜狩罪枷之锋",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 4363,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Night Hunter - Toll of Redemption",
+      "source": "夜狩赎钟之鸣",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
         "line": 2966,
         "section": "UTGame.TGOnlineADBoxData"
       },

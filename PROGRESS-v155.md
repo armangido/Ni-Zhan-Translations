@@ -1387,3 +1387,8 @@ The offline test now recognizes later UI review batches only when their provenan
 
 - Accepted seven more exact source labels after checking their original records and catalog context. Coverage is **18,802 accepted / 955 remaining**, including 53 accepted report-only pairs; **902** remain held, including 40 strict-format holds. The original v155 script consumers needed to prove the map-mapping fields display-only were not found in the local translation exports. See the updated holds and terminology reports.
 - The new labels are recorded in `reports/v155-accepted-writer-status-20261209.json`; all **166 tests passed**. No client files were staged or modified.
+
+
+## Catalog evidence follow-up — batch 856
+
+- Accepted three Night Hunter reward names after checking all 12 occurrences against their original item IDs and the established item glossary. Coverage is **18,805 accepted / 952 remaining**, including 53 accepted report-only pairs; **899** remain held. No validated writer was established for these chest fields.
