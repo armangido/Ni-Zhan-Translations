@@ -28,6 +28,11 @@ import transactions  # noqa: E402
 import incoming as incoming_mod  # noqa: E402
 import export_f4_localizations as exporter  # noqa: E402
 import pack_private_f4 as packer  # noqa: E402
+import nzqq_f4_codec as codec  # noqa: E402
+
+if os.name == "nt":  # the stock encoder needs OpenSSL, which Windows lacks
+    import nzqq_f4_win
+    codec.encode = nzqq_f4_win.encode
 
 STATE_NAME = "player-install.json"
 UNSUPPORTED = ("This game version is not supported yet. Please wait for an update of this "
