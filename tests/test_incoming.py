@@ -29,8 +29,12 @@ class IncomingTests(unittest.TestCase):
             # an incoming entry equal to an existing translation changes nothing
             (d/"in/a.json").write_text(json.dumps(doc([{"file":"Config/A.ini","section":"UI","key":"Title","source":"取消","english":"Cancel"}])))
             tr.stage(root,m,d/"same",all_reviewed=True,incoming=incoming.load_all(tr,"v999",d/"in"))
-            self.assertEqual(tree(d/"old"),tree(d/"same"))
-            self.assertEqual(tr.load(d/"old/staged-manifest.json"),tr.load(d/"same/staged-manifest.json"))
+            a,b=tree(d/"old"),tree(d/"same")
+            self.assertEqual(a.pop("staged-manifest.json") and None,b.pop("staged-manifest.json") and None)
+            self.assertEqual(a,b)
+            ma,mb=tr.load(d/"old/staged-manifest.json"),tr.load(d/"same/staged-manifest.json")
+            self.assertEqual(mb.pop("incoming")["count"],1)
+            self.assertEqual(ma,mb)
     def test_new_entries_applied(self):
         with tempfile.TemporaryDirectory() as td:
             d=Path(td); root,m=make(d); (d/"in").mkdir()
