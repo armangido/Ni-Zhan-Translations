@@ -1,0 +1,9 @@
+[
+  {
+    "english": "For every 10% health lost, the boss is invulnerable for 5 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "boss每减少10%生命，无敌5秒",
+    "source_occurrences_in_v155": 1
+  }
+]

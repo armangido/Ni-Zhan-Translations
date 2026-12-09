@@ -1368,3 +1368,9 @@ The offline test now recognizes later UI review batches only when their provenan
 
 - Batches 834–841 considered 320 original queue sources: 10 accepted and 310 held. The coverage is **18,591 accepted / 1,166 remaining**; 856 of those remain unreviewed, including all 72 strict-format holds. See `reports/v155-remaining-holds-20261209.md` for reviewed holds. The next unreviewed entry follows the final batch 841 hold in original queue order.
 - Nine accepted reward names reuse the existing Holy Light and Holy Punishment item terminology. Map-name differences and Loading/Thirst/Domain Collapse remain unresolved; no overall reconciliation is claimed. No client files were modified. Full suite: **163 tests passed**.
+
+
+## Further partial review — batches 842–843
+
+- Accepted four additional sources; coverage is **18,595 accepted / 1,162 remaining**. Recorded 37 additional contextual holds and 388 city or FragmentType identifier holds. Overall 735 are reviewed holds and 427 are unreviewed, including all 72 strict-format holds. See `reports/v155-remaining-holds-20261209.md`.
+- Full test suite: **163 passed**. Map-name reconciliation and the remaining source review are unfinished. No client files were modified.
