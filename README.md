@@ -544,7 +544,7 @@ Copy `tools/new_batch_template.json` to `translations/<version>/incoming/<batch>
 
     python tools/nzqq_tr.py stage --game-dir <export tree> --version v155 --output <empty dir> --all
 
-`--all` applies every reviewed override and every incoming file; with no incoming files it is byte-identical to `--reviewed-all` (tested). The ~160 `--reviewed-*` flags remain as deprecated aliases. Limitation: `tools/pack_private_f4.py` re-derives staged output from the overrides only, so it does not yet reproduce incoming entries.
+`--all` applies every reviewed override and every incoming file; with no incoming files it is byte-identical to `--reviewed-all` (tested). The ~160 `--reviewed-*` flags remain as deprecated aliases. When incoming entries were used, `staged-manifest.json` records their count and a SHA-256 of the exact entries. `tools/pack_private_f4.py` then reloads and validates the same incoming files (`--incoming-dir`, default `translations/<version>/incoming`), refuses to pack if they no longer match the manifest, and recomputes each staged file from overrides plus those entries; any edit not explained by them is rejected. Without incoming files the manifest and packer behave exactly as before.
 
 ## Tracking, install and revert
 

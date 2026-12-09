@@ -46,7 +46,7 @@ def verify_all_originals(source, export, source_manifest):
     return checked
 
 
-def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=False):
+def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=False,incoming_dir=None):
     source=source_root.resolve()
     export=export_root.resolve()
     staged=staged_root.resolve()
@@ -70,6 +70,15 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         raise ValueError("staged-manifest has no changed files")
     verified_all_count=verify_all_originals(source,export,reference) if verify_all else 0
     glossary,bindings=tr.dictionary()
+    incoming_entries=None
+    if stage_manifest.get("incoming") is not None:
+        # Recompute from the same validated inputs as `stage --all`; the staged
+        # manifest must match the loaded entries exactly or packing is refused.
+        import incoming as incoming_mod
+        incoming_entries=incoming_mod.load_all(tr,reference["version"],incoming_dir)
+        if not incoming_entries or incoming_mod.summary(incoming_entries)!=stage_manifest["incoming"]:
+            raise ValueError("incoming entries do not match staged-manifest")
+        bindings=incoming_mod.merge_bindings(bindings,incoming_entries)
     mission_mappings=tr.mission_field_mappings(glossary,structured_mode) if structured_mode else None
     rank_mappings=tr.rank_field_mappings(glossary) if tr.mode_at_least(structured_mode,3) else None
     skill_mappings=tr.skill_field_mappings(glossary,include_pet=tr.mode_at_least(structured_mode,6),extra=tr.mode_at_least(structured_mode,17),latest=tr.mode_at_least(structured_mode,18)) if tr.mode_at_least(structured_mode,4) else None
@@ -188,6 +197,9 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
             raise ValueError("original F4 did not roundtrip exactly: "+rel)
         text,enc,bom=ini.decode(plain)
         expected,simple,structured=tr.staged_translation(rel,text,glossary,bindings,mission_mappings,rank_mappings,skill_mappings,tr.mode_at_least(structured_mode,6),talent_mappings,trap_mappings,trap_names,season_mappings,item_mappings,reward_mappings,rouge_mappings,card_mappings,store_mappings,commodity_mappings,label_mappings,commodity_name_map,ranked_core,pet_skill_map,favor_mappings,hero_skill_map,more_commodity,guard_skills,more_core,more_store,extra_store,latest_store,next_store,more_commodity_name_map,extra_commodity_map,extra_commodity_names_map,latest_commodity_names_map,context_commodity_names_map,reviewed_commodity_map,next_commodity_map,legacy_commodity_map,further_commodity_map,checked_commodity_map,extra_review_commodity_map,final_review_commodity_map,context_review_commodity_map,consistent_review_commodity_map,refined_review_commodity_map,format_review_commodity_map,restored_review_commodity_map,complete_review_commodity_map,tr.mode_at_least(structured_mode,75),skin_extra_mappings,acquisition_map,season_entry_map,collection_hint_map,fragment_hint_map,mecha_chip_map,mecha_chip_stats_map,tr.mode_at_least(structured_mode,90),season_book_map,season_book_name_map,mecha_word_label_map,mecha_word_description_map,tactics_description_map,tactics_name_map,shop_suit_map,endless_grow_map,weapon_damage_map,legend_source_map,legend_extra_name_map,legend_suit_map,legend_suit_name_map,talent_name_map,pet_skill_name_map,favor_level_map,favor_reward_description_map,season_store_name_map,context_term_map,final_skill_description_map,abyss_element_map,epic_collection_map,epic_collection_header_map,cosmetic_label_map,boss_chest_map,key_binding_map,skill_name_map,storage_map,rank_name_map,upgrade_dialog_map,suit_item_name_map,upgrade_item_name_map,first_win_name_map,fragment_reward_name_map,upgrade_path_map,first_win_label_map,battle_pass_task_map,season_talent_map,weapon_card_map,weapon_label_map,emote_map,abyss_boss_name_map,help_label_map,heaven_reward_map,shop_category_map,weapon_handbook_map)
+        if incoming_entries:
+            expected,extra=incoming_mod.apply_fields(rel,expected,incoming_entries)
+            structured+=extra
         n=simple+structured
         if structured_mode and (row.get("simple_changes")!=simple or
                                 row.get("structured_changes")!=structured):
@@ -574,9 +586,10 @@ def main():
     p.add_argument("--reference-manifest",type=Path,required=True)
     p.add_argument("--output-root",type=Path,required=True)
     p.add_argument("--verify-all-originals",action="store_true")
+    p.add_argument("--incoming-dir",type=Path,help="incoming directory used by stage --all (default translations/<version>/incoming)")
     a=p.parse_args()
     pack(a.source_root,a.export_root,a.staged_root,a.reference_manifest,
-         a.output_root,verify_all=a.verify_all_originals)
+         a.output_root,verify_all=a.verify_all_originals,incoming_dir=a.incoming_dir)
     return 0
 
 

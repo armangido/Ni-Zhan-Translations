@@ -59,6 +59,13 @@ def load_all(tr, version, directory=None):
     return entries
 
 
+def summary(entries):
+    """Manifest record binding a staged tree to the exact incoming entries used."""
+    import hashlib, json
+    blob = json.dumps(sorted(json.dumps(e, sort_keys=True, ensure_ascii=False) for e in entries), ensure_ascii=False)
+    return {"count": len(entries), "entries_sha256": hashlib.sha256(blob.encode("utf-8")).hexdigest()}
+
+
 def merge_bindings(bindings, entries):
     """Add simple entries to the binding table; conflicts are errors."""
     merged = dict(bindings)
