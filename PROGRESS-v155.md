@@ -1360,3 +1360,5 @@ In five hash-verified v155 UI packages, an on-host research audit found 374 SwfM
 
 - Accepted one exact source, `局` → `match`, in the task-unit context; 39 initial entries are held for the reasons in `reports/v155-review-batch834-holds.md`. Coverage is **18,582 accepted / 1,175 remaining**, including 72 strict-format holds. Not all remaining strings have been reviewed.
 - Catalog tests passed (15/15). The full suite ran 163 tests with one failure: `test_full_machine_draft_delivered_but_not_active_glossary` enumerates reviewed batches only through 833 and does not recognize batch 834. Resolve this test maintenance issue before claiming a passing suite or pushing the final result. No client files were changed.
+
+The offline test now recognizes later UI review batches only when their provenance and summary agree with the reviewed mappings; the 14 offline tests pass. A complete suite rerun is still required.

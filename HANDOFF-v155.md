@@ -3,7 +3,7 @@
 ## Current checkpoint — 30 November 2026
 
 The current branch is `translation/v155-remaining-1176`; the latest checkpoint is
-batch 834 (partial review; full suite fails because the offline test hard-codes batch files through 833). The design and step list below are the original
+batch 834 (partial review; offline test updated to validate subsequent reviewed batch provenance). The design and step list below are the original
 27 November handoff, not the current progress. Read `PROGRESS-v155.md` from
 its end and the current-status section of `README.md` before continuing.
 
