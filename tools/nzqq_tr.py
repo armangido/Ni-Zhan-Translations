@@ -1961,6 +1961,9 @@ def main():
     q.add_argument("--manifest",type=Path)
     q.add_argument("--install-log",type=Path,help="backup root holding <stamp>/install-log.json")
     q.add_argument("--output",type=Path,help="optional full per-file JSON report (outside the game dir)")
+    q.add_argument("--workers",type=int,help="parallel hashing threads (default min(8,cpus))")
+    q.add_argument("--cache",type=Path,help="hash cache file (default local/hash-cache-<version>.json)")
+    q.add_argument("--no-cache",action="store_true")
     q=sub.add_parser("install",help="Install a packed private F4 package into a real client (dry run unless --apply)")
     q.add_argument("--game-dir",type=Path,required=True)
     q.add_argument("--version",required=True)
@@ -2201,7 +2204,13 @@ def main():
         if not root.is_dir(): raise ValueError("source directory missing")
         m=load(args.manifest or manifest_path(args.version))
         if args.version!=m["version"]: raise ValueError("version mismatch")
-        result=tracking.status(root,m,args.install_log,sys.modules[__name__])
+        cache_path=None if args.no_cache else (args.cache or ROOT/"local"/("hash-cache-"+args.version+".json"))
+        if cache_path and cache_path.resolve().is_relative_to(root): raise ValueError("cache must be outside game dir")
+        cache=load(cache_path) if cache_path and cache_path.is_file() else {}
+        try:
+            result=tracking.status(root,m,args.install_log,sys.modules[__name__],cache=cache,workers=args.workers,progress=sys.stderr.isatty())
+        finally:
+            if cache_path: save(cache_path,cache)
         if args.output:
             if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside game dir")
             save(args.output,result)

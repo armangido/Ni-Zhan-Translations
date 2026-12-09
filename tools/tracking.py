@@ -28,29 +28,67 @@ def tracked_paths(root, tr):
     return paths
 
 
-def status(root, manifest, install_log_dir, tr):
+def _hash_all(paths, tr, cache, workers, progress):
+    """sha256 for each path, in parallel; reuse cache when size+mtime match."""
+    import os, sys
+    from concurrent.futures import ThreadPoolExecutor
+    out, todo = {}, []
+    for path in paths:
+        st = path.stat()
+        key = str(path)
+        hit = cache.get(key)
+        if hit and hit[0] == st.st_size and hit[1] == st.st_mtime_ns:
+            out[path] = hit[2]
+        else:
+            todo.append((path, st.st_size, st.st_mtime_ns))
+    total = sum(t[1] for t in todo)
+    done = [0, 0]
+    def one(item):
+        path, size, mtime = item
+        return item, tr.filehash(path)
+    with ThreadPoolExecutor(max_workers=workers or min(8, (os.cpu_count() or 2))) as ex:
+        for (path, size, mtime), digest in ex.map(one, todo):
+            out[path] = digest
+            cache[str(path)] = [size, mtime, digest]
+            done[0] += 1; done[1] += size
+            if progress:
+                print("\rhashing %d/%d files, %.1f/%.1f GB (cached %d)" % (
+                    done[0], len(todo), done[1] / 1e9, total / 1e9, len(paths) - len(todo)),
+                    end="", file=sys.stderr, flush=True)
+    if progress and todo:
+        print(file=sys.stderr)
+    return out
+
+
+def status(root, manifest, install_log_dir, tr, cache=None, workers=None, progress=False):
     """Classify every tracked client file against the scanned manifest."""
+    cache = {} if cache is None else cache
     ours = installed_hashes(install_log_dir, tr)
     files = {}
     known = manifest["files"]
-    for rel, info in known.items():
+    present = {}
+    for rel in known:
         path = tr.safe_path(root, rel)
-        if not path.is_file():
+        if path.is_file():
+            present[rel] = path
+        else:
             files[rel] = "missing"
-            continue
-        current = tr.filehash(path)
-        if current == info["sha256"]:
+    extra = {}
+    for path in tracked_paths(root, tr):
+        rel = path.relative_to(root).as_posix()
+        if rel not in known:
+            extra[rel] = path
+    hashes = _hash_all(list(present.values()) + list(extra.values()), tr, cache, workers, progress)
+    for rel, path in present.items():
+        current = hashes[path]
+        if current == known[rel]["sha256"]:
             files[rel] = "unchanged"
         elif current in ours.get(rel, ()):
             files[rel] = "ours-installed"
         else:
             files[rel] = "changed-by-game"
-    for path in sorted(tracked_paths(root, tr)):
-        rel = path.relative_to(root).as_posix()
-        if rel in known:
-            continue
-        current = tr.filehash(path)
-        files[rel] = "ours-installed" if current in ours.get(rel, ()) else "new"
+    for rel, path in extra.items():
+        files[rel] = "ours-installed" if hashes[path] in ours.get(rel, ()) else "new"
     counts = {}
     for state in files.values():
         counts[state] = counts.get(state, 0) + 1
