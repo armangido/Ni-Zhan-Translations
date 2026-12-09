@@ -1,3 +1,5 @@
+**Players: see [PLAYERS.md](PLAYERS.md) for the simple install guide (install.bat / uninstall.bat / update.bat).**
+
 # Ni Zhan English translations
 
 A version-independent, exact-source Chinese-to-English translation repository. Original v154 mappings, patch records and historical documentation are preserved in archive/v154; the annotated v154-final tag preserves the original tools and entire repository state.
