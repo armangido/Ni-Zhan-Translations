@@ -1,0 +1,31 @@
+{
+  "changes": [
+    {
+      "after": "Loading: Reload time reduced by 20%; for $num2$s after reloading, fire rate increases by $num1$",
+      "before": "Load: Reload time reduced by 20%; for $num2$s after reloading, fire rate increases by $num1$",
+      "source": "加载：换弹时间减少20%，换弹后$num2$s内射速提升$num1$"
+    },
+    {
+      "after": "Loading: Reload time reduced by 20%; fire rate increases for several seconds after reloading",
+      "before": "Load: Reload time reduced by 20%; fire rate increases for several seconds after reloading",
+      "source": "加载：换弹时间减少20%，换弹后数秒内射速提升"
+    },
+    {
+      "after": "Thirst: The skill can charge while in the backpack",
+      "before": "Hunger: The skill can charge while in the backpack",
+      "source": "饥渴：技能能够在背包充能"
+    },
+    {
+      "after": "Domain Collapse",
+      "before": "Field Collapse",
+      "source": "领域坍缩"
+    }
+  ],
+  "decision": {
+    "加载": "Loading",
+    "领域坍缩": "Domain Collapse",
+    "饥渴": "Thirst"
+  },
+  "evidence": "Exact ability titles, colored tier labels and descriptions in the v155 glossary.",
+  "schema": 1
+}

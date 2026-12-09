@@ -1,0 +1,79 @@
+[
+  {
+    "english": "Z-Type Enhancer",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Z型强化器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unhealed Scar",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不愈伤痕",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Open Top Eight Knife Fight Tournament",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全民八强刀战赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Open Top Eight Team Tournament",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "全民八强团队赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Hero Transformation (Basic)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身女英雄低配版",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Hero Transformation (Advanced)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身女英雄高配版",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase the limit on Revive Coins used to extend respawn invincibility.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加重生无敌时间复活币使用上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Night Ember Bracelet increases movement speed.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜烬手环增加移动速度移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not own the SY-X1【Xiong】 upgrade item.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具SY-X1【Xiong】",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not own Arctic Ice God - Retro!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有极寒冰神-复古！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pure Essence Flame",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "纯元之焰",
+    "source_occurrences_in_v155": 1
+  }
+]

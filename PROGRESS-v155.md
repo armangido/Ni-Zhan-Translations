@@ -1374,3 +1374,10 @@ The offline test now recognizes later UI review batches only when their provenan
 
 - Accepted four additional sources; coverage is **18,595 accepted / 1,162 remaining**. Recorded 37 additional contextual holds and 388 city or FragmentType identifier holds. Overall 735 are reviewed holds and 427 are unreviewed, including all 72 strict-format holds. See `reports/v155-remaining-holds-20261209.md`.
 - Full test suite: **163 passed**. Map-name reconciliation and the remaining source review are unfinished. No client files were modified.
+
+
+## Final source review and remaining safety holds (9 December 2026)
+
+- Reviewed all **1,176** sources outstanding at batch 833. Of these, **214** are active, **53** more are accepted without a validated writer, and **909** are held, including **40 strict-format holds**. Coverage remains **18,795 accepted / 962 remaining** because it counts the 53 report-only pairs as remaining. The 32 cleared strict holds retain exact numeric and token equivalence; their original and revised wording is recorded in `reports/v155-strict-format-resolved-20261209.json`. All remaining sources, locations and needed evidence are in `reports/v155-remaining-holds-20261209.md`; 15 possible player-like handles are hashed to keep them private.
+- Across ability titles, colored tiers and descriptions, standardized **Loading**, **Thirst** and **Domain Collapse**. The 26 global/first-win map differences remain blocked on proof that original v155 map-string consumers treat the relevant values as display-only. Preferred terms and field-level evidence are in `reports/v155-map-and-ability-terminology-20261209.md`; no potentially identifying map fields were altered.
+- Of 235 newly reviewed source pairs, 161 have no identified validated writer (including all 53 report-only pairs), 54 may have an existing field writer but were not registered with it, and 20 are simple INI sources. `reports/v155-accepted-writer-status-20261209.json` lists each status. No client files were staged, packed or installed. The full test suite passed **166/166**, including the 163 pre-existing tests; no in-game validation is claimed.

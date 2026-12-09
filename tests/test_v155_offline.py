@@ -773,6 +773,17 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch831.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch832.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch833.json"))
+        # Later accepted reviews must also have matching exact-pair provenance.
+        for path in (tr.ROOT / "glossary").glob("v155-ui-reviewed-batch*.json"):
+            batch = int(path.stem.removeprefix("v155-ui-reviewed-batch"))
+            if batch <= 833:
+                continue
+            reviewed = tr.load(path)
+            provenance = tr.load(tr.ROOT / "reports" / f"v155-ui-reviewed-batch{batch}-provenance.json")
+            summary = tr.load(tr.ROOT / "reports" / f"v155-ui-reviewed-batch{batch}-summary.json")
+            self.assertEqual(summary["accepted_new_sources"], len(reviewed))
+            self.assertEqual({r["source"]: r["english"] for r in provenance}, reviewed)
+            new_reviews.update(reviewed)
         for row in rows:
             source=row["source"]
             if source in existing:

@@ -1,28 +1,32 @@
 # HANDOFF — Ni Zhan v155 translation rework (for ChatGPT)
 
-## Current checkpoint — 30 November 2026
+## Current checkpoint — 9 December 2026
 
-The current branch is `translation/v155-remaining-1176`; the latest checkpoint is
-batch 843 (partial review; offline test validates later reviewed batch provenance). The design and step list below are the original
-27 November handoff, not the current progress. Read `PROGRESS-v155.md` from
-its end and the current-status section of `README.md` before continuing.
+The branch is `translation/v155-remaining-1176`; draft PR #47 targets
+`translation/v155-framework`. The original queue has **18,795 accepted / 962
+remaining**. Every one of the original 1,176 outstanding sources was reviewed:
+214 are active, 53 more are accepted without a validated writer, and 909 are
+held, including 40 strict-format holds. The coverage tool counts the 53
+report-only pairs among the 962 remaining. See
+`reports/v155-review-batch854-coverage.json` and the consolidated
+`reports/v155-remaining-holds-20261209.md`. Fifteen possible personal handles
+are represented there by SHA-256 and remain unchanged.
 
-- The original review queue has 18,595 accepted sources and 1,162 remaining,
-  including 72 strict-format holds. 735 reviewed sources remain held; 427 sources remain unreviewed, including the strict-format holds. Context-specific structured-field reviews
-  are additional work and do not necessarily change that queue count.
-- The latest verified private, uninstalled package is
-  `local/v155-f4-private-packed-batch833-20261130/`. It contains 229 TGame and
-  four Engine outputs. Batch 833 verified 382 TGame original roundtrips and
-  all 229 TGame packed outputs; the four Engine outputs were copied and hash-checked against batch 813. The reviewed UI messages in batches 206, 208, 209
-  214 and 229 are not staged by the current writers. No in-game validation is recorded.
-- Continue reviewing exact source text and its context, preserving runtime
-  identifiers, format tokens and numeric meaning. Review the 72 format holds
-  individually; do not degrade correct English merely to pass a mechanical
-  check. Stage only through validated field writers, then independently verify
-  and pack to a new private directory. Review the 26 existing map-name differences between the glossary and first-win field overrides, and the Loading/Thirst/Domain Collapse terminology across ability descriptions, with context before changing either. Binary UI research has decoded top-level DefineEditText tags in a five-package sample; complete extraction and a safe writer remain open. See PROGRESS-v155.md.
-- Do not install to the real client without owner approval. In-game checking
-  and the v155 release tag remain outstanding. Never commit game assets,
-  decrypted files or private working data.
+Loading, Thirst and Domain Collapse now agree across reviewed titles and
+ability descriptions. The 26 global-versus-first-win map name differences are
+**not reconciled**: each name occurs in map-mapping fields whose original v155
+consumers have not been proved display-only. Preferred display terms and the
+required evidence are in `reports/v155-map-and-ability-terminology-20261209.md`.
+Do not translate potential lookup keys to force consistency.
+
+`reports/v155-accepted-writer-status-20261209.json` records accepted strings
+with no identified validated writer and those not registered with a field
+writer; raw complex pairs are in
+`reports/v155-accepted-no-writer-complex-20261209.json`. This review did not
+stage, pack, install or test the client. The latest
+verified private, uninstalled package remains batch 833; it does not include
+these changes. Full suite: **166 tests passed**, including the 163 pre-existing tests. Preserve private inputs outside
+Git and do not claim in-game behavior.
 
 ## Original design handoff — 27 November 2026
 
