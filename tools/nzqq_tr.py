@@ -1970,17 +1970,20 @@ def main():
     q.add_argument("--game-dir",type=Path,required=True)
     q.add_argument("--version",required=True)
     q.add_argument("--manifest",type=Path)
-    q.add_argument("--package",type=Path,required=True)
+    q.add_argument("--package",type=Path,required=True,help="a TGame/ or Engine/ part, or a packed dir holding both")
+    q.add_argument("--engine-dir",type=Path,help="client Engine folder (default: sibling of --game-dir)")
     q.add_argument("--backup-root",type=Path,required=True)
     q.add_argument("--apply",action="store_true")
     q=sub.add_parser("uninstall",help="Restore originals recorded by an install (dry run unless --apply)")
     q.add_argument("--game-dir",type=Path,required=True)
+    q.add_argument("--engine-dir",type=Path,help="client Engine folder (default: sibling of --game-dir)")
     q.add_argument("--backup-root",type=Path,required=True)
     q.add_argument("--stamp")
     q.add_argument("--apply",action="store_true")
     q=sub.add_parser("history",help="List installs under a backup root")
     q.add_argument("--backup-root",type=Path,required=True)
     q.add_argument("--game-dir",type=Path,help="optionally report current on-disk state")
+    q.add_argument("--engine-dir",type=Path)
     q=sub.add_parser("scan-packages",help="Read-only: find Chinese strings in .u/.upk packages and .gfx movies")
     q.add_argument("--game-dir",type=Path,required=True)
     q.add_argument("--version",required=True)
@@ -2164,22 +2167,76 @@ def main():
     if args.cmd in ("install","uninstall","history"):
         import transactions
         me=sys.modules[__name__]
+        game=args.game_dir.resolve() if args.game_dir else None
+        engine=(args.engine_dir or (args.game_dir.parent/"Engine" if args.game_dir else None))
+        engine=engine.resolve() if engine else None
+        # Two-part layout: backup root holds TGame/ and Engine/ sub-roots.
+        def parts_in(base):
+            return [x for x in ("TGame","Engine") if (base/x).is_dir()]
+        def part_root(part):
+            r=game if part=="TGame" else engine
+            if r is None or not r.is_dir(): raise ValueError(part+" directory missing: "+str(r))
+            return r
+        def part_manifest(part):
+            mp=manifest_path(args.version) if part=="TGame" else ROOT/"versions"/args.version/"engine-f4-source-manifest.json"
+            m=load(mp)
+            if m["version"]!=args.version: raise ValueError("version mismatch: "+part)
+            return m
         if args.cmd=="history":
-            rows=transactions.history(args.backup_root,me,args.game_dir.resolve() if args.game_dir else None)
-            for r in rows: print(json.dumps(r,ensure_ascii=False,sort_keys=True))
+            bases=[(x,args.backup_root/x) for x in parts_in(args.backup_root)] or [(None,args.backup_root)]
+            for part,b in bases:
+                r=None if game is None else (game if part in (None,"TGame") else engine)
+                for row in transactions.history(b,me,r):
+                    if part: row["part"]=part
+                    print(json.dumps(row,ensure_ascii=False,sort_keys=True))
             return 0
-        root=args.game_dir.resolve()
-        if not root.is_dir(): raise ValueError("source directory missing")
         if args.cmd=="install":
-            manifest_path(args.version)
-            m=load(args.manifest or manifest_path(args.version))
-            if args.version!=m["version"]: raise ValueError("version mismatch")
-            result=transactions.install(root,m,args.package,args.backup_root,me,apply=args.apply)
-        else:
-            result=transactions.uninstall(root,args.backup_root,me,stamp=args.stamp,apply=args.apply)
-        print(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True))
-        print("APPLIED" if result["applied"] else "DRY RUN (no files changed)")
-        return 1 if result.get("refused") else 0
+            if (args.package/"private-f4-manifest.json").is_file():
+                part="Engine" if args.package.resolve().name=="Engine" else "TGame"
+                jobs=[(part,args.package)]
+                single=True
+            else:
+                jobs=[(x,args.package/x) for x in parts_in(args.package) if (args.package/x/"private-f4-manifest.json").is_file()]
+                if not jobs: raise ValueError("no private-f4-manifest.json in package or its TGame/Engine parts")
+                single=False
+            results={}
+            if single and args.manifest is None and jobs[0][0]=="TGame" and not (args.backup_root/"TGame").is_dir():
+                broot=lambda part: args.backup_root   # legacy single-part layout
+            else:
+                broot=lambda part: args.backup_root/part
+            # Plan every part first so nothing is written unless all parts validate.
+            for part,pkg in jobs:
+                transactions.plan_install(part_root(part),args.manifest and load(args.manifest) or part_manifest(part),pkg,broot(part),me)
+            applied=[]
+            try:
+                for part,pkg in jobs:
+                    m=args.manifest and load(args.manifest) or part_manifest(part)
+                    res=transactions.install(part_root(part),m,pkg,broot(part),me,apply=args.apply)
+                    results[part]=res
+                    if res["applied"]: applied.append((part,res["stamp"]))
+            except Exception:
+                for part,stamp in reversed(applied):
+                    transactions.uninstall(part_root(part),broot(part),me,stamp=stamp,apply=True)
+                    print("rolled back "+part+" install "+stamp,file=sys.stderr)
+                raise
+            print(json.dumps(results,ensure_ascii=False,indent=2,sort_keys=True))
+            print("APPLIED" if applied else "DRY RUN (no files changed)")
+            return 0
+        bases=[(x,args.backup_root/x) for x in parts_in(args.backup_root)] or [("TGame",args.backup_root)]
+        results={}; refused=False
+        for part,b in bases:
+            try:
+                res=transactions.uninstall(part_root(part),b,me,stamp=args.stamp,apply=args.apply)
+            except ValueError as e:
+                if len(bases)>1 and str(e).startswith(("no installed batch","unknown install stamp")):
+                    results[part]={"applied":False,"skipped":str(e)}; continue
+                raise
+            results[part]=res
+            refused=refused or bool(res.get("refused"))
+        print(json.dumps(results,ensure_ascii=False,indent=2,sort_keys=True))
+        print("APPLIED" if any(r["applied"] for r in results.values()) else "DRY RUN (no files changed)")
+        if not any("plan" in r for r in results.values()): raise ValueError("no installed batch found")
+        return 1 if refused else 0
     if args.cmd=="scan-packages":
         import pkgscan
         manifest_path(args.version)

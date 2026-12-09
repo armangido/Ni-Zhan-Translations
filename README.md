@@ -554,6 +554,13 @@ Copy `tools/new_batch_template.json` to `translations/<version>/incoming/<batch>
     python tools/nzqq_tr.py history --backup-root BACKUPS [--game-dir D]
     python tools/nzqq_tr.py uninstall --game-dir D --backup-root BACKUPS [--stamp S] [--apply]
 
+`--package` may point at a whole packed directory holding `TGame/` and `Engine/`. Both parts are
+validated before anything is written; the Engine part installs into the client `Engine` folder
+(default: sibling of `--game-dir`, override with `--engine-dir`), is checked against
+`versions/<version>/engine-f4-source-manifest.json`, and its backups go to `<backup-root>/Engine`
+(TGame to `<backup-root>/TGame`). If the Engine part fails, the TGame part is rolled back.
+`uninstall` and `history` handle both parts automatically.
+
 Hashing is parallel (`--workers N`) and cached in `local/hash-cache-<version>.json` by size and
 modification time, so later runs only re-read changed files. Run once with `--save-baseline` to
 record every `.u`/`.upk` hash in `local/packages-baseline-<version>.json`; afterwards packages are
