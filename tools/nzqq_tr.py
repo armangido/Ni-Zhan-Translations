@@ -1951,6 +1951,21 @@ def main():
     q.add_argument("--manifest",type=Path)
     q.add_argument("--install-log",type=Path,help="backup root holding <stamp>/install-log.json")
     q.add_argument("--output",type=Path,help="optional full per-file JSON report (outside the game dir)")
+    q=sub.add_parser("install",help="Install a packed private F4 package into a real client (dry run unless --apply)")
+    q.add_argument("--game-dir",type=Path,required=True)
+    q.add_argument("--version",required=True)
+    q.add_argument("--manifest",type=Path)
+    q.add_argument("--package",type=Path,required=True)
+    q.add_argument("--backup-root",type=Path,required=True)
+    q.add_argument("--apply",action="store_true")
+    q=sub.add_parser("uninstall",help="Restore originals recorded by an install (dry run unless --apply)")
+    q.add_argument("--game-dir",type=Path,required=True)
+    q.add_argument("--backup-root",type=Path,required=True)
+    q.add_argument("--stamp")
+    q.add_argument("--apply",action="store_true")
+    q=sub.add_parser("history",help="List installs under a backup root")
+    q.add_argument("--backup-root",type=Path,required=True)
+    q.add_argument("--game-dir",type=Path,help="optionally report current on-disk state")
     q=sub.add_parser("source-diff",help="Compare two extract/catalog exports")
     q.add_argument("--old",type=Path,required=True)
     q.add_argument("--new",type=Path,required=True)
@@ -2124,6 +2139,25 @@ def main():
     q.add_argument("--version",required=True)
     q.add_argument("--todo-only",action="store_true")
     args=p.parse_args()
+    if args.cmd in ("install","uninstall","history"):
+        import transactions
+        me=sys.modules[__name__]
+        if args.cmd=="history":
+            rows=transactions.history(args.backup_root,me,args.game_dir.resolve() if args.game_dir else None)
+            for r in rows: print(json.dumps(r,ensure_ascii=False,sort_keys=True))
+            return 0
+        root=args.game_dir.resolve()
+        if not root.is_dir(): raise ValueError("source directory missing")
+        if args.cmd=="install":
+            manifest_path(args.version)
+            m=load(args.manifest or manifest_path(args.version))
+            if args.version!=m["version"]: raise ValueError("version mismatch")
+            result=transactions.install(root,m,args.package,args.backup_root,me,apply=args.apply)
+        else:
+            result=transactions.uninstall(root,args.backup_root,me,stamp=args.stamp,apply=args.apply)
+        print(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True))
+        print("APPLIED" if result["applied"] else "DRY RUN (no files changed)")
+        return 1 if result.get("refused") else 0
     if args.cmd=="source-diff":
         import tracking
         result=tracking.source_diff(load(args.old),load(args.new))

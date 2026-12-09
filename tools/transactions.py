@@ -2,6 +2,7 @@
 from pathlib import Path
 import os
 import tempfile
+from collections import Counter
 
 def atomic_replace(path,data):
     mode=path.stat().st_mode
@@ -91,3 +92,176 @@ def restore(root,backup,version,tr):
             raise ValueError("restore hash mismatch: "+rel)
         count+=1
     return count
+
+
+# ---------------------------------------------------------------------------
+# Real-client install / uninstall / history (hash-checked, rollback on failure)
+# ---------------------------------------------------------------------------
+import datetime
+
+LOG_NAME="install-log.json"
+
+
+def transact(root,items,tr):
+    """Atomically replace files; roll every change back on any failure.
+
+    items: list of (rel, expected_current_sha, new_bytes, expected_new_sha).
+    The expected current hash is re-checked immediately before each write.
+    """
+    done=[]
+    try:
+        for rel,before,data,after in items:
+            path=tr.safe_path(root,rel)
+            if not path.is_file(): raise ValueError("target missing: "+rel)
+            old=path.read_bytes()
+            if tr.digest(old)!=before or tr.digest(data)!=after:
+                raise ValueError("input changed during transaction: "+rel)
+            atomic_replace(path,data)
+            done.append((rel,old))
+            if tr.filehash(path)!=after:
+                raise ValueError("written hash mismatch: "+rel)
+    except Exception:
+        for rel,old in reversed(done):
+            atomic_replace(tr.safe_path(root,rel),old)
+        raise
+    return len(done)
+
+
+def _check_backup_root(root,backup_root):
+    r,b=root.resolve(),backup_root.resolve()
+    if b==r or b.is_relative_to(r) or r.is_relative_to(b):
+        raise ValueError("backup root must be outside the game directory")
+
+
+def _logs(backup_root,tr):
+    out=[]
+    if backup_root.is_dir():
+        for p in sorted(backup_root.glob("*/"+LOG_NAME)):
+            out.append((p.parent.name,p.parent,tr.load(p)))
+    return out
+
+
+def plan_install(root,manifest,package,backup_root,tr):
+    _check_backup_root(root,backup_root)
+    pm=tr.load(package/"private-f4-manifest.json")
+    if pm.get("version")!=manifest["version"]: raise ValueError("package version mismatch")
+    if not pm["files"]: raise ValueError("package has no files")
+    previous={}
+    for stamp,d,log in _logs(backup_root,tr):
+        if log.get("state") in ("installed","partial-uninstall"):
+            for rel,e in log["files"].items():
+                previous.setdefault(rel,[]).append((stamp,d,e))
+    plan=[]
+    for rel,info in sorted(pm["files"].items()):
+        ref=manifest["files"].get(rel)
+        if not ref or ref["format"]!="f4_container": raise ValueError("not an F4 file in manifest: "+rel)
+        if info["original_f4_sha256"]!=ref["sha256"]: raise ValueError("package built from different original: "+rel)
+        data=tr.safe_path(package,rel).read_bytes()
+        if tr.digest(data)!=info["private_f4_sha256"]: raise ValueError("package file hash mismatch: "+rel)
+        path=tr.safe_path(root,rel)
+        if not path.is_file(): raise ValueError("target missing: "+rel)
+        current=tr.filehash(path)
+        backup=None
+        if current==ref["sha256"]: state="original"
+        elif current==info["private_f4_sha256"] and any(e["installed_sha256"]==current for _,_,e in previous.get(rel,[])):
+            state="already-installed"
+        elif any(e["installed_sha256"]==current for _,_,e in previous.get(rel,[])):
+            state="ours-previous"
+            backup=next((d/"original"/rel) for _,d,e in reversed(previous[rel]) if e["installed_sha256"]==current)
+        else:
+            raise ValueError("target is neither the original nor a previous install of ours: "+rel)
+        plan.append({"rel":rel,"state":state,"data":data,"original_sha256":ref["sha256"],
+                     "installed_sha256":info["private_f4_sha256"],"size":len(data),"backup":backup})
+    return plan
+
+
+def install(root,manifest,package,backup_root,tr,apply=False,now=None):
+    plan=plan_install(root,manifest,package,backup_root,tr)
+    todo=[p for p in plan if p["state"]!="already-installed"]
+    if not apply or not todo:
+        return {"applied":False,"stamp":None,"plan":[{k:p[k] for k in ("rel","state","original_sha256","installed_sha256","size")} for p in plan]}
+    now=now or datetime.datetime.now(datetime.timezone.utc)
+    stamp=now.strftime("%Y%m%dT%H%M%SZ")
+    n=1
+    while (backup_root/stamp).exists():
+        n+=1; stamp=now.strftime("%Y%m%dT%H%M%SZ")+"-%d"%n
+    dest=backup_root/stamp
+    items=[]
+    log={"schema":1,"version":manifest["version"],"state":"pending","files":{}}
+    for p in todo:
+        rel=p["rel"]
+        raw=(p["backup"] if p["backup"] else tr.safe_path(root,rel)).read_bytes()
+        if tr.digest(raw)!=p["original_sha256"]:
+            if p["backup"] is not None: raise ValueError("previous backup invalid: "+rel)
+            raise ValueError("source changed before backup: "+rel)
+        dst=tr.safe_path(dest/"original",rel)
+        dst.parent.mkdir(parents=True,exist_ok=True)
+        dst.write_bytes(raw)
+        if tr.filehash(dst)!=p["original_sha256"]: raise ValueError("backup hash mismatch: "+rel)
+        log["files"][rel]={"original_sha256":p["original_sha256"],"installed_sha256":p["installed_sha256"],"size":p["size"]}
+        before=tr.digest(tr.safe_path(root,rel).read_bytes())
+        items.append((rel,before,p["data"],p["installed_sha256"]))
+    tr.save(dest/LOG_NAME,log)
+    try:
+        transact(root,items,tr)
+    except Exception:
+        log["state"]="rolled-back"; tr.save(dest/LOG_NAME,log)
+        raise
+    log["state"]="installed"; tr.save(dest/LOG_NAME,log)
+    return {"applied":True,"stamp":stamp,"plan":[{k:p[k] for k in ("rel","state","original_sha256","installed_sha256","size")} for p in plan]}
+
+
+def plan_uninstall(root,backup_root,tr,stamp=None):
+    _check_backup_root(root,backup_root)
+    logs=_logs(backup_root,tr)
+    if stamp is None:
+        cands=[x for x in logs if x[2].get("state") in ("installed","partial-uninstall")]
+        if not cands: raise ValueError("no installed batch found")
+        stamp=cands[-1][0]
+    found=[x for x in logs if x[0]==stamp]
+    if not found: raise ValueError("unknown install stamp: "+stamp)
+    _,d,log=found[0]
+    if log.get("state") not in ("installed","partial-uninstall"):
+        raise ValueError("install %s is in state %s"%(stamp,log.get("state")))
+    plan=[]
+    for rel,e in sorted(log["files"].items()):
+        path=tr.safe_path(root,rel)
+        if not path.is_file(): state="refused-missing"
+        else:
+            cur=tr.filehash(path)
+            state=("restore" if cur==e["installed_sha256"] else
+                   "already-original" if cur==e["original_sha256"] else "refused-game-patched")
+        original=tr.safe_path(d/"original",rel)
+        if state=="restore" and (not original.is_file() or tr.filehash(original)!=e["original_sha256"]):
+            raise ValueError("invalid backup: "+rel)
+        plan.append({"rel":rel,"state":state,"original":original,"entry":e})
+    return stamp,d,log,plan
+
+
+def uninstall(root,backup_root,tr,stamp=None,apply=False):
+    stamp,d,log,plan=plan_uninstall(root,backup_root,tr,stamp)
+    report=[{"rel":p["rel"],"state":p["state"]} for p in plan]
+    refused=[r for r in report if r["state"].startswith("refused")]
+    todo=[p for p in plan if p["state"]=="restore"]
+    if not apply:
+        return {"applied":False,"stamp":stamp,"plan":report,"refused":refused}
+    items=[(p["rel"],p["entry"]["installed_sha256"],p["original"].read_bytes(),p["entry"]["original_sha256"]) for p in todo]
+    transact(root,items,tr)
+    log["state"]="partial-uninstall" if refused else "uninstalled"
+    tr.save(d/LOG_NAME,log)
+    return {"applied":True,"stamp":stamp,"plan":report,"refused":refused}
+
+
+def history(backup_root,tr,root=None):
+    rows=[]
+    for stamp,d,log in _logs(backup_root,tr):
+        row={"stamp":stamp,"version":log.get("version"),"state":log.get("state"),"files":len(log["files"])}
+        if root is not None and log.get("state") in ("installed","partial-uninstall"):
+            cur={}
+            for rel,e in log["files"].items():
+                p=tr.safe_path(root,rel)
+                h=tr.filehash(p) if p.is_file() else None
+                cur[rel]="installed" if h==e["installed_sha256"] else "original" if h==e["original_sha256"] else "other"
+            row["current"]=dict(Counter(cur.values()))
+        rows.append(row)
+    return rows
