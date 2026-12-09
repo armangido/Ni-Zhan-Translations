@@ -1973,6 +1973,11 @@ def main():
     q=sub.add_parser("history",help="List installs under a backup root")
     q.add_argument("--backup-root",type=Path,required=True)
     q.add_argument("--game-dir",type=Path,help="optionally report current on-disk state")
+    q=sub.add_parser("scan-packages",help="Read-only: find Chinese strings in .u/.upk packages and .gfx movies")
+    q.add_argument("--game-dir",type=Path,required=True)
+    q.add_argument("--version",required=True)
+    q.add_argument("--output",type=Path,required=True)
+    q.add_argument("--glob",action="append",help="repeatable; default CookedPC/**/*.u, CookedPC/**/*.upk, **/*.gfx")
     q=sub.add_parser("source-diff",help="Compare two extract/catalog exports")
     q.add_argument("--old",type=Path,required=True)
     q.add_argument("--new",type=Path,required=True)
@@ -2167,6 +2172,19 @@ def main():
         print(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True))
         print("APPLIED" if result["applied"] else "DRY RUN (no files changed)")
         return 1 if result.get("refused") else 0
+    if args.cmd=="scan-packages":
+        import pkgscan
+        manifest_path(args.version)
+        root=args.game_dir.resolve()
+        if not root.is_dir(): raise ValueError("source directory missing")
+        if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside game dir")
+        glossary,bindings=dictionary()
+        result=pkgscan.scan_tree(root,args.glob or ["CookedPC/**/*.u","CookedPC/**/*.upk","**/*.gfx"],pkgscan.covered_sources(glossary,bindings))
+        result["version"]=args.version
+        save(args.output,result)
+        for name,c in result["summary"]["per_file"].items(): print(name,json.dumps(c))
+        print("TOTAL",json.dumps(result["summary"]["totals"]))
+        return 0
     if args.cmd=="source-diff":
         import tracking
         result=tracking.source_diff(load(args.old),load(args.new))
