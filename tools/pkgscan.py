@@ -272,7 +272,7 @@ def _decode(raw):
     return None, None
 
 
-def scan_movie(data, raw=True):
+def scan_movie(data, scan_raw=True):
     """Return (rows, notes, partial_reason).  rows: dict(tag,id,offset,encoding,text)."""
     movie = decompress_movie(data)
     rows, notes, seen = [], {"undecoded_text_tags": 0}, set()
@@ -320,7 +320,7 @@ def scan_movie(data, raw=True):
         if idx == 0:
             raise
         reason = "tag stream stopped: %s" % ex
-    for off, enc, text in (raw_scan(movie) if raw else ()):
+    for off, enc, text in (raw_scan(movie) if scan_raw else ()):
         if not any(text in s or s in text for s in seen):
             rows.append({"tag": "raw", "id": None, "tag_index": None, "sprite_path": None, "offset": off, "encoding": enc, "text": text})
     return rows, notes, reason

@@ -49,3 +49,15 @@ version is not supported yet" and changes nothing.
 
 `%LOCALAPPDATA%\NiZhanTranslation\backups` holds your original files (needed
 for uninstall - do not delete it). `...\work` is temporary and cleaned up.
+
+## Button and tab labels (UI packages)
+
+Besides the text files, install.bat / update.bat now also translate labels that live inside
+the Scaleform UI packages (`TGame\CookedPC\UI\*.upk`, for example "战令", "换肤", "匹配模式").
+Only text with an exact reviewed translation is changed; pictures are never touched.
+Originals are backed up and restored byte for byte by uninstall.bat. No extra Python packages are needed.
+
+If the menus misbehave, run `install.bat --no-ui` (or create an empty file `no-ui.txt` next to install.bat),
+or run uninstall.bat and then install again with `--no-ui`. Labels that are too long for their box:
+put a shorter English text in `overrides/ui-short.json` as `{"中文": "Short"}`; see
+`reports/ui-gfx-wide-labels-v155.json` for the longest ones.

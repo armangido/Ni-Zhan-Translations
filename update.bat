@@ -53,7 +53,7 @@ echo Note: this folder is not a git checkout, so I cannot download updates.
 echo If you want the newest translations, download the repo again and replace this folder first.
 echo.
 :build
-py -3.12 -X utf8 "%~dp0tools\player_install.py" update --game-dir "%GAMEDIR%"
+py -3.12 -X utf8 "%~dp0tools\player_install.py" update --game-dir "%GAMEDIR%" %*
 set RC=%ERRORLEVEL%
 :done
 echo.

@@ -99,7 +99,7 @@ class WriterTests(unittest.TestCase):
         self.assertEqual({d[1] for d in ed.done}, {'商城', '仓库', '解除', '匹配模式'})
         self.assertEqual(struct.unpack_from('<I', new, 4)[0], len(new))
         import pkgscan
-        rows, notes, reason = pkgscan.scan_movie(new, raw=False)
+        rows, notes, reason = pkgscan.scan_movie(new, scan_raw=False)
         self.assertEqual([r['text'] for r in rows if r['tag'] != 'raw'], ['没有翻译'])
         self.assertIsNone(reason)
         for text in (b'Shop', b'Warehouse and storage room', b'Unequip', b'Matchmaking Mode'):
@@ -218,8 +218,15 @@ class PackageTests(unittest.TestCase):
         rows = ui_install.width_report(rep, 'x.upk')
         wide = {r['source'] for r in rows if r['wide']}
         self.assertIn('仓库', wide)         # 2 chars -> 26
-        self.assertIn('匹配模式', wide) if len('Matchmaking Mode') / 4 > 2 else None
-        self.assertNotIn('商城', wide)      # 2 -> 4 = 2.0
+        self.assertNotIn('匹配模式', wide)  # 16 Latin chars = 8 em vs 4 em: exactly 2.0, not wider
+        self.assertNotIn('商城', wide)      # 4 Latin chars = 2 em vs 2 em
+        self.assertEqual(ui_install.wide_summary(rows)[0]['source'], '仓库')
+
+    def test_html_text_nodes_are_translated_markup_kept(self):
+        t = ui_install.make_translate({'赛季': 'Season'})
+        html = '<p align="center"><font size="20"><b>赛季</b></font></p>'
+        self.assertEqual(t(html), html.replace('赛季', 'Season'))
+        self.assertIsNone(t('<b>x</b>'))
 
 
 class TranslatorTests(unittest.TestCase):

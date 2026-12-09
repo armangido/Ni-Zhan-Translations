@@ -6,7 +6,7 @@ that has translatable text, so a changed (updated) game is never patched.
 """
 import argparse
 import json
-import mmap
+import re
 import sys
 from pathlib import Path
 
@@ -18,7 +18,7 @@ import upk_protected  # noqa: E402
 
 UI_DIR = "CookedPC/UI"
 PART = "UI"
-WIDE_RATIO = 2.0
+WIDE_RATIO = 2.0     # English width / Chinese width (em estimate)
 
 
 def manifest_path(version):
@@ -35,7 +35,7 @@ def make_translate(glossary=None):
     glossary = tr.dictionary()[0] if glossary is None else glossary
     short = short_overrides()
 
-    def translate(text):
+    def one(text):
         core = text.strip()
         if not core:
             return None
@@ -43,6 +43,18 @@ def make_translate(glossary=None):
         if not isinstance(eng, str) or not eng or "\0" in eng or eng == core:
             return None
         return text[:len(text) - len(text.lstrip())] + eng + text[len(text.rstrip()):]
+
+    def translate(text):
+        r = one(text)
+        if r is not None or "<" not in text:
+            return r
+        # Scaleform HTML text: translate only the text nodes, keep every tag byte for byte
+        parts, changed = re.split(r"(<[^>]*>)", text), False
+        for i in range(0, len(parts), 2):
+            n = one(parts[i])
+            if n is not None:
+                parts[i], changed = n, True
+        return "".join(parts) if changed else None
     return translate
 
 
@@ -74,15 +86,36 @@ def verify(raw, new, report):
                 raise ValueError("English text missing after rewrite in export %s: %r" % (e["export"], eng))
 
 
+def _em(text):
+    """Rough display width in em: CJK/full-width char = 1.0, other = 0.5."""
+    return sum(1.0 if ord(c) >= 0x2E80 else 0.5 for c in text)
+
+
 def width_report(report, rel):
     rows = []
     for e in report["exports"]:
         for kind, old, new in e["edits"]:
-            ratio = len(new.strip()) / max(len(old.strip()), 1)
-            rows.append({"package": rel, "export": e["export"], "kind": kind, "source": old, "english": new,
-                         "chars": [len(old.strip()), len(new.strip())], "ratio": round(ratio, 2),
+            ratio = _em(new.strip()) / max(_em(old.strip()), 0.5)
+            rows.append({"package": rel, "movie": e["export"], "kind": kind, "source": old.strip(), "english": new.strip(),
+                         "chars": [len(old.strip()), len(new.strip())], "width_ratio": round(ratio, 2),
                          "wide": ratio > WIDE_RATIO, "short": None})
     return rows
+
+
+def wide_summary(rows):
+    """One line per (source, english); movies listed; widest first."""
+    merged = {}
+    for r in rows:
+        if not r["wide"]:
+            continue
+        m = merged.setdefault((r["source"], r["english"]), dict(r, movies=set(), count=0))
+        m["movies"].add(r["package"] + ":" + r["movie"])
+        m["count"] += 1
+    out = []
+    for m in merged.values():
+        m["movies"] = sorted(m["movies"])[:6]
+        out.append({k: m[k] for k in ("source", "english", "chars", "width_ratio", "count", "movies", "short")})
+    return sorted(out, key=lambda r: -r["width_ratio"])
 
 
 def build_manifest(game, version, out_report=None):
@@ -104,7 +137,7 @@ def build_manifest(game, version, out_report=None):
                 skipped.append({"file": rel, "export": e["export"], "reason": s[2], "text": s[1]})
     manifest = {"schema": 1, "version": version, "files": files}
     if out_report:
-        tr.save(out_report, {"wide": [r for r in rows if r["wide"]], "all": rows, "skipped": skipped})
+        tr.save(out_report, {"wide_labels": wide_summary(rows), "skipped": skipped, "edits": len(rows)})
     return manifest, rows
 
 

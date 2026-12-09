@@ -347,6 +347,7 @@ def main(argv=None):
     p.add_argument("--verbose", action="store_true")
     p.add_argument("--no-ui", action="store_true", help="do not translate the gfx UI packages (button/tab labels)")
     a = p.parse_args(argv)
+    no_ui = a.no_ui or bool(os.environ.get("NZQQ_NO_UI")) or (tr.ROOT / "no-ui.txt").exists()
     game = a.game_dir.resolve()
     backup = (a.backup_root or data_root() / "backups").resolve()
     work = (a.work_root or data_root() / "work").resolve()
@@ -356,9 +357,9 @@ def main(argv=None):
             return 1
     try:
         if a.command == "install":
-            return do_install(game, backup, work, a.verbose, ui=not a.no_ui)
+            return do_install(game, backup, work, a.verbose, ui=not no_ui)
         if a.command == "update":
-            return do_update(game, backup, work, a.verbose, ui=not a.no_ui)
+            return do_update(game, backup, work, a.verbose, ui=not no_ui)
         _, left = do_uninstall(game, backup, a.verbose)
         return 1 if left else 0
     except Stop as e:
