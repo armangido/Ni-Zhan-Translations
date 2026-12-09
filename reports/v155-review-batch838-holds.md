@@ -1,0 +1,44 @@
+# v155 batch 838 review holds
+
+All 40 entries remain held pending the evidence below.
+
+- `试炼之塔` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `诡境地宫上` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `诡境地宫下` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `货轮` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `赤色要塞` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `跨海大桥` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `辉光` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the established suit name and whether it is used as a lookup key.
+- `运动馆` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `逆战高校` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `造船厂` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `遗忘之桥` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `邪魅升级版` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / ExchangeItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `采石场` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `重力实验室` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `重庆` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Province selection may be a routing key; trace consumers to prove display-only use.
+- `钟楼广场` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `铸造厂` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `锐锋` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the established suit name and whether it is used as a lookup key.
+- `锦绣街` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `阶下之隔` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `陆行虎鲨_弥厄换肤` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `隐秘工厂` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `雪域迷踪流金` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `雪域迷踪硬核` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `雪山前哨` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `雾都河畔` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `风车小镇` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `香港` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Province selection may be a routing key; trace consumers to prove display-only use.
+- `驭电` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the established suit name and whether it is used as a lookup key.
+- `高原矿区` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `高架桥` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `魔都假日` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `鲸跃沙丘` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `黄金之翼-觉醒` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `黄金朱雀` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `黄金白虎` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `黑暗复活节流金` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `黑暗复活节硬核` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `黑曜壁垒` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `龙魂` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
