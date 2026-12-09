@@ -1,0 +1,172 @@
+"""Install / report / uninstall support for the GFX UI text (button and tab labels).
+
+Players' client files are patched on their own PC; nothing of the game is stored
+in this repo.  The ui-manifest lists the original sha256 of every UI package
+that has translatable text, so a changed (updated) game is never patched.
+"""
+import argparse
+import json
+import mmap
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import nzqq_tr as tr  # noqa: E402
+import transactions  # noqa: E402
+import ui_package  # noqa: E402
+import upk_protected  # noqa: E402
+
+UI_DIR = "CookedPC/UI"
+PART = "UI"
+WIDE_RATIO = 2.0
+
+
+def manifest_path(version):
+    return tr.ROOT / "versions" / version / "ui-manifest.json"
+
+
+def short_overrides():
+    p = tr.ROOT / "overrides" / "ui-short.json"
+    return tr.load(p) if p.is_file() else {}
+
+
+def make_translate(glossary=None):
+    """Exact-match translator (surrounding whitespace is kept)."""
+    glossary = tr.dictionary()[0] if glossary is None else glossary
+    short = short_overrides()
+
+    def translate(text):
+        core = text.strip()
+        if not core:
+            return None
+        eng = short.get(core) or glossary.get(core)
+        if not isinstance(eng, str) or not eng or "\0" in eng or eng == core:
+            return None
+        return text[:len(text) - len(text.lstrip())] + eng + text[len(text.rstrip()):]
+    return translate
+
+
+def ui_files(game):
+    base = Path(game) / UI_DIR
+    return sorted(p for p in base.rglob("*.upk") if p.is_file() and not p.is_symlink())
+
+
+def patch_file(path, translate):
+    raw = path.read_bytes()
+    if not upk_protected.is_protected(raw[:4]):
+        raise upk_protected.Unsupported("not a protected package")
+    new, report = ui_package.patch_package(raw, translate)
+    return raw, new, report
+
+
+def verify(raw, new, report):
+    """Re-scan the output: structure parses and every replacement is present."""
+    upk_protected.parse(new)
+    if new[8:125] != raw[8:125] or new[-128:] != raw[-128:] or new[:8] != raw[:8]:
+        raise ValueError("protected header/footer changed")
+    again, rep2 = ui_package.patch_package(new, lambda t: None)
+    if again != new:
+        raise ValueError("re-scan is not stable")
+    seen = {e["index"]: set(e["seen"]) for e in rep2["exports"]}
+    for e in report["exports"]:
+        for _kind, _old, eng in e["edits"]:
+            if eng not in seen.get(e["index"], ()):
+                raise ValueError("English text missing after rewrite in export %s: %r" % (e["export"], eng))
+
+
+def width_report(report, rel):
+    rows = []
+    for e in report["exports"]:
+        for kind, old, new in e["edits"]:
+            ratio = len(new.strip()) / max(len(old.strip()), 1)
+            rows.append({"package": rel, "export": e["export"], "kind": kind, "source": old, "english": new,
+                         "chars": [len(old.strip()), len(new.strip())], "ratio": round(ratio, 2),
+                         "wide": ratio > WIDE_RATIO, "short": None})
+    return rows
+
+
+def build_manifest(game, version, out_report=None):
+    translate = make_translate()
+    files, rows, skipped = {}, [], []
+    for p in ui_files(game):
+        rel = p.relative_to(game).as_posix()
+        try:
+            raw, new, report = patch_file(p, translate)
+        except upk_protected.Unsupported as e:
+            skipped.append({"file": rel, "reason": str(e)}); continue
+        if new == raw:
+            continue
+        verify(raw, new, report)
+        files[rel] = {"size": len(raw), "sha256": tr.digest(raw), "edits": sum(len(e["edits"]) for e in report["exports"])}
+        rows += width_report(report, rel)
+        for e in report["exports"]:
+            for s in e["skipped"]:
+                skipped.append({"file": rel, "export": e["export"], "reason": s[2], "text": s[1]})
+    manifest = {"schema": 1, "version": version, "files": files}
+    if out_report:
+        tr.save(out_report, {"wide": [r for r in rows if r["wide"]], "all": rows, "skipped": skipped})
+    return manifest, rows
+
+
+# ------------------------------------------------------------------ install
+def plan(game, version, backup_root, translate=None, log=print):
+    """-> (plan items for transactions.apply_plan, messages).  Never raises for one bad file."""
+    mp = manifest_path(version)
+    if not mp.is_file():
+        return [], ["no UI manifest for this version"]
+    manifest = tr.load(mp)
+    translate = translate or make_translate()
+    prev = {}
+    for _stamp, d, lg in transactions._logs(backup_root, tr):
+        if lg.get("state") in ("installed", "partial-uninstall"):
+            for rel, e in lg["files"].items():
+                prev.setdefault(rel, []).append((d, e))
+    items, msgs = [], []
+    for rel, ref in sorted(manifest["files"].items()):
+        path = tr.safe_path(game, rel)
+        if not path.is_file():
+            msgs.append("skipped %s: file not found" % rel); continue
+        raw = path.read_bytes()
+        cur = tr.digest(raw)
+        if cur != ref["sha256"]:
+            mine = any(e["installed_sha256"] == cur for _d, e in prev.get(rel, []))
+            msgs.append("%s %s" % ("already patched:" if mine else "skipped (game file differs from the supported version):", rel))
+            continue
+        try:
+            new, report = ui_package.patch_package(raw, translate)
+            verify(raw, new, report)
+        except (ValueError, upk_protected.Unsupported) as e:
+            msgs.append("skipped %s: %s" % (rel, e)); continue
+        if new == raw:
+            continue
+        items.append({"rel": rel, "state": "original", "data": new, "original_sha256": ref["sha256"],
+                      "installed_sha256": tr.digest(new), "size": len(new), "backup": None})
+    return items, msgs
+
+
+def install(game, version, backup_root, apply=True):
+    items, msgs = plan(game, version, backup_root)
+    if not items:
+        return 0, msgs
+    res = transactions.apply_plan(game, version, items, backup_root, tr, apply=apply)
+    return (len(items) if res["applied"] else 0), msgs
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description="UI (gfx) text tools")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    m = sub.add_parser("manifest", help="build versions/<v>/ui-manifest.json + width report from a game dir")
+    m.add_argument("--game-dir", type=Path, required=True)
+    m.add_argument("--version", required=True)
+    m.add_argument("--report", type=Path, required=True, help="outside the repo/game dir")
+    a = p.parse_args(argv)
+    if a.cmd == "manifest":
+        manifest, rows = build_manifest(a.game_dir.resolve(), a.version, a.report)
+        tr.save(manifest_path(a.version), manifest)
+        print(json.dumps({"files": len(manifest["files"]), "edits": len(rows),
+                          "wide": sum(r["wide"] for r in rows)}))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

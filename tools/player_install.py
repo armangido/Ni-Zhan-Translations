@@ -37,7 +37,7 @@ if os.name == "nt":  # the stock encoder needs OpenSSL, which Windows lacks
 STATE_NAME = "player-install.json"
 UNSUPPORTED = ("This game version is not supported yet. Please wait for an update of this "
                "translation repo (run update.bat later). Nothing was changed.")
-PARTS = ("TGame", "Engine")
+PARTS = ("TGame", "Engine", "UI")   # UI = gfx text inside CookedPC/UI/*.upk (opt-out: --no-ui)
 
 
 class Stop(Exception):
@@ -82,7 +82,7 @@ def supported_versions():
 
 
 def part_dirs(game):
-    return {"TGame": game, "Engine": game.parent / "Engine"}
+    return {"TGame": game, "Engine": game.parent / "Engine", "UI": game}
 
 
 def installed_hashes(backup_root):
@@ -189,6 +189,8 @@ def build(game, version, work_root, verbose):
     package = work / "package"
     counts = {}
     for part, root in part_dirs(game).items():
+        if part == "UI":
+            continue
         ref = tr.ROOT / "versions" / version / ("manifest.json" if part == "TGame" else "engine-f4-source-manifest.json")
         export = work / "export" / part
         staged = work / "staged" / part
@@ -213,7 +215,7 @@ def installed_count(res):
     return sum(1 for r in res.values() for p in r["plan"] if p["state"] != "already-installed")
 
 
-def do_install(game, backup_root, work_root, verbose, repo_info=None):
+def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True):
     info = detect(game, backup_root)
     version = info["version"]
     digest = content_digest(version)
@@ -234,6 +236,7 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None):
     if rc:
         raise Stop("Install failed; nothing was changed.")
     n = sum(counts.values())
+    ui_note = install_ui(game, version, backup_root, verbose) if ui else None
     inc = incoming_mod.summary(incoming_mod.load_all(tr, version))
     tr.save(backup_root / STATE_NAME, {
         "schema": 1, "state": "installed", "version": version, "commit": repo_commit(),
@@ -241,7 +244,23 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None):
         "time": datetime.datetime.now(datetime.timezone.utc).isoformat()})
     shutil.rmtree(work, ignore_errors=True)
     say("English installed: %d files. To undo run uninstall.bat" % n)
+    if ui_note is not None:
+        say(ui_note)
     return 0
+
+
+def install_ui(game, version, backup_root, verbose):
+    """Button/tab labels inside the protected UI packages.  Never fails the main install."""
+    try:
+        import ui_install
+        say("Translating button and tab labels in the UI packages (large files, please wait)...")
+        n, msgs = ui_install.install(game, version, backup_root / "UI")
+        if verbose or n == 0:
+            for m in msgs:
+                say("  " + m)
+        return "UI labels: %d packages translated (disable with --no-ui, undo with uninstall.bat)." % n
+    except Exception as e:  # noqa: BLE001 - the F4 text is already installed and valid
+        return "UI labels were NOT installed (%s). The rest of the translation is installed." % e
 
 
 def _install_package(game, version, package, backup_root):
@@ -294,7 +313,7 @@ def do_uninstall(game, backup_root, verbose):
     return restored, left
 
 
-def do_update(game, backup_root, work_root, verbose):
+def do_update(game, backup_root, work_root, verbose, ui=True):
     info = detect_for_update(game, backup_root)
     state = read_state(backup_root)
     if info is not None:
@@ -309,7 +328,7 @@ def do_update(game, backup_root, work_root, verbose):
         raise Stop("The game changed some files after the last install (listed above). They were left "
                    "alone. The game was probably updated: wait until this repo supports the new game "
                    "version, then run install.bat.")
-    return do_install(game, backup_root, work_root, verbose)
+    return do_install(game, backup_root, work_root, verbose, ui=ui)
 
 
 def detect_for_update(game, backup_root):
@@ -326,6 +345,7 @@ def main(argv=None):
     p.add_argument("--backup-root", type=Path)
     p.add_argument("--work-root", type=Path)
     p.add_argument("--verbose", action="store_true")
+    p.add_argument("--no-ui", action="store_true", help="do not translate the gfx UI packages (button/tab labels)")
     a = p.parse_args(argv)
     game = a.game_dir.resolve()
     backup = (a.backup_root or data_root() / "backups").resolve()
@@ -336,9 +356,9 @@ def main(argv=None):
             return 1
     try:
         if a.command == "install":
-            return do_install(game, backup, work, a.verbose)
+            return do_install(game, backup, work, a.verbose, ui=not a.no_ui)
         if a.command == "update":
-            return do_update(game, backup, work, a.verbose)
+            return do_update(game, backup, work, a.verbose, ui=not a.no_ui)
         _, left = do_uninstall(game, backup, a.verbose)
         return 1 if left else 0
     except Stop as e:
