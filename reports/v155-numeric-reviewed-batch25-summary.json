@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 118
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 118,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 118,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "7e37b376bdfaf76652a88835cb7f5be59e16ea3140478cc52e89c39f7e4fcfce",
+  "terms_in_lexicon": 119,
+  "top_comment_counts": {
+    "V技能全图伤害频率": 1,
+    "V键技能能量射线X偏移位置": 1,
+    "yaw旋转": 1,
+    "冲刺减速百分比0.9": 1,
+    "冲刺后摇2.7": 1,
+    "命中伤害降低3%。": 1,
+    "左右前拳攻击后摇": 1,
+    "左键附属射弹--boss基于Z轴命中偏移率": 1,
+    "易伤最大叠加最大比率": 1,
+    "最后一发弓箭的蓄力时间": 1,
+    "正Buff权重": 1,
+    "状态2暴击概率": 1,
+    "状态3暴击概率": 1,
+    "精准射击命中增加右键积攒时长": 1,
+    "轰炸到落石提示出现的时间": 1,
+    "通过射击获取能量后多久可以再次获取": 1,
+    "释放技能的玩家获取的金钱比例80%": 1,
+    "长枪激光切本武器时间": 1,
+    "风法阵boss减速时间": 1,
+    "魅惑减速比例": 1
+  },
+  "total_source_occurrences": 236,
+  "version": "v155"
+}

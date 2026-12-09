@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 94
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 94,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 94,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "5f186bde6a13f1d32331c1ea9ece144cd58cd74f746697e60c517dd63760397b",
+  "terms_in_lexicon": 94,
+  "top_comment_counts": {
+    "1000的钱": 1,
+    "Buff伤害三级": 1,
+    "V小怪幕距离人物的水平距离": 1,
+    "V技能伤害范围-2级": 1,
+    "V技能加血范围-2级": 1,
+    "V技能检测距离": 1,
+    "X键技能伤害冲量": 1,
+    "加金币上限": 1,
+    "右键射弹击退力度": 1,
+    "右键射弹爆炸伤害": 1,
+    "右键攻击对陀螺施加的力": 1,
+    "吸附半径": 1,
+    "周围推力": 1,
+    "射弹发射速度": 1,
+    "小火龙寻敌范围": 1,
+    "毒液腐蚀下可增加最大的护盾值": 1,
+    "自瞄触发距离": 1,
+    "重锤落地的高度": 1,
+    "陨石炸弹发射速度": 1,
+    "骨针飞行速度": 1
+  },
+  "total_source_occurrences": 94,
+  "version": "v155"
+}

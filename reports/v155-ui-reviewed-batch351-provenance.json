@@ -1,0 +1,401 @@
+[
+  {
+    "english": "Lifesteal Gauge",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "吸血槽",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Projectile Gun",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "投射枪",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Attack Vehicle",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "攻击载具",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "New Lobby Background 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "新大厅背景1",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "New Lobby Background 12 (3D)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "新大厅背景12（3D）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "New Lobby Background 13 (3D)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "新大厅背景13（3D）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "New Lobby Background 14 (3D)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "新大厅背景14（3D）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Star Soul Destroyer Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "星魂毁灭者升级道具",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Moon White Bracelet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "月白手环",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Crystal Bracelet - Summer Party",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "水晶手环-夏日派对",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flame Footsteps Effect - Low",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "火焰脚步特效低级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flame Footsteps Effect - High",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "火焰脚步特效高级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Alice-themed z-type Supply Station",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "爱丽丝主题z型补给站",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Special Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "特殊头盔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Special Helmet Skin Version",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "特殊头盔皮肤版",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Cat and Mouse Chest Key",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猫鼠宝箱钥匙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cat and Mouse Mode Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猫鼠模式宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Imperial Seal Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "玉玺碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Coiled Dragon Ring (Unused)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "盘龙指环（弃用）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Divine Wings",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "神翼",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Tech Glasses",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "科技眼镜",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Pure Emerald Serum",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "精纯翡翠剂",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "EXP Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "经验卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Office Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "职场腰带",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Self-Healing Trap",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "自愈陷阱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Chosen Prize Pool Reset Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "自选奖池重置卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Oiran Character (Movement Skill)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "花魁角色（位移技能）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Oiran Character (Death Prevention Skill)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "花魁角色（免死技能）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Oiran Character (Block Skill)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "花魁角色（格挡技能）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Hero Trap - Gold Digger",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄陷阱-掘金者",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Hero Trap - Device Gun",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "英雄陷阱-装置枪",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Huya Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "虎牙背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Insect Wing Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "虫翼背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Supply Station Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "补给站背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Awakening Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "觉醒卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Awakened Taotie",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "觉醒饕餮",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Greed Bracelet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "贪婪手环",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Greed Bracelet Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "贪婪手环碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cyber Knife Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "赛博刀升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Year Bracelet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "跨年手环",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Camouflage Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "迷彩背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Awakening Lion",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "醒狮",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Gold Component",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "金部件",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Iron Component",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "铁部件",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Copper Component",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "铜部件",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Silver Component",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "银部件",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Alita Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "阿丽塔背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Advanced Mechanical Wings",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "高级机械翅膀",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Ghost Festival Mask",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鬼节面具",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Magical Girl Bracelet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "魔法少女手链",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Kun Exclusive Wings",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鲲专属翅膀",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Kun Set Pet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鲲套宠物",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Kun Set Bracelet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鲲套手环",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Bird Beak Mask Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鸟嘴面具碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Golden Konghou Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "黄金箜篌背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dragon Soul Ring Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "龙魂之戒升级道具",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dragon Soul Armor Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "龙魂之铠升级道具",
+    "source_occurrences_in_v155": 2
+  }
+]

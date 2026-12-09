@@ -1,0 +1,436 @@
+[
+  {
+    "english": "-30.0f; Mutation Enhancement Potion mutant skill CD reduction percentage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "-30.0f; 变异增强药剂缩减变异体技能CD百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DashArrowsRainSLOT_00;Charge Arrow Rain slot name",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "DashArrowsRainSLOT_00;冲锋箭雨插槽名",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DashArrowsRainSLOT_01;Charge Arrow Rain slot name",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "DashArrowsRainSLOT_01;冲锋箭雨插槽名",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ENBDT_LifeSpan;Destroy when duration expires",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "ENBDT_LifeSpan;时间到期销毁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ENBDT_Monster;buff destruction type",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "ENBDT_Monster;buff销毁类型",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "ENBDT_None;buff destruction type",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "ENBDT_None;buff销毁类型",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "ENBMOT_DestroyAddBuff;Processing type when buff reaches maximum stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "ENBMOT_DestroyAddBuff;buff叠加到最大层数后的处理类型",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ENBMOT_None;Processing type when buff reaches maximum stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "ENBMOT_None;buff叠加到最大层数后的处理类型",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ENBT_Freeze;New buff type list when maximum stacks require adding a buff",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "ENBT_Freeze;buff最大层数后如果为需要添加buff的类型，则添加新buff的类型列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "E_TRAP_LASERTOWER;(Apocalypse, Zenith, Galaxy)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "E_TRAP_LASERTOWER;（天启、天极、银河）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "E_TRAP_Mortar,;(Destroyer, Annihilator, Rift Spear )",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "E_TRAP_Mortar,;（破坏者、歼灭者、裂空战矛 ）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "E_TRAP_PLASMABATTERY;(Ion Cannon)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "E_TRAP_PLASMABATTERY;（离子炮）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "E_TRAP_RANGER;(Hero Trap)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "E_TRAP_RANGER;（英雄陷阱）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TGAD24BossHoriRobo_AICmd_Action_Attack2;Shovel Ground Scrape;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossHoriRobo_AICmd_Action_Attack2;铲子刮地;",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD24BossHoriRobo_AICmd_Action_ShotCoal;Shoot Coal Balls",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossHoriRobo_AICmd_Action_ShotCoal;喷射煤球",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD25BossDGodServent_AICmd_Action_CrystalWall;Crystal Barrier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD25BossDGodServent_AICmd_Action_CrystalWall;水晶隔离墙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TGAD25BossDGodServent_AICmd_Action_MoonBroken;Shattered Moon Crystal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD25BossDGodServent_AICmd_Action_MoonBroken;碎月陨晶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TGAD26BossBrokenGuard_AICmd_Action_Attack1;Defense rapid fire (knockback basic attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD26BossBrokenGuard_AICmd_Action_Attack1;防御速射(击飞普攻",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD26BossBrokenGuard_AICmd_Action_ShootSparkBomb;Electric Orb Shot",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD26BossBrokenGuard_AICmd_Action_ShootSparkBomb;电光蛋射击",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "TGAD27BossArtificialApostle_AICmd_Action_LaunchLaser; Skill_ 2_Laser Sweep",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD27BossArtificialApostle_AICmd_Action_LaunchLaser; 技能_ 2_激光扫射",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD27BossArtificialApostle_AICmd_Action_PushAttack; Skill_ 4_Charging Punch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD27BossArtificialApostle_AICmd_Action_PushAttack; 技能_ 4_冲拳打击",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD27BossArtificialApostle_AICmd_Action_SweepAttack; Skill_ 8_Arm Sweep",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD27BossArtificialApostle_AICmd_Action_SweepAttack; 技能_ 8_手臂横扫",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD27BossArtificialApostle_AICmd_Action_TrackLaser; Skill_ 5_Tracking Laser",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD27BossArtificialApostle_AICmd_Action_TrackLaser; 技能_ 5_追踪激光",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD28BossApe_AICmd_Action_Chain;Skill 8_Chain Pillars",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossApe_AICmd_Action_Chain;技能8_锁链石柱",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD28BossApe_AICmd_Action_Hit;Skill 4_Boundary Strike",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossApe_AICmd_Action_Hit;技能4_边界打击",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD28BossApe_AICmd_Action_Impact;Skill 7_Great Hammer Impact",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossApe_AICmd_Action_Impact;技能7_巨锤冲击",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD28BossApe_AICmd_Action_JumpHit;Skill 5_Jumping Combo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossApe_AICmd_Action_JumpHit;技能5_跳跃连击",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "TGAD28BossApe_AICmd_Action_Throw;Skill 3_Incendiary Throw",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossApe_AICmd_Action_Throw;技能3_燃烧弹投掷",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD28BossWaniGeneral_AICmd_Action_SawRush;Repeated Chainsaw Rush",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossWaniGeneral_AICmd_Action_SawRush;电锯连冲",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_Shark;Triple Shark Wave",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_Shark;鲨浪三联",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_Shark;Triple Shark Wave;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_Shark;鲨浪三联;",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD32BossMoonGuardianII_AICmd_Action_DraggingRush;Skill 8_Great Scythe Combo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardianII_AICmd_Action_DraggingRush;技能8_巨镰连击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TGAD32BossSunGuardian_AICmd_Action_CrowFury;Golden Crow Fury",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossSunGuardian_AICmd_Action_CrowFury;金乌怒火",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD32BossSunGuardian_AICmd_Action_PuncturingArrow;Cloud-Piercing Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossSunGuardian_AICmd_Action_PuncturingArrow;穿云箭",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD32BossSunGuardian_AICmd_Action_PuncturingArrow_SP;Cloud-Piercing Arrow sp",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossSunGuardian_AICmd_Action_PuncturingArrow_SP;穿云箭sp",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD36BossArbiterTank_AICmd_Action_FlameThrower;Moving Flame",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossArbiterTank_AICmd_Action_FlameThrower;移动烈焰",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD36BossArbiterTank_AICmd_Action_ParticlesOscillation;Particle Oscillation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossArbiterTank_AICmd_Action_ParticlesOscillation;粒子震荡",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD36BossTruncheon_AICmd_Action_DeathRay;Skill [Death Ray]",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossTruncheon_AICmd_Action_DeathRay;技能【死亡射线】",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD36BossTruncheon_AICmd_Action_Fall;Skill [Fall]",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossTruncheon_AICmd_Action_Fall;技能【坠】",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD36BossTruncheon_AICmd_Action_HeavyBob;Form Change - Skill [Heavy Hammer]",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossTruncheon_AICmd_Action_HeavyBob;转形态-技能【重锤】",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD36BossTruncheon_AICmd_Action_Recycle;Form Change - Skill [Prism Retrieval]",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossTruncheon_AICmd_Action_Recycle;转形态-技能【棱晶回收】",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD36BossTruncheon_AICmd_Action_ShurikenBlock;Form Change - Skill [Boomerang]",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossTruncheon_AICmd_Action_ShurikenBlock;转形态-技能【回旋镖】",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD36BossTruncheon_AICmd_Action_SpecialAnnularThrow;Special Ring Shot",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossTruncheon_AICmd_Action_SpecialAnnularThrow;特殊环射",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD38BossTrainMaster_AICmd_Action_Prison;Snake Prison 8",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossTrainMaster_AICmd_Action_Prison;蛇牢8",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD38BossTrainMaster_AICmd_Action_StoneBeam;Petrification Beam 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossTrainMaster_AICmd_Action_StoneBeam;石化光束5",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossErawanShrine_AICmd_Action_Fall;Stone Buddha Drop Strike",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossErawanShrine_AICmd_Action_Fall;石佛坠击",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossErawanShrine_AICmd_Action_Fire;Fire - Flame",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossErawanShrine_AICmd_Action_Fire;火·烈焰",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossErawanShrine_AICmd_Action_Ice;Ice - Flash Freeze",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossErawanShrine_AICmd_Action_Ice;冰·急冻",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossErawanShrine_AICmd_Action_Rock;Rock - Thrust",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossErawanShrine_AICmd_Action_Rock;岩·突刺",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossErawanShrine_AICmd_Action_Rush;Stone Buddha Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossErawanShrine_AICmd_Action_Rush;石佛冲撞",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossErawanShrine_AICmd_Action_Wind;Wind - Tornado",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossErawanShrine_AICmd_Action_Wind;风·龙卷",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossKnight_AICmd_Action_BladeLight;Blade Light Combo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKnight_AICmd_Action_BladeLight;刀光连斩",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossKnight_AICmd_Action_Dash;Dash Single Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKnight_AICmd_Action_Dash;冲刺 单技能",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "TGAD40BossKnight_AICmd_Action_Sweep;Repeated Sweeps",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKnight_AICmd_Action_Sweep;连续横扫",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossYoungKnight_AICmd_Action_ArrowRain;Energy Arrow Rain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossYoungKnight_AICmd_Action_ArrowRain;能量箭雨",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "TGAD40BossYoungKnight_AICmd_Action_BladeArrow;Blade and Bow Combination",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossYoungKnight_AICmd_Action_BladeArrow;刀弓结合",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "TGAD40BossYoungKnight_AICmd_Action_ChargeShot;Charged Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossYoungKnight_AICmd_Action_ChargeShot;蓄力箭",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD40BossYoungKnight_AICmd_Action_Dash;Dash Single Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossYoungKnight_AICmd_Action_Dash;冲刺 单技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TGAD42BossVampireHunter_AICmd_Action_Crossbow;Crossbow Rapid Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD42BossVampireHunter_AICmd_Action_Crossbow;弩箭连射",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD42BossVampireHunter_AICmd_Action_FuryCutter;Combo Slash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD42BossVampireHunter_AICmd_Action_FuryCutter;连斩",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD42BossVampireHunter_AICmd_Action_Hatchet;Hatchet Melee",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD42BossVampireHunter_AICmd_Action_Hatchet;短斧近战",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD42BossVampireHunter_AICmd_Action_LionClaw;Lion Slash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD42BossVampireHunter_AICmd_Action_LionClaw;狮子斩",
+    "source_occurrences_in_v155": 4
+  }
+]

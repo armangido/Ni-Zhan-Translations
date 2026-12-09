@@ -1,0 +1,576 @@
+[
+  {
+    "english": "1;Number of ordinary monsters spawned after clicking a small crystal",
+    "exact_comment_source": "小水晶被点击后生成的小怪数量",
+    "method": "curated_parameter_comment",
+    "source": "1;小水晶被点击后生成的小怪数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Little bat swarm damage frequency",
+    "exact_comment_source": "小蝙蝠群伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "1;小蝙蝠群伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Damage received by little bat swarm when attacked",
+    "exact_comment_source": "小蝙蝠群受到攻击伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1;小蝙蝠群受到攻击伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Minimum little bat swarm count",
+    "exact_comment_source": "小蝙蝠群最小数量",
+    "method": "curated_parameter_comment",
+    "source": "1;小蝙蝠群最小数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Little salamander charge amount every 0.2 seconds",
+    "exact_comment_source": "小蝾螈每0.2秒充能数",
+    "method": "curated_parameter_comment",
+    "source": "1;小蝾螈每0.2秒充能数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Rock projectile petrification duration",
+    "exact_comment_source": "岩石射弹石化时长",
+    "method": "curated_parameter_comment",
+    "source": "1;岩石射弹石化时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Energy gained per left-click",
+    "exact_comment_source": "左击单次加能量",
+    "method": "curated_parameter_comment",
+    "source": "1;左击单次加能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Damage bonus with 1 crystal",
+    "exact_comment_source": "带1个晶石伤害加成",
+    "method": "curated_parameter_comment",
+    "source": "1;带1个晶石伤害加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Time to switch to SMG while shield is active",
+    "exact_comment_source": "开盾状态切到冲锋枪时长",
+    "method": "curated_parameter_comment",
+    "source": "1;开盾状态切到冲锋枪时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Time to switch back to machine gun while shield is active",
+    "exact_comment_source": "开盾状态切回机枪时长",
+    "method": "curated_parameter_comment",
+    "source": "1;开盾状态切回机枪时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Detonation damage check count (single instance)",
+    "exact_comment_source": "引爆伤害判定次数（单次）",
+    "method": "curated_parameter_comment",
+    "source": "1;引爆伤害判定次数（单次）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Current Empress Mark energy gained per monster hit",
+    "exact_comment_source": "当前女帝印记能量每次命中怪增加的值",
+    "method": "curated_parameter_comment",
+    "source": "1;当前女帝印记能量每次命中怪增加的值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Hp recovery interval",
+    "exact_comment_source": "恢复Hp的时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;恢复Hp的时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Recovery tick interval",
+    "exact_comment_source": "恢复每跳间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "1;恢复每跳间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Punch count",
+    "exact_comment_source": "打拳次数",
+    "method": "curated_parameter_comment",
+    "source": "1;打拳次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Time to first warning after skill 4 triggers",
+    "exact_comment_source": "技能4技能触发后首个预警出现时间",
+    "method": "curated_parameter_comment",
+    "source": "1;技能4技能触发后首个预警出现时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Skill cooldown starts counting on activation",
+    "exact_comment_source": "技能cd 开始释放时开始计算",
+    "method": "curated_parameter_comment",
+    "source": "1;技能cd 开始释放时开始计算",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Skill healing interval",
+    "exact_comment_source": "技能回血间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;技能回血间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Energy gained when thrown weapon fires",
+    "exact_comment_source": "投掷武器开火增加能量",
+    "method": "curated_parameter_comment",
+    "source": "1;投掷武器开火增加能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Shield application interval",
+    "exact_comment_source": "护盾添加间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;护盾添加间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Shockwave damage frequency",
+    "exact_comment_source": "振动波伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "1;振动波伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Magazine change speed percentage",
+    "exact_comment_source": "换单速度百分比",
+    "method": "curated_parameter_comment",
+    "source": "1;换单速度百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Space-time shock damage interval",
+    "exact_comment_source": "时空震荡伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;时空震荡伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Maximum penetration",
+    "exact_comment_source": "最大穿透",
+    "method": "curated_parameter_comment",
+    "source": "1;最大穿透",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Cooldown reduced by killing AI",
+    "exact_comment_source": "杀死AI减少的冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "1;杀死AI减少的冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Block duration",
+    "exact_comment_source": "格挡持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;格挡持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Projectile tier slow duration",
+    "exact_comment_source": "档射弹减速时间",
+    "method": "curated_parameter_comment",
+    "source": "1;档射弹减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Airborne enemy check interval",
+    "exact_comment_source": "检测空中敌人的间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "1;检测空中敌人的间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Check interval duration",
+    "exact_comment_source": "检测间隔时长",
+    "method": "curated_parameter_comment",
+    "source": "1;检测间隔时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Secondary ion cluster attack interval",
+    "exact_comment_source": "次级离子团攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;次级离子团攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Shield gained per target hit",
+    "exact_comment_source": "每击中一个目标增加的护盾值",
+    "method": "curated_parameter_comment",
+    "source": "1;每击中一个目标增加的护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Kill value gained per enemy hit",
+    "exact_comment_source": "每次击中敌人增加的杀戮值",
+    "method": "curated_parameter_comment",
+    "source": "1;每次击中敌人增加的杀戮值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Ordinary monsters marked per instance simple",
+    "exact_comment_source": "每次标记的小怪数量简单",
+    "method": "curated_parameter_comment",
+    "source": "1;每次标记的小怪数量简单",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Spawn count per instance",
+    "exact_comment_source": "每次生成数量",
+    "method": "curated_parameter_comment",
+    "source": "1;每次生成数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Time to push poison projectile damage area forward",
+    "exact_comment_source": "毒弹伤害域往前推的时间",
+    "method": "curated_parameter_comment",
+    "source": "1;毒弹伤害域往前推的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Mud Rain active duration (effect)",
+    "exact_comment_source": "泥雨生效持续时间(特效)",
+    "method": "curated_parameter_comment",
+    "source": "1;泥雨生效持续时间(特效)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Delay after slap skill before floating stone group 1 spawns",
+    "exact_comment_source": "浮石1组在拍击技能后多久生成",
+    "method": "curated_parameter_comment",
+    "source": "1;浮石1组在拍击技能后多久生成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Floating stone destruction interval",
+    "exact_comment_source": "浮石销毁间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "1;浮石销毁间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Flame",
+    "exact_comment_source": "火焰",
+    "method": "curated_parameter_comment",
+    "source": "1;火焰",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Flame burn interval",
+    "exact_comment_source": "火焰灼烧间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;火焰灼烧间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Burn damage interval",
+    "exact_comment_source": "灼伤伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;灼伤伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Little salamander charge amount every 0.2 seconds after rage",
+    "exact_comment_source": "狂暴后小蝾螈每0.2秒充能数",
+    "method": "curated_parameter_comment",
+    "source": "1;狂暴后小蝾螈每0.2秒充能数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Player maximum health 50%",
+    "exact_comment_source": "玩家最大血量50%",
+    "method": "curated_parameter_comment",
+    "source": "1;玩家最大血量50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Player healing interval (seconds)",
+    "exact_comment_source": "玩家治疗间隔（秒）",
+    "method": "curated_parameter_comment",
+    "source": "1;玩家治疗间隔（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Electric ring frequency",
+    "exact_comment_source": "电圈频率",
+    "method": "curated_parameter_comment",
+    "source": "1;电圈频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Increase available electromagnetic towers by 1",
+    "exact_comment_source": "电磁塔可用个数增加1个",
+    "method": "curated_parameter_comment",
+    "source": "1;电磁塔可用个数增加1个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Electromagnetic tower stored count -1",
+    "exact_comment_source": "电磁塔存数量-1",
+    "method": "curated_parameter_comment",
+    "source": "1;电磁塔存数量-1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;White screen fade time",
+    "exact_comment_source": "白屏fade时间",
+    "method": "curated_parameter_comment",
+    "source": "1;白屏fade时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Ground slam recovery time",
+    "exact_comment_source": "砸地后摇时间",
+    "method": "curated_parameter_comment",
+    "source": "1;砸地后摇时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Divine Fire damage interval",
+    "exact_comment_source": "神火伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;神火伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Orb accumulation speed 41 stars",
+    "exact_comment_source": "积攒球速度41星",
+    "method": "curated_parameter_comment",
+    "source": "1;积攒球速度41星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Maximum movement speed",
+    "exact_comment_source": "移速最大值",
+    "method": "curated_parameter_comment",
+    "source": "1;移速最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Slow duration caused by air wall explosion",
+    "exact_comment_source": "空气墙爆炸产生的减速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;空气墙爆炸产生的减速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Wall penetration",
+    "exact_comment_source": "穿墙",
+    "method": "curated_parameter_comment",
+    "source": "1;穿墙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Penetration?",
+    "exact_comment_source": "穿透？",
+    "method": "curated_parameter_comment",
+    "source": "1;穿透？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Maximum lunging slash damage attenuation",
+    "exact_comment_source": "突进斩击的伤害衰减最大值",
+    "method": "curated_parameter_comment",
+    "source": "1;突进斩击的伤害衰减最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Waiting period movement speed check interval (seconds)",
+    "exact_comment_source": "等待期移速检测间隔（秒）",
+    "method": "curated_parameter_comment",
+    "source": "1;等待期移速检测间隔（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Repair device update interval",
+    "exact_comment_source": "维修装置更新时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;维修装置更新时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Synergy meteor damage frequency",
+    "exact_comment_source": "联动陨石伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "1;联动陨石伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Interval between energy loss over time",
+    "exact_comment_source": "能量值按时间消失的时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;能量值按时间消失的时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Energy reduced per time-based loss",
+    "exact_comment_source": "能量值按时间消失的每次减少量",
+    "method": "curated_parameter_comment",
+    "source": "1;能量值按时间消失的每次减少量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Energy fragments spawned per instance",
+    "exact_comment_source": "能量碎片每次生成数量",
+    "method": "curated_parameter_comment",
+    "source": "1;能量碎片每次生成数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Energy fragment spawn interval",
+    "exact_comment_source": "能量碎片生成时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;能量碎片生成时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Snake mist damage interval",
+    "exact_comment_source": "蛇雾伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;蛇雾伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Number of breaks required to trigger the easter egg",
+    "exact_comment_source": "被击碎多少次后触发彩蛋",
+    "method": "curated_parameter_comment",
+    "source": "1;被击碎多少次后触发彩蛋",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Common z-axis offset for line-of-sight checks",
+    "exact_comment_source": "视线检测z轴值通用偏移",
+    "method": "curated_parameter_comment",
+    "source": "1;视线检测z轴值通用偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Delay from warning area to damage",
+    "exact_comment_source": "警示区后,出伤害的的延迟",
+    "method": "curated_parameter_comment",
+    "source": "1;警示区后,出伤害的的延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Super V mark maximum stacks",
+    "exact_comment_source": "超V印记最大层数",
+    "method": "curated_parameter_comment",
+    "source": "1;超V印记最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Super V mark gain per second",
+    "exact_comment_source": "超V印记每秒增长",
+    "method": "curated_parameter_comment",
+    "source": "1;超V印记每秒增长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Hook speed",
+    "exact_comment_source": "钩锁速度",
+    "method": "curated_parameter_comment",
+    "source": "1;钩锁速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Hold duration to destroy beacon",
+    "exact_comment_source": "长按销毁信标时间",
+    "method": "curated_parameter_comment",
+    "source": "1;长按销毁信标时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Lightning Wolf attack effect duration",
+    "exact_comment_source": "闪电狼攻击特效持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;闪电狼攻击特效持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Chain lightning slow duration",
+    "exact_comment_source": "闪电链减速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;闪电链减速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Phase one skill cooldown",
+    "exact_comment_source": "阶段一技能CD时间",
+    "method": "curated_parameter_comment",
+    "source": "1;阶段一技能CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Phase two form one skill cooldown",
+    "exact_comment_source": "阶段二形态一技能CD时间",
+    "method": "curated_parameter_comment",
+    "source": "1;阶段二形态一技能CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Phase two form two skill cooldown",
+    "exact_comment_source": "阶段二形态二技能CD时间",
+    "method": "curated_parameter_comment",
+    "source": "1;阶段二形态二技能CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Hidden duration",
+    "exact_comment_source": "隐藏时间",
+    "method": "curated_parameter_comment",
+    "source": "1;隐藏时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Snowman destruction delay after enemy collision",
+    "exact_comment_source": "雪人被敌人碰撞后延迟销毁时间",
+    "method": "curated_parameter_comment",
+    "source": "1;雪人被敌人碰撞后延迟销毁时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Required stacks",
+    "exact_comment_source": "需要的叠加层数",
+    "method": "curated_parameter_comment",
+    "source": "1;需要的叠加层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Additional maximum bullet cap",
+    "exact_comment_source": "额外增加的最大子弹上限",
+    "method": "curated_parameter_comment",
+    "source": "1;额外增加的最大子弹上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Advanced wingman attack interval",
+    "exact_comment_source": "高级僚机攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;高级僚机攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Black hole damage-over-time interval",
+    "exact_comment_source": "黑洞持续伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;黑洞持续伤害间隔",
+    "source_occurrences_in_v155": 1
+  }
+]

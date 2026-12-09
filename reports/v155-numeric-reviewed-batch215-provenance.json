@@ -1,0 +1,471 @@
+[
+  {
+    "english": "0.05;Interval between projectiles",
+    "exact_comment_source": "每个射弹之间间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.05;每个射弹之间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Additional damage reduction per player",
+    "exact_comment_source": "每个玩家额外增加的减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.05;每个玩家额外增加的减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Additional attack bonus per player",
+    "exact_comment_source": "每个玩家额外增加的攻击力加成",
+    "method": "curated_parameter_comment",
+    "source": "0.05;每个玩家额外增加的攻击力加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Movement speed increase % per stack",
+    "exact_comment_source": "每层增加移速%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;每层增加移速%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Damage increase percentage per shot",
+    "exact_comment_source": "每次开火伤害增加百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;每次开火伤害增加百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Electromagnetic pulse damage increased by 5%",
+    "exact_comment_source": "电磁脉冲伤害提升5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;电磁脉冲伤害提升5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Passive damage increase ratio per stack",
+    "exact_comment_source": "被动单层增伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.05;被动单层增伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Melee weapon damage scale",
+    "exact_comment_source": "近战武器伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.05;近战武器伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.06;Damage increase from 2 cores",
+    "exact_comment_source": "2个核心增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.06;2个核心增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.06;Damage increase ratio (second stack increases by 6%)",
+    "exact_comment_source": "增加的伤害比率（第二层增加6%）",
+    "method": "curated_parameter_comment",
+    "source": "0.06;增加的伤害比率（第二层增加6%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.06;Movement speed increase applied to self",
+    "exact_comment_source": "自己给自己增加的移速",
+    "method": "curated_parameter_comment",
+    "source": "0.06;自己给自己增加的移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.06;Turn speed scale",
+    "exact_comment_source": "转身速度缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.06;转身速度缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.071;Demon form firing interval",
+    "exact_comment_source": "恶魔形态开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.071;恶魔形态开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.07;Damage increase value",
+    "exact_comment_source": "增伤数值",
+    "method": "curated_parameter_comment",
+    "source": "0.07;增伤数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.07;Damage increase value 7%",
+    "exact_comment_source": "增伤数值7%",
+    "method": "curated_parameter_comment",
+    "source": "0.07;增伤数值7%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.07;Movement speed reduction",
+    "exact_comment_source": "移动速度降低值",
+    "method": "curated_parameter_comment",
+    "source": "0.07;移动速度降低值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Right-click continuous firing interval s",
+    "exact_comment_source": "右键连续发射间隔时间s",
+    "method": "curated_parameter_comment",
+    "source": "0.08;右键连续发射间隔时间s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Skill damage increase",
+    "exact_comment_source": "技能增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.08;技能增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Critical damage increase %",
+    "exact_comment_source": "暴击伤害提升%",
+    "method": "curated_parameter_comment",
+    "source": "0.08;暴击伤害提升%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Critical damage increase ratio upgrade",
+    "exact_comment_source": "暴击伤害提升比例升级",
+    "method": "curated_parameter_comment",
+    "source": "0.08;暴击伤害提升比例升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Maximum movement spread",
+    "exact_comment_source": "移动散发最大值",
+    "method": "curated_parameter_comment",
+    "source": "0.08;移动散发最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.09;Damage increase from 3 cores",
+    "exact_comment_source": "3个核心增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.09;3个核心增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.0;Boomerang gravity scale",
+    "exact_comment_source": "回旋镖重力缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.0;回旋镖重力缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.0;Chance to draw 5 pieces of cheese",
+    "exact_comment_source": "抽中5个奶酪的概率",
+    "method": "curated_parameter_comment",
+    "source": "0.0;抽中5个奶酪的概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.10;//Blink damage reduction debuff",
+    "exact_comment_source": "闪现伤害衰减debuff",
+    "method": "curated_parameter_comment",
+    "source": "0.10;//闪现伤害衰减debuff",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.11;Magic circle reduction minimum",
+    "exact_comment_source": "法阵减少下限",
+    "method": "curated_parameter_comment",
+    "source": "0.11;法阵减少下限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.11;Magic circle base damage increase",
+    "exact_comment_source": "法阵基础增伤值",
+    "method": "curated_parameter_comment",
+    "source": "0.11;法阵基础增伤值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.11;Total gold coefficient (health/9)",
+    "exact_comment_source": "金币总量系数（血量/9）",
+    "method": "curated_parameter_comment",
+    "source": "0.11;金币总量系数（血量/9）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Damage increase from 4 cores",
+    "exact_comment_source": "4个核心增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.12;4个核心增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Character base damage increase",
+    "exact_comment_source": "人物基础增伤值",
+    "method": "curated_parameter_comment",
+    "source": "0.12;人物基础增伤值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Talent 5 divine beast damage bonus",
+    "exact_comment_source": "天赋5神兽伤害加成",
+    "method": "curated_parameter_comment",
+    "source": "0.12;天赋5神兽伤害加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Damage increase per passive stack",
+    "exact_comment_source": "每层被动对应增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.12;每层被动对应增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.14;Talent 4 divine beast frequency bonus",
+    "exact_comment_source": "天赋4神兽频率加成",
+    "method": "curated_parameter_comment",
+    "source": "0.14;天赋4神兽频率加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;//Slow percentage for one stack",
+    "exact_comment_source": "一层减速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.15;//一层减速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;//Slow percentage for one stack_single",
+    "exact_comment_source": "一层减速百分比_单一",
+    "method": "curated_parameter_comment",
+    "source": "0.15;//一层减速百分比_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Movement speed tier 2",
+    "exact_comment_source": "2档移速",
+    "method": "curated_parameter_comment",
+    "source": "0.15;2档移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Damage increase from 5 cores",
+    "exact_comment_source": "5个核心增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.15;5个核心增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;V skill monster assimilation chance",
+    "exact_comment_source": "V技能同化怪物概率",
+    "method": "curated_parameter_comment",
+    "source": "0.15;V技能同化怪物概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Level two movement speed increase",
+    "exact_comment_source": "二级增加移速",
+    "method": "curated_parameter_comment",
+    "source": "0.15;二级增加移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Freeze trigger chance",
+    "exact_comment_source": "冻结触发概率",
+    "method": "curated_parameter_comment",
+    "source": "0.15;冻结触发概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Damage reduction ratio",
+    "exact_comment_source": "减伤比率",
+    "method": "curated_parameter_comment",
+    "source": "0.15;减伤比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Additional slow effect after stacking",
+    "exact_comment_source": "叠加后增加的减速效果",
+    "method": "curated_parameter_comment",
+    "source": "0.15;叠加后增加的减速效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Attack increase 3",
+    "exact_comment_source": "增加的攻击力3",
+    "method": "curated_parameter_comment",
+    "source": "0.15;增加的攻击力3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Greatsword tower defense damage scale",
+    "exact_comment_source": "巨剑塔防伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.15;巨剑塔防伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Skill 1 interval between laser shots",
+    "exact_comment_source": "技能1每发激光发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.15;技能1每发激光发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Attack bonus ratio",
+    "exact_comment_source": "攻击力加成比率",
+    "method": "curated_parameter_comment",
+    "source": "0.15;攻击力加成比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Health requirement for state transition",
+    "exact_comment_source": "状态转换的血量要求",
+    "method": "curated_parameter_comment",
+    "source": "0.15;状态转换的血量要求",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Passive chance to paralyze monsters",
+    "exact_comment_source": "被动麻痹怪物的概率",
+    "method": "curated_parameter_comment",
+    "source": "0.15;被动麻痹怪物的概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.16;Movement speed increase ratio_upgrade",
+    "exact_comment_source": "移动速度提升比例_升级",
+    "method": "curated_parameter_comment",
+    "source": "0.16;移动速度提升比例_升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.18;//x increase per update",
+    "exact_comment_source": "每次更新增长的x值",
+    "method": "curated_parameter_comment",
+    "source": "0.18;//每次更新增长的x值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.19;Talent 4 divine beast frequency reduction",
+    "exact_comment_source": "天赋4神兽频率降低",
+    "method": "curated_parameter_comment",
+    "source": "0.19;天赋4神兽频率降低",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;         //Body damage hitbox damage interval",
+    "exact_comment_source": "身体伤害盒伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;         //身体伤害盒伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;   //Intermediate missile damage interval",
+    "exact_comment_source": "中级导弹伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;   //中级导弹伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;   //Basic shell damage interval",
+    "exact_comment_source": "初级炮弹伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;   //初级炮弹伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;   //Advanced missile damage interval",
+    "exact_comment_source": "高级导弹伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;   //高级导弹伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1; //Weak point damage cooldown",
+    "exact_comment_source": "弱点受伤cd",
+    "method": "curated_parameter_comment",
+    "source": "0.1; //弱点受伤cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1; Knockback and stun effect chance",
+    "exact_comment_source": "击退和眩晕效果的几率",
+    "method": "curated_parameter_comment",
+    "source": "0.1; 击退和眩晕效果的几率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1; Frequency of pushing the poison projectile damage area forward",
+    "exact_comment_source": "毒弹伤害域往前推的频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1; 毒弹伤害域往前推的频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1; Laser damage frequency",
+    "exact_comment_source": "激光伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1; 激光伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;/// Second-stage damage interval",
+    "exact_comment_source": "/ 二段伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;/// 二段伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;/// Skill damage check interval (seconds)",
+    "exact_comment_source": "/ 技能伤害检测间隔（秒）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;/// 技能伤害检测间隔（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Charge damage frequency",
+    "exact_comment_source": "冲锋伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//冲锋伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Check interval",
+    "exact_comment_source": "判定间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//判定间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Interval between bullets fired",
+    "exact_comment_source": "发射子弹间隙时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//发射子弹间隙时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Damage reduction multiplier when the shell transfers the stress state",
+    "exact_comment_source": "外壳传递应激状态减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//外壳传递应激状态减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Health conversion ratio when the weak point is damaged",
+    "exact_comment_source": "弱点受伤的血量转换比",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//弱点受伤的血量转换比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Shield damage frequency",
+    "exact_comment_source": "护盾伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//护盾伤害频率",
+    "source_occurrences_in_v155": 1
+  }
+]

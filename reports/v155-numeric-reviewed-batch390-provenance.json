@@ -1,0 +1,121 @@
+[
+  {
+    "english": "-0.5;Change to initial magazine percentage, positive or negative; 50%=0.5",
+    "exact_comment_source": "改变的前置弹夹百分比，可正可负，50%=0.5",
+    "method": "curated_parameter_comment",
+    "source": "-0.5;改变的前置弹夹百分比，可正可负，50%=0.5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.25;(Pet bonus) Initial speed bonus rate for nematodes spawned by right-click egg explosion",
+    "exact_comment_source": "( 宠物加成的 )右键虫卵爆炸时产生线虫的初始速度大小加成率",
+    "method": "curated_parameter_comment",
+    "source": "0.25;( 宠物加成的 )右键虫卵爆炸时产生线虫的初始速度大小加成率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.4;Magnetic storm slash right-click healing percentage and fixed value",
+    "exact_comment_source": "磁暴斩击右键回血数值百分比与固定值",
+    "method": "curated_parameter_comment",
+    "source": "0.4;磁暴斩击右键回血数值百分比与固定值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;(Pet bonus) Right-click egg explosion damage bonus rate",
+    "exact_comment_source": "( 宠物加成的 )右键虫卵爆炸伤害加成率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;( 宠物加成的 )右键虫卵爆炸伤害加成率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;(Character bonus) Spore infection detection radius increase ratio",
+    "exact_comment_source": "( 角色加成的 )孢子传染检测半径扩大比率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;( 角色加成的 )孢子传染检测半径扩大比率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0;1 applies the second set of AdjustWeaponProperties and AdjustSpecialWeaponProperties",
+    "exact_comment_source": "1为应用第二套AdjustWeaponProperties和AdjustSpecialWeaponProperties",
+    "method": "curated_parameter_comment",
+    "source": "0;1为应用第二套AdjustWeaponProperties和AdjustSpecialWeaponProperties",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Damage value corresponding to dog hit fire rate per 0.1s",
+    "exact_comment_source": "狗受击每0.1s射速对应伤害值",
+    "method": "curated_parameter_comment",
+    "source": "10;狗受击每0.1s射速对应伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "14;//Boss battle skill trigger times in easy normal hard hell order",
+    "exact_comment_source": "boss战技能触发时间 依次为easy normal hard hell",
+    "method": "curated_parameter_comment",
+    "source": "14;//boss战技能触发时间 依次为easy normal hard hell",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;1 applies the second set of AdjustWeaponProperties and AdjustSpecialWeaponProperties",
+    "exact_comment_source": "1为应用第二套AdjustWeaponProperties和AdjustSpecialWeaponProperties",
+    "method": "curated_parameter_comment",
+    "source": "1;1为应用第二套AdjustWeaponProperties和AdjustSpecialWeaponProperties",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Additional warrior explosion damage during synergy, scales with level",
+    "exact_comment_source": "联动时追加的侠客的爆炸伤害,会与等级的挂钩",
+    "method": "curated_parameter_comment",
+    "source": "2000;联动时追加的侠客的爆炸伤害,会与等级的挂钩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Additional attack damage, scales with level = 8000+2000*n^(1/2)",
+    "exact_comment_source": "追加的攻击伤害,会与等级的挂钩=8000+2000*n^(1/2)",
+    "method": "curated_parameter_comment",
+    "source": "2000;追加的攻击伤害,会与等级的挂钩=8000+2000*n^(1/2)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Additional warrior explosion damage during synergy, scales with level",
+    "exact_comment_source": "联动时追加的侠客的爆炸伤害,会与等级的挂钩",
+    "method": "curated_parameter_comment",
+    "source": "4000;联动时追加的侠客的爆炸伤害,会与等级的挂钩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Distance from the character forward to the active wave target (turning algorithm may place it slightly farther away)",
+    "exact_comment_source": "主动波目标地点离人物前方的距离（由于转向算法，会导致有一点点偏差，会远一点）",
+    "method": "curated_parameter_comment",
+    "source": "600;主动波目标地点离人物前方的距离（由于转向算法，会导致有一点点偏差，会远一点）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7000;Additional attack damage, scales with level = 8000+2000*n^(1/2)",
+    "exact_comment_source": "追加的攻击伤害,会与等级的挂钩=8000+2000*n^(1/2)",
+    "method": "curated_parameter_comment",
+    "source": "7000;追加的攻击伤害,会与等级的挂钩=8000+2000*n^(1/2)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;//Boss battle skill trigger times in easy normal hard hell order",
+    "exact_comment_source": "boss战技能触发时间 依次为easy normal hard hell",
+    "method": "curated_parameter_comment",
+    "source": "7;//boss战技能触发时间 依次为easy normal hard hell",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Distance from the character forward to the active wave target (turning algorithm may place it slightly farther away)",
+    "exact_comment_source": "主动波目标地点离人物前方的距离（由于转向算法，会导致有一点点偏差，会远一点）",
+    "method": "curated_parameter_comment",
+    "source": "800;主动波目标地点离人物前方的距离（由于转向算法，会导致有一点点偏差，会远一点）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;Magnetic storm slash right-click healing percentage and fixed value",
+    "exact_comment_source": "磁暴斩击右键回血数值百分比与固定值",
+    "method": "curated_parameter_comment",
+    "source": "80;磁暴斩击右键回血数值百分比与固定值",
+    "source_occurrences_in_v155": 1
+  }
+]

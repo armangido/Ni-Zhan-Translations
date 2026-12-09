@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 76
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 76,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 76,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "92629bbb111b27adfa7864c8cb8515dad368f67391bd1b81e9b53a45db359f21",
+  "terms_in_lexicon": 76,
+  "top_comment_counts": {
+    "2级头盔系数": 1,
+    "V技能延后多久隐藏常驻特效": 1,
+    "一阶段减伤倍率": 1,
+    "中毒减速比例": 1,
+    "伤害提升比例": 1,
+    "伤害间隔  象牙横扫": 1,
+    "伤害降低百分比": 1,
+    "冻结期间对寒冰系射弹的伤害加成_单一": 1,
+    "击破两个弱点时减伤比例": 1,
+    "变形后右键开火间隔": 1,
+    "右键射弹受重力影响": 1,
+    "地面减伤": 1,
+    "地面摘星前摇时间，用于匹配动作": 1,
+    "左键A套蓄力时间上限": 1,
+    "左键第一下延时": 1,
+    "斩杀血量百分比阈值(猎场)": 1,
+    "第一张为10 第二张为3": 1,
+    "第一张为10 第二张为5": 1,
+    "触发大招血量": 1,
+    "震慑减速到比例": 1
+  },
+  "total_source_occurrences": 76,
+  "version": "v155"
+}

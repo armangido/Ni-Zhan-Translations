@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 85
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 85,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 85,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "c6495aea071ebdee3641327f9482084c9a2efac16de3238db692524c497977b1",
+  "terms_in_lexicon": 85,
+  "top_comment_counts": {
+    "影子存在5s需要的能量值": 1,
+    "技能持续时间，需要与变身持续时间一致": 1,
+    "护盾概率80%": 1,
+    "搜寻敌人的数量": 1,
+    "搜寻敌人的数量上限": 1,
+    "最大层次时的伤害值奖励": 1,
+    "机械充能触发间隔": 1,
+    "每关结束后加的能量值": 1,
+    "每秒恢复血量": 1,
+    "每秒能量下降值": 1,
+    "没打着给主武器大招回能量": 1,
+    "浮游炮cd时间": 1,
+    "炎球生成初始位置": 1,
+    "狂暴时长": 1,
+    "玩家每次治疗量": 1,
+    "相机向右偏移最大数值": 1,
+    "石化": 1,
+    "磁暴斩击左键回血数值固定值": 1,
+    "磁暴特效显示时的能量点数": 1,
+    "积攒一个右键的时间": 1
+  },
+  "total_source_occurrences": 85,
+  "version": "v155"
+}

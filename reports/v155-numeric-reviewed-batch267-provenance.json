@@ -1,0 +1,443 @@
+[
+  {
+    "english": "299;Chibi Zombie Nurse Doll Backpack starting health cap increase in Zombie Hunt mode",
+    "exact_comment_source": "Q版僵尸护士玩偶背包 猎场模式初始血量上限增加的值",
+    "method": "curated_parameter_comment",
+    "source": "299;Q版僵尸护士玩偶背包 猎场模式初始血量上限增加的值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;// Duration of EMP effect applied to traps by Shadow Clone skill",
+    "exact_comment_source": "影分身技能对陷阱造成EMP效果的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;// 影分身技能对陷阱造成EMP效果的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;// Infections blocked by immunity buff from infection prevention mechanism",
+    "exact_comment_source": "感染预防机制获取的免疫buff可免疫感染次数",
+    "method": "curated_parameter_comment",
+    "source": "2;// 感染预防机制获取的免疫buff可免疫感染次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Delayed fire appearance times, last is end time",
+    "exact_comment_source": "火延迟出现时间 最后一个是结束时间",
+    "method": "curated_parameter_comment",
+    "source": "2;//火延迟出现时间 最后一个是结束时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Corrosion tier two_maximum penetrations (explodes after penetrating 1 enemy)",
+    "exact_comment_source": "腐蚀二费_最大穿透数（穿透1个敌人后爆炸）",
+    "method": "curated_parameter_comment",
+    "source": "2;//腐蚀二费_最大穿透数（穿透1个敌人后爆炸）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Offsets configurable per firing count tier; total camera offsets configurable 4*2=8",
+    "exact_comment_source": "这个决定了每一档开火次数可以配几个偏移，最终摄像机偏移可以配 4*2=8个",
+    "method": "curated_parameter_comment",
+    "source": "2;//这个决定了每一档开火次数可以配几个偏移，最终摄像机偏移可以配 4*2=8个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Spread angles configurable per firing count tier; total spread angles configurable 3*2=6",
+    "exact_comment_source": "这个决定了每一档开火次数可以配几个散射角，最终散射角可以配 3*2=6个",
+    "method": "curated_parameter_comment",
+    "source": "2;//这个决定了每一档开火次数可以配几个散射角，最终散射角可以配 3*2=6个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Spread angles configurable per firing count tier; total spread angles configurable 4*2=8",
+    "exact_comment_source": "这个决定了每一档开火次数可以配几个散射角，最终散射角可以配 4*2=8个",
+    "method": "curated_parameter_comment",
+    "source": "2;//这个决定了每一档开火次数可以配几个散射角，最终散射角可以配 4*2=8个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Effect display delay after lightning appears (for central Overload visuals)",
+    "exact_comment_source": "闪电出现后特效显示延迟（为了中心过载表现）",
+    "method": "curated_parameter_comment",
+    "source": "2;//闪电出现后特效显示延迟（为了中心过载表现）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Multiple of original (all attack intervals are divided by this number)",
+    "exact_comment_source": "原来的多少倍（实际上会把各种攻击间隔全除这个数）",
+    "method": "curated_parameter_comment",
+    "source": "2;原来的多少倍（实际上会把各种攻击间隔全除这个数）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Right-click dash cooldown increased by 5s, unaffected inside electromagnetic field",
+    "exact_comment_source": "右键冲刺CD增加5s电磁领域内不受影响",
+    "method": "curated_parameter_comment",
+    "source": "2;右键冲刺CD增加5s电磁领域内不受影响",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Maximum radius of underwater damage-over-time area (100 = 1)",
+    "exact_comment_source": "水中持续伤害域的最大半径(100 = 1)",
+    "method": "curated_parameter_comment",
+    "source": "2;水中持续伤害域的最大半径(100 = 1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3.5;//Maximum auto-aim trigger angle",
+    "exact_comment_source": "自瞄触发最大角度（多少角度开始触发自瞄）",
+    "method": "curated_parameter_comment",
+    "source": "3.5;//自瞄触发最大角度（多少角度开始触发自瞄）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0;Second-stage V (Sacrifice) prevents healing for 30 seconds, grants a healing skill for 30 seconds (Real Man time)",
+    "exact_comment_source": "二段V(献祭)30秒内无法回血、30秒获得回血技能(真男人时间)",
+    "method": "curated_parameter_comment",
+    "source": "30.0;二段V(献祭)30秒内无法回血、30秒获得回血技能(真男人时间)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;//Lightning tier one_ricochet trajectory height",
+    "exact_comment_source": "雷一费_跳射抛物线高度",
+    "method": "curated_parameter_comment",
+    "source": "300.0;//雷一费_跳射抛物线高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0;//Lightning tier three_ricochet trajectory height",
+    "exact_comment_source": "雷三费_跳射抛物线高度",
+    "method": "curated_parameter_comment",
+    "source": "300.0;//雷三费_跳射抛物线高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000.0;Magnetic Storm Slash ray trap detection distance",
+    "exact_comment_source": "磁暴斩击射线检测陷阱的距离",
+    "method": "curated_parameter_comment",
+    "source": "3000.0;磁暴斩击射线检测陷阱的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;// V key damage per instance",
+    "exact_comment_source": "V键单次伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;// V键单次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Light tier one_projectile damage",
+    "exact_comment_source": "光一费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;//光一费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Light tier two_projectile maximum speed",
+    "exact_comment_source": "光二费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//光二费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Light tier two_projectile initial flight speed",
+    "exact_comment_source": "光二费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//光二费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Frost tier one_projectile damage",
+    "exact_comment_source": "冰霜一费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "3000;//冰霜一费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Frost tier two_projectile maximum speed",
+    "exact_comment_source": "冰霜二费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//冰霜二费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Frost tier two_projectile initial flight speed",
+    "exact_comment_source": "冰霜二费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//冰霜二费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Right-click skill anchor projectile maximum speed",
+    "exact_comment_source": "右键技能 船锚射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//右键技能 船锚射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Right-click skill anchor projectile speed",
+    "exact_comment_source": "右键技能 船锚射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//右键技能 船锚射弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Right-click skill chain projectile maximum monster search distance",
+    "exact_comment_source": "右键技能 锁链射弹最远寻怪距离",
+    "method": "curated_parameter_comment",
+    "source": "3000;//右键技能 锁链射弹最远寻怪距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Right-click skill chain maximum distance",
+    "exact_comment_source": "右键技能 锁链最远距离",
+    "method": "curated_parameter_comment",
+    "source": "3000;//右键技能 锁链最远距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Attack distance check after spider claw strike pursuit (combined state)",
+    "exact_comment_source": "蜘蛛爪击追击后判断可攻击距离（合体状态）",
+    "method": "curated_parameter_comment",
+    "source": "300;//蜘蛛爪击追击后判断可攻击距离（合体状态）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Boss curtain Virtual Empress distance from target",
+    "exact_comment_source": "Boss幕虚拟女帝距离目标的距离",
+    "method": "curated_parameter_comment",
+    "source": "300;Boss幕虚拟女帝距离目标的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Buff3 restores 300 health to self and nearby players",
+    "exact_comment_source": "Buff3自身及周围玩家血量恢复300",
+    "method": "curated_parameter_comment",
+    "source": "300;Buff3自身及周围玩家血量恢复300",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Starting money gain",
+    "exact_comment_source": "初始加钱",
+    "method": "curated_parameter_comment",
+    "source": "300;初始加钱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Health restored by sword aura damage to enemies",
+    "exact_comment_source": "剑气伤害敌人回复的血量",
+    "method": "curated_parameter_comment",
+    "source": "300;剑气伤害敌人回复的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Sword Dance f Storm damage radius",
+    "exact_comment_source": "剑舞f风暴伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "300;剑舞f风暴伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Sword Dance damage radius",
+    "exact_comment_source": "剑舞伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "300;剑舞伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Healing cap",
+    "exact_comment_source": "加血上限",
+    "method": "curated_parameter_comment",
+    "source": "300;加血上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Distance check for activation eligibility",
+    "exact_comment_source": "可否释放判定距离",
+    "method": "curated_parameter_comment",
+    "source": "300;可否释放判定距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Right-click lava hit damage range",
+    "exact_comment_source": "右键熔岩命中伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;右键熔岩命中伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Right-click lava damage-over-time range",
+    "exact_comment_source": "右键熔岩持续伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;右键熔岩持续伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Right-click lightning strike damage radius",
+    "exact_comment_source": "右键落雷伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "300;右键落雷伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Exact healing value",
+    "exact_comment_source": "回血具体值",
+    "method": "curated_parameter_comment",
+    "source": "300;回血具体值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Distance in front of player to summon tiger",
+    "exact_comment_source": "在玩家面前召唤老虎的距离",
+    "method": "curated_parameter_comment",
+    "source": "300;在玩家面前召唤老虎的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Projectile explosion range 500",
+    "exact_comment_source": "射弹爆炸范围500",
+    "method": "curated_parameter_comment",
+    "source": "300;射弹爆炸范围500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Ordinary monster instant-kill warning range",
+    "exact_comment_source": "小怪直死预警范围",
+    "method": "curated_parameter_comment",
+    "source": "300;小怪直死预警范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Little bat swarm damage",
+    "exact_comment_source": "小蝙蝠群伤害值",
+    "method": "curated_parameter_comment",
+    "source": "300;小蝙蝠群伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Rock Wall petrification radius (one person height is 100)",
+    "exact_comment_source": "岩石墙的石化范围半径(一个人高为100)",
+    "method": "curated_parameter_comment",
+    "source": "300;岩石墙的石化范围半径(一个人高为100)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Left-click preloaded magazine",
+    "exact_comment_source": "左键前置弹夹",
+    "method": "curated_parameter_comment",
+    "source": "300;左键前置弹夹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Thrown object ground contact area damage detection radius",
+    "exact_comment_source": "扔出去后触地范围伤害检测半径",
+    "method": "curated_parameter_comment",
+    "source": "300;扔出去后触地范围伤害检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Minimum cable pull distance",
+    "exact_comment_source": "拉锁最小距离",
+    "method": "curated_parameter_comment",
+    "source": "300;拉锁最小距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Health of rope holding bell",
+    "exact_comment_source": "挂铃铛绳子的血量",
+    "method": "curated_parameter_comment",
+    "source": "300;挂铃铛绳子的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Shockwave stage 3 skill radius",
+    "exact_comment_source": "振动波3段技能半径",
+    "method": "curated_parameter_comment",
+    "source": "300;振动波3段技能半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Scythe phantom AOE damage range Lv3",
+    "exact_comment_source": "镰刀虚影AOE伤害范围 Lv3",
+    "method": "curated_parameter_comment",
+    "source": "300;镰刀虚影AOE伤害范围 Lv3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Teleport point active duration (second point lifetime after first is released)",
+    "exact_comment_source": "传送点有效时长（释放第一个以后第二个存在时长）",
+    "method": "curated_parameter_comment",
+    "source": "30;传送点有效时长（释放第一个以后第二个存在时长）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Large crystal C1 lifetime",
+    "exact_comment_source": "大水晶C1生命周期",
+    "method": "curated_parameter_comment",
+    "source": "30;大水晶C1生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Large crystal C3 lifetime",
+    "exact_comment_source": "大水晶C3生命周期",
+    "method": "curated_parameter_comment",
+    "source": "30;大水晶C3生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Small crystal C1 lifetime",
+    "exact_comment_source": "小水晶C1生命周期",
+    "method": "curated_parameter_comment",
+    "source": "30;小水晶C1生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Small crystal C3 lifetime",
+    "exact_comment_source": "小水晶C3生命周期",
+    "method": "curated_parameter_comment",
+    "source": "30;小水晶C3生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Little Dragon skill cooldown",
+    "exact_comment_source": "小龙技能CD",
+    "method": "curated_parameter_comment",
+    "source": "30;小龙技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Initial detection angle",
+    "exact_comment_source": "开始检测角度",
+    "method": "curated_parameter_comment",
+    "source": "30;开始检测角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Enhanced health recovery",
+    "exact_comment_source": "强化恢复血量",
+    "method": "curated_parameter_comment",
+    "source": "30;强化恢复血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Cooldown reduced by destroying a mech",
+    "exact_comment_source": "杀死机甲减少的冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "30;杀死机甲减少的冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Detection angle",
+    "exact_comment_source": "检测角度",
+    "method": "curated_parameter_comment",
+    "source": "30;检测角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Residue damage",
+    "exact_comment_source": "残留物伤害值",
+    "method": "curated_parameter_comment",
+    "source": "30;残留物伤害值",
+    "source_occurrences_in_v155": 1
+  }
+]

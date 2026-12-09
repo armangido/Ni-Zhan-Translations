@@ -1,0 +1,1572 @@
+[
+  {
+    "english": "\"<font color='#FFFF00'><B>Legacy Divine Weapon Conversion:</B></font><br><br>1. After the new Divine Weapon Vault launches, owned Divine Weapons will be converted to the corresponding new quality based on their current star rating.<br><br>2. Press T+6 to activate an exclusive skill. Damage depends on the total score of equipped Divine Weapons: the higher the score, the greater the damage. Cooldown: 120s. Stars correspond to quality and score as follows:<br><br>1 star—White (1 point); 2 stars—Green (2 points); 3 stars—Blue (3 points); 4 stars—Purple (4 points); 5 stars—Orange (5 points)<br><br>3. The Divine Weapon Vault has 9 equipment slots; 3 are free initially.<br><br>With fewer than 8 Divine Weapons listed, slots 4~9 require 1, 2, 3, 4, 6, and 9 Unlock Cards respectively.<br><br>With 8 listed Divine Weapons, slot 4 unlocks for free, while slots 5~9 require 1, 2, 3, 5, and 8 cards.<br><br>With 18 listed Divine Weapons, slots 4 and 5 unlock for free; slots 6~9 require 1, 2, 4, and 7 cards.<br><br>With 28 listed Divine Weapons, slots 4~6 unlock for free; slots 7~9 require 1, 3, and 6 cards.<br><br>4. Equipped Vault items can attack or be displayed in matches. With 1~3 items equipped, summons map 1:1 for 1~3 weapons; with 4~6 items, they map 1:2 for 8~12 summons; with 7~9 items, they map 1:3 for 21~27 summons.<br><br><br><font color='#FFFF00'><B>Divine Weapon Set:</B></font><br><br>1. Choose owned Divine Weapons from the left-hand set list. Set effects depend on the number, set types, and total stars of equipped weapons.<br><br>2. Save up to 2 Divine Weapon loadouts and choose which to apply.<br><br><br><font color='#FFFF00'><B>Divine Weapon Collection:</B></font><br><br>1. Select a set on the left to display all its Divine Weapons.<br><br>2. Consume owned Divine Weapons to activate collection entries. The number of activated weapons and their star levels determine additional collection attributes.<br><br>3. Collection attributes stack, and all activated bonuses work simultaneously.<br><br>4. A Divine Weapon can only be developed after its collection entry is activated.<br><br>5. When the star level of an activated Divine Weapon increases, the collection star level and attribute conditions update automatically. <br><br><font color='#FFFF00'><B>Divine Weapon Development:</B></font><br><br>Select a Divine Weapon from the left-hand set list and spend materials to increase its star level.<br><br><font color='#FFFF00'><B>Divine Weapon Dismantling:</B></font><br><br>1. Select a Divine Weapon from the left to dismantle it. Materials received depend on its quality and stars.<br><br>2. Clearing any Zombie Hunt stage daily grants 1 dismantling bonus. Each bonus gives 30% extra materials from dismantling 1 item. You may earn up to 3 bonuses each day.",
+    "reason": "numbers",
+    "source": "\"<font color='#FFFF00'><B>旧神武继承：</B></font><br><br>1.新神武宝库更新后，已拥有的神武，将根据当前星级转换为对应品质的新版神武。<br><br>2.玩家可通过T+6释放专属技能，技能伤害根据已装备神武的总分数判定，总分数越多伤害越高，技能冷却时间为120s，星级对应品质和分数的关系如下：<br><br>1星—白色品质（1分）;2星—绿色品质（2分）;3星—蓝色品质（3分）;4星—紫色品质（4分）;5星—橙色品质（5分）<br><br>3.神武宝库共包含9个装备栏，玩家初始免费获得3个<br><br>当总计拥有神武宝库列表不足8个时，解锁第4~9装备栏，分别需要背包中拥有1、2、3、4、6、9个解锁卡<br><br>当总计拥有神武宝库列表内8个时，可免费解锁第4个装备栏，解锁5~9装备栏，分别需要背包中拥有，1、2、3、5、8个解锁卡<br><br>当总计有用神武宝库列表内18个时，可免费解锁第4、5个装备栏，解锁第6~9装备栏，分别需要背包中拥有，1、2、4、7个解锁卡<br><br>当总计拥有神武宝库列表内28个时，可免费解锁第4~6个装备栏，解锁第7~9个装备栏，分别需要背包中拥有，1、3、6个解锁卡<br><br>4.玩家可通过神武宝库装备局内攻击及展示道具，当装备1~3把时，局内召唤武器映射为1：1，即局内召唤数量为1~3；当装备4~6把时，局内召唤武器映射为1：2，即局内召唤数量为8~12；当装备7~9把时，局内召唤武器映射为1：3，即局内召唤数量为21~27<br><br><br><font color='#FFFF00'><B>神武套装：</B></font><br><br>1.玩家可从界面左侧的套装列表中选择已有神武进行装备，根据装备神武数量、装备神武套装类别和已装备神武的总星级，可获得不同的套装效果<br><br>2.可保存两套神武装备方案，玩家自行选择方案应用<br><br><br><font color='#FFFF00'><B>神武图鉴：</B></font><br><br>1.玩家可在界面左侧的套装列表中选择套装，选定套装后会展示该套装包含的所有神武<br><br>2.玩家拥有神武时，可消耗神武激活对应图鉴，激活后根据套装内的神武激活数量和激活星级可获得额外的图鉴属性<br><br>3.图鉴属性可累积，已激活的图鉴属性会同时生效<br><br>4.已激活图鉴的神武才可进行培养，未激活图鉴时对应神武不可进行培养<br><br>5.已激活图鉴的神武星级提升后，图鉴中的星级和图鉴属性激活条件会自动更新 <br><br><font color='#FFFF00'><B>神武培养：</B></font><br><br>玩家可在界面左侧的套装列表中选择神武进行培养，消耗一定的材料可以提升神武星级<br><br><font color='#FFFF00'><B>神武分解：</B></font><br><br>1.玩家可在界面左侧的套装列表中选择神武进行分解，根据选中神武的品质和星级，分解时会获得不同数量的材料<br><br>2.玩家每日通关任意猎场副本后会获得1次分解增益，1次分解增益可以使1个物品分解时额外获得30%材料，每人每日最多可获得3次分解增益"
+  },
+  {
+    "english": "Players above this count",
+    "reason": "format_tokens",
+    "source": "%</font> 以上的玩家"
+  },
+  {
+    "english": "1. You must reach the required level and be online for more than 30 minutes that day before listing items in the Trading House.<br><br>2. Trading Coins are used to buy and sell. Convert NZ Points at a rate of 1 NZ Point = 1 Trading Coin.<br><br>3. You can spend Trading Coins on items listed by other players. Sellers also receive Trading Coins, which circulate only within the Trading House and cannot be converted back to NZ Points.<br><br>4. Only designated items may be listed. Listed items are temporarily removed from the Armory and returned if withdrawn or unsold within 48 hours.<br><br>5. Listing prices must remain between the reference minimum and maximum.<br><br>6. After a sale, collect the proceeds manually from the Sales tab. Each transaction incurs a 10% fee.<br><br>7. Some items have cooldowns after sale or withdrawal before they may be listed again.<br><br>8. Unique items are limited to one per player. If you already own such an item, buying another of the same name is prohibited and a purchase-restriction message appears. Some items have trade-count limits; after a successful trade, such an item can no longer be listed in the Trading House.<br><br>9. In Trading House Supplies, the Daily Supplies item list refreshes at 00:00 each day; Weekly Supplies refresh on Mondays at 00:00.<br><br>10. Auction results are settled daily at 20:00. Successful bidders receive items, while unsuccessful bidders receive their Trading Coins back.<br><br>11. The minimum auction raise is the current price plus the base increment. Buyout immediately awards the item.<br><br>12. Claim won items from Auction Proceeds within 90 days; they are not stored beyond that time.<br><br>13. If you own or have already bid on a unique item, you cannot purchase or bid on another copy.<br><br>14. Bound Trading Coins are account-bound. They cannot buy or sell ordinary listings, but may be used for supplies and auctions.<br><br>15. Trading Coins may be converted into Bound Trading Coins at a 1:1 rate.<br><br>16. Conversion to Bound Trading Coins cannot be reversed. Failed auction bids refund Bound Trading Coins.",
+    "reason": "numbers",
+    "source": "1.游戏内达到指定等级且当日在线超过30分钟后才可在交易行中上架和出售道具<br><br>2.交易行内使用交易币进行购买与出售操作，交易币可通过NZ点兑换获得（1NZ点=1交易币）<br><br>3.交易币可在交易行内购买其他玩家上架的道具，玩家出售道具获取的收益也为交易币，且交易币仅在交易行内流通，不可反向兑换为NZ点 <br><br>4.只有指定道具才可在交易行内上架，上架期间道具会从仓库中暂时移除，玩家主动下架道具或道具上架有效时间（48小时）内未成功售出时，道具会重新返还玩家仓库<br><br>5.所有道具的上架单价需不低于参考底价，不高于参考顶价<br><br>6.上架道具一经出售，对应的交易币收益将在出售页签中展示，玩家需手动领取收益，每笔成交将收取10%手续费<br><br>7.部分道具售出后有冷却时间，冷却时间过后才可重新上架出售。玩家手动下架商品时，对应商品也会有短暂的冷却时间，冷却时间过后才可重新上架出售<br><br>8.部分道具具有唯一性，玩家同时最多拥有一件该道具，当玩家仓库中已有此类道具时，在交易行中购买同名道具时会禁止购买并收到限制购买的提示。部分商品限制交易次数，成功交易后该商品将不再能上架交易行 <br><br>9.交易行补给中每日补给在每天0点刷新物品列表，每周补给在每周一0点刷新物品列表<br><br>10.交易行拍卖中，每日20点结算当日的拍卖结果，玩家成功拍卖获得拍卖道具，拍卖失败则获得退还的出价交易币<br><br>11.拍卖中玩家最低加价为当前价格+基础加价，玩家也可以一口价购买立刻获得拍卖的物品<br><br>12.玩家需要在拍卖所得中领取成功拍卖获得的物品，该物品自成功拍卖后最多留存90天，超时后将不再继续留存<br><br>13.当玩家拥有或已经竞拍过唯一拥有道具时，无法再次对其他出售或者拍卖中的该道具进行购买或竞价操作<br><br>14.绑定交易币账号绑定，无法参与购买和出售，可以参与补给兑换和拍卖<br><br>15.绑定交易币可以由交易币1:1兑换所得<br><br>16.交易币兑换成绑定币后不可逆，如果竞拍失败，将退还绑定币"
+  },
+  {
+    "english": "Earn five times the normal Evolution Points per match before Level 10.",
+    "reason": "numbers",
+    "source": "10级前每局进化点获取翻5倍"
+  },
+  {
+    "english": "First-Floor Control Room",
+    "reason": "numbers",
+    "source": "1楼控制室"
+  },
+  {
+    "english": "2. The first mission in the list is always to complete a New Ranked or Public Ranked match. Its progress resets automatically at midnight each day. Claim your reward promptly after completing it.",
+    "reason": "numbers",
+    "source": "2.任务列表中第一个任务固定为完成一场新天梯赛或者全民排位赛，该任务的进度将于每日0点自动刷新，完成后请及时领奖"
+  },
+  {
+    "english": "Before August 2013",
+    "reason": "numbers",
+    "source": "2013年8月以前"
+  },
+  {
+    "english": "February 28, 2017",
+    "reason": "numbers",
+    "source": "2017年2月28日"
+  },
+  {
+    "english": "December 2022",
+    "reason": "numbers",
+    "source": "2022年12月"
+  },
+  {
+    "english": "April 4, 2022",
+    "reason": "numbers",
+    "source": "2022年4月4日"
+  },
+  {
+    "english": "Expires after April 4, 2022. Complete the missions and claim the rewards before this date.",
+    "reason": "numbers",
+    "source": "2022年4月4日后失效，请在该时间前完成任务并领取奖励"
+  },
+  {
+    "english": "Expires after June 24, 2024. Complete the missions and claim the rewards before this date.",
+    "reason": "numbers",
+    "source": "2024年6月24日后失效，请在该时间前完成任务并领取奖励"
+  },
+  {
+    "english": "Second-Floor Passage",
+    "reason": "numbers",
+    "source": "2楼通道"
+  },
+  {
+    "english": "5. Weekly activity and accumulated weekly missions reset at 00:00 on Monday. Claim mission rewards and activity chests before then.",
+    "reason": "numbers",
+    "source": "5.本周积攒的活跃度和累积的周任务将于下周一0点清空，请注意及时领取任务奖励和活跃度宝箱"
+  },
+  {
+    "english": "June–October",
+    "reason": "numbers",
+    "source": "6月-10月"
+  },
+  {
+    "english": "July Event Set — Knife",
+    "reason": "numbers",
+    "source": "7月活动套装-刀"
+  },
+  {
+    "english": "July Event Set — Secondary",
+    "reason": "numbers",
+    "source": "7月活动套装-副"
+  },
+  {
+    "english": "July Event Set — Grenade",
+    "reason": "numbers",
+    "source": "7月活动套装-雷"
+  },
+  {
+    "english": "August 29 – September 26",
+    "reason": "numbers",
+    "source": "8月29日-9月26日"
+  },
+  {
+    "english": "Kar98k — Competitive Rising Star",
+    "reason": "numbers",
+    "source": "98k-竞技超新星"
+  },
+  {
+    "english": "<S33 season>",
+    "reason": "format_tokens",
+    "source": "<S33赛季>"
+  },
+  {
+    "english": "<br>1. Collect the full 5-piece Divine Protection set to unlock Embedding. The set's weapons and pet show the Embed button in the Armory, which opens Twin Wishes.<br><br>2. There are 5 core slots at the bottom. Install or remove cores you own.<br><br>3. In-match abilities depend on how many cores are installed. Select Bonus or Divine Sense to view them.<br><br>4. Once you own all 5 set pieces, embed the cores in Twin Wishes to gain energy for unlocking or rerolling rewards.<br><br>Energy gained:<br>There are Wish Energy and Chaos Energy. Obtaining cores activates the relevant energy.<br>1 Divine Protection Aspect: 20 Wish Energy daily;<br>2 Aspects: 40 Wish Energy daily;<br>3 Aspects: 50 Wish Energy and 10 Chaos Energy daily;<br>4 Aspects: 50 Wish Energy and 30 Chaos Energy daily;<br>5 Aspects: 50 Wish Energy and 50 Chaos Energy daily.<br><br>Spending energy:<br>Wish: spend 10 Wish Energy to unlock one reward.<br>Chaos: spend 10 Chaos Energy to reroll all currently unlocked rewards.<br>Rewards can only be claimed once a day. After claiming, you cannot spend energy on more unlocks or rerolls that day.<br><br>Daily reset:<br>Unused energy and rewards do not carry over.<br>Energy and rewards reset daily at 5:00.<br><br>Possible rewards:<br>Season Emblems x500, x1000; Collection Emblems x10, x20, x50<br>Level 4 All-Element Scroll (1 day)x1, Level 4 All-Element Scroll (2 days)x1, Level 4 All-Element Scroll (3 days)x1, Level 4 All-Element Scroll x1<br>Level 5 All-Element Scroll (1 day)x1, Level 5 All-Element Scroll (2 days)x1, Level 5 All-Element Scroll (3 days)x1, Level 5 All-Element Scroll x1<br>Abyss Movement Speed Boost - Grade A (1 day)x1, Grade S (1 day)x1<br>Abyss Normal Critical Chance Boost - Grade A (1 day)x1, Grade S (1 day)x1<br>Abyss Armament Damage Boost - Grade A (1 day)x1, Grade S (1 day)x1<br>Abyss Critical Damage Boost - Grade A (1 day)x1, Grade S (1 day)x1<br>Abyss Movement Speed Boost - Grade A (2 days)x1, Grade S (2 days)x1<br>Abyss Normal Critical Chance Boost - Grade A (2 days)x1, Grade S (2 days)x1<br>Abyss Armament Damage Boost - Grade A (2 days)x1, Grade S (2 days)x1<br>Abyss Critical Damage Boost - Grade A (2 days)x1, Grade S (2 days)x1<br>Abyss Movement Speed Boost - Grade A (3 days)x1, Grade S (3 days)x1<br>Abyss Normal Critical Chance Boost - Grade A (3 days)x1, Grade S (3 days)x1<br>Abyss Armament Damage Boost - Grade A (3 days)x1, Grade S (3 days)x1<br>Abyss Critical Damage Boost - Grade A (3 days)x1, Grade S (3 days)x1",
+    "reason": "numbers",
+    "source": "<br>1.集齐神御五件套，可开启镶嵌功能。仓库内神御套武器、宠物显示【镶嵌】按钮，点击镶嵌进入【双生祈愿】页面。<br><br>2.页面底部有五个核心的镶嵌槽位，已拥有道具的玩家可以自行选择安装或卸载。<br><br>3.根据安装核心的数量，在局内会拥有不同的功能，可点击顶部【加成】和【神识】进行查看具体功能。<br><br>4.拥有神御套五件套的玩家可在双生祈愿功能中镶嵌神御套核心，镶嵌核心可获得指定能量用于解锁和重新随机奖励。具体奖励获取规则如下。<br><br>能量获取：<br>能量分为祈愿能量和混沌能量，每获得一种核心将激活对应能量。<br>当累计获得1个神御幻相时，每日可获得20点祈愿能量；<br>当累计获得2个神御幻相时，每日可获得40点祈愿能量；<br>当累计获得3个神御幻相时，每日可获得50点祈愿能量，10点混沌能量；<br>当累计获得4个神御幻相时，每日可获得50点祈愿能量，30点混沌能量；<br>当累计获得5个神御幻相时，每日可获得50点祈愿能量，50点混沌能量。<br><br>能量消耗：<br>点击【祈愿】按钮可消耗10点祈愿能量，解锁一件道具奖励；<br>点击【混沌】按钮可消耗10点混沌能量，重新随机当前全部已解锁的道具奖励。<br>每日仅可领取一次奖励，领取奖励后当日不可使用能量进行奖励解锁和随机。<br><br>能量奖励重置：<br>当日未使用完的能量和奖励不会累计至下一日；<br>每日5：00重置能量和奖励。<br><br>奖励列表，有概率获得下列物品：<br>赛季徽记x500、赛季徽记x1000、典藏徽记x10、典藏徽记x20、典藏徽记x50<br>4级全元素卷轴(1天)x1、4级全元素卷轴(2天)x1、4级全元素卷轴(3天)x1、4级全元素卷轴x1<br>5级全元素卷轴(1天)x1、5级全元素卷轴(2天)x1、5级全元素卷轴(3天)x1、5级全元素卷轴x1<br>秘境移速强化-A级(1天)x1、秘境移速强化-S级(1天)x1<br>秘境非超限暴击强化-A级(1天)x1、秘境非超限暴击强化-S级(1天)x1<br>秘境武装增伤强化-A级(1天)x1、秘境武装增伤强化-S级(1天)x1<br>秘境暴击伤害强化-A级(1天)x1、秘境暴击伤害强化-S级(1天)x1<br>秘境移速强化-A级(2天)x1、秘境移速强化-S级(2天)x1<br>秘境非超限暴击强化-A级(2天)x1、秘境非超限暴击强化-S级(2天)x1<br>秘境武装增伤强化-A级(2天)x1、秘境武装增伤强化-S级(2天)x1<br>秘境暴击伤害强化-A级(2天)x1、秘境暴击伤害强化-S级(2天)x1<br>秘境移速强化-A级(3天)x1、秘境移速强化-S级(3天)x1<br>秘境非超限暴击强化-A级(3天)x1、秘境非超限暴击强化-S级(3天)x1<br>秘境武装增伤强化-A级(3天)x1、秘境武装增伤强化-S级(3天)x1<br>秘境暴击伤害强化-A级(3天)x1、秘境暴击伤害强化-S级(3天)x1"
+  },
+  {
+    "english": "<br>3. For missions to count, each PvP match must last more than 2 minutes and each PvE match more than 4 minutes. Daily missions and rewards refresh at midnight each day, and one mission reset is allowed each day. Some daily missions can be repeated.",
+    "reason": "numbers",
+    "source": "<br>3.所有任务中，pvp模式单局需超过2分钟，pve模式需超过4分钟；日任务及奖励每日0点刷新，并且每日可以重置一次任务；部分日任务可重复完成；"
+  },
+  {
+    "english": "<br>4. New weekly missions unlock every Monday at 00:00, ending the previous week's missions. Their progress will no longer count and they cannot be completed afterward.",
+    "reason": "numbers",
+    "source": "<br>4.周任务在每周一0点解锁下周任务，并终结本周任务，不再计数也不可以继续完成；"
+  },
+  {
+    "english": "<br>Enter Abyssal Realm from Seasonal Abyss Challenge. Choose Armament Skills and Tactical Skills and clear stages for generous rewards.<br><br><font color='#FFFF00'><B>Matchmaking Types:</B></font><br><br>1. Start solo or with the existing party without matchmaking.<br><br>2. Queue solo or with up to 3 other players. The match starts when the party reaches 4 players.<br><br><font color='#FFFF00'><B>Skill Types:</B></font><br><br>1. Armament Skills: active skills triggered by attacks, with different requirements and effects.<br><br>2. Tactical Skills: passive skills that improve armament attributes and damage.<br><br><font color='#FFFF00'><B>Armament Attributes:</B></font>Extra attributes from buying Armament and Tactical Skills, effective only in Abyssal Realm.<br><br><font color='#FFFF00'><B>Armament Energy:</B></font>Earned by clearing Abyssal Realm stages and spent on skills.<br><br><font color='#FFFF00'><B>Skills and Upgrades:</B></font><br><br>1. Before each stage, choose among available skills.<br><br>2. Lock skills to keep them from refreshing; unlock to allow refreshes.<br><br>3. Obtaining a duplicate skill upgrades its level and effect.<br><br>4. Unlock more skill slots by meeting the requirements.<br><br><font color='#FFFF00'><B>Refresh Rules:</B></font><br><br>1. On stage completion, unlocked skills are rerolled for quality according to the challenged stage, including repeat clears.<br><br>2. Permanent refresh attempts increase through milestones and reset upon clearing a stage.<br><br>3. Daily refresh attempts increase through milestones but do not accumulate; they reset at 00:00 each day.<br><br><font color='#FFFF00'><B>Reward Rules:</B></font><br><br>1. First-clear rewards can be claimed when clearing a stage for the first time; claim counts reset each season.<br><br>2. Weekly settlement rewards are based on the highest layer cleared last week, with claims resetting Mondays at 00:00.<br><br><font color='#FFFF00'><B>Weapon Restrictions:</B></font>You must equip a weapon approved for the current season.<br><br><font color='#FFFF00'><B>Weapon Progression:</B></font>Seasonal weapons need no upgrades to deal their maximum-level damage in Abyssal Realm.<br><br><font color='#FFFF00'><B>Season Settlement:</B></font>Armament Energy, Armament Skills and Tactical Skills reset at season end.<br><br><font color='#FFFF00'><B>Preparation Rules:</B></font><br><br>Divine Weapon: auto-select a plan based on the stage's elemental shield.<br><br>Elemental Scrolls: auto-equip and consume according to elemental shields; Ice or Fire may be prioritized.<br><br>Buffs: choose default type.<br><br>Abyss Boost Cards: enable automatic use.<br><br>Armament Tactics: choose a preset plan.<br><br>Fusion Tactics: estimated Fusion Core cost. Optionally substitute Armament Energy at 1:1 if insufficient. If both Fusion Cores and Armament Energy are insufficient, Fusion Tactics do not take effect and no Fusion Cores are consumed.<br><br><font color='#FFFF00'><B>Old Stage Matchmaking:</B></font><br><br>1: Select a range of old stages and enable the option.<br><br>2: The system prioritizes matching new players into the party. Successfully helping a newcomer clear their highest stage awards Merit Points to all old-stage matchmaking participants, but not to the newcomer.<br><br>3: Higher stages award more Merit.<br><br>4: Without newcomers, all players still receive 1/3 guaranteed Merit after a clear.<br><br>5: Partying with a newcomer to clear their highest stage also awards Merit.<br><br><font color='#FFFF00'><B>Merit Points and Merit Store:</B></font><br><br>1: Help other players clear their highest stage to earn Merit.<br><br>2: Spend Merit and Armament Energy in the Merit Store for skills, tactics, items and rewards.<br><br>3: Merit resets at season end.<br><br>4: New Merit Store goods unlock at different season phases; check regularly.<br><br>",
+    "reason": "numbers",
+    "source": "<br>玩家们可通过赛季深渊挑战中的深渊秘境入口进入，选择心仪的武装技能和战术技能组合搭配，逐层通关，赢取丰厚奖励<br><br><font color='#FFFF00'><B>匹配类型：</B></font><br><br>1.玩家可单人或组队，仅当前队伍中的人数不参与匹配直接开始游戏<br><br>2.玩家可与最多3名玩家组队进行匹配，也可单人开始匹配，匹配后队伍人数满足4名玩家后将开始游戏<br><br><font color='#FFFF00'><B>技能类型介绍：</B></font><br><br>1.武装技能：随攻击触发的主动技能，不同技能拥有不同的触发条件和攻击效果<br><br>2.战术技能：可强化各项武装属性，提升武装增伤的被动技能<br><br><font color='#FFFF00'><B>武装属性：</B></font>通过购买武装技能和战术技能而获得的额外属性，仅在深渊秘境模式中生效<br><br><font color='#FFFF00'><B>武装能量：</B></font>用于购买武装技能和战术技能，通关深渊秘境关卡时可获得<br><br><font color='#FFFF00'><B>技能获取及升级：</B></font><br><br>1.每关关卡开始前会出现技能选购界面，界面中会展示多个技能供玩家选购<br><br>2.玩家可对心仪技能进行锁定和解锁，已锁定的技能不会被刷新<br><br>3.重复获得已有技能时，对应技能等级会提升，技能效果增强<br><br>4.达到规定条件可解锁更多技能槽位<br><br><font color='#FFFF00'><B>刷新规则：</B></font><br><br>1.关卡通关时会刷新技能选购界面中的未锁定技能品质，刷新时会根据所挑战的关卡进行随机刷新（重复挑战已通关关卡也会刷新技能品质）<br><br>2.永久刷新次数：达到规定条件后增加可用次数，每次关卡通关时重置可用次数<br><br>3.每日刷新次数：达到规定条件后增加可用次数，已获得的次数不会累积，每日0点重置可用次数<br><br><font color='#FFFF00'><B>奖励规则：</B></font><br><br>1.首通奖励：关卡首次通关时会获得首通奖励，可领取次数随赛季刷新<br><br>2.周结算奖励：根据上周最高通关层数发放的周结算奖励，每周一0点重置领取次数<br><br><font color='#FFFF00'><B>武器限制：</B></font>玩家需装备当前赛季规定武器才可正常参与深渊秘境玩法<br><br><font color='#FFFF00'><B>武器培养：</B></font>无需进行赛季武器培养，在深渊秘境即可达到该武器的最高等级所造成的伤害<br><br><font color='#FFFF00'><B>赛季结算：</B></font>武装能量、武装、战术随赛季结算时重置<br><br><font color='#FFFF00'><B>备战规则：</B></font><br><br>神武设置：可以根据关卡主元素盾类型自动选择神武方案<br><br>元素卷轴设置：可以自动安装元素卷轴，根据关卡主元素盾类型消耗，也可以自主设置是否优先使用冰元素与火元素卷轴<br><br>增益类型：可以选择默认增益类型<br><br>秘境增幅卡设置：可以自动使用秘境增幅卡<br><br>武装战术设置：可选择预先设定的武装战术方案<br><br>聚变战术消耗：展示当前方案预计消耗聚变核心，可勾选设置当聚变核心不足时，使用武装能量抵扣，比例为1:1，如果聚变核心和武装能量都不足，则聚变战术不生效，也不消耗聚变核心<br><br><font color='#FFFF00'><B>老关卡匹配：</B></font><br><br>1：设置期望匹配的老关卡范围，并勾选匹配老关卡选项，即可开启老关卡匹配功能<br><br>2：系统将优先匹配新玩家进入队伍，成功带领新玩家通过其最高关卡后，所有参与匹配老关卡的玩家都可获取功勋值，新玩家本人不获取功勋值<br><br>3：功勋值获取量取决于带领新玩家通过的最高关卡数，关卡越高功勋值越多<br><br>4：如果没有匹配到新玩家，则通关后所有玩家仍可获取1/3的保底功勋值<br><br>5：与新玩家组队通过其最高关卡，也可获取对应功勋值<br><br><font color='#FFFF00'><B>功勋值与功勋商店：</B></font><br><br>1：帮助其他玩家通关其最高关卡，可获取功勋值<br><br>2：消耗功勋值和武装能量，可在功勋商店兑换武装、战术、道具等丰厚奖励<br><br>3：功勋值在赛季结束时清空<br><br>4：功勋商店在赛季不同阶段会上架新商品，记得常来看看<br><br>"
+  },
+  {
+    "english": "<font color='#FFFF00'><B>Map Rules:</B></font><br><br>1. New Ranked includes Team Battle (New Ice Factory, New Snow World, Western World, Temple Ruins, Drilling Platform) and Bomb Defusal (Research Ship, Desert Bazaar, New Seaside Town, New Train Station, New Mick City). More maps will be added in later seasons.<br>2. When the pool has more than 6 maps, 6 are selected at random for each match.<br><br><font color='#FFFF00'><B>Map Voting:</B></font><br><br>1. Both teams vote after matchmaking; the highest-voted map is chosen.<br>2. Tied maps are resolved by random selection.<br><br><font color='#FFFF00'><B>Victory Rules:</B></font><br><br>1. New Ranked currently has a maximum of 14 rounds; the first team to win 8 wins the match.<br>2. If round scores are tied at the limit, the team with more kills wins; if kills are also tied, the team with the ACE wins.<br><br><font color='#FFFF00'><B>Rank Rules:</B></font><br><br>1. The 10 ranks are Black Iron, Bronze, Silver, Gold, Platinum, Diamond, Peak, Glory Peak, Legendary Peak, and Immortal Gun God.<br>2. Peak and lower ranks each have 5 divisions, advanced by earning enough points.<br>3. Points determine promotion and demotion through Peak 5. Exceeding 4000 points at Peak 5 promotes you to Glory Peak, where Glory Stars govern rank changes.<br>4. The first Glory Peak promotion each season gives 10 Glory Stars. Each later win gives 1 and each loss removes 1. Losing at 0 Glory Stars demotes you to Peak 5 with 3901 points; reaching Glory Peak again awards only 1 star.<br>5. At Glory Peak or higher, performance awards Star Energy. Every 100 Star Energy converts to 1 Star Fragment; 3 fragments make 1 Glory Star.<br>6. Once conditions are met, Legendary Peak and Immortal Gun God become available. The top 100 players in the current region by Glory Stars advance to Immortal Gun God, while positions 101~300 advance to Legendary Peak.<br><br><font color='#FFFF00'><B>Abandonment Rules:</B></font><br><br>1. Quitting or force-closing mid-match counts as abandonment, causing Ranked bans and point penalties. Repeated offenses increase both penalties.<br>2. Prolonged AFK play also results in removal, abandonment penalties, bans, and deductions.<br><br><font color='#FFFF00'><B>Ranked Reward Rules:</B></font><br><br>1. Reaching a required New Ranked tier unlocks its rank reward.<br>2. Rank rewards refresh each season and may only be claimed once per tier per season.<br>3. If you reach a tier but drop before claiming its reward, you may still claim it. For example, a Peak reward remains claimable after falling back to Diamond.<br>4. Season settlement rewards are issued automatically on entering the New Ranked lobby after season end.<br>5. Settlement rewards depend on your rank at season end, not your highest rank ever reached.<br><br><font color='#FFFF00'><B>Exchange Store Rules:</B></font><br><br>1. Exchange Tokens from New Ranked missions can purchase rare items and time-limited weapons in the Exchange Store.<br>2. Some items require reaching specific ranks.<br>3. Purchase limits vary by item; watch their reset times.<br>4. With enough character fragments, use Character Exchange in the upper-right to exchange for New Ranked-exclusive characters on the website.<br><font color='#ce0000'>5. Public Ranked tiers may also unlock items in this store. Identical items bought through either mode share purchase limits.</font><br><br><font color='#FFFF00'><B>Party Ranked Rules:</B></font><br><br>1. Diamond and lower can queue in groups of up to 5; Peak and higher can queue only in pairs.<br>2. Invitation limits are determined by the room owner's rank:<br>   Black Iron / Bronze: Black Iron~Gold<br>   Silver: Black Iron~Platinum<br>   Gold: Silver~Diamond<br>   Platinum / Diamond: Platinum~Peak<br>   Peak: Platinum~Glory Peak<br>   Glory Peak: Peak~Immortal Gun God<br>   Legendary Peak / Immortal Gun God: Glory Peak~Immortal Gun God<br>",
+    "reason": "numbers",
+    "source": "<font color='#FFFF00'><B>地图规则：</B></font><br><br>1.新排位赛开放团队模式和爆破模式，团队模式开放地图：新冰工厂，新冰雪世界，西部世界，圣殿遗迹，钻井平台。爆破模式开放地图：科考船，沙漠集市，新海滨小镇，新火车站，新米克城。后续赛季会逐渐增加更多新地图<br>2.当模式地图池数量超过6张时，每场比赛会随机选取6张地图作为本局比赛地图<br><br><font color='#FFFF00'><B>选图规则：</B></font><br><br>1.匹配成功后，双方玩家在地图池中进行投票，票数最多的地图将作为本局比赛地图<br>2.当有多张地图票数相同时，将在平票地图中随机选取一张作为本局比赛地图<br><br><font color='#FFFF00'><B>胜利规则：</B></font><br><br>1.新天梯赛每局比赛暂定为最大14回合，率先获胜8局的一方即为胜利<br>2.若达到最大回合数后双方比分相同，则总人头数多的一方获胜；若双方总人头数相同时，ACE所在队伍获胜<br><br><font color='#FFFF00'><B>段位规则：</B></font><br><br>1.新排位赛共有黑铁，青铜，白银，黄金，铂金，钻石，巅峰，荣耀巅峰，传奇巅峰，不朽枪神十个段位<br>2.巅峰及其之前的段位，每个大段位将划分为5个小段位，达到指定积分会进行升级和升段<br>3.巅峰5及之前的段位以积分形式进行升降段，当玩家达到巅峰5且积分超过4000分时，会晋升为荣耀巅峰段位，荣耀巅峰及之后的段位以荣耀星辉记录段位升降<br>4.每赛季首次达到荣耀巅峰段位时将获得10枚荣耀星辉，之后每胜利一场增加1枚荣耀星辉，每失败一场扣除1枚荣耀星辉；当荣耀星辉为0时，再失败一场则会降段至巅峰5段位，且积分降为3901分，再次升段至荣耀巅峰后只会获得1枚荣耀星辉<br>5.荣耀巅峰及之后的段位在比赛后会根据个人表现获得星辉能量，每100点星辉能量会转化为1个星辉碎片，每3个星辉碎片会转化为1枚荣耀星辉<br>6.当服务器达到一定条件时，则会开启传奇巅峰和不朽枪神段位。当前大区荣耀巅峰星辉数量前100名的玩家，会升段为不朽枪神，荣耀巅峰星辉数量第101~300名的玩家，会升段为传奇巅峰<br><br><font color='#FFFF00'><B>逃跑规则：</B></font><br><br>1.在对战时中途退出，强退等行为均视为逃跑，逃跑将面临无法进行天梯比赛和扣分惩罚！连续多次逃跑时，禁赛时间及扣分力度会逐渐增加，请自觉维护游戏环境<br>2.对局中长时间挂机将被踢出对局并视为逃跑行为，也会受到禁赛和扣分惩罚<br><br><font color='#FFFF00'><B>排位奖励规则：</B></font><br><br>1.在新排位赛到达指定段位后，可领取对应的段位奖励<br>2.段位奖励随赛季刷新，每个段位的奖励每赛季仅可领取一次<br>3.到达奖励指定段位后，若在未领取段位奖励时掉段到指定段位之下，依旧可以领取奖励（举例：到达巅峰段位后，未领取巅峰段位奖励就掉段到钻石段位，依旧可以领取巅峰段位的段位奖励）<br>4.当赛季结束后，进入新排位赛大厅将自动发放赛季结算奖励<br>5.赛季结算奖励的发放以赛季结束时的段位为准，而非曾经到达过的最高段位，请注意<br><br><font color='#FFFF00'><B>兑换商城规则：</B></font><br><br>1.在新排位赛任务系统中获得的兑换代币，可在兑换商城中兑换各种稀有道具和时限武器<br>2.不同道具有不同的段位限制，某些道具需到达指定段位后才可兑换<br>3.不同道具有不同的限购类型，请注意限购次数刷新时间，及时进行兑换<br>4.当拥有足够的角色碎片后，可点击界面右上角的角色兑换按钮，进入网页中兑换新排位赛专属角色<br><font color='#ce0000'>5.当前商店中，也可以通过“全民排位”段位来解锁购买道具。两个模式购买相同道具时，使用相同的购买道具数量限制。</font><br><br><font color='#FFFF00'><B>组队排位规则：</B></font><br><br>1.多人排位时，钻石及以下段位的玩家最多可进行5人排位，巅峰及以上玩家最多可进行双人排位<br>2.组排邀请时，将以房间内房主段位为标准，房主段位会决定本房间可邀请段位的上下限，邀请段位限制如下：<br>   黑铁、青铜段位：可邀请黑铁~黄金<br>   白银段位：可邀请黑铁~铂金<br>   黄金段位：可邀请白银~钻石<br>   铂金、钻石段位：可邀请铂金~巅峰<br>   巅峰段位：可邀请铂金~荣耀巅峰<br>   荣耀巅峰段位：可邀请巅峰~不朽枪神<br>   传奇巅峰、不朽枪神段位：可邀请荣耀巅峰~不朽枪神<br>"
+  },
+  {
+    "english": "<font color='#FFFF00'><B>Rank Rules:</B></font><br>1. New Ranked has 10 tiers: Black Iron, Bronze, Silver, Gold, Platinum, Diamond, Peak, Glory Peak, Legendary Peak, Immortal Gun God.",
+    "reason": "numbers",
+    "source": "<font color='#FFFF00'><B>段位规则：</B></font><br>1.新排位赛共有黑铁，青铜，白银，黄金，铂金，钻石，巅峰，荣耀巅峰，传奇巅峰，不朽枪神十个段位"
+  },
+  {
+    "english": "<font color='#FFFF00'><B>Daily Rewards (Limited Test):</B></font>Choose one of two daily rewards. Consecutive login days provide extra Mark EXP when collecting a reward. Rewards reset daily at 00:00.<br>Note: These rewards are in a limited test phase and may be adjusted or expanded later.",
+    "reason": "numbers",
+    "source": "<font color='#FFFF00'><B>每日奖励（灰度版）：</B></font>玩家每天可在两种每日奖励中选择一种进行领取，领取每日奖励时会根据当前连续登陆天数获得额外的印记经验奖励，每日奖励将在每天0点刷新<br>注：每日奖励目前为灰度测试版本，后续将会进行奖励调整并增加更有吸引力的奖励，敬请期待！"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#1ae3ad\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Clan funding contributions top 10 ranking (updated every hour)</b></font></p>",
+    "reason": "numbers",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#1ae3ad\" letterSpacing=\"0.000000\" kerning=\"1\"><b>战队资金捐献 TOP10 排行榜（每小时刷新一次）</b></font></p>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 50% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>5折买断</b></font></p>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 40% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>6折买断</b></font></p>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 30% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>7折买断</b></font></p>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 10% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>9折买断</b></font></p>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"22\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Clan funding contributions top 10 ranking (updated every hour)</b></font></p>",
+    "reason": "numbers",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"22\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\"><b>战队资金捐献 TOP10 排行榜（每小时刷新一次）</b></font></p>"
+  },
+  {
+    "english": "<p align=\"left\"><font face=\"$simhei\" size=\"18\" color=\"#9ad0ff\" letterSpacing=\"0.000000\" kerning=\"1\">Below 90% HP, take periodic damage: lose 1 HP every 5 seconds until HP rises above 90%.</font></p>",
+    "reason": "numbers",
+    "source": "<p align=\"left\"><font face=\"$simhei\" size=\"18\" color=\"#9ad0ff\" letterSpacing=\"0.000000\" kerning=\"1\">生命值低于90%时，会持续受到周期性伤害，每5秒掉1滴血，直至生命值回到90%以上。</font></p>"
+  },
+  {
+    "english": "<p align=\"left\"><font face=\"$simhei_bold\" size=\"12\" color=\"#ff0000\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Epic weapon upgrades are here! Claim the new Tianji Artifact set for free in July. The Mystery Contract system will close after the December 2022 update; purchase any contracted weapons you want to keep.</b></font></p>",
+    "reason": "numbers",
+    "source": "<p align=\"left\"><font face=\"$simhei_bold\" size=\"12\" color=\"#ff0000\" letterSpacing=\"0.000000\" kerning=\"1\"><b>神器大升级，全新天极神器套装于7月开启游戏内免费领取！神秘契约适时将于2022年12月版本更新后正式关闭，请及时按需买断已签约神器</b></font></p>"
+  },
+  {
+    "english": "<p align=\"left\"><font face=\"$simhei_bold\" size=\"14\" color=\"#ffcc52\" letterSpacing=\"0.000000\" kerning=\"1\"><b>10% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"left\"><font face=\"$simhei_bold\" size=\"14\" color=\"#ffcc52\" letterSpacing=\"0.000000\" kerning=\"1\"><b>9折</b></font></p>"
+  },
+  {
+    "english": "<Press F1 for voting help>",
+    "reason": "format_tokens",
+    "source": "<投票帮助说明请按F1>"
+  },
+  {
+    "english": "<Season is coming to an end>",
+    "reason": "format_tokens",
+    "source": "<赛季即将结束>"
+  },
+  {
+    "english": "AK47 Military Spirit (4th Anniversary)",
+    "reason": "numbers",
+    "source": "AK47军魂(四周年版)"
+  },
+  {
+    "english": "AWM-S (4th Anniversary)",
+    "reason": "numbers",
+    "source": "AWM-S(四周年版)"
+  },
+  {
+    "english": "A Site Second Floor",
+    "reason": "numbers",
+    "source": "A区2层"
+  },
+  {
+    "english": "B Road Second Floor",
+    "reason": "numbers",
+    "source": "B路2楼"
+  },
+  {
+    "english": "EVA collaboration profile card. Unit-01 charges forward, breaking through everything in its path.",
+    "reason": "numbers",
+    "source": "EVA联动名片。初号机正以冲破一切的姿态向前奔驰。"
+  },
+  {
+    "english": "LV1: After using the right-click kunai skill, revolver damage increases by 8% for 4 seconds.",
+    "reason": "numbers",
+    "source": "LV1=使用右键苦无技能后4秒内，左轮伤害提高8%"
+  },
+  {
+    "english": "LV2: After using the right-click kunai skill, revolver damage increases by 12% for 4 seconds.",
+    "reason": "numbers",
+    "source": "LV2=使用右键苦无技能后4秒内，左轮伤害提高12%"
+  },
+  {
+    "english": "LV3: After using the right-click kunai skill, revolver damage increases by 16% for 4 seconds.",
+    "reason": "numbers",
+    "source": "LV3=使用右键苦无技能后4秒内，左轮伤害提高16%"
+  },
+  {
+    "english": "Level 3 Silver",
+    "reason": "numbers",
+    "source": "LV3白银"
+  },
+  {
+    "english": "Level 6 Diamond",
+    "reason": "numbers",
+    "source": "LV6钻石"
+  },
+  {
+    "english": "The M1911 is a .45 ACP semi-automatic pistol manufactured since 1911. A classic military sidearm of the 20th century, it served in two world wars and numerous other conflicts.",
+    "reason": "numbers",
+    "source": "M1911是1911年起生产的点45ACP口径半自动手枪，经历过两次世界大战和多次知名局部战争，是20世纪经典军用手枪。"
+  },
+  {
+    "english": "NCC Champions Cup Top 8",
+    "reason": "numbers",
+    "source": "NCC冠军杯八强"
+  },
+  {
+    "english": "NCC Champions Cup Top 4",
+    "reason": "numbers",
+    "source": "NCC冠军杯四强"
+  },
+  {
+    "english": "NSL Super League Top 8",
+    "reason": "numbers",
+    "source": "NSL超级联赛八强"
+  },
+  {
+    "english": "NSL Super League Top 8 reward!",
+    "reason": "numbers",
+    "source": "NSL超级联赛八强奖励！"
+  },
+  {
+    "english": "S10 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S10专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S11 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S11-百强豪杰"
+  },
+  {
+    "english": "S11 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S11专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S12 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S12-百强豪杰"
+  },
+  {
+    "english": "S12 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S12专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S13 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S13-百强豪杰"
+  },
+  {
+    "english": "S13 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S13专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S14 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S14-百强豪杰"
+  },
+  {
+    "english": "S14 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S14专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S15 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S15-百强豪杰"
+  },
+  {
+    "english": "S15 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S15专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S16 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S16-百强豪杰"
+  },
+  {
+    "english": "S16 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S16专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S17 exclusive Abyss Tower Defense Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S17专属深渊塔防排行前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S17 exclusive Abyss Realm Trio Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S17专属深渊秘境赛季三排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S17 exclusive Abyss Realm Solo Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S17专属深渊秘境赛季单排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S17 exclusive Abyss Realm Duo Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S17专属深渊秘境赛季双排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S17 exclusive Abyss Realm Squad Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S17专属深渊秘境赛季四排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S17 Abyss Tower Defense Top 100",
+    "reason": "numbers",
+    "source": "S17深渊塔防百炼"
+  },
+  {
+    "english": "S18 exclusive Abyss Tower Defense Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S18专属深渊塔防排行前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S18 exclusive Abyss Realm Trio Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S18专属深渊秘境赛季三排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S18 exclusive Abyss Realm Solo Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S18专属深渊秘境赛季单排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S18 exclusive Abyss Realm Duo Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S18专属深渊秘境赛季双排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S18 exclusive Abyss Realm Squad Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S18专属深渊秘境赛季四排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S19 exclusive Abyss Tower Defense Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S19专属深渊塔防排行前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S19 exclusive Abyss Realm Trio Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S19专属深渊秘境赛季三排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S19 exclusive Abyss Realm Solo Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S19专属深渊秘境赛季单排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S19 exclusive Abyss Realm Duo Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S19专属深渊秘境赛季双排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S19 exclusive Abyss Realm Squad Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S19专属深渊秘境赛季四排荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S19 Abyss Duo Top 100",
+    "reason": "numbers",
+    "source": "S19深渊双影百强"
+  },
+  {
+    "english": "S19 Abyss Squad Top 100",
+    "reason": "numbers",
+    "source": "S19深渊四象百强"
+  },
+  {
+    "english": "S19 Abyss Tower Defense Top 100",
+    "reason": "numbers",
+    "source": "S19深渊塔防百炼"
+  },
+  {
+    "english": "S19 Abyss Solo Top 100",
+    "reason": "numbers",
+    "source": "S19深渊独行百强"
+  },
+  {
+    "english": "S19 Abyss Trio Top 100",
+    "reason": "numbers",
+    "source": "S19深渊群锋百强"
+  },
+  {
+    "english": "Season 1",
+    "reason": "numbers",
+    "source": "S1赛季"
+  },
+  {
+    "english": "S2 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S2-百强豪杰"
+  },
+  {
+    "english": "S2 Season Glory Profile Card — Top 3. The Highest Honor!",
+    "reason": "numbers",
+    "source": "S2赛季荣耀奖励名片，冠绝三甲，至高荣耀！"
+  },
+  {
+    "english": "S2 Season Glory Profile Card — Top 10. Who Can Rival You?",
+    "reason": "numbers",
+    "source": "S2赛季荣耀奖励名片，最强十人，谁与争锋！"
+  },
+  {
+    "english": "S2 Season Glory Profile Card — Top 100. Heroes Hailed by Thousands!",
+    "reason": "numbers",
+    "source": "S2赛季荣耀奖励名片，百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S3 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S3-百强豪杰"
+  },
+  {
+    "english": "S3 Zombie Hunt Season Profile Card — Top 3. Push Through Every Obstacle!",
+    "reason": "numbers",
+    "source": "S3猎场赛季奖励名片，三甲锋锐，披荆斩棘"
+  },
+  {
+    "english": "S3 Zombie Hunt Season Profile Card — Top 10. Never Stop Challenging!",
+    "reason": "numbers",
+    "source": "S3猎场赛季奖励名片，登顶前十，执着挑战"
+  },
+  {
+    "english": "S3 Zombie Hunt Season Profile Card — Top 100. Charge Forward Bravely!",
+    "reason": "numbers",
+    "source": "S3猎场赛季奖励名片，百强豪杰，勇敢冲锋"
+  },
+  {
+    "english": "S4 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S4-百强豪杰"
+  },
+  {
+    "english": "S4 Season Glory Profile Card — Top 3. The Highest Honor!",
+    "reason": "numbers",
+    "source": "S4赛季荣耀奖励名片，冠绝三甲，至高荣耀！"
+  },
+  {
+    "english": "S4 Season Glory Profile Card — Top 10. Who Can Rival You?",
+    "reason": "numbers",
+    "source": "S4赛季荣耀奖励名片，最强十人，谁与争锋！"
+  },
+  {
+    "english": "S4 Season Glory Profile Card — Top 100. Heroes Hailed by Thousands!",
+    "reason": "numbers",
+    "source": "S4赛季荣耀奖励名片，百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S5 — Top 100 Heroes",
+    "reason": "numbers",
+    "source": "S5-百强豪杰"
+  },
+  {
+    "english": "Exclusive S5 Zombie Hunt Top 3 Profile Card — Champion at the Summit!",
+    "reason": "numbers",
+    "source": "S5专属猎场赛季荣耀排名前三奖励名片，巅峰王者，冠绝三甲！！"
+  },
+  {
+    "english": "Exclusive S5 Zombie Hunt Top 10 Profile Card — Among the Ten Strongest!",
+    "reason": "numbers",
+    "source": "S5专属猎场赛季荣耀排名前十奖励名片，最强十人，谁与争锋！"
+  },
+  {
+    "english": "S6 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S6专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S7 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S7专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S8 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S8专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "S9 exclusive Zombie Hunt Seasonal Ranking Top 100 profile card. Top 100 heroes, celebrated by all!",
+    "reason": "numbers",
+    "source": "S9专属猎场赛季荣耀排名前一百奖励名片。百强豪杰，万人称颂！"
+  },
+  {
+    "english": "TGA National PvE Top 8",
+    "reason": "numbers",
+    "source": "TGA全国PVE八强"
+  },
+  {
+    "english": "TGA National PvP Top 8",
+    "reason": "numbers",
+    "source": "TGA全国PVP八强"
+  },
+  {
+    "english": "Dr. Z@@A brilliant scholar with doctorates in neurobiology and philosophy from Imperial College London. He experimented on himself, extracting hormones from gorillas to develop the prototype Kong-1 virus.",
+    "reason": "numbers",
+    "source": "Z博士@@才华横溢的帝国理工大学神经生物学和哲学双学位博士，以自己的身体做实验，提取出大猩猩体内激素研制出本成品病毒金刚一号。"
+  },
+  {
+    "english": "One of [Seaside Town\\Train Station\\Prison\\Factory No. 13\\Greece\\Industrial Park - Gray\\Mick City\\Pudong Town\\Rooftop] is selected randomly. 5v5, swap sides after four round wins on one side.<br>The faction with the most round wins advances. If tied, the faction with the ACE advances.",
+    "reason": "format_tokens",
+    "source": "【海滨小镇\\火车站\\监狱\\13号工厂\\希腊\\工业园-灰\\米克城\\浦东小镇\\楼顶】随机一张比赛图，5V5，单边胜利4回合后交换阵营<br>结束时胜利回合数多的阵营晋级，胜利回合数相同时ACE所在的阵营晋级"
+  },
+  {
+    "english": "One of [Aircraft Carrier\\Armory\\Maya Garden\\Cross-Sea Bridge\\Island Camp\\Damascus\\Market\\Resort] is selected randomly. 5v5, seven-minute match.<br>The faction with more kills wins and advances. If tied, the faction with the ACE advances.",
+    "reason": "format_tokens",
+    "source": "【航空母舰\\弹药库\\玛雅花园\\跨海大桥\\海岛营地\\大马士革\\集市\\度假村】随机一张比赛图，5V5，7分钟比赛时间<br>结束时人头数多的阵营胜利并晋级，人头数相同时ACE所在的阵营晋级。"
+  },
+  {
+    "english": "Armory 1",
+    "reason": "numbers",
+    "source": "一号仓库"
+  },
+  {
+    "english": "Randomly roll Little Chick three times in one match. (Hidden achievement)",
+    "reason": "numbers",
+    "source": "一局游戏里，累计随机到3次小鸡（隐藏成就）"
+  },
+  {
+    "english": "Roll the Dizzy Spell effect twice in a row in one match.",
+    "reason": "numbers",
+    "source": "一局游戏里，连续2次随机到神魂颠倒效果"
+  },
+  {
+    "english": "Shoot the ball with an arrow and enjoy the challenge.\\zAvailable: September 28–October 15.\\n",
+    "reason": "numbers",
+    "source": "一箭穿球，射个痛快。\\z玩法开放时间：9月28日~10月15日\\n"
+  },
+  {
+    "english": "Level 1 security alert lifted",
+    "reason": "numbers",
+    "source": "一级警备状态已解除"
+  },
+  {
+    "english": "Phase 1 Completions:",
+    "reason": "numbers",
+    "source": "一阶段成功次数："
+  },
+  {
+    "english": "Clear Hero Siege Mode once with three players.",
+    "reason": "numbers",
+    "source": "三个人在围剿战的英雄难度下通关1次"
+  },
+  {
+    "english": "Armory 3",
+    "reason": "numbers",
+    "source": "三号仓库"
+  },
+  {
+    "english": "Mech 3 (Hawkeye)",
+    "reason": "numbers",
+    "source": "三号机甲(鹰眼)"
+  },
+  {
+    "english": "Level 3 Tab Content",
+    "reason": "numbers",
+    "source": "三级标签内容"
+  },
+  {
+    "english": "Next opening: April 25, 2016, at 16:00",
+    "reason": "numbers",
+    "source": "下次开放时间：2016.04.25 16:00"
+  },
+  {
+    "english": "East Wing Second Floor",
+    "reason": "numbers",
+    "source": "东区2层"
+  },
+  {
+    "english": "Armory 2",
+    "reason": "numbers",
+    "source": "二号仓库"
+  },
+  {
+    "english": "Mech 2 (Berserker)",
+    "reason": "numbers",
+    "source": "二号机甲(狂战)"
+  },
+  {
+    "english": "Group 2",
+    "reason": "numbers",
+    "source": "二组"
+  },
+  {
+    "english": "Armory 5",
+    "reason": "numbers",
+    "source": "五号仓库"
+  },
+  {
+    "english": "Mech 5 (Worker Bee)",
+    "reason": "numbers",
+    "source": "五号机甲(工蜂)"
+  },
+  {
+    "english": "500 Kills",
+    "reason": "numbers",
+    "source": "五百人斩"
+  },
+  {
+    "english": "Only if Backpack Set 1 has all 6 bags unlocked, you may unlock the last 3 slots in the new PvP Backpack Set 1, one slot per use.",
+    "reason": "numbers",
+    "source": "仅在1号背包组已解锁全部6个背包的情况下，可解锁1号新PVP背包组的后3格背包，每次解锁一个。"
+  },
+  {
+    "english": "Purchase requires Backpack Set 1 to have all 6 slots unlocked. Unlock the last 3 slots of Backpack Set 2 one at a time. Slots can still be unlocked while Backpack Set 2 is expired, but cannot be used until Backpack Set 2 is reactivated.",
+    "reason": "numbers",
+    "source": "仅在1号背包组已解锁全部6格背包的情况下可购买，依次解锁2号背包组的后3格背包，每次解锁一个。2号背包组已过期的情况下仍可解锁但无法使用，再次激活2号背包组后方可正常使用"
+  },
+  {
+    "english": "Mission 1:",
+    "reason": "numbers",
+    "source": "任务一："
+  },
+  {
+    "english": "Mission 3:",
+    "reason": "numbers",
+    "source": "任务三："
+  },
+  {
+    "english": "Mission 2:",
+    "reason": "numbers",
+    "source": "任务二："
+  },
+  {
+    "english": "Recovery: After taking no damage for 3 seconds, HP regenerates slowly;",
+    "reason": "numbers",
+    "source": "休整:三秒内不受到伤害，生命值缓慢恢复；"
+  },
+  {
+    "english": "A dependable close-combat shotgun firing 2-inch 00 buckshot shells with 7 pellets.",
+    "reason": "numbers",
+    "source": "使用内含7枚钢珠的2吋00鹿弹，是一种可靠而有效的的近身战斗霰弹枪。"
+  },
+  {
+    "english": "Complete Defense Mode on Normal without the base gate taking any damage (no health lost in Act 1).",
+    "reason": "numbers",
+    "source": "保卫战普通难度下在基地大门（第一幕基地没有掉血）不受到任何损坏的情况下通关"
+  },
+  {
+    "english": "Save to: My Documents\\逆战\\录像",
+    "reason": "chinese_residual",
+    "source": "保存至：我的文档\\逆战\\录像"
+  },
+  {
+    "english": "This Type 95 Xuanwu resembles a flat paper cutout. Its 2D comic-book artwork creates the illusion of crossing between dimensions.",
+    "reason": "numbers",
+    "source": "像是一张2D纸片的漫画风格95式玄武，非常具有视觉欺骗性。作战之余可以拿在手中细细把玩，会有一种打破次元壁的奇妙感觉。"
+  },
+  {
+    "english": "National Tournament 【Top 8 Knife Fight】 registration is open!",
+    "reason": "numbers",
+    "source": "全民PK【全民八强刀战赛】，已开启报名！"
+  },
+  {
+    "english": "8th Anniversary Coins x5",
+    "reason": "numbers",
+    "source": "八周年纪念币×5"
+  },
+  {
+    "english": "A 2017 Nepalese kukri with 108 Voi River diamonds set into its blade. Offers greater reach, making it a luxurious choice for new recruits.",
+    "reason": "numbers",
+    "source": "刀身镶有108颗沃耶河钻石的2017最新尼泊尔军刀，拥有更大的攻击范围，新兵专属，土豪必备！"
+  },
+  {
+    "english": "Switch to 10-Round Burst Mode",
+    "reason": "numbers",
+    "source": "切换十连发模式"
+  },
+  {
+    "english": "To create or join an Inferno room on this map, you must <font color='#E84906'>clear Hero $PassTimes$ times and reach a Hero high score of $ScoreValue$ × 10,000</font>. Keep trying!",
+    "reason": "numbers",
+    "source": "创建或加入该地图的炼狱难度房间，<font color='#E84906'> 须英雄通关$PassTimes$次且英雄最高分数达到$ScoreValue$万</font>，请继续努力！"
+  },
+  {
+    "english": "To create or join this map on Inferno, you must <font color='#E84906'>clear Hero $PassTimes$ times, reach $ScoreValue$ × 10,000 points, and have a fastest clear time below $MinDuration$ minutes</font>.",
+    "reason": "numbers",
+    "source": "创建或加入该地图的炼狱难度房间，<font color='#E84906'> 须英雄通关$PassTimes$次且英雄最高分数达到$ScoreValue$万，并且最快通关时长小于$MinDuration$分钟</font>，请继续努力！"
+  },
+  {
+    "english": "Unit-01",
+    "reason": "numbers",
+    "source": "初号机"
+  },
+  {
+    "english": "To matchmake on Inferno for this map, you must <font color='#E84906'>clear Hero $PassTimes$ times, reach $ScoreValue$ × 10,000 points, and have a fastest clear time below $MinDuration$ minutes</font>.",
+    "reason": "numbers",
+    "source": "匹配该地图的炼狱难度，<font color='#E84906'> 须英雄通关$PassTimes$次且英雄最高分数达到$ScoreValue$万，并且最快通关时长小于$MinDuration$分钟</font>，请继续努力！"
+  },
+  {
+    "english": "11th Anniversary commemorative profile card. Beyond the limits of flesh, intelligent machines rise, bringing an era of unlimited change.",
+    "reason": "numbers",
+    "source": "十一周年纪念名片。血肉困顿，智械飞升，无限的变革之力引领人们进入全新纪元。"
+  },
+  {
+    "english": "10th Anniversary Profile Card — Journey Through the Stars",
+    "reason": "numbers",
+    "source": "十周年名片-星海征途"
+  },
+  {
+    "english": "10th Anniversary Store",
+    "reason": "numbers",
+    "source": "十周年商店"
+  },
+  {
+    "english": "10th Anniversary Limited Set",
+    "reason": "numbers",
+    "source": "十周年限定套"
+  },
+  {
+    "english": "1,000 Kills",
+    "reason": "numbers",
+    "source": "千人斩"
+  },
+  {
+    "english": "Armory 4",
+    "reason": "numbers",
+    "source": "四号仓库"
+  },
+  {
+    "english": "Mech 4 (Meteor)",
+    "reason": "numbers",
+    "source": "四号机甲(陨星)"
+  },
+  {
+    "english": "Group 4",
+    "reason": "numbers",
+    "source": "四组"
+  },
+  {
+    "english": "Play at least 10 matches every week across 4 consecutive Ranked seasons.",
+    "reason": "numbers",
+    "source": "在全民排位连续的4个赛季中每周至少参赛10场"
+  },
+  {
+    "english": "In Team Deathmatch, kill 3 enemies while you have only 1 HP remaining. (Hidden achievement)",
+    "reason": "numbers",
+    "source": "在团队战中当自己仅剩1滴血时杀死3名敌军（隐藏成就）"
+  },
+  {
+    "english": "In Tank Battle, destroy 3 enemy tanks in a row while your tank is badly damaged (below 20% health) (hidden achievement).",
+    "reason": "numbers",
+    "source": "在坦克战中驾驶坦克在损坏严重（低于20%的血量）情况下还能连续击毁消灭3辆敌方坦克（隐藏成就）"
+  },
+  {
+    "english": "Kill 2 Crocodile Priests in one Tower Defense match on any difficulty.",
+    "reason": "numbers",
+    "source": "在塔防战任意难度下的一局内击杀两只鳄鱼祭司。"
+  },
+  {
+    "english": "Win as a monster in No Escape Mode by killing all 3 human players.",
+    "reason": "numbers",
+    "source": "在无路可逃模式中扮演怪物击杀全部三名人类玩家并获胜"
+  },
+  {
+    "english": "Unlock by scoring 400,000 points on Hero difficulty on this map.",
+    "reason": "numbers",
+    "source": "在本地图的英雄难度中得分达到40W分后解锁"
+  },
+  {
+    "english": "Receive repairs from at least 2 teammates during one life in Mech Battle.",
+    "reason": "numbers",
+    "source": "在机甲对战中，在一次生命内被至少两名队友修复过"
+  },
+  {
+    "english": "Kill at least 3 mech pilots with one Magnetic Sticky Grenade in Mech Battle.",
+    "reason": "numbers",
+    "source": "在机甲战中使用吸附磁性雷一次同时炸死三名以上的机甲驾驶员"
+  },
+  {
+    "english": "Kill at least 2 mech pilots with one Magnetic Sticky Grenade in Mech Battle.",
+    "reason": "numbers",
+    "source": "在机甲战中使用吸附磁性雷一次同时炸死两名以上的机甲驾驶员"
+  },
+  {
+    "english": "Destroy a mech within the last 2 seconds before annihilation as the human faction.",
+    "reason": "numbers",
+    "source": "在机甲战中处于人类阵营在毁灭前的最后两秒内消灭机甲"
+  },
+  {
+    "english": "Win 10 Mech matches with over 15,000 HP remaining while piloting a mech",
+    "reason": "numbers",
+    "source": "在机甲战中操作机甲时保持血量在15000点以上并获得最终胜利，累积达成10次"
+  },
+  {
+    "english": "Kill 5 humans within 3 seconds while piloting a mech.",
+    "reason": "numbers",
+    "source": "在机甲战中操控机甲3秒内击杀5名人类"
+  },
+  {
+    "english": "Draw 3 Apocalypses in a row in one Fun Defense match.",
+    "reason": "numbers",
+    "source": "在欢乐防线模式单局中连续抽取三个天启。"
+  },
+  {
+    "english": "Clear Fun Defense after 100 consecutive random platform-trap draws without getting an Apocalypse.",
+    "reason": "numbers",
+    "source": "在欢乐防线模式单局中通关且连续一百次随机抽取平台陷阱没有获得天启。"
+  },
+  {
+    "english": "Earn a total of 1 million coins using the Trap Energy Extractor on Stargate Fortress in Fun Defense.",
+    "reason": "numbers",
+    "source": "在欢乐防线模式地图星门要塞中使用陷阱能量抽取器获得金钱累计100万。"
+  },
+  {
+    "english": "Earn a total of 2 million coins using the Trap Energy Extractor on Stargate Fortress in Fun Defense.",
+    "reason": "numbers",
+    "source": "在欢乐防线模式地图星门要塞中使用陷阱能量抽取器获得金钱累计200万。"
+  },
+  {
+    "english": "Earn a total of 5 million coins using the Trap Energy Extractor on Stargate Fortress in Fun Defense.",
+    "reason": "numbers",
+    "source": "在欢乐防线模式地图星门要塞中使用陷阱能量抽取器获得金钱累计500万。"
+  },
+  {
+    "english": "On Normal Survival difficulty, prevent monsters from destroying any windows before Stage 6.",
+    "reason": "numbers",
+    "source": "在生存战普通难度下在第六关前使所有的窗户都不会被怪物破坏"
+  },
+  {
+    "english": "On Hard Survival difficulty, prevent monsters from destroying any windows before Stage 5.",
+    "reason": "numbers",
+    "source": "在生存战的困难难度下在第五关前使所有的窗户都不会被怪物破坏"
+  },
+  {
+    "english": "On Hero Survival difficulty, prevent monsters from destroying any windows before Stage 4.",
+    "reason": "numbers",
+    "source": "在生存战的英雄难度下在第四关前使所有的窗户都不会被怪物破坏"
+  },
+  {
+    "english": "In Crazy Team Mode, use the Crazy Gatling to kill 3 enemies in a row within 5 seconds. (Hidden achievement)",
+    "reason": "numbers",
+    "source": "在疯狂团队模式下使用疯狂加特林在5秒内连续射死3名敌人（隐藏成就）"
+  },
+  {
+    "english": "In Crazy Team Mode, use the Crazy Flamethrower to burn 3 enemies in a row within 5 seconds. (Hidden achievement)",
+    "reason": "numbers",
+    "source": "在疯狂团队模式下使用疯狂火焰枪在5秒内连续烧死3名敌人（隐藏成就）"
+  },
+  {
+    "english": "Earn the Butcher title twice in Crazy Team Mode.",
+    "reason": "numbers",
+    "source": "在疯狂团队模式下累计获得屠夫称号2次"
+  },
+  {
+    "english": "Hall First Floor",
+    "reason": "numbers",
+    "source": "大厅1层"
+  },
+  {
+    "english": "Ranked Match <First Season>",
+    "reason": "format_tokens",
+    "source": "天梯赛<第一赛季>"
+  },
+  {
+    "english": "Treasure Raiders, Desert Ruins, team PvP and endless fun!\\zOpens September 21.\\n",
+    "reason": "numbers",
+    "source": "夺宝奇兵，荒漠古迹，组队PK，快乐无限！\\z玩法开放时间：9月21日\\n"
+  },
+  {
+    "english": "Fantasy Set unlocks on February 5, 2026.",
+    "reason": "numbers",
+    "source": "奇想套装获取于2026年2月5日解锁"
+  },
+  {
+    "english": "Awarded to players who reached Diamond rank or above in Season 1 of Public Ranked, for their courage and skill.",
+    "reason": "numbers",
+    "source": "奖励在全民排位第一赛季获得钻石以上的玩家，勇气和智慧兼备，王牌毋容置疑。"
+  },
+  {
+    "english": "Awarded to Bronze and Silver players from Ranked Season 1. You dared to compete!",
+    "reason": "numbers",
+    "source": "奖励在全民排位第一赛季获得青铜到白银阶段的玩家，勇于尝试，战出逆态度。"
+  },
+  {
+    "english": "Awarded to Gold and Platinum players from Ranked Season 1. Rise against the odds!",
+    "reason": "numbers",
+    "source": "奖励在全民排位第一赛季获得黄金到白金阶段的玩家，逆流而上，你就是中坚！"
+  },
+  {
+    "english": "Complete all seven achievements above.",
+    "reason": "numbers",
+    "source": "完成以上7个成就"
+  },
+  {
+    "english": "Completed on October 10, 2010.",
+    "reason": "numbers",
+    "source": "完成时间：2010年10月10日"
+  },
+  {
+    "english": "Finish at least five rounds of Elimination Mode.",
+    "reason": "numbers",
+    "source": "完整的参与5回合或以上的歼灭模式游戏"
+  },
+  {
+    "english": "Niro Manderson@@One of the seven agents of the Omen organization who wield supreme worldly power. Recent upheavals in the Changbai Celestial Realm appear linked to his experiments. He may be searching the lava beneath Mount Changbai for a mysterious object. The NZQQ warriors must stop his plot!",
+    "reason": "numbers",
+    "source": "尼路曼德森@@逆战世界观天兆组织麾下7大代理之一，掌控着俗世间至高的权利，最新迹象表明，长白天境的一系列异动都与他的隐秘实验有关，尼路曼德森似乎一直藏身于长白天境地底，在熔岩中打捞寻找着某种神秘物品，这必定酝酿着一场极大的阴谋，逆战勇士们必须尽快阻止他！"
+  },
+  {
+    "english": "Corridor Riftbreaker - Selajon@@\"The Lamenting Echo of a Dimensional Experiment.\" Selajon was born from a 1979 mirror-jump disaster at the dam laboratory. An early Compni organization tried to reproduce alien phase technology, trapping 12 researchers in quantum superposition. Their minds merged over 40 years into a purple specter bearing a giant scythe. Woven from the topological data of lab fences, the scythe tears tiny wormholes between reality and the mirror realm. When players look at mirrors, Selajon manifests in reality; when they turn away, attacks reflect from the mirror realm. Lena's records suggest Ironblood General preserved the lab to collect phase-entanglement data for beacon calibration.",
+    "reason": "numbers",
+    "source": "幽廊断界者·塞拉琼恩@@「维度实验的悲鸣残响」大坝实验室1979年的\"镜面跃迁\"事故造就了塞拉琼恩。当时康普尼前身机构试图复制外星相位科技，却将12名研究员永远囚禁在量子叠加态。他们的意识在四十年间不断碰撞融合，最终在暗物质浸润下凝聚成手持巨型镰刀的紫色幽影。塞拉琼恩的镰刀并非实体，而是用实验室栅栏的拓扑数据编织而成，每次斩击都在现实与镜界间制造微型虫洞。其战斗逻辑遵循量子不可测原理——当玩家注视镜面时，他的真身会出现在现实维度；当视线移开，攻击则从镜界折射而出。莱娜的监控记录显示，铁血将军刻意保留该实验室，正是要收集塞拉琼恩的\"相位纠缠数据\"用于星际信标校准。"
+  },
+  {
+    "english": "Upgrade the Slow Trap to Level 3 by clicking the arrow next to it.",
+    "reason": "numbers",
+    "source": "强化减速陷阱到第三级，点击缓速陷阱旁边的箭头可以升级陷阱"
+  },
+  {
+    "english": "You haven't cleared <font color='#E84906'>Hero difficulty with at least 400,000 points</font> on this map.<br>The difficulty has been changed from <font color='#E84906'>Advanced Hero</font> to <font color='#22CC44'>Hero</font>.",
+    "reason": "numbers",
+    "source": "当前地图<font color='#E84906'> 英雄难度尚未通关或英雄最高分数未达到40万</font>，<br>因此该地图难度由<font color='#E84906'> 高级英雄 </font>调整为<font color='#22CC44'> 英雄 </font>，请继续努力！"
+  },
+  {
+    "english": "You must clear <font color='#E84906'>Hero difficulty with at least 400,000 points</font> before switching into a battle slot.",
+    "reason": "numbers",
+    "source": "当前地图<font color='#E84906'> 英雄难度须通关且最高分数达到40万</font>，才可切换到战斗位，请继续努力！"
+  },
+  {
+    "english": "You must clear <font color='#E84906'>Hero difficulty with at least 400,000 points</font> on this map to create or join an Advanced Hero room.",
+    "reason": "numbers",
+    "source": "当前地图<font color='#E84906'> 英雄难度须通关且最高分数达到40万</font>，才可进入或创建高级英雄房间，请继续努力！"
+  },
+  {
+    "english": "This map is on Inferno. You must <font color='#E84906'>clear Hero $PassTimes$ times and reach a high score of $ScoreValue$ × 10,000</font> before entering a battle slot.",
+    "reason": "numbers",
+    "source": "当前地图为炼狱难度，<font color='#E84906'> 须英雄难度通关$PassTimes$次且最高分数达到$ScoreValue$万</font>，才可切换到战斗位，请继续努力！"
+  },
+  {
+    "english": "To enter a battle slot on this Inferno map, you must <font color='#E84906'>clear Hero $PassTimes$ times, reach $ScoreValue$ × 10,000 points, and have a fastest clear time below $MinDuration$ minutes</font>.",
+    "reason": "numbers",
+    "source": "当前地图为炼狱难度，<font color='#E84906'> 须英雄难度通关$PassTimes$次且最高分数达到$ScoreValue$万，并且最快通关时长小于$MinDuration$分钟</font>，才可切换到战斗位，请继续努力！"
+  },
+  {
+    "english": "Even when the battlefield falls silent, your name echoes on. Proof of reaching Legendary Peak in Season 1.",
+    "reason": "numbers",
+    "source": "当战场归于寂静，你的名字仍在回响——这是在S1赛季达到传奇巅峰的证明。"
+  },
+  {
+    "english": "Recording location: My Documents\\逆战\\录像",
+    "reason": "chinese_residual",
+    "source": "录像位置：我的文档\\逆战\\录像"
+  },
+  {
+    "english": "A mass projection device shaped like a miniature stargate. Its projectiles are accelerated under 628G gravity on Gliese 229b, then sent through a stargate to the target. At full output it opens a giant stargate behind the user for continuous bombardment. Curiously, these projectiles were once commonly found in Human Alliance special-forces supply lockers.",
+    "reason": "numbers",
+    "source": "形似微缩星门的质量投射装置，投射物将通过在格利泽229b进行628G的重力加速，再经星门传送至打击地点进行攻击。在其全功率运转时，可在身后展开巨型星门进行连续投射。令人疑惑的是，这些投射物似乎曾大量出现于人类联盟特战队员的后备仓库中。"
+  },
+  {
+    "english": "Earn Monthly Vouchers by completing missions and playing ranked matches. They reset at 6 AM on the 1st of each month. Select to view spending history.",
+    "reason": "numbers",
+    "source": "您可以通过完成任务和参加排位赛来获得月券，月券每个月1号清晨6点会自动清空，点击可查看消费清单"
+  },
+  {
+    "english": "Unlock Inferno difficulty on three Zombie Hunt maps to earn the Inferno King achievement.",
+    "reason": "numbers",
+    "source": "成功解锁3张猎场地图炼狱模式，获得炼狱王者成就"
+  },
+  {
+    "english": "I have one hour left before I become a City Star!",
+    "reason": "numbers",
+    "source": "我还有1个小时就会变成城市之星啦！"
+  },
+  {
+    "english": "Basic Battle Pass Package — 20% Off",
+    "reason": "format_tokens",
+    "source": "战令基础套餐    8折"
+  },
+  {
+    "english": "Deluxe Battle Pass Package — 40% Off",
+    "reason": "format_tokens",
+    "source": "战令豪华套餐    6折"
+  },
+  {
+    "english": "Exclusive commemorative profile card for NZQQ's 8th anniversary, celebrating a fighting spirit.",
+    "reason": "numbers",
+    "source": "战出逆态度，逆火八周年专属纪念名片"
+  },
+  {
+    "english": "Clan funding contributions top 10 ranking (updated every hour)",
+    "reason": "numbers",
+    "source": "战队资金捐献 TOP10 排行榜（每小时刷新一次）"
+  },
+  {
+    "english": "Open for 6 Revival Coins and one Rare Fragment. Multiple purchases multiply both rewards. (Rare Prize Pool system removed in month 12 of 2025, along with the store offering.)",
+    "reason": "numbers",
+    "source": "打开礼包可以得到6枚复活币，额外赠送一个稀有碎片。同时购买多个礼包，获得的复活币和稀有道具碎片按倍数累加。（稀有奖池系统于2025年12月版本整体下架，商城投放途径同步下掉）"
+  },
+  {
+    "english": "A magical bracelet with the power to reverse time. In PvE, when your HP falls to 40%, it restores 50% of the HP lost in the preceding 10s in one burst. Cooldown: 150s. If time turned back, would you win it all?",
+    "reason": "numbers",
+    "source": "拥有着倒转时空力量的神奇手环，在PVE模式下，当玩家血量降低至40%时，一次性恢复前10s中损失血量的50%，冷却时间150s。“如果时光倒流，你是否会赢下一切？”"
+  },
+  {
+    "english": "0 Icon 2",
+    "reason": "numbers",
+    "source": "挀0Icon2"
+  },
+  {
+    "english": "In the new ranked mode, maintain a K/D ratio above 1.5 after reaching over 2000 kills.",
+    "reason": "numbers",
+    "source": "新排位赛中在杀敌数在达到2000人以上时，K/D比率高于1.5"
+  },
+  {
+    "english": "Daily missions can be replaced up to $Value$ times per day. Progress resets at midnight every day.",
+    "reason": "numbers",
+    "source": "日任务全天最多可更换$Value$次，进度在每日0点重置"
+  },
+  {
+    "english": "Time Rewind has been upgraded to Time-Gilded Memories! Play to earn Fantasy Sets, Collectible Divine Weapons and other weapon collections.<br><br><font color='#FFFF00'><B>How to Obtain Fantasy Sets:</B></font>Fantasy Set drops unlock on February 5, 2026. Clear Time-Gilded Memories stages to earn Fantasy Tickets and draw for set items during the event. Weapons from the set also have a very small chance to drop directly from stages.<br>Fantasy draws are without replacement. Once an item reaches its acquisition limit, it is removed from the pool, increasing the chance of obtaining set weapons.<br><br><font color='#FFFF00'><B>How to Obtain Collectible Divine Weapons:</B></font>Complete Growth Goal missions for Collectible Divine Weapon Tickets, used to draw these weapons. They also have a chance to drop upon clearing Time-Gilded Memories stages.",
+    "reason": "numbers",
+    "source": "时光回溯玩法全新升级为时光流金，参与即可获取奇想套、典藏神器等系列武器。<br><br><font color='#FFFF00'><B>奇想套获取方式：</B></font>奇想套于2026年2月5日起解锁掉落，通关时光流金玩法关卡可获取奇想券，在时光流金活动中抽取奇想套。在时光流金关卡中也有极小概率可以直接掉落奇想套中的武器。<br>奇想套为不放回式抽取，当某些道具达到获取次数上限时，将从奖池移出，提升奇想套武器抽取几率。<br><br><font color='#FFFF00'><B>典藏神器获取方式：</B></font>完成成长目标任务获取典藏神器券，可抽取典藏神器。同时通关时光流金关卡，有几率掉落典藏神器。"
+  },
+  {
+    "english": "A starry football showdown!\\zAvailable: September 28–October 15.\\n",
+    "reason": "numbers",
+    "source": "星光之夜，决胜绿茵！\\z玩法开放时间：9月28日~10月15日\\n"
+  },
+  {
+    "english": "Ten years of Ni Zhan with you by our side. Sail the sea of stars and pursue your dreams. Ni Zhan 10th Anniversary commemorative collector's profile card.",
+    "reason": "numbers",
+    "source": "春秋十载，逆战有你，星海征途，扬帆逐梦。逆战十周年纪念典藏名片。"
+  },
+  {
+    "english": "Earn Over 10,000 in a Month",
+    "reason": "numbers",
+    "source": "月入过万"
+  },
+  {
+    "english": "Monthly Vouchers will be automatically removed at 6 AM on the 1st of each month, so please use them in time.",
+    "reason": "numbers",
+    "source": "月券在每个自然月的1号凌晨6点会自动清空，请注意及时消费。"
+  },
+  {
+    "english": "Monthly Vouchers reset at 6 AM on the 1st of each month.",
+    "reason": "numbers",
+    "source": "月券每个月1号清晨6点会自动清空"
+  },
+  {
+    "english": "Monthly Vouchers reset at 6 AM on day 1 of each month. Select this to see your spending history.",
+    "reason": "numbers",
+    "source": "月券每个月1号清晨6点会自动清空，点击可查看消费清单"
+  },
+  {
+    "english": "Two modes: automatic mode hits 4 enemies in a single attack and deals increasing damage over time. Mounted mode combines 4 lasers into 1, dealing constant damage within a small area. (Tower Defense only.)",
+    "reason": "numbers",
+    "source": "有自动和乘坐两种模式。自动模式时1次攻击4个敌人，持续造成伤害，持续时间越长伤害越高；乘坐模式时4道激光汇聚为1道，对小范围目标内造成恒定伤害。（仅限塔防模式使用）"
+  },
+  {
+    "english": "You have used all challenges this week. Try again after the reset on Monday at 00:00.",
+    "reason": "numbers",
+    "source": "本周挑战次数已耗尽。请于周一0点重置挑战次数后，再来挑战"
+  },
+  {
+    "english": "Monthly high scores reset at 6 AM on the 1st of each month.",
+    "reason": "numbers",
+    "source": "本月最高纪录每月1号凌晨六点重置"
+  },
+  {
+    "english": "A 2017 M4 rifle with 108 Voi River diamonds set into its body. Preserves the M4 family's dependable stability and accuracy while offering a luxurious look for new recruits.",
+    "reason": "numbers",
+    "source": "枪身镶有108颗沃耶河钻石的2017最新M4步枪，沿袭了M4系列步枪的稳定性和精准度，新兵专属，土豪必备！"
+  },
+  {
+    "english": "Happy Challenge special currency. When your Happy Coins reach 0, the system awards you 500 coins, up to 4 times daily. Join the fun!",
+    "reason": "numbers",
+    "source": "欢乐挑战赛专用货币，当你欢乐币为0时，系统会赠送你500，每天最多四次，快来参加吧!!!"
+  },
+  {
+    "english": "The system resets at 6 AM on the 1st of each month",
+    "reason": "numbers",
+    "source": "每月1号凌晨6点重置"
+  },
+  {
+    "english": "Air Hammer (4th Anniversary)",
+    "reason": "numbers",
+    "source": "气锤(四周年版)"
+  },
+  {
+    "english": "Water balloons aren't grenades. Aim at your opponent to win!\\zAvailable September 28–October 15.\\n",
+    "reason": "numbers",
+    "source": "水球不是手雷，瞄准对手才能致胜。\\z玩法开放时间：9月28日~10月15日\\n"
+  },
+  {
+    "english": "Desert SPAS-12",
+    "reason": "numbers",
+    "source": "沙漠SPAS12"
+  },
+  {
+    "english": "Activity tip 1",
+    "reason": "numbers",
+    "source": "活动Tips1"
+  },
+  {
+    "english": "Activity Tips 2",
+    "reason": "numbers",
+    "source": "活动Tips2"
+  },
+  {
+    "english": "Activity Tip 3",
+    "reason": "numbers",
+    "source": "活动Tips3"
+  },
+  {
+    "english": "Activity Tip 4",
+    "reason": "numbers",
+    "source": "活动Tips4"
+  },
+  {
+    "english": "Activity Tip 5",
+    "reason": "numbers",
+    "source": "活动Tips5"
+  },
+  {
+    "english": "Activity Tip 6",
+    "reason": "numbers",
+    "source": "活动Tips6"
+  },
+  {
+    "english": "Abyss Twin Shadows — Top 3",
+    "reason": "numbers",
+    "source": "深渊双影三甲"
+  },
+  {
+    "english": "Abyss Twin Shadows — Top 10",
+    "reason": "numbers",
+    "source": "深渊双影十人"
+  },
+  {
+    "english": "Abyss Twin Shadows — Top 100",
+    "reason": "numbers",
+    "source": "深渊双影百强"
+  },
+  {
+    "english": "Abyss Four Aspects — Top 3",
+    "reason": "numbers",
+    "source": "深渊四象三甲"
+  },
+  {
+    "english": "Abyss Four Aspects — Top 10",
+    "reason": "numbers",
+    "source": "深渊四象十人"
+  },
+  {
+    "english": "Abyss Four Aspects — Top 100",
+    "reason": "numbers",
+    "source": "深渊四象百强"
+  },
+  {
+    "english": "Abyss Lone Wolf — Top 3",
+    "reason": "numbers",
+    "source": "深渊独行三甲"
+  },
+  {
+    "english": "Abyss Lone Wolf — Top 10",
+    "reason": "numbers",
+    "source": "深渊独行十人"
+  },
+  {
+    "english": "Abyss Lone Wolf — Top 100",
+    "reason": "numbers",
+    "source": "深渊独行百强"
+  },
+  {
+    "english": "Abyss Vanguard — Top 3",
+    "reason": "numbers",
+    "source": "深渊群锋三甲"
+  },
+  {
+    "english": "Abyss Vanguard — Top 10",
+    "reason": "numbers",
+    "source": "深渊群锋十人"
+  },
+  {
+    "english": "Abyss Vanguard — Top 100",
+    "reason": "numbers",
+    "source": "深渊群锋百强"
+  },
+  {
+    "english": "Reminder: Achievement Privilege rewards may be claimed 1 time each month and reset on the 1st. You must be active for more than 10 days in the current month to refresh next month's pack.",
+    "reason": "numbers",
+    "source": "温馨提示：成就特权每月都可以领取一次，每个自然月的1日重置，当月必须活跃超过10天下月的礼包才可重置"
+  },
+  {
+    "english": "The Night Brocade twin-sword backpack carries two Ghost Warrior Thunderblades captured after a battle in Sakura City. After taking damage, restores 1 health per second for 5 seconds. With Brocade Yuebai equipped, restores 2 health per second for 5 seconds instead. Equipping Night Brocade - Yuebai and her weapon spirit alongside it grants one extra Tower Defense trap slot.",
+    "reason": "numbers",
+    "source": "特别的双剑背包-锦衣夜行来临。与樱之城神秘人鏖战后，夺得两把神秘武器鬼武雷切并置于背包中，以双剑明志，增添一份决绝感。受到伤害后在5秒内可以持续回复生命值，每秒回复1点。同时装备锦衣月白角色：受到伤害后在5秒内，每秒回复2点生命。与锦衣夜行-月白和锦衣夜行-月白枪灵同时装备时，塔防模式额外增加一个陷阱格子。"
+  },
+  {
+    "english": "Mad Dog@@A guard dog trained by the Gestapo in a concentration camp. It died under T-34 fire during a Soviet counteroffensive. Little else is known; no one attacked by it survived intact to tell the tale.",
+    "reason": "numbers",
+    "source": "狂犬@@盖世太保在集中营里驯养的警戒犬，在苏军反攻时死在T34的炮火之下，喋血全身，具体信息不详，因为其口下没有留下过活人甚至完尸可以鉴定。"
+  },
+  {
+    "english": "Test your sniper accuracy for a high score.\\zAvailable: September 28–October 15.\\n",
+    "reason": "numbers",
+    "source": "狙击打靶，挑战高分。\\z玩法开放时间：9月28日~10月15日\\n"
+  },
+  {
+    "english": "Execute bosses a total of 30 times using the Heavenly Emperor set in Zombie Hunt.",
+    "reason": "numbers",
+    "source": "猎场模式使用天帝套累计斩杀boss30次。"
+  },
+  {
+    "english": "In one Zombie Hunt match, execute a boss 3 or more times using the Heavenly Emperor set.",
+    "reason": "numbers",
+    "source": "猎场模式单局使用天帝套斩杀boss3次以上。"
+  },
+  {
+    "english": "Telecom Region 1",
+    "reason": "numbers",
+    "source": "电信一区"
+  },
+  {
+    "english": "One empty player slot",
+    "reason": "numbers",
+    "source": "空1个人"
+  },
+  {
+    "english": "Day 1",
+    "reason": "numbers",
+    "source": "第一天"
+  },
+  {
+    "english": "Day 7",
+    "reason": "numbers",
+    "source": "第七天"
+  },
+  {
+    "english": "Day 3",
+    "reason": "numbers",
+    "source": "第三天"
+  },
+  {
+    "english": "Day 2",
+    "reason": "numbers",
+    "source": "第二天"
+  },
+  {
+    "english": "Day 5",
+    "reason": "numbers",
+    "source": "第五天"
+  },
+  {
+    "english": "Day 6",
+    "reason": "numbers",
+    "source": "第六天"
+  },
+  {
+    "english": "Day 4",
+    "reason": "numbers",
+    "source": "第四天"
+  },
+  {
+    "english": "Elite Level 1",
+    "reason": "numbers",
+    "source": "精英一级"
+  },
+  {
+    "english": "Unlock by defeating 10,000 monsters and clearing this map 5 times on Hero difficulty.",
+    "reason": "numbers",
+    "source": "累计在本地图的英雄难度击杀一万只怪物并通关五次后解锁"
+  },
+  {
+    "english": "An animated 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2012. Thank you for staying with Ni Zhan.",
+    "reason": "numbers",
+    "source": "自2012年加入逆战战场的老玩家们可以领取，此喷漆为动态，是为爱陪伴的纪念，6周年感恩有你相随"
+  },
+  {
+    "english": "An animated 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2013. Thank you for staying with Ni Zhan.",
+    "reason": "numbers",
+    "source": "自2013年加入逆战战场的老玩家们可以领取，此喷漆为动态，是为爱陪伴的纪念，6周年感恩有你相随"
+  },
+  {
+    "english": "An animated 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2014. Thank you for staying with Ni Zhan.",
+    "reason": "numbers",
+    "source": "自2014年加入逆战战场的老玩家们可以领取，此喷漆为动态，是为爱陪伴的纪念，6周年感恩有你相随"
+  },
+  {
+    "english": "A static 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2015. Thank you for staying with Ni Zhan.",
+    "reason": "numbers",
+    "source": "自2015年加入逆战战场的老玩家们可以领取，此喷漆为静态，是为爱陪伴的纪念，6周年感恩有你相随"
+  },
+  {
+    "english": "A static 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2016. Thank you for staying with Ni Zhan.",
+    "reason": "numbers",
+    "source": "自2016年加入逆战战场的老玩家们可以领取，此喷漆为静态，是为爱陪伴的纪念，6周年感恩有你相随"
+  },
+  {
+    "english": "A static 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2017. Thank you for staying with Ni Zhan.",
+    "reason": "numbers",
+    "source": "自2017年加入逆战战场的老玩家们可以领取，此喷漆为静态，是为爱陪伴的纪念，6周年感恩有你相随"
+  },
+  {
+    "english": "A static 6th-anniversary commemorative spray for veteran players who joined the battlefield in 2018. Thank you for staying with Ni Zhan.",
+    "reason": "numbers",
+    "source": "自2018年加入逆战战场的老玩家们可以领取，此喷漆为静态，是为爱陪伴的纪念，6周年感恩有你相随"
+  },
+  {
+    "english": "Open at least 2 Clan Armories (excluding the System Armory) to transfer items!",
+    "reason": "numbers",
+    "source": "至少需要开启两个或两个以上战队仓库（不包括系统仓库）才可转移道具！"
+  },
+  {
+    "english": "Hero — Unit 02",
+    "reason": "numbers",
+    "source": "英雄-二号机"
+  },
+  {
+    "english": "Hero — Unit 01",
+    "reason": "numbers",
+    "source": "英雄-初号机"
+  },
+  {
+    "english": "Hero — Unit 00",
+    "reason": "numbers",
+    "source": "英雄-零号机"
+  },
+  {
+    "english": "Clear Hero difficulty with at least 400,000 points to unlock this setting.",
+    "reason": "numbers",
+    "source": "英雄难度通关且最高分达到40万可开启此设置"
+  },
+  {
+    "english": "Unlock First Charge",
+    "reason": "numbers",
+    "source": "解锁第1次冲锋"
+  },
+  {
+    "english": "You must clear <font color='#E84906'>Hero difficulty with at least 400,000 points</font> to create or join an Advanced Hero room on this map.",
+    "reason": "numbers",
+    "source": "该地图<font color='#E84906'> 英雄难度须通关且分数达到40万</font>，才可创建或加入该地图的高级英雄房间，请继续努力！"
+  },
+  {
+    "english": "This is an Inferno room. You must <font color='#E84906'>clear Hero $PassTimes$ times and reach a Hero high score of $ScoreValue$ × 10,000</font> to enter.",
+    "reason": "numbers",
+    "source": "该房间当前为炼狱难度，<font color='#E84906'> 须英雄通关$PassTimes$次且英雄最高分数达到$ScoreValue$万</font>，才可进入，请继续努力！"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 7 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第七届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Gold rank in ranked tournament 7 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第七届天梯赛中成功进入黄金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 3 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第三届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 9 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第九届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Gold rank in ranked tournament 9 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第九届天梯赛中成功进入黄金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 2 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第二届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 5 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第五届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Gold rank in ranked tournament 5 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第五届天梯赛中成功进入黄金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 8 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第八届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Gold rank in ranked tournament 8 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第八届天梯赛中成功进入黄金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 6 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第六届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Gold rank in ranked tournament 6 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第六届天梯赛中成功进入黄金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 10 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第十届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Gold rank in ranked tournament 10 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第十届天梯赛中成功进入黄金级排位的玩家"
+  },
+  {
+    "english": "Awarded to players who reached Platinum rank in ranked tournament 4 during closed beta",
+    "reason": "numbers",
+    "source": "该项荣誉特授予封测期间在第四届天梯赛中成功进入白金级排位的玩家"
+  },
+  {
+    "english": "Use to save 5000 NZ Points on a single item costing more than 15000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过15000NZ点可凭此券抵扣5000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 10000 NZ Points on a single item costing more than 20000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过20000NZ点可凭此券抵扣10000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 1000 NZ Points on a single item costing more than 2000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过2000NZ点可凭此券抵扣1000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 10000 NZ Points on a single item costing more than 30000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过30000NZ点可凭此券抵扣10000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 1000 NZ Points on a single item costing more than 3000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过3000NZ点可凭此券抵扣1000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 2000 NZ Points on a single item costing more than 3000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过3000NZ点可凭此券抵扣2000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 1000 NZ Points on a single item costing more than 5000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过5000NZ点可凭此券抵扣1000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 2000 NZ Points on a single item costing more than 5000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过5000NZ点可凭此券抵扣2000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 3000 NZ Points on a single item costing more than 5000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过5000NZ点可凭此券抵扣3000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 2000 NZ Points on a single item costing more than 8000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过8000NZ点可凭此券抵扣2000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 3000 NZ Points on a single item costing more than 8000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过8000NZ点可凭此券抵扣3000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Use to save 5000 NZ Points on a single item costing more than 8000 NZ Points. Not valid for holiday items.",
+    "reason": "numbers",
+    "source": "购买单件商品价格超过8000NZ点可凭此券抵扣5000NZ点。（节日商品不可使用此折扣券）"
+  },
+  {
+    "english": "Congratulations to Yulong Zaitian! Open to all players June 16.",
+    "reason": "numbers",
+    "source": "贺御龙在天6.16不限号"
+  },
+  {
+    "english": "Season — Top 10",
+    "reason": "numbers",
+    "source": "赛季-赛季十强"
+  },
+  {
+    "english": "Season — Top 100",
+    "reason": "numbers",
+    "source": "赛季-赛季百强"
+  },
+  {
+    "english": "A July (month 7) 2019 anniversary event item. Earn it by getting kills and redeem it for Q Coins and NZ Points during the event.",
+    "reason": "numbers",
+    "source": "逆战2019年7月周年庆活动道具，游戏内完成击杀可获得，可用于兑换Q币及NZ点！（仅限活动期间兑换哦）"
+  },
+  {
+    "english": "NZQQ 12th Anniversary profile card featuring Xiyao holding the Cangwu Qilin King and preparing for battles after the Moonfall.",
+    "reason": "numbers",
+    "source": "逆战十二周年纪念名片，兮瑶手持苍梧麟王，准备投身到月陨日后的战斗之中。"
+  },
+  {
+    "english": "NZQQ 8th Anniversary",
+    "reason": "numbers",
+    "source": "逆火八周年"
+  },
+  {
+    "english": "Clear a Normal or Hero difficulty level to earn one Clearance Card for that PvE mode.",
+    "reason": "numbers",
+    "source": "通关普通或英雄难度可获得对应闯关模式通关卡1张"
+  },
+  {
+    "english": "Reset this Talent loadout? This consumes 1 Talent Reset Card. Confirm use?",
+    "reason": "numbers",
+    "source": "重置该套天赋需要消耗一个天赋重置卡，确定使用么？"
+  }
+]

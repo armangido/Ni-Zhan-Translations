@@ -1,0 +1,114 @@
+[
+  {
+    "english": "Cutting Tool branch: deal area damage to nearby ground targets and briefly increase damage they take on a successful hit.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "切割机分支，对自身附近的地面目标造成范围伤害，成功时附加短时间伤害加深。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shrink and weaken most enemies, reducing their speed and health",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "可以将大多数敌人缩小弱化，降低敌人的速度与血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Collapse Catastrophe Orb branch: the exploding ice crystal lotus rapidly freezes targets and immobilizes them.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "塌缩灾球分支，冰晶莲花炸开可迅速冷冻受击者并使他们无法动弹。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A spiked bunker trap that extends sharp spikes, causing enemies that touch it to bleed continuously",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "尖刺碉堡造型的陷阱，周身可伸展出锐利的茅刺，触碰到的敌人会流血不止",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tower of Slaughter branch: sturdy defenses and rapidly spinning saw blades damage enemies while healing the trap.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "屠戮尖塔分支，坚固的防御，锯齿高速旋转对敌方造成伤害的同时治疗自身。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weakening Trap",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弱化陷阱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Improve the slow effect",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "强化减速效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Extreme Cold Ice Gun Launcher",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "极寒冰枪发射器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Poison Spike Trap",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "毒刺陷阱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When the poison gas skill activates, it knocks Cyborgs back a long distance and deals damage over time.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "毒气属性技能释放时，可将塞伯格远距离击退，并造成持续伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Laser Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "激光箭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Electric Shock Trap",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "电击陷阱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magnetic Storm Array",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "磁暴阵列",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Awakening Energy Collector",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒能量收集器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Quantum Defense Tower",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "量子防御塔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Anti-Air Turret",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防空炮塔",
+    "source_occurrences_in_v155": 1
+  }
+]

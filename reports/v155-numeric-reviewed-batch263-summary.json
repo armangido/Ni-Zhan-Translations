@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 67
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 67,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 67,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "65e916af8be0a14c77e5431cc79437c52c339680de41838794c1dac4e38683cd",
+  "terms_in_lexicon": 68,
+  "top_comment_counts": {
+    "F技能时的伤害检测范围（需要比伤害盒判定范围大）": 1,
+    "双人载具2P玩家摄像机位置横向偏移大小": 1,
+    "大蛇载具增加生命偷取": 1,
+    "大蛇载具增加闪避": 1,
+    "左键前置弹夹(本武器已单独处理，该参数无效)": 1,
+    "左键后备弹夹(本武器已单独处理，该参数无效)": 1,
+    "巨神斧CD时间": 1,
+    "带多少晶石没有切枪商店限制": 1,
+    "慢刀减攻速层数3": 1,
+    "技能点击后产生的水晶小怪（自爆）的数量": 1,
+    "护甲值 (ArmorValue)/50": 1,
+    "持续按下F键时生成的下一个岩石墙的距离": 1,
+    "普攻m次加n个能量，这个是m": 1,
+    "杀戮值最大值，达到该值切换为恶魔形态": 1,
+    "潜行/弧线冲刺 技能：粘液伤害盒持续时间": 1,
+    "精绝女王切3P视角玩家摄像机位置Z偏移大小": 1,
+    "腐蚀二费_最大穿透数（穿透1个敌人后爆炸）_单一": 1,
+    "血荆棘穿刺施法时减伤百分比": 1,
+    "骨针周围蝙蝠区的自身生命值（4难度）": 1,
+    "魔蛛冲撞能量弹能量弹伤害值（邪恶庇护）": 1
+  },
+  "total_source_occurrences": 67,
+  "version": "v155"
+}

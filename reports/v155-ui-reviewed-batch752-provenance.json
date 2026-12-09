@@ -1,0 +1,352 @@
+[
+  {
+    "english": "Jingjue Queen Active Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精绝女王主动技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Red Envelope - 2023*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "红包-2023*1",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Red Envelope Fragment - 2023*3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "红包碎片-2023*3",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Red Envelope Fragment - 2023*5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "红包碎片-2023*5",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Commemorative Statue",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "纪念雕像",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Emerald Dragon Egg (Universal)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "翡翠龙蛋（通用）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Azure Dragon Ring Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "苍龙之戒技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Book of Glory x1888",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍x1888",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Book of Glory x288",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍x288",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Book of Glory x2888",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍x2888",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Book of Glory x488",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍x488",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Book of Glory x888",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀典籍x888",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Glory Silver Coin*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀银币*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Glory Silver Coin*10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀银币*10",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Glory Silver Coin*3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀银币*3",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Glory Silver Coin*5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荣耀银币*5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blade of Horus Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荷鲁斯之刃碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Toad Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蛤蟆手雷",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Toad Grenade (3 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蛤蟆手雷（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Awakened Base Ring - Increase Movement Speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "觉醒底板戒指-增加移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Coupon 2000 NZ Points (3 Days)*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "购物券2000NZ点（3天）*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Coupon 5000 NZ Points (3 Days)*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "购物券5000NZ点（3天）*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Winter Low Tier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·冬季低阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Winter High Tier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·冬季高阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Academy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·学院派",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Crystal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·晶石",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Lemon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·柠檬",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Sakura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·樱花",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Amusement Park",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·游乐园",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Lava",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·熔岩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Watermelon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·西瓜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Advanced Sakura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·高级樱花",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Academy Skill Card - Powerful Marinade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回学院派技能卡·强效腌制",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Academy Skill Card - Sweet Tooth",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回学院派技能卡·独爱甜食",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Academy Skill Card - Spicy Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回学院派技能卡·辣饮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Crystal Skill Card - Chili Lover",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回晶石技能卡·无辣不欢",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Crystal Skill Card - Sweet Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回晶石技能卡·甜饮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Crystal Skill Card - Super Blend",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回晶石技能卡·超级搅拌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Chili Lover II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·无辣不欢II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Chili Lover III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·无辣不欢III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Chili Lover IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·无辣不欢IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Chili Lover V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·无辣不欢V",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Sweet Drink II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·甜饮II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Sweet Drink III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·甜饮III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Sweet Drink IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·甜饮IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Sweet Drink V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·甜饮V",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Super Blend II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·超级搅拌II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Super Blend III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·超级搅拌III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Super Blend IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·超级搅拌IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Snake Skill Card - Super Blend V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回贪吃蛇技能卡·超级搅拌V",
+    "source_occurrences_in_v155": 1
+  }
+]

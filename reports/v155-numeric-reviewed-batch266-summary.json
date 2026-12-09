@@ -1,0 +1,31 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 13
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 13,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 13,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "4672bf334e2fd15d1e95fdb9ec01fbecbb777cd1a42fca7f0ba223fbeccf5e90",
+  "terms_in_lexicon": 13,
+  "top_comment_counts": {
+    "boss血量小于总血量的百分之...时开始一阶段转2阶段": 1,
+    "主驾1P视角上下角度范围(45度,(65535*45)/360)": 1,
+    "僚机飞行碰撞前预留的用来回转的空间,小于这个距离直接停止,防止穿墙": 1,
+    "双星离子团杀怪掉落次级离子团概率50=50%": 1,
+    "吸力范围(场景中心为圆心的半径，在半径内的玩家不受吸力)": 1,
+    "扭蛋载弹量 特殊模式(变异战新图)": 1,
+    "投枪寻敌最大检测俯仰角度(0-65535 == 0度-360度)": 1,
+    "普攻发射冰能量体的概率(火能量体为100-这个数)(整数)": 1,
+    "最大检测俯仰角度(0-65535 == 0度-360度)": 1,
+    "每次HUD对应buff层数 2 5 8 即 2层 5层 8层改变hud": 1,
+    "空气墙爆炸产生的对地上的小怪推力的大小（除非表现不好否则不建议修改）": 1,
+    "配置整数神龙之速层数阈值（1/2跑拖尾 3腾空拖尾）": 1,
+    "镰刀虚影AOE伤害 Lv1": 1
+  },
+  "total_source_occurrences": 13,
+  "version": "v155"
+}

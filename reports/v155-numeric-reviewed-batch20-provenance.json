@@ -1,0 +1,751 @@
+[
+  {
+    "english": "0.0333;//Aim-down-sights duration",
+    "exact_comment_source": "开镜时长",
+    "method": "curated_parameter_comment",
+    "source": "0.0333;//开镜时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.03;Active damage increase percentage per stack",
+    "exact_comment_source": "主动每层增伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.03;主动每层增伤百分比",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.03;Percentage of maximum health deducted when adding passive stacks",
+    "exact_comment_source": "增加被动层数是扣除生命最大值的百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.03;增加被动层数是扣除生命最大值的百分比",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.08; Amplitude control variable",
+    "exact_comment_source": "振幅控制变量",
+    "method": "curated_parameter_comment",
+    "source": "0.08; 振幅控制变量",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.176;Charged attack firing effect duration (must be less than StrongAttackAnimTime)",
+    "exact_comment_source": "蓄力攻击发射效果时长(此时间需要小于StrongAttackAnimTime)",
+    "method": "curated_parameter_comment",
+    "source": "0.176;蓄力攻击发射效果时长(此时间需要小于StrongAttackAnimTime)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1; Magnification frequency",
+    "exact_comment_source": "放大频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1; 放大频率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1;//Interval between rows",
+    "exact_comment_source": "一排间的间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//一排间的间隔时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1;//Monster-pushing projectile damage interval",
+    "exact_comment_source": "推怪射弹伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//推怪射弹伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1;//Monster-pushing projectile area damage interval",
+    "exact_comment_source": "推怪射弹范围伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//推怪射弹范围伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1;//Dragon flame projectile damage check interval",
+    "exact_comment_source": "龙炎弹伤害检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//龙炎弹伤害检测间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1;Monster gathering effect interval",
+    "exact_comment_source": "聚怪作用间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;聚怪作用间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1;Flying object damage interval",
+    "exact_comment_source": "飞行体伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;飞行体伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.2;//Left-click interval after time compression",
+    "exact_comment_source": "时间压缩后左键间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//时间压缩后左键间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.2;Number of shots needed to increase the overheat bar by 1%",
+    "exact_comment_source": "过热条涨1%需要开多少次火",
+    "method": "curated_parameter_comment",
+    "source": "0.2;过热条涨1%需要开多少次火",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.33;Left-click basic attack firing interval",
+    "exact_comment_source": "左键普攻开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.33;左键普攻开火间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.33;Charged attack animation duration",
+    "exact_comment_source": "蓄力攻击动作播放时长",
+    "method": "curated_parameter_comment",
+    "source": "0.33;蓄力攻击动作播放时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.3;//Animation duration for switching from B grenades to A beam shots",
+    "exact_comment_source": "从B榴弹切A射线弹的动画时长",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//从B榴弹切A射线弹的动画时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.3;//Animation duration for switching from B grenades to A shotgun shots",
+    "exact_comment_source": "从B榴弹切A散弹的动画时长",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//从B榴弹切A散弹的动画时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.3;//Venom damage is calculated at intervals",
+    "exact_comment_source": "毒液每隔一段时间计算一次伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//毒液每隔一段时间计算一次伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.3;Time before removing one passive stack",
+    "exact_comment_source": "多久减少一层被动",
+    "method": "curated_parameter_comment",
+    "source": "0.3;多久减少一层被动",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.45;Left-click first-stage damage interval",
+    "exact_comment_source": "左键一段伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.45;左键一段伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.4;//Interval between directions ,must be at least BulletInterval*(NumBulletsPerDirection-1)",
+    "exact_comment_source": "方向间的间隔时间 ,必须大于等于BulletInterval*(NumBulletsPerDirection-1)",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//方向间的间隔时间 ,必须大于等于BulletInterval*(NumBulletsPerDirection-1)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.4;Lena Tower Defense scaling",
+    "exact_comment_source": "莱娜塔防缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.4;莱娜塔防缩放",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.4;Selected marker display duration (seconds); the monster is instantly killed only after this expires",
+    "exact_comment_source": "选中标记展示时长（秒），到时后才真正秒杀怪物",
+    "method": "curated_parameter_comment",
+    "source": "0.4;选中标记展示时长（秒），到时后才真正秒杀怪物",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.50;Ultimate ready HUD effect screen position X",
+    "exact_comment_source": "大招可用HUD特效屏幕位置X",
+    "method": "curated_parameter_comment",
+    "source": "0.50;大招可用HUD特效屏幕位置X",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;//Animation duration for switching from A beam shots to B grenades",
+    "exact_comment_source": "从A射线弹切B榴弹的动画时长",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//从A射线弹切B榴弹的动画时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;//Animation duration for switching from A shotgun shots to B grenades",
+    "exact_comment_source": "从A散弹切B榴弹的动画时长",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//从A散弹切B榴弹的动画时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;//Right-click interval after time compression",
+    "exact_comment_source": "时间压缩后右键间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//时间压缩后右键间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;Beam transfer interval",
+    "exact_comment_source": "光束传递间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;光束传递间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;Switch magic attribute",
+    "exact_comment_source": "切魔法属性",
+    "method": "curated_parameter_comment",
+    "source": "0.5;切魔法属性",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;Delay before the first right-click damage instance",
+    "exact_comment_source": "右键第一次产生伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;右键第一次产生伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;Cosine of the maximum horizontal enemy search angle",
+    "exact_comment_source": "寻敌最大左右水平夹角的cos",
+    "method": "curated_parameter_comment",
+    "source": "0.5;寻敌最大左右水平夹角的cos",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.5;Lena default",
+    "exact_comment_source": "莱娜默认",
+    "method": "curated_parameter_comment",
+    "source": "0.5;莱娜默认",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.6;//Spread angle increase after each shot",
+    "exact_comment_source": "每次射击后会增加散射角的幅度",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//每次射击后会增加散射角的幅度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.6;Opening animation duration; switch to the loop animation when it expires",
+    "exact_comment_source": "起手动作时长，到时切换循环动作",
+    "method": "curated_parameter_comment",
+    "source": "0.6;起手动作时长，到时切换循环动作",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.75;Ultimate ready HUD effect screen position Y",
+    "exact_comment_source": "大招可用HUD特效屏幕位置Y",
+    "method": "curated_parameter_comment",
+    "source": "0.75;大招可用HUD特效屏幕位置Y",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.75;Time from ending the dash to hitting the ground, used to synchronize animation frames",
+    "exact_comment_source": "结束冲刺至砸地时间,用于跟动画对帧",
+    "method": "curated_parameter_comment",
+    "source": "0.75;结束冲刺至砸地时间,用于跟动画对帧",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.7;Time until left-click responds again",
+    "exact_comment_source": "左键再次响应时长",
+    "method": "curated_parameter_comment",
+    "source": "0.7;左键再次响应时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.7;Interval before left-click responds again",
+    "exact_comment_source": "左键再次响应的时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.7;左键再次响应的时间间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.8; Damage icon size (scale)",
+    "exact_comment_source": "伤害图标大小(比例)",
+    "method": "curated_parameter_comment",
+    "source": "0.8; 伤害图标大小(比例)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.8;Capture point speed",
+    "exact_comment_source": "抢占点速度",
+    "method": "curated_parameter_comment",
+    "source": "0.8;抢占点速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;//Left",
+    "exact_comment_source": "左边",
+    "method": "curated_parameter_comment",
+    "source": "0;//左边",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;Energy restored per second (wingman use state)",
+    "exact_comment_source": "每秒恢复的能量值(僚机使用状态)",
+    "method": "curated_parameter_comment",
+    "source": "0;每秒恢复的能量值(僚机使用状态)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;Energy restored per second (synergy state)",
+    "exact_comment_source": "每秒恢复的能量值(连携状态)",
+    "method": "curated_parameter_comment",
+    "source": "0;每秒恢复的能量值(连携状态)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.00000;Energy depletion rate",
+    "exact_comment_source": "能量下降速度",
+    "method": "curated_parameter_comment",
+    "source": "1.00000;能量下降速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.03;Movement speed increase 3%",
+    "exact_comment_source": "移速增幅3%",
+    "method": "curated_parameter_comment",
+    "source": "1.03;移速增幅3%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.05;Monster gathering reverse acceleration scale",
+    "exact_comment_source": "聚怪反向加速度缩放",
+    "method": "curated_parameter_comment",
+    "source": "1.05;聚怪反向加速度缩放",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;//Animation duration scale for switching from A beam shots to B grenades",
+    "exact_comment_source": "从A射线弹切B榴弹的动画时长缩放系数",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//从A射线弹切B榴弹的动画时长缩放系数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;//Animation duration scale for switching from A shotgun shots to B grenades",
+    "exact_comment_source": "从A散弹切B榴弹的动画时长缩放系数",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//从A散弹切B榴弹的动画时长缩放系数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;//Animation duration scale for switching from B grenades to A beam shots",
+    "exact_comment_source": "从B榴弹切A射线弹的动画时长缩放系数",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//从B榴弹切A射线弹的动画时长缩放系数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;//Animation duration scale for switching from B grenades to A shotgun shots",
+    "exact_comment_source": "从B榴弹切A散弹的动画时长缩放系数",
+    "method": "curated_parameter_comment",
+    "source": "1.0;//从B榴弹切A散弹的动画时长缩放系数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;Right-click recovery animation duration",
+    "exact_comment_source": "右键收手时长",
+    "method": "curated_parameter_comment",
+    "source": "1.0;右键收手时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;Duration of one loop animation cycle",
+    "exact_comment_source": "循环动作单次时长",
+    "method": "curated_parameter_comment",
+    "source": "1.0;循环动作单次时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.1;Movement speed increase 10%",
+    "exact_comment_source": "移速增幅10%",
+    "method": "curated_parameter_comment",
+    "source": "1.1;移速增幅10%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.25;//Soul orb movement speed increase percentage",
+    "exact_comment_source": "配置灵魂球增加移速百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.25;//配置灵魂球增加移速百分比",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.2;Left-click second-stage damage interval",
+    "exact_comment_source": "左键二段伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.2;左键二段伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.300;Equip duration",
+    "exact_comment_source": "装备时长",
+    "method": "curated_parameter_comment",
+    "source": "1.300;装备时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.3;//Critical damage ratio",
+    "exact_comment_source": "暴击伤害比例",
+    "method": "curated_parameter_comment",
+    "source": "1.3;//暴击伤害比例",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.5;Duration of the red circle around the skill start indicator",
+    "exact_comment_source": "技能开始提示周边红圈时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;技能开始提示周边红圈时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.7;Time until right-click responds again",
+    "exact_comment_source": "右键再次响应时长",
+    "method": "curated_parameter_comment",
+    "source": "1.7;右键再次响应时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10.00;Electrified embers lifetime",
+    "exact_comment_source": "感电余烬生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10.00;感电余烬生命周期",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10.5;Skill duration (configured with an extra 0.5s to ensure the dragon projectile damage increase takes effect)",
+    "exact_comment_source": "技能持续时间时间(多配了0.5s为了保证龙射弹的增伤效果)",
+    "method": "curated_parameter_comment",
+    "source": "10.5;技能持续时间时间(多配了0.5s为了保证龙射弹的增伤效果)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10000.0;//Grenade acceleration",
+    "exact_comment_source": "榴弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "10000.0;//榴弹加速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;//Monster-pushing projectile force",
+    "exact_comment_source": "推怪射弹推力",
+    "method": "curated_parameter_comment",
+    "source": "1000;//推怪射弹推力",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Teammate detection distance when calculating the attack bonus around the activated player",
+    "exact_comment_source": "以被激活人为中心,计算周围队友加攻击力时检测队友的距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;以被激活人为中心,计算周围队友加攻击力时检测队友的距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Range within which teammates have their passive skill activated when the companion spirit uses its active skill",
+    "exact_comment_source": "伴生灵主动技能释放时多少范围内的队友会被激活被动技能",
+    "method": "curated_parameter_comment",
+    "source": "1000;伴生灵主动技能释放时多少范围内的队友会被激活被动技能",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Maximum beam transfer distance",
+    "exact_comment_source": "光束传递最大距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;光束传递最大距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Momentum",
+    "exact_comment_source": "动量",
+    "method": "curated_parameter_comment",
+    "source": "1000;动量",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Right-click knockback distance",
+    "exact_comment_source": "右键击退距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;右键击退距离",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Reserve magazine count",
+    "exact_comment_source": "后备弹夹数",
+    "method": "curated_parameter_comment",
+    "source": "1000;后备弹夹数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Projectile convergence reference distance: distance in front of the muzzle at which the aim point is calculated (minimum 500)",
+    "exact_comment_source": "弹道汇聚参考距离：在枪口前方多远处计算瞄准点（最小500）",
+    "method": "curated_parameter_comment",
+    "source": "1000;弹道汇聚参考距离：在枪口前方多远处计算瞄准点（最小500）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Tesla electromagnetic tower maximum connection radius",
+    "exact_comment_source": "特斯拉电磁塔最远连线半径",
+    "method": "curated_parameter_comment",
+    "source": "1000;特斯拉电磁塔最远连线半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Monster gathering effect range",
+    "exact_comment_source": "聚怪作用范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;聚怪作用范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1000;Tracking projectile speed",
+    "exact_comment_source": "追踪弹速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;追踪弹速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;//Monster-pushing projectile radius",
+    "exact_comment_source": "推怪射弹半径",
+    "method": "curated_parameter_comment",
+    "source": "100;//推怪射弹半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;Charge damage",
+    "exact_comment_source": "冲撞伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;冲撞伤害值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;Total overheat value",
+    "exact_comment_source": "总过热值",
+    "method": "curated_parameter_comment",
+    "source": "100;总过热值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;Moon skill damage area width",
+    "exact_comment_source": "技能月亮伤害范围宽",
+    "method": "curated_parameter_comment",
+    "source": "100;技能月亮伤害范围宽",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;Moon skill damage area length",
+    "exact_comment_source": "技能月亮伤害范围长",
+    "method": "curated_parameter_comment",
+    "source": "100;技能月亮伤害范围长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;Maximum electricity value (integer)",
+    "exact_comment_source": "电力值最大值(整数)",
+    "method": "curated_parameter_comment",
+    "source": "100;电力值最大值(整数)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100;Particle oscillation energy wave width",
+    "exact_comment_source": "粒子震荡能量波宽度",
+    "method": "curated_parameter_comment",
+    "source": "100;粒子震荡能量波宽度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10500;Split beam initial range",
+    "exact_comment_source": "分裂光束首次射程",
+    "method": "curated_parameter_comment",
+    "source": "10500;分裂光束首次射程",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10;Maximum number of targets damaged by right-click",
+    "exact_comment_source": "右键最大伤害人数",
+    "method": "curated_parameter_comment",
+    "source": "10;右键最大伤害人数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10;Number of basic attacks before switching to a charged attack",
+    "exact_comment_source": "多少次普攻后变为蓄力攻击",
+    "method": "curated_parameter_comment",
+    "source": "10;多少次普攻后变为蓄力攻击",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10;Electricity required to increase weapon damage by 1% (integer)",
+    "exact_comment_source": "多少电力值增加武器1%的伤害(整数)",
+    "method": "curated_parameter_comment",
+    "source": "10;多少电力值增加武器1%的伤害(整数)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10;Skill damage increase duration",
+    "exact_comment_source": "技能增伤持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;技能增伤持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10;Maximum energy point count",
+    "exact_comment_source": "最多能量点个数",
+    "method": "curated_parameter_comment",
+    "source": "10;最多能量点个数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10;Electricity consumed from the weapon each time it charges the electromagnetic tower (integer)",
+    "exact_comment_source": "武器给电磁塔充电时,每次武器减少的电力值(整数)",
+    "method": "curated_parameter_comment",
+    "source": "10;武器给电磁塔充电时,每次武器减少的电力值(整数)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10;Maximum energy stacks",
+    "exact_comment_source": "能量叠加最高层数",
+    "method": "curated_parameter_comment",
+    "source": "10;能量叠加最高层数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "12.5;Camera shake maximum distance control coefficient",
+    "exact_comment_source": "相机震动最大距离控制系数",
+    "method": "curated_parameter_comment",
+    "source": "12.5;相机震动最大距离控制系数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "12.5;Camera shake distance control coefficient",
+    "exact_comment_source": "相机震动距离控制系数",
+    "method": "curated_parameter_comment",
+    "source": "12.5;相机震动距离控制系数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "140;Right-click damage per instance",
+    "exact_comment_source": "右键单次伤害",
+    "method": "curated_parameter_comment",
+    "source": "140;右键单次伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "15.0;Time without hitting a monster before electricity starts decreasing (decimal)",
+    "exact_comment_source": "经过该时间不命中怪物开始减少电力值(小数)",
+    "method": "curated_parameter_comment",
+    "source": "15.0;经过该时间不命中怪物开始减少电力值(小数)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1500;//Soul orb flight speed",
+    "exact_comment_source": "灵魂球飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//灵魂球飞行速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1500;//Gods' sword energy initial speed",
+    "exact_comment_source": "诸神剑气初始速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//诸神剑气初始速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "15;Cone horizontal spread angle",
+    "exact_comment_source": "圆椎水平张角",
+    "method": "curated_parameter_comment",
+    "source": "15;圆椎水平张角",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "15;Cone vertical spread angle",
+    "exact_comment_source": "圆锥垂直张角",
+    "method": "curated_parameter_comment",
+    "source": "15;圆锥垂直张角",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "18000;Camera shake initial rotation angle",
+    "exact_comment_source": "相机震动旋转初始角度",
+    "method": "curated_parameter_comment",
+    "source": "18000;相机震动旋转初始角度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "19000;Camera shake maximum rotation angle",
+    "exact_comment_source": "相机震动旋转最大角度",
+    "method": "curated_parameter_comment",
+    "source": "19000;相机震动旋转最大角度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1; //Monster-pushing projectile flight time",
+    "exact_comment_source": "推怪射弹飞行时间",
+    "method": "curated_parameter_comment",
+    "source": "1; //推怪射弹飞行时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1; Magnification duration",
+    "exact_comment_source": "放大时间",
+    "method": "curated_parameter_comment",
+    "source": "1; 放大时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;//Greatsword low-setting damage interval",
+    "exact_comment_source": "巨剑低配伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;//巨剑低配伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;//Greatsword placement cooldown;",
+    "exact_comment_source": "巨剑放置CD;",
+    "method": "curated_parameter_comment",
+    "source": "1;//巨剑放置CD;",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;//Monster-pushing projectile area damage duration",
+    "exact_comment_source": "推怪射弹范围伤害持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1;//推怪射弹范围伤害持续时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;//Bullets in each vertical column of the radial volley",
+    "exact_comment_source": "释放环射的一竖列子弹数",
+    "method": "curated_parameter_comment",
+    "source": "1;//释放环射的一竖列子弹数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Number of fish per run at the low-probability setting",
+    "exact_comment_source": "低概率档一次跑几只鱼",
+    "method": "curated_parameter_comment",
+    "source": "1;低概率档一次跑几只鱼",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Electricity lost per reduction while in the electricity-decreasing state (integer)",
+    "exact_comment_source": "减少电力值状态下，每次减少的电力值(整数)",
+    "method": "curated_parameter_comment",
+    "source": "1;减少电力值状态下，每次减少的电力值(整数)",
+    "source_occurrences_in_v155": 3
+  }
+]

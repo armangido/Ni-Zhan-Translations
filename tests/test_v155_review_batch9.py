@@ -1,0 +1,51 @@
+"""Batch 9 mission and achievement localization review."""
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import nzqq_tr as tr
+from formats import catalog, ini
+import v155_review_manual_catalog as manual
+import v155_source_review_coverage as coverage
+from v155_snapshot_helper import batch8_glossary
+
+
+class Batch9ReviewTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.source = tr.load(tr.ROOT / "drafts/v155-offline-mt-candidates.json")
+        cls.manual = tr.load(tr.ROOT / "overrides/v155_ui_manual_batch9.json")
+        cls.added = tr.load(tr.ROOT / "glossary/v155-ui-reviewed-batch9.json")
+        cls.provenance = tr.load(tr.ROOT / "reports/v155-ui-reviewed-batch9-provenance.json")
+        cls.baseline = batch8_glossary()
+
+    def test_reviewed_pairs_and_coverage_snapshot(self):
+        accepted, provenance, skipped, errors = manual.review(
+            self.source, self.manual, self.baseline)
+        self.assertEqual(accepted, self.added)
+        self.assertEqual(provenance, self.provenance)
+        self.assertFalse(skipped)
+        self.assertFalse(errors)
+        self.assertEqual(len(accepted), 144)
+        for source, target in accepted.items():
+            self.assertTrue(ini.valid(source, target))
+            self.assertIsNone(catalog.assess(source, target))
+        self.assertFalse(self.baseline.keys() & self.added.keys())
+        snapshot = dict(self.baseline)
+        snapshot.update(self.added)
+        report = tr.load(tr.ROOT / "reports/v155-review-batch9-coverage.json")
+        for key, value in coverage.summarize(self.source, snapshot).items():
+            self.assertEqual(report[key], value)
+        self.assertEqual(report["manual_review_remaining"], 16337)
+
+    def test_survey_placeholder_survives_staging(self):
+        source = "您已完成问卷：SurveyName。"
+        original = '[UI]\r\nSurvey="' + source + '"\r\n'
+        staged, count = ini.replace(original, lambda row: self.added.get(row.source))
+        self.assertEqual(count, 1)
+        self.assertEqual(staged, '[UI]\r\nSurvey="You completed the survey: SurveyName."\r\n')
+
+
+if __name__ == "__main__":
+    unittest.main()

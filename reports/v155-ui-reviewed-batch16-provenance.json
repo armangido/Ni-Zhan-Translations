@@ -1,0 +1,807 @@
+[
+  {
+    "english": "(Event)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "(活动)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Increases player damage for the duration of the T+6 skill",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T+6技能持续时间内玩家造成的伤害增加",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Further increases player damage for the duration of the T+6 skill",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T+6技能持续时间内玩家造成的伤害额外增加",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "【E】 key",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "【E】键",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "【R】 key",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "【R】键",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Free draw for a collector's divine artifact",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "典藏神器免费抽取",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Slowdown form",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "减速形态",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Blade Dance",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "刀锋乱舞",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Go to Time Rewind",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "前往时光回溯",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Remaining battle pass coins available",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "剩余战令币可使用",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Remaining monthly vouchers available",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "剩余月券可使用",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Remaining Demon Hunt Challenge resets",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "剩余猎魔挑战重置次数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Tenth anniversary limited attribute",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "十周年限定词条",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Free crafting of Exceptional Fragments",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "卓越碎片免费合成",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Daily imprint collection reward",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "印记图鉴每日奖励",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Getting rich",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "发财了",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Castle Power",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "古堡之力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Alloy Equipment",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "合金装备",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Get 100 total kills in Team Deathmatch",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "团竞累计击杀100人",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Get 40 total kills in Team Deathmatch",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "团竞累计击杀40人",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Get 60 total kills in Team Deathmatch",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "团竞累计击杀60人",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Apocalypse Trap",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天启陷阱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Guardians form an array, then fly out one by one to lock on and attack individual targets",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "守护者呈阵列式分布，逐个飞出锁定目标，对目标进行单体攻击",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Guardians form a defensive formation and periodically grant the player a shield that lasts for a set duration",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "守护者排列成防御队形，触发护盾技能，为玩家增加一个持续一定时间的护盾，该护盾为周期性触发",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Guardian basic attacks slow targets; the slow does not affect bosses but works in Tower Defense",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "守护者普通攻击附带减速效果，减速效果对boss无效，塔防可生效",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Guardians periodically enter Rage mode, concentrating energy at the front of the formation to continuously fire a laser at the target for a set duration",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "守护者触发暴怒模式，将能量汇聚于队首位置，对目标进行持续激光打击，该模式持续一定时间后结束，为周期性触发",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Serene",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "安详",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Time of Golden Flow stages 10 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成10次时光流金关卡",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete 3 Bomb Defusal games",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成3局爆破模式",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete 4 Bomb Defusal games",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成4局爆破模式",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Time of Golden Flow stages 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成5次时光流金关卡",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete 8 Bomb Defusal games",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成8局爆破模式",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete a battle pass season mission",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成战令赛季任务",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete a monthly voucher mission",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成月券任务",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Log in to the game today",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成本日登录游戏",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete a daily season mission",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成每日赛季任务",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Chest claim rules",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "宝箱领取规则",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Shy",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "害羞",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Enhance an orange Divine Weapon to level 15",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "将一把橙色神兵强化到15级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Enhance an orange Divine Weapon to level 20",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "将一把橙色神兵强化到20级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Take me along",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "带带我",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Normal form",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "常规形态",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Transform into Kashan to inherit their skills and gain additional damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化卡珊后可继承其技能，并额外提供部分增伤",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Transform into Grand Elementalist - Anna to inherit her skills and gain additional damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化大元素使-安娜后可继承其技能，并额外提供部分增伤",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Transform into Witch Niya to inherit her skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化女巫尼雅后可继承其技能",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Transform into Witch Elena to inherit her skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化女巫艾琳娜后可继承其技能",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Transform into Wizard Axel to inherit his skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化男巫阿克塞尔后可继承其技能",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Transform into Muwei to inherit their skills and gain additional damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化穆维后可继承其技能，并额外提供部分增伤",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Transform into Hongyi to inherit their skills and change the active skill's visual effect",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化虹衣后可继承其技能，并替换主动技能表现效果",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Open Dragon chests 10 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "开启10次龙族宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Demon's Gift",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "恶魔馈赠",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Thank you for being here",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "感恩有你",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Protest",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "抗议",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Shield form",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "护盾形态",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Increase laser damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升激光伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Increase fire damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升火焰伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Happy New Year",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "新年快乐",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Reflect and equip a Divine Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "映照并装备一把神兵",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Basic attack damage increased by 160%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升160%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Basic attack damage increased by 170%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升170%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Basic attack damage increased by 180%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升180%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Basic attack damage increased by 190%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升190%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Basic attack damage increased by 200%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升200%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Switch between clear and rainy weather",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "晴雨切换",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rage form",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "暴怒形态",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Need something?",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "有事吗?",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "View the 13th anniversary rewards shop",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "查看13周年福利商城",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon base damage increased by 10%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高10%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon base damage increased by 2%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高2%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon base damage increased by 4%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高4%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon base damage increased by 6%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高6%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Weapon base damage increased by 8%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高8%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Event melee",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "活动近战",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Win 3 Bomb Defusal games",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆破模式胜利3局",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Hunting Ground melee",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "猎场近战",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Angry",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "生气",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All of Feiyu's skills, active only in Hunting Ground",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "绯羽所有技能，仅在猎场生效",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All of Feiyu's skills, active only in Hunting Ground",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "绯羽的所有技能，仅在猎场生效",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All skills of unit m233, active only in Tower Defense",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "编号m233所有技能，仅在塔防生效",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All skills of unit m233, active only in Tower Defense",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "编号m233的所有技能，仅在塔防生效",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Fuse tactics 15 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚变15次战术",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Fuse tactics 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚变1次战术",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Fuse tactics 30 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚变30次战术",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Fuse tactics 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚变5次战术",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Earn weekly battle pass experience",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获取战令周经验",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtain a season collector's badge",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获取赛季典藏徽章",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtain a contribution points chest 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获得1次贡献分宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtain 2 orange-quality Divine Weapons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获得2把橙色品质神武",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtain 2 Divine Weapons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获得2把神武",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtain a contribution points chest 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获得3次贡献分宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtain the daily first-win chest",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获得每日首胜宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Unlock 10 research branches",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "解锁10个研发分支",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Unlock 1 research branch",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "解锁1个研发分支",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Unlock 4 research branches",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "解锁4个研发分支",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Unlock 8 research branches",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "解锁8个研发分支",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Purchase weekly supplies",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "购买每周补给",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Purchase daily supplies",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "购买每日补给",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Purchase limited-time supplies",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "购买限时补给",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete value1 games during the season",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "赛季中完成value1局比赛",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Hero difficulty Tower Defense 10 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关10次英雄难度塔防",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Hero difficulty Hunting Ground 10 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关10次英雄难度猎场",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Tower Defense on any difficulty 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关1次任意难度塔防",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Tower Defense on any difficulty 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关5次任意难度塔防",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Hunting Ground on any difficulty 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关5次任意难度猎场",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Hero difficulty Tower Defense 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关5次英雄难度塔防",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Hero difficulty Hunting Ground 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关5次英雄难度猎场",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Complete Abyssal Realm once",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关一次深渊秘境",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Awesome",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "酷毙了",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Golden Legend",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "金色传说",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Steel Warrior",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "钢铁战士",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Claim the Abyssal Realm weekly reward 2 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取2次深渊秘境周奖励",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Claim monthly voucher rewards",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取月券奖励",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Claim Event Center rewards",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取活动中心奖励",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Claim the Abyss weekly reward",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取深渊周奖励",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Claim cumulative sign-in rewards",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取累计签到奖励",
+    "source_occurrences_in_v155": 2
+  }
+]

@@ -1,0 +1,611 @@
+[
+  {
+    "english": "0.2;//Lingering damage frequency",
+    "exact_comment_source": "残留伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//残留伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Interval between javelin throws",
+    "exact_comment_source": "每次标枪间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//每次标枪间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Fire wall frequency",
+    "exact_comment_source": "火墙频率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//火墙频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Interval between insect spawns",
+    "exact_comment_source": "生成虫子的间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//生成虫子的间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Straight punch crystal spawn interval",
+    "exact_comment_source": "直拳水晶生成间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//直拳水晶生成间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Delay after the first light attack before dealing damage",
+    "exact_comment_source": "第一次轻击后多长时间造成伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//第一次轻击后多长时间造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Amethyst ray damage interval",
+    "exact_comment_source": "紫晶射线伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//紫晶射线伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Meteor fence size increase per stage",
+    "exact_comment_source": "陨石栅栏逐级变大变化量",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//陨石栅栏逐级变大变化量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;20% chance to trigger double skill damage",
+    "exact_comment_source": "20%概率触发技能双倍伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.2;20%概率触发技能双倍伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Level 2 armor penetration coefficient",
+    "exact_comment_source": "2级穿甲系数",
+    "method": "curated_parameter_comment",
+    "source": "0.2;2级穿甲系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;; Barrier scan interval",
+    "exact_comment_source": "; 结界扫描间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;; 结界扫描间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Health percentage deducted when Boss enters phase three",
+    "exact_comment_source": "Boss转到三阶段需扣血量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;Boss转到三阶段需扣血量百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Zone D BOSS fight hook player ascent delay",
+    "exact_comment_source": "D区BOSS战钩锁玩家上升延迟",
+    "method": "curated_parameter_comment",
+    "source": "0.2;D区BOSS战钩锁玩家上升延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Loop damage frequency",
+    "exact_comment_source": "Loop伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;Loop伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;V skill firing interval",
+    "exact_comment_source": "V技能开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;V技能开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;V key ultimate attack animation duration",
+    "exact_comment_source": "V键大招攻击动作时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;V键大招攻击动作时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;V key skill surfing attack interval",
+    "exact_comment_source": "V键技能冲浪攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;V键技能冲浪攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Level three damage increase",
+    "exact_comment_source": "三级增加伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.2;三级增加伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Poison debuff damage interval (seconds)",
+    "exact_comment_source": "中毒debuff伤害间隔（秒）",
+    "method": "curated_parameter_comment",
+    "source": "0.2;中毒debuff伤害间隔（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Second-stage critical hit rate increase",
+    "exact_comment_source": "二段增加暴击率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;二段增加暴击率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Damage reduction percentage",
+    "exact_comment_source": "伤害减少百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;伤害减少百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Time stationary before gaining a passive stack",
+    "exact_comment_source": "停止移动多久增加一层被动",
+    "method": "curated_parameter_comment",
+    "source": "0.2;停止移动多久增加一层被动",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Light pillar damage interval",
+    "exact_comment_source": "光柱伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;光柱伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Charge preparation time",
+    "exact_comment_source": "冲撞准备时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;冲撞准备时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Health loss required to trigger",
+    "exact_comment_source": "减少多少血量触发",
+    "method": "curated_parameter_comment",
+    "source": "0.2;减少多少血量触发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Slow ratio",
+    "exact_comment_source": "减速比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;减速比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Check interval",
+    "exact_comment_source": "判断间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;判断间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Defense increase",
+    "exact_comment_source": "加防",
+    "method": "curated_parameter_comment",
+    "source": "0.2;加防",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Left-click firing interval after transformation",
+    "exact_comment_source": "变形后左键开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;变形后左键开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Minimum interval between critical hits, 0 means no interval",
+    "exact_comment_source": "可获得暴击的最小间隔，为0则没有",
+    "method": "curated_parameter_comment",
+    "source": "0.2;可获得暴击的最小间隔，为0则没有",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Health lost on subsequent ultimate triggers",
+    "exact_comment_source": "后续触发大招损失血量",
+    "method": "curated_parameter_comment",
+    "source": "0.2;后续触发大招损失血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Pull interval",
+    "exact_comment_source": "吸附间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;吸附间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Jet damage interval",
+    "exact_comment_source": "喷气伤害间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.2;喷气伤害间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Flamethrower damage interval 0.5",
+    "exact_comment_source": "喷火器伤害间隔0.5",
+    "method": "curated_parameter_comment",
+    "source": "0.2;喷火器伤害间隔0.5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Flamethrower damage interval (s)",
+    "exact_comment_source": "喷火器伤害间隔（s）",
+    "method": "curated_parameter_comment",
+    "source": "0.2;喷火器伤害间隔（s）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Flamethrower energy gain interval 0.1",
+    "exact_comment_source": "喷火器增加能量时间0.1",
+    "method": "curated_parameter_comment",
+    "source": "0.2;喷火器增加能量时间0.1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Damage increase percentage",
+    "exact_comment_source": "增加伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;增加伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Attack increase 4",
+    "exact_comment_source": "增加的攻击力4",
+    "method": "curated_parameter_comment",
+    "source": "0.2;增加的攻击力4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Sonic damage interval  sonic attack",
+    "exact_comment_source": "声波伤害间隔  声波攻击",
+    "method": "curated_parameter_comment",
+    "source": "0.2;声波伤害间隔  声波攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Ultimate health trigger percentage",
+    "exact_comment_source": "大招血量触发百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;大招血量触发百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Health restored per teammate passed through in angel laser mode",
+    "exact_comment_source": "天使激光模式每次穿过队友的加血的量",
+    "method": "curated_parameter_comment",
+    "source": "0.2;天使激光模式每次穿过队友的加血的量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Health restored to self each time in angel laser mode",
+    "exact_comment_source": "天使激光模式每次给自己加血的量",
+    "method": "curated_parameter_comment",
+    "source": "0.2;天使激光模式每次给自己加血的量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Talent 1 attack reduction",
+    "exact_comment_source": "天赋1攻击降低",
+    "method": "curated_parameter_comment",
+    "source": "0.2;天赋1攻击降低",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Left-click spray damage interval",
+    "exact_comment_source": "左键喷射伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;左键喷射伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Left-click continuous burst cooldown s",
+    "exact_comment_source": "左键连续点射冷却时间s",
+    "method": "curated_parameter_comment",
+    "source": "0.2;左键连续点射冷却时间s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Magnitude",
+    "exact_comment_source": "幅度",
+    "method": "curated_parameter_comment",
+    "source": "0.2;幅度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Weak point hit interval",
+    "exact_comment_source": "弱点受击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;弱点受击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Damage multiplier within effective sector",
+    "exact_comment_source": "扇形有效范围内伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;扇形有效范围内伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Percentage of monster health deducted",
+    "exact_comment_source": "扣除怪物血量的多少百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;扣除怪物血量的多少百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Health loss required to activate",
+    "exact_comment_source": "损失多少血释放",
+    "method": "curated_parameter_comment",
+    "source": "0.2;损失多少血释放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Machine gun fire gravity",
+    "exact_comment_source": "机枪扫射重力",
+    "method": "curated_parameter_comment",
+    "source": "0.2;机枪扫射重力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Mechanical charge trigger percentage",
+    "exact_comment_source": "机械充能触发百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.2;机械充能触发百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Residue slow ratio",
+    "exact_comment_source": "残留物减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;残留物减速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Burst health trigger threshold",
+    "exact_comment_source": "爆发触发血量阈值",
+    "method": "curated_parameter_comment",
+    "source": "0.2;爆发触发血量阈值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Mucus projectile underwater damage hitbox frequency (greater than 0)",
+    "exact_comment_source": "粘液弹水中伤害盒频率(大于0)",
+    "method": "curated_parameter_comment",
+    "source": "0.2;粘液弹水中伤害盒频率(大于0)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Green snake damage interval",
+    "exact_comment_source": "绿蛇伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;绿蛇伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Energy recovery interval (s)",
+    "exact_comment_source": "能量回复时间间隔（s）",
+    "method": "curated_parameter_comment",
+    "source": "0.2;能量回复时间间隔（s）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Hero trap maximum health increased by 20%",
+    "exact_comment_source": "英雄陷阱最大生命提升20%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;英雄陷阱最大生命提升20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Hero trap redeployment time reduced by 20%",
+    "exact_comment_source": "英雄陷阱重新部署时间减少20%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;英雄陷阱重新部署时间减少20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Speed increase ratio,0.2=20%",
+    "exact_comment_source": "速度提升比例,0.2=20%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;速度提升比例,0.2=20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Configure tower defense damage",
+    "exact_comment_source": "配置塔防伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.2;配置塔防伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Hold Space for this duration to enter hover state",
+    "exact_comment_source": "长按空格时长转为滞空状态",
+    "method": "curated_parameter_comment",
+    "source": "0.2;长按空格时长转为滞空状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Visibility from teammate view",
+    "exact_comment_source": "队友视角可见度",
+    "method": "curated_parameter_comment",
+    "source": "0.2;队友视角可见度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Nearby enemy detection while invisible",
+    "exact_comment_source": "隐身周围敌人检测",
+    "method": "curated_parameter_comment",
+    "source": "0.2;隐身周围敌人检测",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;High-explosive projectile damage interval",
+    "exact_comment_source": "高爆弹伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;高爆弹伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Default firing interval, do not modify",
+    "exact_comment_source": "默认开火间隔 不用修改",
+    "method": "curated_parameter_comment",
+    "source": "0.2;默认开火间隔 不用修改",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Dragon body damage collision check interval",
+    "exact_comment_source": "龙身伤害碰撞伤害检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;龙身伤害碰撞伤害检测间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.33;//Left-click basic attack interval",
+    "exact_comment_source": "左键普攻间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.33;//左键普攻间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.33;Target movement speed ratio when slowed",
+    "exact_comment_source": "减速减速到比例",
+    "method": "curated_parameter_comment",
+    "source": "0.33;减速减速到比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.33;Firing interval differs from pvp",
+    "exact_comment_source": "开火间隔与pvp不同",
+    "method": "curated_parameter_comment",
+    "source": "0.33;开火间隔与pvp不同",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.33;Crossbow form firing interval",
+    "exact_comment_source": "弩形态开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.33;弩形态开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.33;Back accessory random animation 1 chance",
+    "exact_comment_source": "背饰随机动画1概率",
+    "method": "curated_parameter_comment",
+    "source": "0.33;背饰随机动画1概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.33;Back accessory random animation 2 chance",
+    "exact_comment_source": "背饰随机动画2概率",
+    "method": "curated_parameter_comment",
+    "source": "0.33;背饰随机动画2概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.34;V key primary weapon energy increase percentage",
+    "exact_comment_source": "V键增加主武器能量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.34;V键增加主武器能量百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.34;Back accessory random animation 3 chance",
+    "exact_comment_source": "背饰随机动画3概率",
+    "method": "curated_parameter_comment",
+    "source": "0.34;背饰随机动画3概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.35;//Damage to others",
+    "exact_comment_source": "对其他人的伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.35;//对其他人的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.35;Flurry firing interval (automatic fire)",
+    "exact_comment_source": "乱舞开火间隔(自动开火)",
+    "method": "curated_parameter_comment",
+    "source": "0.35;乱舞开火间隔(自动开火)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.35;Rabbit attack interval reduction each time",
+    "exact_comment_source": "兔子攻击间隔每次减少的时间",
+    "method": "curated_parameter_comment",
+    "source": "0.35;兔子攻击间隔每次减少的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.35;Sword landing effect disappearance delay (for effects)",
+    "exact_comment_source": "剑落地特效消失延迟(特效用)",
+    "method": "curated_parameter_comment",
+    "source": "0.35;剑落地特效消失延迟(特效用)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.35;Explosion",
+    "exact_comment_source": "爆炸",
+    "method": "curated_parameter_comment",
+    "source": "0.35;爆炸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.35;Explosion effect duration, must not be below cooldown",
+    "exact_comment_source": "特效爆炸时长 不可低于CD",
+    "method": "curated_parameter_comment",
+    "source": "0.35;特效爆炸时长 不可低于CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.37;Second-stage basic attack interval",
+    "exact_comment_source": "二段普攻攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.37;二段普攻攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;        //buffer damage interval",
+    "exact_comment_source": "buffer伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;        //buffer伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3; Damage reduction ratio (damage removed)",
+    "exact_comment_source": "减伤比例(减掉的伤害量)",
+    "method": "curated_parameter_comment",
+    "source": "0.3; 减伤比例(减掉的伤害量)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;// Limit monster skill health recovery ratio",
+    "exact_comment_source": "限制怪物技能回血比率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;// 限制怪物技能回血比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Arm damage reduction multiplier",
+    "exact_comment_source": "手臂减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//手臂减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Interval duration deducted",
+    "exact_comment_source": "扣除的间隔时长",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//扣除的间隔时长",
+    "source_occurrences_in_v155": 1
+  }
+]

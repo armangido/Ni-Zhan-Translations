@@ -1,0 +1,2732 @@
+{
+  "entries": [
+    {
+      "english": "0; vertical bullet dispersion base (in situ)",
+      "occurrences": 19,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0;垂直子弹散射基础值(原地)"
+    },
+    {
+      "english": "0; per change in vertical bullet dispersion (in situ)",
+      "occurrences": 19,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0;垂直子弹散射每次修改值(原地)"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 17,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具"
+    },
+    {
+      "english": "Twilight",
+      "occurrences": 15,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "暮光之境"
+    },
+    {
+      "english": "0.2; interval of injury",
+      "occurrences": 12,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.2;伤害间隔"
+    },
+    {
+      "english": "10; duration of skills",
+      "occurrences": 12,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10;技能持续时间"
+    },
+    {
+      "english": "Nuclear power plants",
+      "occurrences": 10,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "核能电站"
+    },
+    {
+      "english": "  +1 poach card (3 hours)",
+      "occurrences": 6,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "  +1宝箱掉落卡（3小时）"
+    },
+    {
+      "english": "10; duration of skills",
+      "occurrences": 6,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10;技能持续时间时间"
+    },
+    {
+      "english": "390; animal vehicle velocity configuration (without any additional impact)",
+      "occurrences": 6,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "390;动物载具移速配置（不受任何移速加成影响）"
+    },
+    {
+      "english": "She's a heroine",
+      "occurrences": 6,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "变身女英雄"
+    },
+    {
+      "english": "She's a heroine",
+      "occurrences": 6,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "变身女英雄角色卡"
+    },
+    {
+      "english": "Swinger",
+      "occurrences": 6,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "回旋镖"
+    },
+    {
+      "english": "Swinger",
+      "occurrences": 6,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "回旋飞轮"
+    },
+    {
+      "english": "A predator's weapon box",
+      "occurrences": 6,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎食者武器宝箱"
+    },
+    {
+      "english": "30;V Skills CD",
+      "occurrences": 5,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "30;V技能CD"
+    },
+    {
+      "english": "800; Speed",
+      "occurrences": 5,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "800; 速度"
+    },
+    {
+      "english": "PVP bag",
+      "occurrences": 5,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "PVP福袋"
+    },
+    {
+      "english": "Zipper",
+      "occurrences": 5,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "紫瑶"
+    },
+    {
+      "english": "Zipper",
+      "occurrences": 5,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "紫绡"
+    },
+    {
+      "english": "Yooyang!",
+      "occurrences": 5,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "赭阳"
+    },
+    {
+      "english": "Zenium",
+      "occurrences": 5,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "霁霓"
+    },
+    {
+      "english": "0.15; percentage of injuries",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.15;伤害百分比"
+    },
+    {
+      "english": "10; Buff duration",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10;Buff持续时间"
+    },
+    {
+      "english": "10; duration of injury",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10;增伤持续时间"
+    },
+    {
+      "english": "800; speed",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "800;速度"
+    },
+    {
+      "english": "We're on the move",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "下棋待机"
+    },
+    {
+      "english": "Your Majesty",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "娲皇乾坤钺"
+    },
+    {
+      "english": "Organisation",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "常驻升华状态"
+    },
+    {
+      "english": "Organisation",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "常驻幽禁状态"
+    },
+    {
+      "english": "Organisation",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "常驻真视状态"
+    },
+    {
+      "english": "Stars: Lost town",
+      "occurrences": 4,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "星烬：失落小镇"
+    },
+    {
+      "english": "0.3;/slow rate",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.3;//减速比例"
+    },
+    {
+      "english": "100; Skill Moon damage range",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "100;技能月亮伤害范围宽"
+    },
+    {
+      "english": "100; Skill Moon damage range",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "100;技能月亮伤害范围长"
+    },
+    {
+      "english": "150; injuries",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "150;伤害"
+    },
+    {
+      "english": "390; animal vehicle velocity configuration (without any additional impact)",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "390;动物载具移速配置(不受任何移速加成影响)"
+    },
+    {
+      "english": "450; animal vehicle velocity configuration (without any additional impact)",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "450;动物载具移速配置(不受任何移速加成影响)"
+    },
+    {
+      "english": "450; animal vehicle velocity configuration (without any additional impact)",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "450;动物载具移速配置（不受任何移速加成影响）"
+    },
+    {
+      "english": "6; life cycle of projectiles",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "6;射弹生命周期"
+    },
+    {
+      "english": "8; duration",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "8;持续时间"
+    },
+    {
+      "english": "Shanghai",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "上海"
+    },
+    {
+      "english": "Beijing",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "北京"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具山云镇风珠"
+    },
+    {
+      "english": "Stars: Lost town",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "星烬:失落小镇"
+    },
+    {
+      "english": "Nuclear power plants",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "核电工厂"
+    },
+    {
+      "english": "Hainan",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "海南"
+    },
+    {
+      "english": "Blast the dagger",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "爆裂匕首"
+    },
+    {
+      "english": "Hunting",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎狩"
+    },
+    {
+      "english": "Secret factory",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "秘密工厂"
+    },
+    {
+      "english": "Secret factory",
+      "occurrences": 3,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "隐秘工厂"
+    },
+    {
+      "english": "0.2; interval of injury",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.2;//伤害间隔"
+    },
+    {
+      "english": "0.5;/slow-rate ratio",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.5;//减速比率"
+    },
+    {
+      "english": "0.5; deceleration ratio",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.5;减速比率"
+    },
+    {
+      "english": "0;gravity",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0; 重力"
+    },
+    {
+      "english": "100;//injury range",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "100;//伤害范围"
+    },
+    {
+      "english": "100; high injury box",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "100;伤害盒子的高"
+    },
+    {
+      "english": "1; blood spacing",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "1;加血间隔"
+    },
+    {
+      "english": "20;/jumping energy consumption per second (additional consumption)",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "20;//跳跃每秒能量消耗值 （额外消耗）"
+    },
+    {
+      "english": "20;/jumping energy consumption per second (additional consumption)",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "20;//跳跃每秒能量消耗值（额外消耗）"
+    },
+    {
+      "english": "5; life cycle",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "5;生命周期"
+    },
+    {
+      "english": "Ice cream",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "冰鸾凌霜"
+    },
+    {
+      "english": "Guangxi",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "广西"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具山雾定风珠"
+    },
+    {
+      "english": "Xinjiang",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "新疆"
+    },
+    {
+      "english": "Jiangsu",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "江苏"
+    },
+    {
+      "english": "Jiangxi",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "江西"
+    },
+    {
+      "english": "Hebei",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "河北"
+    },
+    {
+      "english": "Henan",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "河南"
+    },
+    {
+      "english": "Zhejiang",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "浙江"
+    },
+    {
+      "english": "Hunan",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "湖南"
+    },
+    {
+      "english": "Blast the dagger",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "爆裂匕首碎片"
+    },
+    {
+      "english": "Hunting",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎罚"
+    },
+    {
+      "english": "Fujian",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "福建"
+    },
+    {
+      "english": "Rare",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "稀有"
+    },
+    {
+      "english": "Guizhou",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "贵州"
+    },
+    {
+      "english": "Liaoning",
+      "occurrences": 2,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "辽宁"
+    },
+    {
+      "english": " +1 poach card (3 hours)",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": " +1宝箱掉落卡（3小时）"
+    },
+    {
+      "english": "0.15; percentage of injuries",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.15;减伤百分比"
+    },
+    {
+      "english": "0.2;//How long after the first light shot caused the injury",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.2;//第一次轻击后多长时间造成伤害"
+    },
+    {
+      "english": "0.2;//How long after the first light shot caused the injury",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.2;//第一次轻击多长时间后造成伤害"
+    },
+    {
+      "english": "0.3;/slow rate",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.3;//减速比率"
+    },
+    {
+      "english": "0.5;/slow-rate ratio",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.5;//减速比例"
+    },
+    {
+      "english": "0.5; interval of burn injuries",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.5;//灼烧伤害间隔"
+    },
+    {
+      "english": "0.5; deceleration ratio",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.5;减速比例"
+    },
+    {
+      "english": "0.5; interval of burn injuries",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0.5;灼烧伤害间隔"
+    },
+    {
+      "english": "0.8; / Ray-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-S-E-S-E-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-S-",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "possible_hallucination"
+      ],
+      "source": "0.8;//雷一费_跳射伤害衰减"
+    },
+    {
+      "english": "0.9;percentage of final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final, final final final final final final final final final final, final final final final final, final final final final final, final final final final final, final final final final final final final final final final,",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "possible_hallucination"
+      ],
+      "source": "0.9;最终决战音效分数百分比"
+    },
+    {
+      "english": "0; vertical bullet dispersion base (in situ)",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0;;垂直子弹散射基础值(原地)"
+    },
+    {
+      "english": "0; per change in vertical bullet dispersion (in situ)",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0;;垂直子弹散射每次修改值(原地)"
+    },
+    {
+      "english": "0;producing position in front of player",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0;生成位置在玩家前方多远"
+    },
+    {
+      "english": "0;producing position in front of player",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0;生成距离玩家前方的位置"
+    },
+    {
+      "english": "0;gravity",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "0;重力"
+    },
+    {
+      "english": "100;//injury range",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "100;//伤害域范围"
+    },
+    {
+      "english": "100; high injury box",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "100;伤害盒高"
+    },
+    {
+      "english": "10; Buff duration",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10; Buff持续时间"
+    },
+    {
+      "english": "10; life cycle of projectiles",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10;//射弹生命周期"
+    },
+    {
+      "english": "10; duration of injury",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10;伤害持续时间"
+    },
+    {
+      "english": "10; life cycle of projectiles",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10;射弹生命周期"
+    },
+    {
+      "english": "10; duration of skills",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "10;技能的持续时间"
+    },
+    {
+      "english": "1500; / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / and /",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "possible_hallucination"
+      ],
+      "source": "1500;//碎月陨晶飞行速度"
+    },
+    {
+      "english": "150; injuries",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "150; 伤害"
+    },
+    {
+      "english": "1; frequency of attack against Boss",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "1;东皇钟对罩住Boss的攻击频率"
+    },
+    {
+      "english": "1; flight time",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "1;僚机起飞时间"
+    },
+    {
+      "english": "1; blood spacing",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "1;坎卦回血间隔"
+    },
+    {
+      "english": "1; frequency of attack against Boss",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "1;对罩住Boss的攻击频率"
+    },
+    {
+      "english": "1; flight time",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "1;飞行时间"
+    },
+    {
+      "english": "2000; maximum speed",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "2000;最大速度"
+    },
+    {
+      "english": "2000; maximum speed",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "2000;最快速度"
+    },
+    {
+      "english": "200; injuries",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "200; 伤害"
+    },
+    {
+      "english": "200;//Frozen I-T-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L-L----------------L-",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "possible_hallucination"
+      ],
+      "source": "200;//冰霜一费_射弹伤害范围"
+    },
+    {
+      "english": "200; injuries",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "200;伤害"
+    },
+    {
+      "english": "200; range of attack",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "200;攻击范围"
+    },
+    {
+      "english": "200; range of attack",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "200;攻击距离"
+    },
+    {
+      "english": "2; maximum flight time",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "2;最大飞行时长"
+    },
+    {
+      "english": "2; maximum flight time",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "2;最大飞行时间"
+    },
+    {
+      "english": "300;//single injury",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "300;                 //单次伤害"
+    },
+    {
+      "english": "300;//single injury",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "300;                //单次伤害"
+    },
+    {
+      "english": "300; injuries",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "300; 伤害"
+    },
+    {
+      "english": "300; injuries",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "300;伤害"
+    },
+    {
+      "english": "30;v Skills CD",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "30;v技能CD"
+    },
+    {
+      "english": "3; maximum number of ejections",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "3;最多弹射数量"
+    },
+    {
+      "english": "3; maximum number of ejections",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "3;最多弹射次数"
+    },
+    {
+      "english": "3; maximum number of ejections",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "3;最大弹射次数"
+    },
+    {
+      "english": "500; range of fire",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "500;击飞范围"
+    },
+    {
+      "english": "500;right-key range",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "500;右键攻击范围"
+    },
+    {
+      "english": "500;right-key range",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "500;右键范围"
+    },
+    {
+      "english": "500; range of fire",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "500;爆焰范围"
+    },
+    {
+      "english": "5; Life cycle",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "5; 生命周期"
+    },
+    {
+      "english": "5; maximum number of ejections",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "5;最多弹射次数"
+    },
+    {
+      "english": "5; maximum number of ejections",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "5;最大弹射次数"
+    },
+    {
+      "english": "600; two jump-rate ranges",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "600;                 二段跳起跳速度区间"
+    },
+    {
+      "english": "600; two jump-rate ranges",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "600;二段跳起跳速度区间"
+    },
+    {
+      "english": "6; life cycle of projectiles",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "6;//射弹生命周期"
+    },
+    {
+      "english": "6; life cycle of projectiles",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "6;弹射弹生命周期"
+    },
+    {
+      "english": "7000000; / /barrel blood",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "7000000;              //炮台血量"
+    },
+    {
+      "english": "7000000; / /barrel blood",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "7000000;      //炮台血量"
+    },
+    {
+      "english": "8; duration",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "8;//持续时间"
+    },
+    {
+      "english": "Area D falls 2_Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Dian/Fian/Fian/Fian/Fian/Fian/Rian/Dian/Dian/Dian/Dian/Lian/Fian/Dian/Fian/Fian/Rian/Rian/Rian/Rian/Rian/Rian/Rian/Rian/Rian/Fen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen/Sen",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "possible_hallucination"
+      ],
+      "source": "D区掉落2_日月法环-三阶"
+    },
+    {
+      "english": "[Infinite]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[不朽]奔袭"
+    },
+    {
+      "english": "[Infinity]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[不朽]神威"
+    },
+    {
+      "english": "[Infinity]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[不朽]群居"
+    },
+    {
+      "english": "[Infinite]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[不朽]识破"
+    },
+    {
+      "english": "[Infinite]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[不朽]超脱"
+    },
+    {
+      "english": "[Orange]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[橙]一掷"
+    },
+    {
+      "english": "[Orange]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[橙]奔袭"
+    },
+    {
+      "english": "[Orange]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[橙]神威"
+    },
+    {
+      "english": "[Orange]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[橙]群居"
+    },
+    {
+      "english": "[Orange]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[橙]识破"
+    },
+    {
+      "english": "[Turkish]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[紫]甘霖"
+    },
+    {
+      "english": "[Turkish]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[紫]神威"
+    },
+    {
+      "english": "[Turkish]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[紫]群居"
+    },
+    {
+      "english": "[Turkish]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[紫]识破"
+    },
+    {
+      "english": "[Turkish]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[紫]践踏"
+    },
+    {
+      "english": "[Turkish]",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "[紫]连射"
+    },
+    {
+      "english": "There's only one thing to choose with",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "与鬼影长枪只可选其一"
+    },
+    {
+      "english": "There's only one thing to choose with",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "与鬼武雷切只可选其一"
+    },
+    {
+      "english": "Zhouzhou",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "亳州"
+    },
+    {
+      "english": "Quality",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "优质"
+    },
+    {
+      "english": "All lives down to 1.%;--------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "possible_hallucination"
+      ],
+      "source": "全员生命降低1%；---生效"
+    },
+    {
+      "english": "Happy New Year",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "双娇贺岁-新年快乐"
+    },
+    {
+      "english": "She's a hero. She's a hero",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "变身女英雄高配版"
+    },
+    {
+      "english": "The soul of the prisoner",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "圣囚之魂"
+    },
+    {
+      "english": "The soul of the prisoner",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "圣囚之魂碎片"
+    },
+    {
+      "english": "I'm sorry",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "塔防荣誉"
+    },
+    {
+      "english": "Cebu",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "宿州"
+    },
+    {
+      "english": "Cebu",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "宿迁"
+    },
+    {
+      "english": "Cool",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "平凉"
+    },
+    {
+      "english": "Oh, my God",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "弑神"
+    },
+    {
+      "english": "Zhang's family",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "张家口"
+    },
+    {
+      "english": "Zhang's family",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "张家界"
+    },
+    {
+      "english": "Texas",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "德州"
+    },
+    {
+      "english": "Zhouzhou",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "忻州"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具唤雷神翼"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具无融冰核"
+    },
+    {
+      "english": "You don't have a promotion device",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具明晦宝珠"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具欧泊萌表"
+    },
+    {
+      "english": "You don't have the upgrades",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具沧海宝珠"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具沧海璃龙"
+    },
+    {
+      "english": "You don't have a promotion device",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具灵蛇宝玉"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具绿翡珍龙"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具艾蓓喵爪"
+    },
+    {
+      "english": "You don't have an upgrade",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具霄雷珠"
+    },
+    {
+      "english": "You don't have the upgrades",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具龙腾手环"
+    },
+    {
+      "english": "You don't have a promotion device",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "您未持有升级道具龙蜕仙玉"
+    },
+    {
+      "english": "Oh, my God",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "我的天梯赛战力"
+    },
+    {
+      "english": "We're on the move",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "持棋待决"
+    },
+    {
+      "english": "Time Cube PVE plus gain",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "时空立方PVE加钱增益"
+    },
+    {
+      "english": "Time Cube PVE plus gain",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "时间立方PVE加钱增益"
+    },
+    {
+      "english": "Stars",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "星寰套"
+    },
+    {
+      "english": "Twilight",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "曲靖"
+    },
+    {
+      "english": "Texas",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "泰州"
+    },
+    {
+      "english": "Zhouzhou",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "泸州"
+    },
+    {
+      "english": "Zenium",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "湘潭"
+    },
+    {
+      "english": "Zhouzhou",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "滁州"
+    },
+    {
+      "english": "Zhouzhou",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "漳州"
+    },
+    {
+      "english": "I'm sorry",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "潍坊"
+    },
+    {
+      "english": "Activate a new T+6: God's staff: Speed is power, mass is strength. Man-made power is interwoven with the gravity of the planet, like God's six-round revolver.",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "激活全新T+6：上帝之杖：速度就是力量，质量就是强度。人造伟力与星球重力交织相融，就像是上帝的六发左轮。生效模式：全猎场(含赛季)"
+    },
+    {
+      "english": "Yooyang!",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "濮阳"
+    },
+    {
+      "english": "Incineration",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "焚灭印"
+    },
+    {
+      "english": "Incineration",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "焚灭炽"
+    },
+    {
+      "english": "Incineration",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "焚灭狱"
+    },
+    {
+      "english": "Hunting",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "狩猎"
+    },
+    {
+      "english": "The Hunting Frenzy",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎杀狂热（B）无间"
+    },
+    {
+      "english": "The Hunting Frenzy",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎杀狂热（S）无间"
+    },
+    {
+      "english": "The Hunting Key",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎魔圣匙（丛林魅影）"
+    },
+    {
+      "english": "The Hunting Key",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎魔圣匙（大都会）"
+    },
+    {
+      "english": "The Hunting Key",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎魔圣匙（樱之城）"
+    },
+    {
+      "english": "Platinum",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "白金级"
+    },
+    {
+      "english": "The Vigilante Shield is in perfect order",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "绝命护盾（A）无间"
+    },
+    {
+      "english": "The Vigilante Shield is in perfect order",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "绝命护盾（S）无间"
+    },
+    {
+      "english": "Rare",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "罕见"
+    },
+    {
+      "english": "Heroes",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "英雄纪元"
+    },
+    {
+      "english": "Your Majesty",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "贵港"
+    },
+    {
+      "english": "Zenium",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "邯郸"
+    },
+    {
+      "english": "Platinum",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "铂金高爆"
+    },
+    {
+      "english": "Harder!",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "锐锋击"
+    },
+    {
+      "english": "Harder!",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "锐锋增"
+    },
+    {
+      "english": "Yooyang!",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "阜阳"
+    },
+    {
+      "english": "Jinnan",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "陇南"
+    },
+    {
+      "english": "Jinnan",
+      "occurrences": 1,
+      "priority": "gameplay_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "黔南"
+    },
+    {
+      "english": "Pvp bag",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "pvp福袋"
+    },
+    {
+      "english": "She's a hero. She's a hero",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "变身女英雄（低配）"
+    },
+    {
+      "english": "The Emperor's contract",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "天帝契约"
+    },
+    {
+      "english": "A predator's weapon box",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "猎食者武器盒子"
+    },
+    {
+      "english": "Backside (women 3)",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "腰部（女匪3）"
+    },
+    {
+      "english": "Backside (women 3)",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "腰部（女警3）"
+    },
+    {
+      "english": "The Emperor's contract",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "至尊天帝契约-东皇"
+    },
+    {
+      "english": "Heroes",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "英雄羲禹（时限版）"
+    },
+    {
+      "english": "The gods have changed their skin cards",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "诸神统帅极光换肤卡"
+    },
+    {
+      "english": "The gods have changed their skin cards",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "诸神雷神极光换肤卡"
+    },
+    {
+      "english": "Magic Reaper. Hand",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "魔法雷藏 手部（免死）"
+    },
+    {
+      "english": "Magic Reaper. Hand",
+      "occurrences": 1,
+      "priority": "item_catalog",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "魔法雷藏 手部（母爱至上）"
+    },
+    {
+      "english": "I invite you to join the team",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "【时光流金】邀请您加入队伍"
+    },
+    {
+      "english": "I invite you to join the team",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "【深渊塔防】邀请您加入队伍"
+    },
+    {
+      "english": "I invite you to join the team",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "【深渊猎场】邀请您加入队伍"
+    },
+    {
+      "english": "I invite you to join the team",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "【深渊秘境】邀请您加入队伍"
+    },
+    {
+      "english": "Got it",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "了解"
+    },
+    {
+      "english": "_Other Organiser",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "任务列表"
+    },
+    {
+      "english": "Quality",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "优秀品质"
+    },
+    {
+      "english": "Add Blacklist",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "加入黑名单"
+    },
+    {
+      "english": "Occupied",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "已占领"
+    },
+    {
+      "english": "_Other Organiser",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "已完成："
+    },
+    {
+      "english": "Both",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "既"
+    },
+    {
+      "english": "Add Blacklist",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "添加黑名单"
+    },
+    {
+      "english": "Quality",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "精良品质"
+    },
+    {
+      "english": "Accelerator",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "自动咖啡机"
+    },
+    {
+      "english": "Got it",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "获得了"
+    },
+    {
+      "english": "Occupied",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "被占领"
+    },
+    {
+      "english": "I invite you to join the team",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "邀请您加入该战队赛小队"
+    },
+    {
+      "english": "Both",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "都"
+    },
+    {
+      "english": "Team",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "队伍"
+    },
+    {
+      "english": "Team",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "队员"
+    },
+    {
+      "english": "Ice cream",
+      "occurrences": 1,
+      "priority": "localization",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "雪糕筒"
+    },
+    {
+      "english": "Accelerator",
+      "occurrences": 5,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "加速枪机"
+    },
+    {
+      "english": "When you devour the emperor's wings, you acquire all of its skills. The space between the release of nature's power is reduced to a certain extent.",
+      "occurrences": 5,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "吞噬天帝圣翼-鎏金（绛紫）后，会获得其所有技能。自然之力释放间隔一定程度降低。"
+    },
+    {
+      "english": "When you devour the emperor's wings, you will acquire all of its skills. The space between the release of nature's power will be reduced to a certain extent.",
+      "occurrences": 5,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "吞噬天帝圣翼-鎏金（翡翠）后，会获得其所有技能。自然之力释放间隔一定程度降低。"
+    },
+    {
+      "english": "When you devour the Emperor's wings, you will acquire all of its skills. The space between the release of nature's power will be reduced to a certain extent.",
+      "occurrences": 5,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "吞噬天帝圣翼-鎏金（赤绯）后，会获得其所有技能。自然之力释放间隔一定程度降低。"
+    },
+    {
+      "english": "When you eat up the light-light wings, you get all of its skills.",
+      "occurrences": 5,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "吞噬蚀光耀翼-渊蓝后，会获得其所有技能。伤害提升一定程度增加。"
+    },
+    {
+      "english": "Twilight",
+      "occurrences": 4,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "暮光之境(含赛季)"
+    },
+    {
+      "english": "When you eat up the light-light wings, you get all of its skills.",
+      "occurrences": 3,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "吞噬蚀光耀翼-渊蓝后，会获得其所有技能。伤害提升略微增加。"
+    },
+    {
+      "english": "General Five",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "上将五级"
+    },
+    {
+      "english": "General Five",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "中将五级"
+    },
+    {
+      "english": "Chief of Staff",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "准士官长三级"
+    },
+    {
+      "english": "Chief of Staff",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "准士官长二级"
+    },
+    {
+      "english": "When you devour the Emperor's wings, you acquire all of its skills. The space between the release of nature's power is reduced to a certain extent.",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "吞噬天帝圣翼-鎏金（绿浪）后，会获得其所有技能。自然之力释放间隔一定程度降低。"
+    },
+    {
+      "english": "Chief of Staff",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "士官长一级"
+    },
+    {
+      "english": "Chief of Staff",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "士官长三级"
+    },
+    {
+      "english": "Chief of Staff",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "士官长二级"
+    },
+    {
+      "english": "Second Lieutenant",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "少尉一级"
+    },
+    {
+      "english": "Second Lieutenant",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "少尉二级"
+    },
+    {
+      "english": "Major",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "少校一级"
+    },
+    {
+      "english": "Major",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "少校二级"
+    },
+    {
+      "english": "Happy New Year",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "新年快乐"
+    },
+    {
+      "english": "Stars",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "星烬"
+    },
+    {
+      "english": "Twilight",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "暮光神辉"
+    },
+    {
+      "english": "All the skills of Shao Yu are valid only at the hunting grounds.",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "绯羽所有技能，仅在猎场生效"
+    },
+    {
+      "english": "All the skills of Shao Yu are valid only at the hunting grounds.",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "绯羽的所有技能，仅在猎场生效"
+    },
+    {
+      "english": "Cool",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "酷毙了"
+    },
+    {
+      "english": "Senior Chief of Staff",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "高级士官长一级"
+    },
+    {
+      "english": "Senior Chief of Staff",
+      "occurrences": 2,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "高级士官长三级"
+    },
+    {
+      "english": "Shanghai",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"上海\""
+    },
+    {
+      "english": "Beijing",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"北京\""
+    },
+    {
+      "english": "Guangxi",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"广西\""
+    },
+    {
+      "english": "Xinjiang",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"新疆\""
+    },
+    {
+      "english": "Jiangsu",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"江苏\""
+    },
+    {
+      "english": "Jiangxi",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"江西\""
+    },
+    {
+      "english": "Hebei",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"河北\""
+    },
+    {
+      "english": "Henan",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"河南\""
+    },
+    {
+      "english": "Zhejiang",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"浙江\""
+    },
+    {
+      "english": "Hainan",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"海南\""
+    },
+    {
+      "english": "Hunan",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"湖南\""
+    },
+    {
+      "english": "Fujian",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"福建\""
+    },
+    {
+      "english": "Guizhou",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"贵州\""
+    },
+    {
+      "english": "Liaoning",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "\"辽宁\""
+    },
+    {
+      "english": "Background. RankList_btn.",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "Background.RankList_btn.天赋"
+    },
+    {
+      "english": "Background. RankList_btn.",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "Background.RankList_btn.排行"
+    },
+    {
+      "english": "Background. TaskList_btn.",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "Background.TaskList_btn.任务"
+    },
+    {
+      "english": "Background. TaskList_btn.",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "Background.TaskList_btn.福利"
+    },
+    {
+      "english": "I'm sorry",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "对不起"
+    },
+    {
+      "english": "I'm sorry",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "抱歉"
+    },
+    {
+      "english": "Activate a new T+6: God's staff: Speed is power, mass is strength. Man-made power is interwoven with the gravity of the planet, like God's six-round revolver.",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "激活全新T+6：上帝之杖：速度就是力量，质量就是强度。人造伟力与星球重力交织相融，就像是上帝的六发左轮。"
+    },
+    {
+      "english": "Platinum",
+      "occurrences": 1,
+      "priority": "ui_config",
+      "signals": [
+        "identical_english_for_distinct_chinese"
+      ],
+      "source": "白金"
+    }
+  ],
+  "schema": 1
+}

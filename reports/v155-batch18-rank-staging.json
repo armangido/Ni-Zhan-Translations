@@ -1,0 +1,23 @@
+{
+  "comparison_with_batch17": {
+    "Engine_identical_staged_files": 4,
+    "TGame_identical_staged_files": 190,
+    "staged_manifests_identical": true
+  },
+  "coverage_sha256": "7e78a5884842839a1322296e1e94cf7fff99167a0d1d970239f11fc7302379fb",
+  "current_private_package_directory": "local/v155-f4-private-packed-batch17-20261127/",
+  "new_exact_source_mappings": 95,
+  "new_source_occurrences": 190,
+  "new_staged_occurrences": 0,
+  "original_queue_accepted": 4573,
+  "original_queue_remaining": 15184,
+  "schema": 1,
+  "scope": "reviewed rank labels; private stage comparison",
+  "scope_limits": [
+    "Rank labels occur in record formats the current staging writer does not modify.",
+    "The private package is unchanged from verified batch 17.",
+    "No client files were changed; in-game visual QA remains outstanding."
+  ],
+  "tests_passed": 83,
+  "version": "v155"
+}

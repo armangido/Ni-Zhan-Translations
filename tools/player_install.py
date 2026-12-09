@@ -1,0 +1,355 @@
+#!/usr/bin/env python3
+"""Player-facing install / uninstall / update of the English files.
+
+Builds the English files ON THE PLAYER'S PC from the translations committed in
+this repo plus the player's own installed client.  No game file is ever
+uploaded or distributed.  Everything is transactional (existing install
+code); originals are backed up so uninstall restores them byte for byte.
+
+    python tools/player_install.py install   --game-dir "D:\\WeGameApps\\逆战\\TGame"
+    python tools/player_install.py uninstall --game-dir ...
+    python tools/player_install.py update    --game-dir ...
+"""
+import argparse
+import contextlib
+import datetime
+import hashlib
+import io
+import json
+import os
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import nzqq_tr as tr  # noqa: E402
+import transactions  # noqa: E402
+import incoming as incoming_mod  # noqa: E402
+import export_f4_localizations as exporter  # noqa: E402
+import pack_private_f4 as packer  # noqa: E402
+import nzqq_f4_codec as codec  # noqa: E402
+
+if os.name == "nt":  # the stock encoder needs OpenSSL, which Windows lacks
+    import nzqq_f4_win
+    codec.encode = nzqq_f4_win.encode
+
+STATE_NAME = "player-install.json"
+UNSUPPORTED = ("This game version is not supported yet. Please wait for an update of this "
+               "translation repo (run update.bat later). Nothing was changed.")
+PARTS = ("TGame", "Engine")
+
+
+class Stop(Exception):
+    """A plain-English reason to stop; nothing was changed."""
+
+
+def data_root():
+    base = os.environ.get("LOCALAPPDATA") or os.path.join(os.path.expanduser("~"), ".local", "share")
+    return Path(base) / "NiZhanTranslation"
+
+
+def say(*a):
+    print(*a, flush=True)
+
+
+def quiet(verbose, fn, *a, **k):
+    """Run an internal tool; hide its JSON output unless --verbose."""
+    if verbose:
+        return fn(*a, **k)
+    with contextlib.redirect_stdout(io.StringIO()):
+        return fn(*a, **k)
+
+
+def cli(verbose, *argv):
+    old = sys.argv
+    sys.argv = ["nzqq_tr.py", *map(str, argv)]
+    try:
+        return quiet(verbose, tr.main)
+    finally:
+        sys.argv = old
+
+
+# ---------- versions and client verification ----------
+
+def supported_versions():
+    out = []
+    for d in sorted((tr.ROOT / "versions").glob("v[0-9]*")):
+        t, e = d / "manifest.json", d / "engine-f4-source-manifest.json"
+        if t.is_file() and e.is_file():
+            out.append((d.name, tr.load(t), tr.load(e)))
+    return out
+
+
+def part_dirs(game):
+    return {"TGame": game, "Engine": game.parent / "Engine"}
+
+
+def installed_hashes(backup_root):
+    """sha256 values of files written by earlier installs of ours, per part."""
+    out = {}
+    for part in PARTS:
+        s = set()
+        for _, _, log in transactions._logs(backup_root / part, tr):
+            if log.get("state") in ("installed", "partial-uninstall"):
+                s.update(e["installed_sha256"] for e in log["files"].values())
+        out[part] = s
+    return out
+
+
+def classify(manifest, root, ours):
+    """-> (original, ours, other) lists of relative paths for the F4 files."""
+    orig, mine, other = [], [], []
+    for rel, info in sorted(manifest["files"].items()):
+        if info["format"] != "f4_container":
+            continue
+        p = tr.safe_path(root, rel)
+        if not p.is_file():
+            other.append(rel)
+            continue
+        h = tr.filehash(p)
+        (orig if h == info["sha256"] else mine if h in ours else other).append(rel)
+    return orig, mine, other
+
+
+def detect(game, backup_root):
+    """Pick the version matching the client. Returns dict(version, status, ...).
+
+    status: clean | installed.  Raises Stop for unknown / modified clients.
+    """
+    dirs = part_dirs(game)
+    if not game.is_dir():
+        raise Stop("The TGame folder was not found: %s" % game)
+    if not dirs["Engine"].is_dir():
+        raise Stop("The Engine folder was not found next to TGame: %s" % dirs["Engine"])
+    ours = installed_hashes(backup_root)
+    best = None
+    for version, mt, me in supported_versions():
+        res = {}
+        for part, m in (("TGame", mt), ("Engine", me)):
+            res[part] = classify(m, dirs[part], ours[part])
+        total = sum(len(x) for r in res.values() for x in r)
+        orig = sum(len(r[0]) for r in res.values())
+        mine = sum(len(r[1]) for r in res.values())
+        other = [(p, rel) for p, r in res.items() for rel in r[2]]
+        score = orig + mine
+        if best is None or score > best[0]:
+            best = (score, total, version, orig, mine, other)
+        if not other:
+            return {"version": version, "status": "installed" if mine else "clean",
+                    "original": orig, "ours": mine, "manifests": (mt, me)}
+    if best is None:
+        raise Stop("This repo has no supported game version.")
+    score, total, version, orig, mine, other = best
+    if score * 2 < total:
+        raise Stop(UNSUPPORTED)
+    names = ", ".join("%s/%s" % x for x in other[:8]) + (" ..." if len(other) > 8 else "")
+    raise Stop("%d client files do not match game version %s. The game may have been updated "
+               "or the files were changed by something else, so nothing was installed.\n"
+               "Files: %s\nIf you installed English earlier, run uninstall.bat first (files the "
+               "game changed since are left alone), then install again after this repo supports "
+               "your game version." % (len(other), version, names))
+
+
+# ---------- build id ----------
+
+def content_digest(version):
+    h = hashlib.sha256()
+    r = tr.ROOT
+    for sub in ("translations/" + version, "overrides", "glossary", "tools", "versions/" + version):
+        base = r / sub
+        for p in sorted(base.rglob("*")) if base.is_dir() else []:
+            if p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc":
+                h.update(p.relative_to(r).as_posix().encode() + b"\0" + p.read_bytes() + b"\0")
+    return h.hexdigest()
+
+
+def repo_commit():
+    try:
+        out = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(tr.ROOT), capture_output=True, text=True, timeout=20)
+        if out.returncode == 0:
+            return out.stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        pass
+    return "unknown"
+
+
+def read_state(backup_root):
+    p = backup_root / STATE_NAME
+    return tr.load(p) if p.is_file() else None
+
+
+# ---------- build ----------
+
+def build(game, version, work_root, verbose):
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    work = work_root / stamp
+    if work.exists():
+        shutil.rmtree(work)
+    package = work / "package"
+    counts = {}
+    for part, root in part_dirs(game).items():
+        ref = tr.ROOT / "versions" / version / ("manifest.json" if part == "TGame" else "engine-f4-source-manifest.json")
+        export = work / "export" / part
+        staged = work / "staged" / part
+        quiet(verbose, exporter.export, root, export, ref)
+        mf = work / "export" / (part + "-manifest.json")
+        tr.save(mf, tr.scan(export, version))
+        cli(verbose, "stage", "--game-dir", export, "--version", version, "--manifest", mf,
+            "--output", staged, "--all")
+        try:
+            quiet(verbose, packer.pack, root, export, staged, ref, package / part, verify_all=True)
+        except ValueError as e:
+            if "no changed files" in str(e):
+                continue
+            raise
+        counts[part] = len(tr.load(package / part / "private-f4-manifest.json")["files"])
+    if not counts:
+        raise Stop("The translations changed no files for this client; nothing to install.")
+    return package, counts, work
+
+
+def installed_count(res):
+    return sum(1 for r in res.values() for p in r["plan"] if p["state"] != "already-installed")
+
+
+def do_install(game, backup_root, work_root, verbose, repo_info=None):
+    info = detect(game, backup_root)
+    version = info["version"]
+    digest = content_digest(version)
+    state = read_state(backup_root)
+    if info["status"] == "installed":
+        if state and state.get("content_sha256") == digest and state.get("state") == "installed":
+            say("English is already installed and up to date. Nothing to do.")
+            return 0
+        raise Stop("English is already installed, but this repo has newer translations. "
+                   "Run update.bat to get them.")
+    say("Game version %s detected. Building English files on this PC (this takes a few minutes)..." % version)
+    package, counts, work = build(game, version, work_root, verbose)
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out):
+        rc = _install_package(game, version, package, backup_root)
+    if verbose:
+        say(out.getvalue())
+    if rc:
+        raise Stop("Install failed; nothing was changed.")
+    n = sum(counts.values())
+    inc = incoming_mod.summary(incoming_mod.load_all(tr, version))
+    tr.save(backup_root / STATE_NAME, {
+        "schema": 1, "state": "installed", "version": version, "commit": repo_commit(),
+        "content_sha256": digest, "incoming": inc, "files": n,
+        "time": datetime.datetime.now(datetime.timezone.utc).isoformat()})
+    shutil.rmtree(work, ignore_errors=True)
+    say("English installed: %d files. To undo run uninstall.bat" % n)
+    return 0
+
+
+def _install_package(game, version, package, backup_root):
+    old = sys.argv
+    sys.argv = ["nzqq_tr.py", "install", "--game-dir", str(game), "--engine-dir", str(part_dirs(game)["Engine"]),
+                "--version", version, "--package", str(package), "--backup-root", str(backup_root), "--apply"]
+    try:
+        return tr.main()
+    finally:
+        sys.argv = old
+
+
+def do_uninstall(game, backup_root, verbose):
+    dirs = part_dirs(game)
+    restored, already, left = 0, 0, []
+    found = False
+    for part in PARTS:
+        b = backup_root / part
+        if not b.is_dir() or not dirs[part].is_dir():
+            continue
+        try:
+            res = transactions.uninstall(dirs[part], b, tr, apply=True)
+        except ValueError as e:
+            if str(e).startswith(("no installed batch", "unknown install stamp")):
+                continue
+            raise
+        found = True
+        if verbose:
+            say(json.dumps(res, ensure_ascii=False, indent=2, default=str))
+        for r in res["plan"]:
+            if r["state"] == "restore":
+                restored += 1
+            elif r["state"] == "already-original":
+                already += 1
+            else:
+                left.append("%s/%s (%s)" % (part, r["rel"], r["state"]))
+    if not found:
+        say("No English install was found. Nothing to undo.")
+        return 0, []
+    state = read_state(backup_root)
+    if state:
+        state["state"] = "partial-uninstall" if left else "uninstalled"
+        tr.save(backup_root / STATE_NAME, state)
+    say("Original files restored: %d." % restored)
+    if left:
+        say("%d file(s) were changed by the game since the install and were left alone "
+            "(the game's own version stays):" % len(left))
+        for x in left[:20]:
+            say("  " + x)
+    return restored, left
+
+
+def do_update(game, backup_root, work_root, verbose):
+    info = detect_for_update(game, backup_root)
+    state = read_state(backup_root)
+    if info is not None:
+        digest = content_digest(info["version"])
+        if (info["status"] == "installed" and state and state.get("state") == "installed"
+                and state.get("content_sha256") == digest):
+            say("English is already up to date (translations from commit %s). Nothing to do." % str(state.get("commit"))[:10])
+            return 0
+    say("Removing the previous install...")
+    _, left = do_uninstall(game, backup_root, verbose)
+    if left:
+        raise Stop("The game changed some files after the last install (listed above). They were left "
+                   "alone. The game was probably updated: wait until this repo supports the new game "
+                   "version, then run install.bat.")
+    return do_install(game, backup_root, work_root, verbose)
+
+
+def detect_for_update(game, backup_root):
+    try:
+        return detect(game, backup_root)
+    except Stop:
+        return None  # patched/unknown: uninstall decides what is safe
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("command", choices=("install", "uninstall", "update"))
+    p.add_argument("--game-dir", type=Path, required=True, help="the client's TGame folder")
+    p.add_argument("--backup-root", type=Path)
+    p.add_argument("--work-root", type=Path)
+    p.add_argument("--verbose", action="store_true")
+    a = p.parse_args(argv)
+    game = a.game_dir.resolve()
+    backup = (a.backup_root or data_root() / "backups").resolve()
+    work = (a.work_root or data_root() / "work").resolve()
+    for d in (backup, work):
+        if d == game or d.is_relative_to(game):
+            say("ERROR: work/backup folders must be outside the game folder.")
+            return 1
+    try:
+        if a.command == "install":
+            return do_install(game, backup, work, a.verbose)
+        if a.command == "update":
+            return do_update(game, backup, work, a.verbose)
+        _, left = do_uninstall(game, backup, a.verbose)
+        return 1 if left else 0
+    except Stop as e:
+        say("STOPPED: " + str(e))
+        return 1
+    except (ValueError, OSError, RuntimeError, KeyError) as e:
+        say("ERROR: %s" % e)
+        if a.verbose:
+            raise
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

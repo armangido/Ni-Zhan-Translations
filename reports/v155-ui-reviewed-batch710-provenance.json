@@ -1,0 +1,58 @@
+[
+  {
+    "english": "true;Enabled by default",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "true;默认是开启的",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Collector's Artifacts, Rekindle the Battlefield",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "典藏神器，重燃战场",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The player requesting account deletion is a team captain.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "注销人是队长状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The identity information does not match the account deletion requirements.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "注销身份证信息不符合",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Electric Trap",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "电夹子",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Exceptional Awareness",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "神意识",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Line of Sight Enabled",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "视线开启",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "X-Ray View Enabled",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "透视开启",
+    "source_occurrences_in_v155": 1
+  }
+]

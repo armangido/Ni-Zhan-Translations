@@ -1,0 +1,968 @@
+[
+  {
+    "english": "1;Explosion time",
+    "exact_comment_source": "爆炸时间",
+    "method": "curated_parameter_comment",
+    "source": "1;爆炸时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;//Explosion time",
+    "exact_comment_source": "爆炸时间",
+    "method": "curated_parameter_comment",
+    "source": "2.5;//爆炸时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Bleed damage",
+    "exact_comment_source": "流血伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;流血伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Piercing projectile acceleration",
+    "exact_comment_source": "穿透射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;穿透射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Knockback range",
+    "exact_comment_source": "击退范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//击退范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Burn damage",
+    "exact_comment_source": "灼烧伤害",
+    "method": "curated_parameter_comment",
+    "source": "200;//灼烧伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Pull range",
+    "exact_comment_source": "吸力范围",
+    "method": "curated_parameter_comment",
+    "source": "200;吸力范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Left-click projectile damage radius",
+    "exact_comment_source": "左键射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;左键射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Fixed health deducted when the energy shield is hit",
+    "exact_comment_source": "能量护盾受击固定血量",
+    "method": "curated_parameter_comment",
+    "source": "20;//能量护盾受击固定血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2200;Maximum piercing projectile speed",
+    "exact_comment_source": "穿透射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2200;穿透射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;//Left-click projectile damage radius",
+    "exact_comment_source": "左键射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "25;//左键射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Consecutive hit time check",
+    "exact_comment_source": "连续命中时间判断",
+    "method": "curated_parameter_comment",
+    "source": "2;连续命中时间判断",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30000.0;Burn damage",
+    "exact_comment_source": "灼烧伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000.0;灼烧伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Piercing projectile acceleration",
+    "exact_comment_source": "穿透射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//穿透射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Spawn point offset",
+    "exact_comment_source": "出生点偏移",
+    "method": "curated_parameter_comment",
+    "source": "300;//出生点偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Ice shard damage radius",
+    "exact_comment_source": "碎冰伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;//碎冰伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Dash animation duration",
+    "exact_comment_source": "冲刺动画长度",
+    "method": "curated_parameter_comment",
+    "source": "300;冲刺动画长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Spawn point offset",
+    "exact_comment_source": "出生点偏移",
+    "method": "curated_parameter_comment",
+    "source": "300;出生点偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Knockback range",
+    "exact_comment_source": "击退范围",
+    "method": "curated_parameter_comment",
+    "source": "300;击退范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;//Time a dropped spear remains on the ground",
+    "exact_comment_source": "掉落长枪在地面时长",
+    "method": "curated_parameter_comment",
+    "source": "30;//掉落长枪在地面时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Time a dropped spear remains on the ground",
+    "exact_comment_source": "掉落长枪在地面时长",
+    "method": "curated_parameter_comment",
+    "source": "30;掉落长枪在地面时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "33.0;Single-target damage",
+    "exact_comment_source": "单体伤害",
+    "method": "curated_parameter_comment",
+    "source": "33.0;单体伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "333.333;Damage increase from proficiency",
+    "exact_comment_source": "熟练度提升伤害",
+    "method": "curated_parameter_comment",
+    "source": "333.333;熟练度提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3360;Flying projectile damage",
+    "exact_comment_source": "飞行体伤害",
+    "method": "curated_parameter_comment",
+    "source": "3360;飞行体伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350.0;Landing damage radius",
+    "exact_comment_source": "落地伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "350.0;落地伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350000;Tracking projectile damage",
+    "exact_comment_source": "追踪弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "350000;追踪弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Maximum piercing projectile speed",
+    "exact_comment_source": "穿透射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//穿透射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;Tracking projectile damage",
+    "exact_comment_source": "追踪弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "3500;追踪弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Mucus projectile damage",
+    "exact_comment_source": "粘液弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "350;粘液弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "380;Ground slam detection radius 500",
+    "exact_comment_source": "砸地判定半径500",
+    "method": "curated_parameter_comment",
+    "source": "380;砸地判定半径500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; Level 2 fires 3 projectiles",
+    "exact_comment_source": "2级发射3个",
+    "method": "curated_parameter_comment",
+    "source": "3; 2级发射3个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; Blink cooldown",
+    "exact_comment_source": "闪现cd",
+    "method": "curated_parameter_comment",
+    "source": "3; 闪现cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Damage hitbox duration",
+    "exact_comment_source": "伤害盒持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//伤害盒持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Number of monsters reduced when hit",
+    "exact_comment_source": "受击减怪数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//受击减怪数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Left-click projectile recovery cooldown in water",
+    "exact_comment_source": "左键在水中射弹回复cd",
+    "method": "curated_parameter_comment",
+    "source": "3;//左键在水中射弹回复cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Number of targets",
+    "exact_comment_source": "目标数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//目标数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;One-time health restoration",
+    "exact_comment_source": "一次性加血量",
+    "method": "curated_parameter_comment",
+    "source": "3;一次性加血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Extra damage multiplier when light and shadow each hit once",
+    "exact_comment_source": "光影各命中一次的额外伤害值倍率",
+    "method": "curated_parameter_comment",
+    "source": "3;光影各命中一次的额外伤害值倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Ice element magic circle spawn time",
+    "exact_comment_source": "冰元素法阵生成时间",
+    "method": "curated_parameter_comment",
+    "source": "3;冰元素法阵生成时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Slow duration//counted from the start of the stun",
+    "exact_comment_source": "减速时间//从开始眩晕时算",
+    "method": "curated_parameter_comment",
+    "source": "3;减速时间//从开始眩晕时算",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Skill interval range",
+    "exact_comment_source": "技能间隔区间",
+    "method": "curated_parameter_comment",
+    "source": "3;技能间隔区间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum number of ricochet targets",
+    "exact_comment_source": "最多弹射数量",
+    "method": "curated_parameter_comment",
+    "source": "3;最多弹射数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum number of ricochets",
+    "exact_comment_source": "最多弹射次数",
+    "method": "curated_parameter_comment",
+    "source": "3;最多弹射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum number of ricochets",
+    "exact_comment_source": "最大弹射次数",
+    "method": "curated_parameter_comment",
+    "source": "3;最大弹射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Inactive, no configuration required",
+    "exact_comment_source": "未生效无需配置",
+    "method": "curated_parameter_comment",
+    "source": "3;未生效无需配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Maximum proficiency increases",
+    "exact_comment_source": "熟练度提升次数上限",
+    "method": "curated_parameter_comment",
+    "source": "3;熟练度提升次数上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Blink cooldown",
+    "exact_comment_source": "闪现cd",
+    "method": "curated_parameter_comment",
+    "source": "3;闪现cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4.0;Extra damage multiplier when light and shadow each hit once",
+    "exact_comment_source": "光影各命中一次的额外伤害值倍率",
+    "method": "curated_parameter_comment",
+    "source": "4.0;光影各命中一次的额外伤害值倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4000;Ground slam damage 2",
+    "exact_comment_source": "砸地伤害2",
+    "method": "curated_parameter_comment",
+    "source": "4000;砸地伤害2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Ice shard damage radius",
+    "exact_comment_source": "碎冰伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "400;碎冰伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "48; Bleed damage",
+    "exact_comment_source": "流血伤害",
+    "method": "curated_parameter_comment",
+    "source": "48; 流血伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Missile count",
+    "exact_comment_source": "导弹数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//导弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Number of targets",
+    "exact_comment_source": "目标数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//目标数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Piercing projectile lifetime",
+    "exact_comment_source": "穿透射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4;//穿透射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;//Consecutive hits",
+    "exact_comment_source": "连续命中",
+    "method": "curated_parameter_comment",
+    "source": "4;//连续命中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Ice element magic circle spawn time",
+    "exact_comment_source": "冰元素法阵生成时间",
+    "method": "curated_parameter_comment",
+    "source": "4;冰元素法阵生成时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Maximum number of ricochet targets",
+    "exact_comment_source": "最多弹射数量",
+    "method": "curated_parameter_comment",
+    "source": "4;最多弹射数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Number of crystal spikes fired (per volley)",
+    "exact_comment_source": "水晶尖刺发射数量(每轮)",
+    "method": "curated_parameter_comment",
+    "source": "4;水晶尖刺发射数量(每轮)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Proficiency cap",
+    "exact_comment_source": "熟练度上限",
+    "method": "curated_parameter_comment",
+    "source": "4;熟练度上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Explosive projectile lifetime",
+    "exact_comment_source": "爆炸射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "4;爆炸射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Consecutive hits",
+    "exact_comment_source": "连续命中",
+    "method": "curated_parameter_comment",
+    "source": "4;连续命中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Power outage duration reduced by 5 seconds",
+    "exact_comment_source": "停电存在时间缩短5秒",
+    "method": "curated_parameter_comment",
+    "source": "5.0;停电存在时间缩短5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000.0;Single-target damage",
+    "exact_comment_source": "单体伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000.0;单体伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Central area damage",
+    "exact_comment_source": "中心区域伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;中心区域伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Pull range",
+    "exact_comment_source": "吸力范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//吸力范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Ground missile speed",
+    "exact_comment_source": "地面导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//地面导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Maximum forward movement speed during charge",
+    "exact_comment_source": "冲撞过程中向前的移动最大速度",
+    "method": "curated_parameter_comment",
+    "source": "500;冲撞过程中向前的移动最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Sword formation damage radius",
+    "exact_comment_source": "剑阵伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;剑阵伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Initial upward firing speed",
+    "exact_comment_source": "向上发射初始速度",
+    "method": "curated_parameter_comment",
+    "source": "500;向上发射初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Ground slam detection radius 500",
+    "exact_comment_source": "砸地判定半径500",
+    "method": "curated_parameter_comment",
+    "source": "500;砸地判定半径500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;One-time health restoration",
+    "exact_comment_source": "一次性加血量",
+    "method": "curated_parameter_comment",
+    "source": "50;一次性加血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Phase one energy threshold",
+    "exact_comment_source": "一阶段能量值阈值",
+    "method": "curated_parameter_comment",
+    "source": "50;一阶段能量值阈值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Initial upward firing speed",
+    "exact_comment_source": "向上发射初始速度",
+    "method": "curated_parameter_comment",
+    "source": "50;向上发射初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Base skill cooldown",
+    "exact_comment_source": "基础技能冷却",
+    "method": "curated_parameter_comment",
+    "source": "50;基础技能冷却",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Energy required for skill",
+    "exact_comment_source": "技能所需能量",
+    "method": "curated_parameter_comment",
+    "source": "50;技能所需能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Inactive, no configuration required",
+    "exact_comment_source": "未生效无需配置",
+    "method": "curated_parameter_comment",
+    "source": "50;未生效无需配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Mucus projectile damage",
+    "exact_comment_source": "粘液弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;粘液弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "55000;Crystal spike base damage",
+    "exact_comment_source": "水晶尖刺基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "55000;水晶尖刺基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5; Level 2 fires 3 projectiles",
+    "exact_comment_source": "2级发射3个",
+    "method": "curated_parameter_comment",
+    "source": "5; 2级发射3个",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Buff duration",
+    "exact_comment_source": "buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Damage hitbox duration",
+    "exact_comment_source": "伤害盒持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;//伤害盒持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Number of ice shards",
+    "exact_comment_source": "碎冰数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//碎冰数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Consecutive hit time check",
+    "exact_comment_source": "连续命中时间判断",
+    "method": "curated_parameter_comment",
+    "source": "5;//连续命中时间判断",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;DOT duration",
+    "exact_comment_source": "DOT持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;DOT持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Buff duration",
+    "exact_comment_source": "buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Two-train cooldown",
+    "exact_comment_source": "两列火车CD",
+    "method": "curated_parameter_comment",
+    "source": "5;两列火车CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Power outage duration reduced by 5 seconds",
+    "exact_comment_source": "停电存在时间缩短5秒",
+    "method": "curated_parameter_comment",
+    "source": "5;停电存在时间缩短5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Slow duration//counted from the start of the stun",
+    "exact_comment_source": "减速时间//从开始眩晕时算",
+    "method": "curated_parameter_comment",
+    "source": "5;减速时间//从开始眩晕时算",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Skill interval range",
+    "exact_comment_source": "技能间隔区间",
+    "method": "curated_parameter_comment",
+    "source": "5;技能间隔区间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum number of attacks",
+    "exact_comment_source": "攻击次数上限",
+    "method": "curated_parameter_comment",
+    "source": "5;攻击次数上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum number of ricochets",
+    "exact_comment_source": "最多弹射次数",
+    "method": "curated_parameter_comment",
+    "source": "5;最多弹射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Maximum number of ricochets",
+    "exact_comment_source": "最大弹射次数",
+    "method": "curated_parameter_comment",
+    "source": "5;最大弹射次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Proficiency cap",
+    "exact_comment_source": "熟练度上限",
+    "method": "curated_parameter_comment",
+    "source": "5;熟练度上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Spawn count",
+    "exact_comment_source": "生成数量",
+    "method": "curated_parameter_comment",
+    "source": "5;生成数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60000;Central area damage",
+    "exact_comment_source": "中心区域伤害",
+    "method": "curated_parameter_comment",
+    "source": "60000;中心区域伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60000;Explosive projectile damage",
+    "exact_comment_source": "爆炸射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "60000;爆炸射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Ground slam damage 2",
+    "exact_comment_source": "砸地伤害2",
+    "method": "curated_parameter_comment",
+    "source": "6000;砸地伤害2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;                 Double-jump launch speed range",
+    "exact_comment_source": "二段跳起跳速度区间",
+    "method": "curated_parameter_comment",
+    "source": "600;                 二段跳起跳速度区间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//V skill range",
+    "exact_comment_source": "V技能范围",
+    "method": "curated_parameter_comment",
+    "source": "600;//V技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Ground missile speed",
+    "exact_comment_source": "地面导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "600;//地面导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;V skill range",
+    "exact_comment_source": "V技能范围",
+    "method": "curated_parameter_comment",
+    "source": "600;V技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Double-jump launch speed range",
+    "exact_comment_source": "二段跳起跳速度区间",
+    "method": "curated_parameter_comment",
+    "source": "600;二段跳起跳速度区间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Maximum forward movement speed during charge",
+    "exact_comment_source": "冲撞过程中向前的移动最大速度",
+    "method": "curated_parameter_comment",
+    "source": "600;冲撞过程中向前的移动最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60; //Fixed health deducted when the energy shield is hit",
+    "exact_comment_source": "能量护盾受击固定血量",
+    "method": "curated_parameter_comment",
+    "source": "60; //能量护盾受击固定血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Phase one energy threshold",
+    "exact_comment_source": "一阶段能量值阈值",
+    "method": "curated_parameter_comment",
+    "source": "60;一阶段能量值阈值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Base skill cooldown",
+    "exact_comment_source": "基础技能冷却",
+    "method": "curated_parameter_comment",
+    "source": "60;基础技能冷却",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "666.667;Damage increase from proficiency",
+    "exact_comment_source": "熟练度提升伤害",
+    "method": "curated_parameter_comment",
+    "source": "666.667;熟练度提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;//Left-click projectile recovery cooldown in water",
+    "exact_comment_source": "左键在水中射弹回复cd",
+    "method": "curated_parameter_comment",
+    "source": "6;//左键在水中射弹回复cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;//Number of ice shards",
+    "exact_comment_source": "碎冰数量",
+    "method": "curated_parameter_comment",
+    "source": "6;//碎冰数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Charge stacks",
+    "exact_comment_source": "充能层数",
+    "method": "curated_parameter_comment",
+    "source": "6;充能层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Maximum number of attacks",
+    "exact_comment_source": "攻击次数上限",
+    "method": "curated_parameter_comment",
+    "source": "6;攻击次数上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Number of crystal spikes fired (per volley)",
+    "exact_comment_source": "水晶尖刺发射数量(每轮)",
+    "method": "curated_parameter_comment",
+    "source": "6;水晶尖刺发射数量(每轮)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Maximum proficiency increases",
+    "exact_comment_source": "熟练度提升次数上限",
+    "method": "curated_parameter_comment",
+    "source": "6;熟练度提升次数上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Explosive projectile lifetime",
+    "exact_comment_source": "爆炸射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6;爆炸射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Spawn count",
+    "exact_comment_source": "生成数量",
+    "method": "curated_parameter_comment",
+    "source": "6;生成数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Piercing projectile lifetime",
+    "exact_comment_source": "穿透射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6;穿透射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Damage/second",
+    "exact_comment_source": "伤害/秒",
+    "method": "curated_parameter_comment",
+    "source": "700;伤害/秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;Damage/second",
+    "exact_comment_source": "伤害/秒",
+    "method": "curated_parameter_comment",
+    "source": "70;伤害/秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;State 2 cooldown",
+    "exact_comment_source": "状态2CD",
+    "method": "curated_parameter_comment",
+    "source": "70;状态2CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "727;//Dash animation duration",
+    "exact_comment_source": "冲刺动画长度",
+    "method": "curated_parameter_comment",
+    "source": "727;//冲刺动画长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "750;//Arena radius, prevents boss from blinking out of the arena",
+    "exact_comment_source": "场地半径,防止boss闪出场",
+    "method": "curated_parameter_comment",
+    "source": "750;//场地半径,防止boss闪出场",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "760000;//Piercing projectile damage",
+    "exact_comment_source": "穿透射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "760000;//穿透射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;//Number of monsters reduced when hit",
+    "exact_comment_source": "受击减怪数量",
+    "method": "curated_parameter_comment",
+    "source": "7;//受击减怪数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;DOT duration",
+    "exact_comment_source": "DOT持续时间",
+    "method": "curated_parameter_comment",
+    "source": "7;DOT持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Missile count",
+    "exact_comment_source": "导弹数量",
+    "method": "curated_parameter_comment",
+    "source": "7;导弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;//Arena radius, prevents boss from blinking out of the arena",
+    "exact_comment_source": "场地半径,防止boss闪出场",
+    "method": "curated_parameter_comment",
+    "source": "800;//场地半径,防止boss闪出场",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;Sword formation damage radius",
+    "exact_comment_source": "剑阵伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "800;剑阵伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;State 2 cooldown",
+    "exact_comment_source": "状态2CD",
+    "method": "curated_parameter_comment",
+    "source": "80;状态2CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;Landing damage radius",
+    "exact_comment_source": "落地伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "80;落地伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "82500;Crystal spike base damage",
+    "exact_comment_source": "水晶尖刺基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "82500;水晶尖刺基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8400;Flying projectile damage",
+    "exact_comment_source": "飞行体伤害",
+    "method": "curated_parameter_comment",
+    "source": "8400;飞行体伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "85;//Pull speed",
+    "exact_comment_source": "吸附速度",
+    "method": "curated_parameter_comment",
+    "source": "85;//吸附速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Two-train cooldown",
+    "exact_comment_source": "两列火车CD",
+    "method": "curated_parameter_comment",
+    "source": "8;两列火车CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Charge stacks",
+    "exact_comment_source": "充能层数",
+    "method": "curated_parameter_comment",
+    "source": "8;充能层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Pull speed",
+    "exact_comment_source": "吸附速度",
+    "method": "curated_parameter_comment",
+    "source": "90;吸附速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9600;Explosive projectile damage",
+    "exact_comment_source": "爆炸射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "9600;爆炸射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9600;Piercing projectile damage",
+    "exact_comment_source": "穿透射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "9600;穿透射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "99;Energy required for skill",
+    "exact_comment_source": "技能所需能量",
+    "method": "curated_parameter_comment",
+    "source": "99;技能所需能量",
+    "source_occurrences_in_v155": 1
+  }
+]

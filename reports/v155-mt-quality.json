@@ -1,0 +1,13 @@
+{
+  "collision_groups": 128,
+  "machine_candidate_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "machine_candidates_needing_additional_semantic_review": 303,
+  "machine_validated_entries": 17904,
+  "notice": "Signals are diagnostic only. All machine-generated entries remain unreviewed regardless of this result.",
+  "schema": 1,
+  "signal_counts": {
+    "identical_english_for_distinct_chinese": 297,
+    "possible_hallucination": 6
+  },
+  "version": "v155"
+}

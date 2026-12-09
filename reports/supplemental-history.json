@@ -1,0 +1,133 @@
+{
+  "files": [
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/releases/v140-postmerge-active-movie-readonly-audit.md",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "38e786891a6326f4274566e4ed1b2c44b7c316a1cd607d235cd7ef8abac2c7a9",
+      "source_path": "translations/releases/v140-postmerge-active-movie-readonly-audit.md"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/releases/v141-cht-residual-ui.md",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "955397edf264a2e9f0b5bf0a0821d3a65481079a6b5b6f9d66f89d7d0263c15e",
+      "source_path": "translations/releases/v141-cht-residual-ui.md"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "21b00b6bab5341b9328fd41f1fcadfa5374c2c52014da2f9c5b47734d5027802",
+      "source_path": "translations/ui-achievement-descriptions-v142.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "fa4701131e0e5829bf79a7aa4b3d0227192966d4bd26ff982437f020f30eed9e",
+      "source_path": "translations/ui-cht-residual-v141.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "0f41442c4c10b9ddfc93223b3c5e946d0c1d5c930312837b8f062a707e6da565",
+      "source_path": "translations/ui-gameplay-hud-v143.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v147.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "549cf9717061f7207b18930429aa7a4501bafea8cbf9ecba58ad01cf8093a642",
+      "source_path": "translations/ui-gameplay-hud-v147.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "fc99810cf26247fc86a9ff0f72e81fb10d59fd1578a57d6d5416e4e8ede18d0d",
+      "source_path": "translations/ui-gameplay-hud-v148.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "0cbf594e0c3169f2f7a4db39beb2d066a5ea9317d137d23e698adc7204ca4257",
+      "source_path": "translations/ui-gameplay-hud-v149.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "79d381eed65779dda1110a5c7b9362bd543c50536ad5531afd355789b27b1573",
+      "source_path": "translations/ui-gameplay-hud-v150.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-match-mode-descriptions-v151.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "c8b855dba075c099ea72571deeb425241a66390cc8ebbe6bc4d9dbd211c4b5e3",
+      "source_path": "translations/ui-match-mode-descriptions-v151.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-pve-bloodsin-pickup-v144.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "121917db8cacab51ac75f21441b51659c33ce28ac180dc01ab7aea6112014f64",
+      "source_path": "translations/ui-pve-bloodsin-pickup-v144.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-pve-boss-tips-v145.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "d54ea002eaafe2afba234c8b9b599b1de0866e2b834aefd0d9cd513025eb3188",
+      "source_path": "translations/ui-pve-boss-tips-v145.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/v140-v151/ui-pve-boss-tips-v146.json",
+      "commit": "a79d231e900430f63e6a6287cce0c1270d254c2f",
+      "ref": "origin/translation/v141-cht-residual-ui",
+      "sha256": "4983651baf336498719ffc7fb19b15ba6095eae65d140fd52f6c92c1a98a8503",
+      "source_path": "translations/ui-pve-boss-tips-v146.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/maya3-scoreboard/releases/maya3-scoreboard-offline-audit.md",
+      "commit": "9de59c2aacf16faf60e0259af59fe631aafa2254",
+      "ref": "origin/translation/work-maya3-scoreboard",
+      "sha256": "203b933f1c3081f44210e5ee979c15bb98cc5d94c63f6731f8ae467250f6dac3",
+      "source_path": "translations/releases/maya3-scoreboard-offline-audit.md"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/maya3-scoreboard/ui-maya3-scoreboard-work.json",
+      "commit": "9de59c2aacf16faf60e0259af59fe631aafa2254",
+      "ref": "origin/translation/work-maya3-scoreboard",
+      "sha256": "c1ee651fe690d46defa7be0ba91bfe081e265b9dc969d2fd92c7577c32bde750",
+      "source_path": "translations/ui-maya3-scoreboard-work.json"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/prep-gifts/releases/prep-gifts-work-source-audit.md",
+      "commit": "15b926eacc62a5a800846f2573aab1c8cd334ad6",
+      "ref": "origin/translation/work-prep-gifts",
+      "sha256": "7f8d0140e1fb53a52ec7686ef47f7dd7733690c42c554fa94480c48c897771d8",
+      "source_path": "translations/releases/prep-gifts-work-source-audit.md"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/prep-gifts/releases/v140-postmerge-active-movie-readonly-audit.md",
+      "commit": "15b926eacc62a5a800846f2573aab1c8cd334ad6",
+      "ref": "origin/translation/work-prep-gifts",
+      "sha256": "38e786891a6326f4274566e4ed1b2c44b7c316a1cd607d235cd7ef8abac2c7a9",
+      "source_path": "translations/releases/v140-postmerge-active-movie-readonly-audit.md"
+    },
+    {
+      "archive_path": "archive/v154-supplemental/prep-gifts/ui-prep-gifts-work.json",
+      "commit": "15b926eacc62a5a800846f2573aab1c8cd334ad6",
+      "ref": "origin/translation/work-prep-gifts",
+      "sha256": "6d27e2cd5bc6f13be1e0ef2e71206ce3705fcabb148f3b6ab7aa23a0ae95d7a8",
+      "source_path": "translations/ui-prep-gifts-work.json"
+    }
+  ],
+  "localization_candidate_count": 142,
+  "selector_conflicts": [],
+  "unique_selectors": 141
+}

@@ -1,0 +1,569 @@
+[
+  {
+    "english": "700;Offset distance directly behind box center",
+    "exact_comment_source": "距离盒子中心正后方的偏移距离",
+    "method": "curated_parameter_comment",
+    "source": "700;距离盒子中心正后方的偏移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Black hole stage three explosion damage range",
+    "exact_comment_source": "黑洞三阶爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "700;黑洞三阶爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Black hole continuous stage three damage range",
+    "exact_comment_source": "黑洞持续三阶伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "700;黑洞持续三阶伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;Rage skill ratio",
+    "exact_comment_source": "狂暴技能比例",
+    "method": "curated_parameter_comment",
+    "source": "70;狂暴技能比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "72000;Tier three damage",
+    "exact_comment_source": "三档伤害",
+    "method": "curated_parameter_comment",
+    "source": "72000;三档伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7200;Scan ray damage per instance",
+    "exact_comment_source": "扫描光线每次伤害",
+    "method": "curated_parameter_comment",
+    "source": "7200;扫描光线每次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7200;Minimum core health",
+    "exact_comment_source": "核心最低血量",
+    "method": "curated_parameter_comment",
+    "source": "7200;核心最低血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7250;Non-first Flying Thunder God hit damage",
+    "exact_comment_source": "非第一发飞雷神击中伤害",
+    "method": "curated_parameter_comment",
+    "source": "7250;非第一发飞雷神击中伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7250;Flying Thunder God explosion damage",
+    "exact_comment_source": "飞雷神爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "7250;飞雷神爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7400;Nine-Tailed Fox tornado damage",
+    "exact_comment_source": "九尾狐龙卷风伤害",
+    "method": "curated_parameter_comment",
+    "source": "7400;九尾狐龙卷风伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Straight punch crystal spacing distance",
+    "exact_comment_source": "直拳水晶间隔距离",
+    "method": "curated_parameter_comment",
+    "source": "80;//直拳水晶间隔距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Amethyst Ray damage",
+    "exact_comment_source": "紫晶射线伤害值",
+    "method": "curated_parameter_comment",
+    "source": "80;//紫晶射线伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Energy pillar damage range",
+    "exact_comment_source": "能量柱伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "80;//能量柱伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;//Insect special self-destruct damage",
+    "exact_comment_source": "虫子特殊自爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "80;//虫子特殊自爆伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;V skill summon lifetime",
+    "exact_comment_source": "V技能召唤物存在时间",
+    "method": "curated_parameter_comment",
+    "source": "80;V技能召唤物存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;V skill maximum flight speed",
+    "exact_comment_source": "V技能的最大飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "80;V技能的最大飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;V skill flight speed",
+    "exact_comment_source": "V技能的飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "80;V技能的飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;V key skill surfing impulse monster height adjustment",
+    "exact_comment_source": "V键技能冲浪冲量怪物垫高",
+    "method": "curated_parameter_comment",
+    "source": "80;V键技能冲浪冲量怪物垫高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;Hit damage",
+    "exact_comment_source": "击中伤害值",
+    "method": "curated_parameter_comment",
+    "source": "80;击中伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;Skill height",
+    "exact_comment_source": "技能高度",
+    "method": "curated_parameter_comment",
+    "source": "80;技能高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;Splash damage",
+    "exact_comment_source": "溅射伤害值",
+    "method": "curated_parameter_comment",
+    "source": "80;溅射伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;Radiation damage detection radius",
+    "exact_comment_source": "辐射伤害检测半径",
+    "method": "curated_parameter_comment",
+    "source": "80;辐射伤害检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8192;Ordinary monster curtain maximum vertical target search angle",
+    "exact_comment_source": "小怪幕寻敌最大上下俯仰角度",
+    "method": "curated_parameter_comment",
+    "source": "8192;小怪幕寻敌最大上下俯仰角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "850;Lightning strike stage two radius",
+    "exact_comment_source": "落雷二段半径",
+    "method": "curated_parameter_comment",
+    "source": "850;落雷二段半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "850;Hook interaction range (bottom to top)",
+    "exact_comment_source": "钩锁可交互范围(从下往上)",
+    "method": "curated_parameter_comment",
+    "source": "850;钩锁可交互范围(从下往上)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "850;Chain lightning damage range",
+    "exact_comment_source": "闪电链伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "850;闪电链伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "85;//Meteor bomb instant-kill range",
+    "exact_comment_source": "陨石炸弹直死范围",
+    "method": "curated_parameter_comment",
+    "source": "85;//陨石炸弹直死范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;                          Star collection release angle",
+    "exact_comment_source": "摘星释放角度",
+    "method": "curated_parameter_comment",
+    "source": "8;                          摘星释放角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8; //Amethyst Ray duration",
+    "exact_comment_source": "紫晶射线持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8; //紫晶射线持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8; V skill flight lifetime",
+    "exact_comment_source": "V技能的飞行生命周期持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8; V技能的飞行生命周期持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8; Second jump effect 1 shockwave count",
+    "exact_comment_source": "二次跳跃的效果1冲击波数量",
+    "method": "curated_parameter_comment",
+    "source": "8; 二次跳跃的效果1冲击波数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8; Second jump effect 2 rock count",
+    "exact_comment_source": "二次跳跃的效果2岩石数量",
+    "method": "curated_parameter_comment",
+    "source": "8; 二次跳跃的效果2岩石数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Player count attacked outside phase 1",
+    "exact_comment_source": "不是1阶段攻击人数",
+    "method": "curated_parameter_comment",
+    "source": "8;//不是1阶段攻击人数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Break time",
+    "exact_comment_source": "击破时间",
+    "method": "curated_parameter_comment",
+    "source": "8;//击破时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Large lightning orb lifetime",
+    "exact_comment_source": "大雷球生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8;//大雷球生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Rebirth Field duration",
+    "exact_comment_source": "新生领域持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;//新生领域持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Wither Buff duration",
+    "exact_comment_source": "枯萎Buff持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;//枯萎Buff持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Sacrifice enhancement animation loop count",
+    "exact_comment_source": "献祭强化动画loop循环次数",
+    "method": "curated_parameter_comment",
+    "source": "8;//献祭强化动画loop循环次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Straight punch pursuit duration",
+    "exact_comment_source": "直拳追击时长",
+    "method": "curated_parameter_comment",
+    "source": "8;//直拳追击时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Bat swarm maximum health",
+    "exact_comment_source": "蝙蝠群生命最大值",
+    "method": "curated_parameter_comment",
+    "source": "8;//蝙蝠群生命最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Protection time while pursued by shark",
+    "exact_comment_source": "被鲨鱼追杀的保护时间",
+    "method": "curated_parameter_comment",
+    "source": "8;//被鲨鱼追杀的保护时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Storm Fist pursuit duration",
+    "exact_comment_source": "风暴拳追击时长",
+    "method": "curated_parameter_comment",
+    "source": "8;//风暴拳追击时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;boss movement time toward target",
+    "exact_comment_source": "boss朝目标移动时间",
+    "method": "curated_parameter_comment",
+    "source": "8;boss朝目标移动时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Light pillar duration",
+    "exact_comment_source": "光柱持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;光柱持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Charge arrow rain activation count 1200",
+    "exact_comment_source": "冲锋箭雨释放次数1200",
+    "method": "curated_parameter_comment",
+    "source": "8;冲锋箭雨释放次数1200",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Right-click lava damage-over-time duration",
+    "exact_comment_source": "右键熔岩持续伤害持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;右键熔岩持续伤害持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Missile duration",
+    "exact_comment_source": "导弹持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;导弹持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Little bat swarm minimum health",
+    "exact_comment_source": "小蝙蝠群最小血量",
+    "method": "curated_parameter_comment",
+    "source": "8;小蝙蝠群最小血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Duration before explosion",
+    "exact_comment_source": "持续多久爆炸",
+    "method": "curated_parameter_comment",
+    "source": "8;持续多久爆炸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Duration//leave time for effect playback to finish",
+    "exact_comment_source": "持续时间//留点时间给播完特效",
+    "method": "curated_parameter_comment",
+    "source": "8;持续时间//留点时间给播完特效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Maximum enemies attacked simultaneously",
+    "exact_comment_source": "最多同时攻击敌人数量",
+    "method": "curated_parameter_comment",
+    "source": "8;最多同时攻击敌人数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Water level ascent speed per second",
+    "exact_comment_source": "水位每秒上升移动速度",
+    "method": "curated_parameter_comment",
+    "source": "8;水位每秒上升移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Water orb duration",
+    "exact_comment_source": "水球持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;水球持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Delay after slap skill before floating stone group 2 spawns",
+    "exact_comment_source": "浮石2组在拍击技能后多久生成",
+    "method": "curated_parameter_comment",
+    "source": "8;浮石2组在拍击技能后多久生成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Snowball duration",
+    "exact_comment_source": "滚雪球持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;滚雪球持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Laser detection ray count",
+    "exact_comment_source": "激光检测射线数量",
+    "method": "curated_parameter_comment",
+    "source": "8;激光检测射线数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Burning ground area duration",
+    "exact_comment_source": "燃地火场持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;燃地火场持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Catwoman Buff maximum stacks",
+    "exact_comment_source": "猫女Buff最大层数",
+    "method": "curated_parameter_comment",
+    "source": "8;猫女Buff最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Circular Water Blade charge time",
+    "exact_comment_source": "环形水刃蓄力时间",
+    "method": "curated_parameter_comment",
+    "source": "8;环形水刃蓄力时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Energy orb cooldown",
+    "exact_comment_source": "能量球CD",
+    "method": "curated_parameter_comment",
+    "source": "8;能量球CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Accumulated hits required to trigger skill",
+    "exact_comment_source": "触发技能的累计命中次数",
+    "method": "curated_parameter_comment",
+    "source": "8;触发技能的累计命中次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Leopard Woman Buff maximum stacks",
+    "exact_comment_source": "豹女Buff最大层数",
+    "method": "curated_parameter_comment",
+    "source": "8;豹女Buff最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Magic circle duration",
+    "exact_comment_source": "魔法阵持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;魔法阵持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9.0;Projectile damage per shot",
+    "exact_comment_source": "射弹单发伤害",
+    "method": "curated_parameter_comment",
+    "source": "9.0;射弹单发伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9.5; Blood Burst blood orb effect lifetime",
+    "exact_comment_source": "血液迸发血球特效生命时长",
+    "method": "curated_parameter_comment",
+    "source": "9.5; 血液迸发血球特效生命时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90000.0;Energy projectile damage to enemies",
+    "exact_comment_source": "能量弹对敌伤害",
+    "method": "curated_parameter_comment",
+    "source": "90000.0;能量弹对敌伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90000;//Corrosion detonation damage 1 stack damage_single",
+    "exact_comment_source": "腐蚀引爆伤害 1层伤害_单一",
+    "method": "curated_parameter_comment",
+    "source": "90000;//腐蚀引爆伤害 1层伤害_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9000;Magazine closing animation speed",
+    "exact_comment_source": "合仓动画速度",
+    "method": "curated_parameter_comment",
+    "source": "9000;合仓动画速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9000;Ricochet damage",
+    "exact_comment_source": "弹射的伤害",
+    "method": "curated_parameter_comment",
+    "source": "9000;弹射的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;   //Monster push force XY",
+    "exact_comment_source": "推怪力度XY",
+    "method": "curated_parameter_comment",
+    "source": "900;   //推怪力度XY",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900; //\te. Second-stage dash distance Y;",
+    "exact_comment_source": "e. 二段冲刺的距离Y；",
+    "method": "curated_parameter_comment",
+    "source": "900; //\te. 二段冲刺的距离Y；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;//Skill activation distance;",
+    "exact_comment_source": "技能释放距离；",
+    "method": "curated_parameter_comment",
+    "source": "900;//技能释放距离；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;Zone A radius",
+    "exact_comment_source": "A区半径",
+    "method": "curated_parameter_comment",
+    "source": "900;A区半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;Magic circle knockback distance (three-piece set)",
+    "exact_comment_source": "法阵击飞距离(三件套)",
+    "method": "curated_parameter_comment",
+    "source": "900;法阵击飞距离(三件套)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;Empowerment damage",
+    "exact_comment_source": "赋能伤害",
+    "method": "curated_parameter_comment",
+    "source": "900;赋能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;//Radius increase per update",
+    "exact_comment_source": "单次更新增加的半径",
+    "method": "curated_parameter_comment",
+    "source": "90;//单次更新增加的半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;//Right-click doorpost duration",
+    "exact_comment_source": "右键门柱持续时间",
+    "method": "curated_parameter_comment",
+    "source": "90;//右键门柱持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;//Wither right-click damage angle",
+    "exact_comment_source": "枯萎右键伤害角度",
+    "method": "curated_parameter_comment",
+    "source": "90;//枯萎右键伤害角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;//Candlestick weak point recovery time",
+    "exact_comment_source": "烛台弱点回复时间",
+    "method": "curated_parameter_comment",
+    "source": "90;//烛台弱点回复时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;//Flute weak point recovery time",
+    "exact_comment_source": "笛子弱点回复时间",
+    "method": "curated_parameter_comment",
+    "source": "90;//笛子弱点回复时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Charge cooldown",
+    "exact_comment_source": "充能cd",
+    "method": "curated_parameter_comment",
+    "source": "90;充能cd",
+    "source_occurrences_in_v155": 1
+  }
+]

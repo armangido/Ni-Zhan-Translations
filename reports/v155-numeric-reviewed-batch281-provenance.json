@@ -1,0 +1,338 @@
+[
+  {
+    "english": "0.01;Donghuang Taiyi left-click normal attack projectile flight delay",
+    "exact_comment_source": "东皇太一左键普攻射弹飞行延迟",
+    "method": "curated_parameter_comment",
+    "source": "0.01;东皇太一左键普攻射弹飞行延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Empress form left-click normal attack projectile flight delay",
+    "exact_comment_source": "女帝形态左键普攻射弹飞行延迟",
+    "method": "curated_parameter_comment",
+    "source": "0.01;女帝形态左键普攻射弹飞行延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Chance to summon a mutant when killing a monster without transforming",
+    "exact_comment_source": "不变身打死怪召唤变异体概率",
+    "method": "curated_parameter_comment",
+    "source": "0.05;不变身打死怪召唤变异体概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Skill cooldown increases by 5%.",
+    "exact_comment_source": "技能冷却时间增加5%。",
+    "method": "curated_parameter_comment",
+    "source": "0.05;技能冷却时间增加5%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;/**Bat swarm upward flight duration*/",
+    "exact_comment_source": "/**蝙蝠群向上飞行时间*/",
+    "method": "curated_parameter_comment",
+    "source": "0.2;/**蝙蝠群向上飞行时间*/",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Chance to bounce the projectile and apply a conductive mark",
+    "exact_comment_source": "弹跳射弹和附加导电标记的概率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//弹跳射弹和附加导电标记的概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.63;Skill flight momentum",
+    "exact_comment_source": "技能飞行动量",
+    "method": "curated_parameter_comment",
+    "source": "0.63;技能飞行动量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Flying Thunder God flight momentum",
+    "exact_comment_source": "飞雷神飞行动量",
+    "method": "curated_parameter_comment",
+    "source": "0.6;飞雷神飞行动量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Chance to bounce the projectile and apply a conductive mark_single",
+    "exact_comment_source": "弹跳射弹和附加导电标记的概率_单一",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//弹跳射弹和附加导电标记的概率_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Flight duration before transforming into a Shadow Wheel",
+    "exact_comment_source": "飞行多久变成影轮",
+    "method": "curated_parameter_comment",
+    "source": "1.0;飞行多久变成影轮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.9;Projectile interval",
+    "exact_comment_source": "射弹间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.9;射弹间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;/* Left-click projectile initial speed */",
+    "exact_comment_source": "/* 左键射弹初始速度 */",
+    "method": "curated_parameter_comment",
+    "source": "1000;/* 左键射弹初始速度 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;/* Left-click projectile maximum speed */",
+    "exact_comment_source": "/* 左键射弹最大速度 */",
+    "method": "curated_parameter_comment",
+    "source": "1000;/* 左键射弹最大速度 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;/* Flight speed */",
+    "exact_comment_source": "/* 飞行速度 */",
+    "method": "curated_parameter_comment",
+    "source": "1000;/* 飞行速度 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Uriel_projectile initial flight speed",
+    "exact_comment_source": "乌列尔_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//乌列尔_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Gabriel_projectile initial flight speed",
+    "exact_comment_source": "加百列_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//加百列_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Raphael_projectile initial flight speed",
+    "exact_comment_source": "拉斐尔_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//拉斐尔_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Raziel_projectile initial flight speed",
+    "exact_comment_source": "拉结尔_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//拉结尔_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Michael_projectile initial flight speed",
+    "exact_comment_source": "米迦勒_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;//米迦勒_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Frost Sword flight speed",
+    "exact_comment_source": "玄霜剑飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;玄霜剑飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Projectile height",
+    "exact_comment_source": "射弹高",
+    "method": "curated_parameter_comment",
+    "source": "100;//射弹高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Left-click projectile lifetime during V skill",
+    "exact_comment_source": "V技能时左键射弹生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;//V技能时左键射弹生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Right-click projectile ammunition capacity",
+    "exact_comment_source": "右键射弹载弹量",
+    "method": "curated_parameter_comment",
+    "source": "10;//右键射弹载弹量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Uriel_projectile maximum speed",
+    "exact_comment_source": "乌列尔_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//乌列尔_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Gabriel_projectile maximum speed",
+    "exact_comment_source": "加百列_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//加百列_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Raphael_projectile maximum speed",
+    "exact_comment_source": "拉斐尔_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//拉斐尔_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Raziel_projectile maximum speed",
+    "exact_comment_source": "拉结尔_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//拉结尔_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;//Michael_projectile maximum speed",
+    "exact_comment_source": "米迦勒_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//米迦勒_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;V key state duration (V key summon lifetime)",
+    "exact_comment_source": "V键状态持续时间(V键召唤物生命周期)",
+    "method": "curated_parameter_comment",
+    "source": "20.0;V键状态持续时间(V键召唤物生命周期)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Crossbow projectile initial flight speed",
+    "exact_comment_source": "弩枪射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;弩枪射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Uriel_projectile damage range",
+    "exact_comment_source": "乌列尔_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//乌列尔_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Uriel_projectile acceleration",
+    "exact_comment_source": "乌列尔_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;//乌列尔_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Gabriel_projectile damage range",
+    "exact_comment_source": "加百列_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//加百列_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Gabriel_projectile acceleration",
+    "exact_comment_source": "加百列_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;//加百列_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Raphael_projectile damage range",
+    "exact_comment_source": "拉斐尔_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//拉斐尔_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Raphael_projectile acceleration",
+    "exact_comment_source": "拉斐尔_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;//拉斐尔_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Raziel_projectile damage range",
+    "exact_comment_source": "拉结尔_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//拉结尔_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Raziel_projectile acceleration",
+    "exact_comment_source": "拉结尔_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;//拉结尔_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Michael_projectile damage range",
+    "exact_comment_source": "米迦勒_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//米迦勒_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Michael_projectile acceleration",
+    "exact_comment_source": "米迦勒_射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;//米迦勒_射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Three-tailed cat projectile acceleration",
+    "exact_comment_source": "三尾猫射弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;三尾猫射弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Fired projectile spread coefficient",
+    "exact_comment_source": "发射射弹扩散系数",
+    "method": "curated_parameter_comment",
+    "source": "20;发射射弹扩散系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Right-click warhead maximum flight speed",
+    "exact_comment_source": "右键弹头最大飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;右键弹头最大飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Crossbow projectile maximum flight speed",
+    "exact_comment_source": "弩枪射弹飞行最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;弩枪射弹飞行最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Initial flight speed",
+    "exact_comment_source": "飞行初始速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;飞行初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//Bat swarm flight speed",
+    "exact_comment_source": "蝙蝠群飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "250;//蝙蝠群飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Spread coefficient for the two sniper projectiles",
+    "exact_comment_source": "狙击两个射弹扩散系数",
+    "method": "curated_parameter_comment",
+    "source": "30;狙击两个射弹扩散系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Counter for automatic return to flight after the wingman gets stuck",
+    "exact_comment_source": "僚机卡主后自动返回飞行的计数器",
+    "method": "curated_parameter_comment",
+    "source": "3;僚机卡主后自动返回飞行的计数器",
+    "source_occurrences_in_v155": 1
+  }
+]

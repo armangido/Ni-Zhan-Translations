@@ -1,0 +1,1038 @@
+[
+  {
+    "english": "-10000;Three stages",
+    "exact_comment_source": "三段",
+    "method": "curated_parameter_comment",
+    "source": "-10000;三段",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;//Unused; use fMinDamage and fMaxDamage",
+    "exact_comment_source": "没用，走fMinDamage和fMaxDamage",
+    "method": "curated_parameter_comment",
+    "source": "0;//没用，走fMinDamage和fMaxDamage",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;//Monster-pushing projectile damage",
+    "exact_comment_source": "推怪射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;//推怪射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;//Dragon flame projectile damage",
+    "exact_comment_source": "龙炎弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;//龙炎弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Attraction force",
+    "exact_comment_source": "吸力大小",
+    "method": "curated_parameter_comment",
+    "source": "1000;//吸力大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Maximum placement distance for V key deployable skills",
+    "exact_comment_source": "V键放置物类技能的最长放置距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;V键放置物类技能的最长放置距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;      // Horizontal knockback force (mutation=100)",
+    "exact_comment_source": "击退水平力道(变异=100)",
+    "method": "curated_parameter_comment",
+    "source": "100;      // 击退水平力道(变异=100)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Magic circle range",
+    "exact_comment_source": "法阵范围",
+    "method": "curated_parameter_comment",
+    "source": "100;//法阵范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Dragon flame projectile count",
+    "exact_comment_source": "龙炎弹数量",
+    "method": "curated_parameter_comment",
+    "source": "10;//龙炎弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;Ground slam launch distance",
+    "exact_comment_source": "砸地击飞距离",
+    "method": "curated_parameter_comment",
+    "source": "1200;砸地击飞距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "125000;Final explosion damage",
+    "exact_comment_source": "最后爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "125000;最后爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1300;Meteor flight speed",
+    "exact_comment_source": "陨石飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1300;陨石飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;//Black egg health",
+    "exact_comment_source": "黑蛋血量",
+    "method": "curated_parameter_comment",
+    "source": "15000;//黑蛋血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;  // Maximum crosshair detection distance",
+    "exact_comment_source": "准星检测最大距离",
+    "method": "curated_parameter_comment",
+    "source": "1500;  // 准星检测最大距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Laosheng skill range",
+    "exact_comment_source": "老生技能范围",
+    "method": "curated_parameter_comment",
+    "source": "1500;老生技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Energy recovery",
+    "exact_comment_source": "能量回复",
+    "method": "curated_parameter_comment",
+    "source": "15;能量回复",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15;Extra gold amount",
+    "exact_comment_source": "额外金币数",
+    "method": "curated_parameter_comment",
+    "source": "15;额外金币数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.1;//Volley duration, must be at least DirectionInterval*NumDirections",
+    "exact_comment_source": "齐射时间，必须大于等于DirectionInterval*NumDirections",
+    "method": "curated_parameter_comment",
+    "source": "2.1;//齐射时间，必须大于等于DirectionInterval*NumDirections",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2.6;Interval before right-click responds again",
+    "exact_comment_source": "右键再次响应的时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.6;右键再次响应的时间间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2.7;Right-click animation duration",
+    "exact_comment_source": "右键动画时长",
+    "method": "curated_parameter_comment",
+    "source": "2.7;右键动画时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "20.0;Maximum electromagnetic tower lifetime from spawn",
+    "exact_comment_source": "电磁塔从生成开始的最大存在时间",
+    "method": "curated_parameter_comment",
+    "source": "20.0;电磁塔从生成开始的最大存在时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200000;Le skill 4 puppet health",
+    "exact_comment_source": "乐技能4木偶血量",
+    "method": "curated_parameter_comment",
+    "source": "200000;乐技能4木偶血量",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2000;//Maximum initial throw speed",
+    "exact_comment_source": "投掷最大初速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;//投掷最大初速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2000;Damage volume flight speed",
+    "exact_comment_source": "伤害体飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;伤害体飞行速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2000;Left-click attack damage",
+    "exact_comment_source": "左键攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;左键攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Radius of the fan-shaped area in front of the player for searching for monsters to attack",
+    "exact_comment_source": "搜索需要攻击的怪，玩家前方的扇形区域半径",
+    "method": "curated_parameter_comment",
+    "source": "2000;搜索需要攻击的怪，玩家前方的扇形区域半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200;//Monster-pushing projectile damage radius",
+    "exact_comment_source": "推怪射弹伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "200;//推怪射弹伤害半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200;//Chain lightning search range",
+    "exact_comment_source": "闪电链搜索范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//闪电链搜索范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "200;Damage radius cm",
+    "exact_comment_source": "伤害半径cm",
+    "method": "curated_parameter_comment",
+    "source": "200;伤害半径cm",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Shield added by the skill",
+    "exact_comment_source": "技能增加多少护盾",
+    "method": "curated_parameter_comment",
+    "source": "200;技能增加多少护盾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Ground slam damage",
+    "exact_comment_source": "砸地伤害",
+    "method": "curated_parameter_comment",
+    "source": "200;砸地伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Pursuit speed",
+    "exact_comment_source": "追击速度",
+    "method": "curated_parameter_comment",
+    "source": "200;追击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Offset of the two attack impact points around the crosshair (larger values increase the difference between the two impact points)",
+    "exact_comment_source": "两段攻击的弹着点在准星附近的偏移距离（越大两段落点差距越明显）",
+    "method": "curated_parameter_comment",
+    "source": "20;两段攻击的弹着点在准星附近的偏移距离（越大两段落点差距越明显）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "20;Damage volume height",
+    "exact_comment_source": "伤害体高",
+    "method": "curated_parameter_comment",
+    "source": "20;伤害体高",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "20;Score for killing a Boss",
+    "exact_comment_source": "杀Boss积分",
+    "method": "curated_parameter_comment",
+    "source": "20;杀Boss积分",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "20;Cooldown to accumulate one electromagnetic tower",
+    "exact_comment_source": "积攒一个电磁塔的CD时间",
+    "method": "curated_parameter_comment",
+    "source": "20;积攒一个电磁塔的CD时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "20;Energy recovery",
+    "exact_comment_source": "能量回复",
+    "method": "curated_parameter_comment",
+    "source": "20;能量回复",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "20;Extra gold amount",
+    "exact_comment_source": "额外金币数",
+    "method": "curated_parameter_comment",
+    "source": "20;额外金币数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "21600;Electromagnetic tower damage per attack",
+    "exact_comment_source": "电磁塔每次攻击的伤害",
+    "method": "curated_parameter_comment",
+    "source": "21600;电磁塔每次攻击的伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "24000;Tesla electromagnetic tower damage per instance",
+    "exact_comment_source": "特斯拉电磁塔每次伤害",
+    "method": "curated_parameter_comment",
+    "source": "24000;特斯拉电磁塔每次伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "24000;Tesla electromagnetic tower connection attack damage",
+    "exact_comment_source": "特斯拉电磁塔连线攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "24000;特斯拉电磁塔连线攻击伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "25000;Damage per magic orb",
+    "exact_comment_source": "单个魔法球伤害值",
+    "method": "curated_parameter_comment",
+    "source": "25000;单个魔法球伤害值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2500;Maximum flight speed",
+    "exact_comment_source": "飞行最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;飞行最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "250;               //The BOSS starts using this skill when its distance from the player is less than the skill activation distance",
+    "exact_comment_source": "当BOSS与玩家距离小于技能释放距离时，BOSS开始释放本技能",
+    "method": "curated_parameter_comment",
+    "source": "250;               //当BOSS与玩家距离小于技能释放距离时，BOSS开始释放本技能",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "250;//Monster-pushing projectile damage height",
+    "exact_comment_source": "推怪射弹伤害高度",
+    "method": "curated_parameter_comment",
+    "source": "250;//推怪射弹伤害高度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "250;//Monster-pushing projectile flight speed",
+    "exact_comment_source": "推怪射弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "250;//推怪射弹飞行速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "250;//Soul orb attraction radius",
+    "exact_comment_source": "配置灵魂球吸附半径",
+    "method": "curated_parameter_comment",
+    "source": "250;//配置灵魂球吸附半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "250;Explosion radius triggered when a split beam hits an electrified monster/electrified embers",
+    "exact_comment_source": "分裂光束击中感电buff的怪/感电余烬后的触发爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "250;分裂光束击中感电buff的怪/感电余烬后的触发爆炸半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "250;Incendiary projectile explosion range",
+    "exact_comment_source": "燃烧弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "250;燃烧弹爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "25;Maximum corrosion effect stacks",
+    "exact_comment_source": "最多可叠加腐蚀效果数",
+    "method": "curated_parameter_comment",
+    "source": "25;最多可叠加腐蚀效果数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "27;//Level 1 aim-down-sights FOV",
+    "exact_comment_source": "1级开镜FOV",
+    "method": "curated_parameter_comment",
+    "source": "27;//1级开镜FOV",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;//Dragon flame projectile lifetime (time present on the field, so it affects flight distance)",
+    "exact_comment_source": "龙炎弹生命周期（由于是在场上存在的时间，所以会影响飞行距离）",
+    "method": "curated_parameter_comment",
+    "source": "2;//龙炎弹生命周期（由于是在场上存在的时间，所以会影响飞行距离）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Fan-shaped search area in front of the player for monsters to attack, 1 means 180 degrees, 2 means 90 degrees",
+    "exact_comment_source": "搜索需要攻击的怪，玩家前方的扇形区域范围，1为180度，2为90度",
+    "method": "curated_parameter_comment",
+    "source": "2;搜索需要攻击的怪，玩家前方的扇形区域范围，1为180度，2为90度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2;Number of water flow operations",
+    "exact_comment_source": "操作水流次数",
+    "method": "curated_parameter_comment",
+    "source": "2;操作水流次数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "2;Maximum number of electromagnetic towers that can be placed",
+    "exact_comment_source": "最多可以放置的电磁塔数量",
+    "method": "curated_parameter_comment",
+    "source": "2;最多可以放置的电磁塔数量",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2;Maximum number of electromagnetic towers that can be accumulated",
+    "exact_comment_source": "最多可以积攒的电磁塔数量",
+    "method": "curated_parameter_comment",
+    "source": "2;最多可以积攒的电磁塔数量",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2;Ground slam damage",
+    "exact_comment_source": "砸地伤害",
+    "method": "curated_parameter_comment",
+    "source": "2;砸地伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3.0333;Reload time; do not change arbitrarily (the base value depends on the actual animation duration); if halved, set PlayClipChangeAnimRate to 2 times its value (otherwise behavior and visuals will not match)",
+    "exact_comment_source": "换弹时间，不可随意配置(基础值根据实际动作时长)，如果此值修改为一半，则PlayClipChangeAnimRate修改为2倍(否则会导致功能表现不匹配)",
+    "method": "curated_parameter_comment",
+    "source": "3.0333;换弹时间，不可随意配置(基础值根据实际动作时长)，如果此值修改为一半，则PlayClipChangeAnimRate修改为2倍(否则会导致功能表现不匹配)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3.0;//V key skill explosion time",
+    "exact_comment_source": "V键技能爆炸时间",
+    "method": "curated_parameter_comment",
+    "source": "3.0;//V键技能爆炸时间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3.6;Right-click preparation animation duration",
+    "exact_comment_source": "右键准备动作时长",
+    "method": "curated_parameter_comment",
+    "source": "3.6;右键准备动作时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300.0;Damage radius cm",
+    "exact_comment_source": "伤害半径cm",
+    "method": "curated_parameter_comment",
+    "source": "300.0;伤害半径cm",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "30000;//Dragon flame projectile damage",
+    "exact_comment_source": "龙炎弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "30000;//龙炎弹伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3000;//Gods' sword energy maximum speed",
+    "exact_comment_source": "诸神剑气最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//诸神剑气最大速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3000;Deflection angle",
+    "exact_comment_source": "偏转角",
+    "method": "curated_parameter_comment",
+    "source": "3000;偏转角",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3000;Maximum grab ray length (range from the crosshair)",
+    "exact_comment_source": "抓取射线最大长度（从准星出发的射程）",
+    "method": "curated_parameter_comment",
+    "source": "3000;抓取射线最大长度（从准星出发的射程）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3000;Zipline speed",
+    "exact_comment_source": "滑绳速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;滑绳速度",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3000;Laosheng skill range",
+    "exact_comment_source": "老生技能范围",
+    "method": "curated_parameter_comment",
+    "source": "3000;老生技能范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;      // Horizontal knockback force (mutation=100)",
+    "exact_comment_source": "击退水平力道(变异=100)",
+    "method": "curated_parameter_comment",
+    "source": "300;      // 击退水平力道(变异=100)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300; // AOE radius (mutation=150)",
+    "exact_comment_source": "AOE半径(变异=150)",
+    "method": "curated_parameter_comment",
+    "source": "300; // AOE半径(变异=150)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300;//V key skill flight speed",
+    "exact_comment_source": "V键技能飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "300;//V键技能飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Radius",
+    "exact_comment_source": "半径",
+    "method": "curated_parameter_comment",
+    "source": "300;//半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//Total accumulated attacks required to trigger the summon skill",
+    "exact_comment_source": "累计可触发召唤技能的总攻击次数",
+    "method": "curated_parameter_comment",
+    "source": "300;//累计可触发召唤技能的总攻击次数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;V skill detection range",
+    "exact_comment_source": "V技能的检测范围",
+    "method": "curated_parameter_comment",
+    "source": "300;V技能的检测范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Distance from the monster at which the companion spirit appears",
+    "exact_comment_source": "伴生灵出现在怪身边多远",
+    "method": "curated_parameter_comment",
+    "source": "300;伴生灵出现在怪身边多远",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300;Freezing wave attack range",
+    "exact_comment_source": "冰冻浪头攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "300;冰冻浪头攻击范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300;Random range of the water emergence position",
+    "exact_comment_source": "出水位置随机范围",
+    "method": "curated_parameter_comment",
+    "source": "300;出水位置随机范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;Radius",
+    "exact_comment_source": "半径",
+    "method": "curated_parameter_comment",
+    "source": "300;半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Shield added by the skill",
+    "exact_comment_source": "技能增加多少护盾",
+    "method": "curated_parameter_comment",
+    "source": "300;技能增加多少护盾",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "300;Explosion/sustained burn range",
+    "exact_comment_source": "爆炸/持续燃烧范围",
+    "method": "curated_parameter_comment",
+    "source": "300;爆炸/持续燃烧范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "300;Magic orb damage range",
+    "exact_comment_source": "魔法球伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "300;魔法球伤害范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "30;Damage volume length",
+    "exact_comment_source": "伤害体长",
+    "method": "curated_parameter_comment",
+    "source": "30;伤害体长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "30;Pickup radius",
+    "exact_comment_source": "拾取半径",
+    "method": "curated_parameter_comment",
+    "source": "30;拾取半径",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "30;Basic attack missile lifetime",
+    "exact_comment_source": "普攻飞弹的生命",
+    "method": "curated_parameter_comment",
+    "source": "30;普攻飞弹的生命",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Restore 30 health per instance",
+    "exact_comment_source": "血量单次恢复30",
+    "method": "curated_parameter_comment",
+    "source": "30;血量单次恢复30",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "35000;Electromagnetic tower destruction explosion damage",
+    "exact_comment_source": "电磁塔销毁时爆炸的伤害",
+    "method": "curated_parameter_comment",
+    "source": "35000;电磁塔销毁时爆炸的伤害",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "3500;Maximum flight speed",
+    "exact_comment_source": "飞行最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;飞行最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//Greatsword low-setting damage range",
+    "exact_comment_source": "巨剑低配伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;//巨剑低配伤害范围",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "350;Magic circle range",
+    "exact_comment_source": "法阵范围",
+    "method": "curated_parameter_comment",
+    "source": "350;法阵范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3; //Maximum number of greatswords",
+    "exact_comment_source": "巨剑最大数量",
+    "method": "curated_parameter_comment",
+    "source": "3; //巨剑最大数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3; Damage area lifetime",
+    "exact_comment_source": "伤害域存在时间",
+    "method": "curated_parameter_comment",
+    "source": "3; 伤害域存在时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;//Maximum number of greatswords",
+    "exact_comment_source": "巨剑最大数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//巨剑最大数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Maximum number of monsters electrocuted",
+    "exact_comment_source": "最多电的怪数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//最多电的怪数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;Number of water flow operations",
+    "exact_comment_source": "操作水流次数",
+    "method": "curated_parameter_comment",
+    "source": "3;操作水流次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Pursuit timeout",
+    "exact_comment_source": "追击超时时间",
+    "method": "curated_parameter_comment",
+    "source": "3;追击超时时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40000;//Energy sword damage",
+    "exact_comment_source": "能量剑伤害",
+    "method": "curated_parameter_comment",
+    "source": "40000;//能量剑伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40000;//Black egg health",
+    "exact_comment_source": "黑蛋血量",
+    "method": "curated_parameter_comment",
+    "source": "40000;//黑蛋血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "40000;Energy sword damage",
+    "exact_comment_source": "能量剑伤害",
+    "method": "curated_parameter_comment",
+    "source": "40000;能量剑伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4000;Left-click attack damage",
+    "exact_comment_source": "左键攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "4000;左键攻击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;//Target player count",
+    "exact_comment_source": "目标玩家数量",
+    "method": "curated_parameter_comment",
+    "source": "4;//目标玩家数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;//Pursuit timeout",
+    "exact_comment_source": "追击超时时间",
+    "method": "curated_parameter_comment",
+    "source": "4;//追击超时时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;//Dragon flame projectile lifetime (time present on the field, so it affects flight distance)",
+    "exact_comment_source": "龙炎弹生命周期（由于是在场上存在的时间，所以会影响飞行距离）",
+    "method": "curated_parameter_comment",
+    "source": "4;//龙炎弹生命周期（由于是在场上存在的时间，所以会影响飞行距离）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;Damage duration",
+    "exact_comment_source": "伤害时长",
+    "method": "curated_parameter_comment",
+    "source": "4;伤害时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "4;Target player count",
+    "exact_comment_source": "目标玩家数量",
+    "method": "curated_parameter_comment",
+    "source": "4;目标玩家数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;  // Maximum crosshair detection distance",
+    "exact_comment_source": "准星检测最大距离",
+    "method": "curated_parameter_comment",
+    "source": "5000;  // 准星检测最大距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;//Unused; use fMinDamage and fMaxDamage",
+    "exact_comment_source": "没用，走fMinDamage和fMaxDamage",
+    "method": "curated_parameter_comment",
+    "source": "5000;//没用，走fMinDamage和fMaxDamage",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;//Energy sword maximum tracking distance",
+    "exact_comment_source": "能量剑追踪最远距离",
+    "method": "curated_parameter_comment",
+    "source": "5000;//能量剑追踪最远距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Three stages",
+    "exact_comment_source": "三段",
+    "method": "curated_parameter_comment",
+    "source": "5000;三段",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Energy sword maximum tracking distance",
+    "exact_comment_source": "能量剑追踪最远距离",
+    "method": "curated_parameter_comment",
+    "source": "5000;能量剑追踪最远距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5000;Tracking acceleration",
+    "exact_comment_source": "追踪加速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;追踪加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//V key skill flight speed",
+    "exact_comment_source": "V键技能飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//V键技能飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Detection distance",
+    "exact_comment_source": "判定距离",
+    "method": "curated_parameter_comment",
+    "source": "500;//判定距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;//Energy sword explosion range",
+    "exact_comment_source": "能量剑爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;//能量剑爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Energy sword speed",
+    "exact_comment_source": "能量剑速度",
+    "method": "curated_parameter_comment",
+    "source": "500;//能量剑速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;V skill detection range",
+    "exact_comment_source": "V技能的检测范围",
+    "method": "curated_parameter_comment",
+    "source": "500;V技能的检测范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Maximum placement distance for V key deployable skills",
+    "exact_comment_source": "V键放置物类技能的最长放置距离",
+    "method": "curated_parameter_comment",
+    "source": "500;V键放置物类技能的最长放置距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Random range of the water emergence position",
+    "exact_comment_source": "出水位置随机范围",
+    "method": "curated_parameter_comment",
+    "source": "500;出水位置随机范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Detection distance",
+    "exact_comment_source": "判定距离",
+    "method": "curated_parameter_comment",
+    "source": "500;判定距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Incendiary projectile explosion range",
+    "exact_comment_source": "燃烧弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;燃烧弹爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Ground slam detection radius",
+    "exact_comment_source": "砸地判定半径",
+    "method": "curated_parameter_comment",
+    "source": "500;砸地判定半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Energy sword explosion range",
+    "exact_comment_source": "能量剑爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;能量剑爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "500;Energy sword speed",
+    "exact_comment_source": "能量剑速度",
+    "method": "curated_parameter_comment",
+    "source": "500;能量剑速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5400;Deflection angle",
+    "exact_comment_source": "偏转角",
+    "method": "curated_parameter_comment",
+    "source": "5400;偏转角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "55;//Level 1 aim-down-sights FOV",
+    "exact_comment_source": "1级开镜FOV",
+    "method": "curated_parameter_comment",
+    "source": "55;//1级开镜FOV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "55;//Level 2 aim-down-sights FOV (the greater the FOV, the narrower the view and the farther you can see)",
+    "exact_comment_source": "2级开镜FOV（FOV越大，视野越窄，看的越远）",
+    "method": "curated_parameter_comment",
+    "source": "55;//2级开镜FOV（FOV越大，视野越窄，看的越远）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;                   //Sword energy count",
+    "exact_comment_source": "剑气数量",
+    "method": "curated_parameter_comment",
+    "source": "5;                   //剑气数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5; Damage area lifetime",
+    "exact_comment_source": "伤害域存在时间",
+    "method": "curated_parameter_comment",
+    "source": "5; 伤害域存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Maximum number of monsters electrocuted",
+    "exact_comment_source": "最多电的怪数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//最多电的怪数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Dragon flame projectile count",
+    "exact_comment_source": "龙炎弹数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//龙炎弹数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Three stages",
+    "exact_comment_source": "三段",
+    "method": "curated_parameter_comment",
+    "source": "5;三段",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Damage duration",
+    "exact_comment_source": "伤害时长",
+    "method": "curated_parameter_comment",
+    "source": "5;伤害时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Skill shield duration",
+    "exact_comment_source": "技能加盾持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;技能加盾持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Basic attack missile lifetime",
+    "exact_comment_source": "普攻飞弹的生命",
+    "method": "curated_parameter_comment",
+    "source": "5;普攻飞弹的生命",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "5;Tracking acceleration",
+    "exact_comment_source": "追踪加速度",
+    "method": "curated_parameter_comment",
+    "source": "5;追踪加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Time compression cooldown",
+    "exact_comment_source": "时间压缩CD",
+    "method": "curated_parameter_comment",
+    "source": "60;//时间压缩CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7.5;Skill shield duration",
+    "exact_comment_source": "技能加盾持续时间",
+    "method": "curated_parameter_comment",
+    "source": "7.5;技能加盾持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "700;Ground slam launch distance",
+    "exact_comment_source": "砸地击飞距离",
+    "method": "curated_parameter_comment",
+    "source": "700;砸地击飞距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "700;Ground slam detection radius",
+    "exact_comment_source": "砸地判定半径",
+    "method": "curated_parameter_comment",
+    "source": "700;砸地判定半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;//Total accumulated attacks required to trigger the summon skill",
+    "exact_comment_source": "累计可触发召唤技能的总攻击次数",
+    "method": "curated_parameter_comment",
+    "source": "70;//累计可触发召唤技能的总攻击次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000;                        Camera upward angle limit in armor form",
+    "exact_comment_source": "战甲形态摄像机抬起角度限制",
+    "method": "curated_parameter_comment",
+    "source": "8000;                        战甲形态摄像机抬起角度限制",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8000;//Monster-pushing projectile damage",
+    "exact_comment_source": "推怪射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "8000;//推怪射弹伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8000;Camera upward angle limit in armor form",
+    "exact_comment_source": "战甲形态摄像机抬起角度限制",
+    "method": "curated_parameter_comment",
+    "source": "8000;战甲形态摄像机抬起角度限制",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Attraction force",
+    "exact_comment_source": "吸力大小",
+    "method": "curated_parameter_comment",
+    "source": "800;吸力大小",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Meteor flight speed",
+    "exact_comment_source": "陨石飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "800;陨石飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "808500;Final explosion damage",
+    "exact_comment_source": "最后爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "808500;最后爆炸伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8;                   //Sword energy count",
+    "exact_comment_source": "剑气数量",
+    "method": "curated_parameter_comment",
+    "source": "8;                   //剑气数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;//Level 2 aim-down-sights FOV (the greater the FOV, the narrower the view and the farther you can see)",
+    "exact_comment_source": "2级开镜FOV（FOV越大，视野越窄，看的越远）",
+    "method": "curated_parameter_comment",
+    "source": "8;//2级开镜FOV（FOV越大，视野越窄，看的越远）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "900;//Pursuit speed",
+    "exact_comment_source": "追击速度",
+    "method": "curated_parameter_comment",
+    "source": "900;//追击速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "90;//Time compression cooldown",
+    "exact_comment_source": "时间压缩CD",
+    "method": "curated_parameter_comment",
+    "source": "90;//时间压缩CD",
+    "source_occurrences_in_v155": 2
+  }
+]

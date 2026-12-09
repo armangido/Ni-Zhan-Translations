@@ -1,0 +1,2506 @@
+[
+  {
+    "context": "",
+    "english": "Dragon Princess",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/0",
+    "source": "龙姬",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Heroine Ciri",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/1",
+    "source": "变身女英雄希里",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Zeta Armor",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/2",
+    "source": "泽塔装甲",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Dragon Empress",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/3",
+    "source": "龙姬-裁决女帝",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Blasphemous Angel",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/4",
+    "source": "变身女英雄-圣渎天使",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Heroine Longxi",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/5",
+    "source": "变身女英雄-龙曦",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Heroine Lingyu",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/6",
+    "source": "变身女英雄-绫羽",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Loving Angel",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/7",
+    "source": "变身女英雄-慈爱天使",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Fallen Angel",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/8",
+    "source": "变身女英雄-堕落天使",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Radiant Night",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/9",
+    "source": "变身女英雄-辉夜天使",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Heroine Lingshuang",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/10",
+    "source": "变身女英雄-凌霜",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Heroine Wangshu",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/11",
+    "source": "变身女英雄-望舒",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Heroine Liying",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/12",
+    "source": "变身女英雄-璃璎",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Heroine Yingxuan",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/13",
+    "source": "变身女英雄-影璇",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brothers in Arms",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/14",
+    "source": "战场兄弟",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Bullet Time",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/15",
+    "source": "子弹时间",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Bullet Time",
+    "evidence": "archive/v154/ui-short-label-candidates-v105.json",
+    "record": "display_alias_candidates/16",
+    "source": "子弹时间",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "main tab",
+    "english": "Mutation",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/0",
+    "source": "变异",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "mutation subtab",
+    "english": "Talent Equipment",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/1",
+    "source": "天赋装备",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "mutation subtab",
+    "english": "Mutant Setup",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/2",
+    "source": "异体设置",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "mutant character card",
+    "english": "Incubator",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/3",
+    "source": "孵化者",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "mutant character card",
+    "english": "Dark Fluid",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/4",
+    "source": "黯液",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "mutant character card / yellow status",
+    "english": "Dark Star",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/5",
+    "source": "黯星",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "mutant character card",
+    "english": "Mirror Shadow",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/6",
+    "source": "镜影",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "character cards",
+    "english": "Not Owned",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/7",
+    "source": "未持有",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "orange warning",
+    "english": "Talents only work in Mutation Frenzy mode.",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/8",
+    "source": "天赋仅在变异狂潮模式下生效",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "bottom navigation",
+    "english": "Hero Form Gallery",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "mutation/9",
+    "source": "英雄体图鉴",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "main tab",
+    "english": "Imprint Progression",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/0",
+    "source": "印记成长",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "main tab",
+    "english": "Collection Overview",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/1",
+    "source": "图鉴总览",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "main tab",
+    "english": "Epic Collection",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/2",
+    "source": "史诗馆藏",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "main tab",
+    "english": "Weapon Dyeing",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/3",
+    "source": "武器染色",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "main tab",
+    "english": "Imprint Auras",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/4",
+    "source": "印记光环",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "top right help",
+    "english": "How It Works",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/5",
+    "source": "玩法说明",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "imprint progression",
+    "english": "Daily Rewards",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/6",
+    "source": "每日奖励",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "daily experience stat",
+    "english": "Today's Imprint EXP",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/7",
+    "source": "今日印记经验",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "login stat",
+    "english": "Consecutive Login Days",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/8",
+    "source": "连续登陆天数",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "tomorrow stat",
+    "english": "Tomorrow's Imprint EXP",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/9",
+    "source": "明日印记经验",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "level progression button",
+    "english": "Level Up",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/10",
+    "source": "提升等级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "rewards button",
+    "english": "Claim",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/11",
+    "source": "领取",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "collection details button",
+    "english": "View Details",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/12",
+    "source": "查看详情",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "collection placeholder",
+    "english": "Coming Soon",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/13",
+    "source": "敬请期待",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "epic collection footer",
+    "english": "Collection Progress",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/14",
+    "source": "收集进度",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "weapon dye action; verify whether randomizing or applying",
+    "english": "Generate Dye",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/15",
+    "source": "生成染色",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "imprint aura",
+    "english": "Equipment Slots",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/16",
+    "source": "装备栏",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "imprint aura",
+    "english": "Aura Capacity",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/17",
+    "source": "光环容量",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "imprint aura",
+    "english": "All Auras",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/18",
+    "source": "全部光环",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "imprint aura",
+    "english": "Aura Stat Summary",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/19",
+    "source": "光环属性汇总",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "annual collection card",
+    "english": "2024",
+    "evidence": "archive/v154/ui-mutation-imprint-candidates-v107.json",
+    "record": "imprint/20",
+    "source": "2024年",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Power",
+    "evidence": "archive/v154/ui-armory-hover-tooltip-candidates-v109.json",
+    "record": "english_tooltip_stat_labels/0",
+    "source": "威力",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Fire Rate",
+    "evidence": "archive/v154/ui-armory-hover-tooltip-candidates-v109.json",
+    "record": "english_tooltip_stat_labels/1",
+    "source": "射速",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Accuracy",
+    "evidence": "archive/v154/ui-armory-hover-tooltip-candidates-v109.json",
+    "record": "english_tooltip_stat_labels/2",
+    "source": "精准",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mobility",
+    "evidence": "archive/v154/ui-armory-hover-tooltip-candidates-v109.json",
+    "record": "english_tooltip_stat_labels/3",
+    "source": "便携",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Stability",
+    "evidence": "archive/v154/ui-armory-hover-tooltip-candidates-v109.json",
+    "record": "english_tooltip_stat_labels/4",
+    "source": "稳定",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Ammo",
+    "evidence": "archive/v154/ui-armory-hover-tooltip-candidates-v109.json",
+    "record": "english_tooltip_stat_labels/5",
+    "source": "载弹",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Power",
+    "evidence": "archive/v154/ui-armory-tooltip-gfx-targets-v110.json",
+    "record": "display_labels/0",
+    "source": "威力",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Fire Rate",
+    "evidence": "archive/v154/ui-armory-tooltip-gfx-targets-v110.json",
+    "record": "display_labels/1",
+    "source": "射速",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Accuracy",
+    "evidence": "archive/v154/ui-armory-tooltip-gfx-targets-v110.json",
+    "record": "display_labels/2",
+    "source": "精准",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mobility",
+    "evidence": "archive/v154/ui-armory-tooltip-gfx-targets-v110.json",
+    "record": "display_labels/3",
+    "source": "便携",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Stability",
+    "evidence": "archive/v154/ui-armory-tooltip-gfx-targets-v110.json",
+    "record": "display_labels/4",
+    "source": "稳定",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Ammo",
+    "evidence": "archive/v154/ui-armory-tooltip-gfx-targets-v110.json",
+    "record": "display_labels/5",
+    "source": "载弹",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "Left-side button in PvP and PvE",
+    "english": "Achievements",
+    "evidence": "archive/v154/ui-character-info-residual-candidates-v114.json",
+    "record": "untranslated/0",
+    "source": "成就",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "Upper-right Character Info checkbox",
+    "english": "Show Ranked Level",
+    "evidence": "archive/v154/ui-character-info-residual-candidates-v114.json",
+    "record": "untranslated/1",
+    "source": "显示天梯赛等级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "PvP mode-stat table last column",
+    "english": "Win Rate",
+    "evidence": "archive/v154/ui-character-info-residual-candidates-v114.json",
+    "record": "untranslated/2",
+    "source": "胜率",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Achievements",
+    "evidence": "archive/v154/ui-character-info-residual-candidates-v114.json",
+    "record": "verified_v72/0",
+    "source": "成就",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Bloodthirsty Rose",
+    "evidence": "archive/v154/ui-mutation-live-residual-candidates-v115.json",
+    "record": "verified_v72/0",
+    "source": "嗜血玫瑰",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Abomination Butcher",
+    "evidence": "archive/v154/ui-mutation-live-residual-candidates-v115.json",
+    "record": "verified_v72/1",
+    "source": "憎恶屠夫",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Dark Star",
+    "evidence": "archive/v154/ui-mutation-live-residual-candidates-v115.json",
+    "record": "verified_v72/2",
+    "source": "黯星",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Dark Fluid",
+    "evidence": "archive/v154/ui-mutation-live-residual-candidates-v115.json",
+    "record": "verified_v72/3",
+    "source": "黯液",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mirror Shadow",
+    "evidence": "archive/v154/ui-mutation-live-residual-candidates-v115.json",
+    "record": "verified_v72/4",
+    "source": "镜影",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Incubator",
+    "evidence": "archive/v154/ui-mutation-live-residual-candidates-v115.json",
+    "record": "verified_v72/5",
+    "source": "孵化者",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Recruit",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/0",
+    "source": "新兵",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 2nd I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/1",
+    "source": "二等兵一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 2nd II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/2",
+    "source": "二等兵二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 1st I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/3",
+    "source": "一等兵一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 1st II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/4",
+    "source": "一等兵二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 1st III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/5",
+    "source": "一等兵三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Soldier I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/6",
+    "source": "高级军士一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Soldier II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/7",
+    "source": "高级军士二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Soldier III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/8",
+    "source": "高级军士三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Jr. Sgt. Maj. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/9",
+    "source": "初阶军士长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Jr. Sgt. Maj. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/10",
+    "source": "初阶军士长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Jr. Sgt. Maj. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/11",
+    "source": "初阶军士长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mid. Sgt. Maj. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/12",
+    "source": "中阶军士长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mid. Sgt. Maj. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/13",
+    "source": "中阶军士长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mid. Sgt. Maj. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/14",
+    "source": "中阶军士长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Sgt. Maj. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/15",
+    "source": "高阶军士长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Sgt. Maj. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/16",
+    "source": "高阶军士长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Sgt. Maj. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/17",
+    "source": "高阶军士长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Sgt. Maj. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/18",
+    "source": "高阶军士长四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Cpl. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/19",
+    "source": "下士一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Cpl. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/20",
+    "source": "下士二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Cpl. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/21",
+    "source": "下士三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/22",
+    "source": "中士一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/23",
+    "source": "中士二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/24",
+    "source": "中士三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Staff Sgt. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/25",
+    "source": "上士一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Staff Sgt. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/26",
+    "source": "上士二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Staff Sgt. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/27",
+    "source": "上士三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Staff Sgt. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/28",
+    "source": "上士四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Warrant Sgt. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/29",
+    "source": "准士官长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Warrant Sgt. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/30",
+    "source": "准士官长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Warrant Sgt. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/31",
+    "source": "准士官长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. Maj. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/32",
+    "source": "士官长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. Maj. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/33",
+    "source": "士官长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. Maj. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/34",
+    "source": "士官长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Sgt. Maj. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/35",
+    "source": "高级士官长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Sgt. Maj. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/36",
+    "source": "高级士官长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Sgt. Maj. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/37",
+    "source": "高级士官长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Sgt. Maj. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/38",
+    "source": "高级士官长四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2nd Lt. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/39",
+    "source": "少尉一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2nd Lt. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/40",
+    "source": "少尉二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2nd Lt. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/41",
+    "source": "少尉三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1st Lt. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/42",
+    "source": "中尉一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1st Lt. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/43",
+    "source": "中尉二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1st Lt. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/44",
+    "source": "中尉三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Capt. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/45",
+    "source": "上尉一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Capt. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/46",
+    "source": "上尉二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Capt. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/47",
+    "source": "上尉三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Capt. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/48",
+    "source": "上尉四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/49",
+    "source": "少校一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/50",
+    "source": "少校二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/51",
+    "source": "少校三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/52",
+    "source": "少校四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. V",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/53",
+    "source": "少校五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/54",
+    "source": "中校一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/55",
+    "source": "中校二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/56",
+    "source": "中校三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/57",
+    "source": "中校四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. V",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/58",
+    "source": "中校五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/59",
+    "source": "上校一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/60",
+    "source": "上校二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/61",
+    "source": "上校三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/62",
+    "source": "上校四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. V",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/63",
+    "source": "上校五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/64",
+    "source": "大校一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/65",
+    "source": "大校二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/66",
+    "source": "大校三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/67",
+    "source": "大校四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. V",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/68",
+    "source": "大校五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/69",
+    "source": "准将一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/70",
+    "source": "准将二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/71",
+    "source": "准将三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/72",
+    "source": "准将四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. V",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/73",
+    "source": "准将五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/74",
+    "source": "少将一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/75",
+    "source": "少将二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/76",
+    "source": "少将三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/77",
+    "source": "少将四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. V",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/78",
+    "source": "少将五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/79",
+    "source": "中将一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/80",
+    "source": "中将二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/81",
+    "source": "中将三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/82",
+    "source": "中将四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. V",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/83",
+    "source": "中将五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. I",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/84",
+    "source": "上将一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. II",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/85",
+    "source": "上将二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. III",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/86",
+    "source": "上将三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. IV",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/87",
+    "source": "上将四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. V",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/88",
+    "source": "上将五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1★ Marshal",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/89",
+    "source": "一星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2★ Marshal",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/90",
+    "source": "二星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "3★ Marshal",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/91",
+    "source": "三星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "4★ Marshal",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/92",
+    "source": "四星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "5★ Marshal",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/93",
+    "source": "五星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1★ Eminence",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/94",
+    "source": "一星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2★ Eminence",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/95",
+    "source": "二星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "3★ Eminence",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/96",
+    "source": "三星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "4★ Eminence",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/97",
+    "source": "四星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "5★ Eminence",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/98",
+    "source": "五星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Commander",
+    "evidence": "archive/v154/ui-rank-levels-1-to-100-candidates-v117.json",
+    "record": "rank_card_candidates/99",
+    "source": "大统帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Recruit",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/0",
+    "source": "新兵",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 2nd I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/1",
+    "source": "二等兵一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 2nd II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/2",
+    "source": "二等兵二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 1st I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/3",
+    "source": "一等兵一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 1st II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/4",
+    "source": "一等兵二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pvt. 1st III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/5",
+    "source": "一等兵三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Soldier I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/6",
+    "source": "高级军士一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Soldier II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/7",
+    "source": "高级军士二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Soldier III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/8",
+    "source": "高级军士三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Jr. SgtMaj I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/9",
+    "source": "初阶军士长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Jr. SgtMaj II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/10",
+    "source": "初阶军士长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Jr. SgtMaj III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/11",
+    "source": "初阶军士长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mid. SgtMaj I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/12",
+    "source": "中阶军士长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mid. SgtMaj II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/13",
+    "source": "中阶军士长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mid. SgtMaj III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/14",
+    "source": "中阶军士长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. SgtMaj I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/15",
+    "source": "高阶军士长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. SgtMaj II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/16",
+    "source": "高阶军士长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. SgtMaj III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/17",
+    "source": "高阶军士长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. SgtMaj IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/18",
+    "source": "高阶军士长四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Cpl. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/19",
+    "source": "下士一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Cpl. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/20",
+    "source": "下士二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Cpl. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/21",
+    "source": "下士三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/22",
+    "source": "中士一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/23",
+    "source": "中士二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sgt. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/24",
+    "source": "中士三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Staff Sgt. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/25",
+    "source": "上士一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Staff Sgt. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/26",
+    "source": "上士二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Staff Sgt. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/27",
+    "source": "上士三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Staff Sgt. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/28",
+    "source": "上士四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Warrant Sgt. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/29",
+    "source": "准士官长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Warrant Sgt. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/30",
+    "source": "准士官长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Warrant Sgt. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/31",
+    "source": "准士官长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "SgtMaj I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/32",
+    "source": "士官长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "SgtMaj II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/33",
+    "source": "士官长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "SgtMaj III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/34",
+    "source": "士官长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. SgtMaj I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/35",
+    "source": "高级士官长一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. SgtMaj II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/36",
+    "source": "高级士官长二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. SgtMaj III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/37",
+    "source": "高级士官长三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. SgtMaj IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/38",
+    "source": "高级士官长四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2nd Lt. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/39",
+    "source": "少尉一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2nd Lt. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/40",
+    "source": "少尉二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2nd Lt. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/41",
+    "source": "少尉三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1st Lt. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/42",
+    "source": "中尉一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1st Lt. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/43",
+    "source": "中尉二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1st Lt. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/44",
+    "source": "中尉三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Capt. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/45",
+    "source": "上尉一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Capt. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/46",
+    "source": "上尉二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Capt. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/47",
+    "source": "上尉三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Capt. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/48",
+    "source": "上尉四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/49",
+    "source": "少校一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/50",
+    "source": "少校二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/51",
+    "source": "少校三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/52",
+    "source": "少校四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. V",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/53",
+    "source": "少校五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/54",
+    "source": "中校一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/55",
+    "source": "中校二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/56",
+    "source": "中校三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/57",
+    "source": "中校四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Col. V",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/58",
+    "source": "中校五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/59",
+    "source": "上校一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/60",
+    "source": "上校二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/61",
+    "source": "上校三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/62",
+    "source": "上校四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Col. V",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/63",
+    "source": "上校五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/64",
+    "source": "大校一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/65",
+    "source": "大校二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/66",
+    "source": "大校三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/67",
+    "source": "大校四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Sr. Col. V",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/68",
+    "source": "大校五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/69",
+    "source": "准将一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/70",
+    "source": "准将二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/71",
+    "source": "准将三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/72",
+    "source": "准将四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Brig. Gen. V",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/73",
+    "source": "准将五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/74",
+    "source": "少将一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/75",
+    "source": "少将二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/76",
+    "source": "少将三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/77",
+    "source": "少将四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Maj. Gen. V",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/78",
+    "source": "少将五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/79",
+    "source": "中将一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/80",
+    "source": "中将二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/81",
+    "source": "中将三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/82",
+    "source": "中将四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Lt. Gen. V",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/83",
+    "source": "中将五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. I",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/84",
+    "source": "上将一级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. II",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/85",
+    "source": "上将二级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. III",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/86",
+    "source": "上将三级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. IV",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/87",
+    "source": "上将四级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gen. V",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/88",
+    "source": "上将五级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1-Star Marshal",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/89",
+    "source": "一星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2-Star Marshal",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/90",
+    "source": "二星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "3-Star Marshal",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/91",
+    "source": "三星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "4-Star Marshal",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/92",
+    "source": "四星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "5-Star Marshal",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/93",
+    "source": "五星元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "1-Star Eminence",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/94",
+    "source": "一星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "2-Star Eminence",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/95",
+    "source": "二星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "3-Star Eminence",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/96",
+    "source": "三星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "4-Star Eminence",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/97",
+    "source": "四星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "5-Star Eminence",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/98",
+    "source": "五星元勋",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Commander",
+    "evidence": "archive/v154/ui-rank-name-short-mapping-v127.json",
+    "record": "records/99",
+    "source": "大统帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Black Iron Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/0",
+    "source": "黑铁大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Steel Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/1",
+    "source": "钢铁大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Bronze Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/2",
+    "source": "青铜大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Silver Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/3",
+    "source": "白银大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Gold Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/4",
+    "source": "黄金大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Platinum Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/5",
+    "source": "白金大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Diamond Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/6",
+    "source": "钻石大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Supreme Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/7",
+    "source": "至尊大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pinnacle Marshal",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/8",
+    "source": "巅峰大元帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Commander-in-Chief",
+    "evidence": "archive/v154/ui-rebirth-rank-names-v131.json",
+    "record": "changes/proposed/9",
+    "source": "三军大统帅",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Hunt",
+    "evidence": "archive/v154/ui-prep-friends-source-audit-v132.json",
+    "record": "prep_tabs/0",
+    "source": "猎场",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Tower",
+    "evidence": "archive/v154/ui-prep-friends-source-audit-v132.json",
+    "record": "prep_tabs/1",
+    "source": "塔防",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Steel",
+    "evidence": "archive/v154/ui-prep-friends-source-audit-v132.json",
+    "record": "prep_tabs/2",
+    "source": "钢铁战士",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Skills",
+    "evidence": "archive/v154/ui-prep-friends-source-audit-v132.json",
+    "record": "prep_tabs/3",
+    "source": "技能",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mutant",
+    "evidence": "archive/v154/ui-prep-friends-source-audit-v132.json",
+    "record": "prep_tabs/4",
+    "source": "变异",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pet Awk.",
+    "evidence": "archive/v154/ui-prep-friends-source-audit-v132.json",
+    "record": "prep_tabs/5",
+    "source": "宠物觉醒",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Act.",
+    "evidence": "archive/v154/ui-friends-row-and-prep-runtime-v133.json",
+    "record": "friends_offline/edits/0",
+    "source": "操作",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Friend Settings",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/0",
+    "source": "好友系统设置",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Messages",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/1",
+    "source": "信息接收",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Requests",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/2",
+    "source": "身份验证",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Receive stranger DMs",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/3",
+    "source": "接收陌生人发送的密语信息",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Friend online alerts",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/4",
+    "source": "接收其他好友的上线提示信息提醒",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Teammate online alerts",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/5",
+    "source": "接收战队成员的上线提示信息提醒",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Find me by QQ",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/6",
+    "source": "能通过QQ号码找到我",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Block invites",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/7",
+    "source": "禁止陌生人邀请",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Allow friend tracking",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/8",
+    "source": "允许好友追踪自己的位置",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "No friend requests",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/9",
+    "source": "不允许任何人加我为好友",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Verify friend requests",
+    "evidence": "archive/v154/ui-friends-settings-bundle-v136.json",
+    "record": "labels/10",
+    "source": "加我为好友需要进行身份验证",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Hunt",
+    "evidence": "archive/v154/ui-prep-menu-source-and-friends-headers-v138.json",
+    "record": "prep_candidate/changes/0",
+    "source": "猎场",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Tower",
+    "evidence": "archive/v154/ui-prep-menu-source-and-friends-headers-v138.json",
+    "record": "prep_candidate/changes/1",
+    "source": "塔防",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Steel",
+    "evidence": "archive/v154/ui-prep-menu-source-and-friends-headers-v138.json",
+    "record": "prep_candidate/changes/2",
+    "source": "钢铁战士",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Skill",
+    "evidence": "archive/v154/ui-prep-menu-source-and-friends-headers-v138.json",
+    "record": "prep_candidate/changes/3",
+    "source": "技能",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Mut.",
+    "evidence": "archive/v154/ui-prep-menu-source-and-friends-headers-v138.json",
+    "record": "prep_candidate/changes/4",
+    "source": "变异",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Pass",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/0",
+    "source": "战令",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Tasks",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/1",
+    "source": "任务",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Ranks",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/2",
+    "source": "排行榜",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Buy Levels",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/3",
+    "source": "购买等级",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Claim All",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/4",
+    "source": "一键领取",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Hunt",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/5",
+    "source": "猎场",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Tower",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/6",
+    "source": "塔防",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "NonPVE",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/7",
+    "source": "非PVE",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Season Tasks",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/8",
+    "source": "赛季任务",
+    "status": "requires_target_binding"
+  },
+  {
+    "context": "",
+    "english": "Weekly Tasks",
+    "evidence": "archive/v154/ui-battlepass-offline-v139.json",
+    "record": "strings/9",
+    "source": "每周任务",
+    "status": "requires_target_binding"
+  }
+]

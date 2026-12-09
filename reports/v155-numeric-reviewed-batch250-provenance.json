@@ -1,0 +1,674 @@
+[
+  {
+    "english": "400;   \t //Right-click damage range",
+    "exact_comment_source": "右键伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "400;   \t //右键伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400; // Warning range",
+    "exact_comment_source": "预警范围",
+    "method": "curated_parameter_comment",
+    "source": "400; // 预警范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400; //Residual energy explosion damage",
+    "exact_comment_source": "残余能量爆炸伤害值",
+    "method": "curated_parameter_comment",
+    "source": "400; //残余能量爆炸伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400; Second jump effect 2 rock-radius",
+    "exact_comment_source": "二次跳跃的效果2岩石-半径",
+    "method": "curated_parameter_comment",
+    "source": "400; 二次跳跃的效果2岩石-半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400; Player count check radius",
+    "exact_comment_source": "判断玩家数量半径",
+    "method": "curated_parameter_comment",
+    "source": "400; 判断玩家数量半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400; Radius (Boss center) 1",
+    "exact_comment_source": "半径(Boss中心点)1",
+    "method": "curated_parameter_comment",
+    "source": "400; 半径(Boss中心点)1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400; Stone pillar control radius",
+    "exact_comment_source": "石柱控制半径",
+    "method": "curated_parameter_comment",
+    "source": "400; 石柱控制半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;/* Left-click projectile damage radius */",
+    "exact_comment_source": "/* 左键射弹伤害半径 */",
+    "method": "curated_parameter_comment",
+    "source": "400;/* 左键射弹伤害半径 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//\tSecond-stage attack damage float",
+    "exact_comment_source": "二段攻击的伤害值 float",
+    "method": "curated_parameter_comment",
+    "source": "400;//\t二段攻击的伤害值 float",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Left-click projectile spawn range during V skill",
+    "exact_comment_source": "V技能时左键射弹生成范围",
+    "method": "curated_parameter_comment",
+    "source": "400;//V技能时左键射弹生成范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Impact sonic wave speed",
+    "exact_comment_source": "冲击音波速度",
+    "method": "curated_parameter_comment",
+    "source": "400;//冲击音波速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Charge distance",
+    "exact_comment_source": "冲锋距离",
+    "method": "curated_parameter_comment",
+    "source": "400;//冲锋距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Slap damage hitbox damage",
+    "exact_comment_source": "拍击伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "400;//拍击伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Detection area radius",
+    "exact_comment_source": "检测区域半径",
+    "method": "curated_parameter_comment",
+    "source": "400;//检测区域半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Flame tier three_horizontal distance (speed)",
+    "exact_comment_source": "火焰三费_水平距离（速度）",
+    "method": "curated_parameter_comment",
+    "source": "400;//火焰三费_水平距离（速度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Minimum movement distance for Spatial Flow",
+    "exact_comment_source": "空间流动的移动的最小距离",
+    "method": "curated_parameter_comment",
+    "source": "400;//空间流动的移动的最小距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Run-to-charge speed",
+    "exact_comment_source": "跑去充能速度",
+    "method": "curated_parameter_comment",
+    "source": "400;//跑去充能速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Meteor fence attack range",
+    "exact_comment_source": "陨石栅栏攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "400;//陨石栅栏攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Meteor cone rapid-fire explosion damage",
+    "exact_comment_source": "陨石锥连射爆炸伤害值",
+    "method": "curated_parameter_comment",
+    "source": "400;//陨石锥连射爆炸伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Flying sword flight speed",
+    "exact_comment_source": "飞剑飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "400;//飞剑飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Bone needle bat swarm damage",
+    "exact_comment_source": "骨针发射蝙蝠群的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "400;//骨针发射蝙蝠群的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Bone needle bat swarm flight speed",
+    "exact_comment_source": "骨针发射蝙蝠群的飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "400;//骨针发射蝙蝠群的飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Demon Spider leap warning radius",
+    "exact_comment_source": "魔蛛飞跃预警半径",
+    "method": "curated_parameter_comment",
+    "source": "400;//魔蛛飞跃预警半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;V skill ATD22 debuff range-level 2",
+    "exact_comment_source": "V技能ATD22减益范围-2级",
+    "method": "curated_parameter_comment",
+    "source": "400;V技能ATD22减益范围-2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;V key damage radius",
+    "exact_comment_source": "V键伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "400;V键伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;buff range",
+    "exact_comment_source": "buff范围",
+    "method": "curated_parameter_comment",
+    "source": "400;buff范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Damage hitbox width",
+    "exact_comment_source": "伤害盒宽度",
+    "method": "curated_parameter_comment",
+    "source": "400;伤害盒宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Damage hitbox length matched to effect size",
+    "exact_comment_source": "伤害盒长 适配特效大小",
+    "method": "curated_parameter_comment",
+    "source": "400;伤害盒长 适配特效大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Sword aura wave width",
+    "exact_comment_source": "剑气波宽",
+    "method": "curated_parameter_comment",
+    "source": "400;剑气波宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Kung Fu Panda knockback range",
+    "exact_comment_source": "功夫熊猫击退范围",
+    "method": "curated_parameter_comment",
+    "source": "400;功夫熊猫击退范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Backlash damage radius",
+    "exact_comment_source": "反噬伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "400;反噬伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Right-click connection distance",
+    "exact_comment_source": "右键连线距离",
+    "method": "curated_parameter_comment",
+    "source": "400;右键连线距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;King card deck damage radius",
+    "exact_comment_source": "国王卡组伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "400;国王卡组伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Circular area damage effect radius",
+    "exact_comment_source": "圆形范围伤害影响半径",
+    "method": "curated_parameter_comment",
+    "source": "400;圆形范围伤害影响半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Ultimate size, effective value is after X2",
+    "exact_comment_source": "大招大小,生效值为X2后的",
+    "method": "curated_parameter_comment",
+    "source": "400;大招大小,生效值为X2后的",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Bullet damage radius",
+    "exact_comment_source": "子弹伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "400;子弹伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Little bat swarm flight speed",
+    "exact_comment_source": "小蝙蝠群飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "400;小蝙蝠群飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Left-click reserve magazine cap (this weapon only)",
+    "exact_comment_source": "左键后备弹夹上限(本武器专用)",
+    "method": "curated_parameter_comment",
+    "source": "400;左键后备弹夹上限(本武器专用)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Skill 2 laser damage range",
+    "exact_comment_source": "技能2激光伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "400;技能2激光伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Movement speed while mining coal",
+    "exact_comment_source": "挖煤过程中移速",
+    "method": "curated_parameter_comment",
+    "source": "400;挖煤过程中移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Palm Breath damage",
+    "exact_comment_source": "掌心吐息伤害值",
+    "method": "curated_parameter_comment",
+    "source": "400;掌心吐息伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Attack range increase",
+    "exact_comment_source": "攻击范围增幅",
+    "method": "curated_parameter_comment",
+    "source": "400;攻击范围增幅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Spawn distance in front of player",
+    "exact_comment_source": "生成在玩家前方的距离",
+    "method": "curated_parameter_comment",
+    "source": "400;生成在玩家前方的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Tiger movement speed",
+    "exact_comment_source": "老虎移动速度",
+    "method": "curated_parameter_comment",
+    "source": "400;老虎移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Health increase when both armband and Gun Spirit are equipped (does not stack)",
+    "exact_comment_source": "臂章和枪灵都装备加血（不叠加）",
+    "method": "curated_parameter_comment",
+    "source": "400;臂章和枪灵都装备加血（不叠加）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Tongue-tip thrust activation range check",
+    "exact_comment_source": "舌尖突刺释放范围判定",
+    "method": "curated_parameter_comment",
+    "source": "400;舌尖突刺释放范围判定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Minimum jump range",
+    "exact_comment_source": "跳跃最小范围",
+    "method": "curated_parameter_comment",
+    "source": "400;跳跃最小范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40200;Left-click set A charge damage cap",
+    "exact_comment_source": "左键A套蓄力伤害上限",
+    "method": "curated_parameter_comment",
+    "source": "40200;左键A套蓄力伤害上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;         //Shockwave height",
+    "exact_comment_source": "冲击波高",
+    "method": "curated_parameter_comment",
+    "source": "40;         //冲击波高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Right-click skill player healing per second",
+    "exact_comment_source": "右键技能 每秒对玩家回血",
+    "method": "curated_parameter_comment",
+    "source": "40;//右键技能 每秒对玩家回血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Residue size",
+    "exact_comment_source": "残留大小",
+    "method": "curated_parameter_comment",
+    "source": "40;//残留大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Stacks granted by explosion",
+    "exact_comment_source": "爆炸给予层数",
+    "method": "curated_parameter_comment",
+    "source": "40;//爆炸给予层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Ray width after breaking Sacrifice enhancement",
+    "exact_comment_source": "献祭强化打破后的射线宽度",
+    "method": "curated_parameter_comment",
+    "source": "40;//献祭强化打破后的射线宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Light attack sector angle (degrees)",
+    "exact_comment_source": "轻击攻击扇形角度（度）",
+    "method": "curated_parameter_comment",
+    "source": "40;//轻击攻击扇形角度（度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Meteor cone rapid-fire cone width",
+    "exact_comment_source": "陨石锥连射锥体宽度",
+    "method": "curated_parameter_comment",
+    "source": "40;//陨石锥连射锥体宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//Black hole cooldown",
+    "exact_comment_source": "黑洞CD",
+    "method": "curated_parameter_comment",
+    "source": "40;//黑洞CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Chance value 1 means 35%",
+    "exact_comment_source": "1的概率是35%",
+    "method": "curated_parameter_comment",
+    "source": "40;1的概率是35%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Fire element attack gained from 3-piece set",
+    "exact_comment_source": "3件套增加的火元素攻击力",
+    "method": "curated_parameter_comment",
+    "source": "40;3件套增加的火元素攻击力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Begin launch angle",
+    "exact_comment_source": "Begin起跳角度",
+    "method": "curated_parameter_comment",
+    "source": "40;Begin起跳角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;V skill assimilated monster duration",
+    "exact_comment_source": "V技能同化怪物持续时间",
+    "method": "curated_parameter_comment",
+    "source": "40;V技能同化怪物持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Level three HP recovery value",
+    "exact_comment_source": "三级HP恢复值",
+    "method": "curated_parameter_comment",
+    "source": "40;三级HP恢复值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Damage reduction cooldown",
+    "exact_comment_source": "减伤CD",
+    "method": "curated_parameter_comment",
+    "source": "40;减伤CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Right-click shield duration 60",
+    "exact_comment_source": "右键护盾持续时间60",
+    "method": "curated_parameter_comment",
+    "source": "40;右键护盾持续时间60",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Angel Blessing duration",
+    "exact_comment_source": "天使祝福持续时间",
+    "method": "curated_parameter_comment",
+    "source": "40;天使祝福持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Interval for showing crystal enhancement acquired notification",
+    "exact_comment_source": "弹出提示已经获得晶石强化时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "40;弹出提示已经获得晶石强化时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Maximum projectiles fired",
+    "exact_comment_source": "最多打出射弹",
+    "method": "curated_parameter_comment",
+    "source": "40;最多打出射弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Orb initial spawn height",
+    "exact_comment_source": "球生成初始高度",
+    "method": "curated_parameter_comment",
+    "source": "40;球生成初始高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Linear landing point angle in degrees",
+    "exact_comment_source": "直线落点夹角度数",
+    "method": "curated_parameter_comment",
+    "source": "40;直线落点夹角度数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Maximum camera backward offset",
+    "exact_comment_source": "相机后偏最大数值",
+    "method": "curated_parameter_comment",
+    "source": "40;相机后偏最大数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4156;// Minimum damage, corresponding to a single shot",
+    "exact_comment_source": "最小伤害，对应单发时",
+    "method": "curated_parameter_comment",
+    "source": "4156;// 最小伤害，对应单发时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "420;//Phase two movement speed",
+    "exact_comment_source": "二阶段移速",
+    "method": "curated_parameter_comment",
+    "source": "420;//二阶段移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "420;Meteor speed",
+    "exact_comment_source": "陨石速度",
+    "method": "curated_parameter_comment",
+    "source": "420;陨石速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "42;Inner ring radius",
+    "exact_comment_source": "内环半径",
+    "method": "curated_parameter_comment",
+    "source": "42;内环半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "43200; Greatsword damage",
+    "exact_comment_source": "巨剑伤害",
+    "method": "curated_parameter_comment",
+    "source": "43200; 巨剑伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "43200; Greatsword damage over time",
+    "exact_comment_source": "巨剑持续伤害",
+    "method": "curated_parameter_comment",
+    "source": "43200; 巨剑持续伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4320;Damage after tracking an enemy",
+    "exact_comment_source": "追踪到敌人后的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "4320;追踪到敌人后的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "436800;V ordinary monster curtain attack damage",
+    "exact_comment_source": "V小怪幕的攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "436800;V小怪幕的攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450000;//Spider health",
+    "exact_comment_source": "蜘蛛血量",
+    "method": "curated_parameter_comment",
+    "source": "450000;//蜘蛛血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450000;Large crystal health",
+    "exact_comment_source": "大水晶生命值",
+    "method": "curated_parameter_comment",
+    "source": "450000;大水晶生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4500;V skill fourth flying sword damage",
+    "exact_comment_source": "V技能第四把飞剑伤害",
+    "method": "curated_parameter_comment",
+    "source": "4500;V技能第四把飞剑伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4500;Right-click missile damage",
+    "exact_comment_source": "右键飞弹的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "4500;右键飞弹的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4500;Small snowball damage",
+    "exact_comment_source": "小雪球伤害",
+    "method": "curated_parameter_comment",
+    "source": "4500;小雪球伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450; Shockwave spread radius",
+    "exact_comment_source": "冲击波扩散半径",
+    "method": "curated_parameter_comment",
+    "source": "450; 冲击波扩散半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Water entry damage hitbox damage",
+    "exact_comment_source": "入水伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "450;//入水伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Semicircle damage hitbox damage",
+    "exact_comment_source": "半圆伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "450;//半圆伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Pounding normal damage",
+    "exact_comment_source": "捶打普通伤害值",
+    "method": "curated_parameter_comment",
+    "source": "450;//捶打普通伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Energy pillar damage",
+    "exact_comment_source": "能量柱伤害值",
+    "method": "curated_parameter_comment",
+    "source": "450;//能量柱伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Leap-out damage hitbox damage",
+    "exact_comment_source": "跃出伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "450;//跃出伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Bat area damage around bone needles",
+    "exact_comment_source": "骨针周围蝙蝠区的伤害",
+    "method": "curated_parameter_comment",
+    "source": "450;//骨针周围蝙蝠区的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Demon Spider charge damage (Evil Protection)",
+    "exact_comment_source": "魔蛛冲撞伤害（邪恶庇护）",
+    "method": "curated_parameter_comment",
+    "source": "450;//魔蛛冲撞伤害（邪恶庇护）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Demon Spider leap warning radius (Evil Protection)",
+    "exact_comment_source": "魔蛛飞跃预警半径(邪恶庇护）",
+    "method": "curated_parameter_comment",
+    "source": "450;//魔蛛飞跃预警半径(邪恶庇护）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;Charging punch damage",
+    "exact_comment_source": "冲拳打击伤害",
+    "method": "curated_parameter_comment",
+    "source": "450;冲拳打击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;Attack radius with Kung Fu Panda",
+    "exact_comment_source": "有功夫熊猫时攻击半径",
+    "method": "curated_parameter_comment",
+    "source": "450;有功夫熊猫时攻击半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;White snake spawn offset in front of player",
+    "exact_comment_source": "白蛇出生玩家前位置偏移",
+    "method": "curated_parameter_comment",
+    "source": "450;白蛇出生玩家前位置偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;Tentacle bind extra target distance",
+    "exact_comment_source": "触手束缚额外目标距离",
+    "method": "curated_parameter_comment",
+    "source": "450;触手束缚额外目标距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45;// Shadow Clone skill attack damage to players",
+    "exact_comment_source": "影分身技能攻击对玩家伤害",
+    "method": "curated_parameter_comment",
+    "source": "45;// 影分身技能攻击对玩家伤害",
+    "source_occurrences_in_v155": 1
+  }
+]

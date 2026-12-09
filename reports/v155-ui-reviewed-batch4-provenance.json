@@ -1,0 +1,1661 @@
+[
+  {
+    "english": "0 Players",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "0人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10/Unlimited",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "10/无限",
+    "source_occurrences_in_v155": 82
+  },
+  {
+    "english": "Tier 10",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "10等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12/Unlimited",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "12/无限",
+    "source_occurrences_in_v155": 33
+  },
+  {
+    "english": "Tier 1",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "1等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25/Unlimited",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "25/无限",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Tier 2",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "2等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tier 3",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "3等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tier 4",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "4等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tier 5",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "5等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6/Unlimited",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "6/无限",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Tier 6",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "6等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7/Unlimited",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "7/无限",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "Tier 7",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "7等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tier 8",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "8等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tier 9",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "9等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Here]",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "[这里]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "One-Click Recruitment",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "一键招募",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Halloween Exclusive",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "万圣节限定",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Cannot Craft",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "不可合成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Medium Oil Painting",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "中油画",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bookcase",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "书柜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Understood",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "了解",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A legend forged from fragments of forgotten memories gathered from the vast river of time.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "于浩瀚的时间长河中，捕捞那些湮没的记忆残片，最终熔铸而成的传奇。",
+    "source_occurrences_in_v155": 94
+  },
+  {
+    "english": "Paid 488",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "付费488",
+    "source_occurrences_in_v155": 20
+  },
+  {
+    "english": "Mission List",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "任务列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mission Failed",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "任务失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mission Hint",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "任务提示",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fine Quality",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "优秀品质",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Membership Benefits",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "会员特权",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Legendary Quality",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "传说品质",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Save Recording",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "保存录像",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Elemental elite monsters apply debuffs to players. The greater their elemental power, the more damage they deal.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "元素精英怪会给玩家释放Debuff，元素威力越高造成的伤害越高",
+    "source_occurrences_in_v155": 81
+  },
+  {
+    "english": "Elemental Defense represents the defense of all monsters in the current stage. Use the corresponding elemental attack to counter it.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "元素防御力是当前关卡内所有怪物的防御力，可以使用对应的元素攻击力进行克制",
+    "source_occurrences_in_v155": 81
+  },
+  {
+    "english": "Redemption Cost",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "兑换消耗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Find Rooms Across All Regions",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "全区找房",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All Hunting Grounds (including seasonal modes)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "全猎场(含赛季)",
+    "source_occurrences_in_v155": 27
+  },
+  {
+    "english": "All Tiers",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "全部等阶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All Heroes",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "全部英雄",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Park Bench",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "公园长凳",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Key Trap",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "关键陷阱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Other Channels",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "其他渠道",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Collector's",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "典藏",
+    "source_occurrences_in_v155": 531
+  },
+  {
+    "english": "Ice Element Shield",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰元素盾",
+    "source_occurrences_in_v155": 57
+  },
+  {
+    "english": "Winter Festival Exclusive",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "冰雪节限定",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "Blade Frenzy Treasure Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "刀锋乱舞宝箱",
+    "source_occurrences_in_v155": 31
+  },
+  {
+    "english": "Switch Teams",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "切换阵营",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Genesis Tyrannosaurus - Revival Skill: after devouring Revival, the Tyrannosaurus's skill cooldown is reduced by varying amounts.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "创世霸王龙-复苏技能，吞噬复苏后，霸王龙的技能CD将获得不同程度的减少",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "Genesis Tyrannosaurus Treasure Hunt Skill (adds $Param1$ extra treasure chests)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "创世霸王龙-夺宝技能(额外加$Param1$个宝箱)",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "Creation Failed",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "创建失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Create Character",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "创建角色",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Chushuang",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "初霜的所有技能效果",
+    "source_occurrences_in_v155": 29
+  },
+  {
+    "english": "Remove Teammate",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "删除队友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Add Friend",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "加为好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Accelerated Bolt",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "加速枪机",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Hero",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "勇者",
+    "source_occurrences_in_v155": 82
+  },
+  {
+    "english": "Upgrade Successful",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "升级成功",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Upgrade Item",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "升级道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bust Portrait",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "半身像",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jack-o'-Lantern",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "南瓜灯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Kasan",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "卡珊的所有技能效果",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "All skill effects of Kasan, with a slight damage increase.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "卡珊的所有技能效果，并略微提升伤害",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Counterattack Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "反击强化",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Transformation Hero Exclusive Treasure Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身英雄专属宝箱",
+    "source_occurrences_in_v155": 112
+  },
+  {
+    "english": "Soda Machine",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "可乐机",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Craft",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "合成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Alloy Bullet",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "合金弹头",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Alloy Barrel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "合金枪管",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Name",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "名称",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After devouring it, you gain all of its skills.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬后，会获得其所有技能。",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "After devouring the Nebula Chariot, riding speed increases by varying amounts.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬星云战车后，骑行状态速度将得到不同程度的提升",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "After devouring Blazing Taotie, the awakened skill's cooldown is reduced.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬炽炎饕餮后，觉醒技能CD减少",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "After devouring Taotie - Pumpkin Messenger, skill cooldowns are reduced by varying amounts.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬饕餮-南瓜使者后，技能CD将获得不同程度的减少",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "After devouring Taotie, skill cooldowns are reduced by varying amounts.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬饕餮后，技能CD将获得不同程度的减少",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "After devouring the Elk, movement speed and skill cooldown performance improve by varying amounts.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬麋鹿之后，移动速度和技能cd将得到不同程度的强化",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "Bloodthirsty Instinct",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "嗜血习性",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Bloodthirsty Counterattack",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "嗜血反击",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Bloodthirsty Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "嗜血强化",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Bloodthirsty State",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "嗜血状态",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Bloodthirsty Mastery",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "嗜血精通",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Get value1 kills in Team or Demolition matches.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "团队/爆破战中完成value1次击杀",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Round Stool",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "圆凳",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Christmas Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "圣诞背包",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Hellfire Hound Treasure Hunt Skill (adds $Param1$ extra treasure chests)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "地狱烈焰犬夺宝技能(额外加$Param1$个宝箱)",
+    "source_occurrences_in_v155": 38
+  },
+  {
+    "english": "Tank",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "坦克",
+    "source_occurrences_in_v155": 22
+  },
+  {
+    "english": "Tower Defense Chest Obtained",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "塔防宝箱获得",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "Amplify 10 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "增幅10次",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Amplify 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "增幅1次",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Amplify 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "增幅5次",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Summer Exclusive",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "夏日限定",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "All skill effects of Grand Elementalist Anna",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "大元素使-安娜的所有技能效果",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "All skill effects of Grand Elementalist Anna, with a slight damage increase.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "大元素使-安娜的所有技能效果，并略微提升伤害",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Large Cabinet",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "大柜子",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Large Oil Painting",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "大油画",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Angel's Kiss Vivian",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天使之吻薇薇安的所有技能效果",
+    "source_occurrences_in_v155": 24
+  },
+  {
+    "english": "Apocalypse Set Chip Box",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天启套芯片箱",
+    "source_occurrences_in_v155": 89
+  },
+  {
+    "english": "Failed",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Witch Nia",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "女巫尼雅的所有技能效果",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "All skill effects of Witch Elena",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "女巫艾琳娜的所有技能效果",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "Bullet Ricochet",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹弹射",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Explosive Bullets",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹爆炸",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Bullet Charge",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹蓄能",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Storage Basket",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "存储筐",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complete value1 Team or Demolition matches.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成value1局团队/爆破战",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Complete value1 Versus (Casual PVP) matches.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成value1局对抗（娱乐PVP)比赛",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Complete value1 Ranked matches.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成value1局排位赛",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Complete at least value1 Excellent Fragment crafting actions.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成value1次以上卓越碎片合成",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Password:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "密码：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Teddy Bear Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "小熊背包",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Small Teapot",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "小茶壶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Block",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "屏蔽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Captured",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已占领",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Equipped",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已装备",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Claimed",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已领取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Chushuang to inherit their skills.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化初霜后可继承其技能",
+    "source_occurrences_in_v155": 24
+  },
+  {
+    "english": "Transform into Kasan to inherit their skills.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化卡珊后可继承其技能",
+    "source_occurrences_in_v155": 22
+  },
+  {
+    "english": "Transform into Grand Elementalist Anna to inherit their skills.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化大元素使-安娜后可继承其技能",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "Transform into Muvi to inherit their skills.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化穆维后可继承其技能",
+    "source_occurrences_in_v155": 22
+  },
+  {
+    "english": "Transform into Hongyi to inherit their skills.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化虹衣后可继承其技能",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Billboard",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "广告牌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ricochet Damage Boost",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射增伤",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Ricochet Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射强化",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Ricochet Mastery",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射精通",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Recordings",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "录相",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Battle Pass Exclusive",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "战令专属",
+    "source_occurrences_in_v155": 70
+  },
+  {
+    "english": "Combat Power Boost",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "战力强化",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Everyone",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "所有人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Capsule Toy Machine",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "扭蛋机",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Report",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Armor",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "护甲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Leg Armor",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "护腿",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "By Mode",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "按模式",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Efficiency",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "效率",
+    "source_occurrences_in_v155": 79
+  },
+  {
+    "english": "Shotgun",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "散弹枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Timed PVP Item Trial Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "时效PVP道具体验卡",
+    "source_occurrences_in_v155": 69
+  },
+  {
+    "english": "Timed Premium Item Trial Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "时效商业化道具体验卡",
+    "source_occurrences_in_v155": 68
+  },
+  {
+    "english": "Spring Festival Exclusive",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "春节限定",
+    "source_occurrences_in_v155": 30
+  },
+  {
+    "english": "Promote 10 Armament or Tactical abilities.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "晋升任意武装或战术10个",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Promote 1 Armament or Tactical ability.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "晋升任意武装或战术1个",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Promote 20 Armament or Tactical abilities.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "晋升任意武装或战术20个",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Promote 30 Armament or Tactical abilities.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "晋升任意武装或战术30个",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Promote 40 Armament or Tactical abilities.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "晋升任意武装或战术40个",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Promote 50 Armament or Tactical abilities.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "晋升任意武装或战术50个",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "High-Impact Ammunition",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "暴力弹药",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "All skill effects of Graceful Dancer Adai",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "曼妙舞姬阿黛的所有技能效果",
+    "source_occurrences_in_v155": 34
+  },
+  {
+    "english": "Locked",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "未解锁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unranked",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "未评级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Log in for more than value1 days this week.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "本周登录超过value1天",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Mobile Defense",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "机动防御",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Pile of Clutter",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "杂物堆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Exceptional",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "极品",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Extreme Cold Domain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "极寒领域",
+    "source_occurrences_in_v155": 57
+  },
+  {
+    "english": "Extreme Survival",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "极限生存",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Extreme!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "极限！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each week, clear value1 matches in any Hunting Grounds or Tower Defense season mode.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每周通关value1局猎场或塔防赛季任意模式",
+    "source_occurrences_in_v155": 31
+  },
+  {
+    "english": "Accumulate value1 hours of gameplay.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "游戏时长累计value1小时",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Extermination Order",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "灭绝令",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agility",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "灵活",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Candle Lamp",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "烛灯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Explosive Round Damage Boost",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆弹增伤",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Explosive Round Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆弹强化",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Explosive Round Mastery",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆弹精通",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Status",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sniper Elite",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "狙击精英",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "All skill effects of Sweetheart Vocalist Mengzi",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "甜心主唱萌子的所有技能效果",
+    "source_occurrences_in_v155": 34
+  },
+  {
+    "english": "Survival Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "生存强化",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Survival State",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "生存状态",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Survival Mastery",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "生存精通",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Survival Endurance",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "生存续航",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Electronic Keyboard",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "电子琴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Wizard Axel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "男巫阿克塞尔的所有技能效果",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "Gramophone",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "留声机",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "White Flowerpot",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "白花盆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Dawn Judgment Rega",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "破晓断罪雷加的所有技能效果",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "Gift Pack",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Muvi",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "穆维的所有技能效果",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "All skill effects of Muvi, with a slight damage increase.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "穆维的所有技能效果，并略微提升伤害",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Bamboo Stool",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "竹凳",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Purple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "紫",
+    "source_occurrences_in_v155": 59
+  },
+  {
+    "english": "Clear a total of value1 Zombie Hunting Grounds matches.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "累计通关value1局僵尸猎场",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Red",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "红",
+    "source_occurrences_in_v155": 63
+  },
+  {
+    "english": "Red Envelope 2021",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "红包2021",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "Red Sofa",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "红沙发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Red Dining Table",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "红餐桌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Green Block",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "绿方块",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtained through a website purchase",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "网页购买获得",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Wings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "翅膀",
+    "source_occurrences_in_v155": 53
+  },
+  {
+    "english": "Victory",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "胜利",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量",
+    "source_occurrences_in_v155": 65
+  },
+  {
+    "english": "Obtained",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "获得了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Charged Damage Boost",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "蓄能增伤",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Charge Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "蓄能强化",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Charge Mastery",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "蓄能精通",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Fruit and Vegetable Strike · Orange",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蔬果之击·橙",
+    "source_occurrences_in_v155": 52
+  },
+  {
+    "english": "All skill effects of Hongyi",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "虹衣的所有技能效果",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "All skill effects of Hongyi, with a slight damage increase.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "虹衣的所有技能效果，并略微提升伤害",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Captured",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "被占领",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Equipment 1",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "装备1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Equipment 2",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "装备2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Rap Godfather Craig",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "说唱教父克雷格的所有技能效果",
+    "source_occurrences_in_v155": 34
+  },
+  {
+    "english": "Purchase Armament or Tactical items 100 times.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "购买100次武装或战术",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Purchase Armament or Tactical items 10 times.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "购买10次武装或战术",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Purchase Armament or Tactical items 1 time.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "购买1次武装或战术",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Purchase Armament or Tactical items 50 times.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "购买50次武装或战术",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Season",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "赛季",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Loaded Ammo",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "载弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Operations 488",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "运营488",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Repayment",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "还款",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Tower Defense 2 times at any difficulty.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关2次任意难度塔防",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Clear Hunting Grounds 2 times at any difficulty.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关2次任意难度猎场",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Clear Tower Defense 4 times at any difficulty.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关4次任意难度塔防",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Clear Hunting Grounds 4 times at any difficulty.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关4次任意难度猎场",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Clear Tower Defense 8 times at any difficulty.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关8次任意难度塔防",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Clear Hunting Grounds 8 times at any difficulty.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关8次任意难度猎场",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Clear value1 Zombie Hunting Grounds matches (any difficulty).",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关僵尸猎场（任意难度）value1局",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Clear Abyss Secret Realm Stage 10.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关深渊秘境第10关",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Clear Abyss Secret Realm Stage 1.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关深渊秘境第1关",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Clear Abyss Secret Realm Stage 20.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关深渊秘境第20关",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Clear Abyss Secret Realm Stage 30.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关深渊秘境第30关",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Clear Abyss Secret Realm Stage 5.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关深渊秘境第5关",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Notifications",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "通知",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Wine Bottle",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "酒瓶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Wine Jar",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "酒罐",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Long Cabinet",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "长条柜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "队伍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Member",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "队员",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Defense Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御强化",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Defensive Combat Power",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御战力",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Clay Pot",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "陶盆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Traffic Cone",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "雪糕筒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Backrest Stool",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "靠背凳",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Claim one per-battle reward",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取一次逐战奖励",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Stack of Drinks",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "饮料堆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tall Light Stand",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "高灯架",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rickshaw",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "黄包车",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Sofa",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "黑沙发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The Dragon's Nine Sons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "龙生九子",
+    "source_occurrences_in_v155": 12
+  }
+]

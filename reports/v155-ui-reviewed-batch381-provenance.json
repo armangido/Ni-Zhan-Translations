@@ -1,0 +1,667 @@
+[
+  {
+    "english": "Vermilion Bird Charm 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "朱雀挂饰1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vermilion Bird Charm 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "朱雀挂饰2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vermilion Bird Flame Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "朱雀烈焰皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vermilion Bird Skin Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "朱雀皮肤道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Vermilion Bird Advanced Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "朱雀高级换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Extreme Frost Ice Gun Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "极寒冰枪皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Forest Power Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "森林之力宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cherry Blossom High-Explosive Grenade Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "樱花高爆手雷换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Poison Emperor Charm",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "毒皇挂饰",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Poison Wind Wall Trap Unlock Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "毒风墙陷阱解锁卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Titan Twins Weapon Core",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "泰坦双星枪芯",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sea King Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "海王换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chaos Skin Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "混沌皮肤道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 13 Blood Blade",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场13血色之刃",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 13 Blood Ice Chalice Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场13鲜血冰杯手雷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 14 Hades Sword",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场14冥王剑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 14 Holy Radiance Bone Bow",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场14圣华骨弓",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 14 Zeus Scepter Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场14宙斯权杖碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 14 Crystal Wing Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场14晶翅战翼背包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 14 Sea King Trident",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场14海王三叉戟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 14 Magic Cane",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场14魔术手杖",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 15 Yasakani no Magatama",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场15八尺琼勾玉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 15 Courtesan Smoking Pipe",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场15花魁烟枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 15 Kusanagi Sword",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场15草薙剑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 15 Yin-Yang Five Elements Fan",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场15阴阳五行扇",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 15 Gangster Molotov",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场15黑帮燃烧瓶",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 15 Gangster Hand Cannon",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场15黑道手炮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 9 Weapon Box",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场9属武器箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 9 Standard Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场9普通宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds Seven Exclusive Chest 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场七专属宝箱1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds Seven Exclusive Chest 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场七专属宝箱2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds Seven Exclusive Chest 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场七专属宝箱3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds Seven Exclusive Chest 4",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场七专属宝箱4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds Seven Standard Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "猎场七普通宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Tortoise Advanced Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "玄武高级换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "White Tiger Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "白虎换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "White Tiger Advanced Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "白虎高级换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "True Sage Phantom Scepter Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "真圣人幻影权杖碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soulbreaker Scythe Premium Weapon Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "破魂之镰极品武器碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magnetic Storm Array Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "磁暴阵列换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Emerald Era Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "翡翠纪元宝箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mouse Backpack Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "老鼠背包换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist 1 (Bella)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部1（Bella）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist 1 (Bunny Girl)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部1（兔女郎）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist 1 (Schoolgirl)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部1（学生妹）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist 2 (Murphy)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部2（Murphy）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist 2 (Signal Flag)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部2（信号旗）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist 2 (Guard)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部2（守卫）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist (musa)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部（musa）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist (Wanfei)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部（万飞）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist (Female Outlaw 2)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部（女匪2）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist (Female Outlaw 3)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部（女匪3）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waist (Female Officer 3)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "腰部（女警3）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Season Basic Frame",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "赛季低级边框",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Season Top Three Frame",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "赛季冠绝三甲边框",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Season Weapon Enhancement Component",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "赛季武器强化配件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Season Weapon Advancement Component",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "赛季武器进阶配件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Season Advanced Frame",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "赛季高级边框",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Evolution Gene",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "进化基因",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Process Terminator Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "进程终结者碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ni Zhan Pro League Spray",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "逆战职业联赛喷漆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item Lucky Bag",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "道具福袋",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Quantum Defense Tower Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "量子防御塔皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Galaxy Trap Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "银河陷阱皮肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Koi Lucky Bag (Discontinued)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "锦鲤福袋（绝版）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Serrated Cutting Unlock Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "锯齿切割解锁卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Meteor Contract",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "陨星契约",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Raizo Advancement Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "雷藏进阶道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Dragon Advanced Skin Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "青龙高级换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face (Female Officer 2) [Black Angel Tactical Glasses]",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部(女警2)【黑天使战术眼镜】",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face 1 (Bella)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部1（Bella）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face 1 (Bunny Girl)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部1（兔女郎）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face 2 (Murphy)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部2（Murphy）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face (angle)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部（angle）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face (musa)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部（musa）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face (Wanfei)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部（万飞）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face (Female Outlaw 2)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部（女匪2）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face (Female Outlaw 3)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部（女匪3）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face (Female Officer 3)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部（女警3）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Face (Vasili)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "面部（瓦西里）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ascension Feather",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "飞升羽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Heavenly Emperor Contract",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "高级天帝契约",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghost Warrior Spear (Skin) Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鬼武长枪（换肤）碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghost Warrior Lightning Cutter (Skin) Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鬼武雷切（换肤）碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghost Energy 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鬼气2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magic Set Skin Card - Main Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "魔法套换肤卡-主武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magic Set Skin Card - Secondary Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "魔法套换肤卡-副武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magic Set Skin Card - Throwable Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "魔法套换肤卡-投掷武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magic Set Skin Card - Melee Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "魔法套换肤卡-近战武器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Anglerfish Draw Ticket",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鮟鱇抽奖券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eagle King Grenade Part",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鹰王手雷零件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eagle King Part",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鹰王零件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Falcon Trap Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鹰隼陷阱换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Falcon Trap Unlock Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鹰隼陷阱解锁卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Gold Grenade Cannon (Skin) Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "黑金榴弹炮（换肤）碎片",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,884 @@
+[
+  {
+    "english": "-100;//Rei Ayanami clone horizontal offset",
+    "exact_comment_source": "凌波零分身水平偏移",
+    "method": "curated_parameter_comment",
+    "source": "-100;//凌波零分身水平偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-100;//Shinji Ikari clone horizontal offset",
+    "exact_comment_source": "碇真嗣分身水平偏移",
+    "method": "curated_parameter_comment",
+    "source": "-100;//碇真嗣分身水平偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-30;Beam connection endpoint height adjustment, relative position",
+    "exact_comment_source": "beam连线终点位置高度调整 相对位置",
+    "method": "curated_parameter_comment",
+    "source": "-30;beam连线终点位置高度调整 相对位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-3232.212402;Preset water level where slowing begins (ground height in engine)",
+    "exact_comment_source": "水位预设开始减速高度（引擎里地面高度）",
+    "method": "curated_parameter_comment",
+    "source": "-3232.212402;水位预设开始减速高度（引擎里地面高度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-9835;Program-generated warning area and shared height for some skills, absolute height",
+    "exact_comment_source": "程序生成警示区及部分技能通用高度 绝对高度",
+    "method": "curated_parameter_comment",
+    "source": "-9835;程序生成警示区及部分技能通用高度 绝对高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.002;//Evil Sanctuary percentage healing effect (array represents rounds)",
+    "exact_comment_source": "邪恶庇护 百分比回血效果(数组表示轮数)",
+    "method": "curated_parameter_comment",
+    "source": "0.002;//邪恶庇护 百分比回血效果(数组表示轮数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005; //Active skill extra damage ratio (synergy with “Empress”)",
+    "exact_comment_source": "主动技能额外增伤比例（联动“艳后”）",
+    "method": "curated_parameter_comment",
+    "source": "0.005; //主动技能额外增伤比例（联动“艳后”）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.005;One secondary bracelet: 0.5% damage increase",
+    "exact_comment_source": "一个副手环0.5%增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.005;一个副手环0.5%增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005;Owning 1 crossover character in storage adds another 0.5% per stack",
+    "exact_comment_source": "仓库拥有1个联动角色,每层再加0.5%",
+    "method": "curated_parameter_comment",
+    "source": "0.005;仓库拥有1个联动角色,每层再加0.5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005;Every 20 electricity adds 1% damage",
+    "exact_comment_source": "电力值每20点增加的伤害比例1%",
+    "method": "curated_parameter_comment",
+    "source": "0.005;电力值每20点增加的伤害比例1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.012;Owning 2 crossover characters in storage adds another 1.2% per stack",
+    "exact_comment_source": "仓库拥有2个联动角色,每层再加1.2%",
+    "method": "curated_parameter_comment",
+    "source": "0.012;仓库拥有2个联动角色,每层再加1.2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.015;//Thunder Curse extra damage increase",
+    "exact_comment_source": "雷鸣咒的额外伤害增幅",
+    "method": "curated_parameter_comment",
+    "source": "0.015;//雷鸣咒的额外伤害增幅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.015;Extra damage increase per Burning Heaven Curse stack",
+    "exact_comment_source": "每层焚天咒的额外伤害增幅",
+    "method": "curated_parameter_comment",
+    "source": "0.015;每层焚天咒的额外伤害增幅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01; //Active skill extra damage ratio (synergy with “Yuan”)",
+    "exact_comment_source": "主动技能额外增伤比例（联动“元”）",
+    "method": "curated_parameter_comment",
+    "source": "0.01; //主动技能额外增伤比例（联动“元”）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.01;//35 stars: damage increase per Thunder Shield stack",
+    "exact_comment_source": "35星，每层雷盾提供的增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.01;//35星，每层雷盾提供的增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;//38 stars: damage increase per Thunder Shield stack",
+    "exact_comment_source": "38星，每层雷盾提供的增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.01;//38星，每层雷盾提供的增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;35 stars: damage increase per Fire Shield stack",
+    "exact_comment_source": "35星，每层火盾增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.01;35星，每层火盾增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;38 stars: damage increase per Fire Shield stack",
+    "exact_comment_source": "38星，每层火盾增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.01;38星，每层火盾增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Three secondary bracelets: 1% damage increase (does not stack)",
+    "exact_comment_source": "三个副手环1%增伤（不叠加）",
+    "method": "curated_parameter_comment",
+    "source": "0.01;三个副手环1%增伤（不叠加）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Three-piece set: movement speed increased by 1% for multiple players",
+    "exact_comment_source": "三件套，多个人移速增加1%",
+    "method": "curated_parameter_comment",
+    "source": "0.01;三件套，多个人移速增加1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.025;Infinite Soul level 2 damage increase per soul lamp, 0.025=2.5%",
+    "exact_comment_source": "无限之魂2级每个魂灯增加的伤害0.025=2.5%",
+    "method": "curated_parameter_comment",
+    "source": "0.025;无限之魂2级每个魂灯增加的伤害0.025=2.5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02; //Passive extra damage when the player equips the first two and uses the “Yuan” appearance",
+    "exact_comment_source": "玩家装备前两个并且幻化“元”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.02; //玩家装备前两个并且幻化“元”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.02;//43 stars: damage increase per Thunder Shield stack",
+    "exact_comment_source": "43星，每层雷盾提供的增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.02;//43星，每层雷盾提供的增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;43 stars: damage increase per Fire Shield stack",
+    "exact_comment_source": "43星，每层火盾增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.02;43星，每层火盾增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Ice Dragon melee attack power multiplier",
+    "exact_comment_source": "冰龙近战增加的攻击力倍率配置",
+    "method": "curated_parameter_comment",
+    "source": "0.02;冰龙近战增加的攻击力倍率配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Ice Dragon mask attack power multiplier",
+    "exact_comment_source": "冰龙面具增加的攻击力倍率配置",
+    "method": "curated_parameter_comment",
+    "source": "0.02;冰龙面具增加的攻击力倍率配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Infinite Soul level 1 damage increase per soul lamp, 0.02=2%",
+    "exact_comment_source": "无限之魂1级每个魂灯增加的伤害0.02=2%",
+    "method": "curated_parameter_comment",
+    "source": "0.02;无限之魂1级每个魂灯增加的伤害0.02=2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Reaper Awakening extra damage level 1",
+    "exact_comment_source": "死神觉醒额外伤害1级",
+    "method": "curated_parameter_comment",
+    "source": "0.02;死神觉醒额外伤害1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Damage accumulation dumbbell multiplier per increment",
+    "exact_comment_source": "每次累加伤害哑铃放大倍数",
+    "method": "curated_parameter_comment",
+    "source": "0.02;每次累加伤害哑铃放大倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Blue Dragon damage increase per second",
+    "exact_comment_source": "蓝龙每秒增伤数值",
+    "method": "curated_parameter_comment",
+    "source": "0.02;蓝龙每秒增伤数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Extra attack power multiplier for collecting three",
+    "exact_comment_source": "集齐三个额外的攻击力倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.02;集齐三个额外的攻击力倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Knight Horse Head backpack attack power multiplier",
+    "exact_comment_source": "骑士马头背包增加的攻击力倍率配置",
+    "method": "curated_parameter_comment",
+    "source": "0.02;骑士马头背包增加的攻击力倍率配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.033;                       Accumulated star-position energy (no designer configuration needed; used to refresh HUD)",
+    "exact_comment_source": "星位能量积攒数量（策划无需配置，用于刷新HUD）",
+    "method": "curated_parameter_comment",
+    "source": "0.033;                       星位能量积攒数量（策划无需配置，用于刷新HUD）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.033;                  Star-position energy accumulation interval (no designer configuration needed; used to refresh HUD)",
+    "exact_comment_source": "星位能量积攒间隔（策划无需配置，用于刷新HUD）",
+    "method": "curated_parameter_comment",
+    "source": "0.033;                  星位能量积攒间隔（策划无需配置，用于刷新HUD）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03; //Passive extra damage when the player equips the first two and uses the “Yuan” appearance",
+    "exact_comment_source": "玩家装备前两个并且幻化“元”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.03; //玩家装备前两个并且幻化“元”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.03;Worldview bracelet extra money ratio",
+    "exact_comment_source": "世界观手链额外金钱比率",
+    "method": "curated_parameter_comment",
+    "source": "0.03;世界观手链额外金钱比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Infinite Soul level 3 damage increase per soul lamp, 0.03=3%",
+    "exact_comment_source": "无限之魂3级每个魂灯增加的伤害0.03=3%",
+    "method": "curated_parameter_comment",
+    "source": "0.03;无限之魂3级每个魂灯增加的伤害0.03=3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Moon White bracelet extra money ratio",
+    "exact_comment_source": "月白手环额外金钱比率",
+    "method": "curated_parameter_comment",
+    "source": "0.03;月白手环额外金钱比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Vermilion Bird damage increase percentage",
+    "exact_comment_source": "朱雀增伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.03;朱雀增伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Minotaur bracelet extra money ratio",
+    "exact_comment_source": "牛头人手环额外金钱比率",
+    "method": "curated_parameter_comment",
+    "source": "0.03;牛头人手环额外金钱比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Jade Rabbit bracelet extra money ratio",
+    "exact_comment_source": "玉兔手环额外金钱比率",
+    "method": "curated_parameter_comment",
+    "source": "0.03;玉兔手环额外金钱比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;White Tiger damage increase percentage",
+    "exact_comment_source": "白虎增伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.03;白虎增伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Extra damage for Jingjue Queen using the Yuan character appearance",
+    "exact_comment_source": "精绝女王幻化元角色额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.03;精绝女王幻化元角色额外增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;New Year bracelet extra money ratio",
+    "exact_comment_source": "跨年手环额外金钱比率",
+    "method": "curated_parameter_comment",
+    "source": "0.03;跨年手环额外金钱比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Dominant Tiger bracelet extra money ratio",
+    "exact_comment_source": "霸虎手环额外金钱比率",
+    "method": "curated_parameter_comment",
+    "source": "0.03;霸虎手环额外金钱比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Magical Girl bracelet extra money ratio",
+    "exact_comment_source": "魔法少女手环额外金钱比率",
+    "method": "curated_parameter_comment",
+    "source": "0.03;魔法少女手环额外金钱比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;Kun set bracelet extra money ratio",
+    "exact_comment_source": "鲲套手环额外金钱比率",
+    "method": "curated_parameter_comment",
+    "source": "0.03;鲲套手环额外金钱比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.04;//Movement skill [Spatial Flow] health loss percentage needed to trigger",
+    "exact_comment_source": "移动技【空间流动】扣多少血触发百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.04;//移动技【空间流动】扣多少血触发百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.04;//Movement skill [Blinking Leap] health loss percentage needed to trigger",
+    "exact_comment_source": "移动技【闪烁跃动】扣多少血触发百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.04;//移动技【闪烁跃动】扣多少血触发百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.04;Happy Farming level 1: revolver damage increased by 4% during the ultimate",
+    "exact_comment_source": "快乐刷图1级，大招期间左轮武器伤害提升4%",
+    "method": "curated_parameter_comment",
+    "source": "0.04;快乐刷图1级，大招期间左轮武器伤害提升4%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.04;Reaper Awakening extra damage level 2",
+    "exact_comment_source": "死神觉醒额外伤害2级",
+    "method": "curated_parameter_comment",
+    "source": "0.04;死神觉醒额外伤害2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.04;Annihilation Strike extra execution health percentage level 2",
+    "exact_comment_source": "湮灭一击额外斩杀血量百分比2级",
+    "method": "curated_parameter_comment",
+    "source": "0.04;湮灭一击额外斩杀血量百分比2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.04;Green Dragon damage increase per second",
+    "exact_comment_source": "绿龙每秒增伤数值",
+    "method": "curated_parameter_comment",
+    "source": "0.04;绿龙每秒增伤数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;// Power of Holy Judgment damage increase percentage",
+    "exact_comment_source": "圣裁之力增伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;// 圣裁之力增伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;//Damage against marked players",
+    "exact_comment_source": "对持有印记的人的伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.05;//对持有印记的人的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;//Damage vulnerability ratio",
+    "exact_comment_source": "易伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.05;//易伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;//Additional corrosion damage coefficient",
+    "exact_comment_source": "腐蚀伤害系数 额外加",
+    "method": "curated_parameter_comment",
+    "source": "0.05;//腐蚀伤害系数 额外加",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Three-piece set: maximum 5% movement speed increase",
+    "exact_comment_source": "三件套，移速最大提升5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;三件套，移速最大提升5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Donghuang Bell execution health threshold percentage",
+    "exact_comment_source": "东皇钟斩杀判定血线百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;东皇钟斩杀判定血线百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Event Horizon second V stage: Quantum Anchor attack speed increased by 5%",
+    "exact_comment_source": "事件视野二段V量子锚点攻击速度提升5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;事件视野二段V量子锚点攻击速度提升5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Movement speed increased by 20% during second V stage (Sacrifice)",
+    "exact_comment_source": "二段V(献祭)期间移速增加20%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;二段V(献祭)期间移速增加20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Guaranteed minimum healing (percentage of maximum health)",
+    "exact_comment_source": "保底回复血量(最大生命值百分比)",
+    "method": "curated_parameter_comment",
+    "source": "0.05;保底回复血量(最大生命值百分比)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Soul Lamp Storage increases all own damage percentage level 1",
+    "exact_comment_source": "冥灯贮魂增加自身所有输出百分比1级",
+    "method": "curated_parameter_comment",
+    "source": "0.05;冥灯贮魂增加自身所有输出百分比1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Freeze accumulation speed increased by 5%",
+    "exact_comment_source": "冰冻值积攒速度提升5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;冰冻值积攒速度提升5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Cooldown (maximum V key energy) increased by 5%",
+    "exact_comment_source": "冷却时间(最大V键能量)增加5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;冷却时间(最大V键能量)增加5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Upgrade critical damage percentage",
+    "exact_comment_source": "升级暴击伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;升级暴击伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Card combo extra damage percentage",
+    "exact_comment_source": "卡牌连击额外伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;卡牌连击额外伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Twin Star ion cluster damage reduced: 5%",
+    "exact_comment_source": "双星离子团伤害降低:5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;双星离子团伤害降低:5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Damage increase ratio when attacking Bosses",
+    "exact_comment_source": "对Boss攻击增伤比率",
+    "method": "curated_parameter_comment",
+    "source": "0.05;对Boss攻击增伤比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Slow effect applied to enemies reduced by 5%",
+    "exact_comment_source": "对敌人造成减速效果降低5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;对敌人造成减速效果降低5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Fire rate increase %",
+    "exact_comment_source": "射速增加%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;射速增加%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Having Rei Ayanami or Asuka in the match grants 5% damage reduction",
+    "exact_comment_source": "局内拥有凌波零或者明日香5%减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.05;局内拥有凌波零或者明日香5%减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Demon Descent extra damage percentage in demon form level 2",
+    "exact_comment_source": "恶魔降临恶魔形态下额外伤害百分比2级",
+    "method": "curated_parameter_comment",
+    "source": "0.05;恶魔降临恶魔形态下额外伤害百分比2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Chance to draw 10 cheeses",
+    "exact_comment_source": "抽中10个奶酪的概率",
+    "method": "curated_parameter_comment",
+    "source": "0.05;抽中10个奶酪的概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Chance to draw wings",
+    "exact_comment_source": "抽中翅膀的概率",
+    "method": "curated_parameter_comment",
+    "source": "0.05;抽中翅膀的概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Attack damage increase ratio",
+    "exact_comment_source": "攻击增伤比率",
+    "method": "curated_parameter_comment",
+    "source": "0.05;攻击增伤比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Execution health threshold percentage",
+    "exact_comment_source": "斩杀判定血线百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;斩杀判定血线百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Invalid parameter (previously damage received by the mech pilot from attacks)",
+    "exact_comment_source": "无效参数（原为攻击机甲驾驶员受到的伤害参数）",
+    "method": "curated_parameter_comment",
+    "source": "0.05;无效参数（原为攻击机甲驾驶员受到的伤害参数）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Critical damage percentage",
+    "exact_comment_source": "暴击伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;暴击伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Critical damage percentage level 1",
+    "exact_comment_source": "暴击伤害百分比 1级",
+    "method": "curated_parameter_comment",
+    "source": "0.05;暴击伤害百分比 1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Maximum stacked damage value",
+    "exact_comment_source": "最大叠加伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "0.05;最大叠加伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Vermilion Bird damage reduction percentage",
+    "exact_comment_source": "朱雀减伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;朱雀减伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Reaper Awakening extra damage level 3",
+    "exact_comment_source": "死神觉醒额外伤害3级",
+    "method": "curated_parameter_comment",
+    "source": "0.05;死神觉醒额外伤害3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Annihilation Strike extra execution health percentage level 3",
+    "exact_comment_source": "湮灭一击额外斩杀血量百分比3级",
+    "method": "curated_parameter_comment",
+    "source": "0.05;湮灭一击额外斩杀血量百分比3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;White Tiger damage reduction percentage",
+    "exact_comment_source": "白虎减伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.05;白虎减伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Najirfa Starship electromagnetic pulse attack duration +5%",
+    "exact_comment_source": "纳吉尔法星舰电磁脉冲攻击持续时间+5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;纳吉尔法星舰电磁脉冲攻击持续时间+5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;End of Gods electromagnetic pulse attack duration +5%",
+    "exact_comment_source": "诸神终焉电磁脉冲攻击持续时间+5%",
+    "method": "curated_parameter_comment",
+    "source": "0.05;诸神终焉电磁脉冲攻击持续时间+5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Lightning attack interval (time before seeking the next monster to chain)",
+    "exact_comment_source": "闪电的攻击间隔(多久寻找下一个怪链接)",
+    "method": "curated_parameter_comment",
+    "source": "0.05;闪电的攻击间隔(多久寻找下一个怪链接)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Wrath of Thunder player damage ratio: maximum health * ratio",
+    "exact_comment_source": "雷霆之怒造成玩家伤害比列 最大生命值*比例",
+    "method": "curated_parameter_comment",
+    "source": "0.05;雷霆之怒造成玩家伤害比列 最大生命值*比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Dark Burst player damage ratio: maximum health * ratio",
+    "exact_comment_source": "黑暗爆发造成玩家伤害比列 最大生命值*比例",
+    "method": "curated_parameter_comment",
+    "source": "0.05;黑暗爆发造成玩家伤害比列 最大生命值*比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.06;Happy Farming level 2: revolver damage increased by 6% during the ultimate",
+    "exact_comment_source": "快乐刷图2级，大招期间左轮武器伤害提升6%",
+    "method": "curated_parameter_comment",
+    "source": "0.06;快乐刷图2级，大招期间左轮武器伤害提升6%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.07;//Transformation skill health loss needed to trigger normal -> stress state",
+    "exact_comment_source": "转换技 通常状态->应激状态扣多少血触发",
+    "method": "curated_parameter_comment",
+    "source": "0.07;//转换技 通常状态->应激状态扣多少血触发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Five-piece set: Ash Heir attack damage increased by 8%",
+    "exact_comment_source": "五件套,灭烬之嗣攻击伤害提升8%",
+    "method": "curated_parameter_comment",
+    "source": "0.08;五件套,灭烬之嗣攻击伤害提升8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Soul Lamp Storage increases all own damage percentage level 2",
+    "exact_comment_source": "冥灯贮魂增加自身所有输出百分比2级",
+    "method": "curated_parameter_comment",
+    "source": "0.08;冥灯贮魂增加自身所有输出百分比2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Four-piece set: damage increases every 2 seconds up to 8%",
+    "exact_comment_source": "四件套，每2秒提升伤害最大8%",
+    "method": "curated_parameter_comment",
+    "source": "0.08;四件套，每2秒提升伤害最大8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1; //Passive extra damage when the player carries “Yuan”",
+    "exact_comment_source": "玩家携带“元”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1; //玩家携带“元”被动额外增伤",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0.1; //Passive extra damage when the player equips “Boss Female Agent”",
+    "exact_comment_source": "玩家装备“boss女特工”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1; //玩家装备“boss女特工”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1; //Passive extra damage when the player equips “Yuan”",
+    "exact_comment_source": "玩家装备“元”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1; //玩家装备“元”被动额外增伤",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "0.1; //Passive extra damage when the player equips “Queen”",
+    "exact_comment_source": "玩家装备“女王”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1; //玩家装备“女王”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1; //Passive extra damage when the player equips “Poseidon”",
+    "exact_comment_source": "玩家装备“波塞冬”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1; //玩家装备“波塞冬”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.1; //Passive extra damage when the player equips “Empress”",
+    "exact_comment_source": "玩家装备“艳后”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1; //玩家装备“艳后”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.7;Evil spirit refraction damage",
+    "exact_comment_source": "邪魅折射伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.7;邪魅折射伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0; //Active skill extra damage ratio (synergy with “Queen”)",
+    "exact_comment_source": "主动技能额外增伤比例（联动“女王”）",
+    "method": "curated_parameter_comment",
+    "source": "0; //主动技能额外增伤比例（联动“女王”）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0; //Active skill extra damage ratio (synergy with “Empress”)",
+    "exact_comment_source": "主动技能额外增伤比例（联动“艳后”）",
+    "method": "curated_parameter_comment",
+    "source": "0; //主动技能额外增伤比例（联动“艳后”）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0; //Passive extra damage when the player equips “Boss Female Agent”",
+    "exact_comment_source": "玩家装备“boss女特工”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0; //玩家装备“boss女特工”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0; //Passive extra damage when the player equips “Queen”",
+    "exact_comment_source": "玩家装备“女王”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0; //玩家装备“女王”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0; //Passive extra damage when the player equips “Poseidon”",
+    "exact_comment_source": "玩家装备“波塞冬”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0; //玩家装备“波塞冬”被动额外增伤",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0; //Passive extra damage when the player equips “Empress”",
+    "exact_comment_source": "玩家装备“艳后”被动额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0; //玩家装备“艳后”被动额外增伤",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "0;Active skill extra damage ratio (synergy with “Queen”)",
+    "exact_comment_source": "主动技能额外增伤比例（联动“女王”）",
+    "method": "curated_parameter_comment",
+    "source": "0;主动技能额外增伤比例（联动“女王”）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.25;V skill mutation 2 (Disarm) weak point damage multiplier",
+    "exact_comment_source": "V技能异化2(缴械)弱点伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.25;V技能异化2(缴械)弱点伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;V skill mutation 1 (Hell) weak point damage multiplier",
+    "exact_comment_source": "V技能异化1(地狱)弱点伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.2;V技能异化1(地狱)弱点伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;V skill mutation 1 (Hell) weak point damage multiplier",
+    "exact_comment_source": "V技能异化1(地狱)弱点伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.5;V技能异化1(地狱)弱点伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.67;V skill mutation 2 (Disarm) weak point damage multiplier",
+    "exact_comment_source": "V技能异化2(缴械)弱点伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.67;V技能异化2(缴械)弱点伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Evil spirit refraction damage",
+    "exact_comment_source": "邪魅折射伤害",
+    "method": "curated_parameter_comment",
+    "source": "1;邪魅折射伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Dash damage height",
+    "exact_comment_source": "冲刺造成伤害的高",
+    "method": "curated_parameter_comment",
+    "source": "200;冲刺造成伤害的高",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200;Spike damage height",
+    "exact_comment_source": "刺造成伤害的高",
+    "method": "curated_parameter_comment",
+    "source": "200;刺造成伤害的高",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "30;Fortune skill maximum monsters transformed",
+    "exact_comment_source": "招财进宝变换怪物上限",
+    "method": "curated_parameter_comment",
+    "source": "30;招财进宝变换怪物上限",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "30;Fortune skill extra gold for Tower Defense kills",
+    "exact_comment_source": "招财进宝塔防击杀额外金币",
+    "method": "curated_parameter_comment",
+    "source": "30;招财进宝塔防击杀额外金币",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3; //Random buff: movement speed increase duration after killing monsters",
+    "exact_comment_source": "随机buff  杀怪 增加移速时间",
+    "method": "curated_parameter_comment",
+    "source": "3; //随机buff  杀怪 增加移速时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;Holy companion spirit size scale",
+    "exact_comment_source": "圣洁伴生灵大小缩放倍率",
+    "method": "curated_parameter_comment",
+    "source": "3;圣洁伴生灵大小缩放倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3;Evil companion spirit size scale",
+    "exact_comment_source": "邪魅伴生灵大小缩放倍率",
+    "method": "curated_parameter_comment",
+    "source": "3;邪魅伴生灵大小缩放倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "50;Evil spirit refraction chance",
+    "exact_comment_source": "邪魅折射几率",
+    "method": "curated_parameter_comment",
+    "source": "50;邪魅折射几率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "70;Evil spirit refraction chance",
+    "exact_comment_source": "邪魅折射几率",
+    "method": "curated_parameter_comment",
+    "source": "70;邪魅折射几率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "800;All-in Throw skill forward position",
+    "exact_comment_source": "乾坤一掷技能前方位置",
+    "method": "curated_parameter_comment",
+    "source": "800;乾坤一掷技能前方位置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Fortune skill forward position",
+    "exact_comment_source": "招财进宝技能前方位置",
+    "method": "curated_parameter_comment",
+    "source": "800;招财进宝技能前方位置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80;Spike damage width",
+    "exact_comment_source": "刺造成伤害的宽",
+    "method": "curated_parameter_comment",
+    "source": "80;刺造成伤害的宽",
+    "source_occurrences_in_v155": 2
+  }
+]

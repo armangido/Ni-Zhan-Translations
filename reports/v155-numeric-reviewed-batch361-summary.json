@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 49
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 49,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 49,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "e60e72e25b0fce2e691afc93f1f6100c8d605d348a151b0f5d969cb0655cd1eb",
+  "terms_in_lexicon": 56,
+  "top_comment_counts": {
+    "/** 血量低于该百分比时合体 */": 1,
+    ";;!!!变形切出刀动画的时长": 1,
+    "V小怪幕的攻击频率": 1,
+    "东皇太一摄像机位置横向偏移大小": 1,
+    "东皇钟小怪幕的攻击频率": 1,
+    "分支选择能量恢复进度条HUD屏幕位置X": 1,
+    "分支选择能量恢复进度条HUD屏幕位置Y": 1,
+    "双人载具2P玩家摄像机位置纵向偏移大小": 1,
+    "射日状态减伤 与常态减伤叠加": 1,
+    "杀戮威胁1级杀戮值临界值为60%": 1,
+    "杀戮威胁2级杀戮值临界值为60%": 1,
+    "杀戮威胁3级杀戮值临界值为60%": 1,
+    "格挡成功获得的buff时长(目前只有无敌)": 1,
+    "治疗满血时溢出治疗转护盾的比例（0~1）": 1,
+    "生命值低于这个值 百分比，别超过1.0": 1,
+    "自然消速度": 1,
+    "触发条件": 1,
+    "邪恶庇护合体状态减伤比例": 1,
+    "邪恶庇护触发条件": 1,
+    "飞雷神HUD特效可配置位置Y": 1
+  },
+  "total_source_occurrences": 49,
+  "version": "v155"
+}

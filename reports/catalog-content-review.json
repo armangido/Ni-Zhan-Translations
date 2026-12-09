@@ -1,0 +1,97 @@
+[
+  {
+    "english": "Players above this count",
+    "reason": "format_tokens",
+    "source": "%</font> 以上的玩家"
+  },
+  {
+    "english": "<S33 season>",
+    "reason": "format_tokens",
+    "source": "<S33赛季>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 50% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>5折买断</b></font></p>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 40% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>6折买断</b></font></p>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 30% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>7折买断</b></font></p>"
+  },
+  {
+    "english": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Buy Permanently at 10% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"center\"><font face=\"$simhei_bold\" size=\"14\" color=\"#3388a9\" letterSpacing=\"0.000000\" kerning=\"1\"><b>9折买断</b></font></p>"
+  },
+  {
+    "english": "<p align=\"left\"><font face=\"$simhei_bold\" size=\"14\" color=\"#ffcc52\" letterSpacing=\"0.000000\" kerning=\"1\"><b>10% Off</b></font></p>",
+    "reason": "format_tokens",
+    "source": "<p align=\"left\"><font face=\"$simhei_bold\" size=\"14\" color=\"#ffcc52\" letterSpacing=\"0.000000\" kerning=\"1\"><b>9折</b></font></p>"
+  },
+  {
+    "english": "<Press F1 for voting help>",
+    "reason": "format_tokens",
+    "source": "<投票帮助说明请按F1>"
+  },
+  {
+    "english": "<Season is coming to an end>",
+    "reason": "format_tokens",
+    "source": "<赛季即将结束>"
+  },
+  {
+    "english": "S17 Abyss Tower Defense Top 100",
+    "reason": "numbers",
+    "source": "S17深渊塔防百炼"
+  },
+  {
+    "english": "S19 Abyss Tower Defense Top 100",
+    "reason": "numbers",
+    "source": "S19深渊塔防百炼"
+  },
+  {
+    "english": "One of [Seaside Town\\Train Station\\Prison\\Factory No. 13\\Greece\\Industrial Park - Gray\\Mick City\\Pudong Town\\Rooftop] is selected randomly. 5v5, swap sides after four round wins on one side.<br>The faction with the most round wins advances. If tied, the faction with the ACE advances.",
+    "reason": "format_tokens",
+    "source": "【海滨小镇\\火车站\\监狱\\13号工厂\\希腊\\工业园-灰\\米克城\\浦东小镇\\楼顶】随机一张比赛图，5V5，单边胜利4回合后交换阵营<br>结束时胜利回合数多的阵营晋级，胜利回合数相同时ACE所在的阵营晋级"
+  },
+  {
+    "english": "One of [Aircraft Carrier\\Armory\\Maya Garden\\Cross-Sea Bridge\\Island Camp\\Damascus\\Market\\Resort] is selected randomly. 5v5, seven-minute match.<br>The faction with more kills wins and advances. If tied, the faction with the ACE advances.",
+    "reason": "format_tokens",
+    "source": "【航空母舰\\弹药库\\玛雅花园\\跨海大桥\\海岛营地\\大马士革\\集市\\度假村】随机一张比赛图，5V5，7分钟比赛时间<br>结束时人头数多的阵营胜利并晋级，人头数相同时ACE所在的阵营晋级。"
+  },
+  {
+    "english": "Save to: My Documents\\逆战\\录像",
+    "reason": "chinese_residual",
+    "source": "保存至：我的文档\\逆战\\录像"
+  },
+  {
+    "english": "Ranked Match <First Season>",
+    "reason": "format_tokens",
+    "source": "天梯赛<第一赛季>"
+  },
+  {
+    "english": "Recording location: My Documents\\逆战\\录像",
+    "reason": "chinese_residual",
+    "source": "录像位置：我的文档\\逆战\\录像"
+  },
+  {
+    "english": "Basic Battle Pass Package — 20% Off",
+    "reason": "format_tokens",
+    "source": "战令基础套餐    8折"
+  },
+  {
+    "english": "Deluxe Battle Pass Package — 40% Off",
+    "reason": "format_tokens",
+    "source": "战令豪华套餐    6折"
+  },
+  {
+    "english": "0 Icon 2",
+    "reason": "numbers",
+    "source": "挀0Icon2"
+  }
+]

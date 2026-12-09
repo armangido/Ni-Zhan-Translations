@@ -1,0 +1,86 @@
+[
+  {
+    "english": "Umbrella Maiden",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "伞姬",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transformation Hero Skin_Cool Dark Attribute",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "变身英雄换肤_冷艳暗属性",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Set Sail to Explore the Sea",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "启洋探海",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fan Maiden",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "扇姬",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Follow the Stars, Ride the Waves",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "指星踏浪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fallen Blade, Rider's Shadow",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "殒锋骑影",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Waves Across the Deep Sea",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "澜漫幽海",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lingxi in the Morning Light",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "翎栖晨曦",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Her crown of flowers never fades, and the morning light never dies. She rests in the first light of dawn, never to leave. Obtain transformation heroine Lingxi to complete this achievement.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "花冠不谢，晨光不熄——她栖于破晓的第一缕光里，从不离去。获得变身女英雄-翎曦后可达成。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Custom Skill - Concentrated Light",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "订制技能-凝光",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Custom Skill - Mystic Severance",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "订制技能-玄断",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghost King of the Demon City",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "魔都鬼王",
+    "source_occurrences_in_v155": 1
+  }
+]

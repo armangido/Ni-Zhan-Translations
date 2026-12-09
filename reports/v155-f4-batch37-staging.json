@@ -1,0 +1,45 @@
+{
+  "byte_exact_original_roundtrips": 405,
+  "catalog_cli_smoke_passed": true,
+  "comparison_with_batch36": {
+    "changed_files": 10,
+    "new_replacements": 50,
+    "other_changes": 0
+  },
+  "corrected_source_mappings": 48,
+  "corrected_source_occurrences": 50,
+  "coverage_sha256": "a148ea93f346256d7beeeb21f89de6a5ae3a04dfefed7af6b6718a94a07da41e",
+  "original_queue_accepted": 5923,
+  "original_queue_remaining": 13834,
+  "post_sync_verification": {
+    "copied_files_hash_checked": 404,
+    "packed_decoded_and_hashed": 200
+  },
+  "private_package_directory": "local/v155-f4-private-packed-batch37-20261127/",
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "simple_replacements": 122,
+      "total_replacements": 122
+    },
+    "TGame": {
+      "files": 196,
+      "simple_replacements": 40014,
+      "structured_mission_replacements": 306,
+      "structured_rank_replacements": 95,
+      "structured_skill_and_pet_replacements": 381,
+      "total_replacements": 40796
+    }
+  },
+  "schema": 1,
+  "scope": "reviewed formatting corrections and private staging, not installed",
+  "scope_limits": [
+    "Only reviewed mission, rank, skill and pet fields in their exact schemas are staged.",
+    "Other compound fields and binary UI resources remain untranslated.",
+    "Eight invalid F4 containers and two non-plaintext decoded files remain excluded.",
+    "No client files changed; in-game visual QA remains outstanding."
+  ],
+  "strict_format_holds_remaining": 143,
+  "tests_passed": 88,
+  "version": "v155"
+}

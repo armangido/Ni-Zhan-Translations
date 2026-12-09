@@ -1,0 +1,44 @@
+[
+  {
+    "english": "3. Data updates:<br>Server-wide leaderboard data refreshes daily at 05:00.<br>Each stage score is locked after that stage ends.<br>Historical stage data is retained after the season so players can review past challenges. <br><br>",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "3.数据更新：<br>每日 05:00 将刷新全服榜单数据；<br>每个阶段结束后，该阶段评分数据将锁定；<br>赛季结束后，将保留各阶段历史数据，支持玩家查询过往赛季挑战数据。 <br><br>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4. Viewing results:<br>Use the upper-left dropdown to view previous seasons points.<br>Select a stage button to view that stage result.<br>Select “Best” to view each BOSS highest challenge score, points and fastest time this season.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "4.查询路径：<br>玩家可以通过点击页面左上角下拉菜单切换查询往期赛季积分；<br>同时可以通过点击不同阶段按钮切换阶段查看对应阶段成绩；<br>选择 “最佳” 可查看本赛季各 BOSS 的最高挑战成绩，最高积分，最快用时。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hold right-click to deploy a Soul Hunt collector. On release, it falls into the target area, dealing area soul damage and launching nearby enemies while releasing a flame tide on the ground. The tide deals continuous soul damage and launches injured targets in range. Enemies killed during it become soul energy; more souls collected return more cooldown time when the skill ends.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "按住右键部署猎魂收集装置。松开后装置坠落至目标区域，对周围敌人造成范围魂伤并击飞，同时在地面释放焰潮。焰潮持续造成魂伤，持续期间击飞范围内的受伤目标。猎魂焰潮期间击杀的敌人将转化为灵魂能量。收集的灵魂越多，技能结束时返还的冷却时间越高。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The mechanical bear fires a particle shell forward (triggered by “;”). It continuously heals teammates along its path for $SkillTime$ seconds, restoring $SkillValue$ health per second.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机械熊将向前方发射一枚粒子炮弹（“；”触发），粒子炮弹具有治疗效果，将会持续治愈沿途队友$SkillTime$秒，每秒恢复$SkillValue$血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Abyssal Realm stage scoring records player performance against the designated BOSS available in each stage.<br>Challenge performance determines points and ranking; placement among all challengers is shown as the “result”.<br><br>",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "深渊秘境关卡评分将记录玩家对各阶段开放的指定BOSS的挑战表现；<br>根据挑战表现核算积分并进行排名，在全部挑战者中的排名体现为“成绩”。<br><br>",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This patent may produce gold weapons and other combat supplies, including:@@Gold Bayonet AK47@@Gold M95@@Gold Gatling@@Gold AR15",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "该专利有可能制造出黄金武器等多种战斗用品。包括：@@黄金刺刀AK47@@黄金M95@@黄金加特林@@黄金AR15",
+    "source_occurrences_in_v155": 1
+  }
+]

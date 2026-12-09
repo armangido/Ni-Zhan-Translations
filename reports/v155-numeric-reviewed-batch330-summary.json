@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 87
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 87,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 87,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "ac7c5eda3b87757457e05ec15dde2374400a493f0a60d2847d57157dad563b47",
+  "terms_in_lexicon": 95,
+  "top_comment_counts": {
+    "“坚韧”技能范围": 1,
+    "三段复仇之力命中弱点额外伤害倍率": 1,
+    "与玩家距离": 1,
+    "丘比特表现距离地面的最大高度(室外/棚顶高于此值的室内)": 1,
+    "东皇钟小怪幕距离人物的水平距离": 1,
+    "以中心点note点为中心,距离多少会开始推": 1,
+    "伤害体生命周期": 1,
+    "右键技能 锁链对应的射弹发射延迟（用于匹配动画）": 1,
+    "右键爆炸伤害(只打怪，Boss正常生效，排除死亡)": 1,
+    "复仇之力三段被动鲨鱼伤害半径": 1,
+    "太一虚影在小怪幕与V键联动后伤害范围扩大的持续时间": 1,
+    "恶魔形态下，右键攻击献祭目标引发爆炸的伤害": 1,
+    "技能生效期间增加伤害": 1,
+    "玄霜剑最远检测距离": 1,
+    "触手束缚 伤害半径": 1,
+    "认为玩家没有连续开火的时长(距离上次发射子弹)": 1,
+    "连4个陷阱时伤害倍率": 1,
+    "连5个陷阱时伤害倍率": 1,
+    "闪电链的最大伤害(对第一个怪造成的伤害)": 1,
+    "高级导弹伤害": 1
+  },
+  "total_source_occurrences": 87,
+  "version": "v155"
+}

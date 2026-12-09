@@ -1,0 +1,569 @@
+[
+  {
+    "english": "Ranged Damage +$num1$%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "远程伤害+$num1$%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Throw Grenades Continuously, 2 Grenades per Throw",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "连续投掷，每次可投掷2颗手雷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 10",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第10关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 11",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第11关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 13",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第13关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 16",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第16关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 21",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第21关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 26",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第26关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 28",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第28关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第2关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 31",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第31关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第3关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第4关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第5关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 6",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第6关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 7",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第7关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 8",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第8关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Secret Realm Stage 9",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关秘境第9关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "General Rejection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通用拒绝",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Activate Group Revival",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "释放群体重生",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Primary Weapon Attack Power During Respawn Invulnerability",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "重生无敌时间内增加主武器攻击力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Secondary Weapon Attack Power During Respawn Invulnerability",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "重生无敌时间内增加副武器攻击力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Attack Speed During Respawn Invulnerability",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "重生无敌时间内增加攻击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Movement Speed During Respawn Invulnerability",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "重生无敌时间内增加移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reset Materials",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "重置材料",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Quantum Magnetic Field",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "量子磁场",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Diamond 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "钻石1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Diamond 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "钻石2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Diamond 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "钻石3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Diamond 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "钻石4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Diamond 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "钻石5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Diamond Achievement Pack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "钻石成就礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "铂金1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "铂金2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "铂金3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "铂金4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "铂金5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lock Armament Charge for 5 Seconds, Preventing Decay",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "锁定武装聚能5秒，期间不衰减",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dodge CD",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "闪避CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtained in Stage Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "闯关模式中获得",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Body Armor + Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防弹衣+头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protective Gloves",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护手套",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protective Armor Level 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护衣1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protective Armor Level 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护衣2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protective Armor Level 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护衣3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protective Armor Level 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护衣4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protective Armor Level 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防护衣5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gas Mask",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防毒面具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blast-Resistant Armor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "防爆衣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Trap Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "陷阱增强",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Trap Transfer",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "陷阱转移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Lightning Arc Effect by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷弧效果提升$num1$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lightning Aura Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雷电光环组件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bronze 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "青铜1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bronze 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "青铜2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bronze 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "青铜3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bronze 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "青铜4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bronze 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "青铜5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bronze Warehouse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "青铜仓库",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bronze Achievement Pack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "青铜成就礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survive the Zombie Horde!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "面对海量僵尸，活下去！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shooting Range Rewards",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "靶场奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reserve",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "预备役",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Flight Guide",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "飞行指引",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Experience Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级经验卡",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rapidly fire crossbow bolts that can penetrate targets.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高速发射弩箭，弩箭可穿透目标。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Increase Soul Pressure Gain Rate by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "魂压获取速度增加$num1$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soul Pressure Gain Rate Increase (30%~100%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "魂压获取速度增加（30%~100%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gold Warehouse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黄金仓库",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gold Achievement Pack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黄金成就礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Iron 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑铁1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Iron 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑铁2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Iron 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑铁3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Iron 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑铁4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Iron 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑铁5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Iron Achievement Pack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑铁成就礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Iron Tier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黑铁级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "(6) Increase Tactical Attributes with the Corresponding Tag by Another 50%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（6）携带对应标签的战术属性再次提高50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "(6) Increase Maximum Armament Charge Stacks to 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（6）武装聚能上限提升至4层",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "(6) Armament Charge Duration +6 Seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "（6）武装聚能持续时间+6秒",
+    "source_occurrences_in_v155": 2
+  }
+]

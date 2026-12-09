@@ -1,0 +1,401 @@
+[
+  {
+    "english": "-100;-100 money",
+    "exact_comment_source": "-100的钱",
+    "method": "curated_parameter_comment",
+    "source": "-100;-100的钱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.03;One premium",
+    "exact_comment_source": "一个溢价",
+    "method": "curated_parameter_comment",
+    "source": "0.03;一个溢价",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05;Two premiums",
+    "exact_comment_source": "两个溢价",
+    "method": "curated_parameter_comment",
+    "source": "0.05;两个溢价",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08;Three premiums",
+    "exact_comment_source": "三个溢价",
+    "method": "curated_parameter_comment",
+    "source": "0.08;三个溢价",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.12;Three-piece set: maximum movement speed increase for multiple players is 12%",
+    "exact_comment_source": "三件套，多个人移速最大12%",
+    "method": "curated_parameter_comment",
+    "source": "0.12;三件套，多个人移速最大12%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Calm Mind level 1 consumes 20% of current kill value",
+    "exact_comment_source": "冷静头脑1级消耗当前杀戮值20%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;冷静头脑1级消耗当前杀戮值20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Calm Mind level 2 consumes 20% of current kill value",
+    "exact_comment_source": "冷静头脑2级消耗当前杀戮值20%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;冷静头脑2级消耗当前杀戮值20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Calm Mind level 3 consumes 20% of current kill value",
+    "exact_comment_source": "冷静头脑3级消耗当前杀戮值20%",
+    "method": "curated_parameter_comment",
+    "source": "0.15;冷静头脑3级消耗当前杀戮值20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Four premiums",
+    "exact_comment_source": "四个溢价",
+    "method": "curated_parameter_comment",
+    "source": "0.15;四个溢价",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Rapid Killing level 1 increases kill value gained by 50%",
+    "exact_comment_source": "急速杀戮1级获取杀戮值提升50%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;急速杀戮1级获取杀戮值提升50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Slow effect: amount reduced!!!!!!!",
+    "exact_comment_source": "减速效果，减少了多少！！！！！！！",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//减速效果，减少了多少！！！！！！！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Has Agent female operative",
+    "exact_comment_source": "拥有Agent女特工",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//拥有Agent女特工",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Angel Arrow trigger at level 1 consumes 50% of current kill value",
+    "exact_comment_source": "天使之箭触发1级消耗当前杀戮值的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;天使之箭触发1级消耗当前杀戮值的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Angel Arrow trigger at level 2 consumes 50% of current kill value",
+    "exact_comment_source": "天使之箭触发2级消耗当前杀戮值的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;天使之箭触发2级消耗当前杀戮值的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Angel Arrow trigger at level 3 consumes 50% of current kill value",
+    "exact_comment_source": "天使之箭触发3级消耗当前杀戮值的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;天使之箭触发3级消耗当前杀戮值的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Rapid Killing level 2 increases kill value gained by 50%",
+    "exact_comment_source": "急速杀戮2级获取杀戮值提升50%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;急速杀戮2级获取杀戮值提升50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Fish escape probability when fish count < EscapeThreshold",
+    "exact_comment_source": "鱼数<EscapeThreshold时的跑鱼概率",
+    "method": "curated_parameter_comment",
+    "source": "0.2;鱼数<EscapeThreshold时的跑鱼概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Slow ratio at 1 stack: 0 means no slow, 1 means 100% slow",
+    "exact_comment_source": "1层减速比率 0为不减速,1为减速100%",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//1层减速比率 0为不减速,1为减速100%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Gain a 30% increase at Buff5 economy",
+    "exact_comment_source": "Buff5经济时获得30%增幅",
+    "method": "curated_parameter_comment",
+    "source": "0.3;Buff5经济时获得30%增幅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Rapid Killing level 3 increases kill value gained by 50%",
+    "exact_comment_source": "急速杀戮3级获取杀戮值提升50%",
+    "method": "curated_parameter_comment",
+    "source": "0.3;急速杀戮3级获取杀戮值提升50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Has Poseidon character",
+    "exact_comment_source": "拥有波塞冬角色",
+    "method": "curated_parameter_comment",
+    "source": "0.3;拥有波塞冬角色",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Poison",
+    "exact_comment_source": "毒药",
+    "method": "curated_parameter_comment",
+    "source": "0.3;毒药",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.48;Sound",
+    "exact_comment_source": "声音",
+    "method": "curated_parameter_comment",
+    "source": "0.48;声音",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;\tFirst image is 3, second is wings",
+    "exact_comment_source": "第一张为3 第二张为翅膀",
+    "method": "curated_parameter_comment",
+    "source": "0.4;\t第一张为3 第二张为翅膀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4; \tFirst image is 5, second is wings",
+    "exact_comment_source": "第一张为5 第二张为翅膀",
+    "method": "curated_parameter_comment",
+    "source": "0.4; \t第一张为5 第二张为翅膀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;//Accumulated Lv1 water drops collected: HP bonus (%)",
+    "exact_comment_source": "累计拾取Lv1数量水珠：HP加成(%)",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//累计拾取Lv1数量水珠：HP加成(%)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;//Accumulated Lv1 water drops collected: normal attack power bonus (%)",
+    "exact_comment_source": "累计拾取Lv1数量水珠：普攻攻击力加成(%)",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//累计拾取Lv1数量水珠：普攻攻击力加成(%)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.50;HUD effect X coordinate indicating V key attack is available (left 0, right 1)",
+    "exact_comment_source": "V键攻击可以使用HUD特效X坐标(左0右1)",
+    "method": "curated_parameter_comment",
+    "source": "0.50;V键攻击可以使用HUD特效X坐标(左0右1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//31 stars, lightning ball trigger probability",
+    "exact_comment_source": "31星，雷电球触发概率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//31星，雷电球触发概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;31 stars, foxfire ball trigger probability",
+    "exact_comment_source": "31星，狐火球触发概率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;31星，狐火球触发概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Teleport (flight/dash) duration; speed is calculated dynamically from this value",
+    "exact_comment_source": "传送(飞行/冲刺)时间，根据此时间动态计算速度",
+    "method": "curated_parameter_comment",
+    "source": "0.5;传送(飞行/冲刺)时间，根据此时间动态计算速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Space Beast attack speed increase",
+    "exact_comment_source": "太空异兽增加攻速",
+    "method": "curated_parameter_comment",
+    "source": "0.5;太空异兽增加攻速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Cosine of half the maximum horizontal targeting deviation angle for the javelin",
+    "exact_comment_source": "投枪寻敌最大水平方向偏向角的一半的cos值",
+    "method": "curated_parameter_comment",
+    "source": "0.5;投枪寻敌最大水平方向偏向角的一半的cos值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Character bonus: additional Vengeance Power reduction per rifle normal attack",
+    "exact_comment_source": "角色加成步枪每次普攻额外减少的复仇之力",
+    "method": "curated_parameter_comment",
+    "source": "0.5;角色加成步枪每次普攻额外减少的复仇之力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Boomerang Combo count screen effect horizontal position as a screen fraction",
+    "exact_comment_source": "飞去来器Combo次数屏幕特效位置宽方向屏幕占比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;飞去来器Combo次数屏幕特效位置宽方向屏幕占比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Ultimate Hand Speed level 3: reload time after critical bullets end, 60%",
+    "exact_comment_source": "至极手速3级，暴击弹结束后，换弹时间的百分比60%",
+    "method": "curated_parameter_comment",
+    "source": "0.6;至极手速3级，暴击弹结束后，换弹时间的百分比60%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Boomerang Combo count screen effect vertical position as a screen fraction",
+    "exact_comment_source": "飞去来器Combo次数屏幕特效位置高方向屏幕占比",
+    "method": "curated_parameter_comment",
+    "source": "0.6;飞去来器Combo次数屏幕特效位置高方向屏幕占比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Fish escape probability when fish count >= EscapeThreshold",
+    "exact_comment_source": "鱼数>=EscapeThreshold时的跑鱼概率",
+    "method": "curated_parameter_comment",
+    "source": "0.6;鱼数>=EscapeThreshold时的跑鱼概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.75;Y position of the HUD effect indicating V key and right-click are available",
+    "exact_comment_source": "V键和右键可以使用的提示HUD特效的Y轴位置",
+    "method": "curated_parameter_comment",
+    "source": "0.75;V键和右键可以使用的提示HUD特效的Y轴位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.75;HUD effect Y coordinate indicating V key attack is available (top 0, bottom 1)",
+    "exact_comment_source": "V键攻击可以使用HUD特效Y坐标(上0下1)",
+    "method": "curated_parameter_comment",
+    "source": "0.75;V键攻击可以使用HUD特效Y坐标(上0下1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.75;Angel Arrow trigger threshold level 2: 0.5 is 50% of kill value",
+    "exact_comment_source": "天使之箭触发临界值2级0.5为杀戮值的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.75;天使之箭触发临界值2级0.5为杀戮值的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7; \tFirst image is 10, second is wings",
+    "exact_comment_source": "第一张为10 第二张为翅膀",
+    "method": "curated_parameter_comment",
+    "source": "0.7; \t第一张为10 第二张为翅膀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Angel Arrow trigger threshold level 3: 0.5 is 50% of kill value",
+    "exact_comment_source": "天使之箭触发临界值3级0.5为杀戮值的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.7;天使之箭触发临界值3级0.5为杀戮值的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Ultimate Hand Speed level 2: reload time after critical bullets end, 70%",
+    "exact_comment_source": "至极手速2级，暴击弹结束后，换弹时间的百分比70%",
+    "method": "curated_parameter_comment",
+    "source": "0.7;至极手速2级，暴击弹结束后，换弹时间的百分比70%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Dash side attachment closing animation duration (must not exceed dash duration)",
+    "exact_comment_source": "冲刺侧面挂件闭合动画时间（不要长于冲刺持续时长）",
+    "method": "curated_parameter_comment",
+    "source": "0.8;冲刺侧面挂件闭合动画时间（不要长于冲刺持续时长）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Angel Arrow trigger threshold level 1: 0.5 is 50% of kill value",
+    "exact_comment_source": "天使之箭触发临界值1级0.5为杀戮值的50%",
+    "method": "curated_parameter_comment",
+    "source": "0.8;天使之箭触发临界值1级0.5为杀戮值的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Ultimate Hand Speed level 1: reload time after critical bullets end, 80%",
+    "exact_comment_source": "至极手速1级，暴击弹结束后，换弹时间的百分比80%",
+    "method": "curated_parameter_comment",
+    "source": "0.8;至极手速1级，暴击弹结束后，换弹时间的百分比80%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9; \tFirst image is wings, second is 3",
+    "exact_comment_source": "第一张为翅膀 第二张为3",
+    "method": "curated_parameter_comment",
+    "source": "0.9; \t第一张为翅膀 第二张为3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.9; \tFirst image is wings, second is 5",
+    "exact_comment_source": "第一张为翅膀 第二张为5",
+    "method": "curated_parameter_comment",
+    "source": "0.9; \t第一张为翅膀 第二张为5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Energy consumed while moving airborne (consumed periodically, including ascent)",
+    "exact_comment_source": "移动滞空状态消耗能量值（每一定时间消耗，包含上升）",
+    "method": "curated_parameter_comment",
+    "source": "0;移动滞空状态消耗能量值（每一定时间消耗，包含上升）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Player camera position vertical offset when Queen of Jingjue switches to 3P view",
+    "exact_comment_source": "精绝女王切3P视角玩家摄像机位置纵向偏移大小",
+    "method": "curated_parameter_comment",
+    "source": "0;精绝女王切3P视角玩家摄像机位置纵向偏移大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;Set skill Firing phase duration; 0 means it will not interrupt",
+    "exact_comment_source": "设置技能Firing阶段持续时间，为0不会中断",
+    "method": "curated_parameter_comment",
+    "source": "0;设置技能Firing阶段持续时间，为0不会中断",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Queen of Jingjue wing size for non-Queen of Jingjue characters, state 1",
+    "exact_comment_source": "精绝女王翅膀非精绝女王角色大小 1状态",
+    "method": "curated_parameter_comment",
+    "source": "1.2;精绝女王翅膀非精绝女王角色大小 1状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.4;Queen of Jingjue normal wing size, state 2",
+    "exact_comment_source": "精绝女王常规时翅膀大小 2状态",
+    "method": "curated_parameter_comment",
+    "source": "1.4;精绝女王常规时翅膀大小 2状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.4;Queen of Jingjue wing size when equipped by Queen of Jingjue, state 2",
+    "exact_comment_source": "精绝女王翅膀装备精绝女王角色大小 2状态",
+    "method": "curated_parameter_comment",
+    "source": "1.4;精绝女王翅膀装备精绝女王角色大小 2状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Fallen Erosion level 1 angel form sacrifice explosion CD, in seconds",
+    "exact_comment_source": "堕落之蚀1级天使形态献祭爆炸的CD时间，单位秒",
+    "method": "curated_parameter_comment",
+    "source": "1.5;堕落之蚀1级天使形态献祭爆炸的CD时间，单位秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.6;Wing size when using a skill, state 3",
+    "exact_comment_source": "释放技能时翅膀的大小 3状态",
+    "method": "curated_parameter_comment",
+    "source": "1.6;释放技能时翅膀的大小 3状态",
+    "source_occurrences_in_v155": 1
+  }
+]

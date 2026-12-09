@@ -1,0 +1,23 @@
+{
+  "45星 T+6释放期间，每打出x发雷球就会为T+6主动技能减少1秒的冷却时间": "45 stars: during T+6 activation, every x lightning balls fired reduces T+6 active skill cooldown by 1 second",
+  "T+6释放期间，每打出5发光球就会为T+6主动技能减少1秒的冷却时间 45星": "During T+6 activation, every 5 light balls fired reduces T+6 active skill cooldown by 1 second, 45 stars",
+  "V技能强化子弹数量": "V skill enhanced bullet count",
+  "V键技能冲浪冲量": "V-key skill surfing impulse",
+  "一般为警示区延迟+伤害持续时间,特效时间长就多改点": "Usually warning area delay + damage duration; increase if effect lasts longer",
+  "乐技能3延迟,启动3.4组": "Le skill 3 delay, activate groups 3.4",
+  "乐技能3延迟,销毁1.3.4组": "Le skill 3 delay, destroy groups 1.3.4",
+  "乐技能3延迟出生3.4组时间": "Le skill 3 delayed spawn time for groups 3.4",
+  "乐技能3第一组速度": "Le skill 3 first group speed",
+  "乐技能3第二组速度": "Le skill 3 second group speed",
+  "二段V技能激光时长": "Second-stage V skill laser duration",
+  "伤害(几层就配几个": "Damage (configure one per stack",
+  "伤害比例 1为原始超出1的为增伤 (几层就配几个": "Damage ratio: 1 is original; values above 1 increase damage (configure one per stack",
+  "右键技能功能生效延迟(动画开始后经该秒数在中间节点触发服务器技能生效，须小于动画时长)": "Right-click skill effect delay (server skill takes effect at an intermediate node this many seconds after animation starts; must be shorter than animation duration)",
+  "右键技能动画时长(禁火窗口，暂用重刺动画WeaponStab占位，美术专属动画到位后调整)": "Right-click skill animation duration (fire lockout window; uses heavy thrust animation WeaponStab as placeholder until the dedicated animation is ready)",
+  "喷火器伤害（每0.2s结算1次）": "Flamethrower damage (applied every 0.2s, 1 time)",
+  "技能CD 3号机甲Q技能 极霜弹 大招技能以能量为准": "Skill CD for mech 3 Q skill Frost Shot; ultimate skill uses energy instead",
+  "极速技能比例（0-100随机数，触发技能的数字区间，0-40，40%）": "Rapid skill ratio (random number 0-100; range triggering skill 0-40, 40%)",
+  "每PerExtraMoneyTime次攻击额外获得的金钱倍率(国庆手链附带功能)": "Extra money multiplier every PerExtraMoneyTime attacks (National Day bracelet effect)",
+  "物资箱选择范围 BOSS选择身周X米外距离最近物资箱的对应位置作为技能释放位置 如身周X米外无物资箱可选择则在身周X米内选择最远的物资箱作为技能释放位置": "Supply crate selection range: BOSS uses the nearest crate beyond X meters as the skill cast position; if none exists beyond X meters, use the farthest crate within X meters",
+  "累计拾取Lv2数量水珠： 主动技能的“坚韧”buff血量阈值提升（%）": "Accumulated Lv2 water drops picked up: active skill “Tenacity” buff health threshold increase (%)"
+}

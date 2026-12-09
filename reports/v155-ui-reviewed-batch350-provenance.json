@@ -1,0 +1,646 @@
+[
+  {
+    "english": "10000 Season Tokens",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "10000赛季代币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000 Season Tokens",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "1000赛季代币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000 Season Tokens",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "2000赛季代币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2x Chest Drop Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "2倍宝箱掉落卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3x Chest Drop Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "3倍宝箱掉落卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000 Season Tokens",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "5000赛季代币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5x Chest Drop Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "5倍宝箱掉落卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8x Chest Drop Card",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "8倍宝箱掉落卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "BaseArmy Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "BaseArmy头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "BaseArmy Glasses",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "BaseArmy眼镜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "BaseArmy Glasses 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "BaseArmy眼镜2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "BaseArmy Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "BaseArmy腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "BaseArmy Belt 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "BaseArmy腰带2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "CoolMan Glasses 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "CoolMan眼镜1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "CoolMan Glasses 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "CoolMan眼镜2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "CoolMan Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "CoolMan腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "CoolMan Belt 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "CoolMan腰带2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DJMan02 Headscarf",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "DJMan02头巾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DJMan02 Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "DJMan02头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DJMan02 Glasses",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "DJMan02眼镜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DJMan02 Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "DJMan02腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DJMan02 Mask",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "DJMan02面罩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EN Hair",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "EN头发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EN Helmet 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "EN头盔1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EN Helmet 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "EN头盔2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EN Belt 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "EN腰带1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EN Belt 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "EN腰带2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EN Mask 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "EN面罩1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EN Mask 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "EN面罩2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "GhostArmy Upper Body",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "GhostArmy上身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "GhostArmy Hands",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "GhostArmy手部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "GhostArmy Glasses",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "GhostArmy眼镜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "GhostArmy Mask",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "GhostArmy面罩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lee Hair",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Lee头发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nicholas Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Nicholas头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nicholas Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Nicholas腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nicholas Mask",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Nicholas面罩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Press Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Press头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Press Glasses",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Press眼镜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Press Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Press腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Press Mask",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Press面罩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Racer Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Racer腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Racer Mask",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Racer面罩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Racer Mask 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Racer面罩2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Russian Night Vision Goggles",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Russian夜视仪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Russian Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Russian头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Russian Hood",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Russian头罩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Russian Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Russian腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Russian Belt 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Russian腰带2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Russian Mask",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Russian面罩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soldier Helmet 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Soldier头盔1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soldier Helmet 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Soldier头盔2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soldier Belt 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Soldier腰带1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soldier Belt 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Soldier腰带2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soldier Mask 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Soldier面罩1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soldier Mask 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Soldier面罩2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Variance Upper Body",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Variance上身",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Variance Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Variance头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Variance Hat",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Variance帽子",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Variance Hat 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Variance帽子2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Variance Hands",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Variance手部",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Variance Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Variance腰带",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 10",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 11",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片11",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 12",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片12",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 13",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片13",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 14",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片14",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 15",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片15",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 16",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片16",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 17",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片17",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 18",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片18",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 19",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片19",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 20",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片20",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 21",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片21",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 22",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片22",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 23",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片23",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 24",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片24",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 25",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片25",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 26",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片26",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 36",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片36",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 4",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 5",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 6",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片6",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 7",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片7",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 8",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片8",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragment 9",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "碎片9",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gift Pack 1",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "礼包1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gift Pack 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "礼包2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gift Pack 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "礼包3",
+    "source_occurrences_in_v155": 1
+  }
+]

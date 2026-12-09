@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 28
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 28,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 28,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "9f168b4405bbe5af573b0adccac989caffefe9d06a27dcaaccf237aea1ea483f",
+  "terms_in_lexicon": 32,
+  "top_comment_counts": {
+    "伤害间隔\t象腿践踏": 1,
+    "冻结时间": 1,
+    "冻结时间（裁决·霜寂射弹）": 1,
+    "双重星云CD冷却时间": 1,
+    "吸血持续时间": 1,
+    "在时间（明日香打怪含动画时间）": 1,
+    "在时间（碇真嗣打怪含动画时间）": 1,
+    "女特工技能释放左边飞镖时间": 1,
+    "存在时间（凌波零打怪含动画时间）": 1,
+    "存在时间（明日香打怪含动画时间）": 1,
+    "岩石墙的石化时间，单位s": 1,
+    "建木持续时间": 1,
+    "淡漠超然总持续时间": 1,
+    "激光间隔最小角度": 1,
+    "积累一个太一虚影需要的时间": 1,
+    "虚无技能持续时间": 1,
+    "长冥之灯魂灯额外持续时间2级": 1,
+    "食髓知味吃灵魂球额外增加移速持续时间2级": 1,
+    "食髓知味吃灵魂球额外增加移速持续时间3级": 1,
+    "麦哲伦CD时间": 1
+  },
+  "total_source_occurrences": 28,
+  "version": "v155"
+}

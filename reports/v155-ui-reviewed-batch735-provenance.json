@@ -1,0 +1,261 @@
+[
+  {
+    "english": "Sakura Skill Card - Powerful Marinade I",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·强效腌制I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Powerful Marinade II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·强效腌制II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Powerful Marinade III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·强效腌制III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Powerful Marinade IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·强效腌制IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Powerful Marinade V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·强效腌制V",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Sweet Tooth I",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·独爱甜食I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Sweet Tooth II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·独爱甜食II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Sweet Tooth III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·独爱甜食III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Sweet Tooth IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·独爱甜食IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Sweet Tooth V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·独爱甜食V",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Spicy Drink I",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·辣饮I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Spicy Drink II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·辣饮II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Spicy Drink III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·辣饮III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Spicy Drink IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·辣饮IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sakura Skill Card - Spicy Drink V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱花技能卡·辣饮V",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sweet Tooth - Academy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "独爱甜食·学院派",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sweet Tooth - Sakura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "独爱甜食·樱花",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Sweet Tooth - Advanced Sakura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "独爱甜食·高级樱花",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Spicy Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "辣饮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spicy Drink - Academy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "辣饮·学院派",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spicy Drink - Sakura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "辣饮·樱花",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Spicy Drink - Advanced Sakura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "辣饮·高级樱花",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Powerful Marinade I",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·强效腌制I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Powerful Marinade II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·强效腌制II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Powerful Marinade III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·强效腌制III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Powerful Marinade IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·强效腌制IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Powerful Marinade V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·强效腌制V",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Sweet Tooth I",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·独爱甜食I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Sweet Tooth II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·独爱甜食II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Sweet Tooth III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·独爱甜食III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Sweet Tooth IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·独爱甜食IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Sweet Tooth V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·独爱甜食V",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Spicy Drink I",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·辣饮I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Spicy Drink II",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·辣饮II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Spicy Drink III",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·辣饮III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Spicy Drink IV",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·辣饮IV",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced Sakura Skill Card - Spicy Drink V",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级樱花技能卡·辣饮V",
+    "source_occurrences_in_v155": 1
+  }
+]

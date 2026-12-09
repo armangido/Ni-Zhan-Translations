@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 82
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 82,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 82,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "a040726f5dd23e5c342bf1179bca7cdec2cc5a1b665c51b64a3adf68dbaecdd0",
+  "terms_in_lexicon": 82,
+  "top_comment_counts": {
+    "V技能变形时间": 1,
+    "分支选择能量值最大值(小数)": 1,
+    "分支选择能量值每秒恢复量(小数)": 1,
+    "塔防模式移速加成比例": 1,
+    "按V键武器从步枪切换到弓箭的时间": 1,
+    "步枪距离衰减系数": 1,
+    "石化持续时间": 1,
+    "砸地加速度": 1,
+    "砸地向前距离": 1,
+    "砸地能量消耗": 1,
+    "突进斩击的伤害衰减": 1,
+    "翅膀连携增伤2%": 1,
+    "血量区间下限": 1,
+    "被龙炸飞动量": 1,
+    "装备时间": 1,
+    "雪花特效值": 1,
+    "霰弹攻击一次增加能量": 1,
+    "飞行多久变速": 1,
+    "飞雷神重力缩放": 1,
+    "默认HP恢复值": 1
+  },
+  "total_source_occurrences": 82,
+  "version": "v155"
+}

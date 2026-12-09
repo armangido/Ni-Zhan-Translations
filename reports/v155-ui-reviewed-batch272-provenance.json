@@ -1,0 +1,177 @@
+[
+  {
+    "english": "(Crossover)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "(IP联动)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "(Seasons S7-S9)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "(S7-S9赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EVA Exclusive",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "EVA专属",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Power of EVA",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "EVA之力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Broadcast Panel]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[广播面板]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Room Recruitment]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[房间招募]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Emotes]",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "[表情动作]",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain from the Exchange Store. Collect 100 fragments to redeem the complete character.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "兑换商城内获得，集齐100个碎片可兑换完整角色",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Animated Bubble Emote Pack",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "动态气泡表情包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Respectable Opponent",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "可敬的对手",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Anniversary Emote Pack (Animated)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "周年表情包(动态)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Anniversary Emote Pack (Static)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "周年表情包(静态)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Team Butcher",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "团队屠夫",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Holy Crown Weapon List",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "圣冕武器列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hell's Messenger",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "地狱使者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Grand Marshal",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "大元帅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ultraman",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "奥特曼",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Embedding three cores outside a match slightly improves Epic set weapons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌三核时,史诗套武器有一定提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embedding one core outside a match slightly improves Epic set weapons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌单核时,史诗套武器有一定提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embedding two cores outside a match slightly improves Epic set weapons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌双核时,史诗套武器有一定提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Embedding four cores outside a match substantially improves Epic set weapons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "局外镶嵌四核时,史诗套武器有较大提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mountain and Sea Weapon List",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "山海武器列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dark Ruby",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幽暗红宝石",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Vermilion Bird",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "朱雀",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Black Tortoise",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "玄武",
+    "source_occurrences_in_v155": 2
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "english": "Bone-Eater Wakizashi",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "肋插",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bone-Eater Wakizashi (3 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "肋插（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Appearance Card - Tingyao",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回外观卡·庭谣",
+    "source_occurrences_in_v155": 1
+  }
+]

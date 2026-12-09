@@ -1,0 +1,856 @@
+[
+  {
+    "english": "Daily Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "日榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "No announcements",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暂无通告",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This Season's Ranked Combat Power",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "本赛季天梯赛战力数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Machine Gunner Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机枪手排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Machine Gun Fire Rate Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机枪提升射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Machine Gun Ammo Capacity by 100",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机枪载弹量提升100颗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mechanical Engine",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机械引擎",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mecha Battle All-Time High Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机甲对战历史最高得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mecha Battle Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机甲对战排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mecha War Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机甲战排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Total Experience Earned in Mecha War",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机甲战累计获得经验值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mecha Match",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "机甲赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Extreme Defense",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "极限防御",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Fire Rate After a Successful Block",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "格挡成功后射速提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Critical Chance After a Successful Block",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "格挡成功后暴击率提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Movement Speed After a Successful Block",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "格挡成功后移动速度提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Halve the Block Skill Cooldown,",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "格挡技能冷却缩短一半，",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chance to Petrify",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "概率石化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mode Disabled",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模式关闭",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mode Enabled",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模式启用",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Template A",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模板A",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Template B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模板B",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Template C",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模板C",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Template D",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模板D",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Template E",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模板E",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Template F",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "模板F",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Bullseye",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "正中靶心",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Regular Soldier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "正规兵",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apply Petrification to Bosses from the Front",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "正面对Boss施加石化效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weapon Damage +$num1$%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器伤害+$num1$%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Armament Damage by 10%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武装伤害提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Total Armament Damage Bonus by $num1$%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武装增伤总值提高$num1$%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Armament Damage Bonus",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武装增伤提高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Maximum Armament Charge Stacks to 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武装聚能上限提升至4层",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Extend Armament Charge Duration by 6 Seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武装聚能持续时间延长6秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Every 10 seconds, deal 1% damage to all players;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每10秒，对全员造成1%的伤害；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Every 5 seconds, gain 1 Armament Charge stack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每5秒获得1层武装聚能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each Armament Charge Stack Increases Armament Damage by 15%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每层武装聚能提升武装伤害15%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each Armament Charge Stack Increases Armament Damage by 5%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每层武装聚能提升武装伤害5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Critical Chance for Each Fallen Teammate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每死亡一个队友提升暴击率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After clearing 1 stage, award money",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每过1关，奖励金钱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After clearing 1 stage, permanently increase fire rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每过1关，永久增加开火射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After clearing 1 stage, permanently increase attack power",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每过1关，永久增加攻击力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After clearing 1 stage, permanently increase critical damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每过1关，永久增加暴击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After clearing 1 stage, permanently increase critical chance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每过1关，永久增加暴击率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After clearing 1 stage, permanently increase maximum health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每过1关，永久增加生命上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After clearing 1 stage, permanently increase movement speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每过1关，永久增加移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Poison Gas Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "毒气弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Venom Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "毒液雷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Permanent Attribute Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "永久强化属性",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reroll Materials",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "洗练材料",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Event Tips",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "活动Tips",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Game Missions",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "游戏任务",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Game Drop Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "游戏掉落宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Reduce Laser Cooldown to 0.5 Seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激光冷却时间缩短至0.5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate the Aura Fire Rate Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活光环射速的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate the Aura Critical Chance Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活光环暴击率的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate the Aura Movement Speed Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活光环移动速度的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate the Aura Automatic Health Recovery Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活光环自动回血的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Activate the Skill That Increases Aura Duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "激活增加光环持续时间的技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Smoke",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "烟雾",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Smoke Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "烟雾头盔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Popular",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "热门",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Incendiary Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "燃烧弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Headshot Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "爆头排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Explosive Bullets",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "爆炸子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Explosive Bow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "爆炸弓",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Explosive Pistol",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "爆炸手枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Agent Boots",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "特工靴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fury",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狂怒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Berserk Ring",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狂暴戒指",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sniper Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狙击手排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sniper Rifle Fire Rate Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狙击枪提升射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Sniper Rifle Ammo Capacity by 100",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狙击枪载弹量提升100颗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狩猎",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce Experience Required to Level Up in Hunting Grounds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场内升级所需经验减少",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds Honor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场荣誉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rose",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玫瑰",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rose Bracelet",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玫瑰手环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Maximum Health by 100",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生命值上限增加100",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survival Battle Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生存战排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Biological Detection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生物探测",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Electric Field",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "电场",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crazy Team Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "疯狂团队排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Total Kills in Crazy Team",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "疯狂团队累计杀敌数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum Warehouse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "白金仓库",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum Achievement Pack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "白金成就礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum Tier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "白金级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Warehouse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "白银仓库",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Achievement Pack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "白银成就礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After a brief charge, fire a small energy projectile.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "短暂蓄力后发射小型能量弹。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rare",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "稀有",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Revive Immediately",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "立刻复活",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Immediately Gain 1 Armament Charge Stack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "立即获得1层武装聚能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Competitive Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "竞技排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Total Kills in Competitive Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "竞技模式累计杀敌数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Total Headshots in Competitive Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "竞技模式累计爆头数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "System Warehouse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "系统仓库",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "System Recycling",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "系统回收",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Total Achievement Points Earned",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "累计获得的成就点数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Total Experience Earned",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "累计获得的经验值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ultimate Reward",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "终极奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Experience +2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "经验+2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Internet Cafe Missions",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "网吧任务",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Uncommon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "罕见",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apply Petrification to Bosses from Behind",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "背面对Boss施加石化效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce Energy Wave Cooldown to 3 Seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量波冷却时间缩短至3秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Automatic Money Gain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自动加钱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Automatic Revival",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自动复活",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Automatic Howitzer",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自动榴弹炮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Duel Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "英雄对决排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Total Kills in Hero Duel",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "英雄对决累计杀敌数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Mark Level When Obtained",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "获取后提升印记等级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain Discount Coupon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "获取折扣券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gain 1 Armament Charge Stack and Dash Forward",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "获得1层武装聚能，并快速向前突进",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Virtual Training Ground",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "虚拟训练场",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Health Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "血量提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enemy Lure Device",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "诱敌装置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bounty Missions",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "赏金任务",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rebirth Guide",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "转生指引",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reincarnation Shop",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回商店",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Close-Range Damage +$num1$%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "近程伤害+$num1$%",
+    "source_occurrences_in_v155": 1
+  }
+]

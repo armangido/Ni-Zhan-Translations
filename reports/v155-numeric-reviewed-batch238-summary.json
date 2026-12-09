@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 83
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 83,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 83,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "b4b59856b4e43f8c32e50c3b4017cd6452c5674d9191b7de8195c074a3bb9cbe",
+  "terms_in_lexicon": 83,
+  "top_comment_counts": {
+    "右键射击间隔": 1,
+    "地刺到达玩家的时间": 1,
+    "地面伤害盒的持续时间": 1,
+    "子弹击中后延迟销毁时间": 1,
+    "尾巴伤害倍率": 1,
+    "强制保留1点血量效果持续时间（秒）": 1,
+    "技能4每发激光发射间隔时间": 1,
+    "技能持续最小时间": 1,
+    "拾取小蓝瓶减少的复仇之力": 1,
+    "无人机攻击间隔": 1,
+    "激光等级升2级所需要的持续时长": 1,
+    "激光等级升3级所需要的持续时长": 1,
+    "火焰持续伤害检测时间": 1,
+    "玩偶出生间隔": 1,
+    "移速加成的最大值": 1,
+    "红色船锚攻击频率": 1,
+    "蓝色船锚攻击频率": 1,
+    "转换的护盾值倍数": 1,
+    "预警出现时间间隔": 1,
+    "飞雷神改变一次旋转的时间间隔": 1
+  },
+  "total_source_occurrences": 83,
+  "version": "v155"
+}

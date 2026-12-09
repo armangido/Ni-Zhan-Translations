@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 126
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 115,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 126,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "4ecee4ac1a9f27822b35eb7739b797e2329f18b1cc1176b7a1ad919ffbd670c8",
+  "terms_in_lexicon": 124,
+  "top_comment_counts": {
+    "V技能异化1(地狱)弱点伤害倍率": 2,
+    "V技能异化2(缴械)弱点伤害倍率": 2,
+    "beam连线终点位置高度调整 相对位置": 1,
+    "一个副手环0.5%增伤": 1,
+    "主动技能额外增伤比例（联动“女王”）": 2,
+    "主动技能额外增伤比例（联动“艳后”）": 2,
+    "仓库拥有1个联动角色,每层再加0.5%": 1,
+    "凌波零分身水平偏移": 1,
+    "水位预设开始减速高度（引擎里地面高度）": 1,
+    "玩家装备“boss女特工”被动额外增伤": 2,
+    "玩家装备“女王”被动额外增伤": 2,
+    "玩家装备“波塞冬”被动额外增伤": 2,
+    "玩家装备“艳后”被动额外增伤": 2,
+    "玩家装备前两个并且幻化“元”被动额外增伤": 2,
+    "电力值每20点增加的伤害比例1%": 1,
+    "碇真嗣分身水平偏移": 1,
+    "程序生成警示区及部分技能通用高度 绝对高度": 1,
+    "邪恶庇护 百分比回血效果(数组表示轮数)": 1,
+    "邪魅折射伤害": 2,
+    "邪魅折射几率": 2
+  },
+  "total_source_occurrences": 156,
+  "version": "v155"
+}

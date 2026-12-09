@@ -1,0 +1,191 @@
+[
+  {
+    "english": "50;Normal Flying Thunder God available count HUD vertical screen position in pixels",
+    "exact_comment_source": "普通飞雷神可用次数HUD位置长方向屏幕位置，像素值",
+    "method": "curated_parameter_comment",
+    "source": "50;普通飞雷神可用次数HUD位置长方向屏幕位置，像素值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Gain one Burning Sky Curse stack per X player critical damage",
+    "exact_comment_source": "玩家每拥有X点暴击伤害，提供一层焚天咒",
+    "method": "curated_parameter_comment",
+    "source": "50;玩家每拥有X点暴击伤害，提供一层焚天咒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Jingjue Queen 3P player camera horizontal position offset",
+    "exact_comment_source": "精绝女王切3P视角玩家摄像机位置横向偏移大小",
+    "method": "curated_parameter_comment",
+    "source": "50;精绝女王切3P视角玩家摄像机位置横向偏移大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Tiger monster search ray check Z-axis offset for origin and enemy coordinates",
+    "exact_comment_source": "老虎寻怪时起点坐标和敌人坐标射线检测Z轴偏移量",
+    "method": "curated_parameter_comment",
+    "source": "50;老虎寻怪时起点坐标和敌人坐标射线检测Z轴偏移量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "550;Donghuang Bell top position offset (used as twin dragon flight destination)",
+    "exact_comment_source": "东皇钟顶位置偏移(用作双龙飞行目的地)",
+    "method": "curated_parameter_comment",
+    "source": "550;东皇钟顶位置偏移(用作双龙飞行目的地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;45 stars, Fox Fireball count threshold fired during T+6",
+    "exact_comment_source": "45星，T+6期间每打出的狐火球数量阈值",
+    "method": "curated_parameter_comment",
+    "source": "5;45星，T+6期间每打出的狐火球数量阈值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Twin Star ion cluster secondary ion cluster spawn chance increase (integer):5%",
+    "exact_comment_source": "双星离子团产生次级离子团概率提升(整数):5%",
+    "method": "curated_parameter_comment",
+    "source": "5;双星离子团产生次级离子团概率提升(整数):5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Power restored by collecting Electrocution Ember from ground reduced by:5",
+    "exact_comment_source": "拾取地面上的感电余烬可以恢复电力值减少:5",
+    "method": "curated_parameter_comment",
+    "source": "5;拾取地面上的感电余烬可以恢复电力值减少:5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Duration (decimals such as 5.1 are unsupported)",
+    "exact_comment_source": "持续时间(不支持带小数的数，例如5.1)",
+    "method": "curated_parameter_comment",
+    "source": "5;持续时间(不支持带小数的数，例如5.1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Stealth/arc dash skill: mucus damage hitbox damage",
+    "exact_comment_source": "潜行/弧线冲刺 技能：粘液伤害盒伤害值",
+    "method": "curated_parameter_comment",
+    "source": "5;潜行/弧线冲刺 技能：粘液伤害盒伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Frost Sword synergy cooldown",
+    "exact_comment_source": "玄霜剑联动CD时间",
+    "method": "curated_parameter_comment",
+    "source": "5;玄霜剑联动CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Gain one Burning Sky Curse stack per X player armament damage increase",
+    "exact_comment_source": "玩家每拥有X点武装增伤，提供一层焚天咒",
+    "method": "curated_parameter_comment",
+    "source": "5;玩家每拥有X点武装增伤，提供一层焚天咒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Flying Thunder God lifetime, automatically destroyed after this time if no monster is hit",
+    "exact_comment_source": "飞雷神生命周期，未打中怪，这个时间后自动销毁",
+    "method": "curated_parameter_comment",
+    "source": "5;飞雷神生命周期，未打中怪，这个时间后自动销毁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Demon form explosion damage from left-click attack on Sacrifice target",
+    "exact_comment_source": "恶魔形态下，左键攻击献祭目标引发爆炸的伤害",
+    "method": "curated_parameter_comment",
+    "source": "6000;恶魔形态下，左键攻击献祭目标引发爆炸的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Rotational kinetic energy gained when right-click hits spinning top (energy added to top)",
+    "exact_comment_source": "右键击中陀螺增加的旋转动能（增加的陀螺的能量值）",
+    "method": "curated_parameter_comment",
+    "source": "60;//右键击中陀螺增加的旋转动能（增加的陀螺的能量值）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Three-tailed cat basic attack angle",
+    "exact_comment_source": "三尾猫普工角度",
+    "method": "curated_parameter_comment",
+    "source": "60;三尾猫普工角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Slow Debuff duration  charged arrow rain attack",
+    "exact_comment_source": "减速Debuff持续时间  蓄力箭雨攻击",
+    "method": "curated_parameter_comment",
+    "source": "6;减速Debuff持续时间  蓄力箭雨攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Safe armor hover height (forced descent above safe height)",
+    "exact_comment_source": "战甲可滞空的安全高度（超过安全高度会强制降低）",
+    "method": "curated_parameter_comment",
+    "source": "700;战甲可滞空的安全高度（超过安全高度会强制降低）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "700;Frost Sword AOE damage detection radius",
+    "exact_comment_source": "玄霜剑AOE伤害检测半径",
+    "method": "curated_parameter_comment",
+    "source": "700;玄霜剑AOE伤害检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "75;Enter hover state when detected Z-axis speed is below this value",
+    "exact_comment_source": "Z轴方向速度检测小于该值时切换为滞空状态",
+    "method": "curated_parameter_comment",
+    "source": "75;Z轴方向速度检测小于该值时切换为滞空状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;                                        // Pet does not move during this time when activating skill",
+    "exact_comment_source": "宠物释放技能时，这个时间内宠物不会移动",
+    "method": "curated_parameter_comment",
+    "source": "7;                                        // 宠物释放技能时，这个时间内宠物不会移动",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Right-click spear form skill cooldown increased by 7s (deprecated)",
+    "exact_comment_source": "右键长枪形态技能CD增加7s (废弃)",
+    "method": "curated_parameter_comment",
+    "source": "7;右键长枪形态技能CD增加7s (废弃)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "7;Chance per shot to produce a normal shell, 10 guarantees one",
+    "exact_comment_source": "每一发有多大概率出普通炮弹,10为必出",
+    "method": "curated_parameter_comment",
+    "source": "7;每一发有多大概率出普通炮弹,10为必出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;BOSS charge time (duration for water level to drain completely)",
+    "exact_comment_source": "BOSS蓄力时间（水位下降直至排干的时长）",
+    "method": "curated_parameter_comment",
+    "source": "8;BOSS蓄力时间（水位下降直至排干的时长）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Armor Break Debuff duration  charged arrow rain attack",
+    "exact_comment_source": "破甲Debuff持续时间  蓄力箭雨攻击",
+    "method": "curated_parameter_comment",
+    "source": "8;破甲Debuff持续时间  蓄力箭雨攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90;Chance to create a time rift, value 90 means 90%",
+    "exact_comment_source": "产生时间裂缝的概率，值为90即为90%",
+    "method": "curated_parameter_comment",
+    "source": "90;产生时间裂缝的概率，值为90即为90%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "9;Maximum little bat swarm count (less than NumMax)",
+    "exact_comment_source": "小蝙蝠群最大数量（小于NumMax的值）",
+    "method": "curated_parameter_comment",
+    "source": "9;小蝙蝠群最大数量（小于NumMax的值）",
+    "source_occurrences_in_v155": 1
+  }
+]

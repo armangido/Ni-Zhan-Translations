@@ -1,0 +1,1661 @@
+[
+  {
+    "english": "$NickName$ invited you to a clan match team. Check your mail!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$NickName$向你发出战队赛小队邀请，请到邮件中查看！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to allocate a dedicated server!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "DS服务器分配失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to purchase the GP item:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "GP商品购买失败：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to purchase the NZ Points item:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "NZ点商品购买失败：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NickName successfully purchased the following items:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "NickName成功购买如下道具：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NickName declined your friend request.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "NickName拒绝了您添加好友的请求",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Failed to join the ranked team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】加入排位组队失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Match found. Entering the match.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】匹配成功，正在进入比赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Matchmaking cancelled.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】匹配状态已取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Failed to cancel ready status.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】取消准备失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Failed to cancel matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】取消匹配失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Failed to start matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】开始比赛匹配失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are already matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您已经开始了比赛匹配",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You were removed from the team. You have returned to the ranked screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您已被踢出排位组队，现在回到普通排位赛界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are not currently matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您当前不是匹配状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Your military rank is too low to enter matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您的军衔等级太低，无法进入比赛匹配",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Other team members are still in a game. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您的组队中还有其他成员正在游戏中，请稍后再操作",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 The team leader disbanded the team. You have returned to the ranked screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】排位组队队长已解散小组，您现在回到普通排位赛界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Failed to start the ranked match.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】排位赛游戏开始失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Not all team members are ready. Matchmaking cannot start.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】组队成员未全部进入准备状态，无法进行匹配",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 The team is full. You cannot invite more members.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】组队排位赛人数已满，无法邀请其他成员",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 The team leader has left solo matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】队长已退出个人匹配",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 The team leader is in solo matchmaking. Please wait.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】队长正在个人匹配中，请稍后",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to remove the listing. Refresh the list and try again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "下架操作失败，需要刷新列表后重试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You cannot add yourself as a friend.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "不能添加自己为好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have been friends with player NickName for less than 7 days.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "与玩家NickName成为好友未达到7天",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have not joined a clan!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你未加入任何战队！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your level is too high or too low to enter this channel.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你的级别太高或太低，不能进入此频道",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to change nickname",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "修改昵称失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie PVP",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "僵尸PVP",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Switching too quickly. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "切换过快，请稍后再试。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to switch sides",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "切换阵营失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select a message to delete!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "删除前请先选择一条消息！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to delete the friend group",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "删除好友分组失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The protocol returned an invalid error code.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "协议返回了非法的错误码",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protocol error",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "协议错误",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to send",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "发送失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The shop's limited-time free event has started!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "商城限时免费活动已开启！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The shop's limited-time free event has ended!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "商城限时免费活动已结束！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to recycle the item!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "回收道具失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to join the channel due to a network problem.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "因为网络问题,加入频道失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Talent level:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "天赋等级：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invalid friend group name",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "好友分组命名非法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This friend group already exists.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "好友分组已经存在",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The maximum number of friend groups has been reached.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "好友分组数量已达上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to rename the friend group",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "好友分组重命名失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your friends list is full.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "好友数量已达上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Friends system message",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "好友系统消息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This friend has disabled follow requests.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "好友设置了拒绝追踪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The client is corrupted. Please download it again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "客户端已损坏，请重新下载",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Most damage dealt",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "对敌伤害最高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This player has blocked invitations from strangers.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "对方已开启禁止陌生人邀请",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This player is already on the blocklist.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "对方已经在黑名单中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lucky Range information",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "幸运靶场说明",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apply the current settings and exit?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "应用当前系统设置并退出吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are on the last page!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前为最后一页！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are on the first page!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前为首页！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The region-wide room search service is currently disabled!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前全区找房服务模块已禁用！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "There are no replay files in the current list.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前列表没有录像文件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked matches are currently disabled by the server!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前排位赛模块已被服务器禁用！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All dyeable parts in the current preset are locked and cannot be recolored.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前方案全部染色部位已锁定，无法重焕",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This feature is currently disabled by the server!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前模块已被服务器禁用！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "There are no saved items.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前没有商品存储",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The item price does not match the server price. Please try again later!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前该商品的价格和服务器价格不符，请稍后再试！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bounty matches are currently disabled by the server!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前赏金赛模块已被服务器禁用！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "There are no items in the current selection!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前选项无商品！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Replay saved successfully. View it in 【Inventory】.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "录像已保存成功，您可以到【仓库】查看录像",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The replay file is expired or corrupted!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "录像文件过期或损坏！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, failed to renew item 【PropName】 permanently!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "很遗憾，道具【PropName】续费成永久道具失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Restore default system settings?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "恢复默认系统设置吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Congratulations, NickName received the following items as gifts:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "恭喜NickName此次成功获赠了如下道具：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Congratulations on being promoted to $LevelName$",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "恭喜您晋升为$LevelName$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to use the item",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您使用该道具失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item used successfully",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已成功使用该道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Successfully recycled item 【PropName】",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已成功回收道具【PropName】",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your account has been cancelled. Select Confirm to exit the game!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已注销账号，请点击确定退出游戏！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are ready to start and cannot open the achievements screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经准备开始游戏，无法进入成就界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own this character permanently. No renewal is needed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经拥有该角色的永久版，不用续费！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have reached the purchase limit for this item. Renewal failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经达到该道具的限购次数，续费失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have been disconnected by a GM!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已被GM强制下线！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reconnect to your ranked match?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您是否要重新连接返回排位赛游戏？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Members of the team you are forming",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您正在组建的队伍成员列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are watching a replay. Exit?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您正在观看录像，确认退出吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have a rename card.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您没有更名卡道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough GP. Renewal failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的GP不足，续费失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough GP. Purchase failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的GP不足，购买失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough NZ Points. Renewal failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的NZ点不足，续费失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your inventory is full. Sell some items before accepting gifts!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的仓库已满，可先售出一些道具，再接收礼物！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your inventory is full. Sell some items before making a purchase!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的仓库已满，可先售出一些道具，再进行购买！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough available reputation. Renewal failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的可用声望不足，续费失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough available reputation. Purchase failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的可用声望不足，购买失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A friend sent you a gift. Check your gift box!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的好友赠送了礼物，赶紧去礼品盒中看看吧！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough Battle Pass coins. Purchase failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的战令币不足，购买失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough monthly vouchers. Renewal failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的月券不足，续费失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough monthly vouchers. Purchase failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的月券不足，购买失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your item 【PropName】 has been used up.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的道具【PropName】已消耗完",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your item 【PropName】 has expired and been removed.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的道具【PropName】已过期删除",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your item 【PropName】 was removed from the inventory because its durability ran out.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的道具【PropName】由于耐久值消耗完，已从当前仓库中删除",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Start the tutorial now?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您确定现在要进入新手教学吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Delete this replay file?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您确定要删除这个录像文件吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Delete all replay files?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您确定要清空所有录像文件吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "That nickname is already in use. Please enter another.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您输入的昵称已经有人使用，请重新输入",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The nickname is shorter than 4 characters. Please enter another.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您输入的昵称长度小于4，请重新输入",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "That nickname is too long. Please enter another.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您输入的昵称长度过长，请重新输入",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have invited this friend too frequently. Please try again in 30 seconds!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您邀请同一好友的信息过于频繁，请30秒后再尝试邀请!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have been demoted to $LevelName$. Keep trying!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您降级为$LevelName$，请再接再厉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nickname changed successfully",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "成功修改昵称",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clan management",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "战队管理",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Room list",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "房间列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, this item does not exist!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，商品不存在！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, the validity period for this item price is invalid!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，商品价格对应有效期无效！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, this item is no longer available!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，商品已经下架！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, this item is sold out!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，商品已经售完！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, you do not have permission to purchase this!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，您没有购买权限！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, you do not have enough funds!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，支付钱不足！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, this item cannot be gifted!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，此商品不能进行赠送！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This item cannot be previewed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，此商品不能进行预览！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The system is busy. Please try purchasing later!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，系统忙，请稍候购买！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, the item has expired and been destroyed. Please buy it again!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，续费的道具已过期销毁，请重新购买！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, the repair failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，维修失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Please select a payment method!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，请选择支付方式！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, the purchase request timed out!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，购买处理超时！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, the purchase failed.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，购买失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, your cart is empty!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，购物车中没有商品！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The selected default gift character is invalid. Please choose again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "指定的默认赠送角色有误，请重新选择",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to receive",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "接收失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Newly unlocked parts have no color. Use Recolor to dye them.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "新部位解锁后为空，没有任何颜色，可通过重焕为其染色",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use now?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否现在使用？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Remove this team member?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否确定删除该队员？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Equip this accessory?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否装备该挂件？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Set as the default character?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否设为默认角色？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Purchase all items in the cart?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "是否购买购物车中的全部商品！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nickname cannot be empty",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "昵称不能为空",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nickname available",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "昵称可用",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The nickname or QQ number is incorrect. Player not found.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "昵称或QQ号错误，查询不到目标玩家",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The nickname contains spaces. Please enter another.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "昵称有空格，请重新输入",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Final kill",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "最终杀敌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Some players are not ready. The game cannot start.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "有玩家尚未准备，无法开始游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Server list",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Server name",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器名称",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The server request timed out. Please try again later!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器处理超时，请稍后再进行操作！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The server is busy. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器忙，请稍后再试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Server load",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器负载",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Disconnected because the server timed out",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器超时连接断开",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Server error. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务端出错，请稍后重试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The server is full. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务端爆满，请稍后再试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The secondary password is still enabled",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "未关闭二级密码",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Disconnected for an unknown reason",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "未知原因，断开连接",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to retrieve valid data",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "未能获取到有效数据",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to retrieve the server response",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "未能获取到服务器回包数据",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Most kills",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "杀敌排名第一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This room does not allow players to join in progress!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "此房间不允许中途加入！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This accessory cannot be equipped by your current character. Please choose another.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "此挂件不能装备到您当前的角色，请重新选择",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Friend request sent successfully",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "添加好友请求发送成功",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Add to blocklist",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "添加黑名单",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The game has ended",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "游戏已结束",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The servers are shutting down for maintenance. Check the official website for reopening information.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "游戏需要停服维护，开服时间请关注官网公告",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "First kill",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "率先杀敌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName is not on your friends list.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName不在好友列表中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName agreed to gift the item.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName同意赠送道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName is blocked. Remove them from the blocklist before adding them as a friend.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName在黑名单中，请删除后再添加为好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName has removed you from their friends list.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName已与您解除好友关系",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName is already on your friends list.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName已经在好友列表中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName declined your invitation to play.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName拒绝与您一同游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName declined to gift the item.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName拒绝赠送道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName is not online.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName没有登陆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Player NickName invited you to play.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "玩家NickName邀请您一同游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Disconnected because login timed out",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "登录超时，断开连接",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apply the current system settings?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确定应用当前系统设置吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "End the weapon trial?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确定结束试枪吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Exit the game?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确定退出游戏？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Remove this friend?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认删除该好友吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Add player NickName to the blocklist? You can manage them in the blocklist.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认将玩家NickName列入黑名单吗？您可以在黑名单中管理TA",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Add this friend to the blocklist? You can manage them in the blocklist.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认将该好友列入黑名单吗？您可以在黑名单中管理TA",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Add this friend?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认添加好友吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Exit the mission?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "确认退出任务？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Match ban details",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "禁赛说明",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You were away too long and have been removed from the match.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "离开对局时间过长，您已被踢出对局",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Abnormal game data was detected. The client will close shortly.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "系统检测到您的游戏数据异常，客户端即将关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The renewal price does not match the server price. Please try again later!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "续费商品价格与服务器价格不符，请稍后再试！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Renewal failed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "续费失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Renewal successful!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "续费成功！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Network connection lost",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "网络连接断开",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to retrieve the friends ranked leaderboard!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "获取好友排位赛排行榜失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to retrieve the teammates' ranked leaderboard!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "获取战友排位赛排行榜失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to retrieve the server list",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "获取服务器列表失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The item you want to remove has already sold.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "要下架的商品已经售出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This character nickname is unavailable. Please try another.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "角色昵称内容不可用，请换一个试试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unlock level",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "解锁等级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unlock part",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "解锁部位",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The try-on slots are full. Save this appearance?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "试穿栏已满，是否保存形象？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The purchase limit for $Name$ has been reached!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该商品$Name$已达到限购次数！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This item cannot be purchased through the cart. Please buy it separately!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该商品不能用购物车购买，请单独购买！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This friend does not exist.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该好友不存在",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have been friends with this player for less than 7 days. You cannot request or send gifts!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该玩家成为您的好友未超过7天，不能进行索取或赠送！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This player has hidden this page.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该玩家隐藏了该页面，无法查看",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This item cannot be repaired!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该道具不能进行维修！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This item is at full durability and does not need repair!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该道具耐久度是满的，不需要维修！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This setting cannot be changed",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该项设置不能被修改",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select a replay file to delete.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请先选择您要删除的录像文件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select a replay file to play.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请先选择您要播放的录像文件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Please accept the account cancellation agreement.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请同意账号注销协议",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enter a name",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请输入名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select a friend before removing them.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请选中好友之后再进行删除好友操作",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select a loadout to equip the item.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请选择背包进行装备",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Account does not exist",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "账号不存在",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The cart contains an item that does not exist!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "购物车中放入了不存在的商品！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your cart is empty!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "购物车内无商品！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The cart is full. Please complete your purchase!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "购物车已满，请购买！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resource package: download failed due to a network error. Please download again!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "资源分包：因网络原因下载失败，请重新下载！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resource package: unknown error:$ErrorCode$",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "资源分包：未知错误:$ErrorCode$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resource package: abnormal data detected and initialization failed. Please restart the client!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "资源分包：检测到数据异常，初始化失败,请重启客户端！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resource package: abnormal data detected. Please close other clients that are downloading.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "资源分包：检测到数据异常，请关闭其他正在下载的客户端。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The player blocklist is full.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "超过玩家黑名单数量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You cannot remove friends during cross-server matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "跨服匹配不能删除好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You cannot view profiles during cross-server matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "跨服匹配不能查看个人信息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You cannot add friends during cross-server matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "跨服匹配不能添加好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Not supported in cross-server mode",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "跨服模式不支持",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The nickname contains a restricted word. Please enter another.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "输入昵称含有敏感词，请重新输入",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to connect to the dedicated server. Resource files are invalid; please download them again!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "连接DS服务器失败，资源文件错误，请重新下载！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Connection closed",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "连接关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to initialize the connection",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "连接初始化失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to connect to the server!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "连接服务器失败！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to connect to the server. The system may be busy; please try again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "连接服务器失败！可能由于系统忙，请重试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Connection to the server timed out",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "连接服务器超时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invite to a ranked match",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "邀请参加排位赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are invited to join a ranked team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "邀请您加入排位赛组队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are invited to join this clan match team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "邀请您加入该战队赛小队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Random map",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "随机地图",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, the server is full. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "非常抱歉，服务器现在已经爆满，请稍后再试。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invalid protocol ID",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "非法的协议ID",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Items in the preview reserve cannot be purchased through the cart!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "预览储备框中商品不能用购物车购买！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Channel list",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "频道列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Channel name",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "频道名称",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Channel load",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "频道负载",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The mouse wheel cannot be bound to this action.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "鼠标滚轮不能设置在此功能键上",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "（Creating team）",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "（小队创建中）",
+    "source_occurrences_in_v155": 1
+  }
+]

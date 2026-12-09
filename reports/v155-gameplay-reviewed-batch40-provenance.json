@@ -1,0 +1,254 @@
+[
+  {
+    "english": "0.2f; QTE icon height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.2f; QTE图标高度",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0.8f;// grenade firing interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.8f;//榴弹的发射间隔",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "100.0f; damage volume width",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100.0f;伤害体宽",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "100.0f; damage volume height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100.0f;伤害体高",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "120.0f; damage volume length",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "120.0f;伤害体长",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "150.0f; damage volume length",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150.0f;伤害体长",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "200.0f; damage volume height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200.0f;伤害体高",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "80.0f; damage volume width",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "80.0f;伤害体宽",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "ENBDT_LifeSpan; buff destruction type",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "ENBDT_LifeSpan;buff销毁类型",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD24BossHoriRobo_AICmd_Action_Attack1; basic drill attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossHoriRobo_AICmd_Action_Attack1;钻头普攻",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD24BossHoriRobo_AICmd_Action_Attack2; shovel ground sweep",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossHoriRobo_AICmd_Action_Attack2;铲子刮地",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "TGAD29BossTideQueen_AICmd_Action_Rush; wave-riding charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossTideQueen_AICmd_Action_Rush;踏浪冲刺",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "TGAD30BossDreamweaver_AICmd_Action_Beam; nightmare beam",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30BossDreamweaver_AICmd_Action_Beam;梦魇射线",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD30BossDreamweaver_AICmd_Action_Blink; blink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30BossDreamweaver_AICmd_Action_Blink;闪现",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "TGAD30Boss_SpiderFlyer_AICmd_HuntNet;// hunting web",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderFlyer_AICmd_HuntNet;//狩猎蛛网",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "TGAD30Boss_SpiderFlyer_AICmd_Jump;// demon spider leap",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderFlyer_AICmd_Jump;//魔蛛飞跃",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "TGAD30Boss_SpiderFlyer_AICmd_Melee;// spider claw attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderFlyer_AICmd_Melee;//蜘蛛爪击",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "TGAD30Boss_SpiderFlyer_AICmd_Shock;// demon spider charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderFlyer_AICmd_Shock;//魔蛛冲撞",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "TGAD34BossLionDance_AICmd_Action_Biting; consecutive bites",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD34BossLionDance_AICmd_Action_Biting;连续撕咬",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD34BossLionDance_AICmd_Action_Breat; charging breath attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD34BossLionDance_AICmd_Action_Breat;冲刺吐息",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "TGAD36BossArbiterTank_AICmd_Action_Dash; tank charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossArbiterTank_AICmd_Action_Dash;战车冲刺",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TGAD38BossDispatcher_AICmd_Action_Sweep; consecutive sweeps",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossDispatcher_AICmd_Action_Sweep;连续横扫",
+    "source_occurrences_in_v155": 24
+  },
+  {
+    "english": "TGAD40BossKali_AICmd_Action_Fire; skill 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKali_AICmd_Action_Fire;技能2",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD40BossKali_AICmd_Action_HeadHit; skill 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKali_AICmd_Action_HeadHit;技能3",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "TGAD40BossKali_AICmd_Action_Jab; skill 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKali_AICmd_Action_Jab;技能4",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD40BossKali_AICmd_Action_Sword; skill 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKali_AICmd_Action_Sword;技能1",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD40BossKnight_AICmd_Action_Dash; dash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKnight_AICmd_Action_Dash;冲刺",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "TGAD40BossKnight_AICmd_Action_SyncCombo; synchronized combo slash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD40BossKnight_AICmd_Action_SyncCombo;同步连斩",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "false; disallow boss use",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;不允许boss使用",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "false; enable server validation of firing intervals",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;是否开启服务器对开火间隔的校验",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "true;// enable validation of reported key parameters",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;//是否开启关键参数上报校验",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "true;// enable server validation of firing intervals",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;//是否开启服务器对开火间隔的校验",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "true; allow boss use",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;允许boss使用",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "true; enable validation of reported key parameters",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;是否开启关键参数上报校验",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "true; enable color change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;是否开启变色功能",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "true; enable server validation of firing intervals",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;是否开启服务器对开火间隔的校验",
+    "source_occurrences_in_v155": 6
+  }
+]

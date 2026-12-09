@@ -1,0 +1,128 @@
+[
+  {
+    "english": "After devouring Moon Palace Jade Rabbit, season emblem drops and movement speed increase by varying amounts",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬广寒玉兔后，赛季徽记掉落和移速不同程度的加强",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Devour Battle Wings to gain its skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬战斗神翼后，可获得其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After devouring Battle Wings, extra damage increases by varying amounts",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬战斗神翼后，额外伤害不同程度的加强",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Devour Loki to inherit its skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬洛姬后可继承其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Devour Sacred Kun Relic to inherit its skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬至宝圣鲲后，可继承其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Devour Sacred Kun Relic to gain its skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬至宝圣鲲后，可获得其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After devouring Earthbreaker Divine Ox, the trap slot limit increases and death wait time decreases by varying amounts",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬辟地神牛后，陷阱格子上限提升，死亡等待时间不同程度的减少",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Vivian - Angel's Kiss, with a slight damage increase",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天使之吻薇薇安的所有技能效果，并略微提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Yuan to inherit their skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化“元”后可继承其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Graceful Dancer Adai to inherit their skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化曼妙舞姬阿黛后可继承其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Graceful Dancer Adai to inherit their skills and strengthen some skill effects",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化曼妙舞姬阿黛后可继承其技能，并提升部分技能强度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Sweetheart Singer Mengzi to inherit their skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化甜心主唱萌子后可继承其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Sweetheart Singer Mengzi to inherit their skills and strengthen some skill effects",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化甜心主唱萌子后可继承其技能，并提升部分技能强度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Rap Godfather Craig to inherit their skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化说唱教父克雷格后可继承其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transform into Rap Godfather Craig to inherit their skills and strengthen some skill effects",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化说唱教父克雷格后可继承其技能，并提升部分技能强度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skills of Dwarf Star Maka",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "矮星人玛卡的所有技能",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All skill effects of Rega - Dawn of Judgment, with a slight damage increase",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "破晓断罪雷加的所有技能效果，并略微提升伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All skill effects of Camilla - Black Stocking Arbiter, with a slight damage increase",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "黑丝仲裁卡蜜拉的所有技能效果，并略微提升伤害",
+    "source_occurrences_in_v155": 1
+  }
+]

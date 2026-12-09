@@ -1,0 +1,184 @@
+[
+  {
+    "english": "TGAD24BossHoriRobo_AICmd_Action_ShotFlameBomb;Rapid Fireballs",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossHoriRobo_AICmd_Action_ShotFlameBomb;火焰弹连射",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD24BossHoriRobo_AICmd_Action_SteamSpray;Steam Spray",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD24BossHoriRobo_AICmd_Action_SteamSpray;蒸汽喷射",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD27BossThunderAngel_AICmd_Action_LoadRay;Skill 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD27BossThunderAngel_AICmd_Action_LoadRay;技能5",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "TGAD28BossWaniGeneral_AICmd_Action_ChainAttack;Chain Combo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossWaniGeneral_AICmd_Action_ChainAttack;铁索连击",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "TGAD28BossWaniGeneral_AICmd_Action_HexagramRush;Chainsaw Rush",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossWaniGeneral_AICmd_Action_HexagramRush;电锯冲刺",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD28BossWaniGeneral_AICmd_Action_JavelinAttack;Rapid Javelin Throws",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossWaniGeneral_AICmd_Action_JavelinAttack;标枪连射",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD28BossWaniGeneral_AICmd_Action_JumpAttack;Jumping Slash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossWaniGeneral_AICmd_Action_JumpAttack;跳跃劈砍",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "TGAD28BossWaniGeneral_AICmd_Action_TrampleRoar;Trampling Roar",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD28BossWaniGeneral_AICmd_Action_TrampleRoar;践踏怒吼",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD29BossCaptain_AICmd_Action_LiquidScattering;Skill 8_Scattering Liquid Projectile",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossCaptain_AICmd_Action_LiquidScattering;技能8_开花液弹",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "TGAD29BossCaptain_AICmd_Action_PursuitCombo;Skill 6_Consecutive Pursuit Dashes",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD29BossCaptain_AICmd_Action_PursuitCombo;技能6_连续位移追击",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD30Boss_BrokenGiant_AICmd_Action_Combination;//Consecutive Shock Strikes",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_BrokenGiant_AICmd_Action_Combination;//连环震击",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "TGAD30Boss_BrokenGiant_AICmd_Action_GroundPrickle;//Ground Spikes and Flying Stones",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_BrokenGiant_AICmd_Action_GroundPrickle;//地刺飞石",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD30Boss_BrokenGiant_AICmd_Action_Sowing;//Demon Flower Seeds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_BrokenGiant_AICmd_Action_Sowing;//魔花之种",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD31BossDoubleSword_AICmd_Action_JumpAttack;Skill 4 Jumping Slash",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31BossDoubleSword_AICmd_Action_JumpAttack;技能4跳跃斩击",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "TGAD31Boss_GiantComputer_Arm_AICmd_Thumping;//Consecutive Pounds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_GiantComputer_Arm_AICmd_Thumping;//连续捶打",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "TGAD32BossMoonGuardianII_AICmd_Action_MoonlightSickle;Skill 11_Spinning Moonlight Scythe",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardianII_AICmd_Action_MoonlightSickle;技能11_回旋月光镰",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "TGAD32BossMoonGuardian_AICmd_Action_SickleAssault;Skill 5_Flying Scythe Assault",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardian_AICmd_Action_SickleAssault;技能5_飞镰突袭",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "TGAD32BossMoonGuardian_AICmd_Action_WindChase;Skill 3_Whirlwind Pursuit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossMoonGuardian_AICmd_Action_WindChase;技能3_旋风追击",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "TGAD32BossSunGuardian_AICmd_Action_ArrowsRain;Arrow Rain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossSunGuardian_AICmd_Action_ArrowsRain;箭雨",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD32BossSunGuardian_AICmd_Action_Barrage;Rapid Flame Blasts",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossSunGuardian_AICmd_Action_Barrage;炎爆连射",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD32BossSunGuardian_AICmd_Action_JumpAttack;Side-Jump Flame Spear",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossSunGuardian_AICmd_Action_JumpAttack;侧跳炎枪",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD32BossSunGuardian_AICmd_Action_JumpAttack_SP;Side-Jump Flame Spear SP",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD32BossSunGuardian_AICmd_Action_JumpAttack_SP;侧跳炎枪SP",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD34BossLionDance_AICmd_Action_Skyfall;Auspicious Beast Descends",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD34BossLionDance_AICmd_Action_Skyfall;天降瑞兽",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD34BossLionDance_AICmd_Action_SpitTreasure;Golden Lion Spits Treasure",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD34BossLionDance_AICmd_Action_SpitTreasure;金狮吐宝",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD36BossIceSupervisor_AICmd_Action_Whip;Surrounding Whip Strikes",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD36BossIceSupervisor_AICmd_Action_Whip;周身鞭挞",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "TGAD38BossDispatcher_AICmd_Action_HomeRun;//Home Run",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD38BossDispatcher_AICmd_Action_HomeRun;//全垒打",
+    "source_occurrences_in_v155": 12
+  }
+]

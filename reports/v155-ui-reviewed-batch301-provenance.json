@@ -1,0 +1,541 @@
+[
+  {
+    "english": "+2 Clan City",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "+2 战队城市",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "+3 Clan City",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "+3 战队城市",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "+30 Clan City",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "+30 战队城市",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "FAMAS and Changfeng Sniper",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "FAMAS和长风狙击",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rod of God",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上帝之杖",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nine Peaks Bedrock",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "九岳磐岩",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Elite Defender",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "保卫精英",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Collector Divine Weapons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "典藏神器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ice King - Candy Colors",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "冰王-糖果缤纷",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Calm Sniper",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "冷静狙击手",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Frigid Moon (including seasons)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "凛冽之月(含赛季)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Genesis Set Skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "创世套技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Brave Charger",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "勇猛冲锋手",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mutant Savior",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "变异救世主",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Castle Horror (including seasons)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "古堡惊魂(含赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Devour the Ink Queen to inherit her skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬墨后可继承其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Devour Little Dagu to obtain its skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬小达谷后，可获得其技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Holy Crown Prize Pool",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "圣冕卡池",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Holy Crown Guard Deployment",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "圣冕守卫部署",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Power of Nightfall",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "夜阑之力",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Nightfall City (including seasons)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "夜阑之都(含赛季)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ranked Expert",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天梯高高手",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Deity Set Skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天神套技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lost Town (including seasons)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "失落小镇(含赛季)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Jade Rabbit Heroine Skin",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "女英雄玉兔换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Longxi Heroine Skin",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "女英雄龙曦换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Corpse Emperor BOSS Skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "尸皇BOSS技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tracked Trap",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "履带陷阱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mountain and Sea Guard Deployment",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "山海守卫部署",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fantasy Realm Guard Deployment",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻域守卫部署",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fantasy Realm Weapon List",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻域武器列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dracula Core BOSS Skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "德古拉核BOSS技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mindful Thrower",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "意识投掷手",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Good Clan Instructor",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "战队好教官",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Entering Tower Defense (including Abyss Tower Defense) with the Mountain and Sea or Star Ring set increases starting money by 2500",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "携带山海套装或星寰套装进入塔防模式（包含深渊塔防）时，初始金钱增加2500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Entering Tower Defense (including Abyss Tower Defense) with the Mountain and Sea or Star Ring set reduces damage taken by 5%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "携带山海套装或星寰套装进入塔防模式（包含深渊塔防）时，受到的伤害降低5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Entering Tower Defense (including Abyss Tower Defense) with the Mountain and Sea or Star Ring set grants +3% damage dealt",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "携带山海套装或星寰套装进入塔防模式（包含深渊塔防）时，造成的伤害+3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Entering Hunting Grounds (including Abyssal Realm) with the Mountain and Sea or Star Ring set increases starting money by 2500",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "携带山海套装或星寰套装进入猎场（包含深渊秘境）时，初始金钱增加2500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Entering Hunting Grounds (including Abyssal Realm) with the Mountain and Sea or Star Ring set reduces damage taken by 5%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "携带山海套装或星寰套装进入猎场（包含深渊秘境）时，受到的伤害降低5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Entering Hunting Grounds (including Abyssal Realm) with the Mountain and Sea or Star Ring set grants +3% damage dealt",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "携带山海套装或星寰套装进入猎场（包含深渊秘境）时，造成的伤害+3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reaper",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "收割者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Nine-Tailed Fox Transformation Hero Skin",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "新变身英雄九尾狐换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Jade Rabbit Transformation Hero",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "新变身英雄玉兔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Twilight Realm (including seasons)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "暮光之境(含赛季)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Brutal Fighter",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "暴力格斗家",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Storm Navigator (Time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "暴风领航者(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lunar Disorder (including seasons)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "月球乱序(含赛季)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mecha Fan",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "机甲迷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Decisive Assault Trooper",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "果断突击手",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rogue Rabbit Emote Pack",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "流氓兔表情包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Annihilation Core",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "湮灭之核",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select to obtain a Divine Guard Illusion",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "点击获取神御幻相",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Alice Core BOSS Skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爱丽丝核BOSS技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heart of Dike (Time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "狄刻之心(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Wolf King Set Chest (Time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "狼王套装宝箱(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Midsummer Heavy Industries Series Chest (Time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "盛夏重工系列宝箱(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Divine Guard Prize Pool",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "神御卡池",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Divine Weapon Power",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "神武之力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Deep Blue Dark Domain",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "绀蓝暗域",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Empress Emote Pack (Animated)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "艳后表情包(动态)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Empress Emote Pack (Static)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "艳后表情包(静态)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain 1 drop from Crystal Path",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获取1个异轨晶途掉落",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtain 3 drops from Crystal Path",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获取3个异轨晶途掉落",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Obtain 5 drops from Crystal Path",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "获取5个异轨晶途掉落",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Awaken Transformation Hero",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒变身英雄",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Awaken Transformation Hero Skin",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒变身英雄换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Premium Items",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "豪华道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Year Emote Pack (Animated)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "贺岁表情包(动态)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Year Emote Pack (Static)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "贺岁表情包(静态)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ni Attitude 1",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "逆态度1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ni Attitude 2",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "逆态度2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ni Attitude 3",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "逆态度3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ni Attitude 4",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "逆态度4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clear Time-Reversal Throne 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "通关时溯王座3次",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Item Supply Crate",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "道具补给箱",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Raymond & Vera",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "雷蒙德&薇拉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Raizo Core BOSS Skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "雷藏核BOSS技能",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 96
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 96,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 96,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "01c9c8166ed78e2b8b2f82959254575826e5e4bb99f22ec218a65fcb0506da34",
+  "terms_in_lexicon": 96,
+  "top_comment_counts": {
+    "三尾猫流血伤害间隔": 1,
+    "伽马污染伤害间隔": 1,
+    "低于血量的百分比(小数)": 1,
+    "信号灯判定冷却": 1,
+    "光球触发概率31星": 1,
+    "光闪伤害间隔": 1,
+    "其他武器的增益数值50%": 1,
+    "其它玩家带来的最大减伤": 1,
+    "其它玩家带来的最大攻击力加成": 1,
+    "冰面伤害频率": 1,
+    "冲刺之后旋转间隔": 1,
+    "冲刺最少时间": 1,
+    "冲刺结束时间": 1,
+    "冲锋箭雨持续时间": 1,
+    "减血间隔": 1,
+    "减速后剩余速度比例": 1,
+    "出触手的延迟": 1,
+    "击退间隔": 1,
+    "分散斧子伤害间隔": 1,
+    "单位向量夹角的cos最大值": 1
+  },
+  "total_source_occurrences": 96,
+  "version": "v155"
+}

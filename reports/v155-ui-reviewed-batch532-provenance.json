@@ -1,0 +1,219 @@
+[
+  {
+    "english": "0.05f;Titan Axe stagger interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.05f;巨神斧错落间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.15;Dark Burst casts when monster health is below xx% (includes elemental shield and original health)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.15;黑暗爆发在怪物血量低于xx%时释放（计算元素盾+原始血量）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1f;War Banner detection range time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f;战旗检测范围时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1f;Normal stagger interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f;普通错落间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1f;Armament interval (deprecated)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f;武装间隔（废弃）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1f;Mystic Frost stagger interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f;玄霜错落间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2f;Damage area damage interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.2f;伤害域伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5f;Interval between adding Dragon Soul stacks",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5f;间隔多久的时间能叠加龙魂层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0f; Laser spawn time (interval from warning area)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0f; 激光生成时间(间隔预警区)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.8;Beam angle change per update (head movement takes about 1.8S; beam detection changes angle every 0.02S)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.8;射线每次改变的度数 (动作从开始摆头到结束摆头大概用时1.8S，射线检测每0.02S改变一次度数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.f;Cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.f;冷却",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100.0;Donghuang Bell scale relative to Boss collision radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100.0;东皇钟相对于Boss碰撞体半径的缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Wrath of Thunder casts when monster health is below xx% (includes elemental shield and original health)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;雷霆之怒在怪物血量低于xx%时释放（计算元素盾+原始血量）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.f;Electromagnetic Storm cast radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300.f;电磁风暴释放半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Cast cd (measured from start of casting",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30;释放cd(以开始释放为准",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0f; Interval for prompting player to attack train",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5.0f; 弹出提示玩家攻击列车时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.f;Electromagnetic Storm cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5.f;电磁风暴冷却",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6;Support hero upgrade round table (upgrade to level 2 starting round N; config array must be explicitly configured in ini, defaultproperties is unreliable)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "6;助战英雄升级回合表（第N回合起升2级；config数组须在ini显式配置，defaultproperties不可靠）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "90.f;Electromagnetic Storm cast angle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "90.f;电磁风暴释放角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "false;Whether V-key skill can be cast multiple times (whether casts can be stored; V skills generally cannot store casts, so use false)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;V键技能是否可以多次释放（是否可以积攒释放数量，例：像V技能普遍为不可积攒数量，为false）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "false;Enable critical parameter reporting validation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;是否开启关键参数上报校验",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "false;Enable anti-cheat check for upward recoil (if recoil is configured as 0, disable this flag or the system will flag the player for a no-recoil cheat)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;是否打开上抬反外挂校验(若后坐力参数配置为0，该标志位需关闭，否则系统会判定玩家使用无上抬外挂)",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "true;Whether right-click skill can be cast multiple times (whether casts can be stored; V skills generally cannot store casts, so use false)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;右键技能是否可以多次释放（是否可以积攒释放数量，例：像V技能普遍为不可积攒数量，为false）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "true;Perform skill-cast check [for testing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;是否进行释放技能判定[测试用",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[For skill] Energy cost per double jump; configure a negative value to reduce energy cost",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】单次二段跳能量消耗，配置负值减少能量消耗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[For skill] Hanging energy cost per interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】悬挂能量消耗每间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[For skill] Hanging energy consumption interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】悬挂能量消耗间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[For skill] Hover idle energy cost per interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】滞空待机每间隔消耗能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[For skill] Hover movement energy cost per interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】滞空移动每间隔消耗能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[For skill] Hover energy consumption interval in seconds (deprecated)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】滞空能量消耗的间隔，单位秒（弃用）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[For skill] Landing knockback and stun area, circular range configured by radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】落地击飞和眩晕影响的范围，圆形范围，配置半径",
+    "source_occurrences_in_v155": 1
+  }
+]

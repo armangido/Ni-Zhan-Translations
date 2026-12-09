@@ -1,0 +1,163 @@
+[
+  {
+    "english": "0.12;V skill pet damage increase percentage modified 7/2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.12;V技能宠物加伤百分比 7月2日修改",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.27;V skill pet damage increase percentage modified 7/2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.27;V技能宠物加伤百分比 7月2日修改",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Damage increase ratio\tExample: 0.3—increase damage 30%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.3;增伤比率\t例：0.3——增伤30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Damage increase ratio against Boss\tExample: 0.3—increase damage 30%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.3;对Boss增伤比率\t例：0.3——增伤30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7\t\t\t ;Coefficient exponent",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.7\t\t\t ;系数指数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0; \t\tFirst is 3, second is 5 (probability is the length of the segment from the previous point to this point on 0-1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0; \t\t第一张为3 第二张为5 （线段0-1中，从上一个节点到该节点的线段长度来表示概率）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;V skill general mutation right-click damage bonus added 7/2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.2;V技能通用异化右键伤害加成 7月2日新增",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.f;\t\t\t\t\t\tTime required for grenade synthesis progress bar",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.f;\t\t\t\t\t\t合成手雷读条需要的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Distance between landing point and player; AD36_FistRushAnimStartX+AD36_FistRushDestinationX+500 cannot be less than AD36_FistRushMinDistance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;落点和玩家距离  AD36_FistRushAnimStartX+AD36_FistRushDestinationX+500不能小于AD36_FistRushMinDistance",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "18000;Hand",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "18000;手",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;/**Stacks removed each time: a2*(BaseDecreDamageScaleValue+0.5*number of players without pets)*/",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;/**每次减少的层数：a2*(BaseDecreDamageScaleValue+0.5*无宠物人数)*/",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;/**Stacks added each time: a1*(BaseIncreDamageScaleValue+0.1*number of players with pets)*/",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;/**每次增加的层数：a1*(BaseIncreDamageScaleValue+0.1*宠物人数)*/",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;;Chance to trigger damage equal to 1% maximum health 99%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;;触发造成1%最大血量伤害的概率 99%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;//\tf. Laser life-drain effect damage;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "250;//\tf. 激光造成的生命流逝效果伤害；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "27000;Back",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "27000;背",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300;//\tf. Laser life-drain effect damage;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300;//\tf. 激光造成的生命流逝效果伤害；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Large suction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5000;大吸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Soul Flow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5;魂引千流",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Soul Flow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "8;魂引千流",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "false;Whether buff has a lifetime (duration); use together with server MNewDeleType",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;buff是否有生命周期(持续时间)，需要和服务器的MNewDeleType配合使用",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "true;Whether buff has a lifetime (duration); use together with server MNewDeleType",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;buff是否有生命周期(持续时间)，需要和服务器的MNewDeleType配合使用",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "[For skill] Star Position Anchor star position lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】星位锚定星位生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Star Position Anchor lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星位锚定生命周期",
+    "source_occurrences_in_v155": 1
+  }
+]

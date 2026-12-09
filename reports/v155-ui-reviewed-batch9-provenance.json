@@ -1,0 +1,1010 @@
+[
+  {
+    "english": "$MPNum$ Monthly Vouchers",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$MPNum$点月券",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "$RPNum$ Reputation",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "$RPNum$点声望",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LV1 Black Iron",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "LV1 黑铁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LV2 Bronze",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "LV2 青铜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LV3 Silver",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "LV3 白银",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LV4 Gold",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "LV4 黄金",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LV5 Platinum",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "LV5 白金",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LV6 Diamond",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "LV6 钻石",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Only QQ members can accept this mission.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "QQ会员用户才能接受该任务。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Completed Num times】",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【已完成Num次】",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Completed】",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【已完成】",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mission requirements unknown",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "任务条件未知",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhanced I",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你被强化了I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhanced II",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你被强化了II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhanced III",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "你被强化了III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate a total of 500 mutants as a human hero.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "使用人类英雄累计击杀500个变异体",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blade Master I",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "刀神在此I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blade Master II",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "刀神在此II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blade Master III",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "刀神在此III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complete the prerequisite mission before accepting this one.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "前置任务未完成，不能接受该任务。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Add to blocklist",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "加入黑名单",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hold On I",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "千万要苟住I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hold On II",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "千万要苟住II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hold On III",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "千万要苟住III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Challenge now",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "即刻挑战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Can be crafted",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "可以合成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Epic quality",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "史诗品质",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Assimilation Complete",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "同化完成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Selling this equipment returns GPValue GP.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "售出该装备会返还您GPValue的GP",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The shop event is being adjusted. Check the official Ni Zhan website for its start time.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "商城活动调整中，开始时间请关注逆战官网公告",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Earn a total of 100000 points in Mutation Frenzy.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮中累计获取100000分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Finish off 10 mutants with a human melee weapon in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用人类的近战武器终结10个变异体",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Finish off 15 mutants with a human melee weapon in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用人类的近战武器终结15个变异体",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Finish off 5 mutants with a human melee weapon in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用人类的近战武器终结5个变异体",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survive a total of 10 rounds as a human in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用人类累计幸存10个回合",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survive a total of 30 rounds as a human in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用人类累计幸存30个回合",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survive a total of 50 rounds as a human in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用人类累计幸存50个回合",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate human heroes 50 times as any mutant in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用任意变异体累计击杀人类英雄50次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate a mutant with the last round in your magazine 1 time in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用弹匣最后一发子弹击杀变异体1次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "As the original mutant, reach 100 combined infections and eliminations in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中使用母体感染+杀敌数达到100",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate 1000 mutants in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中击杀1000个变异体",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate 200 mutants in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中击杀200个变异体",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate 500 mutants in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中击杀500个变异体",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Score 1700 points in one Mutation Frenzy match.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中单局获得1700分数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Infect 100 humans in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中感染100名人类",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate the last hero in the final second 1 time in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中最后一秒成功击杀最后一名英雄1次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Play a total of 1000 rounds in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中累计游玩1000回合",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Play a total of 200 rounds in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中累计游玩200回合",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Play a total of 500 rounds in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中累计游玩500回合",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain a total of 100 mutation serums in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中累计获取100瓶变异药剂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain a total of 300 mutation serums in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中累计获取300瓶变异药剂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain a total of 500 mutation serums in Mutation Frenzy mode.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "在变异狂潮模式中累计获取500瓶变异药剂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The prizes are still rolling. Please stay on this page!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "奖品正在滚动中，请不要离开当前页面！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complete all Mutation Frenzy achievements （data from before the year 26, month 10 version does not count toward achievements）",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "完成所有变异狂潮成就（26年10月版本前数据不计入成就系统）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survive a total of 3 showdown rounds without becoming a human hero.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "对决阶段不变为人类英雄累计幸存3回合",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Completed missions",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已完成的任务",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Completed:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "已完成：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heretic Purifier I",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "异端净化者I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heretic Purifier II",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "异端净化者II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heretic Purifier III",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "异端净化者III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Forced removal of the level 2 password takes effect automatically after 7 days. Please proceed carefully.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "强行解除2级密码将在7天后自动生效，请谨慎操作。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "There is no survey available.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前无问卷。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unlock progress: {P}/{T}. Spend {X} Star Dye Cores to unlock {Parts}.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "当前解锁进度{P}/{T}，还需消耗{X}个星染晶核，可解锁{Parts}",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You answered a survey verification question incorrectly and cannot receive the reward. Please answer carefully next time.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "很遗憾您将问卷中测谎题答错，因此不能获得奖励，希望您下次能认真答题。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Congratulations, NickName sent the gift successfully!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "恭喜NickName赠送成功！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Congratulations on completing the mission. You received\\n",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "恭喜你完成该任务，获得\\n",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You completed and submitted mission 【TaskName】 today.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您今天已成功完成并提交任务【TaskName】。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You completed the survey: SurveyName.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已完成问卷：SurveyName。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You recycled item 【PropName】 and received GPValue GP.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已成功回收道具【PropName】，并获得GPValue GP",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own 【WeaponName】. Buy a new item or renew it?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已持有【WeaponName】，您是购买新的商品还是对其续费？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own the monthly-voucher item 【$ComName$】 and it has more than 24 hours remaining. You cannot renew it yet!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已持有该月券商品【$ComName$】且其有效期大于24小时，还不能进行续费！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own some items in the cart!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经拥有了购物车中的某些商品！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own ComName. Renew it?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经拥有该商品ComName，是否对该商品进行续费操作？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You already own ComName. Please purchase its renewal separately!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经拥有该商品ComName，请单独对其进行购买续费操作！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You accepted mission 【TaskName】.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经接受了任务【TaskName】。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You abandoned mission 【TaskName】.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经放弃了任务【TaskName】。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have reached the purchase limit for ComName. Please choose another item!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您已经达到该商品ComName的限购次数，请选择其他商品！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have not selected any attachments to dismantle. Select one first!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前没有选中需要分解的配件，请先选择！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have MessageNumber pending items.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您有MessageNumber件待办事项",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your military rank is too low to accept this mission.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您未达到任务要求的军衔等级，不能接受该任务。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your clan level is too low to accept this mission.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您未达到任务要求的战队等级，不能接受该任务。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your level is too low to purchase ComName. Keep playing!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您未达到购买该商品ComName的等级，请继续努力！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are clicking too quickly.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您点击的太快了。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You can now accept this mission's follow-up:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您现在可以接受该任务的后续任务：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough GP to accept this mission.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的GP不足，不能接受该任务。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The number of registrations from your IP exceeds the limit. Please try again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的IP注册数目超过最大限制，请稍后再试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your account was suspended for violating the user agreement. $LeftTime$ days remain. See the official announcement for details.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的账号因违反用户协议已经被官方封停，还剩$LeftTime$天可解封，详细原因请查询官方公告。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your account was suspended for violating the user agreement. $LeftTime$ hours remain. See the official announcement for details.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您的账号因违反用户协议已经被官方封停，还剩$LeftTime$小时可解封，详细原因请查询官方公告。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your credit score is too low for ranked matches. See “Ranked Credit Score” in the ranked match rules.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您目前的信用分过低不能进入排位比赛，详见排位赛说明中的“排位信用分”。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sell equipment 【PropName】?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您确定要售出该装备【PropName】吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Abandon this mission?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您确定要放弃该任务吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have not finished the survey. Exit?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您还未完成问卷，确定退出吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your level is too low for some items in the cart. Please remove them!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您还未达到购物车中某些商品其购买等级，请清除！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dismantle the $Num$ selected attachments?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您选择了$Num$个配件，请问是否分解？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dismantle the selected attachment or attachments?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您选择了一个或多个配件，请问是否分解？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Renewed item 【PropName】 permanently for $TPText$ NZ Points.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "成功将道具【PropName】续费成永久道具，共消费$TPText$NZ点。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Renewed item: PropName. Validity increased by TimeCount. Total spent:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "成功续费道具：PropName，有效期增加TimeCount，共消费",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Achievement system",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "成就系统",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clan friends",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "战队好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Missions in progress",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "执行中的任务",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sorry, the reward could not be claimed. Today's missions may have reset; please restart the client.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "抱歉，领奖失败！可能当日任务已重置，请重启客户端。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Recruit QQ friends",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "招募QQ好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to submit the mission",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "提交任务失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Failed to abandon the mission",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "放弃任务失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Time-Gilded Memories （Hardcore）",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "时光流金（硬核难度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Not enough Star Dye Cores. This requires {X} Star Dye Cores.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "星染晶核不足，本次需消耗 {X} 个星染晶核",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The nickname or QQ number is incorrect. Player not found.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "昵称或QQ号错误, 查询不到目标玩家",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Common quality",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "普通品质",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The server returned an invalid reward item ID!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器返回奖励道具ID非法！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The server returned an invalid prize-pool index!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "服务器返回奖池序号非法！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rifles Machine guns",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "步枪 机枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Game invitation",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "游戏邀请",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "King of the Frenzy",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "狂潮之王",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Frenzy Chosen I",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "狂潮神选I",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Frenzy Chosen II",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "狂潮神选II",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Frenzy Chosen III",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "狂潮神选III",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Point Collector",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "积分狂人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fine quality",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "精良品质",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "System error. Failed to accept the mission.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "系统错误，接受任务失败。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Internet cafe restrictions prevent you from accepting this mission.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "网吧限制，不能接受该任务。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Highest Pursuit",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "至高追求",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The Heroes' End",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "英雄的末日到了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "There is no turret belonging to you within range.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "范围内没有自身归属的炮台",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Received %s of the following bonus attributes:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "获得下列附加属性中的%s个：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Received the following base attributes:",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "获得以下基础属性：",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This is a bounty mission.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该任务为悬赏任务",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This mission is closed and cannot be accepted.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "该任务已关闭，不能接受。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Check your personal armory for the reward.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请去个人仓库查收奖励。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enter a valid identity card ID.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请输入正确的身份证ID",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select the mission mode to challenge.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "请选择要挑战的任务模式。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Purchase successful",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "购买成功",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This unique item is already in the cart!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "购物车中已经放入该商品且该商品道具唯一！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resource package: abnormal data detected. Close other clients that are downloading before continuing. Continue the download?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "资源分包：检测到数据异常，继续下载时请关闭其他正在下载的客户端，是否继续下载？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resource package: abnormal data detected. Resources are being repaired; please try again later!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "资源分包：检测到数据异常，资源修复中，请稍后再试！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Movement Master",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "身法达人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Leave clan",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "退出战队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invite to clan",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "邀请加入战队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invited you to play a match",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "邀请您玩一局",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Restart",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "重新开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Error code: Errorcode",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "错误码提示：Errorcode",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Survey notice",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "问卷提示",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Previewed items were added to the cart. Proceed to checkout!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "预览商品已放入购物车，请去购物车结算！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reward claimed successfully.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "领取奖励成功。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Channel players",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "频道玩家",
+    "source_occurrences_in_v155": 1
+  }
+]

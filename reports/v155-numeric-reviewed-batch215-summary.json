@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 67
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 67,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 67,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "4c0379317ab7497eda8e46d498a97d60eef5ce9fd91d3b9e5fa1dad480ca156e",
+  "terms_in_lexicon": 67,
+  "top_comment_counts": {
+    "2个核心增伤": 1,
+    "右键连续发射间隔时间s": 1,
+    "增伤数值": 1,
+    "增伤数值7%": 1,
+    "增加的伤害比率（第二层增加6%）": 1,
+    "恶魔形态开火间隔": 1,
+    "技能增伤": 1,
+    "暴击伤害提升%": 1,
+    "暴击伤害提升比例升级": 1,
+    "每个射弹之间间隔": 1,
+    "每个玩家额外增加的减伤": 1,
+    "每个玩家额外增加的攻击力加成": 1,
+    "每层增加移速%": 1,
+    "每次开火伤害增加百分比": 1,
+    "电磁脉冲伤害提升5%": 1,
+    "移动速度降低值": 1,
+    "自己给自己增加的移速": 1,
+    "被动单层增伤比例": 1,
+    "转身速度缩放": 1,
+    "近战武器伤害缩放": 1
+  },
+  "total_source_occurrences": 67,
+  "version": "v155"
+}

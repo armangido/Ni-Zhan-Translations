@@ -1,0 +1,29 @@
+{
+  "version": 146,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "PvE boss profile tips; exact display timing not observed",
+  "glossary_note": "Niro Manderson, Changbai Celestial Realm, Compni and Ironblood General match neighboring English profiles. Tianzhao and Sela Qiong'en are provisional transliterations.",
+  "files": [
+    {
+      "file": "UTGameUI.cht",
+      "sha256": "e28d47b69ccdb094c57b121e3b387161d62de0e3c0576c20993b48c02a575f93",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 4926,
+          "section": "TGADBossTip",
+          "key": "BossTip_1217",
+          "source": "尼路曼德森@@逆战世界观天兆组织麾下7大代理之一，掌控着俗世间至高的权利，最新迹象表明，长白天境的一系列异动都与他的隐秘实验有关，尼路曼德森似乎一直藏身于长白天境地底，在熔岩中打捞寻找着某种神秘物品，这必定酝酿着一场极大的阴谋，逆战勇士们必须尽快阻止他！",
+          "english": "Niro Manderson@@One of the Tianzhao organization's seven agents, Niro wields near-absolute power in the human world. Recent signs point to his secret experiments as the cause of the disturbances in the Changbai Celestial Realm. He appears to be hiding beneath the realm, dredging the lava in search of a mysterious object. Whatever he's planning, you must stop him quickly!"
+        },
+        {
+          "line": 5020,
+          "section": "TGADBossTip",
+          "key": "BossTip_1861",
+          "source": "幽廊断界者·塞拉琼恩@@「维度实验的悲鸣残响」大坝实验室1979年的\"镜面跃迁\"事故造就了塞拉琼恩。当时康普尼前身机构试图复制外星相位科技，却将12名研究员永远囚禁在量子叠加态。他们的意识在四十年间不断碰撞融合，最终在暗物质浸润下凝聚成手持巨型镰刀的紫色幽影。塞拉琼恩的镰刀并非实体，而是用实验室栅栏的拓扑数据编织而成，每次斩击都在现实与镜界间制造微型虫洞。其战斗逻辑遵循量子不可测原理——当玩家注视镜面时，他的真身会出现在现实维度；当视线移开，攻击则从镜界折射而出。莱娜的监控记录显示，铁血将军刻意保留该实验室，正是要收集塞拉琼恩的\"相位纠缠数据\"用于星际信标校准。",
+          "english": "Riftbreaker of the Shadow Halls - Sela Qiong'en@@「Echoes of a failed dimensional experiment」 The 1979 \"mirror jump\" accident at the dam laboratory created Sela Qiong'en. When Compni's predecessor tried to replicate alien phase technology, it trapped twelve researchers in quantum superposition. Over forty years, their minds collided and fused. Infused with dark matter, they became a violet specter wielding a giant scythe. The blade isn't physical: it is woven from the topology of the lab's grilles, and each swing opens a tiny wormhole between the real world and the mirror realm. Look at the mirror to draw the specter's true form into the real world. Look away and its attacks come through the mirror realm. Lena's surveillance logs show that the Ironblood General kept the lab intact to collect the specter's \"phase entanglement data\" and calibrate an interstellar beacon."
+        }
+      ]
+    }
+  ]
+}

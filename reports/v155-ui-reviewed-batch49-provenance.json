@@ -1,0 +1,212 @@
+[
+  {
+    "english": "If AI hits an obstacle while knocked back, the AI is staggered for 0.6s.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AI在击退过程中，如果碰到障碍，则AI会处于僵直状态，僵直时间为0.6s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "If AI hits an obstacle while knocked back, the AI is staggered for 0.7s.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AI在击退过程中，如果碰到障碍，则AI会处于僵直状态，僵直时间为0.7s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "If AI hits an obstacle while knocked back, the AI is staggered for 0.8s.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AI在击退过程中，如果碰到障碍，则AI会处于僵直状态，僵直时间为0.8s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "If AI hits an obstacle while knocked back, the AI is staggered for 0.9s.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AI在击退过程中，如果碰到障碍，则AI会处于僵直状态，僵直时间为0.9s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "If AI hits an obstacle while knocked back, the AI is staggered for 1.0s.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AI在击退过程中，如果碰到障碍，则AI会处于僵直状态，僵直时间为1.0s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 12 AI head hits, the next bullet explodes. Damage to AI within 3 meters falls off from the center of the explosion to 0.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部12次之后，下一发子弹会产生爆炸效果，对周围3米范围内的AI的伤害会随爆炸中心衰减为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 14 AI head hits, the next bullet explodes. Damage to AI within 3 meters falls off from the center of the explosion to 0.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部14次之后，下一发子弹会产生爆炸效果，对周围3米范围内的AI的伤害会随爆炸中心衰减为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 16 AI head hits, the next bullet explodes. Damage to AI within 3 meters falls off from the center of the explosion to 0.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部16次之后，下一发子弹会产生爆炸效果，对周围3米范围内的AI的伤害会随爆炸中心衰减为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 18 AI head hits, the next bullet explodes. Damage to AI within 3 meters falls off from the center of the explosion to 0.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部18次之后，下一发子弹会产生爆炸效果，对周围3米范围内的AI的伤害会随爆炸中心衰减为0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 18 AI head hits, the next bullet ricochets and attacks an AI within 5 meters once, dealing 50% of the damage dealt to the previous AI.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部18次以后，下一发子弹会产生弹射效果，对周围5米范围内的AI产生一次攻击，伤害为命中上一个AI伤害的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 18 AI head hits, the next bullet is unaffected by distance damage falloff.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部18次以后，下一发子弹将不会受到距离衰减效果影响。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 21 AI head hits, the next bullet ricochets and attacks an AI within 5 meters once, dealing 50% of the damage dealt to the previous AI.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部21次以后，下一发子弹会产生弹射效果，对周围5米范围内的AI产生一次攻击，伤害为命中上一个AI伤害的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 21 AI head hits, the next bullet is unaffected by distance damage falloff.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部21次以后，下一发子弹将不会受到距离衰减效果影响。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 24 AI head hits, the next bullet ricochets and attacks an AI within 5 meters once, dealing 50% of the damage dealt to the previous AI.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部24次以后，下一发子弹会产生弹射效果，对周围5米范围内的AI产生一次攻击，伤害为命中上一个AI伤害的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 24 AI head hits, the next bullet is unaffected by distance damage falloff.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部24次以后，下一发子弹将不会受到距离衰减效果影响。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 27 AI head hits, the next bullet ricochets and attacks an AI within 5 meters once, dealing 50% of the damage dealt to the previous AI.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部27次以后，下一发子弹会产生弹射效果，对周围5米范围内的AI产生一次攻击，伤害为命中上一个AI伤害的50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 27 AI head hits, the next bullet is unaffected by distance damage falloff.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI头部27次以后，下一发子弹将不会受到距离衰减效果影响。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 100 AI hits, activate healing for 3.5 seconds. Heal 2 times per second, restoring 1% of base health each time.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI达到100次后，触发回血状态，在3.5秒内，每秒回血2次，每次回血量为基础血量的1%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 100 AI hits, activate healing for 4.0 seconds. Heal 2 times per second, restoring 1% of base health each time.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI达到100次后，触发回血状态，在4.0秒内，每秒回血2次，每次回血量为基础血量的1%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 100 AI hits, activate healing for 4.5 seconds. Heal 2 times per second, restoring 1% of base health each time.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI达到100次后，触发回血状态，在4.5秒内，每秒回血2次，每次回血量为基础血量的1%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 100 AI hits, activate healing for 5.0 seconds. Heal 2 times per second, restoring 1% of base health each time.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI达到100次后，触发回血状态，在5.0秒内，每秒回血2次，每次回血量为基础血量的1%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 40 AI hits, activate life steal for 3.5 seconds. Each time, restore health equal to 1% of damage dealt to AI.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI达到40次后，触发吸血状态，在3.5秒内，每次会吸收血量相当于对AI造成伤害的1%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 40 AI hits, activate life steal for 4.0 seconds. Each time, restore health equal to 1% of damage dealt to AI.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI达到40次后，触发吸血状态，在4.0秒内，每次会吸收血量相当于对AI造成伤害的1%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 40 AI hits, activate life steal for 4.5 seconds. Each time, restore health equal to 1% of damage dealt to AI.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI达到40次后，触发吸血状态，在4.5秒内，每次会吸收血量相当于对AI造成伤害的1%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After 40 AI hits, activate life steal for 5.0 seconds. Each time, restore health equal to 1% of damage dealt to AI.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "在命中AI达到40次后，触发吸血状态，在5.0秒内，每次会吸收血量相当于对AI造成伤害的1%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strike AI without distance damage falloff, with increased penetration through 1 additional monster layers.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对AI产生无视距离衰减的一击，同时会造成更高的穿透效果，可多穿透1层怪物。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strike AI without distance damage falloff, with increased penetration through 2 additional monster layers.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对AI产生无视距离衰减的一击，同时会造成更高的穿透效果，可多穿透2层怪物。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strike AI without distance damage falloff, with increased penetration through 3 additional monster layers.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对AI产生无视距离衰减的一击，同时会造成更高的穿透效果，可多穿透3层怪物。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strike AI without distance damage falloff, with increased penetration through 4 additional monster layers.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对AI产生无视距离衰减的一击，同时会造成更高的穿透效果，可多穿透4层怪物。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strike AI without distance damage falloff, with increased penetration through 5 additional monster layers.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对AI产生无视距离衰减的一击，同时会造成更高的穿透效果，可多穿透5层怪物。",
+    "source_occurrences_in_v155": 1
+  }
+]

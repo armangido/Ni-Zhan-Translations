@@ -1,0 +1,26 @@
+{
+  "使用内含7枚钢珠的2吋00鹿弹，是一种可靠而有效的的近身战斗霰弹枪。": {
+    "expected_glossary": "A dependable close-combat shotgun firing 2-inch 00 buckshot shells with 7 pellets.",
+    "target": "A reliable and effective close-combat shotgun firing shells containing 7 pellets of 2-inch 00 buckshot."
+  },
+  "M1911是1911年起生产的点45ACP口径半自动手枪，经历过两次世界大战和多次知名局部战争，是20世纪经典军用手枪。": {
+    "expected_glossary": "The M1911 is a .45 ACP semi-automatic pistol manufactured since 1911. A classic military sidearm of the 20th century, it served in two world wars and numerous other conflicts.",
+    "target": "The M1911 is a semi-automatic pistol manufactured since 1911, chambered in .45 ACP. A classic 20th-century military sidearm, it served in two world wars and many other conflicts."
+  },
+  "有自动和乘坐两种模式。自动模式时1次攻击4个敌人，持续造成伤害，持续时间越长伤害越高；乘坐模式时4道激光汇聚为1道，对小范围目标内造成恒定伤害。（仅限塔防模式使用）": {
+    "expected_glossary": "Two modes: automatic mode hits 4 enemies in a single attack and deals increasing damage over time. Mounted mode combines 4 lasers into 1, dealing constant damage within a small area. (Tower Defense only.)",
+    "target": "Two modes: automatic mode attacks 1 time against 4 enemies, dealing increasing damage over time; mounted mode combines 4 lasers into 1, dealing constant damage in a small area. Tower Defense only."
+  },
+  "打开礼包可以得到6枚复活币，额外赠送一个稀有碎片。同时购买多个礼包，获得的复活币和稀有道具碎片按倍数累加。（稀有奖池系统于2025年12月版本整体下架，商城投放途径同步下掉）": {
+    "expected_glossary": "Open for 6 Revival Coins and one Rare Fragment. Multiple purchases multiply both rewards. (Rare Prize Pool system removed in month 12 of 2025, along with the store offering.)",
+    "target": "Open for 6 Revival Coins and one Rare Fragment. Multiple purchases increase both quantities proportionally. The Rare Prize Pool system and its store availability were removed in the 2025/12 version."
+  },
+  "仅在1号背包组已解锁全部6格背包的情况下可购买，依次解锁2号背包组的后3格背包，每次解锁一个。2号背包组已过期的情况下仍可解锁但无法使用，再次激活2号背包组后方可正常使用": {
+    "expected_glossary": "Purchase requires Backpack Set 1 to have all 6 slots unlocked. Unlock the last 3 slots of Backpack Set 2 one at a time. Slots can still be unlocked while Backpack Set 2 is expired, but cannot be used until Backpack Set 2 is reactivated.",
+    "target": "Purchase requires Backpack Set 1 to have all 6 slots unlocked. In Backpack Set 2, unlock the last 3 slots one at a time. Slots can be unlocked while Backpack Set 2 is expired, but cannot be used until Backpack Set 2 is reactivated."
+  },
+  "仅在1号背包组已解锁全部6个背包的情况下，可解锁1号新PVP背包组的后3格背包，每次解锁一个。": {
+    "expected_glossary": "Only if Backpack Set 1 has all 6 bags unlocked, you may unlock the last 3 slots in the new PvP Backpack Set 1, one slot per use.",
+    "target": "Once Backpack Set 1 has all 6 backpacks unlocked, in new PvP Backpack Set 1 unlock the final 3 slots one per use."
+  }
+}

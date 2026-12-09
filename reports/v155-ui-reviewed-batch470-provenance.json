@@ -1,0 +1,212 @@
+[
+  {
+    "english": "Third Anniversary Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "三周年宝箱",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Snow World",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰雪世界",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Loading",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加载",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Mutation Zone",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变异地带",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坍缩",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Accumulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "堆积",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Cold Wind Station",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "寒风车站",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Hover Height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "悬停高度",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Armor Material Supply Crate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战甲材料补给箱",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Endless Refresh Count",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽刷新次数",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Star Position Cycle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星位周期",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Star Position Anchor Charge Time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星位锚定充能时间",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Star Position Anchor Lifetime",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星位锚定星位生命周期",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Nuclear Power Plant",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "核能电站",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Happy Coast",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "欢乐海岸",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Eternity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "永恒",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Desert Temple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沙漠神殿",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Star Charge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "点星充能",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Colorful Paradise",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "缤纷乐园",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Alliance Building",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "联盟大厦",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Maximum Energy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量上限",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Energy Recovery",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "能量回复",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Abandoned City",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荒废都市",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Void Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "虚空吞噬",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Siphon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "虹吸",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Overload",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "过载",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "Close-Range Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "近程伤害",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Long-Range Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "远程伤害",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Field Collapse",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "领域坍缩",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Thirst",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "饥渴",
+    "source_occurrences_in_v155": 10
+  }
+]

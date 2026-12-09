@@ -1,0 +1,471 @@
+[
+  {
+    "english": "0.025;//Hunt effect - attack speed - fire rate added per stack (cannot use a ratio because fire rate has a threshold)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.025;//猎杀效果-攻速-每层增加射速值（这里不能用比率，因为射速有阈值）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.05  //Jump",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.05  //跳",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.08  //Run",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.08  //跑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.09  //Walk",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.09  //走",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1  //Jump",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1  //跳",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.15  //Crouch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.15  //蹲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1f; //Passive detection interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.1f; //被动检测间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.25  //Run",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.25  //跑",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.25;//Light three-cost barrier damage reduction ratio",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.25;//光三费_屏障减伤比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Damage reduction ratio for the player",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.3;//减伤 对玩家自身减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3f;        //Basic attack CD",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.3f;        //普攻CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; //Area B mission two movement speed reduction when obtaining the black obelisk",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5; //B区任务二 获得黑方碑时的移速减低",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Light three-cost Holy Light Barrier scan interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;//光三费_圣光屏障扫描间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Light three-cost barrier damage reduction ratio, single target",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;//光三费_屏障减伤比_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Light or Wonton trap healing interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;//光或者馄饨陷阱加血间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Frost three-cost Extreme Cold Field Tick interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;//冰霜三费_极寒力场Tick间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Corrosion three-cost Dark Corrosion Field Tick interval",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5;//腐蚀三费_暗蚀力场Tick间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5f;//Spider Demon ground spike damage frequency",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.5f;//蜘魔地刺伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7  //Walk",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.7  //走",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.9  //Jump",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.9  //跳",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "0.93  //Run",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.93  //跑",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "0.94  //Walk",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.94  //走",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.94  //Run",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.94  //跑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.95  //Walk",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.95  //走",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.958  //Walk",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.958  //走",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.964  //Crouch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.964  //蹲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.97  //Crouch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.97  //蹲",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "0.971  //Crouch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "0.971  //蹲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0  //Crouch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0  //蹲",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0 //Stand",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0 //站",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1.0f;//Interaction time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1.0f;//交互时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0f;//Energy automatically added per second",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10.0f;//每秒自动添加能量值",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "100.0f;//Maximum energy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100.0f;//最大能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100//Spider fall distance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100//蜘蛛下落距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;     //Monster push force Z",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;     //推怪力度Z",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; // Shield push force on others along XY axes in Tower Defense",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100; // 举盾推别人的XY轴力度塔防",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; // Shield push force on others along Z axis in Tower Defense",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100; // 举盾推别人的Z轴力度塔防",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; //Missile tracking strength",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100; //导弹跟踪强度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;// Maximum armor stack from killing monsters",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;// 击杀怪物可叠加的最大护甲值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Gold increase amount",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;//增加金币幅度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Control radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;//控制半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Push force multiplier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;//推力倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Basic attack hit explosion radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100;//普攻命中爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10; //Area B mission two hold countdown after obtaining the black obelisk",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10; //B区任务二 获得黑方碑时的持有倒计时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Frost two-cost spread angle; smaller value gives a smaller angle (cone convergence)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "10;//冰霜二费_散射角度数值越小角度越小（锥形收束）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150; //Area B mission two automatic submission distance after obtaining the black obelisk",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "150; //B区任务二 获得黑方碑自动提交的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Corrosion one-cost corrosion chance, single target",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "1;//腐蚀一费_腐蚀概率_单一",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "200;// Power of Holy Judgment healing amount",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200;// 圣裁之力回血值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Effective crosshair check height for retrieving the gate pillar (slender column measured from its base)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200;//回收门柱准星判定有效高度（细长柱体，从柱底算起）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250; //Infection prevention check radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "250; //感染预防机制检查半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "261;//Maximum height after connection (world coordinate z",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "261;//连线后最高高度(世界坐标z",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30.0f;//Area C special weapon hold time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "30.0f;//C区特殊武器持有时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0f;//Right-click collision box width",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300.0f;//右键碰撞盒宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "300.0f;//Right-click collision box height",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "300.0f;//右键碰撞盒高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350.0f;//Right-click collision box length",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "350.0f;//右键碰撞盒长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "380.f;\t\t\t//Damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "380.f;\t\t\t//伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0f;//Area C projector activation time",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "5.0f;//C区打开投影仪时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TGAD30Boss_SpiderFlyer_AICmd_EvilProtect;//Evil Sanctuary",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderFlyer_AICmd_EvilProtect;//邪恶庇护",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD30Boss_SpiderSummoner_AIAction_Evil_Protect;//Evil Sanctuary",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD30Boss_SpiderSummoner_AIAction_Evil_Protect;//邪恶庇护",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_HitGroundA;//Shield ground smash A",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_HitGroundA;//护盾砸地A",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_HitGroundB;//Shield ground smash B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_HitGroundB;//护盾砸地B",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "TGAD31Boss_EggRobot_AICmd_Action_JumpWave;//Miniature magnetic storm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "TGAD31Boss_EggRobot_AICmd_Action_JumpWave;//微型磁暴",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "false;//Enable life steal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;//是否开启吸血功能",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "false;//Enable anti-cheat check for upward recoil (if recoil is configured as 0, disable this flag or the system will flag the player for a no-recoil cheat)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "false;//是否打开上抬反外挂校验(若后坐力参数配置为0，该标志位需关闭，否则系统会判定玩家使用无上抬外挂)",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "true; // !!!Infection prevention mechanism switch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true; // !!!感染预防机制开关",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "true;//Enable life steal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;//是否开启吸血功能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "true;//Release lightning ball",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "true;//是否释放闪电球",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 87
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 87,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 87,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "fe18428e1bca03c9a8949e1d03ea27877b4a9110dabd4eed608d33a8004076be",
+  "terms_in_lexicon": 87,
+  "top_comment_counts": {
+    "32星": 1,
+    "BOSS两段横扫之间的小范围位移": 1,
+    "d. 激光释放的判定宽度；": 1,
+    "f. 冲刺宽度；": 1,
+    "一段范围": 1,
+    "外环气浪伤害": 1,
+    "外环水浪伤害": 1,
+    "大雪球伤害范围": 1,
+    "左键十字散发的范围": 1,
+    "影轮伤害半径": 1,
+    "扫射激光距离": 1,
+    "扫描光线的长度": 1,
+    "技能4激光伤害范围": 1,
+    "技能释放范围": 1,
+    "泥雨伤害值": 1,
+    "空气墙爆炸产生的范围冰冻半径": 1,
+    "第二圈伤害范围": 1,
+    "跳扑秒杀区域半径": 1,
+    "黑屏半径": 1,
+    "黑暗爆发判定范围": 1
+  },
+  "total_source_occurrences": 87,
+  "version": "v155"
+}

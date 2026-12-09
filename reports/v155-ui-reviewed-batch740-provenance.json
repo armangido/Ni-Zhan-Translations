@@ -1,0 +1,16 @@
+[
+  {
+    "english": "You do not have all of Dragon Soul Essence, Clearing Wind Cloud, Sacred Dragon Body and Azure Wind Dragon Hall. Unable to upgrade and combine them.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未同时持有龙魂元神、霁风之云、圣龙神躯、苍风龙殿。无法升级合成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Own Astral Dream Spirit and socket the required number of Divine Guard Illusions to provide additional damage to Epic Set weapons.\\nSocket 1 Divine Guard Illusion outside a match to improve Epic Set weapons.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "拥有星梦幻灵，并镶嵌指定数量神御幻相，可为史诗套武器带来额外的伤害提升\\n局外镶嵌1个神御幻相，史诗武器有一定提升",
+    "source_occurrences_in_v155": 1
+  }
+]

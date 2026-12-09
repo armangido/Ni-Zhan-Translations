@@ -1,0 +1,611 @@
+[
+  {
+    "english": "250;Outer ring air wave damage",
+    "exact_comment_source": "外环气浪伤害",
+    "method": "curated_parameter_comment",
+    "source": "250;外环气浪伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Outer ring water wave damage",
+    "exact_comment_source": "外环水浪伤害",
+    "method": "curated_parameter_comment",
+    "source": "250;外环水浪伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Large snowball damage range",
+    "exact_comment_source": "大雪球伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "250;大雪球伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Left-click cross spread range",
+    "exact_comment_source": "左键十字散发的范围",
+    "method": "curated_parameter_comment",
+    "source": "250;左键十字散发的范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Shadow Wheel damage radius",
+    "exact_comment_source": "影轮伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "250;影轮伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Strafing laser distance",
+    "exact_comment_source": "扫射激光距离",
+    "method": "curated_parameter_comment",
+    "source": "250;扫射激光距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Scan ray length",
+    "exact_comment_source": "扫描光线的长度",
+    "method": "curated_parameter_comment",
+    "source": "250;扫描光线的长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Skill 4 laser damage range",
+    "exact_comment_source": "技能4激光伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "250;技能4激光伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Skill activation range",
+    "exact_comment_source": "技能释放范围",
+    "method": "curated_parameter_comment",
+    "source": "250;技能释放范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Mud Rain damage",
+    "exact_comment_source": "泥雨伤害值",
+    "method": "curated_parameter_comment",
+    "source": "250;泥雨伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Area freeze radius caused by air wall explosion",
+    "exact_comment_source": "空气墙爆炸产生的范围冰冻半径",
+    "method": "curated_parameter_comment",
+    "source": "250;空气墙爆炸产生的范围冰冻半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Second ring damage range",
+    "exact_comment_source": "第二圈伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "250;第二圈伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Black screen radius",
+    "exact_comment_source": "黑屏半径",
+    "method": "curated_parameter_comment",
+    "source": "250;黑屏半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250;Dark Burst check range",
+    "exact_comment_source": "黑暗爆发判定范围",
+    "method": "curated_parameter_comment",
+    "source": "250;黑暗爆发判定范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "252;BOSS short movement between two sweeps",
+    "exact_comment_source": "BOSS两段横扫之间的小范围位移",
+    "method": "curated_parameter_comment",
+    "source": "252;BOSS两段横扫之间的小范围位移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25500;32 stars",
+    "exact_comment_source": "32星",
+    "method": "curated_parameter_comment",
+    "source": "25500;32星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256; //\tf. Dash width;",
+    "exact_comment_source": "f. 冲刺宽度；",
+    "method": "curated_parameter_comment",
+    "source": "256; //\tf. 冲刺宽度；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;//\td. Laser activation check width;",
+    "exact_comment_source": "d. 激光释放的判定宽度；",
+    "method": "curated_parameter_comment",
+    "source": "256;//\td. 激光释放的判定宽度；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;//First-stage range",
+    "exact_comment_source": "一段范围",
+    "method": "curated_parameter_comment",
+    "source": "256;//一段范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;Pounce instant-kill area radius",
+    "exact_comment_source": "跳扑秒杀区域半径",
+    "method": "curated_parameter_comment",
+    "source": "256;跳扑秒杀区域半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "256;Hook height list",
+    "exact_comment_source": "钩锁高度列表",
+    "method": "curated_parameter_comment",
+    "source": "256;钩锁高度列表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;                 //Whirlwind Slash damage",
+    "exact_comment_source": "旋风斩伤害",
+    "method": "curated_parameter_comment",
+    "source": "25;                 //旋风斩伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;/// Cooldown added after successful second-stage activation",
+    "exact_comment_source": "/ 二段释放成功后增加的 CD",
+    "method": "curated_parameter_comment",
+    "source": "25;/// 二段释放成功后增加的 CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;/// Right-click skill cooldown",
+    "exact_comment_source": "/ 右键技能CD",
+    "method": "curated_parameter_comment",
+    "source": "25;/// 右键技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;//Light Moment trap health increase",
+    "exact_comment_source": "光时刻陷阱血量增加",
+    "method": "curated_parameter_comment",
+    "source": "25;//光时刻陷阱血量增加",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;//Little Fire Dragon explosion distance",
+    "exact_comment_source": "小火龙爆炸距离",
+    "method": "curated_parameter_comment",
+    "source": "25;//小火龙爆炸距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;//Skill cooldown",
+    "exact_comment_source": "技能 CD",
+    "method": "curated_parameter_comment",
+    "source": "25;//技能 CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;//Total duration bone needle can be broken",
+    "exact_comment_source": "骨针可击破总时长",
+    "method": "curated_parameter_comment",
+    "source": "25;//骨针可击破总时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;//Dark matter pull cap",
+    "exact_comment_source": "黑暗物质吸附上限",
+    "method": "curated_parameter_comment",
+    "source": "25;//黑暗物质吸附上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Energy consumed per second while charging Rock Wall skill",
+    "exact_comment_source": "岩石墙技能蓄力期间每秒消耗的能量值",
+    "method": "curated_parameter_comment",
+    "source": "25;岩石墙技能蓄力期间每秒消耗的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Erosion duration required per device (seconds)",
+    "exact_comment_source": "每个设备需要侵蚀的时长（秒）",
+    "method": "curated_parameter_comment",
+    "source": "25;每个设备需要侵蚀的时长（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Health restored per instance",
+    "exact_comment_source": "每次加血值",
+    "method": "curated_parameter_comment",
+    "source": "25;每次加血值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Sequence one summon indicator active duration",
+    "exact_comment_source": "流程一召唤指示器开启时长",
+    "method": "curated_parameter_comment",
+    "source": "25;流程一召唤指示器开启时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Angular velocity while pursuing player after rage (degrees/second)",
+    "exact_comment_source": "狂暴后追逐玩家的角速度（角度/秒）",
+    "method": "curated_parameter_comment",
+    "source": "25;狂暴后追逐玩家的角速度（角度/秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;Wait for impact",
+    "exact_comment_source": "等待撞击",
+    "method": "curated_parameter_comment",
+    "source": "25;等待撞击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25;First repair device spawn time",
+    "exact_comment_source": "首次刷新维修装置的时间",
+    "method": "curated_parameter_comment",
+    "source": "25;首次刷新维修装置的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "26000;33 stars",
+    "exact_comment_source": "33星",
+    "method": "curated_parameter_comment",
+    "source": "26000;33星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2600;Lunging slash damage",
+    "exact_comment_source": "突进斩击的伤害",
+    "method": "curated_parameter_comment",
+    "source": "2600;突进斩击的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "260;Healing range",
+    "exact_comment_source": "加血范围",
+    "method": "curated_parameter_comment",
+    "source": "260;加血范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "26500;34 stars",
+    "exact_comment_source": "34星",
+    "method": "curated_parameter_comment",
+    "source": "26500;34星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "265;//Meteor bomb landing range",
+    "exact_comment_source": "陨石炸弹落点范围",
+    "method": "curated_parameter_comment",
+    "source": "265;//陨石炸弹落点范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "266;Machine gun damage",
+    "exact_comment_source": "机枪伤害",
+    "method": "curated_parameter_comment",
+    "source": "266;机枪伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "26;Maximum power",
+    "exact_comment_source": "电力值最大值",
+    "method": "curated_parameter_comment",
+    "source": "26;电力值最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "27000;//Fire tier three fire pillar damage",
+    "exact_comment_source": "火三费 火柱伤害",
+    "method": "curated_parameter_comment",
+    "source": "27000;//火三费 火柱伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "27000;35 stars",
+    "exact_comment_source": "35星",
+    "method": "curated_parameter_comment",
+    "source": "27000;35星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "270;//Spider claw strike combined-state damage",
+    "exact_comment_source": "蜘蛛爪击合体状态伤害",
+    "method": "curated_parameter_comment",
+    "source": "270;//蜘蛛爪击合体状态伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "270;Skill safe angle",
+    "exact_comment_source": "技能安全角度",
+    "method": "curated_parameter_comment",
+    "source": "270;技能安全角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "270;Progress bar offset",
+    "exact_comment_source": "进度条偏移",
+    "method": "curated_parameter_comment",
+    "source": "270;进度条偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "27500;36 stars",
+    "exact_comment_source": "36星",
+    "method": "curated_parameter_comment",
+    "source": "27500;36星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "27;Right-click cooldown with Kung Fu Panda",
+    "exact_comment_source": "有功夫熊猫时右键CD",
+    "method": "curated_parameter_comment",
+    "source": "27;有功夫熊猫时右键CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "28000;37 stars",
+    "exact_comment_source": "37星",
+    "method": "curated_parameter_comment",
+    "source": "28000;37星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "280; Dynamic Path width",
+    "exact_comment_source": "动态Path宽",
+    "method": "curated_parameter_comment",
+    "source": "280; 动态Path宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "280;//Charge state speed",
+    "exact_comment_source": "充能状态速度",
+    "method": "curated_parameter_comment",
+    "source": "280;//充能状态速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "28500;38 stars",
+    "exact_comment_source": "38星",
+    "method": "curated_parameter_comment",
+    "source": "28500;38星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "285;Magnetic mine enemy search radius",
+    "exact_comment_source": "磁性雷索敌半径",
+    "method": "curated_parameter_comment",
+    "source": "285;磁性雷索敌半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "28875;Projectile damage",
+    "exact_comment_source": "射弹伤害大小",
+    "method": "curated_parameter_comment",
+    "source": "28875;射弹伤害大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "29000;39 stars",
+    "exact_comment_source": "39星",
+    "method": "curated_parameter_comment",
+    "source": "29000;39星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "290;                 //Maximum pursuit movement speed   350",
+    "exact_comment_source": "追击最大移动速度   350",
+    "method": "curated_parameter_comment",
+    "source": "290;                 //追击最大移动速度   350",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "29500;40 stars",
+    "exact_comment_source": "40星",
+    "method": "curated_parameter_comment",
+    "source": "29500;40星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;            //Shockwave damage per instance",
+    "exact_comment_source": "冲击波单次伤害",
+    "method": "curated_parameter_comment",
+    "source": "2;            //冲击波单次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;   //Shockwave stun duration",
+    "exact_comment_source": "冲击波眩晕时间",
+    "method": "curated_parameter_comment",
+    "source": "2;   //冲击波眩晕时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2; //Infection prevention mechanism infected player count check",
+    "exact_comment_source": "感染预防机制检查感染者数量",
+    "method": "curated_parameter_comment",
+    "source": "2; //感染预防机制检查感染者数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2; Removal time for one Burn effect stack",
+    "exact_comment_source": "“灼烧”效果单层的解除时间",
+    "method": "curated_parameter_comment",
+    "source": "2; “灼烧”效果单层的解除时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2; Small black obelisk activation cooldown",
+    "exact_comment_source": "小黑方碑激活cd",
+    "method": "curated_parameter_comment",
+    "source": "2; 小黑方碑激活cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2; Display instant-kill warning count",
+    "exact_comment_source": "显示直死预警数量",
+    "method": "curated_parameter_comment",
+    "source": "2; 显示直死预警数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2; Water gun lifetime",
+    "exact_comment_source": "水枪存在时间",
+    "method": "curated_parameter_comment",
+    "source": "2; 水枪存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;// Energy gained per damage instance",
+    "exact_comment_source": "每次伤害获得能量值",
+    "method": "curated_parameter_comment",
+    "source": "2;// 每次伤害获得能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;// Armor gained per monster kill",
+    "exact_comment_source": "每次击杀怪物可获得护甲值",
+    "method": "curated_parameter_comment",
+    "source": "2;// 每次击杀怪物可获得护甲值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Shield-raising transition cooldown",
+    "exact_comment_source": "举盾切换CD",
+    "method": "curated_parameter_comment",
+    "source": "2;//举盾切换CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Shockwave duration",
+    "exact_comment_source": "冲击波持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;//冲击波持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Right-click doorpost maximum stored count",
+    "exact_comment_source": "右键门柱最大储存数量",
+    "method": "curated_parameter_comment",
+    "source": "2;//右键门柱最大储存数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Large lightning orb explosion interval",
+    "exact_comment_source": "大雷球爆炸间隔",
+    "method": "curated_parameter_comment",
+    "source": "2;//大雷球爆炸间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Insects released at skill start",
+    "exact_comment_source": "技能开始时释放的虫子数量",
+    "method": "curated_parameter_comment",
+    "source": "2;//技能开始时释放的虫子数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Pounding shockwave spread speed",
+    "exact_comment_source": "捶打冲击波扩散速度",
+    "method": "curated_parameter_comment",
+    "source": "2;//捶打冲击波扩散速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Pounding shockwave lifetime",
+    "exact_comment_source": "捶打冲击波生命周期",
+    "method": "curated_parameter_comment",
+    "source": "2;//捶打冲击波生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Pounding interval",
+    "exact_comment_source": "捶打间隔",
+    "method": "curated_parameter_comment",
+    "source": "2;//捶打间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Dark Space player count",
+    "exact_comment_source": "暗空间玩家数",
+    "method": "curated_parameter_comment",
+    "source": "2;//暗空间玩家数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//V skill energy automatically gained per second",
+    "exact_comment_source": "每秒自动增加V技能能量值",
+    "method": "curated_parameter_comment",
+    "source": "2;//每秒自动增加V技能能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Fire insect movement speed multiplier",
+    "exact_comment_source": "火虫移动速度倍率",
+    "method": "curated_parameter_comment",
+    "source": "2;//火虫移动速度倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Explosion stun duration",
+    "exact_comment_source": "爆炸时眩晕时间",
+    "method": "curated_parameter_comment",
+    "source": "2;//爆炸时眩晕时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Circular fire lock-on time",
+    "exact_comment_source": "环射的锁定时间",
+    "method": "curated_parameter_comment",
+    "source": "2;//环射的锁定时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//White screen early end time",
+    "exact_comment_source": "白屏提前结束时间",
+    "method": "curated_parameter_comment",
+    "source": "2;//白屏提前结束时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Instant-kill explosion delay",
+    "exact_comment_source": "直死爆炸延迟",
+    "method": "curated_parameter_comment",
+    "source": "2;//直死爆炸延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Time without damage before Shield Knight starts healing",
+    "exact_comment_source": "盾骑士不受伤害多久开始恢复血量",
+    "method": "curated_parameter_comment",
+    "source": "2;//盾骑士不受伤害多久开始恢复血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Corrosion duration",
+    "exact_comment_source": "腐蚀持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2;//腐蚀持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Number of falling rocks",
+    "exact_comment_source": "落石下落的数量",
+    "method": "curated_parameter_comment",
+    "source": "2;//落石下落的数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;//Insect movement speed multiplier",
+    "exact_comment_source": "虫子移动速度倍率",
+    "method": "curated_parameter_comment",
+    "source": "2;//虫子移动速度倍率",
+    "source_occurrences_in_v155": 1
+  }
+]

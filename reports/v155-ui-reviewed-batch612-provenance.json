@@ -1,0 +1,1066 @@
+[
+  {
+    "english": "L1 Crystal",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "L1晶体",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "L2 Crystal",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "L2晶体",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "L3 Crystal",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "L3晶体",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "L4 Crystal",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "L4晶体",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "V - Benevolent King Western Hunt",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "V键·仁王西狩",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "V - Green Melody",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "V键·青曲流觞",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "V - Qilin Roar in the Wild",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "V键·麟鸣于野",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Unstable State",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "不稳定态",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Unstable State: Spacetime rifts become unstable and occasionally send out fusion energy projectiles that deal wide-area damage. The player also takes some damage if caught in the blast.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "不稳定态：时空裂痕变的不再稳定，偶尔会传送出聚变能量弹，造成大范围伤害，若玩家在爆炸范围内也会受到一定伤害;",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch192.json"
+  },
+  {
+    "english": "Benevolent King Western Hunt - Light Energy",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "仁王西狩·光能",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Benevolent King Western Hunt - Dark Energy",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "仁王西狩·幽能",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Benevolent King Western Hunt - Sun and Moon",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "仁王西狩·日月",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Spirit Protection - Radiance",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "仙灵庇佑·光耀",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Spirit Protection - Sun and Moon",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "仙灵庇佑·日月",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Stillness Subdues Motion",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "以静制动",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Stillness Subdues Motion: Basic attacks direct the Divine Tree to attack the same target. Each basic attack adds 1 buff stack, increasing the tree damage against that target, up to 20 stacks.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "以静制动：普攻会引导神树攻击相同的目标，每次普攻叠加1层buff，提升神树对该目标的伤害，最多叠加20层",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Turn Misfortune to Fortune",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "化煞为吉",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Double Ingredients",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "双倍加料",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Double Ingredients: Skills are cast twice. The second cast deals partial damage, increasing with the amount of ingredients in the blender.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "双倍加料：施放技能时，进行双重施法，第二次施放仅造成部分伤害，伤害值会根据搅拌机中原料素材的数量提升",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Right-Click - Spirit Protection",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "右键·仙灵庇佑",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Right-Click - Jade Spirit",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "右键·碧玉驻灵",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Right-Click - Dragon Soul Form",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "右键·龙魂化形",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Fate Loop",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "命运回环",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Soul-Devouring Brand",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "噬魂烙印",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Heavenly Omen",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天呈异象",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Heavenly Omen: For the first few seconds after being summoned, Jade Qilin gain a burst of attack power and attack speed, but both decrease for the remaining duration.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天呈异象：翠翠麒被召唤出来的前几秒获得爆发攻击力及攻击频率提升，但在剩余时间内下降",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Divine Guidance",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天神指引",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Divine Guidance: Basic attacks trigger chain lightning that damages multiple targets. If there are no other units near a target, it hits that target multiple times.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天神指引：普攻附带闪电链，会对多个单位造成伤害，若目标周围无单位，则对目标自身造成多次伤害;",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch192.json"
+  },
+  {
+    "english": "Heavenly Radiance Core 1",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天耀核心1",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Heavenly Radiance Core 2",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天耀核心2",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Heavenly Radiance Core 3",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天耀核心3",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Heavenly Radiance Core 4",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天耀核心4",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Heavenly Radiance Core 5",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天耀核心5",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Heavenly Radiance Core 6",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "天耀核心6",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Primordial Breath",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "太初之息",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Primordial Breath: The V skill is disabled, but damage affected by Death and Dragon greatly increases. 【Spacetime Imprint】 CD is greatly reduced, and attacks with weapons summoned by 【Spacetime Imprint】 extend their duration.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "太初之息：V技能被禁用，但受“死神”和“龙”影响的伤害大幅提升，大幅缩减【时空刻痕】CD，持有【时空刻痕】召唤出的武器攻击时，会延长武器使用时间;",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch192.json"
+  },
+  {
+    "english": "Small Promotion",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "小型促销",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Left-Click - Reverence",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "左键·应尊",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Left-Click - Universal Blessing",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "左键·普化",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Reverence - Light Energy",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "应尊·光能",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Reverence - Dark Energy",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "应尊·幽能",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Reverence - Sun and Moon",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "应尊·日月",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Powerful Marinade",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "强效腌制",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Powerful Marinade - Pixel Back to School",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "强效腌制·像素返校",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Powerful Marinade - Rock Crystal",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "强效腌制·岩晶",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Grace for the World",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "恩泽渡世",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Grace for the World: After using the V skill, the Divine Tree creates an additional energy wave that deals area damage.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "恩泽渡世：释放V技能后，神树额外产生能量波造成范围伤害",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Chili Lover",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "无辣不欢",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Chili Lover - Rock Crystal",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "无辣不欢·岩晶",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Spacetime Fold",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "时空折叠",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Spacetime Fold: Every few seconds, a spacetime rift appears randomly near the player and fires small energy projectiles at enemies.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "时空折叠：每隔数秒，玩家周围会随机产生一道时空裂隙，从中发射小型能量弹攻击敌人；",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch192.json"
+  },
+  {
+    "english": "Universal Blessing - Radiance",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "普化·光耀",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Shadow Devour",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "暗影吞噬",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Shadow Devour: Shadow-Binding Thorns apply 【Corrosion】 on hit. A later thorn hit against a target with full 【Corrosion】 stacks triggers Shadow Devour, dealing additional damage.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "暗影吞噬：缚影棘命中目标时，都会对目标施加【侵蚀】，若后续缚影棘命中带有满层【侵蚀】的单位会触发暗影吞噬，造成额外伤害；",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch192.json"
+  },
+  {
+    "english": "No V Skill Card Equipped",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "未装备V键技能卡",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Eliminate value1 players in new PVP matches this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周在新PVP比赛中淘汰value1名玩家",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Land headshots on value1 players in new PVP matches this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周在新PVP比赛中爆头value1名玩家",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Sell value1 traps in Tower Defense this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周塔防模式出售value1个陷阱",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Defeat value1 monsters in Tower Defense this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周塔防模式击杀value1只怪物",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Place value1 traps in Tower Defense this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周塔防模式放置value1个陷阱",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Play Tower Defense for value1 minutes this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周塔防模式游戏value1分钟",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete value1 new PVP Team Deathmatch matches this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成value1场新PVP团竞模式",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete value1 new PVP Demolition matches this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成value1场新PVP爆破模式",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete value1 new ranked matches this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成value1局新排位赛",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete value1 matches in any mode this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成value1局比赛（任意模式）",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete value1 Abyss matches this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成value1局深渊秘境模式",
+    "source_occurrences_in_v155": 2,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete Mutation Frenzy value1 times this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成value1次变异狂潮模式",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete Hide and Seek value1 times this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成value1次躲猫猫模式",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete any Tower Defense on Normal difficulty value1 times this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成任意塔防普通难度value1次",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete any Tower Defense on Hero difficulty value1 times this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成任意塔防英雄难度value1次",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete any Hunt on Normal difficulty value1 times this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成任意猎场普通难度value1次",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete any Hunt on Hero difficulty value1 times this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周完成任意猎场英雄难度value1次",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Play for a total of value1 minutes this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周游戏时长累计value1分钟",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Defeat value1 BOSS enemies in Hunt mode this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周猎场模式击杀value1只BOSS",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Defeat value1 monsters in Hunt mode this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周猎场模式击杀value1只怪物",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Play Hunt mode for value1 minutes this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周猎场模式游戏value1分钟",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Win value1 new ranked matches this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周获得value1场新排位赛胜利",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Win value1 matches in the new PVP mode this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周获得value1局新PVP模式胜利",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Clear value1 Zombie Hunt matches on any difficulty this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周通关value1局僵尸猎场（任意难度）",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Clear value1 Tower Defense matches on any difficulty this week.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本周通关value1局塔防模式（任意难度）",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete value1 matches in any mode this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季内完成value1局比赛（任意模式）",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Play for more than value1 hours this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季内游戏时长超过value1小时",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Log in for value1 days this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季内登录value1天",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Eliminate value1 players in new PVP matches this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季在新PVP比赛中淘汰value1名玩家",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Defeat value1 monsters in Tower Defense this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季塔防模式击杀value1只怪物",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Play Tower Defense for value1 minutes this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季塔防模式游戏value1分钟",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete value1 matches in the new PVP mode this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季完成value1局新PVP模式",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete value1 Abyss matches this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季完成value1局深渊秘境模式",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete Mutation Frenzy value1 times this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季完成value1次变异狂潮模式",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Complete Hide and Seek value1 times this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季完成value1次躲猫猫模式",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Defeat value1 BOSS enemies in Hunt mode this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季猎场模式击杀value1只BOSS",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Play Hunt mode for value1 minutes this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季猎场模式游戏value1分钟",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Win value1 matches in the new PVP mode this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季获得value1场新PVP模式胜利",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Clear value1 Zombie Hunt matches on any difficulty this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季通关value1局僵尸猎场（任意难度）",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Clear value1 Tower Defense matches on any difficulty this season.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "本赛季通关value1局塔防模式（任意难度）",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_battle_pass_tasks_batch190.json"
+  },
+  {
+    "english": "Eternal Synchrony",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "永劫同调",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Special Tasting Sample: Using the V skill draws some juice to form a water shield around the player. The shield blocks projectiles and monsters. When it expires or the V skill is used again, it bursts into 5 consecutive shockwaves that deal high area damage. Damage increases with the ingredients in the blender. \\nInserting any core activates 【Special Tasting Sample】.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "特色试饮装：释放V技能时，将汲取部分果汁，并在自身周围形成特殊水盾，水盾能够抵挡射弹并阻隔怪物，持续时间结束或再次释放V技能，均可将水盾爆破，并形成5道连续的冲击波 ，对范围内的敌人造成高额伤害。伤害随搅拌机内素材的数量提升 \\n镶嵌任意核心均会激活【特色试饮装】效果",
+    "source_occurrences_in_v155": 4,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch192.json"
+  },
+  {
+    "english": "Sweet Tooth",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "独爱甜食",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Sweet Tooth - Pixel Back to School",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "独爱甜食·像素返校",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Sweet Tooth - Spring Breeze",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "独爱甜食·春岚",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Sweet Tooth - Spring Melody",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "独爱甜食·春韵",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Jade Kunlun: When the V skill summons the Divine Tree, the three-tailed cat senses ancient power and emerges. It chants in place, making nearby monsters tremble and take damage more frequently for the duration.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "玉吾昆仑：释放V技能召唤神树时，三尾猫感应到远古之力，破世而出。三尾猫在原地吟唱，使范围内怪物震颤，在持续时间内受到更多次伤害",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Nine Lives of the Jade Fox: When the V skill summons the Divine Tree, the nine-tailed fox senses ancient power and emerges. It charms enemies and deals damage; charmed enemies also take continuous damage and are slowed.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "玉狐九命：释放V技能召唤神树时，九尾狐感应到远古之力，破世而出。九尾狐魅惑敌人并造成伤害，敌人被魅惑时会受到持续伤害和减速效果",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Jade Thunder Strikes: When the V skill summons the Divine Tree, the Lightning Wolf senses ancient power and emerges. It summons lightning over a wide area, continuously damaging monsters and applying an electric shock that deals ongoing damage.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "玉雷惊天：释放V技能召唤神树时，闪电狼感应到远古之力，破世而出。在大范围内召唤雷电，对区域内的怪物持续造成伤害，同时对怪物造成电击效果，使怪物持续受到伤害",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Jade Kun Returns to the Abyss: When the V skill summons the Divine Tree, the Kun senses ancient power and emerges. It then roams the sky, raining over a wide area to continuously damage monsters and increase the player movement speed.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "玉鲲归墟：释放V技能召唤神树时，鲲感应到远古之力，破世而出。后在天空遨游，在大范围内降下甘霖，对区域内的怪物持续造成伤害，同时提升玩家的移动速度",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Auspicious Beast Mark",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "瑞兽刻印",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Auspicious Beast Mark: When no Jade Qilin are present, greatly increase the player basic attack damage. The longer since the last summon, the greater the damage bonus.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "瑞兽刻印：当场上不存在翠翠麒时，大幅提升玩家普攻伤害，距玩家上次召唤时间越久，伤害加成越高",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Stored Sweetness",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "甜味储存",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Stored Sweetness: Skills mark targets on hit. Subsequent damage to the target is stored at a fixed proportion and causes an additional explosion when the mark expires. cd25 seconds; explosion power increases with the amount of butter in the blender.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "甜味储存：技能在命中目标时会同时对目标进行标记，后续对该单位造成伤害时，将伤害按照一定的比例进行储存，并在标记时间结束后产生一次额外的爆炸伤害，cd25秒，爆炸威力随搅拌机中的黄油数量提升",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Sweet Drink - Rock Crystal",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "甜饮·岩晶",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Jade Spirit - Light Energy",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "碧玉驻灵·光能",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Jade Spirit - Dark Energy",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "碧玉驻灵·幽能",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Particle Frenzy",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "粒子狂热",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  },
+  {
+    "english": "Particle Frenzy: Basic attacks also fire two additional energy projectiles. All energy projectiles can add stacks of basic attack damage and Rapid Frenzy for the player.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "粒子狂热：普攻也会发射两发额外的能量弹，所有能量弹都可为玩家叠加普攻伤害和急速狂热层数;",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch192.json"
+  },
+  {
+    "english": "Hallucinogenic Flavor",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "致幻风味",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Hallucinogenic Flavor: Skills apply a hallucinogenic effect that increases weak-point damage. Defeating an affected enemy leaves a pool of strong acid that deals continuous damage. More mushrooms in the blender strengthen the effect and increase the weak-point and acid damage multipliers.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "致幻风味：技能会对目标施加致幻效果，受影响的敌人将会受到更高的弱点伤害；消灭受致幻效果影响的敌人时，会在原地留下一滩可造成持续性伤害的强力酸液。搅拌机中蘑菇素材的数量越多，致幻效果越强，弱点伤害和酸液伤害的倍率也会更高",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Bonus Butter",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "赠送黄油",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Bonus Butter: Basic attacks coat the target with a butter bomb. After 50 stacks, the next attack triggers an explosion dealing high area damage. Explosion damage increases with the amount of butter in the blender.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "赠送黄油：普攻命中目标，则会在其表面涂抹一层黄油炸弹，达到50层后再次攻击该目标将引发爆炸效果，在一定范围内造成高额伤害，爆炸伤害随搅拌机中的黄油数量提升",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Super Blend",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "超级搅拌",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Super Blend - Spring Breeze",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "超级搅拌·春岚",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Super Blend - Spring Melody",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "超级搅拌·春韵",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Reincarnation Crystal",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "轮回晶体",
+    "source_occurrences_in_v155": 3,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "More Heat",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "辣度提升",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "More Heat: Skill damage has a chance to apply a stackable burn that deals continuous damage for 20 seconds, up to 5 stacks. Burn damage increases with the number of peppers in the blender.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "辣度提升：技能对目标造成伤害时，将有概率额外施加可叠加的灼烧效果，灼烧效果会对敌人造成持续性伤害，持续20秒，最多可叠加5层。灼烧伤害会随搅拌机中辣椒数量提升",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Spicy Drink - Pixel Back to School",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "辣饮·像素返校",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Spicy Drink - Spring Breeze",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "辣饮·春岚",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Spicy Drink - Spring Melody",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "辣饮·春韵",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Universal Reincarnation Experience Stone",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "通用轮回经验石",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Dragon Echo",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "飓龙回响",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Qilin Shadow Formation",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "麒麟影阵",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch191.json"
+  },
+  {
+    "english": "Qilin Shadow Formation: When at least 4 Jade Qilin are present, all Jade Qilin go berserk, increasing attack power and attack speed for several seconds.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "麒麟影阵：当场上翠翠麒数量不少于4时，所有翠翠麒暴走，攻击力及攻击频率提升，持续数秒",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_descriptions_batch191.json"
+  },
+  {
+    "english": "Qilin Roar in the Wild - Radiance",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "麟鸣于野·光耀",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_season_store_names_batch161.json"
+  },
+  {
+    "english": "Dark Domain Spread",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "黯域蔓延",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_season_talent_names_batch192.json"
+  }
+]

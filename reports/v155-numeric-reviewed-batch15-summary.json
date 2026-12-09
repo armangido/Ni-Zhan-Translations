@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 143
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 117,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 143,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "cbf56c95cbd6dda5449f517b57189fa2daf6f2039cd0a808f4c8b298cbcc689f",
+  "terms_in_lexicon": 121,
+  "top_comment_counts": {
+    "/** 吸血的转化比率 (0, 1]*/": 2,
+    "/** 每次攻击最大吸收的血量上限 */": 2,
+    "float 特殊无人机的索敌范围，中心点是核心": 2,
+    "乐技能3木偶血量": 2,
+    "左键普通射弹--加速器": 2,
+    "普攻前置弹药": 2,
+    "最大龙魂buff 触发主动技能条件": 2,
+    "有几波冰刺花": 3,
+    "榴弹前置弹药": 3,
+    "榴弹后置弹药": 3,
+    "烛台弱点血量": 2,
+    "联动时的技能CD": 2,
+    "肩部护甲": 2,
+    "蓄力时长": 2,
+    "虫子死亡充能点数": 2,
+    "重击最大范围": 2,
+    "长按进度条时间 （满蓄能状态所需时间）": 2,
+    "霰弹爆炸射弹生命周期": 2,
+    "额外暴击伤害 总伤害 =原伤害x（1+CriticalDamage）": 2,
+    "魔典弱点血量": 2
+  },
+  "total_source_occurrences": 479,
+  "version": "v155"
+}

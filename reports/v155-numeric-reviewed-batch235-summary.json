@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 87
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 87,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 87,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "80ae51aba2482bc8cd0c8ded48b507133231e555a91cf3348b548e3610d880b6",
+  "terms_in_lexicon": 87,
+  "top_comment_counts": {
+    "15星": 1,
+    "16星": 1,
+    "17星": 1,
+    "EMP炸弹伤害": 1,
+    "V技能冷却时间": 1,
+    "二段V(献祭)期间V键伤害半径": 1,
+    "右键熔岩飞行速度": 1,
+    "国王卡组伤害": 1,
+    "寻怪范围": 1,
+    "小怪伤害范围": 1,
+    "小怪幕伤害范围": 1,
+    "左键子弹飞行速度": 1,
+    "引爆伤害": 1,
+    "扫描光线旋转的速度": 1,
+    "机甲枪械伤害缩减阈值（非大杀器）": 1,
+    "空中敌人索敌范围": 1,
+    "结晶锥伤害范围": 1,
+    "结晶锥击退范围": 1,
+    "落雷三段半径": 1,
+    "蚁卵产生范围(短边)": 1
+  },
+  "total_source_occurrences": 87,
+  "version": "v155"
+}

@@ -1,0 +1,37 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 19
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 19,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 19,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "d2045f3ae65dc0eca337c98922483620604725298806f83613eb6841ef69c0eb",
+  "terms_in_lexicon": 23,
+  "top_comment_counts": {
+    "1次寻路间隔内被阻挡的时间长度，超过这个值会触发返回角色身边逻辑": 1,
+    "冷却时间(变异版=30, 现在变异由使用者自行调整)": 1,
+    "可进行Combo最小的持续时间(Combo成功后下次持续时间小于等于此值则结束Combo状态)": 1,
+    "回收成功后，开火冷却一小段时间，客户端要做表现(回收飞镖动作时长)": 1,
+    "在动作时间上扣掉0.1秒的回idle时间，也就是轻刀第二刀接下一次轻刀第一刀的时间": 1,
+    "坍缩炮N连发发射时间间隔 (VN_ContinuousCount * VN_ProjectileInterval > VN_FireInterval 的超出连射次数无效)": 1,
+    "多连发时间间隔(注意此项乘连发次数需要小于飞雷神开火间隔 FireInterval)": 1,
+    "急速狂热:时间窗口内最多命中多少个有效目标(<=0 使用急速狂热自身配置值)": 1,
+    "急速狂热:限制命中目标数量的时间窗口(<=0 使用急速狂热自身配置值)": 1,
+    "怪物中毒debuff持续时间（秒），离开区域仍持续掉血": 1,
+    "激光模式冷却时间，从每次右键激光模式使用结束开始计时": 1,
+    "百鬼夜行第一波/预警区/预警时间(0-1秒,超过1秒会报错！)": 1,
+    "百鬼夜行第二波/预警区/预警时间(0-1秒,超过1秒会报错！)": 1,
+    "碎月陨晶发射间隔(默认加1 给预警留时间 不能太短 会造成预警显示不出)": 1,
+    "积少成多1级，右键飞雷神Combo成功时，每次衰减的时间减少0.10秒": 1,
+    "积少成多2级，右键飞雷神Combo成功时，每次衰减的时间减少0.15秒": 1,
+    "积少成多3级，右键飞雷神Combo成功时，每次衰减的时间减少0.20秒": 1,
+    "空气墙爆炸产生的推力的效果持续时间（除非表现不好否则不建议修改）": 1,
+    "陨石生成延迟时间，即点燃 BUFF 结束或怪物死亡后多久生成陨石": 1
+  },
+  "total_source_occurrences": 20,
+  "version": "v155"
+}

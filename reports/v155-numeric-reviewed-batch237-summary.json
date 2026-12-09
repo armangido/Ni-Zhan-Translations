@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 82
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 82,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 82,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "022b27105b05bd146aec5cf2929e8d1e3489193284c19a952f05605187faf36b",
+  "terms_in_lexicon": 82,
+  "top_comment_counts": {
+    "小水晶被点击后生成的小怪数量": 1,
+    "小蝙蝠群伤害频率": 1,
+    "小蝙蝠群受到攻击伤害值": 1,
+    "小蝙蝠群最小数量": 1,
+    "小蝾螈每0.2秒充能数": 1,
+    "岩石射弹石化时长": 1,
+    "左击单次加能量": 1,
+    "带1个晶石伤害加成": 1,
+    "开盾状态切到冲锋枪时长": 1,
+    "开盾状态切回机枪时长": 1,
+    "引爆伤害判定次数（单次）": 1,
+    "当前女帝印记能量每次命中怪增加的值": 1,
+    "恢复Hp的时间间隔": 1,
+    "恢复每跳间隔时间": 1,
+    "打拳次数": 1,
+    "技能4技能触发后首个预警出现时间": 1,
+    "技能cd 开始释放时开始计算": 1,
+    "技能回血间隔": 1,
+    "投掷武器开火增加能量": 1,
+    "护盾添加间隔": 1
+  },
+  "total_source_occurrences": 82,
+  "version": "v155"
+}

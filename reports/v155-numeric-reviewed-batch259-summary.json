@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 88
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 88,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 88,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "314ece1749ff6f3b331ab9335cd822c708fc31827ad3320b0e39ef98e5bb80a9",
+  "terms_in_lexicon": 88,
+  "top_comment_counts": {
+    "AOE最大数量配置": 1,
+    "V键强化小火龙爆炸范围": 1,
+    "伤害半径  象牙横扫": 1,
+    "伤害盒生命周期": 1,
+    "僚机返回到着陆判定半径": 1,
+    "光球存储数量43星": 1,
+    "列车门从开到关的时间": 1,
+    "变向次数": 1,
+    "变怪": 1,
+    "场景内龙相对偏移距离": 1,
+    "增伤存在时间7": 1,
+    "弹射飞行速度": 1,
+    "技能动画时间，这个时间内宠物不会移动": 1,
+    "火焰爆炸伤害": 1,
+    "火结束": 1,
+    "盾射弹伤害": 1,
+    "第一个斧子射弹伤害": 1,
+    "结晶锥速度": 1,
+    "高级版加血量": 1,
+    "黑暗物质吸附检测距离": 1
+  },
+  "total_source_occurrences": 88,
+  "version": "v155"
+}

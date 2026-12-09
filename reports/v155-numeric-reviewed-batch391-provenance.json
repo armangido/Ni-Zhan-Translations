@@ -1,0 +1,86 @@
+[
+  {
+    "english": "0.12;Green Dragon base damage bonus",
+    "exact_comment_source": "绿龙基础增伤值",
+    "method": "curated_parameter_comment",
+    "source": "0.12;绿龙基础增伤值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.14;Blue Dragon base damage bonus",
+    "exact_comment_source": "蓝龙基础增伤值",
+    "method": "curated_parameter_comment",
+    "source": "0.14;蓝龙基础增伤值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Dark Moment movement speed increase",
+    "exact_comment_source": "暗时刻移速上升",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//暗时刻移速上升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Gun Spirit energy projectile damage bonus",
+    "exact_comment_source": "枪灵能量弹增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.1;枪灵能量弹增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Atrium Tower power increased by 20%",
+    "exact_comment_source": "中庭之塔电力值增加20%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;中庭之塔电力值增加20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Nine Realms Tower power increased by an additional 20%",
+    "exact_comment_source": "九界之塔电力值额外增加20%",
+    "method": "curated_parameter_comment",
+    "source": "0.2;九界之塔电力值额外增加20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Fox slow effect",
+    "exact_comment_source": "狐 减速效果",
+    "method": "curated_parameter_comment",
+    "source": "0.2;狐 减速效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.30;Blue Dragon damage bonus cap",
+    "exact_comment_source": "蓝龙增伤上限",
+    "method": "curated_parameter_comment",
+    "source": "0.30;蓝龙增伤上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.32;Green Dragon damage bonus cap",
+    "exact_comment_source": "绿龙增伤上限",
+    "method": "curated_parameter_comment",
+    "source": "0.32;绿龙增伤上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.34;Sun-Shooting Bird end animation duration",
+    "exact_comment_source": "射日鸟end动画时长",
+    "method": "curated_parameter_comment",
+    "source": "0.34;射日鸟end动画时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Lightning ball trigger probability in normal state",
+    "exact_comment_source": "常态下，雷电球触发概率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//常态下，雷电球触发概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Foxfire ball trigger probability in normal state",
+    "exact_comment_source": "常态下，狐火球触发概率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;常态下，狐火球触发概率",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 92
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 92,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 92,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "49d44d033ec972242c8770a84eb95b27f972f5f7c67e90334e7fcb237566ab67",
+  "terms_in_lexicon": 92,
+  "top_comment_counts": {
+    "战甲下蹲基础视线高度倍数": 1,
+    "战甲滞空结束冷却间隔": 1,
+    "技能3震动间隔": 1,
+    "技能4预警至发射的延迟时间": 1,
+    "技能生存周期": 1,
+    "技能等待时间 即多少秒后挂buff": 1,
+    "护盾CD": 1,
+    "护盾层数": 1,
+    "护盾消失时间": 1,
+    "提升总伤害持续时间": 1,
+    "攻击时可最多同时对n个怪物造成伤害": 1,
+    "放完技能待机时间": 1,
+    "效果区San值": 1,
+    "效果区持续时间": 1,
+    "新伤害=原始*MechaExDmg": 1,
+    "普攻最大命中": 1,
+    "普攻联动ATD25 冰冻持续时间": 1,
+    "普通技能释放间隔": 1,
+    "最大储存冲刺次数": 1,
+    "最大减伤次数": 1
+  },
+  "total_source_occurrences": 92,
+  "version": "v155"
+}

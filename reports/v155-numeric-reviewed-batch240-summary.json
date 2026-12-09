@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 88
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 88,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 88,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "41114eb74d017a12e71821c2887d8a36c567db18fbca86a0ee8b59242ff3bde2",
+  "terms_in_lexicon": 88,
+  "top_comment_counts": {
+    "充能距离": 1,
+    "光束伤害检测宽度": 1,
+    "冲刺碰撞（伤害+推开）判定半径": 1,
+    "出生z轴偏移": 1,
+    "击退检测半径": 1,
+    "分散斧子伤害半径": 1,
+    "切到手套所需能量": 1,
+    "剑气波高": 1,
+    "占领半径范围": 1,
+    "占领高度范围": 1,
+    "双星离子团初速度": 1,
+    "右击击退范围": 1,
+    "右键护盾生成距离500": 1,
+    "固定伤害模式下使用的固定伤害值": 1,
+    "圆周偏移半径(离玩家周围)": 1,
+    "圆环内半径": 1,
+    "地面伤害盒伤害数值": 1,
+    "大雪球加速度": 1,
+    "小雪球加速度": 1,
+    "扇形伤害的圆心角": 1
+  },
+  "total_source_occurrences": 88,
+  "version": "v155"
+}

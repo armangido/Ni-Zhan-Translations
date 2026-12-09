@@ -1,0 +1,618 @@
+[
+  {
+    "english": "200;Charge distance",
+    "exact_comment_source": "充能距离",
+    "method": "curated_parameter_comment",
+    "source": "200;充能距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Beam damage detection width",
+    "exact_comment_source": "光束伤害检测宽度",
+    "method": "curated_parameter_comment",
+    "source": "200;光束伤害检测宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Dash collision (damage+push) check radius",
+    "exact_comment_source": "冲刺碰撞（伤害+推开）判定半径",
+    "method": "curated_parameter_comment",
+    "source": "200;冲刺碰撞（伤害+推开）判定半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Spawn z-axis offset",
+    "exact_comment_source": "出生z轴偏移",
+    "method": "curated_parameter_comment",
+    "source": "200;出生z轴偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Knockback detection radius",
+    "exact_comment_source": "击退检测半径",
+    "method": "curated_parameter_comment",
+    "source": "200;击退检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Scattered axe damage radius",
+    "exact_comment_source": "分散斧子伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "200;分散斧子伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Energy required to switch to gloves",
+    "exact_comment_source": "切到手套所需能量",
+    "method": "curated_parameter_comment",
+    "source": "200;切到手套所需能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Sword aura wave height",
+    "exact_comment_source": "剑气波高",
+    "method": "curated_parameter_comment",
+    "source": "200;剑气波高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Capture radius",
+    "exact_comment_source": "占领半径范围",
+    "method": "curated_parameter_comment",
+    "source": "200;占领半径范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Capture height range",
+    "exact_comment_source": "占领高度范围",
+    "method": "curated_parameter_comment",
+    "source": "200;占领高度范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Twin Star ion cluster initial speed",
+    "exact_comment_source": "双星离子团初速度",
+    "method": "curated_parameter_comment",
+    "source": "200;双星离子团初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Right-click knockback range",
+    "exact_comment_source": "右击击退范围",
+    "method": "curated_parameter_comment",
+    "source": "200;右击击退范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Right-click shield spawn distance 500",
+    "exact_comment_source": "右键护盾生成距离500",
+    "method": "curated_parameter_comment",
+    "source": "200;右键护盾生成距离500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Fixed damage used in fixed-damage mode",
+    "exact_comment_source": "固定伤害模式下使用的固定伤害值",
+    "method": "curated_parameter_comment",
+    "source": "200;固定伤害模式下使用的固定伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Circular offset radius (around player)",
+    "exact_comment_source": "圆周偏移半径(离玩家周围)",
+    "method": "curated_parameter_comment",
+    "source": "200;圆周偏移半径(离玩家周围)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Ring inner radius",
+    "exact_comment_source": "圆环内半径",
+    "method": "curated_parameter_comment",
+    "source": "200;圆环内半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Ground damage hitbox damage",
+    "exact_comment_source": "地面伤害盒伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "200;地面伤害盒伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Large snowball acceleration",
+    "exact_comment_source": "大雪球加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;大雪球加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Small snowball acceleration",
+    "exact_comment_source": "小雪球加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;小雪球加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Sector damage central angle",
+    "exact_comment_source": "扇形伤害的圆心角",
+    "method": "curated_parameter_comment",
+    "source": "200;扇形伤害的圆心角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Skill landing distance from player",
+    "exact_comment_source": "技能落地据玩家距离",
+    "method": "curated_parameter_comment",
+    "source": "200;技能落地据玩家距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Shockwave stage 2 skill radius",
+    "exact_comment_source": "振动波2段技能半径",
+    "method": "curated_parameter_comment",
+    "source": "200;振动波2段技能半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Attack speed Frost Sword damage range",
+    "exact_comment_source": "攻速玄霜剑伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;攻速玄霜剑伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Spin damage range",
+    "exact_comment_source": "旋转伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;旋转伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Drone cage spawn offset",
+    "exact_comment_source": "无人机牢笼出生点偏移",
+    "method": "curated_parameter_comment",
+    "source": "200;无人机牢笼出生点偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Puppet spawn offset distance",
+    "exact_comment_source": "木偶出生偏移距离",
+    "method": "curated_parameter_comment",
+    "source": "200;木偶出生偏移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Damage area radius per ant egg",
+    "exact_comment_source": "每个蚁卵的伤害区域半径",
+    "method": "curated_parameter_comment",
+    "source": "200;每个蚁卵的伤害区域半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Water blade explosion damage range",
+    "exact_comment_source": "水刃爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;水刃爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Magic circle launch height",
+    "exact_comment_source": "法阵击飞高度",
+    "method": "curated_parameter_comment",
+    "source": "200;法阵击飞高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Flame acceleration",
+    "exact_comment_source": "火焰加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;火焰加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Fireball collision radius (spherical sweep against obstacles)",
+    "exact_comment_source": "炎球碰撞半径(球形扫掠障碍物)",
+    "method": "curated_parameter_comment",
+    "source": "200;炎球碰撞半径(球形扫掠障碍物)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Ignite BUFF: ignition within radius 200",
+    "exact_comment_source": "点燃BUFF:引燃 半径200范围内",
+    "method": "curated_parameter_comment",
+    "source": "200;点燃BUFF:引燃 半径200范围内",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Orbiting sword spawn circle radius",
+    "exact_comment_source": "环绕剑生成圈的半径",
+    "method": "curated_parameter_comment",
+    "source": "200;环绕剑生成圈的半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Orb spawn distance",
+    "exact_comment_source": "生成球距离",
+    "method": "curated_parameter_comment",
+    "source": "200;生成球距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Spawn height, can be matched to effects",
+    "exact_comment_source": "生成高度 可以配合特效",
+    "method": "curated_parameter_comment",
+    "source": "200;生成高度 可以配合特效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Linear landing point spacing",
+    "exact_comment_source": "直线落点间距",
+    "method": "curated_parameter_comment",
+    "source": "200;直线落点间距",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Movement speed range",
+    "exact_comment_source": "移速范围",
+    "method": "curated_parameter_comment",
+    "source": "200;移速范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Arrow acceleration",
+    "exact_comment_source": "箭加速度",
+    "method": "curated_parameter_comment",
+    "source": "200;箭加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Arrow rain damage radius  charged arrow rain attack",
+    "exact_comment_source": "箭雨伤害半径  蓄力箭雨攻击",
+    "method": "curated_parameter_comment",
+    "source": "200;箭雨伤害半径  蓄力箭雨攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Mucus projectile explosion damage range",
+    "exact_comment_source": "粘液弹爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;粘液弹爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Maximum Z-axis difference between tiger search origin and enemy",
+    "exact_comment_source": "老虎寻怪起点与敌人Z轴最大差值",
+    "method": "curated_parameter_comment",
+    "source": "200;老虎寻怪起点与敌人Z轴最大差值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Tiger damage area radius",
+    "exact_comment_source": "老虎造成伤害范围半径",
+    "method": "curated_parameter_comment",
+    "source": "200;老虎造成伤害范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Spread search radius",
+    "exact_comment_source": "蔓延搜索半径",
+    "method": "curated_parameter_comment",
+    "source": "200;蔓延搜索半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Passive spawn radius",
+    "exact_comment_source": "被动生成半径",
+    "method": "curated_parameter_comment",
+    "source": "200;被动生成半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Tracking egg damage radius",
+    "exact_comment_source": "追踪蛋伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "200;追踪蛋伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Damage dealt cap",
+    "exact_comment_source": "造成的伤害限制",
+    "method": "curated_parameter_comment",
+    "source": "200;造成的伤害限制",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Lightning Wolf area damage width",
+    "exact_comment_source": "闪电狼区域伤害宽",
+    "method": "curated_parameter_comment",
+    "source": "200;闪电狼区域伤害宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Lightning Wolf area damage height",
+    "exact_comment_source": "闪电狼区域伤害高",
+    "method": "curated_parameter_comment",
+    "source": "200;闪电狼区域伤害高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;(Setting inactive: horizontal width)",
+    "exact_comment_source": "（配置不生效左右宽度）",
+    "method": "curated_parameter_comment",
+    "source": "200;（配置不生效左右宽度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20500;22 stars",
+    "exact_comment_source": "22星",
+    "method": "curated_parameter_comment",
+    "source": "20500;22星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "205; Tentacle sweep shockwave movement speed",
+    "exact_comment_source": "触手横扫冲击波移速",
+    "method": "curated_parameter_comment",
+    "source": "205; 触手横扫冲击波移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;\t//Turret laser damage hitbox width",
+    "exact_comment_source": "炮台激光伤害盒宽度",
+    "method": "curated_parameter_comment",
+    "source": "20;\t//炮台激光伤害盒宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;                         Stacks required to enter dash state",
+    "exact_comment_source": "多少层后为冲刺状态",
+    "method": "curated_parameter_comment",
+    "source": "20;                         多少层后为冲刺状态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20; Forward position per poison projectile damage area push",
+    "exact_comment_source": "毒弹伤害域每一次往前推的位置",
+    "method": "curated_parameter_comment",
+    "source": "20; 毒弹伤害域每一次往前推的位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;// Armor duration",
+    "exact_comment_source": "护甲持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;// 护甲持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;// Maximum dash count",
+    "exact_comment_source": "最大冲刺次数",
+    "method": "curated_parameter_comment",
+    "source": "20;// 最大冲刺次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//V skill restores primary weapon V skill energy",
+    "exact_comment_source": "V技能 回复主武器V技能能量值",
+    "method": "curated_parameter_comment",
+    "source": "20;//V技能 回复主武器V技能能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Left-click projectile damage hitbox width during V skill",
+    "exact_comment_source": "V技能时左键射弹伤害盒子宽",
+    "method": "curated_parameter_comment",
+    "source": "20;//V技能时左键射弹伤害盒子宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Left-click projectile damage hitbox length during V skill",
+    "exact_comment_source": "V技能时左键射弹伤害盒子长",
+    "method": "curated_parameter_comment",
+    "source": "20;//V技能时左键射弹伤害盒子长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Left-click projectile damage hitbox height during V skill",
+    "exact_comment_source": "V技能时左键射弹伤害盒子高",
+    "method": "curated_parameter_comment",
+    "source": "20;//V技能时左键射弹伤害盒子高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Damage area damage value",
+    "exact_comment_source": "伤害域伤害值",
+    "method": "curated_parameter_comment",
+    "source": "20;//伤害域伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Light Moment entry condition",
+    "exact_comment_source": "光时刻进入条件",
+    "method": "curated_parameter_comment",
+    "source": "20;//光时刻进入条件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Freeze duration",
+    "exact_comment_source": "冰冻持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;//冰冻持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Cooldown",
+    "exact_comment_source": "冷却cd",
+    "method": "curated_parameter_comment",
+    "source": "20;//冷却cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Single-hit knockback distance",
+    "exact_comment_source": "单击击退距离",
+    "method": "curated_parameter_comment",
+    "source": "20;//单击击退距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Damage per bullet",
+    "exact_comment_source": "单发子弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "20;//单发子弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Hit count",
+    "exact_comment_source": "受伤次数",
+    "method": "curated_parameter_comment",
+    "source": "20;//受伤次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Duration",
+    "exact_comment_source": "持续时长",
+    "method": "curated_parameter_comment",
+    "source": "20;//持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Crystal pre-placement movement amount",
+    "exact_comment_source": "晶石预放置移动幅度",
+    "method": "curated_parameter_comment",
+    "source": "20;//晶石预放置移动幅度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Dark Moment entry condition",
+    "exact_comment_source": "暗时刻进入条件",
+    "method": "curated_parameter_comment",
+    "source": "20;//暗时刻进入条件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Energy deducted per turret shot",
+    "exact_comment_source": "炮台每次发炮减去能量",
+    "method": "curated_parameter_comment",
+    "source": "20;//炮台每次发炮减去能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Explosion cooldown",
+    "exact_comment_source": "爆炸cd",
+    "method": "curated_parameter_comment",
+    "source": "20;//爆炸cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Hunt effect duration per stack",
+    "exact_comment_source": "猎杀效果每层的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;//猎杀效果每层的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Gold object lifetime",
+    "exact_comment_source": "金币类生命周期",
+    "method": "curated_parameter_comment",
+    "source": "20;//金币类生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Lightning appearance interval",
+    "exact_comment_source": "闪电出现间隔",
+    "method": "curated_parameter_comment",
+    "source": "20;//闪电出现间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//Lightning orb initial spawn position",
+    "exact_comment_source": "雷球生成初始位置",
+    "method": "curated_parameter_comment",
+    "source": "20;//雷球生成初始位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//San deduction in bat area around bone needles",
+    "exact_comment_source": "骨针周围蝙蝠区的San值扣除",
+    "method": "curated_parameter_comment",
+    "source": "20;//骨针周围蝙蝠区的San值扣除",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;//San deducted by chirp (three stacks);",
+    "exact_comment_source": "鸣叫扣除的San值（三层）;",
+    "method": "curated_parameter_comment",
+    "source": "20;//鸣叫扣除的San值（三层）;",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;100 chance is 20%",
+    "exact_comment_source": "100的概率是20%",
+    "method": "curated_parameter_comment",
+    "source": "20;100的概率是20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;41-star Light Flash Light Shield maximum stacks",
+    "exact_comment_source": "41星光闪光盾最大层数",
+    "method": "curated_parameter_comment",
+    "source": "20;41星光闪光盾最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;; Shared outside Zombie Hunt",
+    "exact_comment_source": ";除猎场以外共享",
+    "method": "curated_parameter_comment",
+    "source": "20;;除猎场以外共享",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Debuff duration",
+    "exact_comment_source": "Debuff时长",
+    "method": "curated_parameter_comment",
+    "source": "20;Debuff时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;F key rock wall lifetime, in s",
+    "exact_comment_source": "F键生成的岩石墙的生命周期，单位s",
+    "method": "curated_parameter_comment",
+    "source": "20;F键生成的岩石墙的生命周期，单位s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;V skill wingman duration",
+    "exact_comment_source": "V技能僚机持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;V技能僚机持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;V key ultimate attack count",
+    "exact_comment_source": "V键大招攻击次数",
+    "method": "curated_parameter_comment",
+    "source": "20;V键大招攻击次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Energy gained by v skill",
+    "exact_comment_source": "v技能增加的能量值",
+    "method": "curated_parameter_comment",
+    "source": "20;v技能增加的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Level one HP recovery value",
+    "exact_comment_source": "一级HP恢复值",
+    "method": "curated_parameter_comment",
+    "source": "20;一级HP恢复值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Second-stage V (Sacrifice) skill duration",
+    "exact_comment_source": "二段V(献祭)技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;二段V(献祭)技能持续时间",
+    "source_occurrences_in_v155": 1
+  }
+]

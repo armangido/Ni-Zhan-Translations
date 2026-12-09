@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 83
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 83,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 83,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "dec09ff2d6bd6fe232eae827cd15bf85a2cb03a8cf007e7906082073ba979d6a",
+  "terms_in_lexicon": 83,
+  "top_comment_counts": {
+    "最大护盾值": 1,
+    "最小冲刺距离": 1,
+    "最短冲刺距离": 1,
+    "朝Boss去时的初速度": 1,
+    "检测周围玩家人数范围": 1,
+    "检测敌人半径": 1,
+    "检测范围": 1,
+    "检测范围横向一半": 1,
+    "检测范围高度一半": 1,
+    "毒液弹碰撞伤害": 1,
+    "水墙与Boss的半径": 1,
+    "法阵爆炸范围500": 1,
+    "法阵爆炸范围500(三件套)": 1,
+    "滚雪球最后爆炸伤害范围": 1,
+    "滞空移动速度上限": 1,
+    "激光柱地面移动速度": 1,
+    "火墙圆心距玩家距离": 1,
+    "火焰持续伤害检测Pitch": 1,
+    "火焰持续伤害检测Yaw": 1,
+    "灼烧区域伤害": 1
+  },
+  "total_source_occurrences": 83,
+  "version": "v155"
+}

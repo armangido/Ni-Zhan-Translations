@@ -1,0 +1,464 @@
+[
+  {
+    "english": "0.3;//Normal state damage reduction multiplier",
+    "exact_comment_source": "普通状态减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//普通状态减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Flame interval",
+    "exact_comment_source": "火焰间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//火焰间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Sacrifice ritual trigger condition (health percentage)",
+    "exact_comment_source": "献祭仪式触发条件（血量百分比）",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//献祭仪式触发条件（血量百分比）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Movement speed increase percentage after passing through the porch",
+    "exact_comment_source": "穿越门廊后增加移速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//穿越门廊后增加移速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Lingering ground damage area spawn interval while walking",
+    "exact_comment_source": "行走时地面残留伤害域产生间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//行走时地面残留伤害域产生间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Linked skill clone spawn delay",
+    "exact_comment_source": "连携技能分身延迟生成时间",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//连携技能分身延迟生成时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Doorpost damage area slow duration",
+    "exact_comment_source": "门柱伤害范围减速时间",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//门柱伤害范围减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Lightning damage interval",
+    "exact_comment_source": "闪电伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//闪电伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;//Black fog movement speed reduction",
+    "exact_comment_source": "黑雾移速下降",
+    "method": "curated_parameter_comment",
+    "source": "0.3;//黑雾移速下降",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;1P aura effect overall scale",
+    "exact_comment_source": "1P光环特效整体缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.3;1P光环特效整体缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Player movement speed increase percentage during V key",
+    "exact_comment_source": "V键期间玩家移速增加百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.3;V键期间玩家移速增加百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;beam damage interval",
+    "exact_comment_source": "beam伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;beam伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Light orb trigger chance",
+    "exact_comment_source": "光球触发概率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;光球触发概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Six-piece set, Rage-critical hit chance",
+    "exact_comment_source": "六件套,狂暴-暴击概率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;六件套,狂暴-暴击概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Six-piece set, Swift-movement speed increased by 30%",
+    "exact_comment_source": "六件套,疾行-移速提升30%",
+    "method": "curated_parameter_comment",
+    "source": "0.3;六件套,疾行-移速提升30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Spawn interval",
+    "exact_comment_source": "出生间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;出生间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Reduce ordinary monster damage (percentage)",
+    "exact_comment_source": "削减小怪伤害（百分比）",
+    "method": "curated_parameter_comment",
+    "source": "0.3;削减小怪伤害（百分比）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Right-click set A damage reduction multiplier",
+    "exact_comment_source": "右键A套伤害降低倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;右键A套伤害降低倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Right-click check time after pushing monsters",
+    "exact_comment_source": "右键推怪后检测时间",
+    "method": "curated_parameter_comment",
+    "source": "0.3;右键推怪后检测时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Recovery animation duration",
+    "exact_comment_source": "后摇动画时间",
+    "method": "curated_parameter_comment",
+    "source": "0.3;后摇动画时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Healing health threshold",
+    "exact_comment_source": "回血血线",
+    "method": "curated_parameter_comment",
+    "source": "0.3;回血血线",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Fire rate increase percentage",
+    "exact_comment_source": "增加射速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.3;增加射速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Health ratio for attack increase 4",
+    "exact_comment_source": "增加攻击力的血量比例4",
+    "method": "curated_parameter_comment",
+    "source": "0.3;增加攻击力的血量比例4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Health ratio for attack speed increase 3",
+    "exact_comment_source": "增加攻速的血量比例3",
+    "method": "curated_parameter_comment",
+    "source": "0.3;增加攻速的血量比例3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Ice damage interval-ordinary monsters",
+    "exact_comment_source": "寒冰伤害间隔-小怪",
+    "method": "curated_parameter_comment",
+    "source": "0.3;寒冰伤害间隔-小怪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Ice damage interval-elite monsters",
+    "exact_comment_source": "寒冰伤害间隔-精英怪",
+    "method": "curated_parameter_comment",
+    "source": "0.3;寒冰伤害间隔-精英怪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Projectile firing interval",
+    "exact_comment_source": "射弹开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;射弹开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Rock projectile spawn chance",
+    "exact_comment_source": "岩石射弹生成概率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;岩石射弹生成概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Enhanced damage reduction",
+    "exact_comment_source": "强化减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.3;强化减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Block duration after skill activation",
+    "exact_comment_source": "技能开启后可格挡时间",
+    "method": "curated_parameter_comment",
+    "source": "0.3;技能开启后可格挡时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Health ratio for skill activation",
+    "exact_comment_source": "技能释放血量比例",
+    "method": "curated_parameter_comment",
+    "source": "0.3;技能释放血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Close-range visibility from enemy view",
+    "exact_comment_source": "敌人视角近身可见度",
+    "method": "curated_parameter_comment",
+    "source": "0.3;敌人视角近身可见度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Basic attack windup time (logic configuration)",
+    "exact_comment_source": "普攻前摇时间(逻辑配置)",
+    "method": "curated_parameter_comment",
+    "source": "0.3;普攻前摇时间(逻辑配置)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Interval between damage instances",
+    "exact_comment_source": "每次伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.3;每次伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Pull duration",
+    "exact_comment_source": "牵引时长",
+    "method": "curated_parameter_comment",
+    "source": "0.3;牵引时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Residue slow ratio after rage",
+    "exact_comment_source": "狂暴后残留物减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.3;狂暴后残留物减速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Rage health threshold",
+    "exact_comment_source": "狂暴血线",
+    "method": "curated_parameter_comment",
+    "source": "0.3;狂暴血线",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Electric ring interval",
+    "exact_comment_source": "电圈间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.3;电圈间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Percentage reduction (pending revision)",
+    "exact_comment_source": "百分比缩减（待修改）",
+    "method": "curated_parameter_comment",
+    "source": "0.3;百分比缩减（待修改）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Health percentage required to reduce cooldown",
+    "exact_comment_source": "血量减少到多少百分比才减少CD",
+    "method": "curated_parameter_comment",
+    "source": "0.3;血量减少到多少百分比才减少CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Blink duration",
+    "exact_comment_source": "闪现持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.3;闪现持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.3;Advanced version defense increase",
+    "exact_comment_source": "高级版加防",
+    "method": "curated_parameter_comment",
+    "source": "0.3;高级版加防",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.40000;Right-click mode firing interval",
+    "exact_comment_source": "右键模式开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.40000;右键模式开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.44;Level two stacked damage ratio",
+    "exact_comment_source": "二级叠加的伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "0.44;二级叠加的伤害比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.45; Health at end of special phase (ratio)",
+    "exact_comment_source": "特殊阶段结束血量(比例)",
+    "method": "curated_parameter_comment",
+    "source": "0.45; 特殊阶段结束血量(比例)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.45;Level three stacked damage ratio",
+    "exact_comment_source": "三级叠加的伤害比率",
+    "method": "curated_parameter_comment",
+    "source": "0.45;三级叠加的伤害比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.475;Reduced attack time 2",
+    "exact_comment_source": "减少的攻击时间2",
+    "method": "curated_parameter_comment",
+    "source": "0.475;减少的攻击时间2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;\tFirst is 5, second is 3",
+    "exact_comment_source": "第一张为5 第二张为3",
+    "method": "curated_parameter_comment",
+    "source": "0.4;\t第一张为5 第二张为3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4; \tFirst is 5, second is 10",
+    "exact_comment_source": "第一张为5 第二张为10",
+    "method": "curated_parameter_comment",
+    "source": "0.4; \t第一张为5 第二张为10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;//Stress state damage reduction multiplier",
+    "exact_comment_source": "应激状态减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//应激状态减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;//Execute health percentage threshold",
+    "exact_comment_source": "斩杀血量百分比阈值",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//斩杀血量百分比阈值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;//Crystal basic attack forward position duration",
+    "exact_comment_source": "晶石普攻往前位置时长",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//晶石普攻往前位置时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;//Rear damage reduction multiplier",
+    "exact_comment_source": "背后减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//背后减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;//Electrocution slow ratio",
+    "exact_comment_source": "触电减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.4;//触电减速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;debuff check interval",
+    "exact_comment_source": "debuff 检测间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.4;debuff 检测间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Original descending animation duration",
+    "exact_comment_source": "下降动画原时长",
+    "method": "curated_parameter_comment",
+    "source": "0.4;下降动画原时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Secondary damage area appearance time",
+    "exact_comment_source": "二次伤害域出现时间",
+    "method": "curated_parameter_comment",
+    "source": "0.4;二次伤害域出现时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Time required to fully draw the bow when using the skill",
+    "exact_comment_source": "使用技能时拉满弓所需时间",
+    "method": "curated_parameter_comment",
+    "source": "0.4;使用技能时拉满弓所需时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Slow ratio of slowing arrow rain  charged arrow rain attack",
+    "exact_comment_source": "减速型箭雨的减速比例  蓄力箭雨攻击",
+    "method": "curated_parameter_comment",
+    "source": "0.4;减速型箭雨的减速比例  蓄力箭雨攻击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Rewind health trigger condition range 0~1",
+    "exact_comment_source": "回溯触发血量条件 范围 0~1",
+    "method": "curated_parameter_comment",
+    "source": "0.4;回溯触发血量条件 范围 0~1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Ground secondary damage hitbox activation delay",
+    "exact_comment_source": "地面二次伤害盒延迟生效时间",
+    "method": "curated_parameter_comment",
+    "source": "0.4;地面二次伤害盒延迟生效时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Greatsword state damage reduction",
+    "exact_comment_source": "大剑状态减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.4;大剑状态减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Spin damage interval",
+    "exact_comment_source": "旋转伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.4;旋转伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Explosion damage appearance interval",
+    "exact_comment_source": "爆炸伤害出现间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.4;爆炸伤害出现间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Piercing damage interval",
+    "exact_comment_source": "穿透伤害伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.4;穿透伤害伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.4;Health ratio that triggers the energy wall",
+    "exact_comment_source": "触发能量墙的血量比例",
+    "method": "curated_parameter_comment",
+    "source": "0.4;触发能量墙的血量比例",
+    "source_occurrences_in_v155": 1
+  }
+]

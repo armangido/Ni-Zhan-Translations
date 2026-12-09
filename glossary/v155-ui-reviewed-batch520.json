@@ -1,0 +1,17 @@
+{
+  "一掷：前置弹夹容量+$num1$，但无后置弹夹": "One Throw: Front magazine capacity +$num1$, but there is no rear magazine.",
+  "使用主动T+6后：绘制血魔法阵，并发射魔能洪流冲击前方直线目标。": "After using active T+6: Draw a blood magic circle and fire a torrent of magic energy at targets in a straight line ahead.",
+  "因果律撕：解锁虚空之力， 玩家可切换主武器形态，并且切换武器时会重置武器技能cd，但切换形态有内置cd（无需收集左键技能卡，词条可减少此天赋cd）": "Causality Tear: Unlock Void Power and switch main weapon forms. Switching weapons resets the weapon skill cd, but changing forms has an internal cd. Left-click skill cards are not required; affixes can reduce this talent cd.",
+  "暗影降临：使用V技能时召唤暗影之王，投射缚影棘攻击范围内的目标，优先攻击boss": "Shadow Descent: Using the V skill summons the Shadow King, which fires Shadowbinding Thorns at targets in range, prioritizing the boss.",
+  "死神激荡：受“死神”影响的伤害提升$num1$": "Reaper Surge: Damage affected by “Reaper” increases by $num1$.",
+  "灭世激荡：通过拳套释放的技能获得伤害提升$num1$": "Doomsday Surge: Damage from skills released through the gauntlet increases by $num1$.",
+  "特辣：灼烧伤害有$num1$几率触发暴击，暴击伤害倍率$num2$": "Extra Spicy: Burn damage has a $num1$ chance to critically hit, with a critical damage multiplier of $num2$.",
+  "粒子迸发：普攻发射的能量弹数量额外增加进度$num1$，每100%进度加一发能量弹": "Particle Burst: Progress toward additional normal attack energy projectiles increases by $num1$; each 100% adds one energy projectile.",
+  "群居：释放v技能召唤的翠翠麒数量+$num1$，额外召唤的翠翠麒攻击力减少$num2$": "Group Living: Number of Cuicuiqi summoned by the v skill +$num1$; extra summoned Cuicuiqi have $num2$ less attack power.",
+  "识破：普攻和神树命中同一目标时，神树将造成额外$num1$伤害，持续$num2$秒": "Insight: When normal attacks and the Divine Tree hit the same target, the Divine Tree deals an additional $num1$ damage for $num2$ seconds.",
+  "谛听：V技能总能量减少$num1$点，但技能造成伤害减少$num2$": "Listen: Total V skill energy is reduced by $num1$ points, but skill damage decreases by $num2$.",
+  "超然：技能能够在后台充能，速度仅有普通充能$num1$": "Detachment: The skill can recharge in the background at only $num1$ of the normal rate.",
+  "践踏：普攻穿透力+$num1$": "Trample: Normal attack penetration +$num1$.",
+  "轻履：换弹时间减少$num1$，换弹后短时间内射速提升$num2$": "Light Steps: Reload time is reduced by $num1$; firing rate increases by $num2$ briefly after reloading.",
+  "飓龙激荡：受“龙”影响的伤害提升$num1$": "Dragon Surge: Damage affected by “Dragon” increases by $num1$."
+}

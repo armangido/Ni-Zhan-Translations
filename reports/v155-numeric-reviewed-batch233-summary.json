@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 71
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 71,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 71,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "2f4f2925f719acd9205a21a43c0ed982d53812f740d2a50a00c7e9a90632482c",
+  "terms_in_lexicon": 71,
+  "top_comment_counts": {
+    "三个副手环加金币（不叠加）": 1,
+    "九尾狐追踪弹最大速度": 1,
+    "入场坠地爆炸伤害范围": 1,
+    "共享距离": 1,
+    "右键射弹飞行速度": 1,
+    "右键弹头初始飞行速度": 1,
+    "右键目标选择检测半径": 1,
+    "向前偏移": 1,
+    "场中漩涡吸力": 1,
+    "小怪幕寻敌最大距离": 1,
+    "小雪球速度": 1,
+    "左键初始射速": 1,
+    "巨神斧最远攻击距离": 1,
+    "弩枪射弹飞行加速度": 1,
+    "弹射弹初始速度": 1,
+    "扔出去速度": 1,
+    "扫尾半径": 1,
+    "技能射程": 1,
+    "技能最大速度": 1,
+    "技能飞行速度": 1
+  },
+  "total_source_occurrences": 71,
+  "version": "v155"
+}

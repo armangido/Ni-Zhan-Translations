@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 148
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 95,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 148,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "329ac45ffe7b51d60690367bdd0a24d73978f434c5e70dd05adfce9a76723885",
+  "terms_in_lexicon": 95,
+  "top_comment_counts": {
+    "V键放置物类技能的最长放置距离": 2,
+    "三段": 3,
+    "伤害半径cm": 2,
+    "准星检测最大距离": 2,
+    "击退水平力道(变异=100)": 2,
+    "吸力大小": 2,
+    "左键攻击伤害": 2,
+    "技能增加多少护盾": 2,
+    "推怪射弹伤害": 2,
+    "最后爆炸伤害": 2,
+    "没用，走fMinDamage和fMaxDamage": 2,
+    "法阵范围": 2,
+    "砸地击飞距离": 2,
+    "老生技能范围": 2,
+    "能量回复": 2,
+    "陨石飞行速度": 2,
+    "额外金币数": 2,
+    "黑蛋血量": 2,
+    "龙炎弹伤害": 2,
+    "龙炎弹数量": 2
+  },
+  "total_source_occurrences": 285,
+  "version": "v155"
+}

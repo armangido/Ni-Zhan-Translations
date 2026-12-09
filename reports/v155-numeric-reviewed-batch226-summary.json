@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 86
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 86,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 86,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "8b03a0d63f4d9b88febbcdfebcaf9976d36e5da332e2ab65b8bcb7ae53de5015",
+  "terms_in_lexicon": 86,
+  "top_comment_counts": {
+    "临界上限高度补偿(大概人的半高)": 1,
+    "冰锥碰撞半径": 1,
+    "受击时增加能量": 1,
+    "右键伤害(没用)": 1,
+    "命中回血系数": 1,
+    "回旋镖最大速度": 1,
+    "女特工技能高度": 1,
+    "宠物增加的右键伤害检测半径": 1,
+    "宠物增加的红蓝瓶拾取半径": 1,
+    "当前生命最小数值": 1,
+    "最终撞击伤害": 1,
+    "最终撞击伤害检测范围半径": 1,
+    "爆炸伤害数值": 1,
+    "相对于Boss碰撞体半径的缩放": 1,
+    "红色船锚初始半径": 1,
+    "能量弹伤害范围": 1,
+    "能量碎片生成半径": 1,
+    "船锚诅咒buff持续时间": 1,
+    "莱娜技能高度": 1,
+    "鲨鱼生命周期": 1
+  },
+  "total_source_occurrences": 86,
+  "version": "v155"
+}

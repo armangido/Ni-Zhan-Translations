@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 81
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 81,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 81,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "447cb59114d62cca06e7b3bbdd554e82da5f9052e7aa3758fa2330dc0409834a",
+  "terms_in_lexicon": 81,
+  "top_comment_counts": {
+    "正常状态多少秒后开始扣除玩家血量": 1,
+    "每获取X个则多给Y个水珠 Y": 1,
+    "激活技能所需射击次数": 1,
+    "火三费 火柱持续时间": 1,
+    "灼烧持续时间_单一": 1,
+    "灼烧最大层数": 1,
+    "玩家需要输入的字母数量": 1,
+    "生成光球爆炸时间": 1,
+    "睁眼数量": 1,
+    "破解失败死亡时间": 1,
+    "碎月陨晶发射轮数": 1,
+    "空间停滞效果时长": 1,
+    "第一轮动作的出招时间": 1,
+    "虚弱时间": 1,
+    "蜘魔地刺残留时长": 1,
+    "踏地次数": 1,
+    "转阶段第一个激光口": 1,
+    "轮次": 1,
+    "轮次数量": 1,
+    "选择人数": 1
+  },
+  "total_source_occurrences": 81,
+  "version": "v155"
+}

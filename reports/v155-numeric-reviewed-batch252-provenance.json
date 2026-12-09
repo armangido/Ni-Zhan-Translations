@@ -1,0 +1,611 @@
+[
+  {
+    "english": "4;Floating cannon remaining count",
+    "exact_comment_source": "浮游炮剩余数量",
+    "method": "curated_parameter_comment",
+    "source": "4;浮游炮剩余数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Ice cone new target count after burst",
+    "exact_comment_source": "爆发后冰锥新目标数",
+    "method": "curated_parameter_comment",
+    "source": "4;爆发后冰锥新目标数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Player immobilization duration",
+    "exact_comment_source": "玩家不可动时间",
+    "method": "curated_parameter_comment",
+    "source": "4;玩家不可动时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Number of player AD presses",
+    "exact_comment_source": "玩家按AD的次数",
+    "method": "curated_parameter_comment",
+    "source": "4;玩家按AD的次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Linear landing point count",
+    "exact_comment_source": "直线落点数量",
+    "method": "curated_parameter_comment",
+    "source": "4;直线落点数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Orb accumulation speed",
+    "exact_comment_source": "积攒球速度",
+    "method": "curated_parameter_comment",
+    "source": "4;积攒球速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Crystal cone players attacked",
+    "exact_comment_source": "结晶锥攻击人数",
+    "method": "curated_parameter_comment",
+    "source": "4;结晶锥攻击人数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Wing synergy maximum stored dash count",
+    "exact_comment_source": "翅膀联动最大储存冲刺次数",
+    "method": "curated_parameter_comment",
+    "source": "4;翅膀联动最大储存冲刺次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Energy projectiles spawned when an energy fragment is destroyed",
+    "exact_comment_source": "能量碎片被击碎生成能量弹数量",
+    "method": "curated_parameter_comment",
+    "source": "4;能量碎片被击碎生成能量弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Quality that triggers attack speed skill",
+    "exact_comment_source": "触发攻速技能的品质",
+    "method": "curated_parameter_comment",
+    "source": "4;触发攻速技能的品质",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Stacks required to activate V skill",
+    "exact_comment_source": "释放V技能所需层数",
+    "method": "curated_parameter_comment",
+    "source": "4;释放V技能所需层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Interval",
+    "exact_comment_source": "间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "4;间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Meteor critical hit cooldown",
+    "exact_comment_source": "陨石暴击cd时间",
+    "method": "curated_parameter_comment",
+    "source": "4;陨石暴击cd时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Statues requiring interaction",
+    "exact_comment_source": "需要操作的雕像数量",
+    "method": "curated_parameter_comment",
+    "source": "4;需要操作的雕像数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Shark count",
+    "exact_comment_source": "鲨鱼数量",
+    "method": "curated_parameter_comment",
+    "source": "4;鲨鱼数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Black screen duration",
+    "exact_comment_source": "黑屏时间",
+    "method": "curated_parameter_comment",
+    "source": "4;黑屏时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.000000;Headshot damage scale",
+    "exact_comment_source": "爆头伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "5.000000;爆头伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0333;Second-stage V skill character windup animation time",
+    "exact_comment_source": "二段V技能播放人物前摇时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0333;二段V技能播放人物前摇时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;//Damage interval above 0 stacks",
+    "exact_comment_source": "0层以上的伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "5.0;//0层以上的伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;//Frost tier three_Extreme Cold Field duration",
+    "exact_comment_source": "冰霜三费_极寒力场持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;//冰霜三费_极寒力场持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;//Flame damage-over-time duration",
+    "exact_comment_source": "火焰持续伤害时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;//火焰持续伤害时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Buff duration",
+    "exact_comment_source": "Buff 持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;Buff 持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Energy restored per instance",
+    "exact_comment_source": "一次恢复多少能量值",
+    "method": "curated_parameter_comment",
+    "source": "5.0;一次恢复多少能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Second-stage V skill duration",
+    "exact_comment_source": "二段V技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;二段V技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Space-time rift spawn interval",
+    "exact_comment_source": "产生时空裂痕间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;产生时空裂痕间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Erosion area warning",
+    "exact_comment_source": "侵蚀区域预警",
+    "method": "curated_parameter_comment",
+    "source": "5.0;侵蚀区域预警",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Ice cone lifetime",
+    "exact_comment_source": "冰锥存活时长",
+    "method": "curated_parameter_comment",
+    "source": "5.0;冰锥存活时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Initial skill duration",
+    "exact_comment_source": "初始技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;初始技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Speed increase duration (seconds)",
+    "exact_comment_source": "加速持续时间(秒)",
+    "method": "curated_parameter_comment",
+    "source": "5.0;加速持续时间(秒)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Total capture duration",
+    "exact_comment_source": "占领总时长",
+    "method": "curated_parameter_comment",
+    "source": "5.0;占领总时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Maximum stack wait time s",
+    "exact_comment_source": "叠层最大等待时间s",
+    "method": "curated_parameter_comment",
+    "source": "5.0;叠层最大等待时间s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Four-piece set, activates after standing still for 5S",
+    "exact_comment_source": "四件套，站立不动5S激活",
+    "method": "curated_parameter_comment",
+    "source": "5.0;四件套，站立不动5S激活",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Time without a hit before Overlimit accumulated count resets to 0",
+    "exact_comment_source": "多长时间没有命中超限累计计数归0",
+    "method": "curated_parameter_comment",
+    "source": "5.0;多长时间没有命中超限累计计数归0",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Astronaut respawn time after collecting three accessories",
+    "exact_comment_source": "宇航员集齐三件饰品死亡复活时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;宇航员集齐三件饰品死亡复活时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Crossbow form projectile gravity coefficient scale",
+    "exact_comment_source": "弩形态射弹重力系数缩放",
+    "method": "curated_parameter_comment",
+    "source": "5.0;弩形态射弹重力系数缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Skill duration (movement speed attenuation time)",
+    "exact_comment_source": "技能持续时间(移速衰减时间)",
+    "method": "curated_parameter_comment",
+    "source": "5.0;技能持续时间(移速衰减时间)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Maximum skill duration",
+    "exact_comment_source": "技能持续最大时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;技能持续最大时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Effect duration",
+    "exact_comment_source": "效果持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;效果持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Space-time rift duration",
+    "exact_comment_source": "时空裂痕持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;时空裂痕持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Space-time shock duration",
+    "exact_comment_source": "时空震荡持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;时空震荡持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Firing animation switch interval",
+    "exact_comment_source": "更换开火动作间隔",
+    "method": "curated_parameter_comment",
+    "source": "5.0;更换开火动作间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Base extra time added when other wearers are present",
+    "exact_comment_source": "有其他装备者增加的额外时间基数",
+    "method": "curated_parameter_comment",
+    "source": "5.0;有其他装备者增加的额外时间基数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Secondary ion cluster lifetime",
+    "exact_comment_source": "次级离子团生命周期",
+    "method": "curated_parameter_comment",
+    "source": "5.0;次级离子团生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Health restored per instance",
+    "exact_comment_source": "每次恢复多少生命值",
+    "method": "curated_parameter_comment",
+    "source": "5.0;每次恢复多少生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Water spout lifetime",
+    "exact_comment_source": "水柱存在时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;水柱存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Bleed effect duration",
+    "exact_comment_source": "流血效果持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;流血效果持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Tesla electromagnetic tower skill cooldown increased by 5 seconds",
+    "exact_comment_source": "特斯拉电磁塔技能CD增加5秒",
+    "method": "curated_parameter_comment",
+    "source": "5.0;特斯拉电磁塔技能CD增加5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Mucus projectile underwater damage hitbox duration",
+    "exact_comment_source": "粘液弹水中伤害盒持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;粘液弹水中伤害盒持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Accumulated critical hit cooldown",
+    "exact_comment_source": "累计暴击CD时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;累计暴击CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Out-of-combat time s",
+    "exact_comment_source": "脱战时间s",
+    "method": "curated_parameter_comment",
+    "source": "5.0;脱战时间s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Void skill firing interval",
+    "exact_comment_source": "虚无技能开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "5.0;虚无技能开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Gods' End skill cooldown increased by 5 seconds",
+    "exact_comment_source": "诸神终焉技能CD时间增加5秒",
+    "method": "curated_parameter_comment",
+    "source": "5.0;诸神终焉技能CD时间增加5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Random animation duration",
+    "exact_comment_source": "随机动画时长",
+    "method": "curated_parameter_comment",
+    "source": "5.0;随机动画时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Flying object lifetime (guaranteed minimum)",
+    "exact_comment_source": "飞行体生命周期(保底)",
+    "method": "curated_parameter_comment",
+    "source": "5.0;飞行体生命周期(保底)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.2;Phase two floating stone group 7 break time",
+    "exact_comment_source": "二阶段浮石7组破碎时间",
+    "method": "curated_parameter_comment",
+    "source": "5.2;二阶段浮石7组破碎时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.3;Phase two floating stone group 8 break time",
+    "exact_comment_source": "二阶段浮石8组破碎时间",
+    "method": "curated_parameter_comment",
+    "source": "5.3;二阶段浮石8组破碎时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.5;Phase two floating stone groups 4, 5 break time",
+    "exact_comment_source": "二阶段浮石4、5组破碎时间",
+    "method": "curated_parameter_comment",
+    "source": "5.5;二阶段浮石4、5组破碎时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.5;Outer ring explosion appearance time",
+    "exact_comment_source": "出外圈爆炸的时间",
+    "method": "curated_parameter_comment",
+    "source": "5.5;出外圈爆炸的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.6;//Head Item lifetime",
+    "exact_comment_source": "头部Item生存周期",
+    "method": "curated_parameter_comment",
+    "source": "5.6;//头部Item生存周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.6;Right-click damage trigger time",
+    "exact_comment_source": "右键伤害触发时间",
+    "method": "curated_parameter_comment",
+    "source": "5.6;右键伤害触发时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50.0;//Right-click skill initial speed",
+    "exact_comment_source": "右键技能初速度",
+    "method": "curated_parameter_comment",
+    "source": "50.0;//右键技能初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50.0;Ice cone flight speed",
+    "exact_comment_source": "冰锥飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "50.0;冰锥飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50.0;Power of Revenge gained for crossbow",
+    "exact_comment_source": "如果是弩增加多少复仇之力",
+    "method": "curated_parameter_comment",
+    "source": "50.0;如果是弩增加多少复仇之力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50.0;Power of Revenge reduced for rifle",
+    "exact_comment_source": "如果是步枪减少的复仇之力是多少",
+    "method": "curated_parameter_comment",
+    "source": "50.0;如果是步枪减少的复仇之力是多少",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50.0;Total skill duration",
+    "exact_comment_source": "技能总持续时间",
+    "method": "curated_parameter_comment",
+    "source": "50.0;技能总持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50.0;Red anchor damage width",
+    "exact_comment_source": "红色船锚伤害宽度",
+    "method": "curated_parameter_comment",
+    "source": "50.0;红色船锚伤害宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50.0;Blue anchor pull change per instance",
+    "exact_comment_source": "蓝色船锚每次引力改变值",
+    "method": "curated_parameter_comment",
+    "source": "50.0;蓝色船锚每次引力改变值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;//Light tier three_Holy Light Barrier radius",
+    "exact_comment_source": "光三费_圣光屏障半径",
+    "method": "curated_parameter_comment",
+    "source": "500.0;//光三费_圣光屏障半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;//Female agent skill distance from player position",
+    "exact_comment_source": "女特工技能距离玩家位置",
+    "method": "curated_parameter_comment",
+    "source": "500.0;//女特工技能距离玩家位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;//Lena skill distance from player position",
+    "exact_comment_source": "莱娜技能距离玩家位置",
+    "method": "curated_parameter_comment",
+    "source": "500.0;//莱娜技能距离玩家位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;//Lightning tier one_ricochet search radius",
+    "exact_comment_source": "雷一费_跳射搜索半径",
+    "method": "curated_parameter_comment",
+    "source": "500.0;//雷一费_跳射搜索半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;//Lightning tier two_ricochet search radius",
+    "exact_comment_source": "雷二费_跳射搜索半径",
+    "method": "curated_parameter_comment",
+    "source": "500.0;//雷二费_跳射搜索半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;VB maximum placement distance",
+    "exact_comment_source": "VB最远放置距离",
+    "method": "curated_parameter_comment",
+    "source": "500.0;VB最远放置距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;Blue anchor initial monster pull force",
+    "exact_comment_source": "蓝色船锚初始吸怪引力",
+    "method": "curated_parameter_comment",
+    "source": "500.0;蓝色船锚初始吸怪引力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;Shark explosion range",
+    "exact_comment_source": "鲨鱼爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500.0;鲨鱼爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;Shark movement speed",
+    "exact_comment_source": "鲨鱼移动速度",
+    "method": "curated_parameter_comment",
+    "source": "500.0;鲨鱼移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000.0;//Zombie Hunt damage",
+    "exact_comment_source": "猎场伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000.0;//猎场伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500000;boss health deducted when weak point is broken",
+    "exact_comment_source": "弱点击破扣除boss血量",
+    "method": "curated_parameter_comment",
+    "source": "500000;弱点击破扣除boss血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000; Single projectile explosion radius (cm)",
+    "exact_comment_source": "单发射弹爆炸半径（cm）",
+    "method": "curated_parameter_comment",
+    "source": "50000; 单发射弹爆炸半径（cm）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;/// Skill damage per second",
+    "exact_comment_source": "/ 技能每秒伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;/// 技能每秒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Decoy target distance",
+    "exact_comment_source": "假目标距离",
+    "method": "curated_parameter_comment",
+    "source": "50000;假目标距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Backlash damage",
+    "exact_comment_source": "反噬伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;反噬伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Poison spray tentacle maximum health",
+    "exact_comment_source": "喷毒触手最大血量",
+    "method": "curated_parameter_comment",
+    "source": "50000;喷毒触手最大血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Tycoon-maximum 50000 gold",
+    "exact_comment_source": "大富翁-最高可得50000金币",
+    "method": "curated_parameter_comment",
+    "source": "50000;大富翁-最高可得50000金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Tail sweep damage",
+    "exact_comment_source": "扫尾伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;扫尾伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Magic circle explosion damage 10000 (three-piece set)",
+    "exact_comment_source": "法阵爆炸伤害10000(三件套)",
+    "method": "curated_parameter_comment",
+    "source": "50000;法阵爆炸伤害10000(三件套)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Snowball final explosion damage",
+    "exact_comment_source": "滚雪球最后爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;滚雪球最后爆炸伤害",
+    "source_occurrences_in_v155": 1
+  }
+]

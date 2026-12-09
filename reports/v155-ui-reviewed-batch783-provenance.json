@@ -1,0 +1,30 @@
+[
+  {
+    "english": "Zeta Armor (Hunting Grounds)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "泽塔装甲（猎场）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Approaching Pressure",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "迫近威压",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Demonic Protection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "魔之守护",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nine Sons of the Dragon Passive Damage Increase",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙生九子被动增伤",
+    "source_occurrences_in_v155": 1
+  }
+]

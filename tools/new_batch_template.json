@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "version": "v155",
+  "batch": "example-batch-name",
+  "entries": [
+    {
+      "file": "Config/DefaultUI.ini",
+      "section": "Section",
+      "key": "Key",
+      "occurrence": 1,
+      "source": "exact Chinese source",
+      "english": "English text",
+      "note": "optional reviewer note"
+    },
+    {
+      "file": "Config/DefaultUI.ini",
+      "section": "Section",
+      "key": "StructuredKey",
+      "occurrence": 1,
+      "field": "ItemName",
+      "source": "exact Chinese source",
+      "english": "English text"
+    }
+  ]
+}

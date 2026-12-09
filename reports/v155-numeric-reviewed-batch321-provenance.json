@@ -1,0 +1,198 @@
+[
+  {
+    "english": "0.5;Damage interval\tElephant leg stomp",
+    "exact_comment_source": "伤害间隔\t象腿践踏",
+    "method": "curated_parameter_comment",
+    "source": "0.5;伤害间隔\t象腿践踏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13;//Time (Asuka attacking monsters, including animation)",
+    "exact_comment_source": "在时间（明日香打怪含动画时间）",
+    "method": "curated_parameter_comment",
+    "source": "13;//在时间（明日香打怪含动画时间）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13;//Time (Shinji Ikari attacking monsters, including animation)",
+    "exact_comment_source": "在时间（碇真嗣打怪含动画时间）",
+    "method": "curated_parameter_comment",
+    "source": "13;//在时间（碇真嗣打怪含动画时间）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13;//Lifetime (Rei Ayanami attacking monsters, including animation)",
+    "exact_comment_source": "存在时间（凌波零打怪含动画时间）",
+    "method": "curated_parameter_comment",
+    "source": "13;//存在时间（凌波零打怪含动画时间）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13;//Lifetime (Asuka attacking monsters, including animation)",
+    "exact_comment_source": "存在时间（明日香打怪含动画时间）",
+    "method": "curated_parameter_comment",
+    "source": "13;//存在时间（明日香打怪含动画时间）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;//Female agent skill left dart release time",
+    "exact_comment_source": "女特工技能释放左边飞镖时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;//女特工技能释放左边飞镖时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Freeze duration",
+    "exact_comment_source": "冻结时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;冻结时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;Time required to accumulate one Taiyi apparition",
+    "exact_comment_source": "积累一个太一虚影需要的时间",
+    "method": "curated_parameter_comment",
+    "source": "20.0;积累一个太一虚影需要的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Double Nebula CD cooldown",
+    "exact_comment_source": "双重星云CD冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "20;双重星云CD冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Life steal duration",
+    "exact_comment_source": "吸血持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;吸血持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Rock wall petrification duration, in s",
+    "exact_comment_source": "岩石墙的石化时间，单位s",
+    "method": "curated_parameter_comment",
+    "source": "20;岩石墙的石化时间，单位s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Jianmu duration",
+    "exact_comment_source": "建木持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;建木持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Aloof Transcendence total duration",
+    "exact_comment_source": "淡漠超然总持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20;淡漠超然总持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Magellan CD",
+    "exact_comment_source": "麦哲伦CD时间",
+    "method": "curated_parameter_comment",
+    "source": "20;麦哲伦CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2;Savor the Essence extra movement speed duration from consuming a soul orb, level 2",
+    "exact_comment_source": "食髓知味吃灵魂球额外增加移速持续时间2级",
+    "method": "curated_parameter_comment",
+    "source": "2;食髓知味吃灵魂球额外增加移速持续时间2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Minimum angle between lasers",
+    "exact_comment_source": "激光间隔最小角度",
+    "method": "curated_parameter_comment",
+    "source": "30;激光间隔最小角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "30;Void skill duration",
+    "exact_comment_source": "虚无技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "30;虚无技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Freeze duration (Judgment Frost Silence projectile)",
+    "exact_comment_source": "冻结时间（裁决·霜寂射弹）",
+    "method": "curated_parameter_comment",
+    "source": "3;//冻结时间（裁决·霜寂射弹）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Eternal Lamp soul lamp extra duration, level 2",
+    "exact_comment_source": "长冥之灯魂灯额外持续时间2级",
+    "method": "curated_parameter_comment",
+    "source": "3;长冥之灯魂灯额外持续时间2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Savor the Essence extra movement speed duration from consuming a soul orb, level 3",
+    "exact_comment_source": "食髓知味吃灵魂球额外增加移速持续时间3级",
+    "method": "curated_parameter_comment",
+    "source": "4;食髓知味吃灵魂球额外增加移速持续时间3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Soul Lamp stored soul damage boost duration, level 1",
+    "exact_comment_source": "冥灯贮魂伤害提升持续时间1级",
+    "method": "curated_parameter_comment",
+    "source": "5;冥灯贮魂伤害提升持续时间1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Soul Lamp stored soul damage boost duration, level 2",
+    "exact_comment_source": "冥灯贮魂伤害提升持续时间2级",
+    "method": "curated_parameter_comment",
+    "source": "5;冥灯贮魂伤害提升持续时间2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Soul Lamp stored soul damage boost duration, level 3",
+    "exact_comment_source": "冥灯贮魂伤害提升持续时间3级",
+    "method": "curated_parameter_comment",
+    "source": "5;冥灯贮魂伤害提升持续时间3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Eternal Lamp soul lamp extra duration, level 3",
+    "exact_comment_source": "长冥之灯魂灯额外持续时间3级",
+    "method": "curated_parameter_comment",
+    "source": "5;长冥之灯魂灯额外持续时间3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Guixu duration",
+    "exact_comment_source": "归墟持续时间",
+    "method": "curated_parameter_comment",
+    "source": "60;归墟持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Thunder Marsh duration",
+    "exact_comment_source": "雷泽持续时间",
+    "method": "curated_parameter_comment",
+    "source": "60;雷泽持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Bifang attack duration",
+    "exact_comment_source": "毕方攻击持续时间",
+    "method": "curated_parameter_comment",
+    "source": "8;毕方攻击持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;Zhulong duration",
+    "exact_comment_source": "烛龙持续世间",
+    "method": "curated_parameter_comment",
+    "source": "8;烛龙持续世间",
+    "source_occurrences_in_v155": 1
+  }
+]

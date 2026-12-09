@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 94
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 94,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 94,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "e47f45cc0411ebf7b12728ba5acfd0f81b1d57cc1f249e522cbb60ccf107ec25",
+  "terms_in_lexicon": 94,
+  "top_comment_counts": {
+    "攻击1攻击判定范围": 1,
+    "攻击2判定范围": 1,
+    "攻击半径": 1,
+    "旋转攻击范围": 1,
+    "显示z轴的最大距离": 1,
+    "最远机甲预放置降落点距离": 1,
+    "树叶点亮时长": 1,
+    "检测范围半径": 1,
+    "水柱崩溃伤害": 1,
+    "法阵击飞高度(三件套)": 1,
+    "火焰分散系数越大角度越大": 1,
+    "灼烧区域半径": 1,
+    "焚天炎球速度": 1,
+    "燃烧弹飞行速度": 1,
+    "爆燃火球溅射范围": 1,
+    "目前未设置，因boss本身自带伤害盒": 1,
+    "石板堆的交互半径": 1,
+    "砸地伤害值": 1,
+    "砸地伤害范围": 1,
+    "禁止小怪移动的最大距离": 1
+  },
+  "total_source_occurrences": 94,
+  "version": "v155"
+}

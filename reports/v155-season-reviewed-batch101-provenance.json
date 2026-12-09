@@ -1,0 +1,107 @@
+[
+  {
+    "english": "Tear through the space-time barrier to create a rift ahead, continuously firing energy projectiles that track nearby targets. In [Reaper Echo] basic-attack form, summon Reaper missiles that deal heavy damage and apply Reaper marks; after several marks accumulate on one target, it suffers a Reaper strike. In [Hurricane Dragon Echo] form, an ancient dragon god breathes through the rift, bombarding a wide area with a devastating meteor shower and applying burn;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "划破时空屏障，在前方创造一道时空裂痕，持续从时空裂痕中发射能量弹追踪附近目标；当玩家普攻形态为【死神回响】时，召唤死神飞弹，对命中单位造成高额伤害，并施加死神印记，同一目标被叠加数次印记后会受到死神一击；当玩家普攻形态为【飓龙回响】时，远古龙神通过时空裂痕吐息造成大范围毁灭性流星火雨轰炸，并附加灼烧效果；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summon six Shadowbinding Thorns around you. They deal piercing damage on contact, and a kill replenishes one thorn. While the skill is active, right-click to fire all thorns;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "召唤六只缚影棘围绕在自身周围，缚影棘命中目标造成穿透伤害，击杀时重新填充一只缚影棘；技能激活时，点击右键会将缚影棘全部射出；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summon six Shadowbinding Thorns around you. They deal piercing damage and add one stack of [Shadow Infusion] on contact; a kill replenishes one thorn. While the skill is active, right-click to fire all thorns and create a Devouring Shadow Vortex at the target location. [Shadow Infusion]: Stacks multiple times; each stack increases basic-attack damage for 8s.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "召唤六只缚影棘围绕在自身周围，缚影棘命中目标造成穿透伤害，并叠加一层【暗影灌注】，击杀时重新填充一只缚影棘；技能激活时，点击右键会将缚影棘全部射出，并在目标位置生成一个喰影之涡；【暗影灌注】：可叠加多层，每层提升普攻伤害，持续8s",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Summon a dragon egg. While it is present, each 1 enemy killed adds 2 energy. When the egg reaches its energy limit or its duration ends, its energy is tallied: more energy means a greater chance of receiving a Dragon Egg Chest. Player death removes some energy. Cooperative effect: Equip this skill card and carry the Amethyst Guitar or Amethyst Dragon Spirit to increase energy gained from kills by 150% and reduce energy lost on death.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "召唤龙蛋，龙蛋存在时每击杀1个敌人可为龙蛋积蓄2点能量，龙蛋能量达到上限或持续时间结束时，结算龙蛋能量值，能量值越高获得龙蛋宝箱的概率越高。玩家死亡时会扣除一定能量值。连携效果：装备该技能卡并携带紫晶吉他或紫晶龙灵，击杀敌人获得的能量值提升150%，同时死亡时扣除的能量值降低。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Throw a Shadowbinding Thorn at the target location to create a shadow field that deals continuous damage and applies shadow marks. During the effect, thorns prioritize marked targets. When the duration ends, several thorns tear through the field and deal heavy damage once;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "向目标位置投掷缚影棘，展开暗影领域，持续造成伤害，并对目标施加暗影印记，在此期间缚影棘会优先攻击拥有印记的目标，持续时间结束后数只缚影棘撕裂领域，造成一次高额伤害；",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Throw a Shadowbinding Thorn at the target location to create a shadow field that deals continuous damage. When the duration ends, several thorns tear through the field and deal heavy damage once;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "向目标位置投掷缚影棘，展开暗影领域，持续造成伤害，持续时间结束后数只缚影棘撕裂领域，造成一次高额伤害;",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Throw a Shadowbinding Thorn at the target location. On landing, it creates multiple Devouring Shadow Vortices that converge at the center when their duration ends, dealing additional damage once. After a vortex has existed for 5s, if a target in range is affected by [Corrosion], all vortices turn into Shadowbinding Thorns and strike that target for heavy damage;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "向目标位置投掷缚影棘，缚影棘落地后产生多个喰影之涡，持续时间结束时，喰影之涡会向中心收束，造成一次额外伤害。喰影之涡生成5s后，若范围内有单位被【侵蚀】时，所有喰影之涡会转化为缚影棘，刺向该目标造成高额伤害；",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Create a collapsing space-time rift field on the ground that deals continuous area damage. The rift continually generates energy fragments that fly upward; basic attacks can break them, producing energy projectiles that track enemies and deal heavy damage. The fragments disappear after traveling upward for a while;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在地面创造一个时空裂痕坍缩立场，造成持续范围伤害；时空裂痕会不断产生向上飞行的能量碎片，玩家使用基础普攻可以击破能量碎片，产生能量弹追踪敌人造成高额伤害，能量碎片向上飞行一段时间会消失；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summon a porcelain vase at the selected location, applying bleed marks to enemies within range. Killing marked enemies has a chance to grant a Blue-and-White Porcelain Chest. The vase also attracts and strengthens several Cuicui Qilin to attack enemies. Cooperative effect: Equipping the blue-and-white porcelain kettle melee weapon and this skill card increases the marking range and bleed damage.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在指定位置召唤瓷瓶，对一定范围内的敌人施加流血标记，击杀被标记的敌人有概率获得青花瓷宝箱。瓷瓶同样会吸引多只翠翠麒并对他们的能力进行强化，来攻击敌人。连携效果：同时装备青花瓷水壶近战及该技能卡，标记范围和流血伤害提升。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A Verdant Rock appearance for Holy Arbiter, embodying rock-solid vitality and unbreakable protection.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "坚如磐石的生命青翠，牢不可破的守护。磐青主题的圣裁者外观。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Space-Time Scar: Create a space-time rift and draw an ancient artifact from it. If the player’s current basic-attack form is [Reaper Echo] or [Hurricane Dragon Echo], a different artifact or effect is obtained.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "时空刻痕：创造一道时空裂痕，从中取出远古神器；当玩家当前的普攻形态为【死神回响】或【飓龙回响】时，会获得其他神器（或效果）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A Burning Heart appearance for Holy Arbiter. The soul burns as light, destroying every obstacle with invisible karmic fire.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "焚心一念，燃魂为光，诸障皆摧于无形业火。焚心主题的圣裁者外观。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Redshift Fist: The gauntlet transforms into a fusion-collapse cannon. After a short charge, fire a giant energy projectile forward; it explodes on impact for wide-area damage and splits into several floating mines. Monsters that touch the mines detonate them and take area damage. While the skill is active, left-click fires energy projectiles that automatically seek targets;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "红移拳罡：拳套变形为核融坍缩炮，短时间蓄力后，向前发射巨型能量弹，巨型能量弹在命中目标时会爆炸造成大范围伤害，并分裂出数枚悬浮雷；怪物碰到悬浮雷会将其引爆，受到范围伤害；技能期间核融坍缩炮左键会发射自动索敌的能量弹；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A Thorn Roar appearance for Holy Arbiter, combining the spirit of war with the power of nature.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "荆棘丛的咆哮，融合战争气息与自然力量。荆咆主题的圣裁者外观。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Load and fire a Shadowbinding Thorn forward. It damages targets it passes through once and applies [Corrosion], then becomes a Devouring Shadow Vortex at maximum range. [Corrosion]: Stacks multiple times; the target takes continuous damage for 10s, increasing with the number of stacks.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "装填一枚缚影棘，并向前方发射，对途径的目标造成一次伤害并施加【侵蚀】，缚影棘飞行至最远距离后会化为喰影之涡；【侵蚀】：可叠加多层，目标在10s内持续受到伤害，伤害随层数增加",
+    "source_occurrences_in_v155": 11
+  }
+]

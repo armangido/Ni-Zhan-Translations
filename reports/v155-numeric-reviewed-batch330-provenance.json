@@ -1,0 +1,611 @@
+[
+  {
+    "english": "1.03;//Right-click skill chain projectile launch delay (to match animation)",
+    "exact_comment_source": "右键技能 锁链对应的射弹发射延迟（用于匹配动画）",
+    "method": "curated_parameter_comment",
+    "source": "1.03;//右键技能 锁链对应的射弹发射延迟（用于匹配动画）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Time since last shot before the player is considered to have stopped continuous fire",
+    "exact_comment_source": "认为玩家没有连续开火的时长(距离上次发射子弹)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;认为玩家没有连续开火的时长(距离上次发射子弹)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.16;Third-stage Vengeance Power weak point hit extra damage multiplier",
+    "exact_comment_source": "三段复仇之力命中弱点额外伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.16;三段复仇之力命中弱点额外伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Damage increase while skill is active",
+    "exact_comment_source": "技能生效期间增加伤害",
+    "method": "curated_parameter_comment",
+    "source": "1.1;技能生效期间增加伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.8;Damage multiplier when linking 4 traps",
+    "exact_comment_source": "连4个陷阱时伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.8;连4个陷阱时伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.8;Damage multiplier when linking 5 traps",
+    "exact_comment_source": "连5个陷阱时伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.8;连5个陷阱时伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Damage object lifetime",
+    "exact_comment_source": "伤害体生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10.0;伤害体生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10.0;Duration of Taiyi apparition damage area expansion after small monster wave and V key synergy",
+    "exact_comment_source": "太一虚影在小怪幕与V键联动后伤害范围扩大的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10.0;太一虚影在小怪幕与V键联动后伤害范围扩大的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100.0;Third-stage Vengeance Power passive shark damage radius",
+    "exact_comment_source": "复仇之力三段被动鲨鱼伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "100.0;复仇之力三段被动鲨鱼伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100000;Right-click explosion damage (monsters only; works normally on Bosses; excludes dead targets)",
+    "exact_comment_source": "右键爆炸伤害(只打怪，Boss正常生效，排除死亡)",
+    "method": "curated_parameter_comment",
+    "source": "100000;右键爆炸伤害(只打怪，Boss正常生效，排除死亡)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Explosion damage from right-click attacks on sacrifice targets in demon form",
+    "exact_comment_source": "恶魔形态下，右键攻击献祭目标引发爆炸的伤害",
+    "method": "curated_parameter_comment",
+    "source": "10000;恶魔形态下，右键攻击献祭目标引发爆炸的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10000;Maximum chain lightning damage (damage to the first monster)",
+    "exact_comment_source": "闪电链的最大伤害(对第一个怪造成的伤害)",
+    "method": "curated_parameter_comment",
+    "source": "10000;闪电链的最大伤害(对第一个怪造成的伤害)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//“Tenacity” skill range",
+    "exact_comment_source": "“坚韧”技能范围",
+    "method": "curated_parameter_comment",
+    "source": "1000;//“坚韧”技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Distance from the central note point at which pushing begins",
+    "exact_comment_source": "以中心点note点为中心,距离多少会开始推",
+    "method": "curated_parameter_comment",
+    "source": "1000;//以中心点note点为中心,距离多少会开始推",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Maximum height above ground for Cupid effects (outdoors or indoors with ceiling above this value)",
+    "exact_comment_source": "丘比特表现距离地面的最大高度(室外/棚顶高于此值的室内)",
+    "method": "curated_parameter_comment",
+    "source": "1000;丘比特表现距离地面的最大高度(室外/棚顶高于此值的室内)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Donghuang Bell small monster wave horizontal distance from character",
+    "exact_comment_source": "东皇钟小怪幕距离人物的水平距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;东皇钟小怪幕距离人物的水平距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;Mystic Frost Sword maximum detection distance",
+    "exact_comment_source": "玄霜剑最远检测距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;玄霜剑最远检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;  //Advanced missile damage",
+    "exact_comment_source": "高级导弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;  //高级导弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; Distance from player",
+    "exact_comment_source": "与玩家距离",
+    "method": "curated_parameter_comment",
+    "source": "100; 与玩家距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100; Tentacle Bind damage radius",
+    "exact_comment_source": "触手束缚 伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "100; 触手束缚 伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//First-stage damage",
+    "exact_comment_source": "一段伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//一段伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Freeze damage",
+    "exact_comment_source": "冰冻伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//冰冻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Shockwave damage",
+    "exact_comment_source": "冲击波伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//冲击波伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Shockwave damage width;",
+    "exact_comment_source": "冲击波伤害宽度；",
+    "method": "curated_parameter_comment",
+    "source": "100;//冲击波伤害宽度；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Rising firewall damage",
+    "exact_comment_source": "升起火墙伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//升起火墙伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Shield damage",
+    "exact_comment_source": "护盾伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//护盾伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Rebirth right-click damage",
+    "exact_comment_source": "新生右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//新生右键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Wither Buff damage",
+    "exact_comment_source": "枯萎Buff伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//枯萎Buff伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Wither right-click damage",
+    "exact_comment_source": "枯萎右键伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;//枯萎右键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Fire one-cost area burn radius",
+    "exact_comment_source": "火一费 范围灼烧半径",
+    "method": "curated_parameter_comment",
+    "source": "100;//火一费 范围灼烧半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Maximum placement distance for V-key deployable skills (possibly unused? unchanged)",
+    "exact_comment_source": "V键放置物类技能的最长放置距离(好像没用？没动）",
+    "method": "curated_parameter_comment",
+    "source": "100;V键放置物类技能的最长放置距离(好像没用？没动）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Distance in front of player for the V-key lightning ball release center",
+    "exact_comment_source": "V键雷电球释放位置中心点距离玩家前方距离",
+    "method": "curated_parameter_comment",
+    "source": "100;V键雷电球释放位置中心点距离玩家前方距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Donghuang Bell small monster wave height relative to character",
+    "exact_comment_source": "东皇钟小怪幕距离人物的高度",
+    "method": "curated_parameter_comment",
+    "source": "100;东皇钟小怪幕距离人物的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;First-stage Vengeance Power AOE damage radius during second-stage V (Sacrifice)",
+    "exact_comment_source": "二段V(献祭)期间一段复仇之力AOE伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "100;二段V(献祭)期间一段复仇之力AOE伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "108;Lena maximum damage increase percentage",
+    "exact_comment_source": "莱娜增加伤害上限百分比",
+    "method": "curated_parameter_comment",
+    "source": "108;莱娜增加伤害上限百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Damage box rotation offset during downward smash",
+    "exact_comment_source": "下砸时伤害框旋转偏移量",
+    "method": "curated_parameter_comment",
+    "source": "10;//下砸时伤害框旋转偏移量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Damage to thread each time the character presses AD",
+    "exact_comment_source": "人物每次按AD对丝造成的伤害",
+    "method": "curated_parameter_comment",
+    "source": "10;//人物每次按AD对丝造成的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Residual damage",
+    "exact_comment_source": "残留伤害",
+    "method": "curated_parameter_comment",
+    "source": "10;//残留伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Detonation damage check count (interval × count = 1s duration)",
+    "exact_comment_source": "引爆伤害判定次数（间隔×次数=持续1s）",
+    "method": "curated_parameter_comment",
+    "source": "10;引爆伤害判定次数（间隔×次数=持续1s）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Extra damage per stack",
+    "exact_comment_source": "每层对应的额外伤害值",
+    "method": "curated_parameter_comment",
+    "source": "10;每层对应的额外伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1125;Scythe apparition AOE damage Lv2",
+    "exact_comment_source": "镰刀虚影AOE伤害 Lv2",
+    "method": "curated_parameter_comment",
+    "source": "1125;镰刀虚影AOE伤害 Lv2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12000;//Lightning one-cost ricochet damage",
+    "exact_comment_source": "雷一费_跳射伤害",
+    "method": "curated_parameter_comment",
+    "source": "12000;//雷一费_跳射伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12000;//Lightning three-cost ricochet damage",
+    "exact_comment_source": "雷三费_跳射伤害",
+    "method": "curated_parameter_comment",
+    "source": "12000;//雷三费_跳射伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "12000;//Lightning two-cost ricochet damage",
+    "exact_comment_source": "雷二费_跳射伤害",
+    "method": "curated_parameter_comment",
+    "source": "12000;//雷二费_跳射伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;//Rebirth left-click damage angle",
+    "exact_comment_source": "新生左键伤害角度",
+    "method": "curated_parameter_comment",
+    "source": "120;//新生左键伤害角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;//Wither left-click damage angle",
+    "exact_comment_source": "枯萎左键伤害角度",
+    "method": "curated_parameter_comment",
+    "source": "120;//枯萎左键伤害角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "125000;Fuxi great axe damage",
+    "exact_comment_source": "伏羲大斧子伤害",
+    "method": "curated_parameter_comment",
+    "source": "125000;伏羲大斧子伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1350;Scythe apparition AOE damage Lv3",
+    "exact_comment_source": "镰刀虚影AOE伤害 Lv3",
+    "method": "curated_parameter_comment",
+    "source": "1350;镰刀虚影AOE伤害 Lv3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1400;Xuanyuan card damage range",
+    "exact_comment_source": "轩辕卡伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "1400;轩辕卡伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "140;Magnetic Storm Slash left-click normal attack damage",
+    "exact_comment_source": "磁暴斩击左键平砍伤害",
+    "method": "curated_parameter_comment",
+    "source": "140;磁暴斩击左键平砍伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "142500;//Lightning three-cost expanding ring damage",
+    "exact_comment_source": "雷三费_圆环扩散伤害",
+    "method": "curated_parameter_comment",
+    "source": "142500;//雷三费_圆环扩散伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "150000.0;Energy projectile Reaper Strike damage",
+    "exact_comment_source": "能量弹 死神一击伤害",
+    "method": "curated_parameter_comment",
+    "source": "150000.0;能量弹 死神一击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;Fuxi spread axe damage",
+    "exact_comment_source": "伏羲分散斧子伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;伏羲分散斧子伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Wrath of Thunder detection range",
+    "exact_comment_source": "雷霆之怒判定范围",
+    "method": "curated_parameter_comment",
+    "source": "1500;雷霆之怒判定范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1500;Qingyi skill range",
+    "exact_comment_source": "青衣技能范围",
+    "method": "curated_parameter_comment",
+    "source": "1500;青衣技能范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Bifang attack damage interval",
+    "exact_comment_source": "毕方攻击伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;毕方攻击伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Zhulong sector damage interval",
+    "exact_comment_source": "烛龙扇形伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;烛龙扇形伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;Default damage scaling",
+    "exact_comment_source": "默认伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "1;默认伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;//Damage interval above 20 stacks",
+    "exact_comment_source": "20层以上的伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.0;//20层以上的伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;//Energy sword damage multiplier",
+    "exact_comment_source": "能量剑伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "2.0;//能量剑伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;//Spider claw attack damage area lifetime",
+    "exact_comment_source": "蜘蛛爪击伤害域生命周期",
+    "method": "curated_parameter_comment",
+    "source": "2.0;//蜘蛛爪击伤害域生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;V skill assimilated monster damage interval",
+    "exact_comment_source": "V技能同化怪物伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.0;V技能同化怪物伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000.0;Third-stage Vengeance Power passive shark damage",
+    "exact_comment_source": "复仇之力三段被动鲨鱼伤害值",
+    "method": "curated_parameter_comment",
+    "source": "20000.0;复仇之力三段被动鲨鱼伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000000;Attack speed Mystic Frost Sword damage",
+    "exact_comment_source": "攻速玄霜剑伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000000;攻速玄霜剑伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Wolf continuous damage",
+    "exact_comment_source": "狼 持续伤害值",
+    "method": "curated_parameter_comment",
+    "source": "20000;狼 持续伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Circular area damage",
+    "exact_comment_source": "圆形范围伤害值",
+    "method": "curated_parameter_comment",
+    "source": "2000;圆形范围伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Great axe enemy search range",
+    "exact_comment_source": "大斧子寻敌范围",
+    "method": "curated_parameter_comment",
+    "source": "2000;大斧子寻敌范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Damage to BOSS",
+    "exact_comment_source": "对BOSS伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;对BOSS伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Detonation range",
+    "exact_comment_source": "引爆范围",
+    "method": "curated_parameter_comment",
+    "source": "2000;引爆范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Punch damage range",
+    "exact_comment_source": "打拳伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "2000;打拳伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Thrown spear maximum enemy search radius",
+    "exact_comment_source": "投枪寻敌最大距离半径",
+    "method": "curated_parameter_comment",
+    "source": "2000;投枪寻敌最大距离半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Final explosion range",
+    "exact_comment_source": "最后爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "2000;最后爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Extra damage per attack received by monsters with buff",
+    "exact_comment_source": "有buff的怪每次被攻击受到的额外伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;有buff的怪每次被攻击受到的额外伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;// Shadow clone skill attack damage to traps",
+    "exact_comment_source": "影分身技能攻击对陷阱伤害",
+    "method": "curated_parameter_comment",
+    "source": "200;// 影分身技能攻击对陷阱伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Radius within heavy object smash area (monster icon display range)",
+    "exact_comment_source": "在重物砸击范围内半径（显示怪物图标范围）",
+    "method": "curated_parameter_comment",
+    "source": "200;//在重物砸击范围内半径（显示怪物图标范围）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Meteor bomb explosion range",
+    "exact_comment_source": "陨石炸弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//陨石炸弹爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Lightning one-cost projectile damage range",
+    "exact_comment_source": "雷一费_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//雷一费_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Lightning three-cost projectile damage range",
+    "exact_comment_source": "雷三费_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//雷三费_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Lightning two-cost projectile damage range",
+    "exact_comment_source": "雷二费_射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;//雷二费_射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Damage radius of bat area around bone needle",
+    "exact_comment_source": "骨针周围蝙蝠区的伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "200;//骨针周围蝙蝠区的伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;//Demon Spider charge damage width",
+    "exact_comment_source": "魔蛛冲撞伤害宽度",
+    "method": "curated_parameter_comment",
+    "source": "200;//魔蛛冲撞伤害宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;V skill damage sphere radius",
+    "exact_comment_source": "V技能伤害球半径",
+    "method": "curated_parameter_comment",
+    "source": "200;V技能伤害球半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;V skill basic attack radius for increased damage",
+    "exact_comment_source": "V技能增加伤害普攻半径",
+    "method": "curated_parameter_comment",
+    "source": "200;V技能增加伤害普攻半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;V spawn distance 500",
+    "exact_comment_source": "V生成距离500",
+    "method": "curated_parameter_comment",
+    "source": "200;V生成距离500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Second-stage spherical damage range",
+    "exact_comment_source": "二转球形伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "200;二转球形伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200;Detection radius for scanning beam attack; distance from target to start firing",
+    "exact_comment_source": "扫描光线开启攻击的检测半径距离目标多少开始发射光线",
+    "method": "curated_parameter_comment",
+    "source": "200;扫描光线开启攻击的检测半径距离目标多少开始发射光线",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Damage increase percentage",
+    "exact_comment_source": "伤害提升百分比",
+    "method": "curated_parameter_comment",
+    "source": "20;伤害提升百分比",
+    "source_occurrences_in_v155": 1
+  }
+]

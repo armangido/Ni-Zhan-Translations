@@ -1,0 +1,1422 @@
+[
+  {
+    "english": "Deal 10,000 total damage to enemies in Open Ranked.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10018_1",
+    "section": "TGAchievementSystem",
+    "source": "全民排位中对敌的总伤害数达10，000",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Deal 100,000 total damage to enemies in Open Ranked.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10018_2",
+    "section": "TGAchievementSystem",
+    "source": "全民排位中对敌的总伤害数达100，000",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Deal 1,000,000 total damage to enemies in Open Ranked.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10018_3",
+    "section": "TGAchievementSystem",
+    "source": "全民排位中对敌的总伤害数达1，000，000",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Take 500,000 total effective damage. (Hidden achievement)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10020_0",
+    "section": "TGAchievementSystem",
+    "source": "自己受到的有效伤害累积达500000（隐藏成就）",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Earn 1,000,000 GP in total.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10032_0",
+    "section": "TGAchievementSystem",
+    "source": "您累积获得了1000000GP",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Send 1,000 megaphone messages in total.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10034_0",
+    "section": "TGAchievementSystem",
+    "source": "累积使用了1000次的喇叭喊话",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Use sprays 1,000 times in battle.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10035_0",
+    "section": "TGAchievementSystem",
+    "source": "累积在战斗中使用了1000次的喷漆",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Spend 50,000 shop credits in total.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10044_0",
+    "section": "TGAchievementSystem",
+    "source": "累积在商城消费点券的数量达到50000",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Win 5,000 rounds in Bomb Defusal.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10089_0",
+    "section": "TGAchievementSystem",
+    "source": "在爆破模式的胜利回合数累积达到5000次",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Win a Bomb Defusal round as the last player on your team against at least three opponents.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10092_0",
+    "section": "TGAchievementSystem",
+    "source": "在爆破模式中一回合内在己方仅剩自己1人敌方有3人以上的情况下获得胜利",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Win 5,000 rounds in Elimination.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10094_0",
+    "section": "TGAchievementSystem",
+    "source": "在歼灭模式的胜利回合数累积达到5000次",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Score 300,000 points in a single Survival match on any difficulty.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10109_0",
+    "section": "TGAchievementSystem",
+    "source": "在生存战任意难度的一局中达到300000得分",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Score 50,000 points with a pistol in a single Survival match on any difficulty.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10110_0",
+    "section": "TGAchievementSystem",
+    "source": "在生存战的任意难度一局中用手枪获得50000得分",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Score 30,000 points with a melee weapon in a single Survival match on any difficulty.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10111_0",
+    "section": "TGAchievementSystem",
+    "source": "在生存战的任意难度一局中用近战武器获得30000得分",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "On Normal in Survival, keep every window intact until Wave 6.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10115_0",
+    "section": "TGAchievementSystem",
+    "source": "在生存战普通难度下在第六关前使所有的窗户都不会被怪物破坏",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "On Hard in Survival, keep every window intact until Wave 5.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10116_0",
+    "section": "TGAchievementSystem",
+    "source": "在生存战的困难难度下在第五关前使所有的窗户都不会被怪物破坏",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "On Heroic in Survival, keep every window intact until Wave 4.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10117_0",
+    "section": "TGAchievementSystem",
+    "source": "在生存战的英雄难度下在第四关前使所有的窗户都不会被怪物破坏",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Defeat 10,000 Cyborg enemies in Survival.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10124_0",
+    "section": "TGAchievementSystem",
+    "source": "在生存战中累积杀死了10000个塞伯格怪物",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "Win a one-on-one fight in Bomb Defusal with only 1 HP left. (Hidden achievement)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10138_0",
+    "section": "TGAchievementSystem",
+    "source": "在爆破战中当自己仅剩1滴血时获得单挑获胜（隐藏成就）",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "In Mech Battle, win while piloting a mech and keeping its HP above 15,000. Do this 10 times.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10193_0",
+    "section": "TGAchievementSystem",
+    "source": "在机甲战中操作机甲时保持血量在15000点以上并获得最终胜利，累积达成10次",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "As a human in Mech Battle, deal 10,000 damage to mechs without dying.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10200_0",
+    "section": "TGAchievementSystem",
+    "source": "在机甲战中使用人类连续对机甲造成10000点伤害而未阵亡",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "In Mech Battle, use one sticky magnetic mine to eliminate at least two mech pilots at once.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10206_0",
+    "section": "TGAchievementSystem",
+    "source": "在机甲战中使用吸附磁性雷一次同时炸死两名以上的机甲驾驶员",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "In Mech Battle, use one sticky magnetic mine to eliminate at least three mech pilots at once.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiDescription_10207_0",
+    "section": "TGAchievementSystem",
+    "source": "在机甲战中使用吸附磁性雷一次同时炸死三名以上的机甲驾驶员",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "500 Eliminations",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-achievement-descriptions-v142.json",
+    "file": "Localization/CHT/TGAchievement.cht",
+    "key": "AchiName_10216_2",
+    "section": "TGAchievementSystem",
+    "source": "五百人斩",
+    "status": "historical_offline_candidate",
+    "version": 142
+  },
+  {
+    "english": "NickName invited you to join the clan [TeamName]. Accept?",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "TeamInvitionContent",
+    "section": "TGTeamTips",
+    "source": "NickName邀请您加入战队【TeamName】，您同意吗？",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "The clan [RePlaceName0] invited you to join. Accept?<br><br><font size='11' color='#1BCB61'>1.RePlaceName1\t\t2.RePlaceName2<br>3.RePlaceName3\t\t\t\t4.RePlaceName4</font>",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "DoYouWantToJoin",
+    "section": "TGTeamTips",
+    "source": "战队【RePlaceName0】邀请您加入，您是否同意？<br><br><font size='11' color='#1BCB61'>1.RePlaceName1\t\t2.RePlaceName2<br>3.RePlaceName3\t\t\t\t4.RePlaceName4</font>",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Earn 1 personal clan reputation point for each different member you successfully add.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "AddHelpTipContent",
+    "section": "TGTeamTips",
+    "source": "每成功添加1名不同成员可以增加个人战队声望1点",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Before August 2013",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "DefaultJoinTeamTime",
+    "section": "TeamHelpTips",
+    "source": "2013年8月以前",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "<br>(Earn 10 bonus points for a Ranked win.)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "Reputation12_Supplement",
+    "section": "TeamReputationTip",
+    "source": "<br>（天梯赛胜利可额外获得10点）",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Unlock at least two clan warehouses, excluding the system warehouse, to move items.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "MovePropFailedByLessWareHouse",
+    "section": "TeamWareHouseTips",
+    "source": "至少需要开启两个或两个以上战队仓库（不包括系统仓库）才可转移道具！",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "To unlock this warehouse, you need <font color='#FFCC00'>a $LevelName$ clan or $FundValue$ x 10,000 clan funds</font>.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "UnLockCondition",
+    "section": "TeamWareHouseTips",
+    "source": "需要<font color='#FFCC00'>$LevelName$战队或$FundValue$万战队资金</font>开启本仓库",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Top 10 Clan Fund Donors (updated hourly)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "FundTopRankTip",
+    "section": "TeamFundTip",
+    "source": "战队资金捐献 TOP10 排行榜（每小时刷新一次）",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Max per donation: $FundValue$ clan funds\t\tYou have donated $DonateValue$ clan funds.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGTeamSystem.cht",
+    "key": "DonateFundMaxTip",
+    "section": "TeamFundTip",
+    "source": "每次可最多捐献$FundValue$点资金\t\t您已经为本战队捐了 $DonateValue$ 点战队资金",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Zone A, 2F",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "RegionA2F",
+    "section": "BM-Nuke_Main",
+    "source": "A区2层",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Warehouse, B1",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "WarehouseB1F",
+    "section": "BM-Nuke_Main",
+    "source": "仓库负1层",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Main Hall, 1F",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "Hall1F",
+    "section": "BM-Nuke_Main",
+    "source": "大厅1层",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Main Hall, 1F",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "Hall1F",
+    "section": "BM-Nuke_Main",
+    "source": "大厅1层",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Street B, 2F",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "StreetB_2F",
+    "section": "BM-Capital_9_Main",
+    "source": "B路2楼",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "2F Corridor",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "2FPath",
+    "section": "BM-Nuke_1_Main",
+    "source": "2楼通道",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "1F Control Room",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "1FController",
+    "section": "BM-Nuke_1_Main",
+    "source": "1楼控制室",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "2F Corridor",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "2FPath",
+    "section": "BM-Capital_32_Main",
+    "source": "2楼通道",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "East Wing, 2F",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/MapAreaName.cht",
+    "key": "2FEasternArea",
+    "section": "BM-Capital_32_Main",
+    "source": "东区2层",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Day 1",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGDNBase.cht",
+    "key": "DayStrings[0]",
+    "section": "TGDNBaseHUD_Round",
+    "source": "第一天",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Day 2",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGDNBase.cht",
+    "key": "DayStrings[1]",
+    "section": "TGDNBaseHUD_Round",
+    "source": "第二天",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Day 3",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGDNBase.cht",
+    "key": "DayStrings[2]",
+    "section": "TGDNBaseHUD_Round",
+    "source": "第三天",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Day 4",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGDNBase.cht",
+    "key": "DayStrings[3]",
+    "section": "TGDNBaseHUD_Round",
+    "source": "第四天",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Day 5",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGDNBase.cht",
+    "key": "DayStrings[4]",
+    "section": "TGDNBaseHUD_Round",
+    "source": "第五天",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Day 6",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGDNBase.cht",
+    "key": "DayStrings[5]",
+    "section": "TGDNBaseHUD_Round",
+    "source": "第六天",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Day 7",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-cht-residual-v141.json",
+    "file": "Localization/CHT/TGDNBase.cht",
+    "key": "DayStrings[6]",
+    "section": "TGDNBaseHUD_Round",
+    "source": "第七天",
+    "status": "historical_offline_candidate",
+    "version": 141
+  },
+  {
+    "english": "Switch to 10-shot burst mode",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/PVEGameContent.cht",
+    "key": "SpecialModeString",
+    "section": "TGWeap_CXJI_PVE_Content",
+    "source": "切换十连发模式",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "Upgrade the slowing trap to level 3. Click the arrow next to it to upgrade.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/TGTrap.cht",
+    "key": "TutorialMission_Desp1_1",
+    "section": "TGCommTrapHud_TrapSelectionMenu",
+    "source": "强化减速陷阱到第三级，点击缓速陷阱旁边的箭头可以升级陷阱",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "Vote to kick NickName for \\\"KickReason\\\".",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/TGBio3Game.cht",
+    "key": "KickVoteMsgString",
+    "section": "TGBio3HUD",
+    "source": "NickName因\\\"KickReason\\\"而被投票踢出房间",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "NickName was kicked from the room for \\\"KickReason\\\".",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/TGBio3Game.cht",
+    "key": "KickSuccMsgString",
+    "section": "TGBio3HUD",
+    "source": "NickName已因\\\"KickReason\\\"被请出房间",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "The vote to kick NickName for \\\"KickReason\\\" failed. Please keep an eye on them.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/TGBio3Game.cht",
+    "key": "KickFailMsgString",
+    "section": "TGBio3HUD",
+    "source": "根据投票结果统计，NickName未因\\\"KickReason\\\"被踢出房间，请您多加留意",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "Upgrade the slowing trap to level 3. Click the arrow next to it to upgrade.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/ATDGame.cht",
+    "key": "TutorialMission_Desp1_1",
+    "section": "ATDGameUIScene_TrapSelectionMenu",
+    "source": "强化减速陷阱到第三级，点击缓速陷阱旁边的箭头可以升级陷阱",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "Level 1 alert lifted.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/TGAD20Game.cht",
+    "key": "StoryTipsTextArray_AD20[56]",
+    "section": "TGAD20HUD_StoryTextTips_Content",
+    "source": "一级警备状态已解除",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "Recovery: After 3 seconds without taking damage, health slowly regenerates.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/TGAD20Game.cht",
+    "key": "FriendlinessBuffMessage",
+    "section": "TGAD20HUD_PlayerTip",
+    "source": "休整:三秒内不受到伤害，生命值缓慢恢复；",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "Kick denied. NickName is a QQ member and has one kick exemption.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/utgame.cht",
+    "key": "KickFailedReasonString_VIPRefuseKicked",
+    "section": "TGHUD",
+    "source": "玩家NickName是QQ会员用户，拥有一次免踢权利，踢出要求被否决",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "Vote to kick NickName for \\\"KickReason\\\" (KickCount/KickPlayerCount)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/utgame.cht",
+    "key": "KickPlayerString",
+    "section": "TGHUD",
+    "source": "NickName因\\\"KickReason\\\"而被投票（KickCount/KickPlayerCount）",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "NickName was kicked for \\\"KickReason\\\" (KickCount/KickPlayerCount)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/utgame.cht",
+    "key": "KickPlayerSucceedString",
+    "section": "TGHUD",
+    "source": "NickName因\\\"KickReason\\\"被踢出游戏（KickCount/KickPlayerCount）",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "The vote to kick NickName was denied.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/utgame.cht",
+    "key": "KickPlayerFailedString",
+    "section": "TGHUD",
+    "source": "踢出玩家NickName的要求被否决",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "<Press F1 for voting help>",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v143.json",
+    "file": "Localization/CHT/utgame.cht",
+    "key": "KickHelpString",
+    "section": "TGHUD",
+    "source": "<投票帮助说明请按F1>",
+    "status": "historical_offline_candidate",
+    "version": 143
+  },
+  {
+    "english": "Hero — Unit-01",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v147.json",
+    "file": "Localization/CHT/TGTrap.cht",
+    "key": "TrapSkinDes[1]",
+    "section": "ATDGameTrapHeroRanger",
+    "source": "英雄-初号机",
+    "status": "historical_offline_candidate",
+    "version": 147
+  },
+  {
+    "english": "Hero — Unit-00",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v147.json",
+    "file": "Localization/CHT/TGTrap.cht",
+    "key": "TrapSkinDes[0]",
+    "section": "ATDGameTrapHeroMontyPanda",
+    "source": "英雄-零号机",
+    "status": "historical_offline_candidate",
+    "version": 147
+  },
+  {
+    "english": "Hero — Unit-02",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v147.json",
+    "file": "Localization/CHT/TGTrap.cht",
+    "key": "TrapSkinDes[0]",
+    "section": "ATDGameTrapHeroGatlinGirl",
+    "source": "英雄-二号机",
+    "status": "historical_offline_candidate",
+    "version": 147
+  },
+  {
+    "english": "Desert SPAS-12",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_SPAS12_dust",
+    "source": "沙漠SPAS12",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Desert SPAS-12",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_SPAS12_dust",
+    "source": "沙漠SPAS12",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Desert SPAS-12",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_SPAS12_dust",
+    "source": "沙漠SPAS12",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Jackhammer (4th Anniversary Edition)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_Jackhammer2",
+    "source": "气锤(四周年版)",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Jackhammer (4th Anniversary Edition) ",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_Jackhammer2",
+    "source": "气锤(四周年版) ",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Jackhammer (4th Anniversary Edition) ",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_Jackhammer2",
+    "source": "气锤(四周年版) ",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "AWM-S (4th Anniversary Edition)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_AWM_SSM2",
+    "source": "AWM-S(四周年版)",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "AWM-S (4th Anniversary Edition) ",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_AWM_SSM2",
+    "source": "AWM-S(四周年版) ",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "AWM-S (4th Anniversary Edition) ",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_AWM_SSM2",
+    "source": "AWM-S(四周年版) ",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Desert Eagle - 6th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_DEsix",
+    "source": "六周年沙鹰",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Desert Eagle - 6th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_DEsix",
+    "source": "六周年沙鹰",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Desert Eagle - 6th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_DEsix",
+    "source": "六周年沙鹰",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "AN94 - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_AN94eight",
+    "source": "AN94-八周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "AN94 - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_AN94eight",
+    "source": "AN94-八周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "AN94 - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_AN94eight",
+    "source": "AN94-八周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "M608 - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_M608eight",
+    "source": "M608-八周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "M608 - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_M608eight",
+    "source": "M608-八周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "M608 - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_M608eight",
+    "source": "M608-八周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Bloodsin Battle Axe - 10th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_DoubleAxeX",
+    "source": "血孽战斧-十周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Bloodsin Battle Axe - 10th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_DoubleAxeX",
+    "source": "血孽战斧-十周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Bloodsin Battle Axe - 10th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_DoubleAxeX",
+    "source": "血孽战斧-十周年",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Kar98k - Gloomy Pumpkin",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_Kar98KWSJ",
+    "source": "98K-忧郁南瓜",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Kar98k - Gloomy Pumpkin",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_Kar98KWSJ",
+    "source": "98K-忧郁南瓜",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Kar98k - Gloomy Pumpkin",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_Kar98KWSJ",
+    "source": "98K-忧郁南瓜",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Task completed: 《TaskName》",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v148.json",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "HasFinishedTask",
+    "section": "TGScoreBoard",
+    "source": "您已完成任务：《TaskName》",
+    "status": "historical_offline_candidate",
+    "version": 148
+  },
+  {
+    "english": "Kar98k - Competitive Supernova",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_Kar98kCXX",
+    "source": "98k-竞技超新星",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Competitive Supernova",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_Kar98kCXX",
+    "source": "98k-竞技超新星",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Competitive Supernova",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_Kar98kCXX",
+    "source": "98k-竞技超新星",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Geek",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_Kar98kJK",
+    "source": "98K-极客",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Geek",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_Kar98kJK",
+    "source": "98K-极客",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Geek",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_Kar98kJK",
+    "source": "98K-极客",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Sidearm",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_GLOCKJuly",
+    "source": "7月活动套装-副",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Sidearm",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_GLOCKJuly",
+    "source": "7月活动套装-副",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Sidearm",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_GLOCKJuly",
+    "source": "7月活动套装-副",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Blade",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_MK2July",
+    "source": "7月活动套装-刀",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Blade",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_MK2July",
+    "source": "7月活动套装-刀",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Blade",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_MK2July",
+    "source": "7月活动套装-刀",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Grenade",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_GrenadeJuly",
+    "source": "7月活动套装-雷",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Grenade",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_GrenadeJuly",
+    "source": "7月活动套装-雷",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Grenade",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_GrenadeJuly",
+    "source": "7月活动套装-雷",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Arcane Energy",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_Kar98kHMF",
+    "source": "98K-奥术魔能",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Arcane Energy",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_Kar98kHMF",
+    "source": "98K-奥术魔能",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Arcane Energy",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_Kar98kHMF",
+    "source": "98K-奥术魔能",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Interstellar",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_Kar98kGalaxy",
+    "source": "98K-星际穿越",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Interstellar",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_Kar98kGalaxy",
+    "source": "98K-星际穿越",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "Kar98k - Interstellar",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_Kar98kGalaxy",
+    "source": "98K-星际穿越",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Sidearm",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon5.cht",
+    "key": "ItemName",
+    "section": "TGWeap_GLOCKJuly",
+    "source": "7月活动套装-副",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Sidearm",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon5.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_GLOCKJuly",
+    "source": "7月活动套装-副",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "July Event Set - Sidearm",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v149.json",
+    "file": "Localization/CHT/TGWeapon5.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_GLOCKJuly",
+    "source": "7月活动套装-副",
+    "status": "historical_offline_candidate",
+    "version": 149
+  },
+  {
+    "english": "AK47 Military Spirit (4th Anniversary Edition)",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_AK47SwordII2",
+    "source": "AK47军魂(四周年版)",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "AK47 Military Spirit (4th Anniversary Edition) ",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_AK47SwordII2",
+    "source": "AK47军魂(四周年版) ",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "AK47 Military Spirit (4th Anniversary Edition) ",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_AK47SwordII2",
+    "source": "AK47军魂(四周年版) ",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "SCAR Vermilion Bird - Unit-00",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_SCARSEVA",
+    "source": "Scar朱雀-零号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "SCAR Vermilion Bird - Unit-00",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_SCARSEVA",
+    "source": "Scar朱雀-零号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "SCAR Vermilion Bird - Unit-00",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_SCARSEVA",
+    "source": "Scar朱雀-零号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "Malay Sword - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_SnakeSword8",
+    "source": "马来剑-八周年",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "Malay Sword - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_SnakeSword8",
+    "source": "马来剑-八周年",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "Malay Sword - 8th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_SnakeSword8",
+    "source": "马来剑-八周年",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "M4A1 Azure Dragon - Unit-01",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_M4A1SEVA",
+    "source": "M4青龙-初号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "M4A1 Azure Dragon - Unit-01",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_M4A1SEVA",
+    "source": "M4青龙-初号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "M4A1 Azure Dragon - Unit-01",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_M4A1SEVA",
+    "source": "M4青龙-初号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "M107 Chaos - Unit-08",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "ItemName",
+    "section": "TGWeap_M107SEVA",
+    "source": "M107混沌-八号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "M107 Chaos - Unit-08",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_M107SEVA",
+    "source": "M107混沌-八号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "M107 Chaos - Unit-08",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-gameplay-hud-v150.json",
+    "file": "Localization/CHT/TGWeapon.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_M107SEVA",
+    "source": "M107混沌-八号机",
+    "status": "historical_offline_candidate",
+    "version": 150
+  },
+  {
+    "english": "Take to the pitch under the stars and play for the win!\\zMode available: Sep 28 to Oct 15\\n",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-match-mode-descriptions-v151.json",
+    "file": "Localization/CHT/TGMatchUI.cht",
+    "key": "AutoMatchLayerDescription534",
+    "section": "TGModeGameMatch",
+    "source": "星光之夜，决胜绿茵！\\z玩法开放时间：9月28日~10月15日\\n",
+    "status": "historical_offline_candidate",
+    "version": 151
+  },
+  {
+    "english": "Water balloons aren't grenades. Aim at your opponents to win!\\zMode available: Sep 28 to Oct 15\\n",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-match-mode-descriptions-v151.json",
+    "file": "Localization/CHT/TGMatchUI.cht",
+    "key": "AutoMatchLayerDescription535",
+    "section": "TGModeGameMatch",
+    "source": "水球不是手雷，瞄准对手才能致胜。\\z玩法开放时间：9月28日~10月15日\\n",
+    "status": "historical_offline_candidate",
+    "version": 151
+  },
+  {
+    "english": "Put your sniper skills to the test and aim for a high score.\\zMode available: Sep 28 to Oct 15\\n",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-match-mode-descriptions-v151.json",
+    "file": "Localization/CHT/TGMatchUI.cht",
+    "key": "AutoMatchLayerDescription536",
+    "section": "TGModeGameMatch",
+    "source": "狙击打靶，挑战高分。\\z玩法开放时间：9月28日~10月15日\\n",
+    "status": "historical_offline_candidate",
+    "version": 151
+  },
+  {
+    "english": "Send an arrow straight through the ball!\\zMode available: Sep 28 to Oct 15\\n",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-match-mode-descriptions-v151.json",
+    "file": "Localization/CHT/TGMatchUI.cht",
+    "key": "AutoMatchLayerDescription537",
+    "section": "TGModeGameMatch",
+    "source": "一箭穿球，射个痛快。\\z玩法开放时间：9月28日~10月15日\\n",
+    "status": "historical_offline_candidate",
+    "version": 151
+  },
+  {
+    "english": "Team up and battle for treasure in the desert ruins!\\zMode available: Sep 21\\n",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-match-mode-descriptions-v151.json",
+    "file": "Localization/CHT/TGMatchUI.cht",
+    "key": "AutoMatchLayerDescription4122",
+    "section": "TGModeGameMatch",
+    "source": "夺宝奇兵，荒漠古迹，组队PK，快乐无限！\\z玩法开放时间：9月21日\\n",
+    "status": "historical_offline_candidate",
+    "version": 151
+  },
+  {
+    "english": "Bloodsin Battle Axe - 10th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-pve-bloodsin-pickup-v144.json",
+    "file": "Localization/CHT/PVEGameContent.cht",
+    "key": "ItemName",
+    "section": "TGWeap_DoubleAxeX_PVE_Content",
+    "source": "血孽战斧-十周年",
+    "status": "historical_offline_candidate",
+    "version": 144
+  },
+  {
+    "english": "Bloodsin Battle Axe - 10th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-pve-bloodsin-pickup-v144.json",
+    "file": "Localization/CHT/PVEGameContent.cht",
+    "key": "PickupMessage",
+    "section": "TGWeap_DoubleAxeX_PVE_Content",
+    "source": "血孽战斧-十周年",
+    "status": "historical_offline_candidate",
+    "version": 144
+  },
+  {
+    "english": "Bloodsin Battle Axe - 10th Anniversary",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-pve-bloodsin-pickup-v144.json",
+    "file": "Localization/CHT/PVEGameContent.cht",
+    "key": "IconTextString",
+    "section": "TGWeap_DoubleAxeX_PVE_Content",
+    "source": "血孽战斧-十周年",
+    "status": "historical_offline_candidate",
+    "version": 144
+  },
+  {
+    "english": "Dr. Z@@A brilliant Imperial College London scholar with doctorates in neurobiology and philosophy. He experimented on himself and used hormones extracted from gorillas to develop the prototype Kong-1 virus.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-pve-boss-tips-v145.json",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "BossTip_48",
+    "section": "TGADBossTip",
+    "source": "Z博士@@才华横溢的帝国理工大学神经生物学和哲学双学位博士，以自己的身体做实验，提取出大猩猩体内激素研制出本成品病毒金刚一号。",
+    "status": "historical_offline_candidate",
+    "version": 145
+  },
+  {
+    "english": "Mad Dog@@The Gestapo trained this guard dog at a concentration camp. It was killed by fire from a T-34 during the Soviet counterattack. Little else is known: it left neither survivors nor intact bodies to identify.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-pve-boss-tips-v145.json",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "BossTip_49",
+    "section": "TGADBossTip",
+    "source": "狂犬@@盖世太保在集中营里驯养的警戒犬，在苏军反攻时死在T34的炮火之下，喋血全身，具体信息不详，因为其口下没有留下过活人甚至完尸可以鉴定。",
+    "status": "historical_offline_candidate",
+    "version": 145
+  },
+  {
+    "english": "MKV200@@The latest steam-powered drive and its massive frame make light work of mining ore. It doubles as a security guard, and it shows no mercy to uninvited guests!",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-pve-boss-tips-v145.json",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "BossTip_1400",
+    "section": "TGADBossTip",
+    "source": "MKV200@@MKV200采用最新的蒸汽动力系统，庞大的身躯让它能够轻松开采矿石，他同时兼任防守护卫工作，对待不请自来的闯入者，它可一点儿都不会客气！",
+    "status": "historical_offline_candidate",
+    "version": 145
+  },
+  {
+    "english": "Niro Manderson@@One of the Tianzhao organization's seven agents, Niro wields near-absolute power in the human world. Recent signs point to his secret experiments as the cause of the disturbances in the Changbai Celestial Realm. He appears to be hiding beneath the realm, dredging the lava in search of a mysterious object. Whatever he's planning, you must stop him quickly!",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-pve-boss-tips-v146.json",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "BossTip_1217",
+    "section": "TGADBossTip",
+    "source": "尼路曼德森@@逆战世界观天兆组织麾下7大代理之一，掌控着俗世间至高的权利，最新迹象表明，长白天境的一系列异动都与他的隐秘实验有关，尼路曼德森似乎一直藏身于长白天境地底，在熔岩中打捞寻找着某种神秘物品，这必定酝酿着一场极大的阴谋，逆战勇士们必须尽快阻止他！",
+    "status": "historical_offline_candidate",
+    "version": 146
+  },
+  {
+    "english": "Riftbreaker of the Shadow Halls - Sela Qiong'en@@「Echoes of a failed dimensional experiment」 The 1979 \"mirror jump\" accident at the dam laboratory created Sela Qiong'en. When Compni's predecessor tried to replicate alien phase technology, it trapped twelve researchers in quantum superposition. Over forty years, their minds collided and fused. Infused with dark matter, they became a violet specter wielding a giant scythe. The blade isn't physical: it is woven from the topology of the lab's grilles, and each swing opens a tiny wormhole between the real world and the mirror realm. Look at the mirror to draw the specter's true form into the real world. Look away and its attacks come through the mirror realm. Lena's surveillance logs show that the Ironblood General kept the lab intact to collect the specter's \"phase entanglement data\" and calibrate an interstellar beacon.",
+    "evidence": "archive/v154-supplemental/v140-v151/ui-pve-boss-tips-v146.json",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "BossTip_1861",
+    "section": "TGADBossTip",
+    "source": "幽廊断界者·塞拉琼恩@@「维度实验的悲鸣残响」大坝实验室1979年的\"镜面跃迁\"事故造就了塞拉琼恩。当时康普尼前身机构试图复制外星相位科技，却将12名研究员永远囚禁在量子叠加态。他们的意识在四十年间不断碰撞融合，最终在暗物质浸润下凝聚成手持巨型镰刀的紫色幽影。塞拉琼恩的镰刀并非实体，而是用实验室栅栏的拓扑数据编织而成，每次斩击都在现实与镜界间制造微型虫洞。其战斗逻辑遵循量子不可测原理——当玩家注视镜面时，他的真身会出现在现实维度；当视线移开，攻击则从镜界折射而出。莱娜的监控记录显示，铁血将军刻意保留该实验室，正是要收集塞拉琼恩的\"相位纠缠数据\"用于星际信标校准。",
+    "status": "historical_offline_candidate",
+    "version": 146
+  }
+]

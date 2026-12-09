@@ -1,0 +1,140 @@
+{
+  "version": 143,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "in-match HUD prompts and messages",
+  "files": [
+    {
+      "file": "PVEGameContent.cht",
+      "sha256": "e2d661f4b3ad4f11a8db94be45d5604ddb811ef7f22db64830c11fdf9fb8fbb6",
+      "encoding": "gb18030",
+      "entries": [
+        {
+          "line": 4547,
+          "section": "TGWeap_CXJI_PVE_Content",
+          "key": "SpecialModeString",
+          "source": "\"切换十连发模式\"",
+          "english": "\"Switch to 10-shot burst mode\""
+        }
+      ]
+    },
+    {
+      "file": "TGTrap.cht",
+      "sha256": "155d5718e752a6359db2ca69b8febce95361deb58572c1e4ec68feac9b0dce31",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 66,
+          "section": "TGCommTrapHud_TrapSelectionMenu",
+          "key": "TutorialMission_Desp1_1",
+          "source": "\"强化减速陷阱到第三级，点击缓速陷阱旁边的箭头可以升级陷阱\"",
+          "english": "\"Upgrade the slowing trap to level 3. Click the arrow next to it to upgrade.\""
+        }
+      ]
+    },
+    {
+      "file": "TGBio3Game.cht",
+      "sha256": "1bfecbad51075fca7ac343f59cf0e6f27300679e0f17e051c66070dc465bdf2a",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 35,
+          "section": "TGBio3HUD",
+          "key": "KickVoteMsgString",
+          "source": "\"NickName因\\\"KickReason\\\"而被投票踢出房间\"",
+          "english": "\"Vote to kick NickName for \\\"KickReason\\\".\""
+        },
+        {
+          "line": 37,
+          "section": "TGBio3HUD",
+          "key": "KickSuccMsgString",
+          "source": "\"NickName已因\\\"KickReason\\\"被请出房间\"",
+          "english": "\"NickName was kicked from the room for \\\"KickReason\\\".\""
+        },
+        {
+          "line": 39,
+          "section": "TGBio3HUD",
+          "key": "KickFailMsgString",
+          "source": "\"根据投票结果统计，NickName未因\\\"KickReason\\\"被踢出房间，请您多加留意\"",
+          "english": "\"The vote to kick NickName for \\\"KickReason\\\" failed. Please keep an eye on them.\""
+        }
+      ]
+    },
+    {
+      "file": "ATDGame.cht",
+      "sha256": "1f2a87c6eaf3ce67bf379e3964551ad1c8b638577e6dd62fbd704d5f073ab027",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 108,
+          "section": "ATDGameUIScene_TrapSelectionMenu",
+          "key": "TutorialMission_Desp1_1",
+          "source": "\"强化减速陷阱到第三级，点击缓速陷阱旁边的箭头可以升级陷阱\"",
+          "english": "\"Upgrade the slowing trap to level 3. Click the arrow next to it to upgrade.\""
+        }
+      ]
+    },
+    {
+      "file": "TGAD20Game.cht",
+      "sha256": "7e9f33ccf432cbc7058024b3de201af4745c47e9cfeaafcc0a12afade5c2cf19",
+      "encoding": "gb18030",
+      "entries": [
+        {
+          "line": 63,
+          "section": "TGAD20HUD_StoryTextTips_Content",
+          "key": "StoryTipsTextArray_AD20[56]",
+          "source": "\"一级警备状态已解除\"",
+          "english": "\"Level 1 alert lifted.\""
+        },
+        {
+          "line": 165,
+          "section": "TGAD20HUD_PlayerTip",
+          "key": "FriendlinessBuffMessage",
+          "source": "休整:三秒内不受到伤害，生命值缓慢恢复；",
+          "english": "Recovery: After 3 seconds without taking damage, health slowly regenerates."
+        }
+      ]
+    },
+    {
+      "file": "utgame.cht",
+      "sha256": "100e3defd5f93a469b6c8b27c27dc41c71330f5b5c1f42224f02279c6d024f87",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 1781,
+          "section": "TGHUD",
+          "key": "KickFailedReasonString_VIPRefuseKicked",
+          "source": "\"玩家NickName是QQ会员用户，拥有一次免踢权利，踢出要求被否决\"",
+          "english": "\"Kick denied. NickName is a QQ member and has one kick exemption.\""
+        },
+        {
+          "line": 1784,
+          "section": "TGHUD",
+          "key": "KickPlayerString",
+          "source": "\"NickName因\\\"KickReason\\\"而被投票（KickCount/KickPlayerCount）\"",
+          "english": "\"Vote to kick NickName for \\\"KickReason\\\" (KickCount/KickPlayerCount)\""
+        },
+        {
+          "line": 1785,
+          "section": "TGHUD",
+          "key": "KickPlayerSucceedString",
+          "source": "\"NickName因\\\"KickReason\\\"被踢出游戏（KickCount/KickPlayerCount）\"",
+          "english": "\"NickName was kicked for \\\"KickReason\\\" (KickCount/KickPlayerCount)\""
+        },
+        {
+          "line": 1786,
+          "section": "TGHUD",
+          "key": "KickPlayerFailedString",
+          "source": "\"踢出玩家NickName的要求被否决\"",
+          "english": "\"The vote to kick NickName was denied.\""
+        },
+        {
+          "line": 1788,
+          "section": "TGHUD",
+          "key": "KickHelpString",
+          "source": "\"<投票帮助说明请按F1>\"",
+          "english": "\"<Press F1 for voting help>\""
+        }
+      ]
+    }
+  ]
+}

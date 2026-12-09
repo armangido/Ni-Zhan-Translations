@@ -1,0 +1,653 @@
+[
+  {
+    "english": "340000;V key damage during second-stage V (Sacrifice)",
+    "exact_comment_source": "二段V(献祭)期间V键伤害",
+    "method": "curated_parameter_comment",
+    "source": "340000;二段V(献祭)期间V键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350.0;Space-time shock damage radius",
+    "exact_comment_source": "时空震荡伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "350.0;时空震荡伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350000;//Eye health",
+    "exact_comment_source": "眼睛血量",
+    "method": "curated_parameter_comment",
+    "source": "350000;//眼睛血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35000;Horizontal rotation speed after ascent stops",
+    "exact_comment_source": "停止上升后水平旋转速度",
+    "method": "curated_parameter_comment",
+    "source": "35000;停止上升后水平旋转速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35000;King card deck damage to boss",
+    "exact_comment_source": "国王卡组对boss伤害",
+    "method": "curated_parameter_comment",
+    "source": "35000;国王卡组对boss伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35000;Damage dealt when phantom reaches Boss",
+    "exact_comment_source": "虚影到达Boss后造成的伤害",
+    "method": "curated_parameter_comment",
+    "source": "35000;虚影到达Boss后造成的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;                         Maximum star collection speed",
+    "exact_comment_source": "摘星最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;                         摘星最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Light tier three_projectile maximum speed",
+    "exact_comment_source": "光三费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//光三费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Light tier three_projectile initial flight speed",
+    "exact_comment_source": "光三费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//光三费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Frost tier three_projectile maximum speed",
+    "exact_comment_source": "冰霜三费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//冰霜三费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Frost tier three_projectile initial flight speed",
+    "exact_comment_source": "冰霜三费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//冰霜三费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Flame tier three_explosive projectile maximum speed",
+    "exact_comment_source": "火焰三费_爆炸射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//火焰三费_爆炸射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Flame tier three_explosive projectile initial flight speed",
+    "exact_comment_source": "火焰三费_爆炸射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//火焰三费_爆炸射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Corrosion tier three_projectile maximum speed",
+    "exact_comment_source": "腐蚀三费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//腐蚀三费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Corrosion tier three_projectile initial flight speed",
+    "exact_comment_source": "腐蚀三费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//腐蚀三费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Lightning tier three_projectile maximum speed",
+    "exact_comment_source": "雷三费_射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//雷三费_射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;//Lightning tier three_projectile initial flight speed",
+    "exact_comment_source": "雷三费_射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3500;//雷三费_射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;V skill second flying sword damage",
+    "exact_comment_source": "V技能第二把飞剑伤害",
+    "method": "curated_parameter_comment",
+    "source": "3500;V技能第二把飞剑伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3500;Extra explosion damage from skill enhancement",
+    "exact_comment_source": "技能强化额外造成爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "3500;技能强化额外造成爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;/// Second-stage damage range",
+    "exact_comment_source": "/ 二段伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;/// 二段伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//g. Damage dealt by spinning wings;",
+    "exact_comment_source": "g. 旋转翅膀造成的伤害；",
+    "method": "curated_parameter_comment",
+    "source": "350;//g. 旋转翅膀造成的伤害；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//Single-side sweep damage;",
+    "exact_comment_source": "单侧横扫伤害值；",
+    "method": "curated_parameter_comment",
+    "source": "350;//单侧横扫伤害值；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//Rebirth left-click damage range",
+    "exact_comment_source": "新生左键伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;//新生左键伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//Wither left-click damage range",
+    "exact_comment_source": "枯萎左键伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;//枯萎左键伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//Increase detection height",
+    "exact_comment_source": "检测提高高度",
+    "method": "curated_parameter_comment",
+    "source": "350;//检测提高高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;//Bone needle landing damage range",
+    "exact_comment_source": "骨针落地的伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;//骨针落地的伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Loop damage detection distance",
+    "exact_comment_source": "Loop伤害检测距离",
+    "method": "curated_parameter_comment",
+    "source": "350;Loop伤害检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Damage area value",
+    "exact_comment_source": "伤害域值",
+    "method": "curated_parameter_comment",
+    "source": "350;伤害域值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Radius  maximum distance",
+    "exact_comment_source": "半径  最远距离",
+    "method": "curated_parameter_comment",
+    "source": "350;半径  最远距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Right-click attack range",
+    "exact_comment_source": "右键 攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "350;右键 攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Left-click spray length",
+    "exact_comment_source": "左键喷射长度",
+    "method": "curated_parameter_comment",
+    "source": "350;左键喷射长度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Enhanced projectile explosion",
+    "exact_comment_source": "强化射弹爆炸",
+    "method": "curated_parameter_comment",
+    "source": "350;强化射弹爆炸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Snowball monster push radius",
+    "exact_comment_source": "滚雪球推怪半径",
+    "method": "curated_parameter_comment",
+    "source": "350;滚雪球推怪半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Flame explosion damage range",
+    "exact_comment_source": "火焰爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;火焰爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Explosive arrow damage range",
+    "exact_comment_source": "爆炸箭伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;爆炸箭伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Target attackable distance",
+    "exact_comment_source": "目标可攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "350;目标可攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Target detection range",
+    "exact_comment_source": "目标检测范围",
+    "method": "curated_parameter_comment",
+    "source": "350;目标检测范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Short axe state movement speed",
+    "exact_comment_source": "短斧状态移速",
+    "method": "curated_parameter_comment",
+    "source": "350;短斧状态移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Air wall explosion damage radius",
+    "exact_comment_source": "空气墙爆炸伤害的范围半径",
+    "method": "curated_parameter_comment",
+    "source": "350;空气墙爆炸伤害的范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Third ring damage range",
+    "exact_comment_source": "第三圈伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "350;第三圈伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Anchor detection range",
+    "exact_comment_source": "船锚检测范围",
+    "method": "curated_parameter_comment",
+    "source": "350;船锚检测范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "350;Lightning strike stage one radius",
+    "exact_comment_source": "落雷一段半径",
+    "method": "curated_parameter_comment",
+    "source": "350;落雷一段半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35;Team wipe",
+    "exact_comment_source": "团灭",
+    "method": "curated_parameter_comment",
+    "source": "35;团灭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35;Ground effect z-axis offset",
+    "exact_comment_source": "地面特效z轴偏移量",
+    "method": "curated_parameter_comment",
+    "source": "35;地面特效z轴偏移量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "35;Basic attack health recovery",
+    "exact_comment_source": "普攻回复血量",
+    "method": "curated_parameter_comment",
+    "source": "35;普攻回复血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "36000;Initial hit damage",
+    "exact_comment_source": "初次命中伤害",
+    "method": "curated_parameter_comment",
+    "source": "36000;初次命中伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "36000;Special triangle rotation speed",
+    "exact_comment_source": "特殊三角形旋转速度",
+    "method": "curated_parameter_comment",
+    "source": "36000;特殊三角形旋转速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "360;//Grenade explosion radius",
+    "exact_comment_source": "手雷爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "360;//手雷爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "360;Damage center forward offset",
+    "exact_comment_source": "伤害中心点向前偏移距离",
+    "method": "curated_parameter_comment",
+    "source": "360;伤害中心点向前偏移距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "360;Grenade normal attenuation outer radius",
+    "exact_comment_source": "手雷正常衰减的外环半径",
+    "method": "curated_parameter_comment",
+    "source": "360;手雷正常衰减的外环半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "36;  //Reserve ammunition count",
+    "exact_comment_source": "备弹数量",
+    "method": "curated_parameter_comment",
+    "source": "36;  //备弹数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "36;// V key angle",
+    "exact_comment_source": "V键角度",
+    "method": "curated_parameter_comment",
+    "source": "36;// V键角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "37500;Second-stage V skill damage",
+    "exact_comment_source": "二段V技能伤害",
+    "method": "curated_parameter_comment",
+    "source": "37500;二段V技能伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "38.000000;//Left-click basic attack",
+    "exact_comment_source": "左键普攻",
+    "method": "curated_parameter_comment",
+    "source": "38.000000;//左键普攻",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "38.000000;//Maximum",
+    "exact_comment_source": "最大",
+    "method": "curated_parameter_comment",
+    "source": "38.000000;//最大",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "38.000000;//Minimum",
+    "exact_comment_source": "最小",
+    "method": "curated_parameter_comment",
+    "source": "38.000000;//最小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "39000;Talent 3 Divine Tree AOE damage",
+    "exact_comment_source": "天赋3神树AOE伤害值",
+    "method": "curated_parameter_comment",
+    "source": "39000;天赋3神树AOE伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;\t\t\t\t//Skill 5 animation loop count",
+    "exact_comment_source": "技能5动画循环次数",
+    "method": "curated_parameter_comment",
+    "source": "3;\t\t\t\t//技能5动画循环次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;\t\t//k. Damage area duration;",
+    "exact_comment_source": "k. 伤害域持续时间；",
+    "method": "curated_parameter_comment",
+    "source": "3;\t\t//k. 伤害域持续时间；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;  \t//Continuous damage area duration",
+    "exact_comment_source": "持续伤害域的时间",
+    "method": "curated_parameter_comment",
+    "source": "3;  \t//持续伤害域的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;                          Star collection dash acceleration factor",
+    "exact_comment_source": "摘星冲刺加速度因子",
+    "method": "curated_parameter_comment",
+    "source": "3;                          摘星冲刺加速度因子",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;              //buffer duration",
+    "exact_comment_source": "buffer持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;              //buffer持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; // Basic attack burst count",
+    "exact_comment_source": "普攻连发数",
+    "method": "curated_parameter_comment",
+    "source": "3; // 普攻连发数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; //Control attenuation refresh time",
+    "exact_comment_source": "控制衰减刷新时间",
+    "method": "curated_parameter_comment",
+    "source": "3; //控制衰减刷新时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; Maximum Burn effect stacks",
+    "exact_comment_source": "“灼烧”效果可叠加层数",
+    "method": "curated_parameter_comment",
+    "source": "3; “灼烧”效果可叠加层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; Stack to 3",
+    "exact_comment_source": "叠加到3层",
+    "method": "curated_parameter_comment",
+    "source": "3; 叠加到3层",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; Tentacle bind target player count",
+    "exact_comment_source": "触手束缚 目标玩家数量",
+    "method": "curated_parameter_comment",
+    "source": "3; 触手束缚 目标玩家数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3; Weak point count when entering special phase",
+    "exact_comment_source": "进入特殊阶段弱点数量",
+    "method": "curated_parameter_comment",
+    "source": "3; 进入特殊阶段弱点数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;// Slow duration against monsters",
+    "exact_comment_source": "对怪减速时间",
+    "method": "curated_parameter_comment",
+    "source": "3;// 对怪减速时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;// Shield maximum stacks",
+    "exact_comment_source": "护盾最大层数",
+    "method": "curated_parameter_comment",
+    "source": "3;// 护盾最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;/// Second-stage countdown duration",
+    "exact_comment_source": "/ 二段倒计时时间",
+    "method": "curated_parameter_comment",
+    "source": "3;/// 二段倒计时时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;/// Second-stage duration",
+    "exact_comment_source": "/ 二段持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;/// 二段持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//35 stars, Thunder Shield maximum stacks",
+    "exact_comment_source": "35星，雷盾的最大层数",
+    "method": "curated_parameter_comment",
+    "source": "3;//35星，雷盾的最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Number of QTE keys",
+    "exact_comment_source": "QTE的按键数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//QTE的按键数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Crow count",
+    "exact_comment_source": "乌鸦数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//乌鸦数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Stay duration (maximum)",
+    "exact_comment_source": "停留时间（最大值）",
+    "method": "curated_parameter_comment",
+    "source": "3;//停留时间（最大值）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Charge animation duration",
+    "exact_comment_source": "充能动画时长",
+    "method": "curated_parameter_comment",
+    "source": "3;//充能动画时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Chill debuff stacks required to freeze",
+    "exact_comment_source": "冰冻所需的寒气debuff层数",
+    "method": "curated_parameter_comment",
+    "source": "3;//冰冻所需的寒气debuff层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Dash count must not be less than 2",
+    "exact_comment_source": "冲刺次数 不可小于2",
+    "method": "curated_parameter_comment",
+    "source": "3;//冲刺次数 不可小于2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Accumulated dash count",
+    "exact_comment_source": "冲刺积攒数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//冲刺积攒数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Maximum slow stacks",
+    "exact_comment_source": "减速最大层数",
+    "method": "curated_parameter_comment",
+    "source": "3;//减速最大层数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Number of fired groups",
+    "exact_comment_source": "发射组数",
+    "method": "curated_parameter_comment",
+    "source": "3;//发射组数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Hits required to spawn Rebirth Field",
+    "exact_comment_source": "命中几次生成新生领域",
+    "method": "curated_parameter_comment",
+    "source": "3;//命中几次生成新生领域",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Damage increase buff cooldown",
+    "exact_comment_source": "增伤buffCD时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//增伤buffCD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Small crystal spawn count",
+    "exact_comment_source": "小水晶生成数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//小水晶生成数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Pillar count for small burst attack",
+    "exact_comment_source": "小爆发攻击的立柱数量",
+    "method": "curated_parameter_comment",
+    "source": "3;//小爆发攻击的立柱数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Disable duration after hitting billboard",
+    "exact_comment_source": "撞击广告牌瘫痪时长",
+    "method": "curated_parameter_comment",
+    "source": "3;//撞击广告牌瘫痪时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Wall collision friction duration",
+    "exact_comment_source": "撞墙摩擦时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//撞墙摩擦时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Crystal pre-placement movement speed scale",
+    "exact_comment_source": "晶石预放置移动速度缩放",
+    "method": "curated_parameter_comment",
+    "source": "3;//晶石预放置移动速度缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Shadow Prison skill trigger count",
+    "exact_comment_source": "暗影囚笼技能触发个数",
+    "method": "curated_parameter_comment",
+    "source": "3;//暗影囚笼技能触发个数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Monster check and record time",
+    "exact_comment_source": "检测记录怪时间",
+    "method": "curated_parameter_comment",
+    "source": "3;//检测记录怪时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Residue spawn interval",
+    "exact_comment_source": "残留生成间隔",
+    "method": "curated_parameter_comment",
+    "source": "3;//残留生成间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Extra gold per monster",
+    "exact_comment_source": "每只怪额外金币",
+    "method": "curated_parameter_comment",
+    "source": "3;//每只怪额外金币",
+    "source_occurrences_in_v155": 1
+  }
+]

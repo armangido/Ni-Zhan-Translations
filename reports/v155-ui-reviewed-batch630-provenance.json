@@ -1,0 +1,114 @@
+[
+  {
+    "english": "On a monster kill, deal damage equal to the killing hit to enemies within a 2-meter radius of that monster, up to a cap. Internal cooldown: 30 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "击杀怪物时，根据怪物死亡时受到的伤害，对怪物周围半径2米内敌人造成等量伤害，伤害值存在上限，内置冷却30秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase boost height. The enhanced “Bidirectional Excitation” entropy-burning module can repeatedly trigger the Casimir effect and significantly improve the “Airborne” armor boost ability.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升喷射高度效果。经过强化了的“双向激发”燃熵模块，不仅可以连续触发卡西米尔效应，还可以显著提高“凌空”喷射能力的效果。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After each active skill use, for the next $SkillTime$ seconds, boss headshot damage increases by $SkillValue$.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每使用一次主动技能，在接下来的$SkillTime$秒中对boss爆头伤害增加$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After emptying a magazine, bullet $SkillValue$ of the next magazine gains 300% critical damage (skills do not receive this bonus).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每使用完一个弹夹，你的下个弹夹的第$SkillValue$发子弹将附带300%的暴击伤害（技能不受此加成）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Whenever armor gained through pawning reaches 50, it converts into revival armor that blocks one fatal hit. This effect can trigger $SkillValue$ times per match.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每当你通过典当获得的护甲达到50时，此护甲将转化为复活甲，为你抵挡一次致命伤害，此效果在单局内可触发$SkillValue$次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each time you spend gold in a match, gain a current converter granting $SkillValue$ points of persistent exclusive shield. Each revival reduces this shield by 10 until it reaches 0.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每消费一次局内金币，你将在本局获得一个电流转化器，它将为你提供$SkillValue$点的不会消失的专属护盾（每次复活时，此护盾将减少10点，直到为0）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each time the talent effect triggers, for $SkillTime$ seconds after it ends, gain $SkillValue$ life steal per second.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每触发一次天赋效果，该天赋结束后的$SkillTime$秒中，你将获得每秒$SkillValue$的吸血加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The lower the player health, the higher the firing rate, up to 40% (based on health percentage lost; each 1% lost grants 0.2%).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玩家生命值越低，射速越高，最多提升40%射速(根据血量降低的百分比，增加射速)（每降低1%，提升0.2%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After a certain number of consecutive main weapon hits, temporarily increase its firing rate and consume no main or secondary weapon ammunition. A miss interrupts the skill.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用主武器连续命中一定次数后，使接下来的一段时间内主武器的射速增加，主武器与副武器均不消耗弹药，未命中时技能中断",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Surging Stars: [Star Positions] automatically appear at suitable locations around the armor periodically. Press [Left shift] to use [Star Grab] on the currently targeted [Star Position].",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "群星涌动：在战甲周围合适的位置，会周期性自动生成【星位】。通过【左shift】按键可对当前瞄准的【星位】执行【摘星】。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The Dispersion Particle Cannon is enhanced again, inflicting $SkillValue$ bleeding on enemies hit for $SkillTime$ seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "色散粒子炮再次得到加强，对受到攻击的敌人将造成$SkillValue$的流血效果，该效果持续$SkillTime$秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Equip four pieces from the Holy Crown set main weapon, secondary weapon, thrown weapon, melee weapon and pet to use right-click and V key skills and switch weapon forms (1 key) in a match.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "装备圣冕套主武器、副武器、投掷武器、近战武器及宠物中的四件，可在游戏内使用右键技能、V键技能及切换武器形态（1键）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unlock Shadow Power: Using the V skill summons the Shadow King, which fires Shadowbinding Thorns at targets in range and prioritizes the boss. Obtain any “Divine Guard Illusion” to activate this talent.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "解锁暗影之力，使用V技能时召唤暗影之王，投射缚影棘攻击范围内的目标，优先攻击boss。获得任意“神御幻相”可激活该天赋。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Damage increases as you approach an enemy. The effect starts at 1000 yards, reaches its maximum at 500 yards and increases every 100 yards.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "距离敌人越近，则造成的伤害越高，距离敌人1000码时开始生效，500码时达到最大值，每100码伤害提升",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After dealing damage, record its amount. For 10 seconds, deal damage each second to enemies within a 3-meter radius equal to 50% of that amount, subject to a damage cap. Internal cooldown: 30 seconds; damage is not recorded during cooldown and recording resumes afterward.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "造成伤害后，记录此伤害值，10秒内每秒对周围半径3米敌人造成50%此伤害值的等量伤害，伤害值存在上限，内置冷却30秒，冷却期间不记录伤害值，直到冷却完成重新开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Using the skill leaves a flag at the current position. The player gains increased damage within its area for 8 seconds. Cooldown: 60 seconds. Only the caster benefits.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "释放技能时会在原地留下旗帜，玩家在旗帜范围内可获得伤害增幅，持续8秒，冷却时间60秒（仅技能施放者自身能享受收益）",
+    "source_occurrences_in_v155": 1
+  }
+]

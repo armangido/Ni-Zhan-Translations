@@ -1,0 +1,100 @@
+[
+  {
+    "english": "Duke D Exclusive Weapon Crate and Source of Mutation Exclusive Weapon Crate +1",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "D公爵专属武器箱和异变之源专属武器箱+1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "T6 skill cooldown -10S\\nAfter using the T6 skill, there is a 20% chance for it to deal double damage, triggering at most 2 times per match",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T6技能冷却时间-10S\\n释放T6技能后有20%概率触发技能双倍伤害，每局游戏最多触发2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "T6 skill cooldown -10S\\nAfter using the T6 skill, there is a 20% chance for it to deal double damage, triggering at most 2 times per match\\n(Mutually exclusive with the Ice King set effect; only 1 applies when both are equipped)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "T6技能冷却时间-10S\\n释放T6技能后有20%概率触发技能双倍伤害，每局游戏最多触发2\\n（与冰王套装效果互斥，同时装备也仅生效1个）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Even before awakening Thunder Punishment, the wandering dragon can charge through obstacles with its powerful body. Use T+6 to summon a silver-scaled dragon to charge forward.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "尚未觉醒雷罚的游龙，亦可凭借强横的身躯畅行无阻。可通过T+6召唤银鳞游龙向前冲击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complete the Divergent Crystal Route map progression",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "异轨晶途地图毕业",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "The divine dragon commands Thunder Punishment and summons thunder from the heavens. Use T+6 to summon the golden-scaled dragon to scour everything with lightning.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "执掌雷罚的神龙，探入云海即可召集九天雷霆，役使五雷轰顶。可通过T+6召唤金鳞神龙降世并以雷霆涤荡万物",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gun Spirit Amusement Park",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "枪灵游乐园",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Venom Fiend",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "毒煞",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fully upgrade a Frost Breath Wyvern",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "毕业一只冰息翼龙",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Fully upgrade a Night Wyvern",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "毕业一只暗夜翼龙",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Fully upgrade a Solar Wyvern",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "毕业一只曜日翼龙",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Cunning Camper",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "狡猾蹲点控",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ni Zhan Arrives",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "逆战来也",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Black Marsh",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "黑沼",
+    "source_occurrences_in_v155": 1
+  }
+]

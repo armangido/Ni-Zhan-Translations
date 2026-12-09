@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 79
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 79,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 79,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "535735e46e1513b93a313dc93edd68b94ce164ef347bdd17debbc5a387e52fcf",
+  "terms_in_lexicon": 79,
+  "top_comment_counts": {
+    "F键释放角色距离": 1,
+    "一阶段射弹飞行速度": 1,
+    "主动波爆炸范围": 1,
+    "主动波转向时飞行速度": 1,
+    "伤害范围左右距离": 1,
+    "冲刺路径伤害值": 1,
+    "剑魂盾爆炸范围": 1,
+    "区域燃烧伤害": 1,
+    "导弹发射目标索敌范围": 1,
+    "左键强化射弹--伤害范围": 1,
+    "巨剑爆炸伤害": 1,
+    "拥有副武器，射弹弹射距离": 1,
+    "星舰投弹飞行速度": 1,
+    "普攻闪电链传递距离": 1,
+    "武器升级二级所需能量": 1,
+    "玩家周围多远的范围内": 1,
+    "磁暴伤害半径-狂暴": 1,
+    "风法阵伤害": 1,
+    "飞出速度，": 1,
+    "飞回速度": 1
+  },
+  "total_source_occurrences": 158,
+  "version": "v155"
+}

@@ -1,0 +1,202 @@
+{
+  "version": 141,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "files": [
+    {
+      "file": "TGTeamSystem.cht",
+      "sha256": "ab912c6b916ead543872373a876973448f98c2006279c457f670eb63ee278ffb",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 45,
+          "section": "TGTeamTips",
+          "key": "TeamInvitionContent",
+          "source": "NickName邀请您加入战队【TeamName】，您同意吗？",
+          "english": "NickName invited you to join the clan [TeamName]. Accept?"
+        },
+        {
+          "line": 64,
+          "section": "TGTeamTips",
+          "key": "DoYouWantToJoin",
+          "source": "战队【RePlaceName0】邀请您加入，您是否同意？<br><br><font size='11' color='#1BCB61'>1.RePlaceName1\t\t2.RePlaceName2<br>3.RePlaceName3\t\t\t\t4.RePlaceName4</font>",
+          "english": "The clan [RePlaceName0] invited you to join. Accept?<br><br><font size='11' color='#1BCB61'>1.RePlaceName1\t\t2.RePlaceName2<br>3.RePlaceName3\t\t\t\t4.RePlaceName4</font>"
+        },
+        {
+          "line": 348,
+          "section": "TGTeamTips",
+          "key": "AddHelpTipContent",
+          "source": "每成功添加1名不同成员可以增加个人战队声望1点",
+          "english": "Earn 1 personal clan reputation point for each different member you successfully add."
+        },
+        {
+          "line": 596,
+          "section": "TeamHelpTips",
+          "key": "DefaultJoinTeamTime",
+          "source": "2013年8月以前",
+          "english": "Before August 2013"
+        },
+        {
+          "line": 616,
+          "section": "TeamReputationTip",
+          "key": "Reputation12_Supplement",
+          "source": "<br>（天梯赛胜利可额外获得10点）",
+          "english": "<br>(Earn 10 bonus points for a Ranked win.)"
+        },
+        {
+          "line": 748,
+          "section": "TeamWareHouseTips",
+          "key": "MovePropFailedByLessWareHouse",
+          "source": "至少需要开启两个或两个以上战队仓库（不包括系统仓库）才可转移道具！",
+          "english": "Unlock at least two clan warehouses, excluding the system warehouse, to move items."
+        },
+        {
+          "line": 771,
+          "section": "TeamWareHouseTips",
+          "key": "UnLockCondition",
+          "source": "需要<font color='#FFCC00'>$LevelName$战队或$FundValue$万战队资金</font>开启本仓库",
+          "english": "To unlock this warehouse, you need <font color='#FFCC00'>a $LevelName$ clan or $FundValue$ x 10,000 clan funds</font>."
+        },
+        {
+          "line": 814,
+          "section": "TeamFundTip",
+          "key": "FundTopRankTip",
+          "source": "战队资金捐献 TOP10 排行榜（每小时刷新一次）",
+          "english": "Top 10 Clan Fund Donors (updated hourly)"
+        },
+        {
+          "line": 840,
+          "section": "TeamFundTip",
+          "key": "DonateFundMaxTip",
+          "source": "每次可最多捐献$FundValue$点资金\t\t您已经为本战队捐了 $DonateValue$ 点战队资金",
+          "english": "Max per donation: $FundValue$ clan funds\t\tYou have donated $DonateValue$ clan funds."
+        }
+      ]
+    },
+    {
+      "file": "MapAreaName.cht",
+      "sha256": "6d9cce0acdd8aa79031e478ed7867c40cd5bc3712fdc7bc3e17850c34c808879",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 114,
+          "section": "BM-Nuke_Main",
+          "key": "RegionA2F",
+          "source": "A区2层",
+          "english": "Zone A, 2F"
+        },
+        {
+          "line": 115,
+          "section": "BM-Nuke_Main",
+          "key": "WarehouseB1F",
+          "source": "仓库负1层",
+          "english": "Warehouse, B1"
+        },
+        {
+          "line": 117,
+          "section": "BM-Nuke_Main",
+          "key": "Hall1F",
+          "source": "大厅1层",
+          "english": "Main Hall, 1F"
+        },
+        {
+          "line": 123,
+          "section": "BM-Nuke_Main",
+          "key": "Hall1F",
+          "source": "大厅1层",
+          "english": "Main Hall, 1F"
+        },
+        {
+          "line": 130,
+          "section": "BM-Capital_9_Main",
+          "key": "StreetB_2F",
+          "source": "B路2楼",
+          "english": "Street B, 2F"
+        },
+        {
+          "line": 511,
+          "section": "BM-Nuke_1_Main",
+          "key": "2FPath",
+          "source": "2楼通道",
+          "english": "2F Corridor"
+        },
+        {
+          "line": 514,
+          "section": "BM-Nuke_1_Main",
+          "key": "1FController",
+          "source": "1楼控制室",
+          "english": "1F Control Room"
+        },
+        {
+          "line": 526,
+          "section": "BM-Capital_32_Main",
+          "key": "2FPath",
+          "source": "2楼通道",
+          "english": "2F Corridor"
+        },
+        {
+          "line": 528,
+          "section": "BM-Capital_32_Main",
+          "key": "2FEasternArea",
+          "source": "东区2层",
+          "english": "East Wing, 2F"
+        }
+      ]
+    },
+    {
+      "file": "TGDNBase.cht",
+      "sha256": "4dd097454ada1905a7f2620b4385a6b39b72b1de45fd36c46cad52ae547b9b5f",
+      "encoding": "utf-16-le",
+      "entries": [
+        {
+          "line": 16,
+          "section": "TGDNBaseHUD_Round",
+          "key": "DayStrings[0]",
+          "source": "第一天",
+          "english": "Day 1"
+        },
+        {
+          "line": 17,
+          "section": "TGDNBaseHUD_Round",
+          "key": "DayStrings[1]",
+          "source": "第二天",
+          "english": "Day 2"
+        },
+        {
+          "line": 18,
+          "section": "TGDNBaseHUD_Round",
+          "key": "DayStrings[2]",
+          "source": "第三天",
+          "english": "Day 3"
+        },
+        {
+          "line": 19,
+          "section": "TGDNBaseHUD_Round",
+          "key": "DayStrings[3]",
+          "source": "第四天",
+          "english": "Day 4"
+        },
+        {
+          "line": 20,
+          "section": "TGDNBaseHUD_Round",
+          "key": "DayStrings[4]",
+          "source": "第五天",
+          "english": "Day 5"
+        },
+        {
+          "line": 21,
+          "section": "TGDNBaseHUD_Round",
+          "key": "DayStrings[5]",
+          "source": "第六天",
+          "english": "Day 6"
+        },
+        {
+          "line": 22,
+          "section": "TGDNBaseHUD_Round",
+          "key": "DayStrings[6]",
+          "source": "第七天",
+          "english": "Day 7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+[
+  {
+    "english": "0.1;//Hunt effect-reload speed-increase ratio per stack",
+    "exact_comment_source": "猎杀效果-换弹速-每层增加比率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//猎杀效果-换弹速-每层增加比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Hunt effect-movement speed-increase ratio per stack",
+    "exact_comment_source": "猎杀效果-移速-每层增加比率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//猎杀效果-移速-每层增加比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Dark matter conversion interval",
+    "exact_comment_source": "转换黑暗物质间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//转换黑暗物质间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Health when transitioning from phase four to phase five",
+    "exact_comment_source": "阶段四到阶段五时血量",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//阶段四到阶段五时血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Mask hit interval",
+    "exact_comment_source": "面具受击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//面具受击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;10% health",
+    "exact_comment_source": "10%血量",
+    "method": "curated_parameter_comment",
+    "source": "0.1;10%血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;10% extra gold income",
+    "exact_comment_source": "10%额外金币收入",
+    "method": "curated_parameter_comment",
+    "source": "0.1;10%额外金币收入",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Level one attack speed increase",
+    "exact_comment_source": "一级增加攻速",
+    "method": "curated_parameter_comment",
+    "source": "0.1;一级增加攻速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Secondary damage area damage interval",
+    "exact_comment_source": "二次伤害域的伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;二次伤害域的伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Dash damage check interval 0.1",
+    "exact_comment_source": "冲刺伤害检测间隔时间0.1",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺伤害检测间隔时间0.1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Dash duration 3",
+    "exact_comment_source": "冲刺时间3",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺时间3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Dash duration (unused parameter)",
+    "exact_comment_source": "冲刺时间（无用参数）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺时间（无用参数）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Dash collision check interval (seconds)",
+    "exact_comment_source": "冲刺碰撞检测间隔（秒）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲刺碰撞检测间隔（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Charge arrow rain damage interval",
+    "exact_comment_source": "冲锋箭雨伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;冲锋箭雨伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Cooldown reduced per monster killed",
+    "exact_comment_source": "击杀单个怪减少的CD",
+    "method": "curated_parameter_comment",
+    "source": "0.1;击杀单个怪减少的CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Weak Point Break level 1 weak point damage increased by 10%",
+    "exact_comment_source": "击破弱点1级弱点伤害提升10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;击破弱点1级弱点伤害提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Split beam damage increase ratio 10%",
+    "exact_comment_source": "分裂光束伤害提升比例10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;分裂光束伤害提升比例10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Split warhead stacking damage",
+    "exact_comment_source": "分裂弹头叠加伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.1;分裂弹头叠加伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Train self-destruct countdown",
+    "exact_comment_source": "列车自毁倒计时",
+    "method": "curated_parameter_comment",
+    "source": "0.1;列车自毁倒计时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Acceleration ratio",
+    "exact_comment_source": "加速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.1;加速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Additional shield for upgraded item",
+    "exact_comment_source": "升级版道具的额外护盾",
+    "method": "curated_parameter_comment",
+    "source": "0.1;升级版道具的额外护盾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Single water blade damage hitbox frequency",
+    "exact_comment_source": "单个水刃伤害盒伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;单个水刃伤害盒伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Twin Star ion cluster damage increased by 10%",
+    "exact_comment_source": "双星离子团伤害提升10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;双星离子团伤害提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Stack level scale factor (a1)",
+    "exact_comment_source": "叠加时层次缩放因子(a1)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;叠加时层次缩放因子(a1)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Pull refresh frequency",
+    "exact_comment_source": "吸力刷新频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;吸力刷新频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Branch selection energy gained per monster hit (decimal)",
+    "exact_comment_source": "命中每个怪增加的分支选择能量(小数)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;命中每个怪增加的分支选择能量(小数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Circular area damage interval",
+    "exact_comment_source": "圆形范围伤害间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;圆形范围伤害间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Ground damage area damage interval",
+    "exact_comment_source": "地面伤害域伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;地面伤害域伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Attack increase 2",
+    "exact_comment_source": "增加的攻击力2",
+    "method": "curated_parameter_comment",
+    "source": "0.1;增加的攻击力2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Talent 5 divine beast frequency bonus",
+    "exact_comment_source": "天赋5神兽频率加成",
+    "method": "curated_parameter_comment",
+    "source": "0.1;天赋5神兽频率加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Damage interval against monsters",
+    "exact_comment_source": "对怪伤害间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;对怪伤害间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Fire rate increase ratio upgrade",
+    "exact_comment_source": "射速提升比例升级",
+    "method": "curated_parameter_comment",
+    "source": "0.1;射速提升比例升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Fire rate increase percentage 10%=0.1",
+    "exact_comment_source": "射速提升百分比10%=0.1",
+    "method": "curated_parameter_comment",
+    "source": "0.1;射速提升百分比10%=0.1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Strafing damage interval",
+    "exact_comment_source": "扫射伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;扫射伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Shield player health 10%",
+    "exact_comment_source": "护盾玩家血量10%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;护盾玩家血量10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Health lost before tail is severed",
+    "exact_comment_source": "掉血多少后断尾",
+    "method": "curated_parameter_comment",
+    "source": "0.1;掉血多少后断尾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Increase player total damage by 10%",
+    "exact_comment_source": "提升玩家10%总伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.1;提升玩家10%总伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Ground effect playback delay",
+    "exact_comment_source": "播放地面特效延遲時間",
+    "method": "curated_parameter_comment",
+    "source": "0.1;播放地面特效延遲時間",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Maximum damage multiplier increase",
+    "exact_comment_source": "最大可增加的伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;最大可增加的伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Maximum attack multiplier increase",
+    "exact_comment_source": "最大增加攻击力倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;最大增加攻击力倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Maximum health converted to shield %",
+    "exact_comment_source": "最大生命值转换护盾%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;最大生命值转换护盾%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Current health increase ratio per enemy",
+    "exact_comment_source": "每一个敌人加当前血量的比率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;每一个敌人加当前血量的比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Initial interval between projectile launches",
+    "exact_comment_source": "每个射弹开始发射的起始间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;每个射弹开始发射的起始间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;For every 10% health lost",
+    "exact_comment_source": "每减少10%血",
+    "method": "curated_parameter_comment",
+    "source": "0.1;每减少10%血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Interval between missile volleys",
+    "exact_comment_source": "每轮导弹之间的间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;每轮导弹之间的间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Laser pillar damage-over-time frequency",
+    "exact_comment_source": "激光柱持续伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;激光柱持续伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Continued knockback interval after explosion",
+    "exact_comment_source": "爆炸后持续击退间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;爆炸后持续击退间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Fireball burst interval",
+    "exact_comment_source": "爆燃火球间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;爆燃火球间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Direct attack on driver damage scale 0.075",
+    "exact_comment_source": "直接攻击驾驶员伤害缩放0.075",
+    "method": "curated_parameter_comment",
+    "source": "0.1;直接攻击驾驶员伤害缩放0.075",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Fist charge time",
+    "exact_comment_source": "积攒拳头时间",
+    "method": "curated_parameter_comment",
+    "source": "0.1;积攒拳头时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Movement speed bonus percentage (10%)",
+    "exact_comment_source": "移速加成百分比（10%）",
+    "method": "curated_parameter_comment",
+    "source": "0.1;移速加成百分比（10%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Movement speed increase %",
+    "exact_comment_source": "移速增加%",
+    "method": "curated_parameter_comment",
+    "source": "0.1;移速增加%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Rune opacity while firing",
+    "exact_comment_source": "符文开火时的透明度",
+    "method": "curated_parameter_comment",
+    "source": "0.1;符文开火时的透明度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Red anchor expansion frequency",
+    "exact_comment_source": "红色船锚扩大频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;红色船锚扩大频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Blue anchor radius reduction frequency",
+    "exact_comment_source": "蓝色船锚半径缩小频率",
+    "method": "curated_parameter_comment",
+    "source": "0.1;蓝色船锚半径缩小频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Health range upper limit",
+    "exact_comment_source": "血量区间上限",
+    "method": "curated_parameter_comment",
+    "source": "0.1;血量区间上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Reduction amount",
+    "exact_comment_source": "衰减幅度",
+    "method": "curated_parameter_comment",
+    "source": "0.1;衰减幅度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Decay stack scale factor (a2)",
+    "exact_comment_source": "衰减时层次缩放因子(a2)",
+    "method": "curated_parameter_comment",
+    "source": "0.1;衰减时层次缩放因子(a2)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Character synergy V cooldown reduction",
+    "exact_comment_source": "角色联动减VCD",
+    "method": "curated_parameter_comment",
+    "source": "0.1;角色联动减VCD",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 80
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 80,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 80,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "ab3c1e0f865ea181fc294bba6892fbf2420f9d3be987136103c0d789341fb7d2",
+  "terms_in_lexicon": 80,
+  "top_comment_counts": {
+    "1000的概率是10%": 1,
+    "1s内可通过杀怪减少的CD": 1,
+    "26星灼伤最大层数": 1,
+    "38星，火盾最大层数": 1,
+    "41星，T+6增加的盾层数": 1,
+    "43星，狐火球最大存储数量": 1,
+    "43星，雷电球最大存储数量": 1,
+    "Buff最大叠加层数": 1,
+    "轮次间隔时长": 1,
+    "闪现伤害衰减持续时间": 1,
+    "陨石锥连射数量": 1,
+    "雷二费_最大跳射次数_单一": 1,
+    "雷暴触发于第几次连锁闪电": 1,
+    "雷盾的生命周期": 1,
+    "鞭炮数量": 1,
+    "骨针发射蝙蝠群的扣除san值": 1,
+    "骨针发射蝙蝠群的间隔": 1,
+    "骨针发射蝙蝠群的飞行持续时间": 1,
+    "魔蛛冲撞能量弹个数": 1,
+    "黑雾伤血数量": 1
+  },
+  "total_source_occurrences": 80,
+  "version": "v155"
+}

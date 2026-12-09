@@ -1,0 +1,86 @@
+[
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Basic) --- Super Bomb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（低级) ---超强炸弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Basic Manager)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（低级管理类）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Basic) --- Vigorous Energy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（低级）---旺盛精力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Basic) --- Vigorous Energy (Half-Price buff)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（低级）---旺盛精力(半价buff)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Basic) --- Full Firepower",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（低级）---火力全开",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Advanced) --- Super Bomb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（高级) ---超强炸弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Advanced Manager)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（高级管理类）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Advanced) --- Vigorous Energy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（高级）---旺盛精力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Advanced) --- Vigorous Energy (Half-Price buff)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（高级）---旺盛精力(半价buff)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Angel Protection (Advanced) --- Full Firepower",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-天使护佑（高级）---火力全开",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Sister Synergy (Basic)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-姐妹连携(低级)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Female Astronaut Character Skill - Sister Synergy (Advanced)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "女宇航员角色技能-姐妹连携(高级)",
+    "source_occurrences_in_v155": 1
+  }
+]

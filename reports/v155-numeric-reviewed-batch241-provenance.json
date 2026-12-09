@@ -1,0 +1,597 @@
+[
+  {
+    "english": "20;Energy required for shadow to exist for 5s",
+    "exact_comment_source": "影子存在5s需要的能量值",
+    "method": "curated_parameter_comment",
+    "source": "20;影子存在5s需要的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Skill duration must match transformation duration",
+    "exact_comment_source": "技能持续时间，需要与变身持续时间一致",
+    "method": "curated_parameter_comment",
+    "source": "20;技能持续时间，需要与变身持续时间一致",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Shield chance 80%",
+    "exact_comment_source": "护盾概率80%",
+    "method": "curated_parameter_comment",
+    "source": "20;护盾概率80%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Number of enemies searched",
+    "exact_comment_source": "搜寻敌人的数量",
+    "method": "curated_parameter_comment",
+    "source": "20;搜寻敌人的数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Maximum number of enemies searched",
+    "exact_comment_source": "搜寻敌人的数量上限",
+    "method": "curated_parameter_comment",
+    "source": "20;搜寻敌人的数量上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Damage bonus at maximum stacks",
+    "exact_comment_source": "最大层次时的伤害值奖励",
+    "method": "curated_parameter_comment",
+    "source": "20;最大层次时的伤害值奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Mechanical charge trigger interval",
+    "exact_comment_source": "机械充能触发间隔",
+    "method": "curated_parameter_comment",
+    "source": "20;机械充能触发间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Energy added after each stage",
+    "exact_comment_source": "每关结束后加的能量值",
+    "method": "curated_parameter_comment",
+    "source": "20;每关结束后加的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Health restored per second",
+    "exact_comment_source": "每秒恢复血量",
+    "method": "curated_parameter_comment",
+    "source": "20;每秒恢复血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Energy lost per second",
+    "exact_comment_source": "每秒能量下降值",
+    "method": "curated_parameter_comment",
+    "source": "20;每秒能量下降值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Restore primary weapon ultimate energy on miss",
+    "exact_comment_source": "没打着给主武器大招回能量",
+    "method": "curated_parameter_comment",
+    "source": "20;没打着给主武器大招回能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Floating cannon cooldown",
+    "exact_comment_source": "浮游炮cd时间",
+    "method": "curated_parameter_comment",
+    "source": "20;浮游炮cd时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Fireball initial spawn position",
+    "exact_comment_source": "炎球生成初始位置",
+    "method": "curated_parameter_comment",
+    "source": "20;炎球生成初始位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Rage duration",
+    "exact_comment_source": "狂暴时长",
+    "method": "curated_parameter_comment",
+    "source": "20;狂暴时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Player healing per instance",
+    "exact_comment_source": "玩家每次治疗量",
+    "method": "curated_parameter_comment",
+    "source": "20;玩家每次治疗量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Maximum camera offset to the right",
+    "exact_comment_source": "相机向右偏移最大数值",
+    "method": "curated_parameter_comment",
+    "source": "20;相机向右偏移最大数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Petrification",
+    "exact_comment_source": "石化",
+    "method": "curated_parameter_comment",
+    "source": "20;石化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Magnetic Storm Slash left-click healing fixed value",
+    "exact_comment_source": "磁暴斩击左键回血数值固定值",
+    "method": "curated_parameter_comment",
+    "source": "20;磁暴斩击左键回血数值固定值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Energy points when magnetic storm effect is displayed",
+    "exact_comment_source": "磁暴特效显示时的能量点数",
+    "method": "curated_parameter_comment",
+    "source": "20;磁暴特效显示时的能量点数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Time to accumulate one right-click",
+    "exact_comment_source": "积攒一个右键的时间",
+    "method": "curated_parameter_comment",
+    "source": "20;积攒一个右键的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Accumulated hit count",
+    "exact_comment_source": "累计命中次数",
+    "method": "curated_parameter_comment",
+    "source": "20;累计命中次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Belt speed increase skill duration",
+    "exact_comment_source": "腰带速度提升技能时间",
+    "method": "curated_parameter_comment",
+    "source": "20;腰带速度提升技能时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Passive spawn interval",
+    "exact_comment_source": "被动生成间隔",
+    "method": "curated_parameter_comment",
+    "source": "20;被动生成间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Passive trigger cooldown",
+    "exact_comment_source": "被动触发CD",
+    "method": "curated_parameter_comment",
+    "source": "20;被动触发CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Healing trigger cooldown",
+    "exact_comment_source": "触发回血的CD时间",
+    "method": "curated_parameter_comment",
+    "source": "20;触发回血的CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Melee weapon ultimate recovery cooldown",
+    "exact_comment_source": "近战武器回大招CD",
+    "method": "curated_parameter_comment",
+    "source": "20;近战武器回大招CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Angular velocity while pursuing player (degrees/second)",
+    "exact_comment_source": "追逐玩家的角速度（角度/秒）",
+    "method": "curated_parameter_comment",
+    "source": "20;追逐玩家的角速度（角度/秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Energy consumed to release Shadow Wheel",
+    "exact_comment_source": "释放影轮消耗的能量值",
+    "method": "curated_parameter_comment",
+    "source": "20;释放影轮消耗的能量值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20;Lightning Storm duration",
+    "exact_comment_source": "闪电风暴持续时长",
+    "method": "curated_parameter_comment",
+    "source": "20;闪电风暴持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "210.0;Forward angle range",
+    "exact_comment_source": "前方的角度范围",
+    "method": "curated_parameter_comment",
+    "source": "210.0;前方的角度范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "210000;V skill laser damage",
+    "exact_comment_source": "V技能激光伤害",
+    "method": "curated_parameter_comment",
+    "source": "210000;V技能激光伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "21000;23 stars",
+    "exact_comment_source": "23星",
+    "method": "curated_parameter_comment",
+    "source": "21000;23星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "21000;Thunder debuff explosion damage",
+    "exact_comment_source": "雷鸣debuff爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "21000;雷鸣debuff爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2100;Thunder debuff explosion damage tower defense",
+    "exact_comment_source": "雷鸣debuff爆炸伤害塔防",
+    "method": "curated_parameter_comment",
+    "source": "2100;雷鸣debuff爆炸伤害塔防",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "212;// V key visual crouch movement speed",
+    "exact_comment_source": "V键表现蹲移速",
+    "method": "curated_parameter_comment",
+    "source": "212;// V键表现蹲移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "21500;24 stars",
+    "exact_comment_source": "24星",
+    "method": "curated_parameter_comment",
+    "source": "21500;24星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "21845;// Rotation speed",
+    "exact_comment_source": "旋转速度",
+    "method": "curated_parameter_comment",
+    "source": "21845;// 旋转速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "21;V skill laser device duration",
+    "exact_comment_source": "V技能激光装置时长",
+    "method": "curated_parameter_comment",
+    "source": "21;V技能激光装置时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "21;Ordinary monster curtain duration",
+    "exact_comment_source": "小怪幕持续时间",
+    "method": "curated_parameter_comment",
+    "source": "21;小怪幕持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "21;Duration before final explosion",
+    "exact_comment_source": "持续多久后最后爆炸",
+    "method": "curated_parameter_comment",
+    "source": "21;持续多久后最后爆炸",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "22000;25 stars",
+    "exact_comment_source": "25星",
+    "method": "curated_parameter_comment",
+    "source": "22000;25星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2200;Magic sword attack speed flight speed",
+    "exact_comment_source": "魔法剑攻速飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "2200;魔法剑攻速飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "220;//Projectile length",
+    "exact_comment_source": "射弹长",
+    "method": "curated_parameter_comment",
+    "source": "220;//射弹长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "220;//Pounding shockwave damage range",
+    "exact_comment_source": "捶打冲击波伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "220;//捶打冲击波伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "220;Ice surface range",
+    "exact_comment_source": "冰面范围",
+    "method": "curated_parameter_comment",
+    "source": "220;冰面范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "220;Actual value is 220",
+    "exact_comment_source": "正式的数值是220",
+    "method": "curated_parameter_comment",
+    "source": "220;正式的数值是220",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "22500;26 stars",
+    "exact_comment_source": "26星",
+    "method": "curated_parameter_comment",
+    "source": "22500;26星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "23000;27 stars",
+    "exact_comment_source": "27星",
+    "method": "curated_parameter_comment",
+    "source": "23000;27星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "23000;Arrow damage",
+    "exact_comment_source": "箭伤害",
+    "method": "curated_parameter_comment",
+    "source": "23000;箭伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "23000;Black hole continuous stage three damage",
+    "exact_comment_source": "黑洞持续三阶伤害",
+    "method": "curated_parameter_comment",
+    "source": "23000;黑洞持续三阶伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "234000;Virtual Empress attack damage",
+    "exact_comment_source": "虚拟女帝的攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "234000;虚拟女帝的攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "234;Dash animation recovery",
+    "exact_comment_source": "冲刺动画后摇",
+    "method": "curated_parameter_comment",
+    "source": "234;冲刺动画后摇",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "23500;28 stars",
+    "exact_comment_source": "28星",
+    "method": "curated_parameter_comment",
+    "source": "23500;28星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24000;//Light tier three_projectile damage",
+    "exact_comment_source": "光三费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "24000;//光三费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24000;//Frost tier three_projectile damage",
+    "exact_comment_source": "冰霜三费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "24000;//冰霜三费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24000;//Flame tier three_explosive projectile damage",
+    "exact_comment_source": "火焰三费_爆炸射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "24000;//火焰三费_爆炸射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24000;//Corrosion tier three_projectile damage",
+    "exact_comment_source": "腐蚀三费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "24000;//腐蚀三费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24000;//Lightning tier three_projectile damage",
+    "exact_comment_source": "雷三费_射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "24000;//雷三费_射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24000;29 stars",
+    "exact_comment_source": "29星",
+    "method": "curated_parameter_comment",
+    "source": "24000;29星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24000;Non-first boomerang hit damage (no AOE)",
+    "exact_comment_source": "非第一发回旋镖击中伤害(无AOE)",
+    "method": "curated_parameter_comment",
+    "source": "24000;非第一发回旋镖击中伤害(无AOE)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2400;Alert state damage per adjustment",
+    "exact_comment_source": "警戒状态每一调伤害值",
+    "method": "curated_parameter_comment",
+    "source": "2400;警戒状态每一调伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "240;   //Basic attack distance",
+    "exact_comment_source": "普攻攻击击距离",
+    "method": "curated_parameter_comment",
+    "source": "240;   //普攻攻击击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "240;Great Dragon skill cooldown",
+    "exact_comment_source": "大龙技能CD",
+    "method": "curated_parameter_comment",
+    "source": "240;大龙技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24500;30 stars",
+    "exact_comment_source": "30星",
+    "method": "curated_parameter_comment",
+    "source": "24500;30星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "24;Dash animation windup",
+    "exact_comment_source": "冲刺动画前摇",
+    "method": "curated_parameter_comment",
+    "source": "24;冲刺动画前摇",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25.0;Stacking interval s",
+    "exact_comment_source": "叠层时间间隔s",
+    "method": "curated_parameter_comment",
+    "source": "25.0;叠层时间间隔s",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250.0;Right-click attack radius (unused)",
+    "exact_comment_source": "右键攻击半径(没用)",
+    "method": "curated_parameter_comment",
+    "source": "250.0;右键攻击半径(没用)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "250.0;Client shield icon y offset (old version)",
+    "exact_comment_source": "客户端护盾图标y偏移(旧版)",
+    "method": "curated_parameter_comment",
+    "source": "250.0;客户端护盾图标y偏移(旧版)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500.0;Egg projectile maximum flight speed",
+    "exact_comment_source": "射蛋最大飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "2500.0;射蛋最大飞行速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500.0;Endpoint explosion damage",
+    "exact_comment_source": "终点爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "2500.0;终点爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500.0;Damage during flight",
+    "exact_comment_source": "飞行中伤害",
+    "method": "curated_parameter_comment",
+    "source": "2500.0;飞行中伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500000;Sword Dance burst damage",
+    "exact_comment_source": "剑舞暴伤害",
+    "method": "curated_parameter_comment",
+    "source": "2500000;剑舞暴伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25000;//Flying sword fixed base damage",
+    "exact_comment_source": "飞剑固定基础伤害",
+    "method": "curated_parameter_comment",
+    "source": "25000;//飞剑固定基础伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25000;31 stars",
+    "exact_comment_source": "31星",
+    "method": "curated_parameter_comment",
+    "source": "25000;31星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25000;Light pillar damage",
+    "exact_comment_source": "光柱伤害",
+    "method": "curated_parameter_comment",
+    "source": "25000;光柱伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25000;Flame damage",
+    "exact_comment_source": "火焰伤害数值",
+    "method": "curated_parameter_comment",
+    "source": "25000;火焰伤害数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25000;Flame burn damage",
+    "exact_comment_source": "火焰灼烧伤害",
+    "method": "curated_parameter_comment",
+    "source": "25000;火焰灼烧伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25000;Zombie Hunt V key tracking projectile damage (single target)",
+    "exact_comment_source": "猎场V键追踪弹伤害(单体)",
+    "method": "curated_parameter_comment",
+    "source": "25000;猎场V键追踪弹伤害(单体)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "25000;Lightning Wolf final hit damage",
+    "exact_comment_source": "闪电狼最后一击伤害",
+    "method": "curated_parameter_comment",
+    "source": "25000;闪电狼最后一击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500; Contribution score for successful door mechanism interaction",
+    "exact_comment_source": "开门机关交互成功的贡献分",
+    "method": "curated_parameter_comment",
+    "source": "2500; 开门机关交互成功的贡献分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;// Skill projectile maximum speed",
+    "exact_comment_source": "技能射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;// 技能射弹最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;// Skill projectile speed",
+    "exact_comment_source": "技能射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;// 技能射弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//V skill extended damage area distance (length)",
+    "exact_comment_source": "V技能延长伤害区域距离（长度）",
+    "method": "curated_parameter_comment",
+    "source": "2500;//V技能延长伤害区域距离（长度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Total dark matter",
+    "exact_comment_source": "暗质总量",
+    "method": "curated_parameter_comment",
+    "source": "2500;//暗质总量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;//Maximum gold (tower defense)",
+    "exact_comment_source": "最大金币数(塔防)",
+    "method": "curated_parameter_comment",
+    "source": "2500;//最大金币数(塔防)",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "english": "0.66;Target speed ratio under intimidation slow",
+    "exact_comment_source": "震慑减速到比例",
+    "method": "curated_parameter_comment",
+    "source": "0.66;震慑减速到比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.67;Left-click set A maximum charge time",
+    "exact_comment_source": "左键A套蓄力时间上限",
+    "method": "curated_parameter_comment",
+    "source": "0.67;左键A套蓄力时间上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.69;                   Ground star collection windup time, used to match animation",
+    "exact_comment_source": "地面摘星前摇时间，用于匹配动作",
+    "method": "curated_parameter_comment",
+    "source": "0.69;                   地面摘星前摇时间，用于匹配动作",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6; \tFirst is 10, second is 3",
+    "exact_comment_source": "第一张为10 第二张为3",
+    "method": "curated_parameter_comment",
+    "source": "0.6; \t第一张为10 第二张为3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6; \tFirst is 10, second is 5",
+    "exact_comment_source": "第一张为10 第二张为5",
+    "method": "curated_parameter_comment",
+    "source": "0.6; \t第一张为10 第二张为5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6; Left-click first attack delay",
+    "exact_comment_source": "左键第一下延时",
+    "method": "curated_parameter_comment",
+    "source": "0.6; 左键第一下延时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;//Ice projectile damage bonus during freeze_single",
+    "exact_comment_source": "冻结期间对寒冰系射弹的伤害加成_单一",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//冻结期间对寒冰系射弹的伤害加成_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;//Damage reduction ratio when two weak points are destroyed",
+    "exact_comment_source": "击破两个弱点时减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//击破两个弱点时减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;//Ground damage reduction",
+    "exact_comment_source": "地面减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//地面减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;//Execute health percentage threshold (Zombie Hunt)",
+    "exact_comment_source": "斩杀血量百分比阈值(猎场)",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//斩杀血量百分比阈值(猎场)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;//Ultimate trigger health",
+    "exact_comment_source": "触发大招血量",
+    "method": "curated_parameter_comment",
+    "source": "0.6;//触发大招血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Level 2 helmet coefficient",
+    "exact_comment_source": "2级头盔系数",
+    "method": "curated_parameter_comment",
+    "source": "0.6;2级头盔系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Delay before hiding persistent effects for V skill",
+    "exact_comment_source": "V技能延后多久隐藏常驻特效",
+    "method": "curated_parameter_comment",
+    "source": "0.6;V技能延后多久隐藏常驻特效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Phase one damage reduction multiplier",
+    "exact_comment_source": "一阶段减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.6;一阶段减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Poison slow ratio",
+    "exact_comment_source": "中毒减速比例",
+    "method": "curated_parameter_comment",
+    "source": "0.6;中毒减速比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Damage increase ratio",
+    "exact_comment_source": "伤害提升比例",
+    "method": "curated_parameter_comment",
+    "source": "0.6;伤害提升比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Damage interval  tusk sweep",
+    "exact_comment_source": "伤害间隔  象牙横扫",
+    "method": "curated_parameter_comment",
+    "source": "0.6;伤害间隔  象牙横扫",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Damage reduction percentage",
+    "exact_comment_source": "伤害降低百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.6;伤害降低百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Right-click firing interval after transformation",
+    "exact_comment_source": "变形后右键开火间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.6;变形后右键开火间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Right-click projectile affected by gravity",
+    "exact_comment_source": "右键射弹受重力影响",
+    "method": "curated_parameter_comment",
+    "source": "0.6;右键射弹受重力影响",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Tower defense health scaling factor",
+    "exact_comment_source": "塔防血量缩放系数",
+    "method": "curated_parameter_comment",
+    "source": "0.6;塔防血量缩放系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Shadow Wheel damage per instance",
+    "exact_comment_source": "影轮单次伤害值",
+    "method": "curated_parameter_comment",
+    "source": "0.6;影轮单次伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Arm health threshold for triggering",
+    "exact_comment_source": "手臂低于多少血量时触发",
+    "method": "curated_parameter_comment",
+    "source": "0.6;手臂低于多少血量时触发",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Minimum interval between skill activations",
+    "exact_comment_source": "技能释放间隔最小时间",
+    "method": "curated_parameter_comment",
+    "source": "0.6;技能释放间隔最小时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Extra damage multiplier for basic attacks hitting non-weak points",
+    "exact_comment_source": "普通攻击命中非弱点的额外伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.6;普通攻击命中非弱点的额外伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Minimum offset multiplier",
+    "exact_comment_source": "最小偏移倍数",
+    "method": "curated_parameter_comment",
+    "source": "0.6;最小偏移倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Rear damage reduction",
+    "exact_comment_source": "背面减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.6;背面减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.6;Quantum Mirror revive health percentage",
+    "exact_comment_source": "量子镜像复活生命值百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.6;量子镜像复活生命值百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.75;//Health when transitioning from phase one to phase two",
+    "exact_comment_source": "阶段一到阶段二时血量",
+    "method": "curated_parameter_comment",
+    "source": "0.75;//阶段一到阶段二时血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.75;Maximum HP ratio at level one",
+    "exact_comment_source": "一级时最大HP比率",
+    "method": "curated_parameter_comment",
+    "source": "0.75;一级时最大HP比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.75;Right-click activation delay",
+    "exact_comment_source": "右击生效延时",
+    "method": "curated_parameter_comment",
+    "source": "0.75;右击生效延时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.75;Health on first ultimate trigger",
+    "exact_comment_source": "首次触发大招血量",
+    "method": "curated_parameter_comment",
+    "source": "0.75;首次触发大招血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.76;Ground slam windup time",
+    "exact_comment_source": "砸地前摇时间",
+    "method": "curated_parameter_comment",
+    "source": "0.76;砸地前摇时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7; Interval between missile launches",
+    "exact_comment_source": "每一个导弹发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.7; 每一个导弹发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;//Damage reduction ratio when one weak point is destroyed",
+    "exact_comment_source": "击破一个弱点时减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.7;//击破一个弱点时减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;//Damage reduction on the pillar",
+    "exact_comment_source": "桩上减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.7;//桩上减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;//Health percentage to enter skill-ready state",
+    "exact_comment_source": "进入可放技能状态血量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.7;//进入可放技能状态血量百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;//Chance of selecting either strategy",
+    "exact_comment_source": "选择两种策略的概率",
+    "method": "curated_parameter_comment",
+    "source": "0.7;//选择两种策略的概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;AOE damage reduction multiplier",
+    "exact_comment_source": "AOE伤害降低倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.7;AOE伤害降低倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Phase one damage reduction",
+    "exact_comment_source": "一阶段减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.7;一阶段减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Phase two damage reduction multiplier",
+    "exact_comment_source": "二阶段减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.7;二阶段减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Dive rotor screen shake multiplier",
+    "exact_comment_source": "俯冲旋翼震屏效果倍数",
+    "method": "curated_parameter_comment",
+    "source": "0.7;俯冲旋翼震屏效果倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Aura wearer maximum health reduced to %",
+    "exact_comment_source": "光环装备者最大生命值降低至%",
+    "method": "curated_parameter_comment",
+    "source": "0.7;光环装备者最大生命值降低至%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Right-click damage scale for heavy attack damage",
+    "exact_comment_source": "右键伤害缩放 针对重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.7;右键伤害缩放 针对重击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Health ratio for attack increase 2",
+    "exact_comment_source": "增加攻击力的血量比例2",
+    "method": "curated_parameter_comment",
+    "source": "0.7;增加攻击力的血量比例2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Health ratio for attack speed increase 1",
+    "exact_comment_source": "增加攻速的血量比例1",
+    "method": "curated_parameter_comment",
+    "source": "0.7;增加攻速的血量比例1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Slow when monsters increase",
+    "exact_comment_source": "增怪减速",
+    "method": "curated_parameter_comment",
+    "source": "0.7;增怪减速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Set movement slow percentage",
+    "exact_comment_source": "套装移动减速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.7;套装移动减速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Skill 1 warning duration",
+    "exact_comment_source": "技能1预警持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.7;技能1预警持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Three shots per group, interval between groups",
+    "exact_comment_source": "每三发一组，组间频率",
+    "method": "curated_parameter_comment",
+    "source": "0.7;每三发一组，组间频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.7;Chain lightning slow percentage",
+    "exact_comment_source": "闪电链减速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.7;闪电链减速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.85;//Damage reduction effect before firing bone needles",
+    "exact_comment_source": "发射骨针前的减伤效果",
+    "method": "curated_parameter_comment",
+    "source": "0.85;//发射骨针前的减伤效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.85;Laser Gun level 3 camera rotation multiplier",
+    "exact_comment_source": "激光枪3级镜头旋转倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.85;激光枪3级镜头旋转倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8667;//Block duration",
+    "exact_comment_source": "格挡的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.8667;//格挡的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Right-click projectile field slow percentage against monsters",
+    "exact_comment_source": "右键射弹领域对怪减速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//右键射弹领域对怪减速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Large obelisk remaining health ratio (0-1)",
+    "exact_comment_source": "大方尖碑血量剩余比率（0-1）",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//大方尖碑血量剩余比率（0-1）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Control duration",
+    "exact_comment_source": "控制时间",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//控制时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Chance",
+    "exact_comment_source": "概率",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Trigger health one hundred percent",
+    "exact_comment_source": "触发血量百分百",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//触发血量百分百",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Time from warning area to water spout appearance",
+    "exact_comment_source": "警示区到出现水柱时间",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//警示区到出现水柱时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Time from warning area to water spout rise",
+    "exact_comment_source": "警示区到起水柱的时间",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//警示区到起水柱的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Doorpost recovery return cooldown",
+    "exact_comment_source": "门柱回收返回CD",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//门柱回收返回CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;//Black fog attack reduction",
+    "exact_comment_source": "黑雾攻击下降",
+    "method": "curated_parameter_comment",
+    "source": "0.8;//黑雾攻击下降",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;V skill projectile appearance delay, matches animation",
+    "exact_comment_source": "V技能弹体出现延迟，与动画匹配",
+    "method": "curated_parameter_comment",
+    "source": "0.8;V技能弹体出现延迟，与动画匹配",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Primary weapon damage scale",
+    "exact_comment_source": "主武器伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.8;主武器伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Damage increase %",
+    "exact_comment_source": "伤害提升%",
+    "method": "curated_parameter_comment",
+    "source": "0.8;伤害提升%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Wingman movement speed while firing spinning laser",
+    "exact_comment_source": "僚机发射旋转激光的时候的移动速度",
+    "method": "curated_parameter_comment",
+    "source": "0.8;僚机发射旋转激光的时候的移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Initial slow",
+    "exact_comment_source": "初始减速",
+    "method": "curated_parameter_comment",
+    "source": "0.8;初始减速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Right-click instant duration",
+    "exact_comment_source": "右键瞬时时间",
+    "method": "curated_parameter_comment",
+    "source": "0.8;右键瞬时时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Icon scale",
+    "exact_comment_source": "图标缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.8;图标缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Ring effect inner-to-outer diameter ratio",
+    "exact_comment_source": "圆环特效内外径之比",
+    "method": "curated_parameter_comment",
+    "source": "0.8;圆环特效内外径之比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Ordinary monster damage interval",
+    "exact_comment_source": "小怪伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.8;小怪伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Ordinary monster curtain damage interval",
+    "exact_comment_source": "小怪幕伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.8;小怪幕伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Grenade gravity coefficient",
+    "exact_comment_source": "手雷受重力影响的系数",
+    "method": "curated_parameter_comment",
+    "source": "0.8;手雷受重力影响的系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Attack speed reduction ratio from attacks",
+    "exact_comment_source": "攻击减攻速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.8;攻击减攻速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.8;Abyss Tower Defense default damage scale",
+    "exact_comment_source": "深渊塔防默认伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.8;深渊塔防默认伤害缩放",
+    "source_occurrences_in_v155": 1
+  }
+]

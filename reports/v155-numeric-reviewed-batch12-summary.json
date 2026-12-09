@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 240
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 168,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 240,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "0917919653cdaf1d8d30510040325213b7c5e2ee45c3b486cb21ea86aecc27c1",
+  "terms_in_lexicon": 168,
+  "top_comment_counts": {
+    "0.8=减速80%": 3,
+    "下载具cd": 2,
+    "冲刺伤害值": 2,
+    "冲刺时间": 2,
+    "切枪动画速率缩放倍率": 2,
+    "前摇": 2,
+    "向上的速度": 2,
+    "吸血的转化比率 (0, 1)": 2,
+    "命中伤害": 2,
+    "增加攻速比率": 2,
+    "开始攻击的角度阈值": 2,
+    "护盾图标横向位置": 2,
+    "护盾图标纵向位置": 2,
+    "攻击范围增加百分比": 2,
+    "榴弹攻击速度": 2,
+    "武器增伤比率": 2,
+    "每秒增加能量值": 2,
+    "能量上升速度": 2,
+    "这个决定了开火次数可以配多少档": 3,
+    "高度差": 2
+  },
+  "total_source_occurrences": 1104,
+  "version": "v155"
+}

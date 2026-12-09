@@ -1,0 +1,534 @@
+[
+  {
+    "english": "0.4;Lightning tracking damage-over-time attack interval",
+    "exact_comment_source": "闪电追踪持续伤害攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.4;闪电追踪持续伤害攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.52;Interval for checking bleeding enemies for recovery",
+    "exact_comment_source": "检测流血敌人进行回复的间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.52;检测流血敌人进行回复的间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.53;Recovery time",
+    "exact_comment_source": "后摇时间",
+    "method": "curated_parameter_comment",
+    "source": "0.53;后摇时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.55;Damage reduction percentage",
+    "exact_comment_source": "减免伤害的百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.55;减免伤害的百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.55;Remaining health ratio when entering phase three",
+    "exact_comment_source": "转入第三阶段剩余血量比例",
+    "method": "curated_parameter_comment",
+    "source": "0.55;转入第三阶段剩余血量比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.55;Lightning storm melee attack interval",
+    "exact_comment_source": "闪电风暴近战攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.55;闪电风暴近战攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;\t\t//j. Damage area damage frequency",
+    "exact_comment_source": "j. 伤害域的伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;\t\t//j. 伤害域的伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;                             Star activation cooldown to prevent repeated presses",
+    "exact_comment_source": "点星释放CD，用于防连按",
+    "method": "curated_parameter_comment",
+    "source": "0.5;                             点星释放CD，用于防连按",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;                      Chance of returning stars when falling while hovering",
+    "exact_comment_source": "滞空掉落返还星星数量的概率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;                      滞空掉落返还星星数量的概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; //Candlestick weak point damage reduction ratio",
+    "exact_comment_source": "烛台弱点减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5; //烛台弱点减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; //Flute weak point damage reduction ratio",
+    "exact_comment_source": "笛子弱点减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5; //笛子弱点减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; //Tome weak point damage reduction ratio",
+    "exact_comment_source": "魔典弱点减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5; //魔典弱点减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; Ratio required to agree to skip the area",
+    "exact_comment_source": "同意跳过区域的比率",
+    "method": "curated_parameter_comment",
+    "source": "0.5; 同意跳过区域的比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5; Left-click second attack delay",
+    "exact_comment_source": "左键第二下延时",
+    "method": "curated_parameter_comment",
+    "source": "0.5; 左键第二下延时",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;// Slow ratio against monsters",
+    "exact_comment_source": "对怪减速比率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;// 对怪减速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Boss landing delay",
+    "exact_comment_source": "Boss落地延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//Boss落地延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Maximum energy absorption ratio for V skill",
+    "exact_comment_source": "V技能最大可以吸收能量的比率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//V技能最大可以吸收能量的比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//V skill tornado field slow percentage against monsters",
+    "exact_comment_source": "V技能龙卷力场中对怪的减速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//V技能龙卷力场中对怪的减速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//boss idle time",
+    "exact_comment_source": "boss待机时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//boss待机时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Non-tracking duration",
+    "exact_comment_source": "不追踪时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//不追踪时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Shield-raised damage reduction 90%, set to 0.1",
+    "exact_comment_source": "举盾减伤90% 配0.1",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//举盾减伤90% 配0.1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Second-stage dash wait time",
+    "exact_comment_source": "二段冲刺等待时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//二段冲刺等待时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Damage coefficient",
+    "exact_comment_source": "伤害系数",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//伤害系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Damage (collision) interval",
+    "exact_comment_source": "伤害（碰撞）间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//伤害（碰撞）间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Beacon chance",
+    "exact_comment_source": "信标概率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//信标概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Stay duration",
+    "exact_comment_source": "停留时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//停留时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Allowed time deviation",
+    "exact_comment_source": "允许偏差时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//允许偏差时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Cooldown reduction on kill",
+    "exact_comment_source": "击杀减少冷却时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//击杀减少冷却时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Damage reduction ratio when three weak points are destroyed",
+    "exact_comment_source": "击破三个弱点时减伤比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//击破三个弱点时减伤比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Hit effect playback cooldown",
+    "exact_comment_source": "受击特效播放cd",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//受击特效播放cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Right-click skill damage interval",
+    "exact_comment_source": "右键技能伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//右键技能伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Damage reduction multiplier when shell transfers normal state",
+    "exact_comment_source": "外壳传递普通状态减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//外壳传递普通状态减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Delay between outer ring warning and damage spawn",
+    "exact_comment_source": "外环预警与伤害生成的延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//外环预警与伤害生成的延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Large lightning orb damage interval",
+    "exact_comment_source": "大雷球伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//大雷球伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Skill interval",
+    "exact_comment_source": "技能间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//技能间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Movement speed reduced while holding Dark Space Purifier",
+    "exact_comment_source": "持有暗空间净化器移速下降",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//持有暗空间净化器移速下降",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Rebirth Field revive health percentage",
+    "exact_comment_source": "新生领域复活血量百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//新生领域复活血量百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Space-Time Vortex damage reduction",
+    "exact_comment_source": "时空漩涡减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//时空漩涡减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Burn interval per basic attack hit explosion",
+    "exact_comment_source": "普攻命中爆炸的灼烧单次时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//普攻命中爆炸的灼烧单次时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Wither Buff damage interval",
+    "exact_comment_source": "枯萎Buff伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//枯萎Buff伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Sacrifice enhanced shield health loss ratio",
+    "exact_comment_source": "献祭强化护罩伤血比例",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//献祭强化护罩伤血比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Corrosion chance",
+    "exact_comment_source": "腐蚀概率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//腐蚀概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Landing attack delay",
+    "exact_comment_source": "落地攻击的延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//落地攻击的延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Spider claw strike damage area frequency",
+    "exact_comment_source": "蜘蛛爪击伤害域伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//蜘蛛爪击伤害域伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Spider Demon ground spike damage frequency",
+    "exact_comment_source": "蜘魔地刺伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//蜘魔地刺伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Bat swarm waits in place for S seconds",
+    "exact_comment_source": "蝙蝠群在原地待机S秒",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//蝙蝠群在原地待机S秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//General damage reduction;",
+    "exact_comment_source": "通用减伤;",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//通用减伤;",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Doorpost damage area slow percentage",
+    "exact_comment_source": "门柱伤害范围减速百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//门柱伤害范围减速百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Doorpost damage interval",
+    "exact_comment_source": "门柱伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//门柱伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Blink flight time",
+    "exact_comment_source": "闪现飞行时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//闪现飞行时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Health when transitioning from phase two to phase three",
+    "exact_comment_source": "阶段二到阶段三时血量",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//阶段二到阶段三时血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Meteor bomb lifetime",
+    "exact_comment_source": "陨石炸弹生存时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//陨石炸弹生存时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Lightning chain damage interval",
+    "exact_comment_source": "雷链伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//雷链伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Interval between successive flying sword launches",
+    "exact_comment_source": "飞剑依次发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//飞剑依次发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Damage frequency of bat area around bone needles",
+    "exact_comment_source": "骨针周围蝙蝠区的伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//骨针周围蝙蝠区的伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//High damage reduction ratio",
+    "exact_comment_source": "高额减伤比率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//高额减伤比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Tier 2 projectile slow multiplier",
+    "exact_comment_source": "2档射弹减速倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;2档射弹减速倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;3P aura effect overall scale",
+    "exact_comment_source": "3P光环特效整体缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.5;3P光环特效整体缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;50% health",
+    "exact_comment_source": "50%血量",
+    "method": "curated_parameter_comment",
+    "source": "0.5;50%血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;AD42 non-instant-kill damage reduction percentage",
+    "exact_comment_source": "AD42非秒杀伤害减免百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;AD42非秒杀伤害减免百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Buff6 speed reduced by 50%",
+    "exact_comment_source": "Buff6速度降低50%",
+    "method": "curated_parameter_comment",
+    "source": "0.5;Buff6速度降低50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Debuff damage reduction",
+    "exact_comment_source": "Debuff减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.5;Debuff减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Zone D BOSS fight hook acceleration duration",
+    "exact_comment_source": "D区BOSS战钩锁加速持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;D区BOSS战钩锁加速持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;RN weapon duration extension per shot",
+    "exact_comment_source": "RN武器每次开火延长时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;RN武器每次开火延长时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;V skill damage interval",
+    "exact_comment_source": "V技能的伤害时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;V技能的伤害时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;V skill aim time",
+    "exact_comment_source": "V技能瞄准时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;V技能瞄准时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;V key damage interval",
+    "exact_comment_source": "V键伤害间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;V键伤害间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;V key ultimate windup animation duration",
+    "exact_comment_source": "V键大招前摇动作时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;V键大招前摇动作时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;V key energy ray fixed damage interval",
+    "exact_comment_source": "V键能量射线固定伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;V键能量射线固定伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;boss damage received ratio (damage reduction)",
+    "exact_comment_source": "boss受伤害比例（减伤）",
+    "method": "curated_parameter_comment",
+    "source": "0.5;boss受伤害比例（减伤）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Health restored per instance",
+    "exact_comment_source": "一次恢复血量",
+    "method": "curated_parameter_comment",
+    "source": "0.5;一次恢复血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Poison damage interval",
+    "exact_comment_source": "中毒伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;中毒伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Second-stage V skill damage interval",
+    "exact_comment_source": "二段V技能伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;二段V技能伤害间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Maximum HP ratio at level two",
+    "exact_comment_source": "二级时最大HP比率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;二级时最大HP比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Chance to create a space-time rift",
+    "exact_comment_source": "产生时空裂痕概率",
+    "method": "curated_parameter_comment",
+    "source": "0.5;产生时空裂痕概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Damage multiplier",
+    "exact_comment_source": "伤害倍数",
+    "method": "curated_parameter_comment",
+    "source": "0.5;伤害倍数",
+    "source_occurrences_in_v155": 1
+  }
+]

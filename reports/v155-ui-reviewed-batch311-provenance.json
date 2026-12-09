@@ -1,0 +1,303 @@
+[
+  {
+    "english": "GhostArmy Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "GhostArmy头盔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "GhostArmy Belt",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "GhostArmy腰带",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Racer Helmet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Racer头盔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Variance Eye Mask",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "Variance眼罩",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Children’s Day Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "儿童节背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Cursor",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "光标",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Beast Face Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "兽面背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Officer Melee Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "军官近战碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Stegosaurus Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "剑龙碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Spoon Melee Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "勺子近战碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Pumpkin Headgear",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "南瓜头套",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Twin Ring Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "双生戒指碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rita Hero Transformation Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "变身英雄丽塔碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Salted Fish Knife Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "咸鱼刀碎片",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Jetpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "喷气背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Jetpack Level 2",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "喷气背包2级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Jetpack Level 3",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "喷气背包3级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "National Day Bracelet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "国庆手链",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Christmas Reindeer",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "圣诞节麋鹿",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mount",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "坐骑",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Tower Defense Stage Key",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "塔防关卡钥匙",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Revive Pet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "复活宠物",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Angel’s Tears (Unused)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天使之泪（弃用）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skynet Skin",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "天网皮肤",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ghost Woman Stealth Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "女鬼隐身道具",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Cheese Bomb Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "奶酪炸弹碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Chest Pet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "宝箱宠物",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Bear Backpack Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "小熊背包碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Yellow Chick Backpack (Recolor)",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "小黄鸡背包(换色)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Valentine’s Day Interactive Backpack B",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "情人节互动背包B",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Room Border Item",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "房间包边道具",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Douyu Exclusive Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "斗鱼专属背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mechanical Giant Crab",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "机械巨蟹",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mechanical Wings",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "机械翅膀",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Gun Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "枪械背包",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Samurai Essence",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "武士精魄",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Death Knight Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "死亡骑士背包",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Flaming Arrowhead",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "火焰箭头",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Year of the Ox Pet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "牛年宠物",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Year of the Ox Bracelet",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "牛年手环",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Jade Rabbit Headgear",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "玉兔头套",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Wing Backpack",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "翅膀背包",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Shark Melee Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "鲨鱼近战碎片",
+    "source_occurrences_in_v155": 3
+  }
+]

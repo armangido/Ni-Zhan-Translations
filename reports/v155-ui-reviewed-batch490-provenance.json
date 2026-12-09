@@ -1,0 +1,716 @@
+[
+  {
+    "english": "Factory 13",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "13号工厂",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Seasons S10-S12",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S10-S12赛季",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Seasons S13—S16",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S13—S16赛季",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Seasons S7~S9",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S7~S9赛季",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Scar - Stardust",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Scar-星尘",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Immovable War God",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不动战神",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Immortal Body",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "不朽神躯",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Attachment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "依恋",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Corrosion Mark",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "侵蚀烙印",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Affection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "倾心",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Other Effects",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "其他效果",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Metropolis Revisited",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "再临大都会",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "First Meeting",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "初识",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Double Infusion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加倍灌注",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Transformation Energy Cost",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身能耗",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Castle of Terror",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "古堡惊魂",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "City-Devouring Purple Nightmare",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "噬都紫魇",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Soul-Eating Blade Formation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "噬魂刀阵",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Sacred Garment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣裳",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "Concern",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "在意",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Revive Coins*3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "复活币*3",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "City of Night",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜阑之都",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Heaven's Devourer",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天喰",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Disordered Divine Realm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "失序神界",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Shadow Guard",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽影卫戍",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Festival Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "庆典狂澜",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Interdimensional Crystal Path",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "异轨晶途",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Shadow Blade Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "影刃共鸣",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Shadow-Forged Chamber",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "影铸枪膛",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Attraction",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "心动",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Deep Affection",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "情深",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Lasti Island",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "拉斯提岛",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Rank, Nickname, Total Kills, Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,杀敌总数,排名变化",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Balanced Offense and Defense",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "攻守兼备",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Endless Rending",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽撕裂",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Endless Strangulation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽绞杀",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Invisible Hunt",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无形追猎",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Spicy Snake",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无辣不欢·贪吃蛇",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Endless Beast",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无间困兽",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Time-Slot Echo",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "时隙残响",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Star Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星辰之矢",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Starfall",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星陨",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Machine Rebellion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "智械之叛",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Shadow Sky - Soul-Eating Mark",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暗影长空·噬魂烙印",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Shadow Sky - Shadow Devour",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暗影长空·暗影吞噬",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Shadow Sky - Eternal Synchrony",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暗影长空·永劫同调",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Shadow Sky - Dark Domain Spread",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暗影长空·黯域蔓延",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Twilight Realm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暮光之境",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Twilight Castle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暮光古堡",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Extreme Ice Realm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "极冰秘域",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Banyan Root Temple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "榕根古刹",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Sakura City",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱之都",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Brutal Strike",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "残暴之击",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Eternal Blood Pool",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "永恒血池",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Eternal Dark Domain",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "永黯领域",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Steady Attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沉稳攻击",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Sand Abyss Mirage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沙渊蜃谋",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Flowing Ribbons",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "流绶",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "Annihilation Shadow Chip Chest 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "湮灭之影芯片箱4",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "World's End - Entropy Echo - Red",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "灭世-熵蚀回响·红",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Purgatory Fury Chip Chest 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "炼狱之怒芯片箱3",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Familiarity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "熟络",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Admiration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "爱慕",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Berserker God",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "狂战神",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Scarlet Critical Strike",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猩红暴击",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Dark Tresses",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玄鬓",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "Pearl and Jade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "珠翠",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "Sweet Drink Snake",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "甜饮·贪吃蛇",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Power of Life",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生命之力",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Energy Required for Entry Reduced",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "登入所需能量降低",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "In Love",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "相恋",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Divine Ruins Island",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神墟遗岛",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Divine Speed Impact",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神行冲击",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Divine Speed Guardian",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神行太保",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Divine Speed Thunder",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神行雷霆",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Divine Speed Storm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神行风暴",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Divine Dragon's Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神龙之佑",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Binding Thunder",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "禁锢雷霆",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Li-Zhen Dual Arts",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "离震双法",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Bamboo Town Pavilion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "竹町阁",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "City of Dreams",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "筑梦之城",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Terminal Ripple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "终止波纹",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Star Cycle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "群星周期",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Archaeological Base",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "考古基地",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Aircraft Carrier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "航空母舰",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Cangwu Beast Ancestor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "苍梧兽祖",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Corrosive Fang Hunt",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "蚀牙追猎",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Strange Realm Palace",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "诡境地宫",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Super Mixer Snake",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "超级搅拌·贪吃蛇",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Reincarnation Divine Weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回神兵",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "Ni Zhan Bonus Chest 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "逆战福利宝箱1",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Ni Zhan Bonus Chest 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "逆战福利宝箱2",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Ni Zhan Bonus Chest 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "逆战福利宝箱3",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Gilding",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "鎏金",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "Beneath the Mirror Ruins",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "镜墟之下",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Changbai Heavenly Realm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "长白天境",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Fallen Blood Abyss",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "陨血之渊",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Snow Mountain Legend",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "雪山传说",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Metropolis Terror",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "魔都惊魂",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Dragon's Roar Misty Sea",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙吟雾海",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "Dragon Abyss Sanctuary",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙渊谧殿",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Dragonbone Sacred Tomb",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "龙骸圣冢",
+    "source_occurrences_in_v155": 21
+  }
+]

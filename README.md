@@ -1,272 +1,579 @@
-# Ni Zhan / NZQQ — English Translations
+**Players: see [PLAYERS.md](PLAYERS.md) for the simple install guide (install.bat / uninstall.bat / update.bat).**
 
-Community-maintained **Chinese → English** translation project for Ni Zhan (逆战 / NZQQ).
+# Ni Zhan English translations
 
-This is the **client translation repository**, separate from [Ni-Zhan-Server-Emulator](https://github.com/armangido/Ni-Zhan-Server-Emulator). It stores reviewed translation data, original-to-English phrase mappings and optional source-only installers. It does **not** redistribute original executables, UPKs, GFXs, or entire game configuration files.
+A version-independent, exact-source Chinese-to-English translation repository. Original v154 mappings, patch records and historical documentation are preserved in archive/v154; the annotated v154-final tag preserves the original tools and entire repository state.
 
-## Completed translation releases
+## Data layout
 
-| Release | Contents | Status |
-| --- | --- | --- |
-| **v72 cumulative** | Weapon/Armory/character names and descriptions; equipment, items, pets, skills, mall catalog and client settings | 42,017 tracked catalog display-field occurrences translated |
-| **v39 DefaultUI** | Store and Armory menu categories, character tabs, guide and season menus, window titles | 109 source occurrences / 72 distinct phrases |
-| **v53 Armory** | Verified `AvatarRoom` translation in `TGUI_Movies_NewUI_Two.upk` | Confirmed in-game: Craft, Hide Equipped, paging and other controls |
-| **v55 Top navigation (fixed)** | `Background` movie labels in the same UPK | Confirmed in-game: Epic Sets, Codex, Market, Prep |
-| **v59–v69 Armory** | F4 menu translations and targeted Scaleform button-caption fixes | Many menus confirmed; latest v67–v69 visual results are not fully confirmed |
-| **v72 item name glossary** | Native-to-English item labels used next to icons in the emulator admin website | 18,694 entries |
-| v31 legacy | Earlier machine-assisted translations and manually reviewed UI overrides | Archived (source content unchanged) |
-
-**Catalog coverage does not mean every in-game button is English.** v53/v55 and later v59–v69 patches localized many Armory controls. For the latest installer and visual-verification status, see the [v59–v69 patch history](translations/armory_v59_v69/README.md).
-
-## JSON translations by game file
-
-The main translation format is now **multiple JSON files grouped by the exact game file to patch**. Browse [the patch index](translations/patches/index.json) or the [layout guide](translations/patches/README.md). Each JSON identifies `target_file`, original/replacement strings, contextual selectors or binary offsets, and patch version.
-
-The earlier Python installers are preserved as **optional tools**, not translation data, at [tools/legacy-installers](tools/legacy-installers). The complete catalog mappings are still divided across five v72 JSON parts, with [per-file routing metadata](translations/patches/catalog-targets.json).
-
-**JSON records do not patch your local game automatically.** Applying changes still requires a compatible tool that understands the UPK/GFX or encrypted F4 structure.
-
-## Translation data
-
-Use the **v72 JSON translation files** for the latest English mappings. The v31 files are historical drafts in `translations/archive/v31/`, not required for v72 or v39 installation. The v72 installer embeds its own mappings and does not depend on these JSON files.
-
-- `translations/English-Translations-v72-part-01.json` through `English-Translations-v72-part-05.json`: **21,083 distinct Chinese → English exact-phrase mappings**, extracted from the cumulative v72 installer (SEED + REVIEWED dictionaries). These are the finished translation data, **not temporary caches**. The five files are split only for convenient source control and review.
-- `translations/item-name-glossary-v72.json`: **18,694 item display names** (JSON object with `version` and `names` keys). The server emulator retains its compressed runtime copy separately.
-- `translations/armory-store-menu-v39.json`: reviewed `menu_labels` and `web_window_titles` from v39.
-- `translations/catalog_v72/NZQQ_v72_final_translations.csv`: only the *final newly reviewed corrections*, not the entire full cache.
-- `translations/archive/v31/cache-v31-part-*.json`: original v31 translation drafts, moved into the historical archive without changing their contents.
-- `translations/ui-reviewed-overrides.json` and `translations/armory-reviewed-v24.json`: earlier manual overrides retained at their original paths for reference.
-
-Exact phrase matching matters: retain spaces, punctuation, markup, variables and escaped sequences. Later reviewed translations take priority over earlier drafts.
-
-Example: read the full v72 mappings in Python (does not alter game files):
-
-```python
-import json
-from pathlib import Path
-
-mapping = {}
-for path in sorted(Path("translations").glob("English-Translations-v72-part-*.json")):
-    mapping.update(json.loads(path.read_text(encoding="utf-8")))
-print(mapping.get("取消", "取消"))
-```
-
-## Optional client installers
-
-**Close TGame first. Keep all original backups and recovery manifests.** These scripts perform source-checked changes on a user's *local* client files. They are not the translation data format and are not game assets.
-
-- `tools/legacy-installers/v72/nzqq_chatgpt_catalog_translation_v72.py` — cumulative installer for the six F4-encrypted client INI catalogs. Requires Python 3.12, `cryptography`, and the **original verified v29 recovery/install state** (and any existing subsequent recovery states). Do not use on an arbitrary client version.
-- `tools/legacy-installers/v39/nzqq_defaultui_english_menus_v39.py` — independent, checksum-guarded installer for v39 Store/Armory/character menus in `Config/DefaultUI.ini`. Only works with the exact original source file it was built for.
-- `tools/legacy-installers/v53/nzqq_armory_newui_two_v53.py` — **confirmed in-game**, localized `AvatarRoom` controls in `TGUI_Movies_NewUI_Two.upk`; backs up and verifies the full local UPK.
-- `tools/legacy-installers/v55/nzqq_topnav_background_v55_fixed.py` — **confirmed in-game**, fixed installer for four `Background` main-menu labels in the v53-installed package. Use this **fixed** version; the initial v55 script incorrectly rejected the Background GFX name.
-- `tools/legacy-installers/v42/nzqq_armory_buttons_v42.py` — **experimental follow-up** for the Armory screenshot. Translates the same verified v39 menu configurations if still original, or skips them if v39 was already installed. Also targets four exact `labelID` strings (`工程` and three instances of `尾页`) in the verified `AvatarRoom.swf` inside `TGUI_Movies_NewUI.upk`, using fixed-length byte edits and its own checksum-verified backups. `--scan`, `--apply`, `--restore`; requires TGame closed. Actual screen results have **not yet been confirmed**.
-
-Example commands from repository root in PowerShell:
-
-```powershell
-py -3.12 .\translations\catalog_v72\nzqq_chatgpt_catalog_translation_v72.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
-py -3.12 .\translations\catalog_v72\nzqq_chatgpt_catalog_translation_v72.py --game-dir "D:\WeGame\逆战(30)\TGame" --apply
-
-py -3.12 .\translations\defaultui_v39\nzqq_defaultui_english_menus_v39.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
-py -3.12 .\translations\defaultui_v39\nzqq_defaultui_english_menus_v39.py --game-dir "D:\WeGame\逆战(30)\TGame" --apply
-```
-
-Both installers support verified restoration and refuse unrecognized source versions. **Do not reapply** if the corresponding translation is already installed.
-
-## v42 Armory control patch (experimental)
-
-From the same game directory, first run the read-only scan:
-
-```powershell
-py -3.12 .\translations\armory_v42\nzqq_armory_buttons_v42.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
-```
-
-If the verified source checks pass, close TGame and run `--apply`; to revert, run `--restore` with the same `--game-dir` and `--backup-dir` (if specified). Existing v39 labels are never blindly re-translated. **The script deliberately does not modify the still-unlocated Favorites, Skins, Hide Equipped, First, Previous, or Next labels.** An exact source mismatch must be investigated rather than bypassed. For screen review, capture the Armory screen after a fresh game launch.
-
-## v45 Armory legacy-movie A/B test
-
-The read-only v44 extraction found three original `尾页` (`Last Page`) `labelID` entries inside `AvatarRoom.swf` of **`TGUI_Movies.upk`**, a separate package from the `TGUI_Movies_NewUI.upk` modified in v42. The live screenshot after v42 remained Chinese even though the v43 report confirmed both the active config files and v42 package were patched.
-
-`tools/legacy-installers/v45/nzqq_armory_legacy_labels_v45.py` is a **limited, experimental test**: it modifies exactly those three `尾页` label values to `Last`, preserving the UPK byte count and every other string. It checks the entire source package SHA-256 against the v44 capture, backs up the original, rejects unexpected versions, and supports exact rollback. It does **not** claim to fix the other Armory tabs, filters or the engineering menu.
-
-Close TGame, then from the repository root run:
-
-```powershell
-py -3.12 .\translations\armory_v45\nzqq_armory_legacy_labels_v45.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
-py -3.12 .\translations\armory_v45\nzqq_armory_legacy_labels_v45.py --game-dir "D:\WeGame\逆战(30)\TGame" --apply
-```
-
-Reopen the Armory once and see whether the bottom-right `尾页` pagination button changes to `Last`. If yes, the legacy package is implicated. If not, don't repeat the install: we need to trace the text source at runtime. To revert, close the game and run `--restore` with the same `--game-dir` and `--backup-dir` (if one was supplied). This patch was checked offline against the extracted v44 movie but has **not yet been verified on screen**.
-
-## Verified v53/v55 Armory and top navigation (October 2026)
-
-The original v42/v45 experiments targeted older `AvatarRoom` copies and **did not affect the visible buttons**. The v52 runtime capture identified a different, active `AvatarRoom` GFX in `TGUI_Movies_NewUI_Two.upk`. v53 patched that resource; a user screenshot verified that `工程` → `Craft`, `隐藏已装备` → `Hide Equipped`, and `首页`/`上一页`/`下一页`/`尾页` → `First`/`Previous`/`Next`/`Last` appear in-game.
-
-The v54 report identified four `MainMenuGroup` `labelID` fields in the **Background** movie of the same package. The corrected v55 installer subsequently produced a second screenshot showing `史诗套` → `Epic Sets` (visually clipped in the navigation bar), `图鉴` → `Codex`, `交易行` → `Market`, and `备战` → `Prep`.
-
-**Installation order matters:** v53 requires its exact verified source state; v55 requires the checked **v53-installed** package. If already installed successfully, do not reapply. Run each script's read-only `--scan` before any update. Close TGame before `--apply` or `--restore`; preserve the matching backup directories and manifests. Both scripts reject unexpected hashes or source labels. Example from the repository root:
-
-```powershell
-py -3.12 .\translations\armory_v53\nzqq_armory_newui_two_v53.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
-py -3.12 .\translations\topnav_v55\nzqq_topnav_background_v55_fixed.py --game-dir "D:\WeGame\逆战(30)\TGame" --scan
-```
-
-These are **source-only installers**, not distributable game assets. Later v59–v69 work translated the main Armory tabs and nested filters and shortened multiple buttons. The [patch history](translations/armory_v59_v69/README.md) identifies which fixes are verified in-game and which remain experiments.
-
-## Development status
-
-Catalog, v53/v55 and the v59–v69 Armory translation scripts are preserved. Next: verify the later button fixes and address remaining untranslated overlays, tooltips and text clipping. Avoid broad replacements in UPKs: previous attempts hit unrelated strings.
-
-This is a fan/community preservation project, **not affiliated with the game's publisher**. Original game materials remain the property of their respective rights holders.
-
-## v87–v97: Altar, nickname, Clan, Shards and Store
-
-The latest consolidated source-only update is documented in the
-[v87–v97 release notes](translations/releases/v87-v97/README.md).
-It adds per-game-file JSON manifests, guarded Python installers and
-screenshot-based UI audits. Clan v94 has 117 *planned* text replacements
-from a verified source scan; later screenshots confirm some English Clan
-labels, not all labels or layout correctness. v97 has not yet been verified
-in the installed game. Some remaining problems need GFX text-field changes,
-not merely translated strings.
-
-
-## v103 — live military-rank chart audit
-
-The [v103 rank-chart audit](translations/releases/v103-rank-chart-audit.md) records newly observed untranslated rank UI, ten English rank-name candidates and verified source locations in the installed UI packages. The associated [read-only probe](tools/legacy-installers/v103/nzqq_rank_chart_audit_v103.py) checks source bytes without changing game files. This is **not an installed translation release**; in-game verification and graphic-text work remain outstanding.
-
-## v107 — Mutation and Imprint UI audit
-
-The [v107 six-screenshot audit](translations/releases/v107-mutation-imprint-screenshot-audit.md) records **31 proposed UI translation entries**, exact source names for four Mutation characters, and missing/overflowing Imprint UI labels. An installed-client **read-only** [v107 scanner](tools/legacy-installers/v107/nzqq_mutation_imprint_audit_v107.py) confirmed **21 Imprint source terms** within `TGUI_Movies_NewUI_Mark.upk` and contextual Mutation terms in two other UI packages. All [English candidate strings](translations/ui-mutation-imprint-candidates-v107.json) remain proposals; **no game files were patched**.
-
-## v104 — Skills and Character Information audit
-
-The [v104 Skills and Character Information audit](translations/releases/v104-skills-character-audit.md) documents visible untranslated menus, stat labels, a literal Character Information subtitle typo, and extensive English skill-name overflow. The [read-only v104 scanner](tools/legacy-installers/v104/nzqq_skills_character_audit_v104.py) located matching strings in installed UI movie packages without changing the running game. **These are proposed per-panel translations and layout work, not an installed game patch.**
-
-### v105 screenshot follow-up — Skills pages 4–6
-
-The [v105 pages 4–6 audit](translations/releases/v105-skills-pages4-6-audit.md) cross-checks 16 distinct visible Skills names with their exact v72 Chinese-to-English entries and proposes 12 card-only abbreviations in [the v105 short-label candidates](translations/ui-short-label-candidates-v105.json). All are documentation/source proposals; **no game patch has been installed**.
-
-### v106 — all six Skills pages audited
-
-The [v106 pages 1–2 completion audit](translations/releases/v106-skills-pages1-2-completion.md) closes the Skills grid screenshot coverage for all six pages. All 20 visible page 1/2 skill names are English; 13 have been matched exactly to v72 Chinese source keys, while seven still need source tracing. Most page 1/2 labels fit; the six Chinese category tabs and shared help-line clipping remain unresolved. The [page 1/2 source review](translations/ui-skill-pages1-2-audit-v106.json) documents the mappings and visual-fit notes. **No game files were changed.**
-
-## v108 — Experimental source-guarded installer
-
-**New:** [v108 Windows apply/restore guide](translations/releases/v108-guarded-installer.md), [guarded Python installer](tools/legacy-installers/v108/nzqq_apply_reviewed_ui_v108.py), and [Windows menu](tools/legacy-installers/v108/Run_NZQQ_v108.cmd). This installer can apply **54 exact static text edits** across four inspected UPKs and maintains SHA-256-checked backups and rollback. It passed an installed-client **read-only** scan and five synthetic tests, but has **not** yet been installed/visually verified in a restarted game. Dynamic Skills-card names, artwork, clip geometry and UI bindings remain outside the supported patch scope. Close TGame.exe before installation or restore.
-
-## v109 — Armory hover tooltip audit
-
-The [v109 Armory hover tooltip audit](translations/releases/v109-armory-hover-tooltip-audit.md) documents six untranslated weapon-stat captions (Power, Fire Rate, Accuracy, Mobility, Stability, Ammo), their compact narrow-panel alternatives, and additional truncated controls. A [read-only package probe](tools/legacy-installers/v109/nzqq_armory_hover_audit_v109.py) did not find a safe standalone source label in nine likely UI packages. See [context-only candidates](translations/ui-armory-hover-tooltip-candidates-v109.json). **Not included in the v108 installer; no game files changed.**
-
-## v110 — Armory hover GFX source mapping
-
-The [v110 GFX investigation](translations/releases/v110-armory-hover-gfx-source.md) identifies exact `NewLibrary.swf` and `Library_Panel.swf` resource locations in the installed UI packages, and confirms shared `ItemTip_Library` / `PropItemTip_Library` item-stat controls. The [read-only GFX mapper](tools/legacy-installers/v110/nzqq_armory_tooltip_gfx_map_v110.py) and [local-only resource extractor](tools/legacy-installers/v110/nzqq_export_tooltip_gfx_v110.py) support further inspection. **The six Chinese hover captions are still not patched; v108 remains unchanged.**
-
-## v111 — Experimental Armory tooltip stat-label patch
-
-**Optional; no in-game verification yet.** The [v111 release notes](translations/releases/v111-armory-hover-stat-candidate.md) document a guarded, reversible two-character UTF-16LE candidate patch for **12 label constants in `CookedPC/TGameGfxUI.u`**. [Windows apply/restore launcher](tools/legacy-installers/v111/Run_NZQQ_v111.cmd) and [Python installer](tools/legacy-installers/v111/nzqq_armory_stat_labels_v111.py) are included, with [six synthetic safety tests](tools/legacy-installers/v111/test_nzqq_armory_stat_labels_v111.py). It proposes **PW / FR / AC / MB / ST / AM**, not full words, due to byte-length constraints. The two source tables contain **攻速** rather than the on-screen **射速**; the active tooltip source still needs a restarted-game test. The installer was **not applied to the running game**. Close `TGame.exe` before Apply or Restore. v108 remains separate and unchanged.
-
-## v112 — Optional short Skills item names
-
-The [v112 Skills-name installer](tools/legacy-installers/v112/nzqq_skills_short_names_v112.py) provides a **separate, reversible option** for shortening **19 encrypted `DefaultItemLibrary.ini` item-name fields across 17 names** seen overflowing on Skills pages 3–5. The [Windows launcher](tools/legacy-installers/v112/Run_NZQQ_v112.cmd), [seven synthetic tests](tools/legacy-installers/v112/test_nzqq_skills_short_names_v112.py), and [installation/restore guide](translations/releases/v112-skills-short-name-installer.md) are included. This modifies a *shared item-name catalog*, so short names may appear in inventory and other views too. It does **not** fix Chinese Skills tabs or Flash layout. The installed file passed a read-only source scan; **v112 has not been applied to or tested inside a running game**. Close TGame completely before using `--apply` or `--restore`. v108 and v111 remain separate and unchanged.
-
-## v113 — One-session ready UI batch installer
-
-For fewer game restarts, use [v113 single-command runner](tools/legacy-installers/v113/nzqq_apply_ready_once_v113.py) or [Windows launcher](tools/legacy-installers/v113/Run_NZQQ_All_Ready_v113.cmd). It runs **both ready-but-uninstalled patches v108 + v112** after an all-or-nothing read-only preflight, with existing backup/restore guards and best-effort rollback if installation fails. It **leaves installed v111 untouched**. [Usage and limitations](translations/releases/v113-one-session-batch-installer.md). Tested via read-only scans and five synthetic orchestrator tests; **not yet applied in-game**. Outstanding Chinese Skills tabs, graphics and layout fixes remain pending.
-
-## v114 — Character Information PvP/PvE screenshots
-
-The [v114 Character Information follow-up](translations/releases/v114-character-info-pvp-pve-followup.md) verifies that the installed v108 title, subtitle typo fix and many stats render correctly in live PvP/PvE screenshots. It documents six remaining Chinese labels (including Achievements, Ranked Level checkbox, Win Rate and unresolved rank/difficulty terms) and seven English clipping/wrapping issues. An [exact-string read-only scanner](tools/legacy-installers/v114/nzqq_character_info_residual_scan_v114.py) and [structured candidates](translations/ui-character-info-residual-candidates-v114.json) are included. **No new patch was applied; continue collecting screenshots in the same game session.**
-
-## v115 — Live Mutation QA after v108
-
-The [v115 Mutation screenshot audit](translations/releases/v115-mutation-post-v108-live-audit.md) documents live **Talent Gear** and **Mutant Setup** results after v108. The mode restriction translated correctly, while the two tabs (`Talent Gea`, `Mutant Set`), human passive-slot sentence, mutant names/abilities, `Not` ownership overlays and card text are still clipped or mixed-language. [Machine-readable issues](translations/ui-mutation-live-residual-candidates-v115.json) and a [read-only source scanner](tools/legacy-installers/v115/nzqq_mutation_post_v108_scan_v115.py) are included. No v115 game change; collect Imprint screenshots during the same session.
-
-## v116 — Imprint five-tab post-v108 QA
-
-The [v116 live Imprint review](translations/releases/v116-imprint-post-v108-live-audit.md) verifies existing `Claim`, `Level Up`, `View Details`, `Create Dye`, `All Auras` and other translations on five screenshots. It identifies clipped top tabs (`Imprint | Collection | Epic | Weapon | Imprint`), help and progress captions, a remaining Chinese `敬请期待！` placeholder, and Chinese text baked into Epic Collection artwork. [Structured findings](translations/ui-imprint-live-residual-candidates-v116.json) and a [read-only post-v108 source scanner](tools/legacy-installers/v116/nzqq_imprint_post_v108_scan_v116.py) are included. **No additional game changes.** Finish screenshot QA before a single new guarded batch patch.
-
-## v117 — Live Military Rank Chart QA
-
-The [v117 six-screen rank chart audit](translations/releases/v117-rank-chart-post-v108-live-audit.md) verifies v108's `Military Ranks` title but documents unresolved `undefined`/placeholder tier tabs, `RANK RANK`, title overlap, Chinese rank-card and rebirth-medal names, and clipped rebirth instructions. The [read-only rank source scanner](tools/legacy-installers/v117/nzqq_rank_source_and_tabs_v117.py) located **100 matching RankName entries for levels 1–100** in F4-encrypted `Config/DefaultRankData.ini`. A [text-only 100-level English candidate glossary](translations/ui-rank-levels-1-to-100-candidates-v117.json) is provided with compact card label variants. **Translation names are proposals, not officially or in-game verified. No game file was modified.**
-
-## v116 — Imprint live QA after v108
-
-[Imprint v116 screenshot and read-only source audit](translations/releases/v116-imprint-live-post-v108-audit.md) verifies working Imprint XP, Collection, Epic and Aura translations, and documents untranslated **Chinese Help paragraphs**, the Collection `敬请期待` placeholder, Chinese artwork inside Epic orbs and clipped `Imprint XP` / `Imprint Aura` tabs. The [structured findings](translations/ui-imprint-post-v108-residual-candidates-v116.json) and [read-only source scanner](tools/legacy-installers/v116/nzqq_imprint_readonly_scan_v116.py) verify installed source hashes and distinguish Help text matches from the Collection placeholder. **All five tabs now captured, including Weapon Dye; no game files changed.** The Military Rank Chart is separately audited in v117; next live check is the v111 Armory weapon-hover tooltip.
-
-## v118 — Live v111 Armory tooltip QA
-
-The [v118 Armory hover screenshot audit](translations/releases/v118-armory-v111-live-qa.md) confirms **five of six** installed v111 short stat labels render in English (`PW`, `AC`, `MB`, `ST`, `AM`), but **Fire Rate appears incorrectly as `射R` instead of `FR`**. A [read-only installed-v111 vs original-backup comparison](tools/legacy-installers/v118/nzqq_v118_speed_provenance_readonly.py) verifies both patched SpeedLabel sources contain `FR`, so the displayed mixed-language label requires runtime/font tracing, not another blind source replacement. [Structured findings](translations/ui-armory-v111-live-qa-v118.json) also cover Chinese `背包` loadout badges and clipped Armory buttons. **No game files changed; no v118 installer.**
-
-## v119 — Post-v108 verified UI short-label installer
-
-The [v119 reversible UI-fit patch](tools/legacy-installers/v119/nzqq_ui_fit_patch_v119.py) includes **19 exact guarded edits** across three *already-v108-patched* UI UPKs. It prepares shorter Mutation tabs, Character Info labels, the Military Rank Chart subtitle, and Imprint tabs. The [Windows launcher](tools/legacy-installers/v119/Run_NZQQ_v119.cmd), [six synthetic safety tests](tools/legacy-installers/v119/test_nzqq_ui_fit_v119.py) and [full installation/restore notes](translations/releases/v119-post-v108-ui-fit-installer.md) are included. **Read-only scan passed on the real client; v119 was NOT installed while TGame.exe was running.** The script blocks install with the game open. **Restore v119 before restoring v108.** v111 and v112 are untouched; dynamic Skills/Mutation/Rank names, Imprint artwork and `射R` are still unresolved.
-
-## v120 — Specific Skills Standard Heroine text
-
-[v120](translations/releases/v120-skill-standard-heroine-f4-localization.md) isolates the remaining overflowing `Transform into Female Hero (Standard Edition)` Skills label to the encrypted `TGATD4Game.cht` `ChangeToFemaleHeroLowVersionBuffTips` field, **not** the v112 item-name catalog. A separate, reversible [v120 localization script](tools/legacy-installers/v120/nzqq_skill_standard_hero_v120.py) proposes `Heroine (Std.)`. Exact installed source scan and seven synthetic tests passed; game remains unchanged. The field may be reused by other screens. This is intended for the next combined install alongside v119, not a separate restart.
-
-## v121 — One-run install of v119 and v120
-
-Use the [v121 combined launcher](tools/legacy-installers/v121/nzqq_apply_remaining_once_v121.py) or [Windows CMD menu](tools/legacy-installers/v121/Run_NZQQ_All_v121.cmd) to apply **19 post-v108 UI short-label fixes** plus the **one `Heroine (Std.)` v120 CHT localization fix** in one game-closed batch. The [release notes](translations/releases/v121-one-login-batch-v119-v120.md) explain preflight, full backups, rollback and limits. It leaves previously installed v108/v111/v112 intact and does not fix unverified dynamic text or art. **Both source scans and five synthetic batch tests passed; not installed while game is running.**
-
-## v122 — Post-v112 Standard Heroine item-name correction
-
-A new live **Skills page 3/6** screenshot after v121 showed the `Transform into Female Hero (Standard...)` card still overflowing: **v120 localized a buff tip, not its shared item name**. The [v122 source investigation and installation guide](translations/releases/v122-standard-heroine-item-name-followup.md) pinpoints the remaining text to the exact post-v112 `DefaultItemLibrary.ini` `ItemChineseName` for **item ID 101870 / icon 3001511**, which is the source field that successfully fixed other skill cards in v112. The [guarded installer](tools/legacy-installers/v122/nzqq_skills_standard_hero_item_v122.py) changes only this item name to `Heroine (Std.)` and has a [Windows launcher](tools/legacy-installers/v122/Run_NZQQ_v122.cmd) and [eight synthetic tests](tools/legacy-installers/v122/test_nzqq_skills_standard_hero_item_v122.py). The read-only real-client scan passes. **Not yet applied or visually verified; requires TGame.exe closed. Restore v122 before v112.**
-
-## v123 — Mutation post-v119 live QA
-
-The [v123 screenshot audit](translations/releases/v123-mutation-post-v119-live-qa.md) confirms **both v119 Mutation subtabs are visually fixed**: `Talents` and `Mutants` render without clipping. Remaining mixed-language strings, dynamic human passive text, Chinese character/ability labels, narrow mutant-card strips and `Not` overlays are recorded in [structured findings](translations/ui-mutation-post-v119-qa-v123.json). A [read-only source scanner](tools/legacy-installers/v123/nzqq_mutation_post_v119_scan_v123.py) compares the installed package hashes; `Can Equip` is near the Mutation `SkillInfoTxt` script, but active formatter has not been proven. **No v123 game files changed; continue checking Character Info and Imprint in the same login.**
-
-## v124 — Character Information PvP post-v119 live QA
-
-The [v124 PvP screenshot audit](translations/releases/v124-character-info-post-v119-live-qa.md) confirms **all seven targeted v119 Character Information labels** render clearly (`Hide Clan`, `Match Privacy`, `Ranked Lv.`, `Versus`, `Rank Stats`, `New Rank`, `Win %`). [Structured findings](translations/ui-character-info-post-v119-qa-v124.json) track remaining `成就`, Chinese dynamic rank titles and vertically wrapped Classic/Zombie/All navigation. The running-client `v119 --scan` confirms all three patched UI packages are installed. **No new game files changed.** Next check: Imprint Growth/Auras header labels in the same login.
-
-## v125 — Imprint post-v119 navigation QA
-
-The [v125 in-game verification](translations/releases/v125-imprint-post-v119-live-qa.md) confirms all five Imprint tabs now fit as `Growth / Collection / Epic / Dye / Auras`, and the upper-right `Help` label is no longer clipped after v119. The [structured checklist](translations/ui-imprint-post-v119-qa-v125.json) keeps previously documented Chinese Help paragraphs, Collection `敬请期待` and Epic artwork as remaining work. **No game files modified; v122 remains unapplied.**
-
-## v126 — Military Rank Chart post-v119 live QA
-
-The [v126 rank-chart screenshot audit](translations/releases/v126-rank-chart-post-v119-live-qa.md) shows v119's `RANK RANK` replacement now renders as **`RankInfo` without a visible space**, while the modal `Military Ranks` heading still overlaps the underlying `Char. Info` title. The first tab is clipped, **five tabs display `undefined`**, and rank cards 1–20 remain Chinese. The [structured issue list](translations/ui-rank-chart-post-v119-qa-v126.json) reuses the existing v117 six-page rank-data audit and short category candidates (`1–20` … `Rebirth`); no globally unsafe `undefined` patch was made. **Audit only; no game files changed.**
-
-## v127 — Optional 100-rank short English catalog
-
-The [v127 optional rank-name installer](tools/legacy-installers/v127/nzqq_rank_names_optional_v127.py) translates exactly **100 `RankName` values** in the original, F4 encrypted `DefaultRankData.ini` file, with a reviewable [short-name mapping](translations/ui-rank-name-short-mapping-v127.json) (all 6–16 ASCII characters). See the [release and source trace](translations/releases/v127-optional-rank-names.md), [nine synthetic tests](tools/legacy-installers/v127/test_nzqq_rank_names_optional_v127.py), and [Windows launcher](tools/legacy-installers/v127/Run_NZQQ_v127.cmd). The installed rank catalog passed a read-only exact-source scan, **but v127 has not been applied to the game**; terminology and runtime rendering are provisional. Shared rank titles elsewhere may change. The six `undefined` rank-chart tabs and title overlap remain separate UI-binding/layout issues.
-
-## v128 — Optional one-login Skills + rank-name translation batch
-
-The [v128 one-run launcher](tools/legacy-installers/v128/nzqq_apply_next_once_v128.py) stages two **not-yet-installed** translation corrections: v122's remaining Skills `Heroine (Std.)` item name and v127's optional 100 short English rank names. Read the [v128 release notes](translations/releases/v128-next-single-login-batch.md), [batch safety tests](tools/legacy-installers/v128/test_nzqq_apply_next_once_v128.py) and [Windows menu](tools/legacy-installers/v128/Run_NZQQ_Next_v128.cmd). Both real-client `--scan` checks and all five synthetic batch tests pass; real Apply refuses to run while TGame.exe is open. **Provisional rank names may affect other UI; `undefined` rank tabs and layout remain unresolved. No game files were modified by v128.**
-
-## v129 — v128 Skills and rank-name live validation
-
-Two [in-game screenshots](translations/releases/v129-v128-live-qa-skills-ranks.md) confirm that **v122's `Heroine (Std.)` label now fits** on Skills 3/6 and **v127's English rank names render without clipping for levels 1–20**. Both installed patch hashes pass a read-only v128 scan. The [structured audit](translations/ui-post-v128-live-verification-v129.json) tracks the remaining five `undefined` rank tabs, clipped first tab, overlapping modal header, and `RankInfo` spacing. Rank names beyond level 20 and official terminology remain unverified visually. **No new game changes or installer.**
-
-## v130–v139 translation workstream (October 2026)
-
-The [v130–v139 pull requests](https://github.com/armangido/Ni-Zhan-Translations/pulls?q=is%3Apr+is%3Amerged) contain source-only scripts, independent verification and in-game screenshot QA for Rank Chart, Rebirth ranks, Friends, Members, Prep, Gifts and Battle Pass. **Merging source into GitHub does not install or validate a patch on a game client.** These scripts are source-hash guarded and may apply only to precisely matching client files; the later scripts incorporate user-specific installed states. Backups and the user's custom `UTGame.u` must be preserved.
-
-| Workstream | Latest observed state |
-| --- | --- |
-| **v130 Rank Chart** | Installed and SHA-verified; earlier rank-tab fixes visible, with remaining modal/layout details not fully re-tested |
-| **v131 Rebirth names** | Source-only candidate and installer committed; **not installed or visually tested** |
-| **v132–v137 Friends / Members** | **Members** fully visible; Friends `Act.`/`View` and name spacing verified by user screenshots; `Mk` heading still clipped |
-| **v138 Friends Settings** | **Setup** and **Alerts** confirmed readable in the user's screenshots; privacy caption translations visible |
-| **v134–v138 Prep / Gifts** | **Not resolved:** all six Prep category tabs and Gifts Received/Sent remain Chinese in the latest screenshots even after the prior experimental patches; further runtime-source tracing required |
-| **v139 Battle Pass** | Dedicated Battle Pass UI package and one encrypted config line installed with verified backups and protected custom native file; **awaiting live screenshot and functional QA**. The separate `Free` reward lane was intentionally left untranslated |
-
-The source audit and QA details are recorded in [v130](translations/releases/v130-rankclass-binding-source-audit.md), [v131](translations/releases/v131-rebirth-rank-names-offline-audit.md), [v137](translations/releases/v137-members-button-padding-and-bundle.md), [v138](translations/releases/v138-menu-config-and-friends-heading-audit.md) and [v139](translations/releases/v139-dedicated-battlepass-offline-audit.md). **Do not reapply** a prior release on a newer installed client merely because its source is merged. Before any new installation or rollback, close the game and launcher, use the exact version-matching preflight, preserve all independent backup directories and test visually.
-
-## Old TGame (Win32) English translation
-
-The older 32-bit TGame client has its **own** source-only translation workstream, separate
-from the WeGame/x64 client and its F4 patches. See
-[old TGame v1 translation data](translations/old_tgame_32bit/v1.json),
-[compatibility and coverage notes](translations/old_tgame_32bit/README.md)
-and the [guarded export tool](tools/old-tgame/translate_old_tgame_v1.py).
-
-The first pass provides 112 button labels and 182 localization phrases from four
-verified old-client F3 files. The export tool generates translated **plaintext staging**
-only; F3 repacking and in-game verification are still pending. Do not install the
-new client's patchers against the old TGame.
+- glossary/: reusable exact-source translations, separated into catalog, items and UI.
+- overrides/bindings.json: explicit file/section/key/occurrence/source selectors. Overrides take precedence.
+- overrides/review-candidates.json: historical context-dependent UI proposals; not automatically applied.
+- overrides/localization-candidates.json: supplemental v141-v151 CHT candidates, keyed by exact file, section, key and original phrase; never activated automatically.
+- versions/vNNN/manifest.json: generated resource inventories containing only paths, sizes, format labels and SHA-256 hashes.
+- reports/: migration conflicts, format review and inventory summaries.
+- tools/nzqq_tr.py: unified CLI, using the Python standard library (Python 3.10+).
+- tools/nzqq_decrypt_f4_ini.py: preserved standalone read-only F4 INI exporter; not invoked automatically by nzqq_tr.py.
+- archive/v154/: immutable historical data and documentation. Do not edit or regenerate from this directory in everyday workflows.
+- archive/v154-supplemental/: mapping-only records from unmerged historical translation branches; pinned source commits and hashes in reports/supplemental-history.json.
+
+## Inventory a version
+
+Run the scanner on the machine holding the installed client. This is read-only:
+
+    python tools/nzqq_tr.py scan --game-dir "<TGame directory>" --version v155
+    python tools/nzqq_tr.py verify --game-dir "<TGame directory>" --version v155
+
+The manifest covers Config, Localization and CookedPC/UI resources matching supported inventory extensions. Binary UI labels are based on extensions; inventory is not a structural parser. F4 container identification uses its observed header. Never infer codec compatibility from a header.
+
+## Translate a plaintext JSON localization exchange
+
+If the localization exporter provides text separately from the installed assets, convert it to an exchange document:
+
+    {"version":"v155","entries":[{"id":"ui.cancel","source":"取消"}]}
+
+An entry can optionally supply all four context fields: file, section, key and occurrence. Entry IDs must be unique. Historical candidates that differ from the general glossary are reported for review, never silently adopted.
+
+    python tools/nzqq_tr.py catalog --input local/v155-source.json --version v155 --output local/v155-translated.json
+    python tools/nzqq_tr.py catalog --input local/v155-source.json --version v155 --output local/v155-todo.json --todo-only
+
+The results distinguish covered, missing, review, review_historical_context and not_chinese rows. The JSON exchange recognizes exact reviewed numeric equivalences in overrides/content-reviewed-numbers.json (for example, translated dates and Chinese numerals); approval is limited to the exact source and English pair and does not relax the INI writer. Literal percent signs and named and positional format tokens are checked. A recognized ItemText-only JSON list may be accepted only when every non-label field and its original serialized structure remain unchanged. Only covered rows receive an English value; flagged rows carry suggestions for review. Reviewed numeric equivalences carry an explicit validation marker. Unresolved context-dependent strings are documented in reports/catalog-context-holds.json, with the evidence required before acceptance. These are not automatically translated. Input SHA-256 is recorded. No resource container is rewritten. Keep exchanged source strings and resulting working documents outside Git.
+
+## Verified F4 exporter (read-only v155 Linux copy)
+
+The preserved tools/nzqq_decrypt_f4_ini.py is a byte-for-byte copy of the
+prior local utility from af decrypt. Its F4 reader uses a fixed game key,
+AES-128 and zlib: removing the four F4 header bytes alone does **not** produce
+text. The original utility exports individual .ini files only. A separate
+tools/export_f4_localizations.py wrapper also handles .cht, .int, and .loc
+inside Config/ and Localization/. It verifies the original TGame hashes
+against versions/v155/manifest.json, decodes to a separate directory,
+verifies written bytes and records malformed F4 inputs. **Neither tool
+writes to the client installation.**
+
+For a fresh export on the Linux server, choose a *new empty* private
+destination; /local/ is Git-ignored:
+
+    SRC="/mnt/media/NiZhan155Version/逆战"
+    OUT="local/v155-export-new"
+    python tools/export_f4_localizations.py --source "$SRC/TGame" --output "$OUT/TGame" --reference-manifest versions/v155/manifest.json
+    python tools/export_f4_localizations.py --source "$SRC/Engine" --output "$OUT/Engine" --reference-manifest versions/v155/engine-f4-source-manifest.json
+
+The standalone exporter writes beside the script unless --output is given.
+Always specify a private destination and never commit decrypted contents.
+
+Scan the **separate plaintext export** instead of the protected source:
+
+    python tools/nzqq_tr.py scan --game-dir "$OUT/TGame" --version v155 --manifest "$OUT/TGame-manifest.json"
+    python tools/nzqq_tr.py verify --game-dir "$OUT/TGame" --version v155 --manifest "$OUT/TGame-manifest.json"
+    python tools/nzqq_tr.py extract --game-dir "$OUT/TGame" --version v155 --manifest "$OUT/TGame-manifest.json" --output "$OUT/TGame-extracted.json"
+    python tools/nzqq_tr.py diff --game-dir "$OUT/TGame" --version v155 --manifest "$OUT/TGame-manifest.json" --output "$OUT/TGame-diff.json"
+
+To find Chinese text inside compound item and gameplay records without
+guessing at a writer, build a **read-only field inventory** and
+deduplicated review queue:
+
+    python tools/audit_structured_strings.py --export-root "$OUT/TGame" --extracted "$OUT/TGame-extracted.json" --output "$OUT/TGame-structured-candidates.json"
+    python tools/build_v155_review_queue.py --simple "$OUT/TGame-extracted.json" --structured "$OUT/TGame-structured-candidates.json" --output "$OUT/TGame-review-queue.json" --ui-output "$OUT/TGame-ui-review-queue.json"
+
+An eligible subset of simple INI values can be staged separately. An opt-in
+writer also handles two reviewed text fields in one exact mission-record
+schema; all other compound structures, unknown encodings and binary UI assets
+remain untouched. A candidate-only suggestion is not approval to replace it.
+
+Use `stage --reviewed-all` to enable every currently reviewed structured field
+scope with one switch. The explicit switches remain available to reproduce
+older staged modes. This affects private staging only.
+
+## Verified private F4 re-encoding (not installed)
+
+The separate tools/nzqq_f4_codec.py implements deterministic F4 encoding
+with the original size prefix, zlib level 6, zero block padding, and AES-128.
+All **405 successfully decoded source files** (382 TGame, 23 Engine)
+re-encoded byte-for-byte identically. The original preserved decoder remains
+unchanged.
+
+Reviewed simple INI replacements and the explicitly enabled mission-field
+stage can be packed by
+tools/pack_private_f4.py. It verifies all source/export/staging hashes,
+recomputes each plaintext edit from the accepted glossary, confirms the
+unchanged source F4 roundtrip, and reopens each private encrypted output.
+The output must be a *new empty directory*, not the game installation. The
+private encoding command currently requires OpenSSL on Linux/macOS.
+
+The opt-in `--reviewed-talent-fields` stage additionally translates only the
+approved `nTalentDescription` values in the observed `TGMassacreTalentList`
+schema. It requires the preceding mission, rank, skill, extra mission, and pet
+options. The packer reproduces this as structured mode `reviewed_ui_fields_v7`;
+the default stage and prior structured modes remain unchanged.
+The additional `--reviewed-more-talent-fields` option selects the separately
+reviewed batch 50 allowlist and structured mode `reviewed_ui_fields_v8`.
+`--reviewed-trap-fields` adds approved trap upgrade descriptions in the two
+observed `TGATDGrowSystemDataArray` layouts as structured mode
+`reviewed_ui_fields_v9`.
+`--reviewed-more-trap-fields` adds separately approved descriptions and names
+for those layouts under structured mode `reviewed_ui_fields_v10`.
+`--reviewed-extra-mission-fields` adds the batch 53 mission allowlist as
+structured mode `reviewed_ui_fields_v11`.
+`--reviewed-season-fields` adds approved season task descriptions as mode
+`reviewed_ui_fields_v12`, preserving their `valueN` substitution identifiers.
+`--reviewed-more-season-fields` adds a separate allowlist of existing reviewed
+season descriptions as mode `reviewed_ui_fields_v13`.
+`--reviewed-extra-talent-fields` adds further approved talent descriptions as
+mode `reviewed_ui_fields_v14`.
+`--reviewed-extra-trap-fields` adds existing reviewed trap names and
+descriptions as mode `reviewed_ui_fields_v15`.
+`--reviewed-latest-mission-fields` adds existing reviewed mission text as mode
+`reviewed_ui_fields_v16`.
+`--reviewed-extra-skill-fields` adds existing reviewed skill and pet descriptions
+as mode `reviewed_ui_fields_v17`.
+`--reviewed-latest-skill-fields` adds the batch 60 description allowlist as mode
+`reviewed_ui_fields_v18`.
+`--reviewed-item-fields` adds exact v154-reviewed item names and descriptions
+in recognized `ItemDatas` layouts as mode `reviewed_ui_fields_v19`. It changes
+only `ItemChineseName` and `Description`; identifiers and other fields remain
+intact. `--reviewed-all` selects this mode as well.
+`--reviewed-more-item-fields` adds reviewed v155 item names as mode
+`reviewed_ui_fields_v20` and is included in `--reviewed-all`.
+`--reviewed-context-item-fields` adds exact v154 item-specific names that differ
+from general glossary meanings as mode `reviewed_ui_fields_v21`.
+`--reviewed-extra-item-fields` adds further matching reviewed item names and
+descriptions as mode `reviewed_ui_fields_v22`.
+`--reviewed-latest-item-fields` adds reviewed v155 item descriptions as mode
+`reviewed_ui_fields_v23`.
+`--reviewed-next-item-fields` adds batch 66 descriptions as mode
+`reviewed_ui_fields_v24`.
+`--reviewed-next-item-names` adds batch 67 names as mode
+`reviewed_ui_fields_v25`.
+`--reviewed-more-item-names` adds batch 68 names as mode
+`reviewed_ui_fields_v26`.
+`--reviewed-more-item-descriptions` adds batch 69 descriptions as mode
+`reviewed_ui_fields_v27`.
+`--reviewed-latest-item-descriptions` adds batch 70 descriptions as mode
+`reviewed_ui_fields_v28`.
+`--reviewed-rank-reward-fields` adds the reviewed rank reward messages as
+`reviewed_ui_fields_v29`.
+`--reviewed-extra-item-descriptions` adds batch 73 descriptions as mode
+`reviewed_ui_fields_v30`.
+`--reviewed-final-item-descriptions` adds batch 74 descriptions as mode
+`reviewed_ui_fields_v31`.
+`--reviewed-shield-help-fields` adds reviewed elemental shield help as mode
+`reviewed_ui_fields_v32`.
+`--reviewed-additional-item-descriptions` adds batch 77 descriptions as mode
+`reviewed_ui_fields_v33`.
+`--reviewed-later-item-descriptions` adds batch 78 descriptions as mode
+`reviewed_ui_fields_v34`.
+`--reviewed-next-item-descriptions` adds batch 79 descriptions as mode
+`reviewed_ui_fields_v35`.
+`--reviewed-supplemental-item-descriptions` adds batch 80 descriptions as mode
+`reviewed_ui_fields_v36`.
+`--reviewed-further-item-descriptions` adds batch 81 descriptions as mode
+`reviewed_ui_fields_v37`.
+`--reviewed-card-display-fields` adds reviewed main-city card text as mode
+`reviewed_ui_fields_v38`.
+`--reviewed-season-store-fields` adds reviewed season-store descriptions as
+`reviewed_ui_fields_v39`.
+`--reviewed-commodity-descriptions` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v40`.
+`--reviewed-item-labels` adds reviewed mode and experience labels as
+`reviewed_ui_fields_v41`.
+`--reviewed-commodity-names` adds reviewed commodity names as
+`reviewed_ui_fields_v42`.
+`--reviewed-ranked-core-text` adds reviewed ranked mission and core stat text
+as `reviewed_ui_fields_v43`.
+`--reviewed-pet-skill-descriptions` adds reviewed pet skills as
+`reviewed_ui_fields_v44`.
+`--reviewed-favor-descriptions` adds reviewed favor-reward descriptions as
+`reviewed_ui_fields_v45`.
+`--reviewed-hero-skill-descriptions` adds reviewed hero and device skills as
+`reviewed_ui_fields_v46`.
+`--reviewed-more-commodity-descriptions` adds reviewed battle-pass and voucher
+text as `reviewed_ui_fields_v47`.
+`--reviewed-guard-skill-descriptions` adds reviewed guard skills as
+`reviewed_ui_fields_v48`.
+`--reviewed-more-core-stats` adds reviewed core stat labels as
+`reviewed_ui_fields_v49`.
+`--reviewed-more-season-store-descriptions` adds reviewed season-store text
+as `reviewed_ui_fields_v50`.
+`--reviewed-extra-season-store-descriptions` adds further season-store text
+as `reviewed_ui_fields_v51`.
+`--reviewed-latest-season-store-descriptions` adds further reviewed store text
+as `reviewed_ui_fields_v52`.
+`--reviewed-next-season-store-descriptions` adds further season-store text
+as `reviewed_ui_fields_v53`.
+`--reviewed-more-item-mappings` adds further reviewed item names and descriptions
+as `reviewed_ui_fields_v54`.
+`--reviewed-context-item-descriptions` adds context-specific item descriptions
+as `reviewed_ui_fields_v55`.
+`--reviewed-latest-item-names` adds the remaining reviewed item names as
+`reviewed_ui_fields_v56`.
+`--reviewed-more-commodity-names` adds reviewed commodity names as
+`reviewed_ui_fields_v57`.
+`--reviewed-extra-commodity-descriptions` adds reviewed commodity text as
+`reviewed_ui_fields_v58`.
+`--reviewed-extra-commodity-names` adds reviewed commodity names as
+`reviewed_ui_fields_v59`.
+`--reviewed-latest-commodity-names` adds reviewed commodity names as
+`reviewed_ui_fields_v60`.
+`--reviewed-context-commodity-names` adds context-specific commodity names as
+`reviewed_ui_fields_v61`.
+`--reviewed-commodity-text` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v62`.
+`--reviewed-next-commodity-text` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v63`.
+`--reviewed-legacy-commodity-text` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v64`.
+`--reviewed-further-commodity-text` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v65`.
+`--reviewed-checked-commodity-text` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v66`.
+`--reviewed-extra-review-commodity-text` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v67`.
+`--reviewed-final-review-commodity-text` adds reviewed commodity descriptions as
+`reviewed_ui_fields_v68`.
+`--reviewed-context-review-commodity-text` adds context-corrected commodity descriptions as
+`reviewed_ui_fields_v69`.
+`--reviewed-consistent-review-commodity-text` adds consistent commodity descriptions as
+`reviewed_ui_fields_v70`.
+`--reviewed-refined-review-commodity-text` adds refined commodity descriptions as
+`reviewed_ui_fields_v71`.
+`--reviewed-format-review-commodity-text` adds format-correct commodity descriptions as
+`reviewed_ui_fields_v72`.
+`--reviewed-restored-review-commodity-text` adds restored commodity descriptions as
+`reviewed_ui_fields_v73`.
+`--reviewed-complete-review-commodity-text` adds the remaining reviewed commodity descriptions as
+`reviewed_ui_fields_v74`.
+`--reviewed-weapon-skin-fields` reuses reviewed item translations for strictly validated weapon-skin display fields as
+`reviewed_ui_fields_v75`.
+`--reviewed-extra-skin-fields` adds more reviewed skin names and descriptions as
+`reviewed_ui_fields_v76`.
+`--reviewed-final-skin-fields` adds the remaining reviewed skin descriptions as
+`reviewed_ui_fields_v77`.
+`--reviewed-commodity-acquisition` adds reviewed acquisition instructions as
+`reviewed_ui_fields_v78`.
+`--reviewed-more-commodity-acquisition` adds more reviewed acquisition instructions as
+`reviewed_ui_fields_v79`.
+`--reviewed-further-commodity-acquisition` adds more reviewed acquisition instructions as
+`reviewed_ui_fields_v80`.
+`--reviewed-final-commodity-acquisition` adds the remaining reviewed acquisition instructions as
+`reviewed_ui_fields_v81`.
+`--reviewed-season-entries` adds reviewed season-entry descriptions as
+`reviewed_ui_fields_v82`.
+`--reviewed-more-season-entries` adds remaining reviewed season-entry descriptions as
+`reviewed_ui_fields_v83`.
+`--reviewed-collection-hints` adds reviewed collection hints as
+`reviewed_ui_fields_v84`.
+`--reviewed-fragment-hints` adds reviewed fragment-reward hints as
+`reviewed_ui_fields_v85`.
+`--reviewed-mecha-chip-descriptions` adds reviewed armor-chip descriptions as
+`reviewed_ui_fields_v86`.
+`--reviewed-more-mecha-chip-descriptions` adds remaining reviewed armor-chip descriptions as
+`reviewed_ui_fields_v87`.
+`--reviewed-mecha-chip-stats` adds reviewed armor-chip stat labels as
+`reviewed_ui_fields_v88`.
+`--reviewed-more-mecha-chip-stats` adds more reviewed armor-chip stat labels as
+`reviewed_ui_fields_v89`.
+`--reviewed-mecha-chip-names` reuses reviewed item names for armor chips as
+`reviewed_ui_fields_v90`.
+`--reviewed-season-book` adds reviewed nested season-book descriptions as
+`reviewed_ui_fields_v91`.
+`--reviewed-season-book-names` adds reviewed nested season-book display names as
+`reviewed_ui_fields_v92`.
+`--reviewed-mecha-word-labels` adds reviewed armor-chip reference labels as
+`reviewed_ui_fields_v93`.
+`--reviewed-mecha-word-descriptions` adds reviewed armor-chip reference explanations as
+`reviewed_ui_fields_v94`.
+`--reviewed-tactics-descriptions` adds reviewed tactical-card descriptions as
+`reviewed_ui_fields_v95`.
+`--reviewed-tactics-names` adds reviewed tactical-card names as
+`reviewed_ui_fields_v96`.
+`--reviewed-shop-suits` adds reviewed equipment-set descriptions as
+`reviewed_ui_fields_v97`.
+`--reviewed-more-shop-suits` adds remaining reviewed equipment-set descriptions as
+`reviewed_ui_fields_v98`.
+`--reviewed-endless-grow` adds reviewed Endless upgrade names and descriptions as
+`reviewed_ui_fields_v99`.
+`--reviewed-weapon-damage` adds reviewed weapon-damage descriptions as
+`reviewed_ui_fields_v100`.
+`--reviewed-legend-weapons` adds reviewed legendary-weapon names and source labels as
+`reviewed_ui_fields_v101`.
+`--reviewed-extra-legend-names` adds remaining reviewed legendary-weapon names as
+`reviewed_ui_fields_v102`.
+`--reviewed-legend-suits` adds reviewed legendary-set attributes as
+`reviewed_ui_fields_v103`.
+`--reviewed-more-legend-suits` adds more reviewed legendary-set effects as
+`reviewed_ui_fields_v104`.
+`--reviewed-further-legend-suits` adds reviewed fire and lightning set effects as
+`reviewed_ui_fields_v105`.
+`--reviewed-latest-legend-suits` adds reviewed light and ice set effects as
+`reviewed_ui_fields_v106`.
+`--reviewed-final-legend-suits` adds reviewed wind and special set effects as
+`reviewed_ui_fields_v107`.
+`--reviewed-legend-suit-names` adds reviewed legendary-set names as
+`reviewed_ui_fields_v108`.
+`--reviewed-talent-names` adds reviewed talent display names as
+`reviewed_ui_fields_v109`.
+`--reviewed-pet-skill-names` adds reviewed pet awakening skill names as
+`reviewed_ui_fields_v110`.
+`--reviewed-favor-levels` adds reviewed affection-stage and reward names as
+`reviewed_ui_fields_v111`.
+`--reviewed-favor-reward-descriptions` adds reviewed affection reward descriptions as
+`reviewed_ui_fields_v112`.
+`--reviewed-season-store-names` adds reviewed season-store names as
+`reviewed_ui_fields_v113`.
+`--reviewed-context-terms` aligns selected item and creature terminology as
+`reviewed_ui_fields_v114`.
+`--reviewed-final-skill-descriptions` adds reviewed talent and pet skill descriptions as
+`reviewed_ui_fields_v115`.
+`--reviewed-abyss-elements` adds reviewed Abyss elemental names and effects as
+`reviewed_ui_fields_v116`.
+`--reviewed-epic-collection` adds reviewed epic-collection item descriptions as
+`reviewed_ui_fields_v117`.
+`--reviewed-more-epic-collection` adds remaining reviewed epic-collection item descriptions as
+`reviewed_ui_fields_v118`.
+`--reviewed-epic-collection-headers` adds reviewed epic-collection names and summaries as
+`reviewed_ui_fields_v119`.
+`--reviewed-cosmetic-labels` adds reviewed dye and shop-set names as
+`reviewed_ui_fields_v120`.
+`--reviewed-boss-chests` adds reviewed boss and chest names as
+`reviewed_ui_fields_v121`.
+`--reviewed-more-boss-chests` adds more reviewed boss and chest names as
+`reviewed_ui_fields_v122`.
+`--reviewed-further-boss-chests` adds further reviewed boss and chest names as
+`reviewed_ui_fields_v123`.
+`--reviewed-final-boss-chests` adds reviewed remaining chest names and additional boss names as
+`reviewed_ui_fields_v124`.
+`--reviewed-key-bindings` adds reviewed key-binding descriptions as
+`reviewed_ui_fields_v125`.
+`--reviewed-skill-names` adds reviewed natural and massacre skill names as
+`reviewed_ui_fields_v126`.
+`--reviewed-storage` adds reviewed talent-storage names and descriptions as
+`reviewed_ui_fields_v127`.
+`--reviewed-more-storage` adds further reviewed talent-storage descriptions as
+`reviewed_ui_fields_v128`.
+`--reviewed-rank-names` adds reviewed rank display names as
+`reviewed_ui_fields_v129`.
+`--reviewed-upgrade-dialog` adds reviewed mech upgrade-dialog text as
+`reviewed_ui_fields_v130`.
+`--reviewed-suit-item-names` adds item-matched suit labels as
+`reviewed_ui_fields_v131`.
+`--reviewed-more-suit-item-names` adds further item-matched suit labels as
+`reviewed_ui_fields_v132`.
+`--reviewed-upgrade-item-names` adds item-matched upgrade labels as
+`reviewed_ui_fields_v133`.
+`--reviewed-first-win-names` adds item-matched first-win rewards as
+`reviewed_ui_fields_v134`.
+`--reviewed-more-first-win-names` adds whitespace-matched first-win rewards as
+`reviewed_ui_fields_v135`.
+`--reviewed-fragment-reward-names` adds item-matched fragment reward labels as
+`reviewed_ui_fields_v136`.
+`--reviewed-upgrade-paths` adds reviewed upgrade acquisition messages as
+`reviewed_ui_fields_v137`.
+`--reviewed-more-upgrade-paths` adds more reviewed upgrade messages as
+`reviewed_ui_fields_v138`.
+`--reviewed-first-win-labels` adds reviewed first-win mode and map labels as
+`reviewed_ui_fields_v139`.
+`--reviewed-more-first-win-labels` adds more first-win map labels as
+`reviewed_ui_fields_v140`.
+`--reviewed-further-first-win-names` adds contextual first-win reward names as
+`reviewed_ui_fields_v141`.
+`--reviewed-battle-pass-tasks` adds reviewed battle-pass task descriptions as
+`reviewed_ui_fields_v142`.
+`--reviewed-season-talents` adds reviewed season talent text as
+`reviewed_ui_fields_v143`.
+`--reviewed-more-season-talents` adds further reviewed season talent text as
+`reviewed_ui_fields_v144`.
+`--reviewed-weapon-cards` adds reviewed weapon-card names and effects as
+`reviewed_ui_fields_v145`.
+`--reviewed-weapon-labels` adds inheritance effects and Endless weapon labels as
+`reviewed_ui_fields_v146`.
+`--reviewed-emotes` adds reviewed emote group and item labels as
+`reviewed_ui_fields_v147`.
+`--reviewed-abyss-boss-names` adds reviewed Abyss boss labels as
+`reviewed_ui_fields_v148`.
+`--reviewed-help-labels` adds reviewed help-page headings as
+`reviewed_ui_fields_v149`.
+`--reviewed-heaven-rewards` adds reviewed Heaven Gate reward labels as
+`reviewed_ui_fields_v150`.
+`--reviewed-shop-categories` adds reviewed shop category labels as
+`reviewed_ui_fields_v151`.
+`--reviewed-weapon-handbook` adds reviewed weapon-handbook labels as
+`reviewed_ui_fields_v152`.
+
+Once the plaintext staging tree has been generated separately:
+
+    python tools/pack_private_f4.py --source-root "$SRC/TGame" --export-root "$OUT/TGame" --staged-root local/v155-staged/TGame --reference-manifest versions/v155/manifest.json --output-root local/v155-private-F4/TGame --verify-all-originals
+
+The actual verified private output on the Linux server is under
+local/v155-f4-private-packed-reviewed-full-20261127/, with 137 TGame files and four
+Engine files. These files have **NOT** been installed or gameplay-tested.
+The packer neither writes nor attempts to apply to a Windows client.
+Do not treat this test package as a release or as proof that an updated
+live client will accept modified localization files.
+
+## v155 source-to-English drafts: all 19,757 queued entries
+
+**Complete first-pass drafts, not complete production-quality translation.**
+The 2026-11-27 v155 source audit produced 19,757 distinct Chinese source
+strings needing new translations or existing-mapping reviews. All 19,757
+have a Chinese-to-English **machine-draft candidate** in:
+
+- drafts/v155-offline-mt-candidates.json — **all 19,757 source/draft pairs**,
+  with a state for each. This is mapping-only, not a decrypted game file.
+- drafts/v155-machine-structural-preview.json — 17,904 exact phrase pairs
+  that pass placeholder, value, and basic INI formatting checks, **not**
+  semantic translation QA. **This file is deliberately outside glossary/**,
+  so the game staging commands cannot adopt unreviewed machine English.
+- drafts/v155-mt-anomalies.json — 303 machine-draft source/target pairs with
+  additional semantic-risk signals, such as several distinct Chinese sources
+  collapsing to the same English text.
+- reports/v155-offline-mt-status.json and reports/v155-mt-quality.json —
+  machine/model fingerprints, counts, structural review failures and other
+  metadata without game asset dumps.
+
+The first pass used an **offline Argos Chinese-English v1.9 model** and
+CTranslate2, with a second pass to preserve numeric values and ASCII
+identifiers. The model binaries and intermediate source segments live in
+ignored local/ and are **not published**. Reproducible scripts:
+tools/v155_offline_draft.py, tools/reassemble_v155_offline.py,
+tools/v155_mt_fallback.py, tools/promote_v155_machine_draft.py, and
+tools/audit_v155_machine_quality.py. These tools do not contact a remote
+translation API or modify the installed game.
+
+The *latest* source review has 941 entries covered by accepted glossary
+mappings, 17,904 additional **structurally valid machine drafts**, and 912
+held for formatting or existing-mapping review. Importantly, **a structurally
+valid translation may still be nonsense or mistranslate a proper name**.
+For example, the model confused some game terms and item names in spot
+checks. The 17,904 preview values are **not human reviewed and not
+approved for game installation**.
+
+As an additional **machine-draft-only** refinement,
+tools/v155_domain_terms.py uses exact Chinese source terms to revise 1,879
+candidates involving such game words as damage, fragments, Apocalypse,
+Hunting Grounds and Clan. The mapping-only delta is in
+drafts/v155-domain-terms-deltas.json and its metadata is in
+reports/v155-domain-terms.json. This does **not** change active glossary
+translations or claim that those 1,879 candidates have passed semantic QA.
+The complete adjusted draft remains private in
+local/v155-offline-mt/candidates-domain-normalized.json.
+
+A separate private NLLB-200 Distilled 600M model (INT8 CTranslate2) was
+used to independently cross-check **2,772 UI/localization source strings**.
+It is a noncommercial-licensed model (CC-BY-NC-4.0), and neither its weights
+nor its generated candidate translations are committed to this repository.
+The comparison script tools/v155_dual_draft_review.py found **2,087 pairs
+where both models preserve strict text structure**, but only 99 identical
+English outputs and 644 cases with low wording similarity. Model agreement
+is not human validation; these outputs remain private in
+local/v155-offline-nllb/. See reports/v155-dual-mt-ui-audit.json for aggregate
+source-hash and difference counts. To repeat the process, use the
+tools/v155_nllb_private_draft.py checkpointed offline runner with a separately
+obtained compatible model, then tools/reassemble_v155_offline.py with
+--model-name and tools/v155_dual_draft_review.py.
+
+Accepted, source-exact reviewed mappings remain in glossary/v155-reviewed.json
+and glossary/v155-composed-*.json. There are 343 directly reviewed new
+phrases and 756 conservative rules generated from already-reviewed item
+names (durations, levels, skin cards, fragments). Those additions reduce
+the outstanding **accepted-translation review queue to 18,816 unique**
+entries, including 280 existing historical translations that fail strict
+INI checks. This is distinct from the first-pass machine-draft count.
+
+The **earlier** reviewed-only, isolated F4 stage was stored at:
+local/v155-f4-private-packed-reviewed-full-20261127/. It contains 137
+TGame files with 30,341 safe simple INI replacements, plus four Engine
+files with 112 replacements. The original protected game installation and
+source files remain unchanged. No binary UI or compound record patching.
+
+To review source phrases by UI priority, start with the private
+local/v155-reviewed-full-20261127/TGame-ui-review-queue.json.
+Do not move machine draft files into glossary/ or distribute them as a
+finished English client without semantic and in-game visual verification.
+
+Earlier batch notes are preserved in [v155 review history](docs/v155-review-history.md);
+current work and verification are recorded in [PROGRESS-v155.md](PROGRESS-v155.md).
+
+## Translate authorized plaintext exports
+
+For a separate tree of legitimately exported plaintext localization resources:
+
+    python tools/nzqq_tr.py scan --game-dir "<export tree>" --version v155 --manifest local/export-manifest.json
+    python tools/nzqq_tr.py extract --game-dir "<export tree>" --version v155 --manifest local/export-manifest.json --output local/extracted.json
+    python tools/nzqq_tr.py diff --game-dir "<export tree>" --version v155 --manifest local/export-manifest.json --output local/todo.json
+    python tools/nzqq_tr.py stage --game-dir "<export tree>" --version v155 --manifest local/export-manifest.json --output local/staged
+
+Simple INI and localization values are processed losslessly, preserving encoding/BOM, line endings, key syntax, and surrounding whitespace. Ambiguous compound fields are not changed. Format tokens and number sequences must match exactly. Uncovered or flagged phrases require review. The diff includes an explicit skipped-resource list; an empty todo list is not evidence of complete coverage if files were skipped.
+
+To audit historical localization candidates against a newer plaintext export (this writes a review report, not active overrides):
+
+    python tools/bind_candidates.py --export-dir "<export tree>" --version v155 --manifest local/export-manifest.json --output local/candidate-bindings.json
+
+Candidates must match exactly one record and retain the formatting tokens. Review proposed bindings before adding any to overrides/bindings.json. Historical records were not necessarily accepted in-game.
+
+For an explicitly approved plaintext-only export tree, apply/restore support verified backups and hash checks. Do not use these operations to alter a live game client:
+
+    python tools/nzqq_tr.py apply --game-dir "<export tree>" --version v155 --manifest local/export-manifest.json --backup-dir backups/export-v155 --approve-plaintext-export
+    python tools/nzqq_tr.py verify --game-dir "<export tree>" --version v155 --manifest local/export-manifest.json --backup-dir backups/export-v155
+    python tools/nzqq_tr.py restore --game-dir "<export tree>" --version v155 --backup-dir backups/export-v155 --approve-plaintext-export
+
+Test the workflow with synthetic fixtures:
+
+    python -m unittest discover -s tests -v
+
+## Current v155 status
+
+The original v154 data is preserved under `archive/v154/` and by the
+`v154-final` tag. The v155 work is on `translation/v155-framework`; the
+installed client has not been modified.
+
+Of the original 19,757 distinct v155 review sources, 18,581 are accepted and
+1,176 remain for review, including 72 strict-format holds. This queue count
+is not a measure of visible in-game coverage. See
+`reports/v155-review-batch833-coverage.json` for the latest review count and
+[PROGRESS-v155.md](PROGRESS-v155.md) for current verification and package details.
+
+The latest offline package includes 229 TGame outputs and four Engine outputs;
+all 382 TGame originals were round-tripped during packing. The package is
+private, uninstalled and not tested in game. Binary
+UI extraction, remaining translations and in-game QA remain open; no v155
+release tag has been created. Historical checkpoints are preserved in
+[v155 review history](docs/v155-review-history.md).
+
+## Adding new translations
+
+Copy `tools/new_batch_template.json` to `translations/<version>/incoming/<batch>.json` and fill in entries: file, section, key, occurrence (default 1), the exact Chinese source and the English text, plus an optional note. Add `field` to replace only `Field="source"` inside a structured value. Entries are validated with the same format, numeric and placeholder checks as the glossary (`ini.valid`, `catalog.assess`); duplicates and conflicts with existing overrides are errors. Then run:
+
+    python tools/nzqq_tr.py stage --game-dir <export tree> --version v155 --output <empty dir> --all
+
+`--all` applies every reviewed override and every incoming file; with no incoming files it is byte-identical to `--reviewed-all` (tested). The ~160 `--reviewed-*` flags remain as deprecated aliases. When incoming entries were used, `staged-manifest.json` records their count and a SHA-256 of the exact entries. `tools/pack_private_f4.py` then reloads and validates the same incoming files (`--incoming-dir`, default `translations/<version>/incoming`), refuses to pack if they no longer match the manifest, and recomputes each staged file from overrides plus those entries; any edit not explained by them is rejected. Without incoming files the manifest and packer behave exactly as before.
+
+## Tracking, install and revert
+
+    python tools/nzqq_tr.py status --game-dir D --version v155 [--install-log BACKUPS]
+    python tools/nzqq_tr.py source-diff --old v155-extract.json --new v156-extract.json --output queue.json
+    python tools/nzqq_tr.py install --game-dir D --version v155 --package local/<packed> --backup-root BACKUPS [--apply]
+    python tools/nzqq_tr.py history --backup-root BACKUPS [--game-dir D]
+    python tools/nzqq_tr.py uninstall --game-dir D --backup-root BACKUPS [--stamp S] [--apply]
+
+`--package` may point at a whole packed directory holding `TGame/` and `Engine/`. Both parts are
+validated before anything is written; the Engine part installs into the client `Engine` folder
+(default: sibling of `--game-dir`, override with `--engine-dir`), is checked against
+`versions/<version>/engine-f4-source-manifest.json`, and its backups go to `<backup-root>/Engine`
+(TGame to `<backup-root>/TGame`). If the Engine part fails, the TGame part is rolled back.
+`uninstall` and `history` handle both parts automatically.
+
+Hashing is parallel (`--workers N`) and cached in `local/hash-cache-<version>.json` by size and
+modification time, so later runs only re-read changed files. Run once with `--save-baseline` to
+record every `.u`/`.upk` hash in `local/packages-baseline-<version>.json`; afterwards packages are
+reported as unchanged, changed-by-game, missing or new against that baseline.
+
+`status` is read-only and reports each file as unchanged, changed-by-game, ours-installed, new or missing (`.u`/`.upk` under CookedPC are tracked, never modified; files absent from the scanned manifest show as new, so rescan after a client update). `source-diff` lists added, removed and changed source strings between two extract/catalog exports, so only those enter review. `install` and `uninstall` are dry runs unless `--apply`. Install requires every target to match the manifest original (or an earlier install of ours), keeps originals and `install-log.json` under `BACKUPS/<UTC stamp>/` (outside the game dir), verifies written hashes and rolls back on failure. Uninstall restores a file only if it still has the installed hash and reports files the game has since patched.
+
+## Scanning packages and movies for Chinese text
+
+    python tools/nzqq_tr.py scan-packages --game-dir D --version v155 --output local/package-scan.json [--glob 'CookedPC/**/*.u']
+
+Strictly read-only (output must lie outside the game dir; keep it under `local/`, out of Git). Default globs: `CookedPC/**/*.u`, `CookedPC/**/*.upk`, `**/*.gfx`. Each string row has file/package, export (by byte range), tag type, character ID or tag index, offset, encoding, text and covered/missing against the glossary and overrides (exact match). The summary lists per-file counts and totals.
+
+Honest limits: UE3 headers are parsed best effort; compressed packages, packages without the UE3 tag, and truncated headers are reported `unreadable` with a reason and are not scanned. If the name or export table does not validate the file is `partial` (raw scan only, no export names). Strings inside exports come from a raw UTF-16LE/UTF-8/GB18030 scan, so the heuristics can give false positives or misses and do not decode serialized property structure. Scaleform movies (`.gfx`, or located inside packages by signature, CFX/CWS zlib supported) are read with `gfx_readonly`, including nested sprites: DefineEditText initial text, AS1/2 constant pools and pushes (DoAction/DoInitAction) and AVM2 constant pools (DoABC). DefineText/DefineText2 use glyph indices and are only counted; any other text is found by the raw scan (reported as tag `raw`, with offsets). Tag offsets are not available from the reader, so tag index and sprite path are reported instead.

@@ -1,0 +1,58 @@
+[
+  {
+    "english": "Red Skyrmion Two-Handed Sword - Melee",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "红色斯格明双手剑-近战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shackled Sin Blade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "罪枷之锋",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Corrosion - Chip lv3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "腐蚀-芯片lv3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Self-Repairing Magnetic Storm Tower - Star Annihilation War God Y",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自修复磁暴塔-湮星武神Y",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "While below full health, gain life steal once every 60 seconds, restoring $SkillValue$ of your maximum health.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "非满血状态来，你将能够每60秒获得一次吸血，恢复量为当前满血血量的$SkillValue$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shunwang users receive certain benefits when logging in!",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "顺网用户登陆有一定的好处哦!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shunwang Joint Operation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "顺网联运",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mystic Box Awakening",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "魔盒启元",
+    "source_occurrences_in_v155": 1
+  }
+]

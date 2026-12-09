@@ -1,0 +1,52 @@
+{
+  "batch16_skill_fields_staged": 25,
+  "batch28_skill_fields_staged": 322,
+  "byte_exact_original_roundtrips": 405,
+  "comparison_with_batch27": {
+    "changed_description_fields": 347,
+    "changed_files": 1,
+    "other_changes": 0
+  },
+  "mapping_batch16_sha256": "54293cd116df90fb59eb8d573d40ef83149f55933de75fae1eeb462117fc5b5a",
+  "mapping_batch28_sha256": "a141637a1337c9676e337ec0f66452176d7029dd38db6c53b929679af6808907",
+  "new_reviewed_skill_fields": 347,
+  "original_queue_accepted": 5483,
+  "original_queue_remaining": 14274,
+  "post_sync_verification": {
+    "copied_files_hash_checked": 400,
+    "packed_decoded_and_hashed": 198
+  },
+  "private_package_directory": "local/v155-f4-private-packed-batch29-20261127/",
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "simple_replacements": 122,
+      "total_replacements": 122
+    },
+    "TGame": {
+      "files": 194,
+      "simple_replacements": 39424,
+      "structured_mission_replacements": 270,
+      "structured_rank_replacements": 95,
+      "structured_skill_replacements": 347,
+      "total_replacements": 40136
+    }
+  },
+  "schema": 1,
+  "schema_rows_observed_and_matched": {
+    "SwallowAvatarMaps": 715,
+    "SwallowMiniPetMaps": 22,
+    "WingsPhagocytosisMap": 199
+  },
+  "scope": "private reviewed skill, mission, and rank fields plus simple INI, not installed",
+  "scope_limits": [
+    "Only explicitly approved descriptions in three observed exact schemas, plus restricted mission and rank fields, are eligible.",
+    "Other compound fields and binary UI resources remain untranslated.",
+    "Eight invalid F4 containers and two non-plaintext decoded files remain excluded.",
+    "No client files changed; in-game visual QA remains outstanding."
+  ],
+  "skill_writer_sha256": "5b47b61035dae22c33c2e7571064a5585797325a139bc748df02c1846671a419",
+  "structured_mode": "reviewed_ui_fields_v4",
+  "tests_passed": 85,
+  "version": "v155"
+}

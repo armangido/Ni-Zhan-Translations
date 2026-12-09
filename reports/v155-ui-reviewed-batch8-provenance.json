@@ -1,0 +1,737 @@
+[
+  {
+    "english": "6V6, 4 rounds (x2), switch sides",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "6V6，4回合(x2)，交换阵营",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6V6, 8 minutes of eliminations",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "6V6，8分钟杀敌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Solo Bounty】\\nYou are leaving your current room. Confirm?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【个人赏金赛】\\n正在退出所在房间，是否确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】\\nYou are leaving your current room. Confirm?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】\\n正在退出所在房间，是否确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 Create a team and make sure you are its leader before joining.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】加入战队精英赛请先建立一个小队并确认您是队长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 The clan match team is full at 5 members!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】加入战队赛成员已满5人！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 A team needs 5 members to start. Invite more members to form your team!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】加入战队赛成员需满5人，才能开始比赛，请继续邀请小队队员组建参赛小队！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 Contact your team leader to join the clan match.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】加入战队赛请联系您的小队队长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 Contact your team leader to join the clan match!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】加入战队赛请联系您的小队队长！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 Invite members to form a team before starting the match!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】开始比赛前请先邀请小队队员组建参赛小队！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 All team members must be ready before the match starts!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】开始比赛请所有队员准备完毕！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You are not ready, so you cannot cancel ready status!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】当前未处于准备状态，不能进行取消准备操作！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You are not currently matchmaking, so you cannot cancel matchmaking!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】当前未处于匹配状态，不能进行取消匹配操作！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 Other members are still in a match. You cannot start!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】当前还有其他成员正在比赛中，不能开始比赛！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You are not the team leader and cannot remove members!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】您不是战队小队队长，不能进行踢出队员操作！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You are not the team leader and cannot start a clan match!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】您不是战队小队队长，无法进行战队赛！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You are not the team leader and cannot send invitations!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】您不是战队小队队长，无法进行邀请！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You are not a clan member and cannot enter the clan match screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】您不是战队成员，不能进入战队赛界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You removed $NickName$ from the team!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】您已成功将$NickName$移出参赛小队！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 The team leader removed you from the team!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】您已被队长移出参赛小队！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You did not remove $NickName$ from the team!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】您未将$NickName$移出参赛小队！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 You have not joined a clan and cannot play clan matches!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】您还未加入战队，无法进行战队赛！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 The team leader removed $NickName$ from the team!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】成员$NickName$已被队长移出参赛小队！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 The clan match has already started.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】战队比赛已经开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 The server is full. Please try again later!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】服务器当前已满，请稍后再试！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 This member is not idle and cannot be removed!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】该小队成员非空闲状态，不能进行踢出！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 This member does not exist!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】该成员不存在！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 Create or join a clan team first!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】请先创建或加入某一战队小队！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Clan Elite】 Failed to leave the clan match screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【战队精英赛】退出战队赛界面失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ is already in a ranked team and cannot accept your invitation. Check whether they have left the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$已在排位组队中，无法接受您的邀请，请确认对方是否退出组队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ declined your invitation. Please select someone else!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$已拒绝您的邀请，请选择其他人！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ is suspended and cannot accept your invitation. Please select someone else!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$已被禁赛，无法接受您的邀请，请选择其他人！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ is ready or matchmaking and cannot be removed from the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$当前为准备或匹配状态，不能踢出组队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ is ready or matchmaking and cannot accept your invitation. Please select someone else!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$当前为准备或匹配状态，无法接受您的邀请，请选择其他人！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ is in a clan match, Fun Challenge or another event and cannot accept your invitation. Please select someone else!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$当前正处于战队赛、欢乐挑战赛等赛事中，无法接受您的邀请，请选择其他人！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ is in Bio World and cannot accept your invitation. Please select someone else!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$当前正处于生化世界中，无法接受您的邀请，请选择其他人！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ is in a game and cannot be removed from the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$正在游戏中，不能踢出组队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 $PlayerName$ is too low level to accept your invitation. Please select someone else!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】$PlayerName$等级过低，无法接受您的邀请，请选择其他人！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】\\n You are matchmaking. Please wait; the game starts once 10 players are matched.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】\\n 您已进入匹配，请耐心等待，一旦匹配成功10人，即可开始游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】\\nYour level is below $Rank$. You cannot enter ranked matches yet.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】\\n您当前等级未满$Rank$级，暂时不能参加排位赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】\\nYou are leaving your current room. Confirm?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】\\n正在退出所在房间，是否确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Ranked play is outside its daily opening hours.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】不在排位赛的每日开赛时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You cannot remove yourself from the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】不能对自己进行踢出操作",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Temporary team members cannot enter ranked matchmaking. Leave the temporary team first.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】临时小队队员无法进入排位赛匹配环节，请先退出临时小队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 There is no active ranked season. Please check when the next season begins!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】当前不在排位赛季内，请留意下届排位赛开启时间！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Ranked play is currently closed. Check its daily opening and closing times.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】当前不在排位赛时间段内，请留意排位赛每天开始及结束时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 A team member is in a game, so matchmaking cannot start. Leave the team and try again.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】当前有组队成员在游戏中，无法进行匹配，请先退出组队重新操作",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 There are currently no ranked team members.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】当前没有排位组队成员",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You have left too many ranked matches. Ranked play is temporarily suspended for you!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您在排位中退出次数过多，暂停使用排位赛！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are already in a ranked team and cannot invite others.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您已经在排位组队中，无法邀请其他人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are already in a ranked team. Leave it before accepting another invitation.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您已经在排位组队中，需先退出组队，才能接受他人的邀请",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are in ranked matchmaking and cannot accept a temporary team invitation.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您已进入排位赛匹配环节，无法同意临时小队的邀请",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are in ranked matchmaking and cannot follow a friend.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您已进入排位赛匹配环节，无法跟随好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are in ranked matchmaking and cannot invite friends.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您已进入排位赛匹配环节，无法邀请好友",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Your ranked team no longer exists. Matchmaking failed; returning to the ranked screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您所在的排位组队不存在，匹配失败，回到普通排位赛界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Your ranked team no longer exists. Failed to cancel matchmaking; returning to the ranked screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您所在的排位组队不存在，取消匹配失败，回到普通排位赛界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are ready and cannot leave the ranked team screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您现在为准备状态，不能退出排位赛组队界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are matchmaking and cannot leave the ranked screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您现在为匹配状态，不能退出排位赛界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are matchmaking and cannot leave the ranked team screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您现在为匹配状态，不能退出排位赛组队界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are entering a match and cannot leave the ranked team screen.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您现在正在进入比赛状态，不能退出排位赛组队界面",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You have no ranked match data. Play a match first.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您的排位赛数据为空，请先进行比赛。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Your level is too low to accept an invitation to a ranked team. Keep playing!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您的等级过低，无法接受邀请进行排位组队，请继续努力！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Your level is too low to form a ranked team. Keep playing!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您的等级过低，无法进行排位组队，请继续努力！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Your team members are not ready. Leave the team first if you want solo matchmaking!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】您的组队成员还未就位，若您想进入个人匹配，请先退出小组！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 No suitable opponents were found. Please try matchmaking again later.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】找不到合适的对手，请稍后重新匹配",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Team member 【$PlayerName$】 is suspended. Matchmaking failed; make sure no team member is suspended!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】排位组队成员【$PlayerName$】已被禁赛，匹配失败,请确认组队中无被禁赛成员！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 The season has ended. Please check when the next season starts.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】排位赛的赛季已结束，敬请关注下个赛季开始时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 This team is currently matchmaking. Failed to join the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】该组队当前正处于匹配状态，加入组队失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 This team is currently in a game. Failed to join the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】该组队当前正处于游戏中，加入组队失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Failed to leave matchmaking.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】退出比赛匹配失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Failed to invite $PlayerName$. Please select someone else!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】邀请$PlayerName$失败，请选择其他人！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 Failed to invite a player to the ranked team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】邀请他人进行排位组队失败",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Ranked】 You are invited to join a ranked team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【排位赛】邀请您加入排位赛组队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【New Ranked】\\nYou are leaving your current room. Confirm?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【新排位赛】\\n正在退出所在房间，是否确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Time-Gilded Memories】 You are invited to join the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【时光流金】邀请您加入队伍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Abyss Tower Defense】 You are invited to join the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【深渊塔防】邀请您加入队伍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Abyss Arena】 You are invited to join the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【深渊猎场】邀请您加入队伍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Abyss Secret Realm】 You are invited to join the team.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【深渊秘境】邀请您加入队伍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【System】 Your excellent results have earned you an invitation to ranked play.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【系统】您的优异成绩让我们忍不住邀请您参加排位赛了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "【Season】\\nYou are leaving your current room. Confirm?",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "【赛季】\\n正在退出所在房间，是否确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skill rating gained or lost in the previous ranked match",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "上一局排位赛中增加或减少的技术评估",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reflects a player's competitive skill. More matches give a more accurate rating.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "反映玩家的竞技水平，参加场数越多，越能真实反映实力。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complete <font color='#C72C05'> 5 </font> placement matches before entering ranked play.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "必须要完成<font color='#C72C05'> 5 </font>场评级赛才可以正式进行排位赛。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your current military rank is %lev%. Reach rank 40 to unlock this.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前军衔%lev%级别，需要军衔达到40级解锁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are ready and cannot change screens!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前处于准备状态，不能进行界面切换！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are already in ranked mode. There is no need to change screens!",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前已处于排位赛状态，无需进行页面跳转！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your combat level is being assessed.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前战斗等级正在评定中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your current ranked level is:$LevelName$\\nMaximum level reached",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前的排位赛等级为:$LevelName$\\n已满级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your current ranked level is:$LevelName$\\nComplete 5 placement matches to determine your rank and begin competing.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前的排位赛等级为:$LevelName$\\n请完成5场评级赛后确定排位等级再开始您的竞技之旅",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your current ranked level is:$LevelName$\\nYou need $Score$ more points to reach $LevelNextName$",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "您当前的排位赛等级为:$LevelName$\\n还要 $Score$ 分即可晋级 $LevelNextName$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A higher skill rating grants more combat power in the next match.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "技术评估越高，下局战力加分越多",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked (Season One)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "排位赛(第一赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked (Season Three)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "排位赛(第三赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked (Season Two)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "排位赛(第二赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked (Season Four)",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "排位赛(第四赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ranked voice chat is a temporary room for players on the same side. Starting a ranked match automatically leaves your previous voice room.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "排位赛语音是为同阵营玩家开设的临时语音房间。排位赛游戏开始会自动退出原语音房间。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Ladder: your credit score is too low to enter the match.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "新天梯赛, 因信用分不足, 无法参加比赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Ladder: you are suspended for leaving a match early.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "新天梯赛, 因逃跑惩罚, 处于禁赛期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shows the player's current rank; the TOP100 leaderboard updates each afternoon and early morning.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "显示玩家当前在排位中的排位；TOP100排行榜每天下午和凌晨更新",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Play at least <font color='#FFFF99'>10</font> matches per week to earn monthly vouchers. More matches grant more rewards.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "每周至少需要参加 <font color='#FFFF99'>10</font> 场才可以获得月券，场数越多奖励越多",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summary of each ranked match. The season resets at the start of each month, and combat power is reset to zero.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "每场排位赛成绩汇总。每月初赛季重置，战力会自动清零。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Placement match information",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "评级赛信息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ahead of <font color='#C72C05'>$RankRate$%</font> of players",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "超越<font color='#C72C05'>$RankRate$%</font>玩家",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "This mission must be attempted in matchmaking mode, so you will leave your current room.",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "需在匹配模式下挑战任务，因而会退出当前所在房间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "（The team skill score decreases by 30 for each member added）",
+    "method": "manual_exact_phrase",
+    "priority": "localization",
+    "source": "（每添加一名成员，小队技术分减30）",
+    "source_occurrences_in_v155": 1
+  }
+]

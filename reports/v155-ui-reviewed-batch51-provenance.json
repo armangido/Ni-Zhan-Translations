@@ -1,0 +1,436 @@
+[
+  {
+    "english": "Reduce missile reload time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "加快导弹装弹时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce laser blade charge time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "加快激光刀蓄能时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Upgrade to Molten Core Laser for greater power and a chance to stun enemies.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级为熔核激光威力更强力，且有一定几率击晕敌人。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire an ice projectile to freeze enemies. Shattering the ice before it melts causes explosion damage and slows enemies.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "发出冰弹冻住敌人。冰块融化前击碎冰块，将产生爆炸伤害并减速敌人。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire a powerful ion beam to damage enemies",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "发射超强离子束，对敌方造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire an extremely hot laser at enemies, with a chance to paralyze them.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "发射超高温激光攻击敌人，有一定概率使敌人陷入瘫痪。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire powerful electromagnetic energy at enemies, dealing damage over time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "发射超高电磁能量攻击敌方，对敌方造成持续伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire a lightning chain at enemies. Connect to a nearby Eye of the Storm to form an array and increase lightning chain power.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "发射闪电链攻击敌人，可与临近的暴风之眼连接成阵，提升闪电链威力。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire high-frequency missiles at airborne targets. Switch to manual control for more precise attacks.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "发射高频导弹攻击空中目标，可切换为手动操作，做更精确打击。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Connect to nearby resonance electrodes to form an electrical grid and deal more damage to enemies.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "可与相近的共振电极连接形成电网，对敌人造成更大的伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire a continuous beam at enemies.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "可以发射一条持续不间断的光线攻击敌人。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Launch self-destructing robots that track targets and explode.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "可以发射自爆机器人，机器人将跟踪目标并爆炸。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A trap that damages multiple targets and heals itself. Adjacent traps automatically combine.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "可以对多个目标造成伤害并回复自身血量的陷阱装置，并排部署时会自动合体。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A trap that continuously collects gold. Place it strategically to increase gold income.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "可以源源不断收集金币的陷阱装置，在场景中合理使用，可以有效提高金币收益",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase venom damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "增加毒液伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase stun duration",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "增加眩晕时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase lightning chain damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "增加闪电链伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Multiple interconnected magnetic storm arrays recover faster and have more health.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "多个相互连结的磁暴阵列有着更快的回复速度和更高的血量。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Trap branch: fire a barrage at enemies. Two adjacent traps attack together.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天启陷阱分支，对敌方发射弹幕，并排的两个陷阱将联合共同攻击。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Trap branch: sustained attacks build energy to enter high-energy mode and deal more damage.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天启陷阱分支，持续攻击可积累能量进入高能模式，造成更高伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sky Net trap branch: pulls and damages enemies, holding most monsters in its core.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "天网陷阱分支，同时具备牵引及伤害能力，能将大部分怪物控制在核中。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Poison the spikes so damaged enemies lose health over time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "对尖刺淬毒，受到伤害的敌人将持续掉血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Improve the wind effect",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "强化了风力作用效果",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When enemies enter the trap area, trigger 3 explosions from the center outward and slow them.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "当敌人进入陷阱区域时，由内向外发生3次爆炸，并减速敌人。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Freeze after taking sufficient damage from the Extreme Cold Ice Gun Launcher.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "承受极寒冰枪发射器一定的伤害后会被冻住。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Powerful ground firepower that launches missiles at ground enemies",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "拥有强大的地面火力，可以发射导弹攻击地面敌人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A wide attack range that can target airborne and ground enemies",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "拥有强大的攻击范围，可以攻击空中和地面敌人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Apocalypse Trap damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升了天启陷阱的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase cannon damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升了火炮伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase freezing damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升冷冻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase cutting damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升切割伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase the amplification ratio",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升增幅比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Sky Net damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升天网伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase maximum energy, energy recovery rate, and repair efficiency",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提升能量总量，能量回复速率和修复效率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase the healing station's healing amount",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提高了医疗站的回血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase repair trap health",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提高了维修陷阱的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase ground spike damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提高地刺的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase sentry machine gun damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提高岗哨机枪的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase floating mine explosion damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提高浮游雷的爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosion damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提高爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase movement speed and effect duration, and reduce cooldown",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提高移动速率，作用时间，减少CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase Self-Repairing Magnetic Storm Tower health",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "提高自修复磁暴塔的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tear the target, causing bleeding and additional damage.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "撕裂目标使目标流血，造成更多的伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A trap that grants random rewards after different numbers of rounds. Only one can be placed.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "放置在场中后，会根据不同等待回合，随机提供奖励的陷阱装置。仅可放置一个。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Collect more awakening energy each round",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "每回合收集更多的觉醒能量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gather high-energy electrons to attack and defend against enemy air forces",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "汇聚高能电子对敌方空中力量进行攻防对抗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heal several nearby allied traps. Initial armor blocks 1 normal/EMP attack and recharges automatically.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "治疗附近数个友方陷阱，初始装甲可抵挡1次普通/EMP攻击，装甲可自动充能。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Flamethrower branch: fire projectiles that bounce between targets, dealing damage multiple times and applying burn.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "火焰发射器分支，火焰射弹可在目标之间弹跳，造成多次伤害，施加灼烧效果。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The bomb collapses inward instantly, triggering a powerful explosion that devastates nearby objects.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "炸弹在瞬间向内塌缩，从而引发强力爆炸，对周围一切物体造成毁灭性打击。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Release several fireballs that damage enemies in flight and explode after traveling a distance.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆裂出数枚火球，火球飞行过程中对敌人造成伤害，飞行一段距离后爆炸。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fire high-intensity lasers from the ports, damaging all enemies in the area",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "由发射孔发出高强度激光，对区域内的所有敌人造成伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Destroyer branch: strike from extreme range and continuously damage enemies in the area.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "破坏者分支，超远距离打击，持续对区域内的敌人造成伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ion Launcher branch: charge longer to deal greater damage.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "离子发射器分支，通过更长的蓄力时间造成更高的伤害，极具威慑力。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Treasure Platform branch: removes the slow effect and increases attack power, granting an economic bonus to allies involved in kills.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚宝地台分支，取消减速后提升了攻击力，可为参与击杀的友方提供经济加成。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Charged Anti-Air Cannon branch: fire anti-air projectiles that deal area damage and slow enemies hit.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚能高射炮分支，发射对空射弹造成范围伤害，给予被命中的敌方目标减速效果。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Charged Anti-Air Cannon branch: fire missiles that continuously track airborne targets and deal area damage.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚能高射炮分支，发射导弹对空中目标进行持续追踪，并造成范围伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When active, the Pulse Shielding Tower provides pulse shielding to itself and allied traps in range.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "脉冲屏蔽塔处于激活状态时，可为自身和范围内友方陷阱提供脉冲屏蔽。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Self-Repairing Magnetic Storm Tower branch: repair and regenerate after destruction.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "自修复磁暴塔分支，被摧毁后可进行自身修复完成再生。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tower of Thorns branch: attack with ground spikes and stun one enemy hit.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "荆棘之塔分支，通过地刺攻击敌人并眩晕一个被命中敌人。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strike from extreme range, firing three shells at once to damage the covered area multiple times.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "超远距离打击，一次发射出三发炮弹，覆盖区域造成多次伤害。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Quantum Defense Tower branch: expand shield and healing range while reducing enemy movement and attack speed.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "量子防御塔分支，扩大了护盾和治疗范围，同时降低敌人的移动和攻击速度。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Quantum Defense Tower branch: adjust healing based on nearby damaged traps and heal up to four allied traps at once.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "量子防御塔分支，根据周围受伤陷阱数调整治疗量，最多同时治疗四个友方陷阱。",
+    "source_occurrences_in_v155": 1
+  }
+]

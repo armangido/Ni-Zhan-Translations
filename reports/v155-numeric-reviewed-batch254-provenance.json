@@ -1,0 +1,583 @@
+[
+  {
+    "english": "500;Maximum shield value",
+    "exact_comment_source": "最大护盾值",
+    "method": "curated_parameter_comment",
+    "source": "500;最大护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Minimum dash distance",
+    "exact_comment_source": "最小冲刺距离",
+    "method": "curated_parameter_comment",
+    "source": "500;最小冲刺距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Minimum dash distance",
+    "exact_comment_source": "最短冲刺距离",
+    "method": "curated_parameter_comment",
+    "source": "500;最短冲刺距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Initial speed toward Boss",
+    "exact_comment_source": "朝Boss去时的初速度",
+    "method": "curated_parameter_comment",
+    "source": "500;朝Boss去时的初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Nearby player count detection range",
+    "exact_comment_source": "检测周围玩家人数范围",
+    "method": "curated_parameter_comment",
+    "source": "500;检测周围玩家人数范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Enemy detection radius",
+    "exact_comment_source": "检测敌人半径",
+    "method": "curated_parameter_comment",
+    "source": "500;检测敌人半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Detection range",
+    "exact_comment_source": "检测范围",
+    "method": "curated_parameter_comment",
+    "source": "500;检测范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Half the detection range width",
+    "exact_comment_source": "检测范围横向一半",
+    "method": "curated_parameter_comment",
+    "source": "500;检测范围横向一半",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Half the detection range height",
+    "exact_comment_source": "检测范围高度一半",
+    "method": "curated_parameter_comment",
+    "source": "500;检测范围高度一半",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Venom projectile collision damage",
+    "exact_comment_source": "毒液弹碰撞伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;毒液弹碰撞伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Water wall radius relative to Boss",
+    "exact_comment_source": "水墙与Boss的半径",
+    "method": "curated_parameter_comment",
+    "source": "500;水墙与Boss的半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Magic circle explosion range 500",
+    "exact_comment_source": "法阵爆炸范围500",
+    "method": "curated_parameter_comment",
+    "source": "500;法阵爆炸范围500",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Magic circle explosion range 500 (three-piece set)",
+    "exact_comment_source": "法阵爆炸范围500(三件套)",
+    "method": "curated_parameter_comment",
+    "source": "500;法阵爆炸范围500(三件套)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Snowball final explosion damage range",
+    "exact_comment_source": "滚雪球最后爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;滚雪球最后爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Hover movement speed cap",
+    "exact_comment_source": "滞空移动速度上限",
+    "method": "curated_parameter_comment",
+    "source": "500;滞空移动速度上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Laser pillar ground movement speed",
+    "exact_comment_source": "激光柱地面移动速度",
+    "method": "curated_parameter_comment",
+    "source": "500;激光柱地面移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Distance from player to fire wall center",
+    "exact_comment_source": "火墙圆心距玩家距离",
+    "method": "curated_parameter_comment",
+    "source": "500;火墙圆心距玩家距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Flame damage-over-time detection Pitch",
+    "exact_comment_source": "火焰持续伤害检测Pitch",
+    "method": "curated_parameter_comment",
+    "source": "500;火焰持续伤害检测Pitch",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Flame damage-over-time detection Yaw",
+    "exact_comment_source": "火焰持续伤害检测Yaw",
+    "method": "curated_parameter_comment",
+    "source": "500;火焰持续伤害检测Yaw",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Burning area damage",
+    "exact_comment_source": "灼烧区域伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;灼烧区域伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Burning ground area range",
+    "exact_comment_source": "燃地火场范围",
+    "method": "curated_parameter_comment",
+    "source": "500;燃地火场范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Burn damage",
+    "exact_comment_source": "燃烧伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;燃烧伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Blast flame range",
+    "exact_comment_source": "爆焰范围",
+    "method": "curated_parameter_comment",
+    "source": "500;爆焰范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Minotaur Bracelet starting gold increase",
+    "exact_comment_source": "牛头人手环增加初始金币",
+    "method": "curated_parameter_comment",
+    "source": "500;牛头人手环增加初始金币",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Sniper projectile initial flight speed",
+    "exact_comment_source": "狙击射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "500;狙击射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Zombie Hunt/tower defense starting gold increase",
+    "exact_comment_source": "猎场/塔防初始金币增加量",
+    "method": "curated_parameter_comment",
+    "source": "500;猎场/塔防初始金币增加量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Shared in Zombie Hunt mode",
+    "exact_comment_source": "猎场模式共享",
+    "method": "curated_parameter_comment",
+    "source": "500;猎场模式共享",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Distance for checking player count around player",
+    "exact_comment_source": "玩家周围人数判定距离",
+    "method": "curated_parameter_comment",
+    "source": "500;玩家周围人数判定距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Player maximum energy (energy cap)",
+    "exact_comment_source": "玩家最大能量值(能量值上限)",
+    "method": "curated_parameter_comment",
+    "source": "500;玩家最大能量值(能量值上限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Divine beast attack distance",
+    "exact_comment_source": "神兽攻击距离",
+    "method": "curated_parameter_comment",
+    "source": "500;神兽攻击距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Area damage caused by air wall explosion",
+    "exact_comment_source": "空气墙爆炸产生的范围伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;空气墙爆炸产生的范围伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Flight distance before first axe projectile splits",
+    "exact_comment_source": "第一个斧子射弹飞行距离后分散",
+    "method": "curated_parameter_comment",
+    "source": "500;第一个斧子射弹飞行距离后分散",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Synergy skill speed",
+    "exact_comment_source": "联动技能速度",
+    "method": "curated_parameter_comment",
+    "source": "500;联动技能速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Tentacle bind damage",
+    "exact_comment_source": "触手束缚 伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;触手束缚 伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Piercing projectile damage",
+    "exact_comment_source": "贯穿弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "500;贯穿弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Leap X meters forward, X meters from center",
+    "exact_comment_source": "跃入前方X米,距离中心X米",
+    "method": "curated_parameter_comment",
+    "source": "500;跃入前方X米,距离中心X米",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Distance X meters from arena center",
+    "exact_comment_source": "距离场地中心X米距离",
+    "method": "curated_parameter_comment",
+    "source": "500;距离场地中心X米距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Tracking projectile explosion range",
+    "exact_comment_source": "跟踪弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;跟踪弹爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Minimum jump distance",
+    "exact_comment_source": "跳跃最短距离",
+    "method": "curated_parameter_comment",
+    "source": "500;跳跃最短距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Vehicle launch explosion range",
+    "exact_comment_source": "载具发射爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "500;载具发射爆炸范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Vehicle launch speed",
+    "exact_comment_source": "载具发射速度",
+    "method": "curated_parameter_comment",
+    "source": "500;载具发射速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Ranged monster",
+    "exact_comment_source": "远程怪",
+    "method": "curated_parameter_comment",
+    "source": "500;远程怪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Speed first round",
+    "exact_comment_source": "速度 第一轮",
+    "method": "curated_parameter_comment",
+    "source": "500;速度 第一轮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Random radius range",
+    "exact_comment_source": "随机半径范围",
+    "method": "curated_parameter_comment",
+    "source": "500;随机半径范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Shotgun explosive projectile damage range",
+    "exact_comment_source": "霰弹爆炸射弹伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;霰弹爆炸射弹伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Flying Thunder God explosion radius",
+    "exact_comment_source": "飞雷神爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "500;飞雷神爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Bird animation z-axis offset",
+    "exact_comment_source": "鸟动画的z轴偏移",
+    "method": "curated_parameter_comment",
+    "source": "500;鸟动画的z轴偏移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Black hole stage two explosion damage range",
+    "exact_comment_source": "黑洞二阶爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;黑洞二阶爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Black hole continuous stage two damage range",
+    "exact_comment_source": "黑洞持续二阶伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;黑洞持续二阶伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Dragon Wing bullet tracking acceleration",
+    "exact_comment_source": "龙翼子弹追踪加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;龙翼子弹追踪加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;                         Divine Dragon Blessing minimum damage reduction",
+    "exact_comment_source": "神龙之佑可减免伤害下限",
+    "method": "curated_parameter_comment",
+    "source": "50;                         神龙之佑可减免伤害下限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;                 //damagezone damage",
+    "exact_comment_source": "damagezone伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;                 //damagezone伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;          //Shockwave width",
+    "exact_comment_source": "冲击波宽",
+    "method": "curated_parameter_comment",
+    "source": "50;          //冲击波宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;    //Laser width",
+    "exact_comment_source": "激光宽度",
+    "method": "curated_parameter_comment",
+    "source": "50;    //激光宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;  //Basic shell damage",
+    "exact_comment_source": "初级炮弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;  //初级炮弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50; // Shield-raised reflected damage ratio",
+    "exact_comment_source": "举盾反弹伤害比例",
+    "method": "curated_parameter_comment",
+    "source": "50; // 举盾反弹伤害比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50; //Force in player movement direction at launch",
+    "exact_comment_source": "弹起一瞬间玩家移动方向力",
+    "method": "curated_parameter_comment",
+    "source": "50; //弹起一瞬间玩家移动方向力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50; //Effect height",
+    "exact_comment_source": "特效高度",
+    "method": "curated_parameter_comment",
+    "source": "50; //特效高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50; Lingering ground damage",
+    "exact_comment_source": "地面残留伤害",
+    "method": "curated_parameter_comment",
+    "source": "50; 地面残留伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;// Radius",
+    "exact_comment_source": "半径大小",
+    "method": "curated_parameter_comment",
+    "source": "50;// 半径大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;// Skill projectile upward launch amount",
+    "exact_comment_source": "技能射弹上抛量",
+    "method": "curated_parameter_comment",
+    "source": "50;// 技能射弹上抛量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//V skill speed",
+    "exact_comment_source": "V技能速度",
+    "method": "curated_parameter_comment",
+    "source": "50;//V技能速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Falling attack area",
+    "exact_comment_source": "下落攻击区域",
+    "method": "curated_parameter_comment",
+    "source": "50;//下落攻击区域",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Damage hitbox height",
+    "exact_comment_source": "伤害盒高度",
+    "method": "curated_parameter_comment",
+    "source": "50;//伤害盒高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Health deducted from player",
+    "exact_comment_source": "扣除玩家的血量",
+    "method": "curated_parameter_comment",
+    "source": "50;//扣除玩家的血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Rebirth left-click damage",
+    "exact_comment_source": "新生左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;//新生左键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Rebirth Field health restored per second",
+    "exact_comment_source": "新生领域每秒恢复血量",
+    "method": "curated_parameter_comment",
+    "source": "50;//新生领域每秒恢复血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Normal self-destruct range",
+    "exact_comment_source": "普通自爆范围",
+    "method": "curated_parameter_comment",
+    "source": "50;//普通自爆范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Wither left-click damage",
+    "exact_comment_source": "枯萎左键伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;//枯萎左键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Shield gained per basic attack under venom corrosion",
+    "exact_comment_source": "毒液腐蚀下每次普攻增加的护盾值",
+    "method": "curated_parameter_comment",
+    "source": "50;//毒液腐蚀下每次普攻增加的护盾值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Unused",
+    "exact_comment_source": "没用到",
+    "method": "curated_parameter_comment",
+    "source": "50;//没用到",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Fire insect self-destruct range",
+    "exact_comment_source": "火虫自爆范围",
+    "method": "curated_parameter_comment",
+    "source": "50;//火虫自爆范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Crystal cone knockback distance",
+    "exact_comment_source": "结晶锥击退距离",
+    "method": "curated_parameter_comment",
+    "source": "50;//结晶锥击退距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Energy pillar damage (outer ring)",
+    "exact_comment_source": "能量柱伤害值(外圈)",
+    "method": "curated_parameter_comment",
+    "source": "50;//能量柱伤害值(外圈)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Falling rock instant-kill range",
+    "exact_comment_source": "落石直死范围",
+    "method": "curated_parameter_comment",
+    "source": "50;//落石直死范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Insect special self-destruct range",
+    "exact_comment_source": "虫子特殊自爆范围",
+    "method": "curated_parameter_comment",
+    "source": "50;//虫子特殊自爆范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Spider claw strike damage area damage",
+    "exact_comment_source": "蜘蛛爪击伤害域伤害",
+    "method": "curated_parameter_comment",
+    "source": "50;//蜘蛛爪击伤害域伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Spider Demon ground spike extension speed",
+    "exact_comment_source": "蜘魔地刺延伸速度",
+    "method": "curated_parameter_comment",
+    "source": "50;//蜘魔地刺延伸速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Bat swarm damage radius",
+    "exact_comment_source": "蝙蝠群伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "50;//蝙蝠群伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Light attack range",
+    "exact_comment_source": "轻击的攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "50;//轻击的攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Heavy attack sector angle (degrees)",
+    "exact_comment_source": "重击攻击扇形角度（度）",
+    "method": "curated_parameter_comment",
+    "source": "50;//重击攻击扇形角度（度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Heavy attack range",
+    "exact_comment_source": "重击的攻击范围",
+    "method": "curated_parameter_comment",
+    "source": "50;//重击的攻击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//Minimum spacing between doorposts forming a porch",
+    "exact_comment_source": "门柱组成门廊最小间隔",
+    "method": "curated_parameter_comment",
+    "source": "50;//门柱组成门廊最小间隔",
+    "source_occurrences_in_v155": 1
+  }
+]

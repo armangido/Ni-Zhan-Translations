@@ -1,0 +1,744 @@
+[
+  {
+    "english": "Obtain at Affection Level 51",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度51级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 53",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度53级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 57",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度57级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 61",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度61级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 66",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度66级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 68",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度68级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 72",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度72级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 76",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度76级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 80",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度80级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 82",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度82级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 84",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度84级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtain at Affection Level 88",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "好感度88级获取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pet Materials Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "宠物材料箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Versus",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对抗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Versus Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "对抗玩法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Archery",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "射箭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Small Money Bag",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "小钱袋",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtained through engineering",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "工程制造获得",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Interference Wave",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "干扰波",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gravity Aura",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "引力光环",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weak Point Scan",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "弱点扫描",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magazine Aura Component",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "弹匣光环组件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Barrage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "弹幕",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Barrage Enhancement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "弹幕强化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhanced Soldier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化兵",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhancement Material",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化材料",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All equipped armaments become Orange quality",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "当前携带的所有武装品质变为橙色",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Quick Weapon Switch (Unused)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速切枪（未用）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速射击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire Level 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速射击1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire Level 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速射击2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire Level 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速射击3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire Level 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速射击4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rapid Fire Level 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "快速射击5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Blade Key",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具利刃之匙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Miracle Seal",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具奇迹之印",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "You do not have the upgrade item Mist-Calming Mountain Pearl",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具山雾定风珠",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "You do not have the upgrade item Eternal Ice Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具无融冰核",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Space-Time Pocket Watch",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具时空怀表",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Star Soul Destroyer - Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具星魂毁灭者-核心",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Star Soul Destroyer - Gilded Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具星魂毁灭者-鎏金核心",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Tyrant Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具暴君核心",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Mechanical Engine",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具机械引擎",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Dream Hourglass",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具梦境沙漏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Tidal Pearl",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具潮汐宝珠",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Spirit Serpent Jade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具灵蛇宝玉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Blazing Mechanical Bone",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具烈锋械骨",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Rose Nebula",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具玫瑰星云",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Violet Celestial Dragon Pearl",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具紫宸圣龙珠",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Berry Egg Beater",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具莓莓打蛋器",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Blood Fragment",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具血之碎片",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "You do not have the upgrade item Thunder Dragon Pearl",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具雷蕴龙珠",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Sky Thunder Pearl",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具霄雷珠",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Neon Coco",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具霓虹*蔻可",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Dragon Tamer Armor - Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具驭龙灵铠-核心",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "You do not have the upgrade item Dragon Tamer Soul Ring - Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具驭龙魂戒-核心",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Dragon Molt Immortal Jade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具龙蜕仙玉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Dragon Soul Ring - Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具龙魂之戒-核心",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have the upgrade item Dragon Soul Armor - Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具龙魂之铠-核心",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Achievement Reward",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "成就奖励",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Achievement Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "成就排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Growth",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "成长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My EXP Today",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我今日的经验值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Our Team",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我方",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All teammates’ fire rate reduced by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我方全员射速降低20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All teammates’ fire rate reduced by 20%---Active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我方全员射速降低20%---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All teammates’ maximum health reduced by 40%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我方全员生命上限降低40%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My NZ Points Spent",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我消费的逆战点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Tower Defense Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的塔防战成绩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Ladder Battle Power",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的天梯赛战力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Achievement Points",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的成就点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Endless Tower Defense Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的无尽塔防成绩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Highest Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的最高得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Total Kills",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的杀敌总数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Total Headshots",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的爆头总数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My Total Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的累积得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "My EXP",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我的经验值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Access Clan Storage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战队仓库取用",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Clan Veteran",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战队元老",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clan Occupation Guide",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战队占领指引",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clan City",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战队城市",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Clan Reward",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战队奖励",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Clan Elite",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战队精锐",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase grenade blast damage radius",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "扩大手雷爆炸杀伤范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Thrower Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "投掷手排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Grenade throwing speed increased by 200%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "投掷手雷速度提升200%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After reloading, 50% chance to restore 10% health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "换弹后有50%概率恢复10%生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Recommended Mode",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "推荐玩法",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase critical chance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升暴击概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase final damage bonus by 1% for every 1 point",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升最终伤害加成，每1点提升1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase bonus attack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升额外攻击力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase armament critical damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提高武装暴击时，造成的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase armament non-critical damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提高武装未暴击时，造成的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Movement speed increased by 60% while carrying a melee weapon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "携带近战移速增加60%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Attacks to the boss’s back have a 20% chance to critically hit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "攻击boss背身，20%概率暴击",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Attacks have a 1% chance to restore 50 health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "攻击有1%概率恢复50生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Attack speed increased by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "攻击速度提高$num1$",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Attack speed increased (1%~6%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "攻击速度提高（1%~6%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase shotgun fire rate",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "散弹枪提升射速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shotgun magazine capacity increased by 30 rounds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "散弹枪载弹量提升30颗",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Team Battle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新团队战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Demolition Battle",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新爆破战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Endless Tower Defense All-Time High Score",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽塔防战历史最高得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Endless Tower Defense Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽塔防排行榜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invulnerability Duration",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无敌时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unlimited Respawns",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无限重生",
+    "source_occurrences_in_v155": 1
+  }
+]

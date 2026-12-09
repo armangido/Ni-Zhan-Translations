@@ -1,0 +1,67 @@
+{
+  "baseline_batch11_report_sha256": "50ffdd0bbf67f3400448bea4a8a5984b10de7c4e049fb17773e48d367b8bb1a2",
+  "comparison_with_batch11": {
+    "changed_files": 38,
+    "new_lines": 1104,
+    "other_lines_changed": 0
+  },
+  "input_manifest_sha256": "7f8a298265305af46f7d12ee8754ac3bec27ad191f5b70bbbfb893122796792c",
+  "original_queue_accepted": 4139,
+  "original_queue_remaining": 15618,
+  "post_sync_verification": {
+    "all_packed_decoded_and_hash_checked": 194,
+    "copied_artifact_files_hash_checked": 397
+  },
+  "private_packer_sha256": "dea5f836c12d8af0e576feaeb6c96babaf4e95116e64bcecdcd44a93c2d3cee5",
+  "private_repacked": {
+    "Engine": {
+      "byte_exact_original_roundtrips": 23,
+      "files": 4,
+      "private_f4_bytes": 99024,
+      "reviewed_replacements": 122,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    },
+    "TGame": {
+      "byte_exact_original_roundtrips": 382,
+      "files": 190,
+      "private_f4_bytes": 2313560,
+      "reviewed_replacements": 37180,
+      "status": "PRIVATE_STAGING_ONLY_NOT_INSTALLED"
+    }
+  },
+  "private_staging": {
+    "Engine": {
+      "files": 4,
+      "replacement_occurrences": 122
+    },
+    "TGame": {
+      "files": 190,
+      "replacement_occurrences": 37180
+    }
+  },
+  "review_coverage_sha256": "581eafd8613c3929da34cdd3b6d6e19602cb5bbfb52d350f6793874fcca3b7b7",
+  "reviewed_batch12_pairs": 240,
+  "reviewed_batch12_source_occurrences": 1104,
+  "schema": 1,
+  "scope": "private reviewed simple-INI staging, not installed",
+  "scope_limits": [
+    "F4 files that fail decoder integrity checks are excluded.",
+    "Two decrypted TGame files fail strict plaintext classification.",
+    "Compound quoted Chinese fields are candidate-only; no structured-value writer.",
+    "428 binary UI resources in the original inventory were not decoded or patched.",
+    "No game installation or original F4 source files were modified.",
+    "No in-game visual QA or release tag."
+  ],
+  "simple_ini": {
+    "Engine": {
+      "covered": 122,
+      "missing": 4510
+    },
+    "TGame": {
+      "covered": 37180,
+      "missing": 12689,
+      "review": 316
+    }
+  },
+  "version": "v155"
+}

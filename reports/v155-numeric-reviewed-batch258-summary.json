@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 81
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 81,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 81,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "5dc129149f02f5f13aa7c7d487e2f841301bc2d5869979a187f3f332803f49e5",
+  "terms_in_lexicon": 81,
+  "top_comment_counts": {
+    "僚机加血技能CD的时间": 1,
+    "僚机飞行停止速度判定": 1,
+    "助战英雄持续时间（秒），归零自动收回": 1,
+    "右键护盾积攒时间60": 1,
+    "后备弹夹容量": 1,
+    "增加时长": 1,
+    "多少能量可产生一次流星雨": 1,
+    "大天使生成cd": 1,
+    "扫射的最大角度，超过即切换目标": 1,
+    "技能1-CD时间": 1,
+    "技能2-CD时间": 1,
+    "触发联动技能品质": 1,
+    "近战武器开火增加能量": 1,
+    "进入脱战状态的时间": 1,
+    "连续次数": 1,
+    "销毁": 1,
+    "闪电链最大传递次数": 1,
+    "防御时长": 1,
+    "陨石联动技能CD时间": 1,
+    "雷鸣debuff叠加数量最大值": 1
+  },
+  "total_source_occurrences": 81,
+  "version": "v155"
+}

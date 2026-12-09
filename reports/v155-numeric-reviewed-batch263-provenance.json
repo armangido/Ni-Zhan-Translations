@@ -1,0 +1,471 @@
+[
+  {
+    "english": "3;//Add n energy per m basic attacks; this is m",
+    "exact_comment_source": "普攻m次加n个能量，这个是m",
+    "method": "curated_parameter_comment",
+    "source": "3;//普攻m次加n个能量，这个是m",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;//Corrosion tier two_maximum penetrations (explodes after penetrating 1 enemy)_single",
+    "exact_comment_source": "腐蚀二费_最大穿透数（穿透1个敌人后爆炸）_单一",
+    "method": "curated_parameter_comment",
+    "source": "3;//腐蚀二费_最大穿透数（穿透1个敌人后爆炸）_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Great Serpent vehicle increases life steal",
+    "exact_comment_source": "大蛇载具增加生命偷取",
+    "method": "curated_parameter_comment",
+    "source": "3;大蛇载具增加生命偷取",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Great Serpent vehicle increases evasion",
+    "exact_comment_source": "大蛇载具增加闪避",
+    "method": "curated_parameter_comment",
+    "source": "3;大蛇载具增加闪避",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Slow Blade attack speed reduction stacks 3",
+    "exact_comment_source": "慢刀减攻速层数3",
+    "method": "curated_parameter_comment",
+    "source": "3;慢刀减攻速层数3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Crystal monsters (self-destructing) spawned after skill click",
+    "exact_comment_source": "技能点击后产生的水晶小怪（自爆）的数量",
+    "method": "curated_parameter_comment",
+    "source": "3;技能点击后产生的水晶小怪（自爆）的数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3;Stealth/arc dash skill: mucus damage hitbox duration",
+    "exact_comment_source": "潜行/弧线冲刺 技能：粘液伤害盒持续时间",
+    "method": "curated_parameter_comment",
+    "source": "3;潜行/弧线冲刺 技能：粘液伤害盒持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40000;//Bat area health around bone needles (difficulty 4)",
+    "exact_comment_source": "骨针周围蝙蝠区的自身生命值（4难度）",
+    "method": "curated_parameter_comment",
+    "source": "40000;//骨针周围蝙蝠区的自身生命值（4难度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;//Damage detection range during F skill (must exceed damage hitbox check range)",
+    "exact_comment_source": "F技能时的伤害检测范围（需要比伤害盒判定范围大）",
+    "method": "curated_parameter_comment",
+    "source": "400;//F技能时的伤害检测范围（需要比伤害盒判定范围大）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Left-click reserve magazine (handled separately for this weapon, parameter inactive)",
+    "exact_comment_source": "左键后备弹夹(本武器已单独处理，该参数无效)",
+    "method": "curated_parameter_comment",
+    "source": "400;左键后备弹夹(本武器已单独处理，该参数无效)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "400;Distance to next rock wall spawned while holding F",
+    "exact_comment_source": "持续按下F键时生成的下一个岩石墙的距离",
+    "method": "curated_parameter_comment",
+    "source": "400;持续按下F键时生成的下一个岩石墙的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40; Damage reduction percentage while casting Blood Thorn Piercing",
+    "exact_comment_source": "血荆棘穿刺施法时减伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "40; 血荆棘穿刺施法时减伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Two-player vehicle 2P player camera horizontal position offset",
+    "exact_comment_source": "双人载具2P玩家摄像机位置横向偏移大小",
+    "method": "curated_parameter_comment",
+    "source": "40;双人载具2P玩家摄像机位置横向偏移大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Maximum kill value; reaching it switches to Demon form",
+    "exact_comment_source": "杀戮值最大值，达到该值切换为恶魔形态",
+    "method": "curated_parameter_comment",
+    "source": "40;杀戮值最大值，达到该值切换为恶魔形态",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;Jingjue Queen 3P player camera position Z offset",
+    "exact_comment_source": "精绝女王切3P视角玩家摄像机位置Z偏移大小",
+    "method": "curated_parameter_comment",
+    "source": "40;精绝女王切3P视角玩家摄像机位置Z偏移大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "450;//Demon Spider charge energy projectile damage (Evil Protection)",
+    "exact_comment_source": "魔蛛冲撞能量弹能量弹伤害值（邪恶庇护）",
+    "method": "curated_parameter_comment",
+    "source": "450;//魔蛛冲撞能量弹能量弹伤害值（邪恶庇护）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "45;Armor value (ArmorValue)/50",
+    "exact_comment_source": "护甲值 (ArmorValue)/50",
+    "method": "curated_parameter_comment",
+    "source": "45;护甲值 (ArmorValue)/50",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Left-click preloaded magazine (handled separately for this weapon, parameter inactive)",
+    "exact_comment_source": "左键前置弹夹(本武器已单独处理，该参数无效)",
+    "method": "curated_parameter_comment",
+    "source": "4;左键前置弹夹(本武器已单独处理，该参数无效)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Colossus Axe cooldown",
+    "exact_comment_source": "巨神斧CD时间",
+    "method": "curated_parameter_comment",
+    "source": "4;巨神斧CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Crystal count required to remove weapon-switch shop restriction",
+    "exact_comment_source": "带多少晶石没有切枪商店限制",
+    "method": "curated_parameter_comment",
+    "source": "4;带多少晶石没有切枪商店限制",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Fox Fireball acquisition interval in normal state",
+    "exact_comment_source": "常态下，狐火球的获取间隔",
+    "method": "curated_parameter_comment",
+    "source": "4;常态下，狐火球的获取间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Lightning Orb acquisition interval in normal state",
+    "exact_comment_source": "常态下，雷电球的获取间隔",
+    "method": "curated_parameter_comment",
+    "source": "4;常态下，雷电球的获取间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Fast Blade attack speed increase stacks 4",
+    "exact_comment_source": "快刀加攻速层数4",
+    "method": "curated_parameter_comment",
+    "source": "4;快刀加攻速层数4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Shockwave cooldown",
+    "exact_comment_source": "振动波CD时间",
+    "method": "curated_parameter_comment",
+    "source": "4;振动波CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Attack fish animation loop count",
+    "exact_comment_source": "攻击鱼动画循环次数",
+    "method": "curated_parameter_comment",
+    "source": "4;攻击鱼动画循环次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Maximum lightning chain count",
+    "exact_comment_source": "最大闪电链数",
+    "method": "curated_parameter_comment",
+    "source": "4;最大闪电链数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Minimum count",
+    "exact_comment_source": "最小数量",
+    "method": "curated_parameter_comment",
+    "source": "4;最小数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Power lost per instance increased by 1",
+    "exact_comment_source": "每次下降的电力值增加1点",
+    "method": "curated_parameter_comment",
+    "source": "4;每次下降的电力值增加1点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Ordinary monsters marked per instance on Inferno and above",
+    "exact_comment_source": "每次标记的小怪数量炼狱及以上",
+    "method": "curated_parameter_comment",
+    "source": "4;每次标记的小怪数量炼狱及以上",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Interval between volleys",
+    "exact_comment_source": "每轮发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "4;每轮发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "4;Delay before mud orb appears",
+    "exact_comment_source": "泥球多久后出现",
+    "method": "curated_parameter_comment",
+    "source": "4;泥球多久后出现",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Shadow death orb damage as a multiplier of base damage",
+    "exact_comment_source": "影子发出的死光球的伤害为基础伤害的倍率",
+    "method": "curated_parameter_comment",
+    "source": "5.0;影子发出的死光球的伤害为基础伤害的倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5.0;Energy projectile Reaper Strike maximum stack interval",
+    "exact_comment_source": "能量弹 死神一击叠层最大间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "5.0;能量弹 死神一击叠层最大间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;Power of Revenge stage three passive shark initial acceleration",
+    "exact_comment_source": "复仇之力三段被动鲨鱼初始加速度大小",
+    "method": "curated_parameter_comment",
+    "source": "500.0;复仇之力三段被动鲨鱼初始加速度大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500.0;Meteor spawn height relative to monster position",
+    "exact_comment_source": "陨石生成高度，即陨石生成位置相对于怪物位置的高度",
+    "method": "curated_parameter_comment",
+    "source": "500.0;陨石生成高度，即陨石生成位置相对于怪物位置的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Donghuang Bell backlash damage",
+    "exact_comment_source": "东皇钟反噬伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;东皇钟反噬伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Auto-aim basic attack damage",
+    "exact_comment_source": "自瞄普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;自瞄普攻伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Lightning strike stage one damage",
+    "exact_comment_source": "落雷一段伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;落雷一段伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Lightning strike stage two damage",
+    "exact_comment_source": "落雷二段伤害",
+    "method": "curated_parameter_comment",
+    "source": "50000;落雷二段伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Snake bite damage, new bite damage 50000",
+    "exact_comment_source": "蛇咬一口伤害，新增咬一口伤害50000",
+    "method": "curated_parameter_comment",
+    "source": "50000;蛇咬一口伤害，新增咬一口伤害50000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50000;Meteor damage",
+    "exact_comment_source": "陨石伤害量",
+    "method": "curated_parameter_comment",
+    "source": "50000;陨石伤害量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;      //Advanced missile speed",
+    "exact_comment_source": "高级导弹速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;      //高级导弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;  // Initial speed without drawing bowstring",
+    "exact_comment_source": "不拉弓弦时的初始速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;  // 不拉弓弦时的初始速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;/* Acceleration */",
+    "exact_comment_source": "/* 加速度 */",
+    "method": "curated_parameter_comment",
+    "source": "5000;/* 加速度 */",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;//Freeze area speed",
+    "exact_comment_source": "冰冻区域速度",
+    "method": "curated_parameter_comment",
+    "source": "5000;//冰冻区域速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;//Right-click projectile group hit damage",
+    "exact_comment_source": "右键射弹命中群体伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;//右键射弹命中群体伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;//Grenade explosion damage",
+    "exact_comment_source": "手雷爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;//手雷爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;//Extra damage gained per 10% maximum health lost",
+    "exact_comment_source": "每损失10%最大生命值增加的额外伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;//每损失10%最大生命值增加的额外伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;//Shield Knight health",
+    "exact_comment_source": "盾骑士血量",
+    "method": "curated_parameter_comment",
+    "source": "5000;//盾骑士血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;V key damage",
+    "exact_comment_source": "V键伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;V键伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;buff damage",
+    "exact_comment_source": "buff伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;buff伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Three-tailed cat bleed damage",
+    "exact_comment_source": "三尾猫流血伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;三尾猫流血伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Light Flash damage",
+    "exact_comment_source": "光闪伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;光闪伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Ice ground damage",
+    "exact_comment_source": "冰地面伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;冰地面伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000;Extra damage when all three special triangle vertices hit",
+    "exact_comment_source": "特殊三角形三个顶点都命中的情况造成额外伤害",
+    "method": "curated_parameter_comment",
+    "source": "5000;特殊三角形三个顶点都命中的情况造成额外伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500; Force wingman teleport to target position when farther from player than this distance",
+    "exact_comment_source": "僚机与玩家大于此距离 则强制僚机传送到目标位置",
+    "method": "curated_parameter_comment",
+    "source": "500; 僚机与玩家大于此距离 则强制僚机传送到目标位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;//Nearby player count check range; random if multiple water spouts have equal counts",
+    "exact_comment_source": "判定周围人数的范围 复数水柱周围人数相等时随机",
+    "method": "curated_parameter_comment",
+    "source": "500;//判定周围人数的范围 复数水柱周围人数相等时随机",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Light pillar range",
+    "exact_comment_source": "光柱范围",
+    "method": "curated_parameter_comment",
+    "source": "500;光柱范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Slow area initial diameter",
+    "exact_comment_source": "减速区域初始直径",
+    "method": "curated_parameter_comment",
+    "source": "500;减速区域初始直径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Killing elemental monster increases armament damage by 500%",
+    "exact_comment_source": "击杀元素怪 武装增伤500%",
+    "method": "curated_parameter_comment",
+    "source": "500;击杀元素怪 武装增伤500%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Launch range",
+    "exact_comment_source": "击飞范围",
+    "method": "curated_parameter_comment",
+    "source": "500;击飞范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Split warhead explosion damage range",
+    "exact_comment_source": "分裂弹头爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;分裂弹头爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Area radius",
+    "exact_comment_source": "区域半径",
+    "method": "curated_parameter_comment",
+    "source": "500;区域半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Explosion damage range per attack",
+    "exact_comment_source": "单次攻击爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "500;单次攻击爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Right-click acceleration",
+    "exact_comment_source": "右键加速度",
+    "method": "curated_parameter_comment",
+    "source": "500;右键加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Right-click backward monster push impulse",
+    "exact_comment_source": "右键向后推怪物的冲量",
+    "method": "curated_parameter_comment",
+    "source": "500;右键向后推怪物的冲量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;Right-click skill explosion radius",
+    "exact_comment_source": "右键技能爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "500;右键技能爆炸半径",
+    "source_occurrences_in_v155": 1
+  }
+]

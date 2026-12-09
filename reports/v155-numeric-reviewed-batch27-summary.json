@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 102
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 102,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 102,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "9a0e3557b128d7d92321f6ff138a906bb937a17b46260efb85a88bde6ef80f00",
+  "terms_in_lexicon": 102,
+  "top_comment_counts": {
+    "中心区域大小": 1,
+    "冲刺一次所需要消耗的能量值": 1,
+    "剑魂盾2级回血量": 1,
+    "孢子缠绕攻击伤害": 1,
+    "宠物释放技能时，在玩家前的位置": 1,
+    "导弹爆炸伤害值": 1,
+    "左右前拳攻击后摇期间可以进行下次连击的窗口时间，不可大于PunchAttackBackTime": 1,
+    "常态射弹伤害间隔": 1,
+    "引爆阶段最短持续时间（秒）": 1,
+    "弱点伤害百分比": 1,
+    "明日香分身水平偏移": 1,
+    "最小增伤 HP 阈值": 1,
+    "格挡成功CD时长": 1,
+    "玩具熊大小系数（N的0.4次方*该系数+1）": 1,
+    "瞬移动作播放时间(表现配置)": 1,
+    "瞬移持续时间": 1,
+    "磁暴抬高高度": 1,
+    "自然消退速度": 1,
+    "飞行初速度": 1,
+    "魅惑生成检索距离": 1
+  },
+  "total_source_occurrences": 204,
+  "version": "v155"
+}

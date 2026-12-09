@@ -1,0 +1,667 @@
+[
+  {
+    "english": "One-Star Meritorious Veteran",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "一星元勋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "One-Star Marshal",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "一星元帅",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Private First Class - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "一等兵一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Private First Class - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "一等兵三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Private First Class - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "一等兵二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Three-Star Meritorious Veteran",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "三星元勋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Three-Star Marshal",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "三星元帅",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Staff Sergeant - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上士一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Staff Sergeant - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上士三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Staff Sergeant - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上士四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "General - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上将一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "General - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上将三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "General - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上将二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "General - Grade Five",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上将五级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "General - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上将四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Captain - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上尉一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Captain - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上尉三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Captain - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上尉二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Captain - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上尉四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Colonel - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上校一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Colonel - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上校三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Colonel - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上校二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Colonel - Grade Five",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上校五级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Colonel - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "上校四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Corporal - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下士一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Corporal - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下士三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Corporal - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "下士二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Sergeant - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中士一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Sergeant - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中士三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant General - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中将一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant General - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中将三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant General - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中将二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant General - Grade Five",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中将五级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant General - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中将四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "First Lieutenant - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中尉一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "First Lieutenant - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中尉三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "First Lieutenant - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中尉二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant Colonel - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中校一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant Colonel - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中校三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant Colonel - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中校二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant Colonel - Grade Five",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中校五级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Lieutenant Colonel - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中校四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Intermediate Sergeant Major - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中阶军士长一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Intermediate Sergeant Major - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中阶军士长三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Intermediate Sergeant Major - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "中阶军士长二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Two-Star Meritorious Veteran",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "二星元勋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Two-Star Marshal",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "二星元帅",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Private Second Class - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "二等兵一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Private Second Class - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "二等兵二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Five-Star Meritorious Veteran",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "五星元勋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Five-Star Marshal",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "五星元帅",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Warrant Master Sergeant - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "准士官长一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Warrant Master Sergeant - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "准士官长三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Warrant Master Sergeant - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "准士官长二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Brigadier General - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "准将一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Brigadier General - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "准将三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Brigadier General - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "准将二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Brigadier General - Grade Five",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "准将五级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Brigadier General - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "准将四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Junior Sergeant Major - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "初阶军士长一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Junior Sergeant Major - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "初阶军士长三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Junior Sergeant Major - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "初阶军士长二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Four-Star Meritorious Veteran",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "四星元勋",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Four-Star Marshal",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "四星元帅",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Master Sergeant - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "士官长一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Master Sergeant - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "士官长三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Master Sergeant - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "士官长二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Colonel - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "大校三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Colonel - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "大校二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Colonel - Grade Five",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "大校五级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Colonel - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "大校四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major General - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少将一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major General - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少将三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major General - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少将二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major General - Grade Five",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少将五级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major General - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少将四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Second Lieutenant - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少尉一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Second Lieutenant - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少尉三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Second Lieutenant - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少尉二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少校一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少校三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少校二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major - Grade Five",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少校五级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Major - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "少校四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Sergeant - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高级军士一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Sergeant - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高级军士三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Sergeant - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高级军士二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Master Sergeant - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高级士官长一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Master Sergeant - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高级士官长三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Master Sergeant - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高级士官长二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Master Sergeant - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高级士官长四级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Sergeant Major - Grade One",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高阶军士长一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Sergeant Major - Grade Three",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高阶军士长三级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Sergeant Major - Grade Two",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高阶军士长二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Senior Sergeant Major - Grade Four",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "高阶军士长四级",
+    "source_occurrences_in_v155": 2
+  }
+]

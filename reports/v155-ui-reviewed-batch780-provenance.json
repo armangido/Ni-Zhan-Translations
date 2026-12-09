@@ -1,0 +1,16 @@
+[
+  {
+    "english": "Duration: 2026.6.30~2027.1.12\\nThe Night Hunt Set gains +30% attribute enhancement, which expires at the end of the period.\\nDuring this period, the Apocalypse Set, Falling Star Set, Heavenly Emperor Set and Divine Phoenix Set primary weapons, as well as Scion of Ashes, Blazing Dual Pistols, Soulbreak Demon Sorrow and others, receive weapon enhancements.\\nClick to view more weapon enhancement details.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "时限：2026.6.30~2027.1.12\\n夜狩套获得属性强化+30%，到期后强化效果消失。\\n在此期间天启套主武器、陨星套主武器、天帝套主武器、神凰套主武器、灭烬之嗣、爆炎双铳、魂断魔殇等均会获得武器强化。\\n点击可查看更多武器强化详情。",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Clearing Time-Gilded Memories has a chance to drop collector's artifacts from the Arctic Ice God, Blazing War God and Light of the Era series.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "通关时光流金，有几率掉落极寒冰神、烈焰战神、纪元之光系列典藏神器",
+    "source_occurrences_in_v155": 1
+  }
+]

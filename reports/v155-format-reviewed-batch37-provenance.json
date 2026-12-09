@@ -1,0 +1,338 @@
+[
+  {
+    "english": "Before level 10, gain 5 times the Evolution Points per match",
+    "method": "manual_source_format_correction",
+    "previous_english": "Earn five times the normal Evolution Points per match before Level 10.",
+    "source": "10级前每局进化点获取翻5倍",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "S3 Hunting Ground season reward profile card, top three, break through every obstacle",
+    "method": "manual_source_format_correction",
+    "previous_english": "S3 Zombie Hunt Season Profile Card — Top 3. Push Through Every Obstacle!",
+    "source": "S3猎场赛季奖励名片，三甲锋锐，披荆斩棘",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "S5 exclusive Hunting Ground Season Glory top ten reward profile card, who can rival the ten strongest!",
+    "method": "manual_source_format_correction",
+    "previous_english": "Exclusive S5 Zombie Hunt Top 10 Profile Card — Among the Ten Strongest!",
+    "source": "S5专属猎场赛季荣耀排名前十奖励名片，最强十人，谁与争锋！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Akira Human... The code name for the new modified human? Understood.",
+    "method": "manual_source_format_correction",
+    "previous_english": "\"Akira Human\"... The codename for that new modified human? Understood.",
+    "source": "“Akira人类”……那个新型改造人代号？我知道了。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Randomly obtain Little Chick 3 times in one match (hidden achievement)",
+    "method": "manual_source_format_correction",
+    "previous_english": "Randomly roll Little Chick three times in one match. (Hidden achievement)",
+    "source": "一局游戏里，累计随机到3次小鸡（隐藏成就）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "He says he also sent an old acquaintance to assist your Night Hawk squad.",
+    "method": "manual_source_format_correction",
+    "previous_english": "He says he's sent an \"old acquaintance\" to assist your Night Hawk squad.",
+    "source": "他说他还派了一位“老熟人”来协助你们夜鹰小队。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Recovery: after taking no damage for three seconds, health slowly regenerates;",
+    "method": "manual_source_format_correction",
+    "previous_english": "Recovery: After taking no damage for 3 seconds, HP regenerates slowly;",
+    "source": "休整:三秒内不受到伤害，生命值缓慢恢复；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are awake, Sergeant Leon. Welcome to the Divine Realm laboratory.",
+    "method": "manual_source_format_correction",
+    "previous_english": "You're awake, Sergeant Leon. Welcome to the \"Divine Realm\" Laboratory.",
+    "source": "你醒了，里昂士官长。欢迎来到“神之间”实验室。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Deal 100,000 total damage to enemies in Ranked matches",
+    "method": "manual_source_format_correction",
+    "previous_english": "Deal 100000 total damage in Ranked matches.",
+    "source": "全民排位中对敌的总伤害数达100，000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Deal 10,000 total damage to enemies in Ranked matches",
+    "method": "manual_source_format_correction",
+    "previous_english": "Deal 10000 total damage in Ranked matches.",
+    "source": "全民排位中对敌的总伤害数达10，000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Deal 1,000,000 total damage to enemies in Ranked matches",
+    "method": "manual_source_format_correction",
+    "previous_english": "Deal 1000000 total damage in Ranked matches.",
+    "source": "全民排位中对敌的总伤害数达1，000，000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Do not worry, perhaps it was only a nightmare.",
+    "method": "manual_source_format_correction",
+    "previous_english": "Don't Worry. Maybe It Was Just a Nightmare.\"",
+    "source": "别担心，或许只是一场噩梦而已。”",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Ranked, across 4 consecutive seasons, play at least 10 matches per week",
+    "method": "manual_source_format_correction",
+    "previous_english": "Play at least 10 matches every week across 4 consecutive Ranked seasons.",
+    "source": "在全民排位连续的4个赛季中每周至少参赛10场",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate 30000 terrorists in total in Siege Mode",
+    "method": "manual_source_format_correction",
+    "previous_english": "Defeat 30,000 terrorists in Siege Mode.",
+    "source": "在围剿战中累计击杀恐怖分子达到30000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kill two Crocodile Priests in one Tower Defense match on any difficulty.",
+    "method": "manual_source_format_correction",
+    "previous_english": "Kill 2 Crocodile Priests in one Tower Defense match on any difficulty.",
+    "source": "在塔防战任意难度下的一局内击杀两只鳄鱼祭司。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kill 30000 monsters in total in Tower Defense on any difficulty.",
+    "method": "manual_source_format_correction",
+    "previous_english": "Defeat 30,000 monsters in Tower Defense on any difficulty.",
+    "source": "在塔防战的任意难度下，累积击杀30000只怪。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kill 10000 monsters in total with the right-click sword energy skill in Tower Defense",
+    "method": "manual_source_format_correction",
+    "previous_english": "Kill 10,000 monsters with the right-click sword-energy skill in Tower Defense.",
+    "source": "在塔防模式下。累计使用右键剑气技能击杀10000只怪物",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In New Ranked, exceed 2000 kills and maintain a K/D ratio above 2",
+    "method": "manual_source_format_correction",
+    "previous_english": "In New Ranked, after exceeding 2,000 kills, maintain a K/D ratio above 2.",
+    "source": "在新排位赛中杀敌超过2000人时K/D比率超过2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unlock by scoring 40W points on Hero difficulty on this map",
+    "method": "manual_source_format_correction",
+    "previous_english": "Unlock by scoring 400,000 points on Hero difficulty on this map.",
+    "source": "在本地图的英雄难度中得分达到40W分后解锁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heal 80000 health together with another Worker Bee Mech in Mech Battle",
+    "method": "manual_source_format_correction",
+    "previous_english": "Heal 80,000 HP together with another Worker Bee Mech in Mech Battle.",
+    "source": "在机甲对战中，与另一台工蜂机甲合作治疗80000点生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Receive repairs from at least two teammates during one life in Mech Battle",
+    "method": "manual_source_format_correction",
+    "previous_english": "Receive repairs from at least 2 teammates during one life in Mech Battle.",
+    "source": "在机甲对战中，在一次生命内被至少两名队友修复过",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kill at least three mech pilots at once with a Magnetic Sticky Grenade in Mech Battle",
+    "method": "manual_source_format_correction",
+    "previous_english": "Kill at least 3 mech pilots with one Magnetic Sticky Grenade in Mech Battle.",
+    "source": "在机甲战中使用吸附磁性雷一次同时炸死三名以上的机甲驾驶员",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kill at least two mech pilots at once with a Magnetic Sticky Grenade in Mech Battle",
+    "method": "manual_source_format_correction",
+    "previous_english": "Kill at least 2 mech pilots with one Magnetic Sticky Grenade in Mech Battle.",
+    "source": "在机甲战中使用吸附磁性雷一次同时炸死两名以上的机甲驾驶员",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "While piloting a mech, within 3 seconds kill 5 humans",
+    "method": "manual_source_format_correction",
+    "previous_english": "Kill 5 humans within 3 seconds while piloting a mech.",
+    "source": "在机甲战中操控机甲3秒内击杀5名人类",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Score 20000 points without dying as a human in one Mech Battle round",
+    "method": "manual_source_format_correction",
+    "previous_english": "Score 20,000 points without dying as a human in one Mech Battle round.",
+    "source": "在机甲战单回合中处于人类阵营时，未被击杀且拿到20000分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate 2500 monsters in total with the Trap Pioneer on Windmill Town in Fun Defense.",
+    "method": "manual_source_format_correction",
+    "previous_english": "Defeat 2,500 monsters with the Trap Pioneer on Windmill Town in Fun Defense.",
+    "source": "在欢乐防线模式地图风车小镇中使用陷阱开拓者消灭怪物累计2500个。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eliminate 5000 monsters in total with the Trap Pioneer on Windmill Town in Fun Defense.",
+    "method": "manual_source_format_correction",
+    "previous_english": "Defeat 5,000 monsters with the Trap Pioneer on Windmill Town in Fun Defense.",
+    "source": "在欢乐防线模式地图风车小镇中使用陷阱开拓者消灭怪物累计5000个。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Win 5000 rounds in total in Elimination Mode",
+    "method": "manual_source_format_correction",
+    "previous_english": "Win 5,000 rounds in Elimination Mode.",
+    "source": "在歼灭模式的胜利回合数累积达到5000次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Win 5000 Bomb Defusal rounds in total",
+    "method": "manual_source_format_correction",
+    "previous_english": "Win 5,000 Bomb Defusal rounds.",
+    "source": "在爆破模式的胜利回合数累积达到5000次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kill 10000 cyborg monsters in total in Survival Mode",
+    "method": "manual_source_format_correction",
+    "previous_english": "Defeat 10,000 cyborg monsters in Survival Mode.",
+    "source": "在生存战中累积杀死了10000个塞伯格怪物",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Score 300000 points in one Survival match on any difficulty",
+    "method": "manual_source_format_correction",
+    "previous_english": "Score 300,000 points in one Survival match on any difficulty.",
+    "source": "在生存战任意难度的一局中达到300000得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Score 50000 points using pistols in one Survival match on any difficulty",
+    "method": "manual_source_format_correction",
+    "previous_english": "Score 50,000 points using pistols in one Survival match on any difficulty.",
+    "source": "在生存战的任意难度一局中用手枪获得50000得分",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Earn 5000 assists in total in Crazy Team Mode",
+    "method": "manual_source_format_correction",
+    "previous_english": "Earn 5,000 assists in Crazy Team Mode.",
+    "source": "在疯狂团队战中累积完成助攻达到5000次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fantasy Set acquisition unlocks on 2026-2-5",
+    "method": "manual_source_format_correction",
+    "previous_english": "Fantasy Set unlocks on February 5, 2026.",
+    "source": "奇想套装获取于2026年2月5日解锁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "How is it going, Lingke? Are you enjoying your time with the old acquaintance?",
+    "method": "manual_source_format_correction",
+    "previous_english": "How's it going, Lingke? Enjoying the company of your \"old acquaintance\"?",
+    "source": "怎么样灵珂姐姐，和“老熟人”相处的还愉快吗？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Earn a cumulative 1000000GP",
+    "method": "manual_source_format_correction",
+    "previous_english": "Earn a cumulative 1,000,000 GP",
+    "source": "您累积获得了1000000GP",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Clan funding contribution TOP10 ranking (updated every hour)",
+    "method": "manual_source_format_correction",
+    "previous_english": "Clan funding contributions top 10 ranking (updated every hour)",
+    "source": "战队资金捐献 TOP10 排行榜（每小时刷新一次）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "The room contains ineligible players, so the game cannot start",
+    "method": "manual_source_format_correction",
+    "previous_english": "There are \"unqualified\" players in the room, and the game cannot be started.",
+    "source": "房间内有“无资格”玩家，无法开启游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resets on day 1 of each month at 6 AM",
+    "method": "manual_source_format_correction",
+    "previous_english": "The system resets at 6 AM on the 1st of each month",
+    "source": "每月1号凌晨6点重置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "It really does seem connected to The Company's Emerald Serum!",
+    "method": "manual_source_format_correction",
+    "previous_english": "So this really is connected to Compni's \"Emerald Serum\"!",
+    "source": "看来真的与The Company的 “ 翡翠剂 ” 有关！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use megaphone announcements 1000 times in total",
+    "method": "manual_source_format_correction",
+    "previous_english": "Use megaphone announcements 1,000 times",
+    "source": "累积使用了1000次的喇叭喊话",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spend 50000 premium points in total in the shop",
+    "method": "manual_source_format_correction",
+    "previous_english": "Spend a total of 50,000 premium points in the Store",
+    "source": "累积在商城消费点券的数量达到50000",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Use spray graffiti 1000 times in total in battle",
+    "method": "manual_source_format_correction",
+    "previous_english": "Use spray graffiti 1,000 times during matches",
+    "source": "累积在战斗中使用了1000次的喷漆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Take 500000 effective damage in total (hidden achievement)",
+    "method": "manual_source_format_correction",
+    "previous_english": "Take a cumulative 500,000 points of effective damage (hidden achievement)",
+    "source": "自己受到的有效伤害累积达500000（隐藏成就）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Open at least two Clan Armories (excluding the System Armory) to transfer items!",
+    "method": "manual_source_format_correction",
+    "previous_english": "Open at least 2 Clan Armories (excluding the System Armory) to transfer items!",
+    "source": "至少需要开启两个或两个以上战队仓库（不包括系统仓库）才可转移道具！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "So this is Compni's Akira Human...?",
+    "method": "manual_source_format_correction",
+    "previous_english": "So this is Compni's \"Akira Human\"...?",
+    "source": "这就是康普尼的“Akira人类”……？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Is this... Emerald Serum: Quantitative Analysis of Genetic Modification?!",
+    "method": "manual_source_format_correction",
+    "previous_english": "Is this... \"Emerald Serum: Quantitative Analysis of Genetic Modification\"?!",
+    "source": "这是... 《 翡翠剂： 基因改造的量化分析 》 ？ ！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resetting this talent set consumes one Talent Reset Card. Use it?",
+    "method": "manual_source_format_correction",
+    "previous_english": "Reset this Talent loadout? This consumes 1 Talent Reset Card. Confirm use?",
+    "source": "重置该套天赋需要消耗一个天赋重置卡，确定使用么？",
+    "source_occurrences_in_v155": 2
+  }
+]

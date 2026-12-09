@@ -1,0 +1,874 @@
+[
+  {
+    "english": "Legendary Refresh",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "传奇刷新",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Damage Test",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "伤害测试",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Upgrade a purple tactic to orange.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "可以使紫色的战术升级为橙色",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Upgrade a green tactic to blue.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "可以使绿色的战术升级为蓝色",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Upgrade a blue tactic to purple.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "可以使蓝色的战术升级为紫色",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Epic Refresh",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "史诗刷新",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% dodge increases critical damage by 10%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中,每1%闪避提高暴击伤害10%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% dodge increases critical damage by 14%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中,每1%闪避提高暴击伤害14%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% dodge increases critical damage by 22%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中,每1%闪避提高暴击伤害22%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% dodge increases critical damage by 24%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中,每1%闪避提高暴击伤害24%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% damage reduction increases critical damage by 12%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%受伤减免提高暴击伤害12%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% damage reduction increases critical damage by 13%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%受伤减免提高暴击伤害13%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% damage reduction increases critical damage by 5%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%受伤减免提高暴击伤害5%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% damage reduction increases critical damage by 8%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%受伤减免提高暴击伤害8%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% damage reduction increases armament damage bonus by 4%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%受伤减免提高武装增伤4%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% damage reduction increases armament damage bonus by 5%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%受伤减免提高武装增伤5%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% damage reduction increases armament damage bonus by 6%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%受伤减免提高武装增伤6%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% damage reduction increases armament damage bonus by 8%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%受伤减免提高武装增伤8%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% dodge increases armament damage bonus by 12%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%闪避提高武装增伤12%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% dodge increases armament damage bonus by 14%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%闪避提高武装增伤14%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% dodge increases armament damage bonus by 6%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%闪避提高武装增伤6%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 1% dodge increases armament damage bonus by 8%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每1%闪避提高武装增伤8%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 10% attack speed increases critical damage by 2%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每10%攻速提高暴击伤害2%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 10% attack speed increases critical damage by 3%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每10%攻速提高暴击伤害3%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 10% attack speed increases critical damage by 4%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每10%攻速提高暴击伤害4%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 10% attack speed increases critical damage by 5%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每10%攻速提高暴击伤害5%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 10% attack speed increases armament damage bonus by 3%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每10%攻速提高武装增伤3%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 2% critical chance increases critical damage by 4%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每2%暴击提高暴击伤害4%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 2% critical chance increases critical damage by 5%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每2%暴击提高暴击伤害5%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 2% critical chance increases critical damage by 8%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每2%暴击提高暴击伤害8%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 2% critical chance increases critical damage by 9%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每2%暴击提高暴击伤害9%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 2% critical chance increases armament damage bonus by 2%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每2%暴击提高武装增伤2%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 2% critical chance increases armament damage bonus by 3%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每2%暴击提高武装增伤3%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 2% critical chance increases armament damage bonus by 5%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每2%暴击提高武装增伤5%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 20% attack speed increases armament damage bonus by 2%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每20%攻速提高武装增伤2%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 20% attack speed increases armament damage bonus by 3%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每20%攻速提高武装增伤3%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 20% attack speed increases armament damage bonus by 5%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每20%攻速提高武装增伤5%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 3% critical chance increases armament damage bonus by 8%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每3%暴击提高武装增伤8%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 5% critical chance increases weapon damage bonus by 7%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每5%暴击提高武器增伤7%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 30 additional maximum health increases armament damage bonus by 2%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每额外增加30点最大生命值提高武装增伤2%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 30 additional maximum health increases armament damage bonus by 3%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每额外增加30点最大生命值提高武装增伤3%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 30 additional maximum health increases armament damage bonus by 4%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每额外增加30点最大生命值提高武装增伤4%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For out-of-run Abyss attributes, every 30 additional maximum health increases armament damage bonus by 5%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "在深渊秘境局外属性中，每额外增加30点最大生命值提高武装增伤5%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "All In",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "孤注一掷",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Weapons that require melee attacks to trigger can also trigger when firing the primary weapon. Unique.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "所有需要近战攻击触发的武器，主武器射击时也可以触发，唯一",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "At lower health, damage increases: for every 10% health lost, armament damage bonus increases by 5%, up to 45%. Unique.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "按照当前的生命值比例，血量越少伤害越高，每减少10%生命，武装增伤提升5%，最大提升45%，唯一",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "At lower health, overload increases: for every 2% health lost, overload increases by 1%, up to 30%. Unique.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "按照当前的生命值比例，血量越少过载越高，每减少2%生命，过载属性提高1%，最多提升30%，唯一",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Critical Damage Test",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "暴击伤害测试",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Critical Chance Test",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "暴击测试",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Killing Strike",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "杀戮之击",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Weapon Test",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武器测试",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Armaments can no longer critically hit. Every 3rd damage instance deals 200% of base damage. Unique.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装不再能造成暴击，每第3次造成伤害为基础伤害的200%，唯一",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Armament damage increases by 1% on a critical hit.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装暴击时，造成的伤害提高1%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Armament damage increases by 2% on a critical hit.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装暴击时，造成的伤害提高2%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Armament damage increases by 3% on a critical hit.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装暴击时，造成的伤害提高3%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Armament damage increases by 4% on a critical hit.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装暴击时，造成的伤害提高4%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Armament damage increases by 1% when it does not critically hit.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装未暴击时，造成的伤害提高1%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Armament damage increases by 2% when it does not critically hit.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装未暴击时，造成的伤害提高2%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Armament damage increases by 3% when it does not critically hit.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装未暴击时，造成的伤害提高3%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Armament damage increases by 4% when it does not critically hit.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "武装未暴击时，造成的伤害提高4%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For every 1 orange-or-higher armament equipped, armament damage bonus increases by 10%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "每装备1件橙色及以上的武装，武装增伤提升10%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For every 1 orange-or-higher armament equipped, armament damage bonus increases by 15%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "每装备1件橙色及以上的武装，武装增伤提升15%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For every 1 orange-or-higher armament equipped, armament damage bonus increases by 22%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "每装备1件橙色及以上的武装，武装增伤提升22%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "For every 1 orange-or-higher armament equipped, armament damage bonus increases by 25%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "每装备1件橙色及以上的武装，武装增伤提升25%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Damage and Attack Speed Test",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "测试增伤攻速",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Rage Overload",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "狂怒过载",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Furious Rage",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "狂暴之怒",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "While moving, attack speed increases by 12%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,攻击速度增加12%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, attack speed increases by 18%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,攻击速度增加18%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, attack speed increases by 27%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,攻击速度增加27%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, attack speed increases by 30%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,攻击速度增加30%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, critical damage increases by 100%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,暴击伤害增加100%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, critical damage increases by 40%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,暴击伤害增加40%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, critical damage increases by 60%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,暴击伤害增加60%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, critical damage increases by 90%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,暴击伤害增加90%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, armament damage bonus increases by 20%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,武装增伤增加20%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, armament damage bonus increases by 30%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,武装增伤增加30%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, armament damage bonus increases by 45%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,武装增伤增加45%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, armament damage bonus increases by 50%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,武装增伤增加50%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, overload chance increases by 1%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,过载概率增加1%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, overload chance increases by 2%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,过载概率增加2%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, overload chance increases by 3%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,过载概率增加3%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While moving, overload chance increases by 4%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "移动时,过载概率增加4%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, attack speed increases by 12%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，攻击速度提升12%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, attack speed increases by 18%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，攻击速度提升18%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, attack speed increases by 27%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，攻击速度提升27%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, attack speed increases by 30%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，攻击速度提升30%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, critical damage increases by 100%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，暴击伤害增加100%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, critical damage increases by 40%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，暴击伤害增加40%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, critical damage increases by 60%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，暴击伤害增加60%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, critical damage increases by 90%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，暴击伤害增加90%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, armament damage bonus increases by 20%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，武装增伤20%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, armament damage bonus increases by 30%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，武装增伤30%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, armament damage bonus increases by 45%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，武装增伤45%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, armament damage bonus increases by 50%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，武装增伤50%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, overload increases by 1%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，过载提升1%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, overload increases by 2%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，过载提升2%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, overload increases by 3%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，过载提升3%",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "While standing still, overload increases by 4%.",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "站立不动时，过载提升4%",
+    "source_occurrences_in_v155": 5,
+    "previous_review_file": "overrides/v155_tactics_descriptions_batch143.json"
+  },
+  {
+    "english": "Purple Essence Device",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "紫髓装置",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Green Essence Device",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "绿髓装置",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Lethal Blade",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "致命暴刃",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Blue Essence Device",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "蓝髓装置",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Bloodrage Assault",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "血怒狂击",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Overload Test",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "过载测试",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Melee Damage Test",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "近程伤害测试",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Ranged Damage Test",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "远程伤害测试",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Precision Converter",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "高精转换仪",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  },
+  {
+    "english": "Advanced Refresh",
+    "method": "reuse_previously_reviewed_exact_source",
+    "priority": "gameplay_config",
+    "source": "高级刷新",
+    "source_occurrences_in_v155": 1,
+    "previous_review_file": "overrides/v155_tactics_names_batch144.json"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "english": "\tM107 - Tuzki (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "\tM107-流氓兔（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "\tM107 - Tuzki (5 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "\tM107-流氓兔（5天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Scar - Vermilion Bird (7 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Scar-朱雀(7天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Scar - Vermilion Bird (Permanent)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Scar-朱雀（永久）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon Claw (7 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "恶魔之爪（7天）",
+    "source_occurrences_in_v155": 2
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "english": "Immune to damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "免疫伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Grants damage immunity to both sides",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "免疫伤害，对双方生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Drain 10 health from the opponent",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "吸走敌方10血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Restore 25 health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "回复25血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gain 1 armor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加1点护甲",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Gain 1 weapon damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加1点武器伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gain 2 armor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加2点护甲",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gain 2 armor and weapon damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加2点护甲和武器伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gain 3 weapon damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加3点武器伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gain 4 weapon damage",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加4点武器伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enhancer",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "强化剂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ignore 1 armor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "忽略1点护甲",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ignore 2 armor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "忽略2点护甲",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Ignore 3 armor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "忽略3点护甲",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Ignore 4 armor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "忽略4点护甲",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "April Fools’ Grenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "愚人节手雷",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ignore the opponent’s damage immunity",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无视对方伤害免疫",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "50% chance to be immune to damage (smoke grenade effects do not stack)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "有50%几率免疫伤害(烟雾弹效果不能叠加)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Restore 2 health each round",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每回合回复2血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Restore 6 health each round",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每回合回复6血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Item Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "道具卡",
+    "source_occurrences_in_v155": 22
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 99
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 99,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 99,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "56e6894d4ef68b1a59d6d3745b4d9e947217755ccf78ea5d998be5c8b7f59127",
+  "terms_in_lexicon": 99,
+  "top_comment_counts": {
+    "V技能增加普攻伤害": 1,
+    "V技能第一把飞剑伤害": 1,
+    "上机甲偏移效果的偏移值": 1,
+    "光辉印记额外伤害26星": 1,
+    "同一目标后续每次伤害": 1,
+    "子弹初始飞行速度": 1,
+    "子弹最大飞行速度上限": 1,
+    "射弹伤害半径": 1,
+    "射弹左键飞行速度3000": 1,
+    "弹射弹加速度": 1,
+    "弹射弹最大速度": 1,
+    "火焰一费_爆炸射弹伤害": 1,
+    "火焰二费_爆炸射弹最大速度": 1,
+    "火焰二费_爆炸射弹飞行初速度": 1,
+    "腐蚀一费_射弹伤害": 1,
+    "腐蚀二费_射弹最大速度": 1,
+    "腐蚀二费_射弹飞行初速度": 1,
+    "雷一费_射弹伤害": 1,
+    "雷二费_射弹最大速度": 1,
+    "雷二费_射弹飞行初速度": 1
+  },
+  "total_source_occurrences": 99,
+  "version": "v155"
+}

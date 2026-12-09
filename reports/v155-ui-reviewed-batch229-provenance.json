@@ -1,0 +1,247 @@
+[
+  {
+    "english": "100 Gun Soul Point Card-Flame (1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100枪魂点卡-烈焰（1个）",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "24 Summer Event Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "24年暑期活动宝箱",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "S14 Rare Seasonal Artifact Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S14稀有赛季神器箱",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "S14 Seasonal Artifact Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S14赛季神器箱",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "East Asia Secret Realm Premium Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "东亚秘境尊贵宝箱",
+    "source_occurrences_in_v155": 22
+  },
+  {
+    "english": "Light Element Chest 4 Weapons",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光元素宝箱4武器",
+    "source_occurrences_in_v155": 45
+  },
+  {
+    "english": "Collector Artifact Ticket*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "典藏神器券*1",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Dual SMG Aura",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "双持冲锋枪光环",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "An item equipable in the Aura system, with exclusive functions and visual effects. The Aura system will arrive in a future version.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可在光环系统中装备的道具，包含专属功能和外显，光环系统即将于后续版本上线",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "Fallen Angel Chip Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "堕天使芯片箱",
+    "source_occurrences_in_v155": 23
+  },
+  {
+    "english": "Pet Chest Attenuation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "宠物箱子衰减",
+    "source_occurrences_in_v155": 29
+  },
+  {
+    "english": "Pet Chest Decay",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "宠物箱子衰退",
+    "source_occurrences_in_v155": 29
+  },
+  {
+    "english": "Battle Pass Store Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战令商城宝箱",
+    "source_occurrences_in_v155": 26
+  },
+  {
+    "english": "Moon Valley Exclusive Gilded Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "捧月沟专属流金宝箱",
+    "source_occurrences_in_v155": 26
+  },
+  {
+    "english": "Moon Valley High-Difficulty Gilded Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "捧月沟高难流金宝箱",
+    "source_occurrences_in_v155": 25
+  },
+  {
+    "english": "Dark Night Supply Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暗夜补给箱",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Europe Secret Realm Premium Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "欧洲秘境尊贵宝箱",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "Reaper Chip Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "死神芯片箱",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "Desert Labyrinth Exclusive Gilded Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沙漠迷城专属流金宝箱",
+    "source_occurrences_in_v155": 28
+  },
+  {
+    "english": "Zombie Hunt 7 Boss1 Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场7Boss1宝箱",
+    "source_occurrences_in_v155": 13
+  },
+  {
+    "english": "Zombie Hunt 7 Boss2 Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场7Boss2宝箱",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "Zombie Hunt 7 Standard Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场7普通宝箱",
+    "source_occurrences_in_v155": 26
+  },
+  {
+    "english": "Used to strengthen Reincarnation weapons; grants 100 experience.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "用于强化轮回神兵，可提供100点经验值",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Jingjue Ancient City Secret Realm Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精绝古城秘境宝箱",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "Jingjue Ancient City Advanced Secret Realm Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精绝古城高级秘境宝箱",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Jingjue Secret Realm Premium Chest",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "精绝秘境尊贵宝箱",
+    "source_occurrences_in_v155": 22
+  },
+  {
+    "english": "Queen Clear Chest Low Tier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "艳后通关宝箱低级",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "Queen Clear Chest High Tier",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "艳后通关宝箱高级",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Reincarnation Experience Stone",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回经验石",
+    "source_occurrences_in_v155": 27
+  },
+  {
+    "english": "Reincarnation Supply Chest R3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回补给箱R3",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Reincarnation Supply Chest R4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "轮回补给箱R4",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Threshold Sanctuary S2 Standard Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "阈界圣殿S2普通宝箱",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "Threshold Sanctuary S2 Hero Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "阈界圣殿S2英雄宝箱",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "Advanced Reincarnation Supply Chest R3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级轮回补给箱R3",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "Advanced Reincarnation Supply Chest R4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "高级轮回补给箱R4",
+    "source_occurrences_in_v155": 18
+  }
+]

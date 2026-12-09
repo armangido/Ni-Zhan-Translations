@@ -1,0 +1,590 @@
+[
+  {
+    "english": "1.1;War God attack range increased by 10%",
+    "exact_comment_source": "武神攻击范围增加10%",
+    "method": "curated_parameter_comment",
+    "source": "1.1;武神攻击范围增加10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Movement speed increase",
+    "exact_comment_source": "移速增加量",
+    "method": "curated_parameter_comment",
+    "source": "1.1;移速增加量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.1;Movement speed bonus ratio while waiting",
+    "exact_comment_source": "等待期间移速加成比例",
+    "method": "curated_parameter_comment",
+    "source": "1.1;等待期间移速加成比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.25;//Player running speed",
+    "exact_comment_source": "玩家跑步速度",
+    "method": "curated_parameter_comment",
+    "source": "1.25;//玩家跑步速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.27;Damage bonus with 2 crystals",
+    "exact_comment_source": "带2个晶石伤害加成",
+    "method": "curated_parameter_comment",
+    "source": "1.27;带2个晶石伤害加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.27;Damage bonus with 3 crystals",
+    "exact_comment_source": "带3个晶石伤害加成",
+    "method": "curated_parameter_comment",
+    "source": "1.27;带3个晶石伤害加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.27;Damage bonus with 4 crystals",
+    "exact_comment_source": "带4个晶石伤害加成",
+    "method": "curated_parameter_comment",
+    "source": "1.27;带4个晶石伤害加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.27;Damage bonus with 5 crystals",
+    "exact_comment_source": "带5个晶石伤害加成",
+    "method": "curated_parameter_comment",
+    "source": "1.27;带5个晶石伤害加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;//Meteor instant-kill range",
+    "exact_comment_source": "陨石直死范围",
+    "method": "curated_parameter_comment",
+    "source": "1.2;//陨石直死范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Boss headshot bonus",
+    "exact_comment_source": "Boss爆头加成",
+    "method": "curated_parameter_comment",
+    "source": "1.2;Boss爆头加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;R skill movement speed increase ratio",
+    "exact_comment_source": "R技能移速增加比例",
+    "method": "curated_parameter_comment",
+    "source": "1.2;R技能移速增加比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Wingman increase to bleed damage dealt",
+    "exact_comment_source": "僚机增加造成流血的伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1.2;僚机增加造成流血的伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Four-projectile synergy damage increase ratio 20%",
+    "exact_comment_source": "四个射弹连携伤害提升比例20%",
+    "method": "curated_parameter_comment",
+    "source": "1.2;四个射弹连携伤害提升比例20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Movement speed increase ratio",
+    "exact_comment_source": "增加移速的比率",
+    "method": "curated_parameter_comment",
+    "source": "1.2;增加移速的比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Additional multiplier for all set weapon bonuses",
+    "exact_comment_source": "套装所有武器增益效果额外乘数",
+    "method": "curated_parameter_comment",
+    "source": "1.2;套装所有武器增益效果额外乘数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Projectile gravity coefficient 1.2",
+    "exact_comment_source": "射弹重力系数1.2",
+    "method": "curated_parameter_comment",
+    "source": "1.2;射弹重力系数1.2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Maximum interval between skill activations",
+    "exact_comment_source": "技能释放间隔最大时间",
+    "method": "curated_parameter_comment",
+    "source": "1.2;技能释放间隔最大时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Movement speed multiplier after tail severing",
+    "exact_comment_source": "断尾后移动速度倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.2;断尾后移动速度倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Critical damage bonus",
+    "exact_comment_source": "暴击伤害加成",
+    "method": "curated_parameter_comment",
+    "source": "1.2;暴击伤害加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Critical effect ratio",
+    "exact_comment_source": "暴击效果比例",
+    "method": "curated_parameter_comment",
+    "source": "1.2;暴击效果比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Transformation time at full energy",
+    "exact_comment_source": "满能量变形时间",
+    "method": "curated_parameter_comment",
+    "source": "1.2;满能量变形时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Movement speed multiplier 20%",
+    "exact_comment_source": "移速倍率20%",
+    "method": "curated_parameter_comment",
+    "source": "1.2;移速倍率20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Jump speed multiplier",
+    "exact_comment_source": "跳起来的速度倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.2;跳起来的速度倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.2;Hook acceleration (ordered by distance from small to large)",
+    "exact_comment_source": "钩锁加速度（按距离从小到大）",
+    "method": "curated_parameter_comment",
+    "source": "1.2;钩锁加速度（按距离从小到大）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.33;Jump height multiplier",
+    "exact_comment_source": "起跳高度的倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.33;起跳高度的倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3667;Flurry windup time",
+    "exact_comment_source": "乱舞前摇时间",
+    "method": "curated_parameter_comment",
+    "source": "1.3667;乱舞前摇时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;  Headshot bonus (inactive)",
+    "exact_comment_source": "爆头加成(无效)",
+    "method": "curated_parameter_comment",
+    "source": "1.3;  爆头加成(无效)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;//Movement speed buff",
+    "exact_comment_source": "移速buff",
+    "method": "curated_parameter_comment",
+    "source": "1.3;//移速buff",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;V key skill surfing end time 3",
+    "exact_comment_source": "V键技能冲浪结束时间3",
+    "method": "curated_parameter_comment",
+    "source": "1.3;V键技能冲浪结束时间3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;Six-piece set, Rage-critical damage",
+    "exact_comment_source": "六件套,狂暴-暴击伤害",
+    "method": "curated_parameter_comment",
+    "source": "1.3;六件套,狂暴-暴击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;Life-steal effect lifetime",
+    "exact_comment_source": "吸血特效存在时间",
+    "method": "curated_parameter_comment",
+    "source": "1.3;吸血特效存在时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;Rage damage increase percentage",
+    "exact_comment_source": "狂暴增伤百分比",
+    "method": "curated_parameter_comment",
+    "source": "1.3;狂暴增伤百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;First-stage damage trigger time",
+    "exact_comment_source": "第一段伤害触发时间",
+    "method": "curated_parameter_comment",
+    "source": "1.3;第一段伤害触发时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;Movement speed increased by 30% when escaping a stuck state",
+    "exact_comment_source": "脱离卡死提速30%",
+    "method": "curated_parameter_comment",
+    "source": "1.3;脱离卡死提速30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.3;Damage multiplier when linking 2 traps",
+    "exact_comment_source": "连2个陷阱时伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.3;连2个陷阱时伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.4;//Ice Fist lifetime",
+    "exact_comment_source": "冰拳生命周期",
+    "method": "curated_parameter_comment",
+    "source": "1.4;//冰拳生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.4;//Outward flight duration",
+    "exact_comment_source": "往外飞持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.4;//往外飞持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.4;3P view camera height offset ratio",
+    "exact_comment_source": "3P视角摄像机高度偏移比例",
+    "method": "curated_parameter_comment",
+    "source": "1.4;3P视角摄像机高度偏移比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.4;Ultimate special firing animation duration (deprecated)",
+    "exact_comment_source": "大招特殊开火动画时长（废弃）",
+    "method": "curated_parameter_comment",
+    "source": "1.4;大招特殊开火动画时长（废弃）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.4;Armor base eye height multiplier",
+    "exact_comment_source": "战甲基础视线高度倍数",
+    "method": "curated_parameter_comment",
+    "source": "1.4;战甲基础视线高度倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.50;Movement speed increase multiplier",
+    "exact_comment_source": "加移速倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.50;加移速倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.51;Damage bonus with 6 crystals, prevents array overflow",
+    "exact_comment_source": "带6个晶石伤害加成,防止数组越界",
+    "method": "curated_parameter_comment",
+    "source": "1.51;带6个晶石伤害加成,防止数组越界",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.53;//V key skill animation duration",
+    "exact_comment_source": "V键技能动画时长",
+    "method": "curated_parameter_comment",
+    "source": "1.53;//V键技能动画时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;              //Rise speed",
+    "exact_comment_source": "升起速度",
+    "method": "curated_parameter_comment",
+    "source": "1.5;              //升起速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5; //Infection prevention mechanism check time",
+    "exact_comment_source": "感染预防机制检测时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5; //感染预防机制检测时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Zone C Boss portal cooldown",
+    "exact_comment_source": "C区Boss传送阵CD",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//C区Boss传送阵CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Damage hitbox spread time, stops increasing after this",
+    "exact_comment_source": "伤害盒蔓延时间 超过就不涨了",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//伤害盒蔓延时间 超过就不涨了",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Impact sonic wave spread time",
+    "exact_comment_source": "冲击音波扩散时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//冲击音波扩散时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Health change multiplier per break",
+    "exact_comment_source": "每次击破血量变动倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//每次击破血量变动倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Warning area delay after target selection",
+    "exact_comment_source": "选定目标后警示区的延迟",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//选定目标后警示区的延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Spear-to-projectile animation duration",
+    "exact_comment_source": "长枪变射弹动作时长",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//长枪变射弹动作时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;//Screen shake delay",
+    "exact_comment_source": "震屏延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//震屏延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;BOSS weak point attack bonus ratio",
+    "exact_comment_source": "BOSS弱点攻击加成比例",
+    "method": "curated_parameter_comment",
+    "source": "1.5;BOSS弱点攻击加成比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Time from V skill landing to explosion magic circle spawn",
+    "exact_comment_source": "V技能落地到爆炸生成魔法阵之间的时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;V技能落地到爆炸生成魔法阵之间的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;v skill damage scale",
+    "exact_comment_source": "v技能伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "1.5;v技能伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Courtyard Tower power increased by an additional 150%",
+    "exact_comment_source": "中庭之塔电力值额外增加150%",
+    "method": "curated_parameter_comment",
+    "source": "1.5;中庭之塔电力值额外增加150%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Transfer ratio",
+    "exact_comment_source": "传导比例",
+    "method": "curated_parameter_comment",
+    "source": "1.5;传导比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Damage duration",
+    "exact_comment_source": "伤害持续时长",
+    "method": "curated_parameter_comment",
+    "source": "1.5;伤害持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Idle damage increase scale",
+    "exact_comment_source": "停机增伤缩放",
+    "method": "curated_parameter_comment",
+    "source": "1.5;停机增伤缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Wingman rage damage multiplier",
+    "exact_comment_source": "僚机狂暴伤害倍数",
+    "method": "curated_parameter_comment",
+    "source": "1.5;僚机狂暴伤害倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Freeze duration",
+    "exact_comment_source": "冰冻持续",
+    "method": "curated_parameter_comment",
+    "source": "1.5;冰冻持续",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Freeze duration (elite monsters)",
+    "exact_comment_source": "冰冻时间（精英怪）",
+    "method": "curated_parameter_comment",
+    "source": "1.5;冰冻时间（精英怪）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Monster spawn interval",
+    "exact_comment_source": "出怪间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;出怪间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Switch duration",
+    "exact_comment_source": "切换时长",
+    "method": "curated_parameter_comment",
+    "source": "1.5;切换时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Acceleration ratio",
+    "exact_comment_source": "加速比率",
+    "method": "curated_parameter_comment",
+    "source": "1.5;加速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Cannot revert for a period after transformation begins",
+    "exact_comment_source": "变身开始一段时间不能变回去",
+    "method": "curated_parameter_comment",
+    "source": "1.5;变身开始一段时间不能变回去",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Right-click skill early end time",
+    "exact_comment_source": "右键技能提前结束时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;右键技能提前结束时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Immobile duration after hitting a player",
+    "exact_comment_source": "命中人后无法移动的时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;命中人后无法移动的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Skill 6 warning area width",
+    "exact_comment_source": "技能6预警区宽度",
+    "method": "curated_parameter_comment",
+    "source": "1.5;技能6预警区宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Speed increase ratio after a successful block",
+    "exact_comment_source": "格挡成功获得的加速比率",
+    "method": "curated_parameter_comment",
+    "source": "1.5;格挡成功获得的加速比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Snowball rolling speed (multiple of normal walking speed)",
+    "exact_comment_source": "滚雪球速度(正常走路的几倍)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;滚雪球速度(正常走路的几倍)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Hover state air friction coefficient",
+    "exact_comment_source": "滞空状态空气摩擦力系数",
+    "method": "curated_parameter_comment",
+    "source": "1.5;滞空状态空气摩擦力系数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;First-stage damage increases movement speed",
+    "exact_comment_source": "第一段伤害增加移速",
+    "method": "curated_parameter_comment",
+    "source": "1.5;第一段伤害增加移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Falling rock active time (fall and attack)",
+    "exact_comment_source": "落石作用时间（落下，攻击）",
+    "method": "curated_parameter_comment",
+    "source": "1.5;落石作用时间（落下，攻击）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Falling rock warning duration",
+    "exact_comment_source": "落石提示时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;落石提示时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Ant egg spawn interval",
+    "exact_comment_source": "蚁卵产生间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;蚁卵产生间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Ant egg warning duration",
+    "exact_comment_source": "蚁卵预警持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;蚁卵预警持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Damage hitbox activation delay after trap trigger",
+    "exact_comment_source": "触发陷阱之后伤害盒的生效延迟",
+    "method": "curated_parameter_comment",
+    "source": "1.5;触发陷阱之后伤害盒的生效延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Jump height ratio",
+    "exact_comment_source": "跳高比例",
+    "method": "curated_parameter_comment",
+    "source": "1.5;跳高比例",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Melee damage multiplier",
+    "exact_comment_source": "近战伤害倍数",
+    "method": "curated_parameter_comment",
+    "source": "1.5;近战伤害倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Damage multiplier when linking 3 traps",
+    "exact_comment_source": "连3个陷阱时伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "1.5;连3个陷阱时伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Chain lifetime",
+    "exact_comment_source": "锁链生命周期",
+    "method": "curated_parameter_comment",
+    "source": "1.5;锁链生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Lightning Wolf attack interval",
+    "exact_comment_source": "闪电狼攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "1.5;闪电狼攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5;Warning area duration",
+    "exact_comment_source": "预警区持续时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5;预警区持续时间",
+    "source_occurrences_in_v155": 1
+  }
+]

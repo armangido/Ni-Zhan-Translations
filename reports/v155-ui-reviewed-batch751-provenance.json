@@ -1,0 +1,198 @@
+[
+  {
+    "english": "Death Knight Transformation Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "死亡骑士变身卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Death Knight Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "死亡骑士核",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Path of Survival Level 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "求生之道1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Path of Survival Level 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "求生之道2级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Path of Survival Level 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "求生之道3级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Path of Survival Level 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "求生之道4级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Path of Survival Level 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "求生之道5级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Poseidon Active Skill",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "波塞冬主动技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Queen Poseidon Series",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "波塞冬女王系列",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lava Transformation Helmet Skill: Revive Immediately and Increase Movement Speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "熔岩幻化头盔技能立即复活并增加移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Alice Series",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "爱丽丝系列",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hunting Grounds 7 Beginner Stage Chest",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场7新手关宝箱",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Soul Hunt Opening Formation",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎魂初阵",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Soul Hunt Altar",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎魂圣坛",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Soul Hunt Baptism",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎魂洗礼",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Demon Hunter Chest Exchange Voucher*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎魔宝盒兑换券*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon Hunt Challenge: Increase Critical Chance and Reduce Damage Taken",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎魔挑战提升暴击率减伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sweet Drink",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "甜饮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Obtained from Mystic Contract",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神秘契约获得",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rare Item Fragment*1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "稀有道具碎片*1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rare Item Fragment*20",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "稀有道具碎片*20",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fine Item Fragment*30",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精良道具碎片*30",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Selectable Item Fragment*2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自选道具碎片*2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Selectable Item Fragment*20",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自选道具碎片*20",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Selectable Item Fragment*5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自选道具碎片*5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Selectable Item Fragment*9",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "自选道具碎片*9",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Using a Hunting Grounds skill grants a 5-second effect that increases damage by 5%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "释放猎场技能时可获得持续5秒的伤害增加5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Using a Hunting Grounds skill grants a 5-second effect that increases fire rate by 5%",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "释放猎场技能时可获得持续5秒的射速增加5%",
+    "source_occurrences_in_v155": 1
+  }
+]

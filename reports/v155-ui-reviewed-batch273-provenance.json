@@ -1,0 +1,142 @@
+[
+  {
+    "english": "Vermilion Bird description",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "朱雀的描述信息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Death Knight",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "死亡骑士",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Death Knight BOSS Skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "死亡骑士BOSS技能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Event period: 7/5~12/13 (month/day)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "活动时间：7月5日~12月13日",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select to obtain a Holy Spirit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "点击获取圣灵",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Tortoise description",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "玄武的描述信息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "White Tiger description",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "白虎的描述信息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At season settlement, the Abyss leaderboard is saved in that season's Hall of Fame. Select the button below to view it.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "秘境排行榜在赛季结算时，会保留在该赛季的名人堂中。点击下方按钮进行查看",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Model m233 (Time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "编号m233(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Emerald",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "翡翠",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Emote System Guide",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "表情系统功能说明",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Verbal Harassment Complaint",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "语言骚扰投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Please select a reason for the complaint",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "请选择投诉理由",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bounty Hunter",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "赏金猎人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cyborg Terminator",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "赛博格终结者",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Quantum Helmet (Time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "量子魔盔(时限)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gold gain increased by 10%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "金币增长提升10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Dragon description",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "青龙的描述信息",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Static Bubble Emote Pack",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "静态气泡表情包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "First Win Reset Card (Time-limited)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "首胜重置卡(时限)",
+    "source_occurrences_in_v155": 1
+  }
+]

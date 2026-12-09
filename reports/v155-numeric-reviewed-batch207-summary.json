@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 138
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 69,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 138,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "e5fe4f94628113ccd824cc43d8575e8a404e08fa28e86d8a05a4baa6df31421b",
+  "terms_in_lexicon": 69,
+  "top_comment_counts": {
+    "冲刺动画长度": 2,
+    "出生点偏移": 2,
+    "击退范围": 2,
+    "单体伤害": 2,
+    "吸力范围": 2,
+    "左键射弹伤害范围": 2,
+    "掉落长枪在地面时长": 2,
+    "流血伤害": 2,
+    "灼烧伤害": 2,
+    "熟练度提升伤害": 2,
+    "爆炸时间": 2,
+    "碎冰伤害范围": 2,
+    "穿透射弹加速度": 2,
+    "穿透射弹最大速度": 2,
+    "粘液弹伤害": 2,
+    "能量护盾受击固定血量": 2,
+    "落地伤害半径": 2,
+    "连续命中时间判断": 2,
+    "追踪弹伤害": 2,
+    "飞行体伤害": 2
+  },
+  "total_source_occurrences": 138,
+  "version": "v155"
+}

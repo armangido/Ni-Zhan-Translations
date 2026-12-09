@@ -1,0 +1,177 @@
+[
+  {
+    "english": "Corrosion Mark: [Corrosion] damage increased",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "侵蚀烙印：【侵蚀】伤害提升",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Double Infusion: [Shadow Infusion] grants a larger normal attack damage bonus",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加倍灌注：【暗影灌注】为普攻增伤提高",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Load: Reload time reduced by 20%; for $num2$s after reloading, fire rate increases by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加载：换弹时间减少20%，换弹后$num2$s内射速提升$num1$",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Load: Reload time reduced by 20%; fire rate increases for several seconds after reloading",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加载：换弹时间减少20%，换弹后数秒内射速提升",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Soul-Devouring Mark: [Corrosion] damage is greatly increased, and the Shadow Domain applies [Corrosion] to targets;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "噬魂烙印：【侵蚀】伤害大幅提升，暗影领域会对目标施加【侵蚀】效果；",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Shadow Blade Resonance: Attack frequency increases when bullets are Shadowbinding Thorns",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "影刃共鸣：子弹为缚影棘时，攻击频率提升",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Endless Rend: Shadowbinding Thorn critical chance increased",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽撕裂：缚影棘暴击概率提升",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Endless Strangulation: Shadowbinding Thorn critical damage increased",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "无尽绞杀：缚影棘暴击伤害提升",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Critical damage <font color='#62C609'>+$num1$%</font>",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暴击伤害 <font color='#62C609'>+$num1$%</font>",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Armament damage bonus <font color='#62C609'>+$num1$%</font>",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武装增伤 <font color='#62C609'>+$num1$%</font>",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Eternal Synchronization: Each [Shadow Infusion] stack grants less damage, but the maximum stacks and duration are greatly increased. Bullets become Shadowbinding Thorns, and normal attacks also add [Shadow Infusion] stacks on hit;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "永劫同调：每层【暗影灌注】提升的伤害降低，但层数上限和持续时间大幅提升，子弹被替换为缚影棘，普攻命中目标也会叠加【暗影灌注】；",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Eternity: V skill duration +$num1$ seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "永恒：V技能持续时间+$num1$秒",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Eternity: V skill duration increased by several seconds",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "永恒：V技能持续时间数秒",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Terminating Ripple: Normal attack damage increased",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "终止波纹：普攻伤害提升",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Terminating Ripple: Normal attack damage increased by $num1$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "终止波纹：普攻伤害提升$num1$",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Void Devour: Shadow Devour damage increased",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "虚空吞噬：暗影吞噬伤害提升",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Siphon: The skill can charge in the background",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "虹吸：技能能够在后台充能",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Siphon: The skill can charge in the background at $num1$ of normal charging speed",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "虹吸：技能能够在后台充能，速度为普通充能的$num1$",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Overload: Attack speed increases by $num1$ and normal attack damage decreases by $num2$",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "过载：攻击速度提高$num1$，普攻伤害降低$num2$",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Overload: Attack speed increased, normal attack damage reduced",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "过载：攻击速度提高，普攻伤害降低",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Close-range damage <font color='#62C609'>+$num1$%</font>",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "近程伤害 <font color='#62C609'>+$num1$%</font>",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Long-range damage <font color='#62C609'>+$num1$%</font>",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "远程伤害 <font color='#62C609'>+$num1$%</font>",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Domain Collapse: Shadow Domain damage increased",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "领域坍缩：暗影领域伤害提升",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Hunger: The skill can charge while in the backpack",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "饥渴：技能能够在背包充能",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Dark Domain Spread: Killing a target creates a small Shadow Domain beneath it that deals continuous damage. Standing inside slowly restores energy;",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "黯域蔓延：击杀目标时，会在其脚下生成一个小型的暗影领域，持续造成伤害，站在此区域内会缓慢回复能量；",
+    "source_occurrences_in_v155": 11
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 77
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 77,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 77,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "2b2c2adede1f4e4884bf9473aca0b822113e8ca1b0fba7018b663d68c471a9d1",
+  "terms_in_lexicon": 77,
+  "top_comment_counts": {
+    "伴随链接，伤害的递减比率": 1,
+    "冲刺一次后冷却CD": 1,
+    "最终决战音效分数百分比": 1,
+    "有功夫熊猫宠物时冰冻概率": 1,
+    "正面减伤": 1,
+    "每次连击成功减少的持续时间": 1,
+    "灼烧区域减速倍率": 1,
+    "爬升阶段减伤": 1,
+    "狂暴后毒气沼泽扩散速度": 1,
+    "白蛇伤害延时": 1,
+    "第二次轻击后多长时间造成伤害": 1,
+    "第二状态刀第三状态的积分百分比": 1,
+    "虚拟女帝的攻击频率": 1,
+    "蜘蛛合体过程中的减伤比例": 1,
+    "触发无人机的血量比例": 1,
+    "距离衰减": 1,
+    "转入第二阶段剩余血量比例": 1,
+    "随射程衰减系数": 1,
+    "飞雷神HUD特效可配置位置X": 1,
+    "黑洞时手臂减伤": 1
+  },
+  "total_source_occurrences": 77,
+  "version": "v155"
+}

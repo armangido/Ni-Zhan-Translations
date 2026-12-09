@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 66
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 66,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 66,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "c8d28a042a318f9ab7dba47836064315a7826e08dad50cd389b4f4ddd0e41dfc",
+  "terms_in_lexicon": 66,
+  "top_comment_counts": {
+    "右键范围": 1,
+    "叶片伤害范围": 1,
+    "叶片持续伤害范围": 1,
+    "吸血-最多恢复500点": 1,
+    "回旋镖追踪加速度": 1,
+    "回溯增加血量": 1,
+    "圈的半径,用来判定是否减伤": 1,
+    "塔防模式下初始增加的金币": 1,
+    "大富翁-塔防最高可得500金币": 1,
+    "大斧子伤害范围": 1,
+    "大蝙蝠群落地伤害": 1,
+    "射弹伤害范围半径": 1,
+    "射弹爆炸范围": 1,
+    "左键向前冲量": 1,
+    "扑杀普通伤害": 1,
+    "扔出去范围伤害值": 1,
+    "技能伤害半径": 1,
+    "投枪未找到敌人时在玩家前方多远处生成": 1,
+    "持续伤害范围": 1,
+    "玩家每拥有X点暴击伤害，提供一层雷鸣咒": 1
+  },
+  "total_source_occurrences": 66,
+  "version": "v155"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "english": "A little piece of the deep sea held in your palm, with clownfish swimming in the tank. [Basic Attack - Swimming Fish]: Fire a clownfish that swims forward. [Right Mouse Skill - Instant Transmutation]: Turn the targeted monster into a fish and place it in the tank. [Trait - In and Out Puzzle]: For every 1 fish added, gain 1 swimming fish count, increasing Swimming Fish damage based on the count. Each time a fish is added, there is a chance that 1 fish escapes. When the number of fish reaches a certain value, there is a chance that more escape. The swimming fish count has a maximum.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "一缸捧在掌心的深海，小丑鱼在缸中游弋。 【普攻-游鱼】：发射小丑鱼向前游动。【右键技能-顷刻炼化】：将瞄准怪物变成鱼放入鱼缸。【特性-出入谜题】：每放入1只鱼获得1点游鱼计数，基于游鱼计数获得“游鱼”伤害提升。但每次放入鱼时有一定概率逃出1只鱼。当鱼的数量达到一定值时，有一定概率逃出更多鱼。游鱼计数有上限。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "A little piece of the deep sea held in your palm, with clownfish swimming in the tank. This one enjoys a little radiation. [Basic Attack - Swimming Fish]: Fire a clownfish that swims forward. [Right Mouse Skill - Instant Transmutation]: Turn the targeted monster into a fish and place it in the tank. [Trait - In and Out Puzzle]: For every 1 fish added, gain 1 swimming fish count, increasing Swimming Fish damage based on the count. Each time a fish is added, there is a chance that 1 fish escapes. When the number of fish reaches a certain value, there is a chance that more escape. The swimming fish count has a maximum.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "一缸捧在掌心的深海，小丑鱼在缸中游弋。只是它有些享辐。【普攻-游鱼】：发射小丑鱼向前游动。【右键技能-顷刻炼化】：将瞄准怪物变成鱼放入鱼缸。【特性-出入谜题】：每放入1只鱼获得1点游鱼计数，基于游鱼计数获得“游鱼”伤害提升。但每次放入鱼时有一定概率逃出1只鱼。当鱼的数量达到一定值时，有一定概率逃出更多鱼。游鱼计数有上限。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "A little piece of the deep sea held in your palm, with clownfish swimming in the tank. This one is particularly colorful. [Basic Attack - Swimming Fish]: Fire a clownfish that swims forward. [Right Mouse Skill - Instant Transmutation]: Turn the targeted monster into a fish and place it in the tank. [Trait - In and Out Puzzle]: For every 1 fish added, gain 1 swimming fish count, increasing Swimming Fish damage based on the count. Each time a fish is added, there is a chance that 1 fish escapes. When the number of fish reaches a certain value, there is a chance that more escape. The swimming fish count has a maximum.",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "一缸捧在掌心的深海，小丑鱼在缸中游弋。只是它有些炫彩。【普攻-游鱼】：发射小丑鱼向前游动。【右键技能-顷刻炼化】：将瞄准怪物变成鱼放入鱼缸。【特性-出入谜题】：每放入1只鱼获得1点游鱼计数，基于游鱼计数获得“游鱼”伤害提升。但每次放入鱼时有一定概率逃出1只鱼。当鱼的数量达到一定值时，有一定概率逃出更多鱼。游鱼计数有上限。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "An owl-shaped war machine forged from cold iron, its keen blades concealing defensive power. It circles toward the battlefield and alights on a stronghold, its cold glow surrounding the defenses and giving allies a firm foothold: a silent, reliable mechanical scout.\\n[Tower Defense Bonus] Passive: Bringing it into a match increases the maximum number of traps that can be placed and greatly reduces the coin cost of upgrading traps.\\n[Owl’s Blessing] Press T+3 to activate the skill, increasing the player’s damage for 14 seconds and restoring 1 core health (up to 5 times, without exceeding the maximum). Frostblade Hunter Owl is also summoned and flies to the selected defense tower, giving it and some nearby towers a small additional damage bonus.\\n[Cooperative Bonus] Owning Crimson Flame War Eagle as well further improves the Tower Defense trap limit, active skill cooldown, core health restored by the active skill, and duration of its damage bonus. Using the skill also summons Crimson Flame War Eagle to fight alongside it (skill damage is halved).",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "冷铁锻铸的鸮形战械，凛冽锋刃凝于躯身，暗藏守御之能。它盘旋奔赴战地，栖落坚垒之上，肃冷微光萦绕工事，为阵前友军筑牢依托，是静默可靠的机械斥候。\\n【塔防增益】被动技能：携带进局提升释放陷阱数量上限；升级陷阱时金币消耗大幅减免。\\n【飞鸮加持】T+3释放主动技能，为玩家自身提供部分增伤，持续14秒。回复1点核心血量（至多生效5次且不可超过上限）。同时寒锋猎鸮被召唤到战场中，飞向指定的防御塔，对其以及周边的部分防御塔提供额外小幅增伤效果。\\n【连携增益】同时拥有赤焰战鹫后，塔防增益的陷阱数量上限、主动技能冷却时间，主动技能回复的核心血量，主动技能增伤持续时间将会进一步强化。并且释放技能后赤焰战鹫也会被召唤到战场中协同战斗（技能伤害效果减半）。",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "A vulture war machine rebuilt from refined steel, with a crimson flame core lying dormant inside, carrying a ferocity that burns everything away. As it crosses the sky, waves of fire follow in its wake and the flames linger: a blazing mechanical hunter on the battlefield.\\n[Tower Defense Bonus] Passive: Bringing it into a match increases the maximum number of traps that can be placed and greatly reduces the coin cost of upgrading traps.\\n[Flame Path] Press T+3 to activate the skill, increasing the player’s damage for 14 seconds and restoring 1 core health (up to 5 times, without exceeding the maximum). Crimson Flame War Eagle is also summoned to bombard monsters along its path. The lingering flames continue to deal percentage-based health loss over time to non-BOSS enemies, with a damage cap against BOSS enemies.\\n[Cooperative Bonus] Owning Frostblade Hunter Owl as well further improves the Tower Defense trap limit, active skill cooldown, core health restored by the active skill, and duration of its damage bonus. Using the skill also summons Frostblade Hunter Owl to fight alongside it (skill bonus effects are halved).",
+    "method": "manual_exact_phrase",
+    "priority": "item_catalog",
+    "source": "精钢重构的秃鹫战械，赤红焰核在机身蛰伏，裹挟焚尽一切的凶戾。它掠过长空之时，火浪随影铺展，烈焰余威久久不散，是战场之上炙烈的机械猎手。\\n【塔防增益】被动技能：携带进局提升释放陷阱数量上限；升级陷阱时金币消耗大幅减免。\\n【火焰路径】T+3释放主动技能，为玩家自身提供部分增伤，持续14秒。回复1点核心血量（至多生效5次且不可超过上限）。同时赤焰战鹫被召唤到战场中，对沿途的怪物进行范围轰炸，轰炸后地面残留余焰会继续造成持续百分比掉血伤害（非BOSS），对BOSS时余焰有伤害上限。\\n【连携增益】同时拥有寒锋猎鸮后，塔防增益的陷阱数量上限、主动技能冷却时间，主动技能回复的核心血量，主动技能增伤持续时间将会进一步强化。并且释放技能后寒锋猎鸮也会被召唤到战场中协同战斗（技能增益效果减半）。",
+    "source_occurrences_in_v155": 2
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "version": 150,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "scope": "Evangelion and anniversary weapon pickup, icon and item labels",
+  "glossary": "Base names follow the installed TGWeapon catalog. Unit-00, Unit-01, and Unit-08 follow crossover naming.",
+  "files": [
+    {
+      "file": "TGWeapon.cht",
+      "sha256": "d464b0d958f8381149ce45a501b4fbb197f998480e1cf3bd0d59e2496522f22d",
+      "encoding": "gb18030",
+      "entries": [
+        {
+          "line": 3776,
+          "section": "TGWeap_AK47SwordII2",
+          "key": "ItemName",
+          "source": "AK47军魂(四周年版)",
+          "english": "AK47 Military Spirit (4th Anniversary Edition)"
+        },
+        {
+          "line": 3777,
+          "section": "TGWeap_AK47SwordII2",
+          "key": "PickupMessage",
+          "source": "\"AK47军魂(四周年版) \"",
+          "english": "\"AK47 Military Spirit (4th Anniversary Edition) \""
+        },
+        {
+          "line": 3778,
+          "section": "TGWeap_AK47SwordII2",
+          "key": "IconTextString",
+          "source": "\"AK47军魂(四周年版) \"",
+          "english": "\"AK47 Military Spirit (4th Anniversary Edition) \""
+        },
+        {
+          "line": 5997,
+          "section": "TGWeap_SCARSEVA",
+          "key": "ItemName",
+          "source": "Scar朱雀-零号机",
+          "english": "SCAR Vermilion Bird - Unit-00"
+        },
+        {
+          "line": 5998,
+          "section": "TGWeap_SCARSEVA",
+          "key": "PickupMessage",
+          "source": "\"Scar朱雀-零号机\"",
+          "english": "\"SCAR Vermilion Bird - Unit-00\""
+        },
+        {
+          "line": 5999,
+          "section": "TGWeap_SCARSEVA",
+          "key": "IconTextString",
+          "source": "\"Scar朱雀-零号机\"",
+          "english": "\"SCAR Vermilion Bird - Unit-00\""
+        },
+        {
+          "line": 8293,
+          "section": "TGWeap_SnakeSword8",
+          "key": "ItemName",
+          "source": "马来剑-八周年",
+          "english": "Malay Sword - 8th Anniversary"
+        },
+        {
+          "line": 8294,
+          "section": "TGWeap_SnakeSword8",
+          "key": "PickupMessage",
+          "source": "\"马来剑-八周年\"",
+          "english": "\"Malay Sword - 8th Anniversary\""
+        },
+        {
+          "line": 8295,
+          "section": "TGWeap_SnakeSword8",
+          "key": "IconTextString",
+          "source": "\"马来剑-八周年\"",
+          "english": "\"Malay Sword - 8th Anniversary\""
+        },
+        {
+          "line": 12045,
+          "section": "TGWeap_M4A1SEVA",
+          "key": "ItemName",
+          "source": "M4青龙-初号机",
+          "english": "M4A1 Azure Dragon - Unit-01"
+        },
+        {
+          "line": 12046,
+          "section": "TGWeap_M4A1SEVA",
+          "key": "PickupMessage",
+          "source": "\"M4青龙-初号机\"",
+          "english": "\"M4A1 Azure Dragon - Unit-01\""
+        },
+        {
+          "line": 12047,
+          "section": "TGWeap_M4A1SEVA",
+          "key": "IconTextString",
+          "source": "\"M4青龙-初号机\"",
+          "english": "\"M4A1 Azure Dragon - Unit-01\""
+        },
+        {
+          "line": 12306,
+          "section": "TGWeap_M107SEVA",
+          "key": "ItemName",
+          "source": "M107混沌-八号机",
+          "english": "M107 Chaos - Unit-08"
+        },
+        {
+          "line": 12307,
+          "section": "TGWeap_M107SEVA",
+          "key": "PickupMessage",
+          "source": "\"M107混沌-八号机\"",
+          "english": "\"M107 Chaos - Unit-08\""
+        },
+        {
+          "line": 12308,
+          "section": "TGWeap_M107SEVA",
+          "key": "IconTextString",
+          "source": "\"M107混沌-八号机\"",
+          "english": "\"M107 Chaos - Unit-08\""
+        }
+      ]
+    }
+  ]
+}

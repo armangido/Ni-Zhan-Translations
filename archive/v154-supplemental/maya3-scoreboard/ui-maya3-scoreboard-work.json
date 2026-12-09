@@ -1,0 +1,223 @@
+{
+  "status": "offline_package_structurally_checked_visual_and_game_loader_qa_pending_not_installed",
+  "date": "2026-11-25",
+  "runtime_context": "Parent reported SV-Maya_3_Main and SVHud.UIScene.TabScore in the running client; no private logs or screenshots are included.",
+  "source": {
+    "package": "TGame/CookedPC/PVE/SVHUD.upk",
+    "bytes": 761521,
+    "sha256": "076d574be736cdb564b65e044ac4c2e10f0b19402491c3036da4719c19078052",
+    "texture": {
+      "path": "Textures.TabScoreBG",
+      "export_index": 116,
+      "serialized_offset": 358475,
+      "serialized_bytes": 23364,
+      "sha256": "13b388137f89bf5bf7c7fbfef7dc0a03003732249d11178cd6bdd5fbea436ee9",
+      "width": 512,
+      "height": 768,
+      "format": "PF_DXT5/BC3",
+      "mip_count": 1,
+      "bulk_offset": 358916,
+      "expanded_bytes": 393216,
+      "lzo_blocks": 3
+    },
+    "scene_chain": [
+      "UIScene.TabScore.TabScoreBG (UIImage, export 696)",
+      "ImageComponentTemplate (UIComp_DrawImage, export 201)",
+      "UITexture_12 (export 1578)",
+      "Textures.TabScoreBG (Texture2D, export 116)"
+    ],
+    "excluded_preview": {
+      "path": "UIScene.TabScore.TabScore_Preview",
+      "export_index": 129,
+      "serialized_offset": 451519,
+      "serialized_bytes": 11383
+    }
+  },
+  "labels": [
+    {
+      "original": "排名",
+      "english": "Rank",
+      "source_pixel_bounds_xyxy": [
+        25,
+        119,
+        53,
+        135
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "昵称",
+      "english": "Player",
+      "source_pixel_bounds_xyxy": [
+        117,
+        119,
+        147,
+        135
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "战队",
+      "english": "Clan",
+      "source_pixel_bounds_xyxy": [
+        262,
+        119,
+        292,
+        136
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "本局得分",
+      "english": "Score",
+      "source_pixel_bounds_xyxy": [
+        355,
+        118,
+        413,
+        135
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "当前时长",
+      "english": "Elapsed",
+      "source_pixel_bounds_xyxy": [
+        63,
+        268,
+        122,
+        284
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "当前个人分数",
+      "english": "Your Score",
+      "source_pixel_bounds_xyxy": [
+        63,
+        294,
+        150,
+        310
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "我的最高得分",
+      "english": "Best Score",
+      "source_pixel_bounds_xyxy": [
+        292,
+        268,
+        380,
+        284
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "我的最高杀敌",
+      "english": "Best Kills",
+      "source_pixel_bounds_xyxy": [
+        292,
+        294,
+        380,
+        310
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "当前关卡奖励",
+      "english": "Stage Rewards",
+      "source_pixel_bounds_xyxy": [
+        216,
+        327,
+        301,
+        344
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    },
+    {
+      "original": "掉落列表",
+      "english": "Drops",
+      "source_pixel_bounds_xyxy": [
+        32,
+        344,
+        93,
+        361
+      ],
+      "evidence": "local Chinese OCR on decoded texture; English candidate OCR after BC3 encoding"
+    }
+  ],
+  "unresolved": [
+    {
+      "original": "观察者",
+      "english_candidate": "Spectators",
+      "status": "not located in TabScoreBG by local OCR; separate scene component exists; runtime source remains unproven",
+      "possible_native_source": "UTGame.u Default__TGHUD.SpectatorString contains 观察者; generic TGTabScoreBoard.DrawItemText_Common draws it for spectators, but its use by this Maya scene has not been established",
+      "current_localization": "Installed CHT utgame.cht [TGHUD] SpectatorString is Observer; whether Maya resolves it or the native default remains unproven"
+    }
+  ],
+  "dynamic_elements": [
+    "BestScore",
+    "BestKill",
+    "CurrentRound",
+    "CurrentScore",
+    "player names, team names, scores and ping",
+    "Spectators child entries"
+  ],
+  "candidate": {
+    "type": "standalone DDS, separate from the experimental offline package; no installer",
+    "sha256": "78f9582f3a2ec70e2a85075b8a18a9f8e6568dc0340c968b106c0e7132a19954",
+    "bc3_sha256": "76590e2bf2c6ee0131e3e1df94653c1846e30ab9bd67604616e57d4bcd0892a9",
+    "width": 512,
+    "height": 768,
+    "format": "DXT5/BC3",
+    "mip_count": 1,
+    "selected_4x4_blocks": 929,
+    "outside_selected_blocks": "original BC3 bytes, decoded pixels and alpha are identical",
+    "inside_selected_blocks": "color and alpha can change to remove Chinese glyphs and draw English",
+    "visual_review": "pending; OCR is not a substitute for visual approval or in-game testing",
+    "installation": "not installed"
+  },
+  "exclusions": [
+    "Spectators caption until its source is established",
+    "HUD role badge",
+    "blank ranking hotkey"
+  ],
+  "validations": [
+    "exact package and export SHA-256",
+    "scene reference chain and serialized texture properties",
+    "local Chinese OCR source labels",
+    "English OCR after BC3 encoding on dark and light backgrounds",
+    "independent BC3 block scope check",
+    "CLI check and stage reproduction",
+    "synthetic bad-hash and Git-output refusals",
+    "LZO compression/decompression round trips",
+    "package CLI check and stage on Windows; exact baseline preserved",
+    "package guards refused bad package, incorrect DDS, Git output, and nonempty output",
+    "all other export entries and payloads and all out-of-scope bytes unchanged",
+    "QuickBMS package extraction round trips both textures",
+    "package-decoded English OCR on dark and light backgrounds"
+  ],
+  "package_candidate": {
+    "status": "experimental offline package copy; game-loader and human visual QA pending",
+    "sha256": "76cb27d7a9d91ff649505bea850816fb89b1c090eb24010824753e751f6e2da2",
+    "baseline_sha256": "076d574be736cdb564b65e044ac4c2e10f0b19402491c3036da4719c19078052",
+    "target_export_sha256": "b83353676f7d20a10470fd7af6ce1eded6e5fd0d8377f1c02e1695b2922a1224",
+    "package_bytes": 761521,
+    "target_export_bytes": 19752,
+    "original_export_bytes": 23364,
+    "unused_gap_bytes": 3612,
+    "gap_note": "candidate creates one inter-export gap containing original bytes; baseline exports were contiguous",
+    "target_size_field_offset": 22208,
+    "lzo_block_sizes": [
+      6758,
+      11671,
+      814
+    ],
+    "other_exports_byte_identical": 1577,
+    "outside_scope": "full-file comparison found changes only in the target original allocation and target size field",
+    "texture_round_trip": "original and candidate BC3 payloads match their pinned fingerprints; candidate exactly matches standalone DDS payload",
+    "local_package_decoded_ocr": "10 of 10 expected English labels recognized on dark and light backgrounds; images remain local",
+    "independent_ue_viewer": "could not decode the unmodified baseline; not a loader validation",
+    "game_loader_compatibility": "unverified, particularly the shorter export and new gap",
+    "installation": "not installed"
+  }
+}

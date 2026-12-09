@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/local/
+/output/
+/backups/
+*.plaintext.ini
+plaintext_ini/

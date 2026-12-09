@@ -1,0 +1,842 @@
+[
+  {
+    "english": "Increase the maximum bullet ricochets to 2.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹弹射的次数提高到最多2次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase the maximum bullet ricochets to 3.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹弹射的次数提高到最多3次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase the maximum bullet ricochets to 4.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹弹射的次数提高到最多4次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase the maximum bullet ricochets to 5.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹弹射的次数提高到最多5次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase the maximum bullet ricochets to 6.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹弹射的次数提高到最多6次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed to charge the bullet by 10.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹蓄能需要命中AI头部的次数减少10次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed to charge the bullet by 2.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹蓄能需要命中AI头部的次数减少2次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed to charge the bullet by 4.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹蓄能需要命中AI头部的次数减少4次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed to charge the bullet by 6.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹蓄能需要命中AI头部的次数减少6次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed to charge the bullet by 8.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "子弹蓄能需要命中AI头部的次数减少8次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase ricochet damage ratio to 55%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射伤害的比例提高到55%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase ricochet damage ratio to 60%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射伤害的比例提高到60%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase ricochet damage ratio to 65%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射伤害的比例提高到65%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase ricochet damage ratio to 70%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射伤害的比例提高到70%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase ricochet damage ratio to 75%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射伤害的比例提高到75%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for ricochet by 10.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射需要的命中AI头部次数，减少10次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for ricochet by 2.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射需要的命中AI头部次数，减少2次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for ricochet by 4.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射需要的命中AI头部次数，减少4次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for ricochet by 6.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射需要的命中AI头部次数，减少6次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for ricochet by 8.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "弹射需要的命中AI头部次数，减少8次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon switch speed by 10%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器切枪速度提高10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon switch speed by 2%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器切枪速度提高2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon switch speed by 4%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器切枪速度提高4%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon switch speed by 6%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器切枪速度提高6%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon switch speed by 8%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器切枪速度提高8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon base damage by 1%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon base damage by 3%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon base damage by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon base damage by 7%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高7%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon base damage by 9%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器基础伤害提高9%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon firing rate by 1%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器射速提高1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon firing rate by 2%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器射速提高2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon firing rate by 3%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器射速提高3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon firing rate by 4%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器射速提高4%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon firing rate by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器射速提高5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon magazine capacity by 10%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器弹匣载弹提高10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon magazine capacity by 15%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器弹匣载弹提高15%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon magazine capacity by 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器弹匣载弹提高20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon magazine capacity by 25%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器弹匣载弹提高25%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon magazine capacity by 30%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "武器弹匣载弹提高30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet damage at the edge of the blast by 10%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹伤害边缘伤害增加10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet damage at the edge of the blast by 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹伤害边缘伤害增加20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet damage at the edge of the blast by 30%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹伤害边缘伤害增加30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet damage at the edge of the blast by 40%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹伤害边缘伤害增加40%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet damage at the edge of the blast by 50%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹伤害边缘伤害增加50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet blast radius by 10%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹爆炸范围提高10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet blast radius by 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹爆炸范围提高20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet blast radius by 30%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹爆炸范围提高30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet blast radius by 40%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹爆炸范围提高40%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase explosive bullet blast radius by 50%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹爆炸范围提高50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for an explosive bullet by 1.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹需要命中AI头部的次数减少1次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for an explosive bullet by 2.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹需要命中AI头部的次数减少2次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for an explosive bullet by 3.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹需要命中AI头部的次数减少3次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for an explosive bullet by 4.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹需要命中AI头部的次数减少4次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI head hits needed for an explosive bullet by 5.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "爆炸子弹需要命中AI头部的次数减少5次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage to AI behind the penetrated target by 10%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "穿透后对后面AI的伤害提高10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage to AI behind the penetrated target by 15%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "穿透后对后面AI的伤害提高15%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage to AI behind the penetrated target by 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "穿透后对后面AI的伤害提高20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage to AI behind the penetrated target by 25%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "穿透后对后面AI的伤害提高25%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage to AI behind the penetrated target by 30%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "穿透后对后面AI的伤害提高30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the bloodthirst state by 10.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态需要命中AI的次数降低10次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the bloodthirst state by 2.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态需要命中AI的次数降低2次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the bloodthirst state by 4.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态需要命中AI的次数降低4次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the bloodthirst state by 6.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态需要命中AI的次数降低6次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the bloodthirst state by 8.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态需要命中AI的次数降低8次",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase weapon switch speed by 10%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，切枪速度提高10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase weapon switch speed by 15%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，切枪速度提高15%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase weapon switch speed by 20%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，切枪速度提高20%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase weapon switch speed by 25%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，切枪速度提高25%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase weapon switch speed by 30%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，切枪速度提高30%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase damage reflected to enemies to 33%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，反弹给敌人的伤害，提高到33%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase damage reflected to enemies to 36%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，反弹给敌人的伤害，提高到36%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase damage reflected to enemies to 39%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，反弹给敌人的伤害，提高到39%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase damage reflected to enemies to 42%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，反弹给敌人的伤害，提高到42%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase damage reflected to enemies to 45%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，反弹给敌人的伤害，提高到45%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase health absorbed to 1.5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，吸收血量提高到1.5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase health absorbed to 2%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，吸收血量提高到2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase health absorbed to 2.5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，吸收血量提高到2.5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase health absorbed to 3%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，吸收血量提高到3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, increase health absorbed to 3.5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，吸收血量提高到3.5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, reflect damage received to AI enemies, dealing 10% of damage received.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，收到的伤害会反弹给AI敌人，反弹伤害为收到伤害的10%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, reflect damage received to AI enemies, dealing 15% of damage received.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，收到的伤害会反弹给AI敌人，反弹伤害为收到伤害的15%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, reflect damage received to AI enemies, dealing 20% of damage received.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，收到的伤害会反弹给AI敌人，反弹伤害为收到伤害的20%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, reflect damage received to AI enemies, dealing 25% of damage received.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，收到的伤害会反弹给AI敌人，反弹伤害为收到伤害的25%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the bloodthirst state, reflect damage received to AI enemies, dealing 30% of damage received.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入嗜血状态，收到的伤害会反弹给AI敌人，反弹伤害为收到伤害的30%。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the survival state by 10.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态需要命中AI的次数降低10次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the survival state by 15.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态需要命中AI的次数降低15次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the survival state by 20.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态需要命中AI的次数降低20次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the survival state by 25.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态需要命中AI的次数降低25次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reduce the AI hits needed to enter the survival state by 5.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态需要命中AI的次数降低5次。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase maximum stamina by 1%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，体力上限会提高1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase maximum stamina by 2%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，体力上限会提高2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase maximum stamina by 3%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，体力上限会提高3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase maximum stamina by 4%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，体力上限会提高4%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase maximum stamina by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，体力上限会提高5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, each hit on an enemy adds 1 bullets to the ammo count.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次命中敌人，载弹数会加1颗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, each hit on an enemy adds 2 bullets to the ammo count.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次命中敌人，载弹数会加2颗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, each hit on an enemy adds 3 bullets to the ammo count.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次命中敌人，载弹数会加3颗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, each hit on an enemy adds 4 bullets to the ammo count.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次命中敌人，载弹数会加4颗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, each hit on an enemy adds 5 bullets to the ammo count.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次命中敌人，载弹数会加5颗子弹",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase each heal to 1.5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次回血量提高到1.5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase each heal to 2%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次回血量提高到2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase each heal to 2.5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次回血量提高到2.5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase each heal to 3%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次回血量提高到3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the survival state, increase each heal to 3.5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "进入生存状态，每次回血量提高到3.5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, damage to AI knocks it back 1.5 meters.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，则对AI的伤害会造成击退效果，击退1.5米。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, damage to AI knocks it back 1 meters.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，则对AI的伤害会造成击退效果，击退1米。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, damage to AI knocks it back 2.5 meters.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，则对AI的伤害会造成击退效果，击退2.5米。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, damage to AI knocks it back 2 meters.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，则对AI的伤害会造成击退效果，击退2米。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, damage to AI knocks it back 3 meters.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，则对AI的伤害会造成击退效果，击退3米。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, increase character movement speed by 1%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，角色的移动速度提高1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, increase character movement speed by 2%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，角色的移动速度提高2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, increase character movement speed by 3%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，角色的移动速度提高3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, increase character movement speed by 4%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，角色的移动速度提高4%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At maximum defense stacks, increase character movement speed by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态达到上限，角色的移动速度提高5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the defense state, each hit reduces damage received by the player by 1.2%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，每次命中玩家收到的伤害会减少1.2%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the defense state, each hit reduces damage received by the player by 1.4%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，每次命中玩家收到的伤害会减少1.4%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the defense state, each hit reduces damage received by the player by 1.6%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，每次命中玩家收到的伤害会减少1.6%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the defense state, each hit reduces damage received by the player by 1.8%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，每次命中玩家收到的伤害会减少1.8%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In the defense state, each hit reduces damage received by the player by 2.0%.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态，每次命中玩家收到的伤害会减少2.0%",
+    "source_occurrences_in_v155": 1
+  }
+]

@@ -1,0 +1,590 @@
+[
+  {
+    "english": "5;Thunder debuff maximum duration",
+    "exact_comment_source": "雷鸣debuff最大持有时间",
+    "method": "curated_parameter_comment",
+    "source": "5;雷鸣debuff最大持有时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Intimidation duration",
+    "exact_comment_source": "震慑时间",
+    "method": "curated_parameter_comment",
+    "source": "5;震慑时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Bone spike strafe skill timeout",
+    "exact_comment_source": "骨刺扫射技能超时时间",
+    "method": "curated_parameter_comment",
+    "source": "5;骨刺扫射技能超时时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Black hole appearance interval",
+    "exact_comment_source": "黑洞出现时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "5;黑洞出现时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Attacks required to upgrade black hole to stage three",
+    "exact_comment_source": "黑洞升级三阶需要攻击次数",
+    "method": "curated_parameter_comment",
+    "source": "5;黑洞升级三阶需要攻击次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Attacks required to upgrade black hole to stage two",
+    "exact_comment_source": "黑洞升级二阶需要攻击次数",
+    "method": "curated_parameter_comment",
+    "source": "5;黑洞升级二阶需要攻击次数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.0;//Light tier three_Holy Light Barrier duration",
+    "exact_comment_source": "光三费_圣光屏障持续时间",
+    "method": "curated_parameter_comment",
+    "source": "6.0;//光三费_圣光屏障持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.0;//Shield lifetime",
+    "exact_comment_source": "护盾生命周期",
+    "method": "curated_parameter_comment",
+    "source": "6.0;//护盾生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.0;Delay, attack time",
+    "exact_comment_source": "延迟,攻击时间",
+    "method": "curated_parameter_comment",
+    "source": "6.0;延迟,攻击时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6.5;//Female agent skill dart explosion time",
+    "exact_comment_source": "女特工技能飞镖爆炸时间",
+    "method": "curated_parameter_comment",
+    "source": "6.5;//女特工技能飞镖爆炸时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60.0;; Periodic shield duration",
+    "exact_comment_source": "; 周期护盾持续时间",
+    "method": "curated_parameter_comment",
+    "source": "60.0;; 周期护盾持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60.0;Cooldown starts after Buff expires",
+    "exact_comment_source": "Buff过期后开始计算CD",
+    "method": "curated_parameter_comment",
+    "source": "60.0;Buff过期后开始计算CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60000.0;Shark explosion damage",
+    "exact_comment_source": "鲨鱼爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "60000.0;鲨鱼爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60000;//Detonation damage per stack_single",
+    "exact_comment_source": "引爆一层伤害_单一",
+    "method": "curated_parameter_comment",
+    "source": "60000;//引爆一层伤害_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60000;//Burn damage per instance_single",
+    "exact_comment_source": "灼烧一次伤害_单一",
+    "method": "curated_parameter_comment",
+    "source": "60000;//灼烧一次伤害_单一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60000;Right-click lava hit damage",
+    "exact_comment_source": "右键熔岩命中伤害",
+    "method": "curated_parameter_comment",
+    "source": "60000;右键熔岩命中伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;AOE damage configuration",
+    "exact_comment_source": "AOE伤害配置",
+    "method": "curated_parameter_comment",
+    "source": "6000;AOE伤害配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Single spear damage",
+    "exact_comment_source": "一把长枪伤害",
+    "method": "curated_parameter_comment",
+    "source": "6000;一把长枪伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Large snowball damage",
+    "exact_comment_source": "大雪球伤害",
+    "method": "curated_parameter_comment",
+    "source": "6000;大雪球伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Sector attack launch speed",
+    "exact_comment_source": "扇形攻击击飞的速度",
+    "method": "curated_parameter_comment",
+    "source": "6000;扇形攻击击飞的速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Bracelet starting gold increase (Zombie Hunt)",
+    "exact_comment_source": "手环增加的初始金币(猎场)",
+    "method": "curated_parameter_comment",
+    "source": "6000;手环增加的初始金币(猎场)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Stealth mark sector radius",
+    "exact_comment_source": "隐身标记扇形半径",
+    "method": "curated_parameter_comment",
+    "source": "6000;隐身标记扇形半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "6000;Shotgun explosive projectile damage",
+    "exact_comment_source": "霰弹爆炸射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "6000;霰弹爆炸射弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600; Radius (Boss center) 2",
+    "exact_comment_source": "半径(Boss中心点)2",
+    "method": "curated_parameter_comment",
+    "source": "600; 半径(Boss中心点)2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;// Shadow Clone skill detection radius",
+    "exact_comment_source": "影分身技能检测半径",
+    "method": "curated_parameter_comment",
+    "source": "600;// 影分身技能检测半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Boss landing damage",
+    "exact_comment_source": "Boss落地伤害",
+    "method": "curated_parameter_comment",
+    "source": "600;//Boss落地伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Boss landing damage radius",
+    "exact_comment_source": "Boss落地伤害范围半径",
+    "method": "curated_parameter_comment",
+    "source": "600;//Boss落地伤害范围半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//V skill damage area height",
+    "exact_comment_source": "V技能伤害区域高度",
+    "method": "curated_parameter_comment",
+    "source": "600;//V技能伤害区域高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//e. Spin damage range;",
+    "exact_comment_source": "e. 旋转造成的伤害范围；",
+    "method": "curated_parameter_comment",
+    "source": "600;//e. 旋转造成的伤害范围；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Second-stage attack width",
+    "exact_comment_source": "二段攻击宽度",
+    "method": "curated_parameter_comment",
+    "source": "600;//二段攻击宽度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Distance at which attack can begin",
+    "exact_comment_source": "可开始攻击距",
+    "method": "curated_parameter_comment",
+    "source": "600;//可开始攻击距",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Fall-to-ground height",
+    "exact_comment_source": "坠落地的高度",
+    "method": "curated_parameter_comment",
+    "source": "600;//坠落地的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Enhanced impact sonic wave speed",
+    "exact_comment_source": "强化冲击音波速度",
+    "method": "curated_parameter_comment",
+    "source": "600;//强化冲击音波速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Crystal placement distance",
+    "exact_comment_source": "晶石放置距离",
+    "method": "curated_parameter_comment",
+    "source": "600;//晶石放置距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Flame damage-over-time forward position",
+    "exact_comment_source": "火焰持续伤害前方位置",
+    "method": "curated_parameter_comment",
+    "source": "600;//火焰持续伤害前方位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Flame damage-over-time detection distance",
+    "exact_comment_source": "火焰持续伤害检测距离",
+    "method": "curated_parameter_comment",
+    "source": "600;//火焰持续伤害检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Demon Spider charge minimum distance",
+    "exact_comment_source": "魔蛛冲撞最低距离",
+    "method": "curated_parameter_comment",
+    "source": "600;//魔蛛冲撞最低距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Beak peck damage area width (rectangle)",
+    "exact_comment_source": "鸟喙啄伤害范围宽度（矩形）",
+    "method": "curated_parameter_comment",
+    "source": "600;//鸟喙啄伤害范围宽度（矩形）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;//Chirp damage (three stacks);",
+    "exact_comment_source": "鸣叫伤害值（三层）；",
+    "method": "curated_parameter_comment",
+    "source": "600;//鸣叫伤害值（三层）；",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;V key skill surfing speed",
+    "exact_comment_source": "V键技能冲浪速度",
+    "method": "curated_parameter_comment",
+    "source": "600;V键技能冲浪速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Wingman enemy search range",
+    "exact_comment_source": "僚机寻敌范围",
+    "method": "curated_parameter_comment",
+    "source": "600;僚机寻敌范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Charge arrow rain damage",
+    "exact_comment_source": "冲锋箭雨伤害",
+    "method": "curated_parameter_comment",
+    "source": "600;冲锋箭雨伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Launch force",
+    "exact_comment_source": "击飞力度",
+    "method": "curated_parameter_comment",
+    "source": "600;击飞力度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Split warhead speed",
+    "exact_comment_source": "分裂弹头速度",
+    "method": "curated_parameter_comment",
+    "source": "600;分裂弹头速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Ring outer radius",
+    "exact_comment_source": "圆环外半径",
+    "method": "curated_parameter_comment",
+    "source": "600;圆环外半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Large crystal C2 lifetime",
+    "exact_comment_source": "大水晶C2生命周期",
+    "method": "curated_parameter_comment",
+    "source": "600;大水晶C2生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Large bat swarm speed",
+    "exact_comment_source": "大蝙蝠群速度",
+    "method": "curated_parameter_comment",
+    "source": "600;大蝙蝠群速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Small crystal C2 lifetime",
+    "exact_comment_source": "小水晶C2生命周期",
+    "method": "curated_parameter_comment",
+    "source": "600;小水晶C2生命周期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Ricochet projectile bounce distance",
+    "exact_comment_source": "弹射弹弹射距离",
+    "method": "curated_parameter_comment",
+    "source": "600;弹射弹弹射距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Ricochet detection distance",
+    "exact_comment_source": "弹射检测距离",
+    "method": "curated_parameter_comment",
+    "source": "600;弹射检测距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Enhanced lunging slash distance (extra)",
+    "exact_comment_source": "强化突进斩击距离(额外)",
+    "method": "curated_parameter_comment",
+    "source": "600;强化突进斩击距离(额外)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Strafing damage",
+    "exact_comment_source": "扫射伤害",
+    "method": "curated_parameter_comment",
+    "source": "600;扫射伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Maximum placed object placement distance",
+    "exact_comment_source": "放置体放置最远距离",
+    "method": "curated_parameter_comment",
+    "source": "600;放置体放置最远距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Maximum light energy",
+    "exact_comment_source": "最大光能",
+    "method": "curated_parameter_comment",
+    "source": "600;最大光能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Maximum shadow energy",
+    "exact_comment_source": "最大影能",
+    "method": "curated_parameter_comment",
+    "source": "600;最大影能",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Detection box width",
+    "exact_comment_source": "检测盒宽",
+    "method": "curated_parameter_comment",
+    "source": "600;检测盒宽",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Magic circle knockback distance",
+    "exact_comment_source": "法阵击飞距离",
+    "method": "curated_parameter_comment",
+    "source": "600;法阵击飞距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Blazing burst impact range",
+    "exact_comment_source": "烈火爆裂冲击范围",
+    "method": "curated_parameter_comment",
+    "source": "600;烈火爆裂冲击范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Special critical bullet explosion radius",
+    "exact_comment_source": "特殊暴击子弹的爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "600;特殊暴击子弹的爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Distance check for choosing attack",
+    "exact_comment_source": "用哪个攻击的判定距离",
+    "method": "curated_parameter_comment",
+    "source": "600;用哪个攻击的判定距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;White snake damage radius",
+    "exact_comment_source": "白蛇伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "600;白蛇伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Lunging slash damage hitbox height",
+    "exact_comment_source": "突进斩击的伤害盒高",
+    "method": "curated_parameter_comment",
+    "source": "600;突进斩击的伤害盒高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Virtual Empress projectile explosion radius",
+    "exact_comment_source": "虚拟女帝射弹爆炸半径",
+    "method": "curated_parameter_comment",
+    "source": "600;虚拟女帝射弹爆炸半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Tracking projectile acceleration",
+    "exact_comment_source": "跟踪弹加速度",
+    "method": "curated_parameter_comment",
+    "source": "600;跟踪弹加速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Tracking projectile speed",
+    "exact_comment_source": "跟踪弹速度",
+    "method": "curated_parameter_comment",
+    "source": "600;跟踪弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "600;Synergy detection notification range",
+    "exact_comment_source": "连携感应提示范围",
+    "method": "curated_parameter_comment",
+    "source": "600;连携感应提示范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "608;Configure ground height for displaying ground effects",
+    "exact_comment_source": "配置地面高度用于显示地面特效",
+    "method": "curated_parameter_comment",
+    "source": "608;配置地面高度用于显示地面特效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;          //Intermediate missile collision damage",
+    "exact_comment_source": "中级导弹碰撞伤害",
+    "method": "curated_parameter_comment",
+    "source": "60;          //中级导弹碰撞伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;  //Intermediate missile damage",
+    "exact_comment_source": "中级导弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "60;  //中级导弹伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;/// Skill cooldown (seconds)",
+    "exact_comment_source": "/ 技能冷却时间（秒）",
+    "method": "curated_parameter_comment",
+    "source": "60;/// 技能冷却时间（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Shield-raised reflected damage ratio with wing synergy",
+    "exact_comment_source": "举盾反弹伤害比例翅膀联动",
+    "method": "curated_parameter_comment",
+    "source": "60;//举盾反弹伤害比例翅膀联动",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Teleport skill cooldown",
+    "exact_comment_source": "传送技能CD",
+    "method": "curated_parameter_comment",
+    "source": "60;//传送技能CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Subsequent ultimate cooldown starts after ultimate ends",
+    "exact_comment_source": "后续大招cd 大招结束后开始计算",
+    "method": "curated_parameter_comment",
+    "source": "60;//后续大招cd 大招结束后开始计算",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Rebirth right-click damage angle",
+    "exact_comment_source": "新生右键伤害角度",
+    "method": "curated_parameter_comment",
+    "source": "60;//新生右键伤害角度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Amethyst Ray damage radius",
+    "exact_comment_source": "紫晶射线伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "60;//紫晶射线伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Duration after forming a porch",
+    "exact_comment_source": "组成门廊后持续时间",
+    "method": "curated_parameter_comment",
+    "source": "60;//组成门廊后持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;//Angle between meteor fence sides",
+    "exact_comment_source": "陨石栅栏两边夹角",
+    "method": "curated_parameter_comment",
+    "source": "60;//陨石栅栏两边夹角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;EMP bomb cooldown",
+    "exact_comment_source": "EMP炸弹CD",
+    "method": "curated_parameter_comment",
+    "source": "60;EMP炸弹CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;V skill recovery time",
+    "exact_comment_source": "V技能的恢复时间",
+    "method": "curated_parameter_comment",
+    "source": "60;V技能的恢复时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Time for V key energy to reach maximum (s)",
+    "exact_comment_source": "V键能量达到最大值的时间(s)",
+    "method": "curated_parameter_comment",
+    "source": "60;V键能量达到最大值的时间(s)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;X key skill configuration",
+    "exact_comment_source": "X键技能配置",
+    "method": "curated_parameter_comment",
+    "source": "60;X键技能配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;v key skill cooldown",
+    "exact_comment_source": "v键技能使用的CD时间",
+    "method": "curated_parameter_comment",
+    "source": "60;v键技能使用的CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Mission defense duration",
+    "exact_comment_source": "任务坚守时长",
+    "method": "curated_parameter_comment",
+    "source": "60;任务坚守时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Guaranteed time (that is, cooldown)",
+    "exact_comment_source": "保底时间（也就是CD时间）",
+    "method": "curated_parameter_comment",
+    "source": "60;保底时间（也就是CD时间）",
+    "source_occurrences_in_v155": 1
+  }
+]

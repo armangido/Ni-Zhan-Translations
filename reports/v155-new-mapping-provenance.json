@@ -1,0 +1,2060 @@
+[
+  {
+    "english": "Do not resend recruitment messages within $MinusAmount$ minutes.",
+    "method": "manual_exact_phrase",
+    "source": "$MinusAmount$分钟内请不要重复发送招募信息。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AK47 - Sinister Carnival",
+    "method": "manual_exact_phrase",
+    "source": "AK47-诡笑狂欢",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "AK74U (3 days)",
+    "method": "ascii_model_duration",
+    "source": "AK74U（3天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "AKM - King of the Ashlands",
+    "method": "manual_exact_phrase",
+    "source": "AKM-烬土称王",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "AK White Tiger - Phantom",
+    "method": "manual_exact_phrase",
+    "source": "AK白虎-幻影",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "AR15-S (3 days)",
+    "method": "ascii_model_duration",
+    "source": "AR15-S（3天）",
+    "source_occurrences_in_v155": 93
+  },
+  {
+    "english": "AR15-S (7 days)",
+    "method": "ascii_model_duration",
+    "source": "AR15-S（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AR15 Sea King - Sands of Time",
+    "method": "manual_exact_phrase",
+    "source": "AR15海王-时之沙",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "AR15 Sea King - Sands of Time Skin Card",
+    "method": "manual_exact_phrase",
+    "source": "AR15海王-时之沙换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AR15 Qilin - Phoenix Flame Dance",
+    "method": "manual_exact_phrase",
+    "source": "AR15麒麟-凤凰炎舞",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "AWM-A (3 days)",
+    "method": "ascii_model_duration",
+    "source": "AWM-A（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "AWM-S (30 days)",
+    "method": "ascii_model_duration",
+    "source": "AWM-S（30天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AWM-S (3 days)",
+    "method": "ascii_model_duration",
+    "source": "AWM-S（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "AWM-S (6 days)",
+    "method": "ascii_model_duration",
+    "source": "AWM-S（6天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AWM-T - Zen Divine Weapon",
+    "method": "manual_exact_phrase",
+    "source": "AWM-T-禅定神武",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "CityChat.WhisperPanel.CloseButton.Send",
+    "method": "manual_exact_phrase",
+    "source": "CityChat.WhisperPanel.CloseButton.发送",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "DE-A (6 days)",
+    "method": "ascii_model_duration",
+    "source": "DE-A（6天）",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Dagger - King of the Ashlands",
+    "method": "manual_exact_phrase",
+    "source": "Dagger-烬土称王",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "FARMAS-R (3 days)",
+    "method": "ascii_model_duration",
+    "source": "FARMAS-R（3天）",
+    "source_occurrences_in_v155": 93
+  },
+  {
+    "english": "FN57 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "FN57（6天）",
+    "source_occurrences_in_v155": 102
+  },
+  {
+    "english": "G3SG2 (3 days)",
+    "method": "ascii_model_duration",
+    "source": "G3SG2（3天）",
+    "source_occurrences_in_v155": 69
+  },
+  {
+    "english": "HK416 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "HK416(6天)",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "KACSAW (3 days)",
+    "method": "ascii_model_duration",
+    "source": "KACSAW（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "L85 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "L85(6天)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "M107 Chaos - Nine-Tailed Spirit",
+    "method": "manual_exact_phrase",
+    "source": "M107混沌-九尾灵韵",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "M107 Chaos - Sands of Time",
+    "method": "manual_exact_phrase",
+    "source": "M107混沌-时之沙",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "M1911 - King of the Ashlands",
+    "method": "manual_exact_phrase",
+    "source": "M1911-烬土称王",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "M1911 - Sinister Carnival",
+    "method": "manual_exact_phrase",
+    "source": "M1911-诡笑狂欢",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "M1911 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "M1911（6天）",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "M416 Blazing Demon - Crimson Competition",
+    "method": "manual_exact_phrase",
+    "source": "M416炽鬼-深红竞技",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "M4A1-A (3 days)",
+    "method": "ascii_model_duration",
+    "source": "M4A1-A（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M4A1-H (7 days)",
+    "method": "ascii_model_duration",
+    "source": "M4A1-H（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M4A1-M (3 days)",
+    "method": "ascii_model_duration",
+    "source": "M4A1-M（3天）",
+    "source_occurrences_in_v155": 84
+  },
+  {
+    "english": "M4A1-S (30 days)",
+    "method": "ascii_model_duration",
+    "source": "M4A1-S（30天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "M4A1 Azure Dragon - Phoenix Flame Dance",
+    "method": "manual_exact_phrase",
+    "source": "M4A1青龙-凤凰炎舞",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "M4M203 (3 days)",
+    "method": "ascii_model_duration",
+    "source": "M4M203（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M4M203 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "M4M203（6天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "MAUL (3 days)",
+    "method": "ascii_model_duration",
+    "source": "MAUL（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MG3 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "MG3(6天)",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "MINI14 (3 days)",
+    "method": "ascii_model_duration",
+    "source": "MINI14（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MP5SD10 (3 days)",
+    "method": "ascii_model_duration",
+    "source": "MP5SD10（3天）",
+    "source_occurrences_in_v155": 96
+  },
+  {
+    "english": "NickName accepted your friend request.",
+    "method": "manual_exact_phrase",
+    "source": "NickName同意了您添加好友的请求",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "OPS Ballistic Helmet (7 days)",
+    "method": "manual_exact_phrase",
+    "source": "OPS防弹头盔（7天）",
+    "source_occurrences_in_v155": 89
+  },
+  {
+    "english": "OTS-14 (3 days)",
+    "method": "ascii_model_duration",
+    "source": "OTS-14（3天）",
+    "source_occurrences_in_v155": 91
+  },
+  {
+    "english": "OTS-14 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "OTS-14（6天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "OTS-14 (7 days)",
+    "method": "ascii_model_duration",
+    "source": "OTS-14（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "QCQ171N - Phantom",
+    "method": "manual_exact_phrase",
+    "source": "QCQ171N-幻影",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "QSZ193N - Phantom",
+    "method": "manual_exact_phrase",
+    "source": "QSZ193N-幻影",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "RPK-S (3 days)",
+    "method": "ascii_model_duration",
+    "source": "RPK-S（3天）",
+    "source_occurrences_in_v155": 89
+  },
+  {
+    "english": "RPK (3 days)",
+    "method": "ascii_model_duration",
+    "source": "RPK（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR-S (3 days)",
+    "method": "ascii_model_duration",
+    "source": "SCAR-S（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "SCAR-S (6 days)",
+    "method": "ascii_model_duration",
+    "source": "SCAR-S（6天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Heavenly King - Sands of Time",
+    "method": "manual_exact_phrase",
+    "source": "Scar天王-时之沙",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "SCAR Heavenly King - Lunar Sea Palace",
+    "method": "manual_exact_phrase",
+    "source": "Scar天王-月海仙宫",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "SCAR Heavenly King - Crimson Competition",
+    "method": "manual_exact_phrase",
+    "source": "Scar天王-深红竞技",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "SCAR Heavenly King - Misty Night Elegy",
+    "method": "manual_exact_phrase",
+    "source": "Scar天王-雾夜挽歌",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "SCAR Heavenly King - Misty Night Bells",
+    "method": "manual_exact_phrase",
+    "source": "Scar天王-雾夜钟鸣",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "SCAR Vermilion Bird - Phantom",
+    "method": "manual_exact_phrase",
+    "source": "Scar朱雀-幻影",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Smoke - King of the Ashlands",
+    "method": "manual_exact_phrase",
+    "source": "Smoke-烬土称王",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "TMP (3 days)",
+    "method": "ascii_model_duration",
+    "source": "TMP（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TMP (6 days)",
+    "method": "ascii_model_duration",
+    "source": "TMP（6天）",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "TPG1 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "TPG1（6天）",
+    "source_occurrences_in_v155": 16
+  },
+  {
+    "english": "TeamRoom.MyTeamPanel.ExpansionTeam_btn.Expand Clan",
+    "method": "manual_exact_phrase",
+    "source": "TeamRoom.MyTeamPanel.ExpansionTeam_btn.扩建战队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ultimax100 (6 days)",
+    "method": "ascii_model_duration",
+    "source": "Ultimax100(6天)",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "Ultimax100 (3 days)",
+    "method": "ascii_model_duration",
+    "source": "Ultimax100（3天）",
+    "source_occurrences_in_v155": 91
+  },
+  {
+    "english": "{PlayerName} earned {Achievement}.",
+    "method": "manual_exact_phrase",
+    "source": "{PlayerName}获得了{Achievement}。",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "[All Modes Matchmaking] Invitation to join the game",
+    "method": "manual_exact_phrase",
+    "source": "【全模式匹配】邀请您加入游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Ranked] Your party contains a suspended member. Remove suspended players before queuing!",
+    "method": "manual_exact_phrase",
+    "source": "【排位赛】排位组队中有被禁赛的成员，请确认组队中无被禁赛成员！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "[Join QT voice room: {QTRoomID}]",
+    "method": "manual_exact_phrase",
+    "source": "【进入QT语音房间:{QTRoomID}】",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Undying Flame Armor - Weapon",
+    "method": "manual_exact_phrase",
+    "source": "不灭炎甲-武器",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Cannot send an empty message",
+    "method": "manual_exact_phrase",
+    "source": "不能发送空消息",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Cannot send an empty message!",
+    "method": "manual_exact_phrase",
+    "source": "不能发送空消息!",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Individual and Clan Matches",
+    "method": "manual_exact_phrase",
+    "source": "个人赛和战队赛",
+    "source_occurrences_in_v155": 133
+  },
+  {
+    "english": "Sergeant Second Class",
+    "method": "manual_exact_phrase",
+    "source": "中士二级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Main City",
+    "method": "manual_exact_phrase",
+    "source": "主城",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Human Weapon Series - Bracelet",
+    "method": "manual_exact_phrase",
+    "source": "人间兵器系列 - 手链",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Armory Is Full",
+    "method": "manual_exact_phrase",
+    "source": "仓库空间已满",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Damage",
+    "method": "manual_exact_phrase",
+    "source": "伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "You have privately messaged too many people today. (You can privately message at most 10 people per day.)",
+    "method": "manual_exact_phrase",
+    "source": "你今天的私聊对象太多了。(一天之内只能同最多10个人进行私聊)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Report Wallhack Cheating",
+    "method": "manual_exact_phrase",
+    "source": "使用透视外挂投诉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Yuan",
+    "method": "manual_exact_phrase",
+    "source": "元",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Elemental Control - Poison",
+    "method": "manual_exact_phrase",
+    "source": "元素掌控-毒",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Elemental Control - Lightning",
+    "method": "manual_exact_phrase",
+    "source": "元素掌控-雷",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Elemental Control - Wind",
+    "method": "manual_exact_phrase",
+    "source": "元素掌控-风",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Exchange Successful",
+    "method": "manual_exact_phrase",
+    "source": "兑换成功",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Everyone Regroup and Move Together!",
+    "method": "manual_exact_phrase",
+    "source": "全体集合，统一行动",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "All Positions",
+    "method": "manual_exact_phrase",
+    "source": "全部位置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All Rarities",
+    "method": "manual_exact_phrase",
+    "source": "全部品质",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rank Missions",
+    "method": "manual_exact_phrase",
+    "source": "军衔任务",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dismantling quantity exceeds the limit",
+    "method": "manual_exact_phrase",
+    "source": "分解数量超过上限",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Switch to Three-Round Burst Mode",
+    "method": "manual_exact_phrase",
+    "source": "切换到三连发模式",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Switch Back to Normal Mode",
+    "method": "manual_exact_phrase",
+    "source": "切换回正常模式",
+    "source_occurrences_in_v155": 14
+  },
+  {
+    "english": "Papercut Gun Core - Vermilion Bird",
+    "method": "manual_exact_phrase",
+    "source": "剪纸枪芯-朱雀",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Gatling - Phoenix Flame Dance",
+    "method": "manual_exact_phrase",
+    "source": "加特林-凤凰炎舞",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Gatling Gun (3 days)",
+    "method": "manual_exact_phrase",
+    "source": "加特林机枪（3天）",
+    "source_occurrences_in_v155": 89
+  },
+  {
+    "english": "Flank and Surround Them",
+    "method": "manual_exact_phrase",
+    "source": "包抄他们、围剿",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Protocol error. Connection closed.",
+    "method": "manual_exact_phrase",
+    "source": "协议错误，断开连接",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enemy Spotted",
+    "method": "manual_exact_phrase",
+    "source": "发现敌人",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Send Whisper",
+    "method": "manual_exact_phrase",
+    "source": "发送密语",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mutation Mode",
+    "method": "manual_exact_phrase",
+    "source": "变异战",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Transform into Heroine - Youlan",
+    "method": "manual_exact_phrase",
+    "source": "变身女英雄-幽澜",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Transform into Heroine - Lingxi",
+    "method": "manual_exact_phrase",
+    "source": "变身女英雄-翎曦",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Heroine Transformation Parts",
+    "method": "manual_exact_phrase",
+    "source": "变身女英雄零件",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Synthesis Failed",
+    "method": "manual_exact_phrase",
+    "source": "合成失败",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Not enough materials for synthesis",
+    "method": "manual_exact_phrase",
+    "source": "合成所需材料不足",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Accept",
+    "method": "manual_exact_phrase",
+    "source": "同意",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Accepted your invitation!",
+    "method": "manual_exact_phrase",
+    "source": "同意了您的邀请请求！",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Rarity",
+    "method": "manual_exact_phrase",
+    "source": "品质",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Team Battle",
+    "method": "manual_exact_phrase",
+    "source": "团队战",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Hard",
+    "method": "manual_exact_phrase",
+    "source": "困难",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Paladin Military Cap (7 days)",
+    "method": "manual_exact_phrase",
+    "source": "圣骑士军帽（7天）",
+    "source_occurrences_in_v155": 91
+  },
+  {
+    "english": "Switching to Extreme Graphics may lower the frame rate on some devices. Continue?",
+    "method": "manual_exact_phrase",
+    "source": "在一些设备上切换至极限画质可能会导致游戏内帧率下降，是否确认切换？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Online",
+    "method": "manual_exact_phrase",
+    "source": "在线",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Online Clan Members",
+    "method": "manual_exact_phrase",
+    "source": "在线战队成员",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Obtain from Map Chests",
+    "method": "manual_exact_phrase",
+    "source": "地图宝箱获取",
+    "source_occurrences_in_v155": 299
+  },
+  {
+    "english": "Night Hunt - Scarlet Gaze",
+    "method": "manual_exact_phrase",
+    "source": "夜狩·猩红窥探",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Night Hunt - Crimson Judgment",
+    "method": "manual_exact_phrase",
+    "source": "夜狩·绛纹裁罪",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Night Hunt - Scarlet Night Shackles",
+    "method": "manual_exact_phrase",
+    "source": "夜狩·绯夜桎梏",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Night Hunt - Blood-Inscribed Penance",
+    "method": "manual_exact_phrase",
+    "source": "夜狩·血铭忏悔",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Senior Colonel First Class",
+    "method": "manual_exact_phrase",
+    "source": "大校一级",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Days",
+    "method": "manual_exact_phrase",
+    "source": "天",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Apocalypse Halo",
+    "method": "manual_exact_phrase",
+    "source": "天启光环",
+    "source_occurrences_in_v155": 72
+  },
+  {
+    "english": "Apocalypse Halo_100",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_100",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_101",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_101",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_102",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_102",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_103",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_103",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_104",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_104",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_105",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_105",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_106",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_106",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_107",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_107",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_108",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_108",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_109",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_109",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_110",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_110",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_111",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_111",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_112",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_112",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_113",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_113",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_114",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_114",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_115",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_115",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_116",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_116",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_117",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_117",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_118",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_118",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_119",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_119",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_120",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_120",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_121",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_121",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_122",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_122",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_123",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_123",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_124",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_124",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_125",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_125",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_126",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_126",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_127",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_127",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_128",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_128",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_129",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_129",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_130",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_130",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_131",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_131",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_132",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_132",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_133",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_133",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_134",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_134",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_135",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_135",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_136",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_136",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_137",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_137",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_138",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_138",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_139",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_139",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_140",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_140",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_141",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_141",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_142",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_142",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_143",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_143",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_144",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_144",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_73",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_73",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_74",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_74",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_75",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_75",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_76",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_76",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_77",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_77",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_78",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_78",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_79",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_79",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_80",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_80",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_81",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_81",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_82",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_82",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_83",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_83",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_84",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_84",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_85",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_85",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_86",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_86",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_87",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_87",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_88",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_88",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_89",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_89",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_90",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_90",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_91",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_91",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_92",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_92",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_93",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_93",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_94",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_94",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_95",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_95",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_96",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_96",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_97",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_97",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_98",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_98",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse Halo_99",
+    "method": "manual_exact_phrase",
+    "source": "天启光环_99",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Helmet",
+    "method": "manual_exact_phrase",
+    "source": "头盔",
+    "source_occurrences_in_v155": 82
+  },
+  {
+    "english": "Adaptive Marksman Rifle - Wandering Star",
+    "method": "manual_exact_phrase",
+    "source": "奇变步狙-云游之星",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Casual PvP",
+    "method": "manual_exact_phrase",
+    "source": "娱乐PVP",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Season Pass Item S10",
+    "method": "manual_exact_phrase",
+    "source": "季卡系统道具S10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complete Mission",
+    "method": "manual_exact_phrase",
+    "source": "完成任务",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Blade of Judgment - Wandering Star",
+    "method": "manual_exact_phrase",
+    "source": "审判之刃-云游之星",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Versus Mode",
+    "method": "manual_exact_phrase",
+    "source": "对抗模式",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You cannot message this player because they are on your blocklist!",
+    "method": "manual_exact_phrase",
+    "source": "对方在您的黑名单中，无法发送聊天消息!",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "After blending the juice thoroughly, the mixer fires it out, creating a giant ball of liquid fruit in the arena. The ball travels forward continuously, dealing sustained damage to nearby monsters. If a BOSS is present, it targets the BOSS first.",
+    "method": "manual_exact_phrase",
+    "source": "将搅拌机机内的果汁充分搅拌后激射而出，在场景内生成巨大的液态水果球。液态水果球会不断向前移动，对范围内的怪物持续造成伤害。如有BOSS在场，则会优先攻击BOSS",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After blending the juice thoroughly, the mixer fires it out, creating a giant ball of liquid fruit in the arena. The ball travels forward continuously, dealing sustained damage to nearby monsters. If a BOSS is present, it targets the BOSS first. (Spring Breeze Series Skill Card: changes the visual effects of this skill.)",
+    "method": "manual_exact_phrase",
+    "source": "将搅拌机机内的果汁充分搅拌后激射而出，在场景内生成巨大的液态水果球。液态水果球会不断向前移动，对范围内的怪物持续造成伤害。如有BOSS在场，则会优先攻击BOSS（春岚系列技能卡，改变技能的表现效果）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "After blending the juice thoroughly, the mixer fires it out, creating a giant ball of liquid fruit in the arena. The ball travels forward continuously, dealing sustained damage to nearby monsters. If a BOSS is present, it targets the BOSS first. (Spring Melody Series Skill Card: changes the visual effects of this skill.)",
+    "method": "manual_exact_phrase",
+    "source": "将搅拌机机内的果汁充分搅拌后激射而出，在场景内生成巨大的液态水果球。液态水果球会不断向前移动，对范围内的怪物持续造成伤害。如有BOSS在场，则会优先攻击BOSS（春韵系列技能卡，改变技能的表现效果）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "After blending the juice thoroughly, the mixer fires it out, creating a giant ball of liquid fruit in the arena. The ball travels forward continuously, dealing sustained damage to nearby monsters. If a BOSS is present, it targets the BOSS first. (Snake Series Skill Card: changes the visual effects of this skill.)",
+    "method": "manual_exact_phrase",
+    "source": "将搅拌机机内的果汁充分搅拌后激射而出，在场景内生成巨大的液态水果球。液态水果球会不断向前移动，对范围内的怪物持续造成伤害。如有BOSS在场，则会优先攻击BOSS（贪吃蛇系列技能卡，改变技能的表现效果）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Hours",
+    "method": "manual_exact_phrase",
+    "source": "小时",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Completed",
+    "method": "manual_exact_phrase",
+    "source": "已完成",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Well Done!",
+    "method": "manual_exact_phrase",
+    "source": "干得好，漂亮",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Azure Arc X - First Mate",
+    "method": "manual_exact_phrase",
+    "source": "幽蓝弧光X-水手长",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Azure Arc Y - First Mate",
+    "method": "manual_exact_phrase",
+    "source": "幽蓝弧光Y-水手长",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Azure Arc Z - First Mate",
+    "method": "manual_exact_phrase",
+    "source": "幽蓝弧光Z-水手长",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Open",
+    "method": "manual_exact_phrase",
+    "source": "开启",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Start Search",
+    "method": "manual_exact_phrase",
+    "source": "开始搜索",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Loudspeakers Remaining: {SpeakerNum}",
+    "method": "manual_exact_phrase",
+    "source": "当前剩余喇叭{SpeakerNum}个",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You can view this message again in your Message Box!",
+    "method": "manual_exact_phrase",
+    "source": "您可以在消息盒中再次查看本消息！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You have been muted for 10 minutes for spamming!",
+    "method": "manual_exact_phrase",
+    "source": "您因为刷屏被禁止发言10分钟!",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You sent an invitation to your friend {FriendName}!",
+    "method": "manual_exact_phrase",
+    "source": "您已向好友{FriendName}发送了邀请请求！",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "All items in your personal Armory have been repaired. Cost:",
+    "method": "manual_exact_phrase",
+    "source": "您已成功维修了个人仓库中的所有道具，本次花费",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Repaired [{ItemName}]. Cost:",
+    "method": "manual_exact_phrase",
+    "source": "您已成功维修了道具【{ItemName}】，本次花费",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You sent your friend {FriendName} a request for [{ItemName}].",
+    "method": "manual_exact_phrase",
+    "source": "您已经成功向好友{FriendName}发送了索要【{ItemName}】的请求。",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You already own the item associated with ComName. Please choose another product!",
+    "method": "manual_exact_phrase",
+    "source": "您已经拥有该商品ComName对应的道具，请选择其他商品！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A Clan administrator has muted you!",
+    "method": "manual_exact_phrase",
+    "source": "您已被战队管理者禁言!",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "You entered Room {RoomNum}",
+    "method": "manual_exact_phrase",
+    "source": "您已进入了{RoomNum}号房间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Your character already has an item with a similar function equipped. Replace it?",
+    "method": "manual_exact_phrase",
+    "source": "您当前的角色已经装备该类似功能道具，是否进行替换？",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You are not in a Clan and cannot accept this mission.",
+    "method": "manual_exact_phrase",
+    "source": "您未加入战队，不能接受该任务。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your account was logged in elsewhere.",
+    "method": "manual_exact_phrase",
+    "source": "您的号被他人登录",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Your friend {PlayerName} is online.",
+    "method": "manual_exact_phrase",
+    "source": "您的好友{PlayerName}上线了",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Your friend {PlayerName} went offline.",
+    "method": "manual_exact_phrase",
+    "source": "您的好友{PlayerName}下线了",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Your friend has responded to your invitation. Try again after 30 seconds!",
+    "method": "manual_exact_phrase",
+    "source": "您的好友已应答您的邀请，请30秒后再尝试邀请!",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not have enough fragments. Keep collecting them.",
+    "method": "manual_exact_phrase",
+    "source": "您的碎片数量不够，请继续积攒。",
+    "source_occurrences_in_v155": 511
+  },
+  {
+    "english": "Your teammate {PlayerName} is online.",
+    "method": "manual_exact_phrase",
+    "source": "您的队友{PlayerName}上线了",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Your teammate {PlayerName} went offline.",
+    "method": "manual_exact_phrase",
+    "source": "您的队友{PlayerName}下线了",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Valentine's Day Interactive Backpack A",
+    "method": "manual_exact_phrase",
+    "source": "情人节互动背包A",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Item successfully renewed: PropName. Duration increased by TimeCount.",
+    "method": "manual_exact_phrase",
+    "source": "成功续费道具：PropName，有效期增加TimeCount",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Unlocked Successfully",
+    "method": "manual_exact_phrase",
+    "source": "成功解锁",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Me",
+    "method": "manual_exact_phrase",
+    "source": "我",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "My Friends",
+    "method": "manual_exact_phrase",
+    "source": "我的好友",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Clan Missions",
+    "method": "manual_exact_phrase",
+    "source": "战队任务",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Pistol",
+    "method": "manual_exact_phrase",
+    "source": "手枪",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Sorry, the selected payment method is invalid!",
+    "method": "manual_exact_phrase",
+    "source": "抱歉，您的支付方式有误！",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Declined your invitation!",
+    "method": "manual_exact_phrase",
+    "source": "拒绝了您的邀请请求！",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Handheld Aquarium - Clownfish",
+    "method": "manual_exact_phrase",
+    "source": "掌上鱼缸-小丑鱼",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Handheld Aquarium - Rainbow Clownfish",
+    "method": "manual_exact_phrase",
+    "source": "掌上鱼缸-彩虹小丑鱼",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Handheld Aquarium - Nuclear Clownfish",
+    "method": "manual_exact_phrase",
+    "source": "掌上鱼缸-核子小丑鱼",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Ranking",
+    "method": "manual_exact_phrase",
+    "source": "排名",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Cover Me!",
+    "method": "manual_exact_phrase",
+    "source": "掩护我、火力掩护",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Tip",
+    "method": "manual_exact_phrase",
+    "source": "提示",
+    "source_occurrences_in_v155": 41
+  },
+  {
+    "english": "Roger That / Understood",
+    "method": "manual_exact_phrase",
+    "source": "收到、了解",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Shotgun / Submachine Gun",
+    "method": "manual_exact_phrase",
+    "source": "散弹枪 冲锋枪",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Coming Soon",
+    "method": "manual_exact_phrase",
+    "source": "敬请期待",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Time-Gilded Memories",
+    "method": "manual_exact_phrase",
+    "source": "时光流金",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Nickname",
+    "method": "manual_exact_phrase",
+    "source": "昵称",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Nickname Violation",
+    "method": "manual_exact_phrase",
+    "source": "昵称违规",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Normal",
+    "method": "manual_exact_phrase",
+    "source": "普通",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Normal Tower Defense",
+    "method": "manual_exact_phrase",
+    "source": "普通塔防",
+    "source_occurrences_in_v155": 188
+  },
+  {
+    "english": "Currently unavailable. Watch for future events.",
+    "method": "manual_exact_phrase",
+    "source": "暂无获取途径，请关注后续活动",
+    "source_occurrences_in_v155": 2327
+  },
+  {
+    "english": "Critical Damage",
+    "method": "manual_exact_phrase",
+    "source": "暴击伤害",
+    "source_occurrences_in_v155": 147
+  },
+  {
+    "english": "Critical Damage +$num$%",
+    "method": "manual_exact_phrase",
+    "source": "暴击伤害+$num$%",
+    "source_occurrences_in_v155": 135
+  },
+  {
+    "english": "Rum",
+    "method": "manual_exact_phrase",
+    "source": "朗姆酒",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Not Owned",
+    "method": "manual_exact_phrase",
+    "source": "未拥有",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Final Chrysalis",
+    "method": "manual_exact_phrase",
+    "source": "末蛹",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "Mech Battle",
+    "method": "manual_exact_phrase",
+    "source": "机甲战",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "View",
+    "method": "manual_exact_phrase",
+    "source": "查看",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Mode",
+    "method": "manual_exact_phrase",
+    "source": "模式",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Orange",
+    "method": "manual_exact_phrase",
+    "source": "橙",
+    "source_occurrences_in_v155": 150
+  },
+  {
+    "english": "Area Secure",
+    "method": "manual_exact_phrase",
+    "source": "此地安全",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Armament Damage Bonus",
+    "method": "manual_exact_phrase",
+    "source": "武装增伤",
+    "source_occurrences_in_v155": 147
+  },
+  {
+    "english": "Armament Damage +$num$%",
+    "method": "manual_exact_phrase",
+    "source": "武装增伤+$num$%",
+    "source_occurrences_in_v155": 135
+  },
+  {
+    "english": "Echo of Destruction",
+    "method": "manual_exact_phrase",
+    "source": "毁灭残响",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Ongoing Events",
+    "method": "manual_exact_phrase",
+    "source": "活跃活动",
+    "source_occurrences_in_v155": 115
+  },
+  {
+    "english": "Flowing Light - Azure Dragon Skin Card",
+    "method": "manual_exact_phrase",
+    "source": "流光-青龙换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Test Weapon Fragments",
+    "method": "manual_exact_phrase",
+    "source": "测试武器碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Might of Poseidon - Leisurely Moments",
+    "method": "manual_exact_phrase",
+    "source": "海神之威-悠然时光",
+    "source_occurrences_in_v155": 15
+  },
+  {
+    "english": "Add Friend",
+    "method": "manual_exact_phrase",
+    "source": "添加好友",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "All Spirit Dragon Skills",
+    "method": "manual_exact_phrase",
+    "source": "灵龙的所有技能",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Bomber Belt (7 days)",
+    "method": "manual_exact_phrase",
+    "source": "炸弹人腰带（7天）",
+    "source_occurrences_in_v155": 91
+  },
+  {
+    "english": "Smoke Grenade - Sinister Carnival",
+    "method": "manual_exact_phrase",
+    "source": "烟雾弹-诡笑狂欢",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Bomb Defusal",
+    "method": "manual_exact_phrase",
+    "source": "爆破战",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Bomb Defusal Maniac",
+    "method": "manual_exact_phrase",
+    "source": "爆破狂人",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Year of the Ox Headpiece",
+    "method": "manual_exact_phrase",
+    "source": "牛年头套",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Berserker",
+    "method": "manual_exact_phrase",
+    "source": "狂战",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Hellfire Nunchaku",
+    "method": "manual_exact_phrase",
+    "source": "狱火双节棍",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Hellfire Meteor Hammer",
+    "method": "manual_exact_phrase",
+    "source": "狱火流星锤",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Hellfire Whip-Blade Sword",
+    "method": "manual_exact_phrase",
+    "source": "狱火鞭刃剑",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Hunting Grounds Chest",
+    "method": "manual_exact_phrase",
+    "source": "猎场宝箱",
+    "source_occurrences_in_v155": 212
+  },
+  {
+    "english": "Used to dye characters through the dyeing system.",
+    "method": "manual_exact_phrase",
+    "source": "用于染色系统给角色染色",
+    "source_occurrences_in_v155": 140
+  },
+  {
+    "english": "Deck Cleaner",
+    "method": "manual_exact_phrase",
+    "source": "甲板清洁工",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Silver 1",
+    "method": "manual_exact_phrase",
+    "source": "白银1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver 2",
+    "method": "manual_exact_phrase",
+    "source": "白银2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver 3",
+    "method": "manual_exact_phrase",
+    "source": "白银3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver 4",
+    "method": "manual_exact_phrase",
+    "source": "白银4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver 5",
+    "method": "manual_exact_phrase",
+    "source": "白银5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Confirm",
+    "method": "manual_exact_phrase",
+    "source": "确 定",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Sacred Crown",
+    "method": "manual_exact_phrase",
+    "source": "神圣皇冠",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Your mute has expired. Avoid spamming to prevent another mute!",
+    "method": "manual_exact_phrase",
+    "source": "禁止发言时间到，请避免刷屏，以免再次被禁言!",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Break Through",
+    "method": "manual_exact_phrase",
+    "source": "突破",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Join Now",
+    "method": "manual_exact_phrase",
+    "source": "立即参与",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Competitive PvP",
+    "method": "manual_exact_phrase",
+    "source": "竞技PVP",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Competitive Mode",
+    "method": "manual_exact_phrase",
+    "source": "竞技模式",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Level",
+    "method": "manual_exact_phrase",
+    "source": "等级",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "EXP",
+    "method": "manual_exact_phrase",
+    "source": "经验",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "EXP",
+    "method": "manual_exact_phrase",
+    "source": "经验值",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Renew",
+    "method": "manual_exact_phrase",
+    "source": "续费",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Sea Shanty Can",
+    "method": "manual_exact_phrase",
+    "source": "船歌罐头",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Captain's Orders",
+    "method": "manual_exact_phrase",
+    "source": "船长号令",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Hero",
+    "method": "manual_exact_phrase",
+    "source": "英雄",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Butterfly Knife - Sinister Carnival",
+    "method": "manual_exact_phrase",
+    "source": "蝴蝶刀-诡笑狂欢",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Awakening triggers Rapid Frenzy more quickly",
+    "method": "manual_exact_phrase",
+    "source": "觉醒后更快触发急速狂热",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Warning",
+    "method": "manual_exact_phrase",
+    "source": "警告",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rating in Progress",
+    "method": "manual_exact_phrase",
+    "source": "评级中",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Please Wait! On My Way!",
+    "method": "manual_exact_phrase",
+    "source": "请等待、马上来",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Follow Me",
+    "method": "manual_exact_phrase",
+    "source": "跟我来",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Follow",
+    "method": "manual_exact_phrase",
+    "source": "跟随",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Unable to Comply",
+    "method": "manual_exact_phrase",
+    "source": "达不到、不能执行",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Melee Weapon",
+    "method": "manual_exact_phrase",
+    "source": "近战武器",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "You can chat 20s after joining the room. ({TimeLeft} seconds remaining)",
+    "method": "manual_exact_phrase",
+    "source": "进入房间20s后才能发言。（剩余{TimeLeft}秒）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Attack! Move Out!",
+    "method": "manual_exact_phrase",
+    "source": "进攻，行动",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Connection Speed",
+    "method": "manual_exact_phrase",
+    "source": "连接速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Invite",
+    "method": "manual_exact_phrase",
+    "source": "邀请",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Release electric current to paralyze enemies, dealing additional damage while they are slowed.",
+    "method": "manual_exact_phrase",
+    "source": "释放电流麻痹敌人，使敌人被减速时还会受到伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Hook Prosthetic",
+    "method": "manual_exact_phrase",
+    "source": "金钩假肢",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Error",
+    "method": "manual_exact_phrase",
+    "source": "错误",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Anchor Point",
+    "method": "manual_exact_phrase",
+    "source": "锚点",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Flashbang - Phoenix Flame Dance",
+    "method": "manual_exact_phrase",
+    "source": "闪光弹-凤凰炎舞",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Flashbang - Sinister Carnival",
+    "method": "manual_exact_phrase",
+    "source": "闪光弹-诡笑狂欢",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Challenge PvE",
+    "method": "manual_exact_phrase",
+    "source": "闯关PVE",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Challenge Mode",
+    "method": "manual_exact_phrase",
+    "source": "闯关模式",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bulletproof Vest",
+    "method": "manual_exact_phrase",
+    "source": "防弹衣",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Radar",
+    "method": "manual_exact_phrase",
+    "source": "雷达",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Need Reinforcements! Support Me!",
+    "method": "manual_exact_phrase",
+    "source": "需要增援，支援我",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Claim",
+    "method": "manual_exact_phrase",
+    "source": "领取",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "High-Explosive Grenade - Sinister Carnival",
+    "method": "manual_exact_phrase",
+    "source": "高爆雷-诡笑狂欢",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Enchanted Items",
+    "method": "manual_exact_phrase",
+    "source": "魔化道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Parrot Perch",
+    "method": "manual_exact_phrase",
+    "source": "鹦鹉立架",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Gold 1",
+    "method": "manual_exact_phrase",
+    "source": "黄金1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gold 2",
+    "method": "manual_exact_phrase",
+    "source": "黄金2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gold 3",
+    "method": "manual_exact_phrase",
+    "source": "黄金3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gold 4",
+    "method": "manual_exact_phrase",
+    "source": "黄金4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gold 5",
+    "method": "manual_exact_phrase",
+    "source": "黄金5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Wings - Sands of Time",
+    "method": "manual_exact_phrase",
+    "source": "黄金之翼-时之沙",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Dragonfall MK1",
+    "method": "manual_exact_phrase",
+    "source": "龙陨-MK1",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Dragonfall MK1 - Leisurely Moments",
+    "method": "manual_exact_phrase",
+    "source": "龙陨-MK1-悠然时光",
+    "source_occurrences_in_v155": 12
+  }
+]

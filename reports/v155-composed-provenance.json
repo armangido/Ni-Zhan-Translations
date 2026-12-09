@@ -1,0 +1,3590 @@
+[
+  {
+    "english": "10000 NZ Point Discount Voucher (3 days)",
+    "method": "exact_base_duration",
+    "source": "10000NZ点折扣券（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10000 NZ Point Shopping Voucher (1 day)",
+    "method": "exact_base_duration",
+    "source": "10000NZ点购物券（1天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "10000 NZ Point Shopping Voucher (3 days)",
+    "method": "exact_base_duration",
+    "source": "10000NZ点购物券（3天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "1000 NZ Point Voucher (3 days)",
+    "method": "exact_base_duration",
+    "source": "1000NZ点购物券（3天）",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "2000 NZ Point Voucher (3 days)",
+    "method": "exact_base_duration",
+    "source": "2000NZ点购物券（3天）",
+    "source_occurrences_in_v155": 29
+  },
+  {
+    "english": "2500 NZ Point Shopping Voucher (3 days)",
+    "method": "exact_base_duration",
+    "source": "2500NZ点购物券（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "3000 NZ Point Discount Voucher (3 days)",
+    "method": "exact_base_duration",
+    "source": "3000NZ点折扣券（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "5000 NZ Point Shopping Voucher (6 days)",
+    "method": "exact_base_duration",
+    "source": "5000NZ点购物券(6天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5000 NZ Point Shopping Voucher (1 day)",
+    "method": "exact_base_duration",
+    "source": "5000NZ点购物券（1天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "500 NZ Point Shopping Voucher (1 day)",
+    "method": "exact_base_duration",
+    "source": "500NZ点购物券（1天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "500 NZ Point Shopping Voucher (3 days)",
+    "method": "exact_base_duration",
+    "source": "500NZ点购物券（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Type 88 (Commemorative) (3 days)",
+    "method": "exact_base_duration",
+    "source": "88式（纪念版）（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Type 95 - Black Tortoise (7 days)",
+    "method": "exact_base_duration",
+    "source": "95式-玄武(7天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Type 95 - Black Tortoise (3 days)",
+    "method": "exact_base_duration",
+    "source": "95式-玄武（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "A-TACS Camouflage Helmet (7 days)",
+    "method": "exact_base_duration",
+    "source": "A-TACS迷彩头盔（7天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "AK - Predator Fragment",
+    "method": "exact_base_suffix",
+    "source": "AK-猎食者碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AK - Predator (3 days)",
+    "method": "exact_base_duration",
+    "source": "AK-猎食者（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "AK - White Tiger (7 days)",
+    "method": "exact_base_duration",
+    "source": "AK-白虎(7天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AK White Tiger - Phantom Skin Card",
+    "method": "exact_base_suffix",
+    "source": "AK白虎-幻影换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AK White Tiger - Golden Dragon Scales (3 days)",
+    "method": "exact_base_duration",
+    "source": "AK白虎-金鳞化龙（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "AR15 - Sea King (3 days)",
+    "method": "exact_base_duration",
+    "source": "AR15-海王（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "AR15 - Qilin (7 days)",
+    "method": "exact_base_duration",
+    "source": "AR15-麒麟(7天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AR15 - Qilin (3 days)",
+    "method": "exact_base_duration",
+    "source": "AR15-麒麟（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AR15 - Black Mamba (6 days)",
+    "method": "exact_base_duration",
+    "source": "AR15-黑曼巴（6天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "AR15 Qilin - Phoenix Flame Dance Skin Card",
+    "method": "exact_base_suffix",
+    "source": "AR15麒麟-凤凰炎舞换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "C4 Defusal Pliers (6 days)",
+    "method": "exact_base_duration",
+    "source": "C4工具钳(6天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "JET Steam Power (7 days)",
+    "method": "exact_base_duration",
+    "source": "JET蒸汽动力（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "JET Steam Energy (7 days)",
+    "method": "exact_base_duration",
+    "source": "JET蒸汽动能（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M107 - Chaos Fragment",
+    "method": "exact_base_suffix",
+    "source": "M107-混沌碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M107 - Chaos (3 days)",
+    "method": "exact_base_duration",
+    "source": "M107-混沌（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "M107 Chaos - Nine-Tailed Spirit Skin Card",
+    "method": "exact_base_suffix",
+    "source": "M107混沌-九尾灵韵换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M107 Chaos - Sands of Time Skin Card",
+    "method": "exact_base_suffix",
+    "source": "M107混沌-时之沙换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M107 Chaos - Golden Dragon Scales (3 days)",
+    "method": "exact_base_duration",
+    "source": "M107混沌-金鳞化龙（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "M416 - Blazing Demon (3 days)",
+    "method": "exact_base_duration",
+    "source": "M416-炽鬼（3天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "M416 Blazing Demon - Crimson Competition Skin Card",
+    "method": "exact_base_suffix",
+    "source": "M416炽鬼-深红竞技换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M416 Blazing Demon - Golden Dragon Scales (3 days)",
+    "method": "exact_base_duration",
+    "source": "M416炽鬼-金鳞化龙（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "M4A1 - Azure Dragon (3 days)",
+    "method": "exact_base_duration",
+    "source": "M4A1-青龙（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "M4A1 Azure Dragon - Phoenix Flame Dance Skin Card",
+    "method": "exact_base_suffix",
+    "source": "M4A1青龙-凤凰炎舞换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M60 (Commemorative) (3 days)",
+    "method": "exact_base_duration",
+    "source": "M60（纪念版）（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MSR - Xingtian (3 days)",
+    "method": "exact_base_duration",
+    "source": "MSR-刑天（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "MSR - Rose (3 days)",
+    "method": "exact_base_duration",
+    "source": "MSR-蔷薇（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "QCQ171N - Phantom Skin Card",
+    "method": "exact_base_suffix",
+    "source": "QCQ171N-幻影换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "QSZ193N - Phantom Skin Card",
+    "method": "exact_base_suffix",
+    "source": "QSZ193N-幻影换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Megalodon (3 days)",
+    "method": "exact_base_duration",
+    "source": "SCAR巨齿鲨（3天）",
+    "source_occurrences_in_v155": 89
+  },
+  {
+    "english": "SCAR Heavenly King - Sands of Time Skin Card",
+    "method": "exact_base_suffix",
+    "source": "Scar天王-时之沙换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Heavenly King - Lunar Sea Palace Skin Card",
+    "method": "exact_base_suffix",
+    "source": "Scar天王-月海仙宫换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Heavenly King - Golden Dragon Scales (3 days)",
+    "method": "exact_base_duration",
+    "source": "Scar天王-金鳞化龙（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "SCAR Heavenly King - Misty Night Elegy Skin Card",
+    "method": "exact_base_suffix",
+    "source": "Scar天王-雾夜挽歌换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Heavenly King - Misty Night Bells Skin Card",
+    "method": "exact_base_suffix",
+    "source": "Scar天王-雾夜钟鸣换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Vermilion Bird - Phantom Skin Card",
+    "method": "exact_base_suffix",
+    "source": "Scar朱雀-幻影换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Z-Type Rifle (3 days)",
+    "method": "exact_base_duration",
+    "source": "Z型步枪（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Threefold Dominion (Tier One) Fragment",
+    "method": "exact_base_suffix",
+    "source": "三象威权（一阶）碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Threefold Dominion (Tier One) (7 days)",
+    "method": "exact_base_duration",
+    "source": "三象威权（一阶）（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ancient Twin Blades (7 days)",
+    "method": "exact_base_duration",
+    "source": "上古双刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "King of the Jungle (7 days)",
+    "method": "exact_base_duration",
+    "source": "丛林之王（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jungle Survival Knife (7 days)",
+    "method": "exact_base_duration",
+    "source": "丛林生存军刀（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Polar Daggers (7 days)",
+    "method": "exact_base_duration",
+    "source": "两极匕首（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Leyou (1 day)",
+    "method": "exact_base_duration",
+    "source": "乐优（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Lemi (1 day)",
+    "method": "exact_base_duration",
+    "source": "乐弥（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Disordered Prism Blade - Dark Star (3 days)",
+    "method": "exact_base_duration",
+    "source": "乱序棱刃-暗星（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Disordered Prism Blades (7 days)",
+    "method": "exact_base_duration",
+    "source": "乱序棱刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cindy (1 day)",
+    "method": "exact_base_duration",
+    "source": "仙蒂（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cindy (3 days)",
+    "method": "exact_base_duration",
+    "source": "仙蒂（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Voucher Chest Worth 1500 NZ Points (3 days)",
+    "method": "exact_base_duration",
+    "source": "价值1500NZ点购物券宝箱（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Shopping Voucher Chest Worth 6000 NZ Points (3 days)",
+    "method": "exact_base_duration",
+    "source": "价值6000NZ点购物券宝箱（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Voucher Chest Worth 7000 NZ Points (3 days)",
+    "method": "exact_base_duration",
+    "source": "价值7000NZ点购物券宝箱（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Voucher Chest Worth 8000 NZ Points (3 days)",
+    "method": "exact_base_duration",
+    "source": "价值8000NZ点购物券宝箱（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Voucher Chest Worth 9000 NZ Points (3 days)",
+    "method": "exact_base_duration",
+    "source": "价值9000NZ点购物券宝箱（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon-Subduing Staff (7 days)",
+    "method": "exact_base_duration",
+    "source": "伏魔杖（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bone Roar Fragment",
+    "method": "exact_base_suffix",
+    "source": "伽骨之吼碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bone Roar (7 days)",
+    "method": "exact_base_duration",
+    "source": "伽骨之吼（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Puppet Crystal Energy Pack (7 days)",
+    "method": "exact_base_duration",
+    "source": "傀晶能量背包（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zombie Gauntlets (3 days)",
+    "method": "exact_base_duration",
+    "source": "僵尸拳套（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Century of Light and Shadow (3 days)",
+    "method": "exact_base_duration",
+    "source": "光影世纪（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kral's Glory (7 days)",
+    "method": "exact_base_duration",
+    "source": "克拉尔的荣耀（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eighth Anniversary Coin Fragment",
+    "method": "exact_base_suffix",
+    "source": "八周年纪念币碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Duke's Whispering Sword (7 days)",
+    "method": "exact_base_duration",
+    "source": "公爵低语之剑（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Resonance Electrode Trial Card (1 day)",
+    "method": "exact_base_duration",
+    "source": "共振电极体验卡（1天）",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Reforged Sacred Spear (7 days)",
+    "method": "exact_base_duration",
+    "source": "再造圣枪（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Military Hatchet (3 days)",
+    "method": "exact_base_duration",
+    "source": "军用手斧（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ice Phoenix Fire Ring (1 day)",
+    "method": "exact_base_duration",
+    "source": "冰凤火凰戒（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ice Phoenix Fire Armor Fragment",
+    "method": "exact_base_suffix",
+    "source": "冰凤火凰甲碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ice Phoenix Fire Armor (1 day)",
+    "method": "exact_base_duration",
+    "source": "冰凤火凰甲（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Proof of Final Battle (First Tier) Fragment",
+    "method": "exact_base_suffix",
+    "source": "决战之证（一阶）碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Proof of Final Battle (First Tier) (7 days)",
+    "method": "exact_base_duration",
+    "source": "决战之证（一阶）（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soaring Feather Fireball (7 days)",
+    "method": "exact_base_duration",
+    "source": "凌羽火丸（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gatling - Giant Python (6 days)",
+    "method": "exact_base_duration",
+    "source": "加特林-狂蟒（6天）",
+    "source_occurrences_in_v155": 18
+  },
+  {
+    "english": "Gatling - Purple Steed (6 days)",
+    "method": "exact_base_duration",
+    "source": "加特林-紫骍（6天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Moving Angel (3 days)",
+    "method": "exact_base_duration",
+    "source": "动天使（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gold Transmutation Ring - Golden Serpent Blessing (1 day)",
+    "method": "exact_base_duration",
+    "source": "化金戒指-金蛇献瑞（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Stealth Swift Dragon - Xiaoxiao (1 day)",
+    "method": "exact_base_duration",
+    "source": "匿影迅龙-筱筱（1天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Midnight Fairy Tale Backpack (7 days)",
+    "method": "exact_base_duration",
+    "source": "午夜童话背包（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pumpkin Monster Headgear (3 days)",
+    "method": "exact_base_duration",
+    "source": "南瓜怪头套（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kassan (1 day)",
+    "method": "exact_base_duration",
+    "source": "卡珊（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kassan (5 days)",
+    "method": "exact_base_duration",
+    "source": "卡珊（5天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "King of Friendship Kukri (7 days)",
+    "method": "exact_base_duration",
+    "source": "友情之王尼泊尔（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dual Ice Picks (3 days)",
+    "method": "exact_base_duration",
+    "source": "双持冰镐（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mutation Expert Card (3 days)",
+    "method": "exact_base_duration",
+    "source": "变异专家卡（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rebel Circular Saw (7 days)",
+    "method": "exact_base_duration",
+    "source": "叛乱者圆锯（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Epic Fragment",
+    "method": "exact_base_suffix",
+    "source": "史诗碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Alloy Twin Blades (7 days)",
+    "method": "exact_base_duration",
+    "source": "合金双刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chinatown Lobby Background (14 days)",
+    "method": "exact_base_duration",
+    "source": "唐人街大厅背景（14天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chinatown Lobby Background (1 day)",
+    "method": "exact_base_duration",
+    "source": "唐人街大厅背景（1天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Chinatown Lobby Background (365 days)",
+    "method": "exact_base_duration",
+    "source": "唐人街大厅背景（365天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Meow Guardian Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "喵喵守护Loading框（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soul Lantern (3 days)",
+    "method": "exact_base_duration",
+    "source": "回魂灯（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "International Police Combat Cap (7 days)",
+    "method": "exact_base_duration",
+    "source": "国际警察战斗帽（7天）",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "Law of Earth Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "土之法则loading框（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Holy Judgment (3 days)",
+    "method": "exact_base_duration",
+    "source": "圣光裁决（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Holy Judgment (5 days)",
+    "method": "exact_base_duration",
+    "source": "圣光裁决（5天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Bone Bow - Ice Crystal (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣华骨弓-冰晶（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Bone Bow (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣华骨弓（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Heart Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣心手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Spirit Battle Wheel - Black Gold (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣灵战轮-黑金（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Spirit Battle Wheel (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣灵战轮（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Spirit Scepter - Heavenly Lake Legend (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣灵权杖-天池传说（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Spirit Scepter (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣灵权杖（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred King's Punishment - Glock (3 days)",
+    "method": "exact_base_duration",
+    "source": "圣王之罚-格洛克（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Sacred Dragon Battle Axe (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣龙战斧（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Dragon Spear - Black Gold (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣龙战枪-黑金（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Dragon Battle Spear (7 days)",
+    "method": "exact_base_duration",
+    "source": "圣龙战枪（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Infernal Asura Fragment",
+    "method": "exact_base_suffix",
+    "source": "地狱修罗碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Infernal Asura (3 days)",
+    "method": "exact_base_duration",
+    "source": "地狱修罗（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tower Defense Double Tech Card (3 days)",
+    "method": "exact_base_duration",
+    "source": "塔防双倍科技卡（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Summer Beauty Angel (7 days)",
+    "method": "exact_base_duration",
+    "source": "夏日宝贝-安琪儿（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Night Hunt - Scarlet Gaze Skin Card",
+    "method": "exact_base_suffix",
+    "source": "夜狩·猩红窥探换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Night Hunt - Crimson Judgment Skin Card",
+    "method": "exact_base_suffix",
+    "source": "夜狩·绛纹裁罪换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Night Hunt - Scarlet Night Shackles Skin Card",
+    "method": "exact_base_suffix",
+    "source": "夜狩·绯夜桎梏换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Night Hunt - Blood-Inscribed Penance Skin Card",
+    "method": "exact_base_suffix",
+    "source": "夜狩·血铭忏悔换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lobby Background-Promise of Companionship (1 day)",
+    "method": "exact_base_duration",
+    "source": "大厅背景-同行之诺（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lobby Background-Promise of Companionship (365 days)",
+    "method": "exact_base_duration",
+    "source": "大厅背景-同行之诺（365天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lobby Background-Auspicious New Era (1 day)",
+    "method": "exact_base_duration",
+    "source": "大厅背景-福启新元（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lobby Background-Auspicious New Era (365 days)",
+    "method": "exact_base_duration",
+    "source": "大厅背景-福启新元（365天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heavy Weapon Magazine (3 days)",
+    "method": "exact_base_duration",
+    "source": "大杀器弹匣（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Damascus Dagger (7 days)",
+    "method": "exact_base_duration",
+    "source": "大马士革腰刀（7天）",
+    "source_occurrences_in_v155": 91
+  },
+  {
+    "english": "Omen SIGN Bracelet (3 days)",
+    "method": "exact_base_duration",
+    "source": "天兆SIGN手环（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Apocalypse (Timed) (1 day)",
+    "method": "exact_base_duration",
+    "source": "天启（时限版）（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Heart of the Heavenly Lake (3 days)",
+    "method": "exact_base_duration",
+    "source": "天池之心（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Heavenly Shadow Guard Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "天穹影卫动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Heavenly Shadow Guard Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "天穹影卫动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Heavenly Shadow Guard Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "天穹影卫动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Skynet (Timed) (1 day)",
+    "method": "exact_base_duration",
+    "source": "天网（时限版）（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Divine Punisher Gauntlets (7 days)",
+    "method": "exact_base_duration",
+    "source": "天谴者拳套（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Thunder Demon Gauntlets (7 days)",
+    "method": "exact_base_duration",
+    "source": "天雷疯魔拳套（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Adaptive Marksman Rifle - Wandering Star Skin Card",
+    "method": "exact_base_suffix",
+    "source": "奇变步狙-云游之星换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transforming Rifle-Sniper (3 days)",
+    "method": "exact_base_duration",
+    "source": "奇变步狙（3天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Oster Electromagnetic Gun (7 days)",
+    "method": "exact_base_duration",
+    "source": "奥斯特电磁枪（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Witch Niya (3 days)",
+    "method": "exact_base_duration",
+    "source": "女巫尼雅（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Witch Elena (3 days)",
+    "method": "exact_base_duration",
+    "source": "女巫艾琳娜（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ruyi Cloud Staff - Dark Star (3 days)",
+    "method": "exact_base_duration",
+    "source": "如意祥云棒-暗星（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Melodic Flute Sword (7 days)",
+    "method": "exact_base_duration",
+    "source": "妙音笛剑（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Zeus Scepter (7 days)",
+    "method": "exact_base_duration",
+    "source": "宙斯权杖（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dingqin (3 days)",
+    "method": "exact_base_duration",
+    "source": "定秦（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Blade of Judgment - Wandering Star Skin Card",
+    "method": "exact_base_suffix",
+    "source": "审判之刃-云游之星换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blade of Judgment Fragment",
+    "method": "exact_base_suffix",
+    "source": "审判之刃碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blade of Judgment (3 days)",
+    "method": "exact_base_duration",
+    "source": "审判之刃（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Frost Sword (3 days)",
+    "method": "exact_base_duration",
+    "source": "寒冰剑（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ice Dragon Spike (7 days)",
+    "method": "exact_base_duration",
+    "source": "寒冰龙刺（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cold Bronze Ritual Sword (3 days)",
+    "method": "exact_base_duration",
+    "source": "寒铜法剑（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Frost Cocoon (7 days)",
+    "method": "exact_base_duration",
+    "source": "寒霜圣茧（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Little Ghost Luka (1 day)",
+    "method": "exact_base_duration",
+    "source": "小幽魂露卡（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Yellow Chick Backpack (1 day)",
+    "method": "exact_base_duration",
+    "source": "小黄鸡背包（1天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Corpse Spike Eye Gauntlet (3 days)",
+    "method": "exact_base_duration",
+    "source": "尸刺之眼拳套（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Barrett - Infernal Dragon Soul (3 days)",
+    "method": "exact_base_duration",
+    "source": "巴雷特-炎狱龙魂（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Barrett M95 (6 days)",
+    "method": "exact_base_duration",
+    "source": "巴雷特M95（6天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Barrett M95 (7 days)",
+    "method": "exact_base_duration",
+    "source": "巴雷特M95（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Phantom Purple (3 days)",
+    "method": "exact_base_duration",
+    "source": "幻紫（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Nether Venom Emperor (3 days)",
+    "method": "exact_base_duration",
+    "source": "幽冥毒皇（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nether Venom Emperor (5 days)",
+    "method": "exact_base_duration",
+    "source": "幽冥毒皇（5天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Arc X - First Mate Skin Card",
+    "method": "exact_base_suffix",
+    "source": "幽蓝弧光X-水手长换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Arc Y - First Mate Skin Card",
+    "method": "exact_base_suffix",
+    "source": "幽蓝弧光Y-水手长换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Arc Z - First Mate Skin Card",
+    "method": "exact_base_suffix",
+    "source": "幽蓝弧光Z-水手长换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Company Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "康普尼loading框（1天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mutant Bow (7 days)",
+    "method": "exact_base_duration",
+    "source": "异变之弓（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mutated Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "异变手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mutated Vine Whip (7 days)",
+    "method": "exact_base_duration",
+    "source": "异变藤鞭（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Corrupted Twin Scythes (7 days)",
+    "method": "exact_base_duration",
+    "source": "异蚀双镰（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mie Loading Frame (14 days)",
+    "method": "exact_base_duration",
+    "source": "弥厄loading框（14天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mie Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "弥厄loading框（1天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Arc Light (3 days)",
+    "method": "exact_base_duration",
+    "source": "弧光（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weaken Trap Trial Card (1 day)",
+    "method": "exact_base_duration",
+    "source": "弱化陷阱体验卡（1天）",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Clouds Veil the Moon (3 days)",
+    "method": "exact_base_duration",
+    "source": "彩云遮月（3天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Spider Lily Memories (7 days)",
+    "method": "exact_base_duration",
+    "source": "彼岸花之念（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Windriding Flying Serpent (1 day)",
+    "method": "exact_base_duration",
+    "source": "御风腾蛇（1天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Dracula Claw - Infernal Extinction (7 days)",
+    "method": "exact_base_duration",
+    "source": "德古拉之爪-炎狱寂灭（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dracula Claws (3 days)",
+    "method": "exact_base_duration",
+    "source": "德古拉之爪（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Ranger - Knight's Oath (3 days)",
+    "method": "exact_base_duration",
+    "source": "心灵战警-骑士誓约（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Psychic Agent (Permanent)",
+    "method": "exact_base_suffix",
+    "source": "心灵特工（永久）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Candelabrum of Fear (7 days)",
+    "method": "exact_base_duration",
+    "source": "恐惧烛台（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Devil's Gift - Crimson (7 days)",
+    "method": "exact_base_duration",
+    "source": "恶魔的馈赠-炽红（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon's Gift (7 days)",
+    "method": "exact_base_duration",
+    "source": "恶魔的馈赠（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enlightenment Headgear (7 days)",
+    "method": "exact_base_duration",
+    "source": "悟道头套（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Battlefield AK74U (3 days)",
+    "method": "exact_base_duration",
+    "source": "战地AK74U（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Battlefield FAL (3 days)",
+    "method": "exact_base_duration",
+    "source": "战地FAL（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Battlefield KAC SAW (6 days)",
+    "method": "exact_base_duration",
+    "source": "战地KACSAW(6天)",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Anti-Armor Cannon Trial Card (1 day)",
+    "method": "exact_base_duration",
+    "source": "战防炮体验卡（1天）",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Pistol Fragment",
+    "method": "exact_base_suffix",
+    "source": "手枪碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Grenade Pack (6 days)",
+    "method": "exact_base_duration",
+    "source": "手雷包(6天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Grenade Pack (20 days)",
+    "method": "exact_base_duration",
+    "source": "手雷包（20天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Twisted Backpack (7 days)",
+    "method": "exact_base_duration",
+    "source": "扭曲背囊（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Brass Knuckles (3 days)",
+    "method": "exact_base_duration",
+    "source": "指虎（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Prankster Jack (1 day)",
+    "method": "exact_base_duration",
+    "source": "捣蛋杰克（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Earthshaker Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "撼地一击动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Earthshaker Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "撼地一击动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Earthshaker Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "撼地一击动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Redemption Staff (3 days)",
+    "method": "exact_base_duration",
+    "source": "救赎法杖（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Redemption Staff (6 days)",
+    "method": "exact_base_duration",
+    "source": "救赎法杖（6天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "War God Arrival Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "斗神登场动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "War God Arrival Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "斗神登场动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "War God Arrival Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "斗神登场动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Blood Severance (First Tier) Fragment",
+    "method": "exact_base_suffix",
+    "source": "断血（一阶）碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blood Severance (First Tier) (7 days)",
+    "method": "exact_base_duration",
+    "source": "断血（一阶）（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sigmin Ring (7 days)",
+    "method": "exact_base_duration",
+    "source": "斯格明之环（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Year Blessings - Starlight Cannon (3 days)",
+    "method": "exact_base_duration",
+    "source": "新春大吉-星光炮（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "New Year Blessings - Vermilion Bird (3 days)",
+    "method": "exact_base_duration",
+    "source": "新春大吉-朱雀（3天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "New Year Blessings - Chaos (3 days)",
+    "method": "exact_base_duration",
+    "source": "新春大吉-混沌（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "New Year Blessings - Black Tortoise (3 days)",
+    "method": "exact_base_duration",
+    "source": "新春大吉-玄武（3天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Fangtian Halberd - Three Kingdoms (3 days)",
+    "method": "exact_base_duration",
+    "source": "方天画戟-三国（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fashionable Tactical Pouch (7 days)",
+    "method": "exact_base_duration",
+    "source": "时尚作战腰包（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Power of the Time Rift (7 days)",
+    "method": "exact_base_duration",
+    "source": "时隙之力（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Oracle of the Time Rift (7 days)",
+    "method": "exact_base_duration",
+    "source": "时隙之谕（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Timewheel (Tier One) Fragment",
+    "method": "exact_base_suffix",
+    "source": "时驭金轮（一阶）碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Timewheel (Tier One) (7 days)",
+    "method": "exact_base_duration",
+    "source": "时驭金轮（一阶）（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Star Color (7 days)",
+    "method": "exact_base_duration",
+    "source": "星之彩（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Magazine - Ice Speed Upgrade Fragment",
+    "method": "exact_base_suffix",
+    "source": "星光炮弹匣-冰速升级器碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Magazine - Ice Escape Upgrade Fragment",
+    "method": "exact_base_suffix",
+    "source": "星光炮弹匣-冰遁升级器碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon Magazine - Hardened Blade Upgrade Fragment",
+    "method": "exact_base_suffix",
+    "source": "星光炮弹匣-坚刃升级器碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight Cannon (3 days)",
+    "method": "exact_base_duration",
+    "source": "星光炮（3天）",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Starlight Cannon (5 days)",
+    "method": "exact_base_duration",
+    "source": "星光炮（5天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Stardust Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "星尘手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starlight (3 days)",
+    "method": "exact_base_duration",
+    "source": "星芒（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crystal Core Bracer (7 days)",
+    "method": "exact_base_duration",
+    "source": "晶核腕轮（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crystal-Powered Backpack (7 days)",
+    "method": "exact_base_duration",
+    "source": "晶石动力背包（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Crystal-Wing Backpack (7 days)",
+    "method": "exact_base_duration",
+    "source": "晶翅战翼背包（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Machine Empire - Tulan (1 day)",
+    "method": "exact_base_duration",
+    "source": "智械帝国-图兰（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Machine Empire - Light-Chasing Ring (1 day)",
+    "method": "exact_base_duration",
+    "source": "智械帝国-溯光之戒（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cyber Empire - Azure Vision Helmet (1 day)",
+    "method": "exact_base_duration",
+    "source": "智械帝国-苍蓝视界头盔（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shadow Crystal Fragment",
+    "method": "exact_base_suffix",
+    "source": "暗影结晶碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Graceful Dancer Adai (3 days)",
+    "method": "exact_base_duration",
+    "source": "曼妙舞姬阿黛（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Moonlit Longing Loading Frame (14 days)",
+    "method": "exact_base_duration",
+    "source": "望月怀远loading框（14天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Moonlit Longing Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "望月怀远loading框（1天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Law of Wood Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "木之法则loading框（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Final Chrysalis Fragment",
+    "method": "exact_base_suffix",
+    "source": "末蛹碎片",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mechanical Dragon Core (7 days)",
+    "method": "exact_base_duration",
+    "source": "机关龙核心（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jess Gauntlets (3 days)",
+    "method": "exact_base_duration",
+    "source": "杰斯拳套（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Nightfall Twin Stars (3 days)",
+    "method": "exact_base_duration",
+    "source": "极夜双星（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Nightfall Twin Stars (7 days)",
+    "method": "exact_base_duration",
+    "source": "极夜双星（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Nightfall Starlight (7 days)",
+    "method": "exact_base_duration",
+    "source": "极夜星辉（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Arctic Iceflame Skin Card",
+    "method": "exact_base_suffix",
+    "source": "极寒冰焰换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Arctic Ice God Fragment",
+    "method": "exact_base_suffix",
+    "source": "极寒冰神碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ultimate Hand Cannon (7 days)",
+    "method": "exact_base_duration",
+    "source": "极道手炮（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fruit Grenade (3 days)",
+    "method": "exact_base_duration",
+    "source": "果实手雷（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Peachwood Sword (3 days)",
+    "method": "exact_base_duration",
+    "source": "桃木剑（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Samurai Spirit (1 day)",
+    "method": "exact_base_duration",
+    "source": "武士之魂（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Death Ray Trial Card (1 day)",
+    "method": "exact_base_duration",
+    "source": "死亡光线体验卡（1天）",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Reaper Hunter Fragment",
+    "method": "exact_base_suffix",
+    "source": "死神猎手碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reaper Hunter (5 days)",
+    "method": "exact_base_duration",
+    "source": "死神猎手（5天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Reaper Scythe (3 days)",
+    "method": "exact_base_duration",
+    "source": "死神镰刀（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fist of Destruction (7 days)",
+    "method": "exact_base_duration",
+    "source": "毁灭之拳（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Venom Grenade (3 days)",
+    "method": "exact_base_duration",
+    "source": "毒液手雷（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Venom Pendant (3 days)",
+    "method": "exact_base_duration",
+    "source": "毒液挂坠（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jackhammer (6 days)",
+    "method": "exact_base_duration",
+    "source": "气锤（6天）",
+    "source_occurrences_in_v155": 19
+  },
+  {
+    "english": "Law of Water Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "水之法则loading框（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Desert Eagle - Tyrannosaurus (3 days)",
+    "method": "exact_base_duration",
+    "source": "沙鹰-暴龙（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Desert Eagle - King of the West (3 days)",
+    "method": "exact_base_duration",
+    "source": "沙鹰-西部之王（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Desert Eagle King Fragment",
+    "method": "exact_base_suffix",
+    "source": "沙鹰之王碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Titan Twins (3 days)",
+    "method": "exact_base_duration",
+    "source": "泰坦双星（3天）",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Pool Bracelet-Summer Party (Permanent)",
+    "method": "exact_base_suffix",
+    "source": "泳池手环-夏日派对（永久）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Pool Party - Opal (1 day)",
+    "method": "exact_base_duration",
+    "source": "泳池派对-欧泊（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pool Party - Aibei (1 day)",
+    "method": "exact_base_duration",
+    "source": "泳池派对-艾蓓（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lofius Fang (7 days)",
+    "method": "exact_base_duration",
+    "source": "洛菲乌斯之牙（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mashimaro Backpack (3 days)",
+    "method": "exact_base_duration",
+    "source": "流氓兔背包（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mashimaro Backpack (5 days)",
+    "method": "exact_base_duration",
+    "source": "流氓兔背包（5天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Hela - New Era (1 day)",
+    "method": "exact_base_duration",
+    "source": "海拉-新纪元（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Might of Poseidon - Leisurely Moments Skin Card",
+    "method": "exact_base_suffix",
+    "source": "海神之威-悠然时光换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Seahorse Bracelet (7 days)",
+    "method": "exact_base_duration",
+    "source": "海马手环（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Abyss Battle Axe (7 days)",
+    "method": "exact_base_duration",
+    "source": "深渊战斧（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Chaos - Paper Kite (3 days)",
+    "method": "exact_base_duration",
+    "source": "混沌-纸鸢（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sake Flask (7 days)",
+    "method": "exact_base_duration",
+    "source": "清酒烧瓶（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Moon-Defiling Scythe (7 days)",
+    "method": "exact_base_duration",
+    "source": "渎月镰刀（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Raven Sword - Black Gold (3 days)",
+    "method": "exact_base_duration",
+    "source": "渡鸦剑-黑金（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Raven Sword - Black Gold (7 days)",
+    "method": "exact_base_duration",
+    "source": "渡鸦剑-黑金（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Raven Sword (3 days)",
+    "method": "exact_base_duration",
+    "source": "渡鸦剑（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Azure Spine Gun (7 days)",
+    "method": "exact_base_duration",
+    "source": "湛蓝刺针枪（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Annihilation Crystal Wire Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "湮晶线束雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cage of Annihilation (7 days)",
+    "method": "exact_base_duration",
+    "source": "湮灭之笼（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Goofy Mask (7 days)",
+    "method": "exact_base_duration",
+    "source": "滑稽头套（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Tidal Staff (7 days)",
+    "method": "exact_base_duration",
+    "source": "潮汐法杖（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Laser Gauntlet (3 days)",
+    "method": "exact_base_duration",
+    "source": "激光手套（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Laser Arrow Trial Card (1 day)",
+    "method": "exact_base_duration",
+    "source": "激光箭体验卡（1天）",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Law of Fire Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "火之法则loading框（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Torch (3 days)",
+    "method": "exact_base_duration",
+    "source": "火炬（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Infernal Fire Emperor Skin Card",
+    "method": "exact_base_suffix",
+    "source": "火神炎帝换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "World Destroyer Skin Card",
+    "method": "exact_base_suffix",
+    "source": "灭世者换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "World Destroyer (3 days)",
+    "method": "exact_base_duration",
+    "source": "灭世者（3天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Apocalyptic Bone Blade (7 days)",
+    "method": "exact_base_duration",
+    "source": "灭世骨刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ashen Oath Helmet-Holy Judgment III (1 day)",
+    "method": "exact_base_duration",
+    "source": "灰誓头盔-圣裁战痕III（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ashen Oath Helmet-Holy Judgment II (1 day)",
+    "method": "exact_base_duration",
+    "source": "灰誓头盔-圣裁战痕II（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ashen Oath Helmet-Long Night III (1 day)",
+    "method": "exact_base_duration",
+    "source": "灰誓头盔-长夜缀影III（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ashen Oath Helmet-Long Night III (3 days)",
+    "method": "exact_base_duration",
+    "source": "灰誓头盔-长夜缀影III（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spirit Trails - Gold Transmutation Ring (1 day)",
+    "method": "exact_base_duration",
+    "source": "灵踪-化金戒指（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spirit Trails - Pine Straw Hat (1 day)",
+    "method": "exact_base_duration",
+    "source": "灵踪-苍松斗笠（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spirit Trails - Roaring Flame God (1 day)",
+    "method": "exact_base_duration",
+    "source": "灵踪-鸣咤炎神（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soul-Burning Twin Blades (7 days)",
+    "method": "exact_base_duration",
+    "source": "灵魂灼烧双刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blazing Sun Blade (7 days)",
+    "method": "exact_base_duration",
+    "source": "炎阳之刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blazing Sun Bow (7 days)",
+    "method": "exact_base_duration",
+    "source": "炎阳弯弓（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Smoke Illusion (7 days)",
+    "method": "exact_base_duration",
+    "source": "烟幻（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Smoke Grenade - King of Friendship (7 days)",
+    "method": "exact_base_duration",
+    "source": "烟雾弹-友情之王（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Radiant Sun Bow (7 days)",
+    "method": "exact_base_duration",
+    "source": "煌日威弓（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragrant Smoke Grenade - Sunset Violet (7 days)",
+    "method": "exact_base_duration",
+    "source": "熏氛手雷-霞紫（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Fragrant Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "熏氛手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lava Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "熔岩手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Special Forces Type 95 (3 days)",
+    "method": "exact_base_duration",
+    "source": "特种95式（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Special Forces Dagger (7 days)",
+    "method": "exact_base_duration",
+    "source": "特种匕首（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rabid Hound Claws (3 days)",
+    "method": "exact_base_duration",
+    "source": "狂犬指套（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Scorpion Sting (3 days)",
+    "method": "exact_base_duration",
+    "source": "狂蝎之刺（3天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Spiked Mace (3 days)",
+    "method": "exact_base_duration",
+    "source": "狼牙棒（3天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Wolf King Twin Blades (3 days)",
+    "method": "exact_base_duration",
+    "source": "狼王双刀（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Wolf King Twin Blades (6 days)",
+    "method": "exact_base_duration",
+    "source": "狼王双刀（6天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Demon Hunter License (30 days)",
+    "method": "exact_base_duration",
+    "source": "猎魔执照（30天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Demon Hunter License (3 days)",
+    "method": "exact_base_duration",
+    "source": "猎魔执照（3天）",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Demon Hunter License (5 days)",
+    "method": "exact_base_duration",
+    "source": "猎魔执照（5天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Scarlet Vintage (7 days)",
+    "method": "exact_base_duration",
+    "source": "猩红之酿（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cat-Ear Detector (7 days)",
+    "method": "exact_base_duration",
+    "source": "猫耳探测器（7天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Celestial Sky Serpent (1 day)",
+    "method": "exact_base_duration",
+    "source": "玄穹天蟒（1天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Prince's Golden Blade - Ultimate (3 days)",
+    "method": "exact_base_duration",
+    "source": "王子金刀-极（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Prince's Golden Blade (3 days)",
+    "method": "exact_base_duration",
+    "source": "王子金刀（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sweetheart Singer Mengzi (3 days)",
+    "method": "exact_base_duration",
+    "source": "甜心主唱萌子（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sweetheart Popcorn (3 days)",
+    "method": "exact_base_duration",
+    "source": "甜心爆米花（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lightning Flash - Arcade (3 days)",
+    "method": "exact_base_duration",
+    "source": "电光石火-电玩（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Wizard Axel (3 days)",
+    "method": "exact_base_duration",
+    "source": "男巫阿克塞尔（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crazy Popcorn (3 days)",
+    "method": "exact_base_duration",
+    "source": "疯狂爆米花（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Climbing Pick (6 days)",
+    "method": "exact_base_duration",
+    "source": "登山镐（6天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Climbing Pick (7 days)",
+    "method": "exact_base_duration",
+    "source": "登山镐（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tempered Steel Pipe (3 days)",
+    "method": "exact_base_duration",
+    "source": "百炼钢管（3天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Fashionable Leather Military Cap (30 days)",
+    "method": "exact_base_duration",
+    "source": "皮质时尚军帽（30天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Fashionable Leather Military Cap (7 days)",
+    "method": "exact_base_duration",
+    "source": "皮质时尚军帽（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Destroyer Trial Card (1 day)",
+    "method": "exact_base_duration",
+    "source": "破坏者体验卡（1天）",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Heavenbreaker Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "破天之力动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Heavenbreaker Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "破天之力动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Heavenbreaker Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "破天之力动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Rega - Dawn of Judgment (3 days)",
+    "method": "exact_base_duration",
+    "source": "破晓断罪雷加（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Skybreaker - Crimson (7 days)",
+    "method": "exact_base_duration",
+    "source": "破穹-炽红（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shattered Azure Halberd (7 days)",
+    "method": "exact_base_duration",
+    "source": "碎形苍戟（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magnetic Pulse Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "磁力脉冲手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magnetic Storm Tonfa (3 days)",
+    "method": "exact_base_duration",
+    "source": "磁暴十字拐（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magnetic Storm Tonfa (7 days)",
+    "method": "exact_base_duration",
+    "source": "磁暴十字拐（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magnetite Limited Headset (7 days)",
+    "method": "exact_base_duration",
+    "source": "磁石限量版耳机（7天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Divine Priestess - Sandy (1 day)",
+    "method": "exact_base_duration",
+    "source": "神恩祭祀-仙蒂（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Auspicious Dragon Mark (1 day)",
+    "method": "exact_base_duration",
+    "source": "祥龙神纹（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Seismic Twin Implements - Cyber China (3 days)",
+    "method": "exact_base_duration",
+    "source": "离震-赛博中国（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dual Lizhen - Good Fortune (7 days)",
+    "method": "exact_base_duration",
+    "source": "离震双法-福气满满（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dual Lizhen Tactical Terminal (3 days)",
+    "method": "exact_base_duration",
+    "source": "离震双法战术终端（3天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Mu Wei (1 day)",
+    "method": "exact_base_duration",
+    "source": "穆维（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mu Wei (5 days)",
+    "method": "exact_base_duration",
+    "source": "穆维（5天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sky Realm Armor (7 days)",
+    "method": "exact_base_duration",
+    "source": "穹界之铠（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sky Realm Blade (7 days)",
+    "method": "exact_base_duration",
+    "source": "穹界之锋（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Space Ripper Skin Card",
+    "method": "exact_base_suffix",
+    "source": "空间撕裂者换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Xiaoxiao - Sacred Judgment Battle Mark II (1 day)",
+    "method": "exact_base_duration",
+    "source": "筱筱-圣裁战痕II（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Xiaoxiao - Garden Whispers III (1 day)",
+    "method": "exact_base_duration",
+    "source": "筱筱-游园絮语III（1天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Xiaoxiao - Night Shadow III (1 day)",
+    "method": "exact_base_duration",
+    "source": "筱筱-长夜缀影III（1天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Xiaoxiao - Night Shadow III (3 days)",
+    "method": "exact_base_duration",
+    "source": "筱筱-长夜缀影III（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Minimi (Commemorative) (3 days)",
+    "method": "exact_base_duration",
+    "source": "米尼米（纪念版）（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Jingjue Beast God Fragment",
+    "method": "exact_base_suffix",
+    "source": "精绝兽神碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Amethyst Energy Round (7 days)",
+    "method": "exact_base_duration",
+    "source": "紫晶能量弹（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Violet Sky Spirit Tiger (1 day)",
+    "method": "exact_base_duration",
+    "source": "紫霄灵虎（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dispute Ender (3 days)",
+    "method": "exact_base_duration",
+    "source": "纠纷终结者（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Red Envelope - 2022 Fragment",
+    "method": "exact_base_suffix",
+    "source": "红包-2022碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lucky Packet - 2023 Fragment",
+    "method": "exact_base_suffix",
+    "source": "红包-2023碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ruby Dragon - Angela (1 day)",
+    "method": "exact_base_duration",
+    "source": "红玉娇龙-安琪儿（1天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Light of the Era Skin Card",
+    "method": "exact_base_suffix",
+    "source": "纪元之光换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Light of the Era Fragment",
+    "method": "exact_base_suffix",
+    "source": "纪元之光碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Star of the Era (3 days)",
+    "method": "exact_base_duration",
+    "source": "纪元之辰（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Nano Planet Envoy - Lisa (1 day)",
+    "method": "exact_base_duration",
+    "source": "纳米行星使者-丽莎（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Nephilim Ring (1 day)",
+    "method": "exact_base_duration",
+    "source": "纳菲利姆之戒（1天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Nephilim Armor (1 day)",
+    "method": "exact_base_duration",
+    "source": "纳菲利姆之甲（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sinbreaker (7 days)",
+    "method": "exact_base_duration",
+    "source": "绝罪（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "US Military Cap (30 days)",
+    "method": "exact_base_duration",
+    "source": "美式军帽（30天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "US Military Cap (7 days)",
+    "method": "exact_base_duration",
+    "source": "美式军帽（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "American Police Utility Pouch (7 days)",
+    "method": "exact_base_duration",
+    "source": "美式警用腰包（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tempered Emerald Steel Pipe (7 days)",
+    "method": "exact_base_duration",
+    "source": "翡翠百炼钢管（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Crusher (7 days)",
+    "method": "exact_base_duration",
+    "source": "聚能粉碎器（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Charged Steel Pincers (7 days)",
+    "method": "exact_base_duration",
+    "source": "聚能钢钳（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Loadout Fragment",
+    "method": "exact_base_suffix",
+    "source": "背包碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Energy Shadow - Bone Fang Lv2 (7 days)",
+    "method": "exact_base_duration",
+    "source": "能源之影-骨牙Lv2（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Energy Core (7 days)",
+    "method": "exact_base_duration",
+    "source": "能量核心（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rotting Vine Rope (7 days)",
+    "method": "exact_base_duration",
+    "source": "腐殖藤索（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Leap into the Air Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "腾空一跃动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Leap into the Air Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "腾空一跃动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Leap into the Air Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "腾空一跃动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Self-Repair Trial Card (1 day)",
+    "method": "exact_base_duration",
+    "source": "自修复体验卡（1天）",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Wings of Freedom (3 days)",
+    "method": "exact_base_duration",
+    "source": "自由之翼（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Custom Prize Pool Fragment",
+    "method": "exact_base_suffix",
+    "source": "自选奖池碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Queen's Staff (3 days)",
+    "method": "exact_base_duration",
+    "source": "艳后法杖（3天）",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Fancy Headpiece (30 days)",
+    "method": "exact_base_duration",
+    "source": "花样头饰（30天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Fancy Headpiece (7 days)",
+    "method": "exact_base_duration",
+    "source": "花样头饰（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Firework Bracelet (3 days)",
+    "method": "exact_base_duration",
+    "source": "花火手环（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pine Straw Hat - Golden Serpent Blessing (1 day)",
+    "method": "exact_base_duration",
+    "source": "苍松斗笠-金蛇献瑞（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Armament Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "苍蓝武装动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Azure Armament Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "苍蓝武装动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Azure Armament Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "苍蓝武装动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Azure Rabbit - Ali (1 day)",
+    "method": "exact_base_duration",
+    "source": "苍蓝萌兔-阿离（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Fly Swatter (3 days)",
+    "method": "exact_base_duration",
+    "source": "苍蝇拍（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hero Body Fragment",
+    "method": "exact_base_suffix",
+    "source": "英雄体碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Tower of Thorns Fragment",
+    "method": "exact_base_suffix",
+    "source": "荆棘之塔碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Strawberry Pie (7 days)",
+    "method": "exact_base_duration",
+    "source": "草莓派（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kusanagi Sword - Ice Crystal (7 days)",
+    "method": "exact_base_duration",
+    "source": "草薙剑-冰晶（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kusanagi Sword (3 days)",
+    "method": "exact_base_duration",
+    "source": "草薙剑（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Kusanagi Sword (7 days)",
+    "method": "exact_base_duration",
+    "source": "草薙剑（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Absurd Blackflame Axe - Ice Crystal (7 days)",
+    "method": "exact_base_duration",
+    "source": "荒诞黑焰战斧-冰晶（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Absurd Blackflame Battleaxe (7 days)",
+    "method": "exact_base_duration",
+    "source": "荒诞黑焰战斧（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blade of Horus (3 days)",
+    "method": "exact_base_duration",
+    "source": "荷鲁斯之刃（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Mourning of Mobius (7 days)",
+    "method": "exact_base_duration",
+    "source": "莫比乌斯之殇（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cute Dog - Youzi (1 day)",
+    "method": "exact_base_duration",
+    "source": "萌萌犬-柚子（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Cute Tiger - Xiaoxiao (1 day)",
+    "method": "exact_base_duration",
+    "source": "萌萌虎-筱筱（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Cute Tiger - Xiaoxiao (7 days)",
+    "method": "exact_base_duration",
+    "source": "萌萌虎-筱筱（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Steam Viper (7 days)",
+    "method": "exact_base_duration",
+    "source": "蒸汽蝰蛇（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Rabbit - Ashuo (1 day)",
+    "method": "exact_base_duration",
+    "source": "蔚蓝潮兔-阿朔（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Tiger Claw Gauntlets (7 days)",
+    "method": "exact_base_duration",
+    "source": "虎爪拳套（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void - Phantom Glazed Flame (7 days)",
+    "method": "exact_base_duration",
+    "source": "虚空-影魅琉火（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void - Endless Spirit Slash (3 days)",
+    "method": "exact_base_duration",
+    "source": "虚空-无尽斩灵（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void - Endless Spirit Slash (7 days)",
+    "method": "exact_base_duration",
+    "source": "虚空-无尽斩灵（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void - Wrath of the Stars (7 days)",
+    "method": "exact_base_duration",
+    "source": "虚空-群星之怒（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void - Shattered Soul (3 days)",
+    "method": "exact_base_duration",
+    "source": "虚空-虚无碎魂（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void - Shattered Soul (7 days)",
+    "method": "exact_base_duration",
+    "source": "虚空-虚无碎魂（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void - Ghost Warrior Raikiri (7 days)",
+    "method": "exact_base_duration",
+    "source": "虚空-鬼武雷切（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void Mask (1 day)",
+    "method": "exact_base_duration",
+    "source": "虚空假面（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void Lattice - Green Crystal (7 days)",
+    "method": "exact_base_duration",
+    "source": "虚空晶格-绿璃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Void Lattice - Blue Jade (7 days)",
+    "method": "exact_base_duration",
+    "source": "虚空晶格-蓝玉（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hongyi (3 days)",
+    "method": "exact_base_duration",
+    "source": "虹衣（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Shadow-Corroding Spear (7 days)",
+    "method": "exact_base_duration",
+    "source": "蚀影之矛（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shadow-Corroding Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "蚀影手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soul-Eating Golden Radiance (7 days)",
+    "method": "exact_base_duration",
+    "source": "蚀魂金芒（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hive Grenade (3 days)",
+    "method": "exact_base_duration",
+    "source": "蜂巢手雷（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Butterfly Wing Fans (3 days)",
+    "method": "exact_base_duration",
+    "source": "蝶翼双扇（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Salamander Gauntlets (3 days)",
+    "method": "exact_base_duration",
+    "source": "蝾螈拳套（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Spiral Annihilation Rapier (7 days)",
+    "method": "exact_base_duration",
+    "source": "螺凐刺剑（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bloodrock Longsword (3 days)",
+    "method": "exact_base_duration",
+    "source": "血岩长剑（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bloodbow Light Bandana (30 days)",
+    "method": "exact_base_duration",
+    "source": "血弩浅色头巾（30天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Bloodbow Light Bandana (7 days)",
+    "method": "exact_base_duration",
+    "source": "血弩浅色头巾（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blood Grudge (3 days)",
+    "method": "exact_base_duration",
+    "source": "血怨（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bloodthorn Rapier (7 days)",
+    "method": "exact_base_duration",
+    "source": "血棘刺剑（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bloodstained Blade (7 days)",
+    "method": "exact_base_duration",
+    "source": "血色之刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bloody Dawn (7 days)",
+    "method": "exact_base_duration",
+    "source": "血色黎明（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Meteor-Splitting Hammer (7 days)",
+    "method": "exact_base_duration",
+    "source": "裂陨星锤（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cicero's Great Shield (7 days)",
+    "method": "exact_base_duration",
+    "source": "西塞罗的巨盾（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Loki, Spirit of Trickery (1 day)",
+    "method": "exact_base_duration",
+    "source": "诡计之灵洛基（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rap Godfather Craig (3 days)",
+    "method": "exact_base_duration",
+    "source": "说唱教父克雷格（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Cyber Hologram Backpack (3 days)",
+    "method": "exact_base_duration",
+    "source": "赛博全息背包（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Crimson Shadow Demon Halberd (3 days)",
+    "method": "exact_base_duration",
+    "source": "赤影魔能战戟（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crimson Flame Bomb (3 days)",
+    "method": "exact_base_duration",
+    "source": "赤炎爆弹（3天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Crimson Steel Tiger - Shadow Slash (1 day)",
+    "method": "exact_base_duration",
+    "source": "赤炎钢虎-斩影（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crimson Flame Steel Tiger (1 day)",
+    "method": "exact_base_duration",
+    "source": "赤炎钢虎（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hecate - Cutting Edge (7 days)",
+    "method": "exact_base_duration",
+    "source": "赫卡特·裁锋（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Herman's Chain Axe (7 days)",
+    "method": "exact_base_duration",
+    "source": "赫尔曼的链斧（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Super Compound Bow (3 days)",
+    "method": "exact_base_duration",
+    "source": "超级复合弓（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Soccer Babe - Fantasy Blue Zhenzhen (1 day)",
+    "method": "exact_base_duration",
+    "source": "足球宝贝-幻蓝佳丽真真（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Soccer Babe - Neon Dancer Zhenzhen (1 day)",
+    "method": "exact_base_duration",
+    "source": "足球宝贝-霓虹舞者真真（1天）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Cycle of Time Ring (7 days)",
+    "method": "exact_base_duration",
+    "source": "轮回时环（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Radiant Crystal Hammer (7 days)",
+    "method": "exact_base_duration",
+    "source": "辉断晶锤（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "End of Process - Sunset Violet (7 days)",
+    "method": "exact_base_duration",
+    "source": "进程终末-霞紫（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "End of Process (7 days)",
+    "method": "exact_base_duration",
+    "source": "进程终末（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Maze Guardian (7 days)",
+    "method": "exact_base_duration",
+    "source": "迷城守护者（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Maze Defender (7 days)",
+    "method": "exact_base_duration",
+    "source": "迷城护卫者（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Backlight Blade (6 days)",
+    "method": "exact_base_duration",
+    "source": "逆光之刃(6天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Time-Reversing Ring Blade - Dark Star (7 days)",
+    "method": "exact_base_duration",
+    "source": "逆时环刃-暗星（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Time-Reversal Ring Blade (7 days)",
+    "method": "exact_base_duration",
+    "source": "逆时环刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lost Star Palace - Dual Sundial Blades (Permanent)",
+    "method": "exact_base_suffix",
+    "source": "遗落星宫-时轮双刻（永久）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Lost Star Palace - Time Rift Scythe (Permanent)",
+    "method": "exact_base_suffix",
+    "source": "遗落星宫-时隙魔镰（永久）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Wild Kid Standard Belt (7 days)",
+    "method": "exact_base_duration",
+    "source": "野小子制式腰带（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Law of Metal Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "金之法则loading框（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Crow-1543 (3 days)",
+    "method": "exact_base_duration",
+    "source": "金乌-1543（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Golden Crow Judgment (7 days)",
+    "method": "exact_base_duration",
+    "source": "金乌裁决（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "King Kong Fists (3 days)",
+    "method": "exact_base_duration",
+    "source": "金刚铁拳（3天）",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "King Kong Fists (6 days)",
+    "method": "exact_base_duration",
+    "source": "金刚铁拳（6天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Gold Medal AWM-S (6 days)",
+    "method": "exact_base_duration",
+    "source": "金牌AWM-S（6天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Titanium Scale Ring-Holy Judgment III (1 day)",
+    "method": "exact_base_duration",
+    "source": "钛鳞指环-圣裁战痕III（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Titanium Scale Ring-Holy Judgment II (1 day)",
+    "method": "exact_base_duration",
+    "source": "钛鳞指环-圣裁战痕II（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Titanium Scale Ring-Long Night III (1 day)",
+    "method": "exact_base_duration",
+    "source": "钛鳞指环-长夜缀影III（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Titanium Scale Ring-Long Night III (3 days)",
+    "method": "exact_base_duration",
+    "source": "钛鳞指环-长夜缀影III（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Iron Mask (3 days)",
+    "method": "exact_base_duration",
+    "source": "铁面（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Platinum Wings (3 days)",
+    "method": "exact_base_duration",
+    "source": "铂金之翼（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Flame Tiger - Azure Flame (1 day)",
+    "method": "exact_base_duration",
+    "source": "银焰战虎-苍炎（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Flame Battle Tiger (1 day)",
+    "method": "exact_base_duration",
+    "source": "银焰战虎（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Mirror Loading Frame (14 days)",
+    "method": "exact_base_duration",
+    "source": "银镜loading框（14天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Mirror Loading Frame (1 day)",
+    "method": "exact_base_duration",
+    "source": "银镜loading框（1天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Silver Scales-Holy Judgment III (1 day)",
+    "method": "exact_base_duration",
+    "source": "银鳞-圣裁战痕III（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Scales-Holy Judgment II (1 day)",
+    "method": "exact_base_duration",
+    "source": "银鳞-圣裁战痕II（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Scales-Long Night III (3 days)",
+    "method": "exact_base_duration",
+    "source": "银鳞-长夜缀影III(3天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Silver Scales-Long Night III (1 day)",
+    "method": "exact_base_duration",
+    "source": "银鳞-长夜缀影III（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ball-and-Chain Grenade (3 days)",
+    "method": "exact_base_duration",
+    "source": "链球手雷（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Night Brocade - Yuebai (7 days)",
+    "method": "exact_base_duration",
+    "source": "锦衣夜行-月白（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Mirror Shadow (7 days)",
+    "method": "exact_base_duration",
+    "source": "镜影（7天）",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Radiant Light Blade (7 days)",
+    "method": "exact_base_duration",
+    "source": "闪耀光刃（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shining Stars (3 days)",
+    "method": "exact_base_duration",
+    "source": "闪耀星辰（3天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "PvE Treasure Chest (3 days)",
+    "method": "exact_base_duration",
+    "source": "闯关百宝箱（3天）",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Ballistic Vest (6 days)",
+    "method": "exact_base_duration",
+    "source": "防弹背心(6天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ballistic Vest (20 days)",
+    "method": "exact_base_duration",
+    "source": "防弹背心（20天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Protective Helmet (6 days)",
+    "method": "exact_base_duration",
+    "source": "防护头盔(6天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Yin-Yang Paradox (7 days)",
+    "method": "exact_base_duration",
+    "source": "阴阳非鱼（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Alpha (3 days)",
+    "method": "exact_base_duration",
+    "source": "阿尔法（3天）",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Arab Headscarf (30 days)",
+    "method": "exact_base_duration",
+    "source": "阿拉伯头巾（30天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Arab Headscarf (7 days)",
+    "method": "exact_base_duration",
+    "source": "阿拉伯头巾（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heart of Asteria (1 day)",
+    "method": "exact_base_duration",
+    "source": "阿斯特莉亞之心（1天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Ashuo - Sacred Judgment Battle Mark II (1 day)",
+    "method": "exact_base_duration",
+    "source": "阿朔-圣裁战痕II（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ashuo - Garden Whispers III (1 day)",
+    "method": "exact_base_duration",
+    "source": "阿朔-游园絮语III（1天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Ashuo - Night Shadow III (1 day)",
+    "method": "exact_base_duration",
+    "source": "阿朔-长夜缀影III（1天）",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Ashuo - Night Shadow III (3 days)",
+    "method": "exact_base_duration",
+    "source": "阿朔-长夜缀影III（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All-Purpose Trap Trial Card (3 days)",
+    "method": "exact_base_duration",
+    "source": "陷阱全能体验卡（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Remington MSR (3 days)",
+    "method": "exact_base_duration",
+    "source": "雷明顿MSR（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Thunder Gate (7 days)",
+    "method": "exact_base_duration",
+    "source": "雷门（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Thunder Tiger-Battle Hymn Dawn (1 day)",
+    "method": "exact_base_duration",
+    "source": "雷霆霸虎-战歌黎明（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Thunder Tyrant Tiger (1 day)",
+    "method": "exact_base_duration",
+    "source": "雷霆霸虎（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Frost-Shackled Claws (7 days)",
+    "method": "exact_base_duration",
+    "source": "霜枷利爪（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Frost-Touched (1 day)",
+    "method": "exact_base_duration",
+    "source": "霜染（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Frostmane Tiger (1 day)",
+    "method": "exact_base_duration",
+    "source": "霜鬃猛虎（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Thunderbolt (3 days)",
+    "method": "exact_base_duration",
+    "source": "霹雳（3天）",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Azure Scale Spirit (1 day)",
+    "method": "exact_base_duration",
+    "source": "青鳞灵息（1天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Green Dragon Crescent Blade - Three Kingdoms (3 days)",
+    "method": "exact_base_duration",
+    "source": "青龙偃月刀-三国（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Noise-Canceling Headset (7 days)",
+    "method": "exact_base_duration",
+    "source": "靡音降噪耳机（7天）",
+    "source_occurrences_in_v155": 91
+  },
+  {
+    "english": "Flying Feather Bowstring Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽弦惊动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flying Feather Bowstring Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽弦惊动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flying Feather Bowstring Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽弦惊动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flying Feather Breaks the Sky Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽破空动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flying Feather Breaks the Sky Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽破空动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flying Feather Breaks the Sky Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽破空动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flying Feather Piercing Shot Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽穿杨动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flying Feather Piercing Shot Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽穿杨动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Flying Feather Piercing Shot Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "飞羽穿杨动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Winged Repeating Crossbow (7 days)",
+    "method": "exact_base_duration",
+    "source": "飞翼连弩（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Flying Fish Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "飞鱼手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Flying Dragon Headband (7 days)",
+    "method": "exact_base_duration",
+    "source": "飞龙头带（7天）",
+    "source_occurrences_in_v155": 24
+  },
+  {
+    "english": "Flying Dragon Belt (7 days)",
+    "method": "exact_base_duration",
+    "source": "飞龙腰带（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Taotie Fang (3 days)",
+    "method": "exact_base_duration",
+    "source": "饕餮之牙（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Plunger - Tuzki (3 days)",
+    "method": "exact_base_duration",
+    "source": "马桶搋-流氓兔（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Plunger - Tuzki (5 days)",
+    "method": "exact_base_duration",
+    "source": "马桶搋-流氓兔（5天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dragon-Tamer Spirit Armor (1 day)",
+    "method": "exact_base_duration",
+    "source": "驭龙灵铠（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon-Tamer Soul Ring (1 day)",
+    "method": "exact_base_duration",
+    "source": "驭龙魂戒（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Knight Twin Blades (3 days)",
+    "method": "exact_base_duration",
+    "source": "骑士双刃（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bone-Spike Biohazard Orb (7 days)",
+    "method": "exact_base_duration",
+    "source": "骨刺生化球（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Bone Serpent's Kiss (7 days)",
+    "method": "exact_base_duration",
+    "source": "骸蟒之吻（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "HE Grenade - Triceratops (3 days)",
+    "method": "exact_base_duration",
+    "source": "高爆-三角龙（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "High-Explosive Grenade (3 days)",
+    "method": "exact_base_duration",
+    "source": "高爆手雷（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "High-Explosive Grenade (6 days)",
+    "method": "exact_base_duration",
+    "source": "高爆手雷（6天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "High-Explosive Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "高爆手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Advanced EXP Bonus Card (7 days)",
+    "method": "exact_base_duration",
+    "source": "高级经验加成卡（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghost Warrior Long Blade - Black Gold (7 days)",
+    "method": "exact_base_duration",
+    "source": "鬼武长刀-黑金（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghost Warrior Raikiri - Fallen Sakura (3 days)",
+    "method": "exact_base_duration",
+    "source": "鬼武雷切-落樱（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghost Warrior Raikiri (3 days)",
+    "method": "exact_base_duration",
+    "source": "鬼武雷切（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Ghostflame Spear (3 days)",
+    "method": "exact_base_duration",
+    "source": "鬼焰长枪（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Ghostflame Raikiri (3 days)",
+    "method": "exact_base_duration",
+    "source": "鬼焰雷切（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soulbreak Demon Sorrow Skin Card",
+    "method": "exact_base_suffix",
+    "source": "魂断魔殇换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soulbreak Demon Sorrow (1 day)",
+    "method": "exact_base_duration",
+    "source": "魂断魔殇（1天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Soulbreak Demon Sorrow (3 days)",
+    "method": "exact_base_duration",
+    "source": "魂断魔殇（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Soulbreak Demon Sorrow (7 days)",
+    "method": "exact_base_duration",
+    "source": "魂断魔殇（7天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Soul-Lament Melody (7 days)",
+    "method": "exact_base_duration",
+    "source": "魂殇魔音（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Enchantress-Chushuang I (3 days)",
+    "method": "exact_base_duration",
+    "source": "魅惑女巫-初霜I（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magic Playing Cards (7 days)",
+    "method": "exact_base_duration",
+    "source": "魔术卡牌（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magic Cane (7 days)",
+    "method": "exact_base_duration",
+    "source": "魔术手杖（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Magical Girl Bracelet (3 days)",
+    "method": "exact_base_duration",
+    "source": "魔法少女手环（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Demon God's Feather (7 days)",
+    "method": "exact_base_duration",
+    "source": "魔神之羽（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Blood Ice Cup Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "鲜血冰杯手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shark Sting (3 days)",
+    "method": "exact_base_duration",
+    "source": "鲨鱼之刺（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crocodile Grenade (7 days)",
+    "method": "exact_base_duration",
+    "source": "鳄霸手雷（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crocodile-Tooth Scythe - Working Spirit (3 days)",
+    "method": "exact_base_duration",
+    "source": "鳄齿巨镰-打工人之魂（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crocodile-Tooth Scythe (7 days)",
+    "method": "exact_base_duration",
+    "source": "鳄齿巨镰（7天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Feather Duster (3 days)",
+    "method": "exact_base_duration",
+    "source": "鸡毛掸子（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Roaring Flame God - Golden Serpent Blessing (1 day)",
+    "method": "exact_base_duration",
+    "source": "鸣咤炎神-金蛇献瑞（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Owl Claw (7 days)",
+    "method": "exact_base_duration",
+    "source": "鸮爪（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eagle King MSR Fragment",
+    "method": "exact_base_suffix",
+    "source": "鹰王MSR碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Eagle King Hook Fragment",
+    "method": "exact_base_suffix",
+    "source": "鹰王钩碎片",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden AR15 (7 days)",
+    "method": "exact_base_duration",
+    "source": "黄金AR15(7天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden M95 (7 days)",
+    "method": "exact_base_duration",
+    "source": "黄金M95(7天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Wings (15 days)",
+    "method": "exact_base_duration",
+    "source": "黄金之翼(15天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Wings - Sands of Time Skin Card",
+    "method": "exact_base_suffix",
+    "source": "黄金之翼-时之沙换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Wings - Paper Kite (3 days)",
+    "method": "exact_base_duration",
+    "source": "黄金之翼-纸鸢（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Golden Wings (3 days)",
+    "method": "exact_base_duration",
+    "source": "黄金之翼（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Golden Jackhammer (7 days)",
+    "method": "exact_base_duration",
+    "source": "黄金气锤(7天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Camilla - Black Stocking Arbiter (3 days)",
+    "method": "exact_base_duration",
+    "source": "黑丝仲裁卡蜜拉（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Legion Skull (Tier One) (7 days)",
+    "method": "exact_base_duration",
+    "source": "黑军团之颅（一阶）（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Angel Blade (3 days)",
+    "method": "exact_base_duration",
+    "source": "黑天使之刃（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Angel Combat Headset (30 days)",
+    "method": "exact_base_duration",
+    "source": "黑天使战斗耳机（30天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Black Angel Combat Headset (7 days)",
+    "method": "exact_base_duration",
+    "source": "黑天使战斗耳机（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Angel Combat Belt (7 days)",
+    "method": "exact_base_duration",
+    "source": "黑天使战斗腰带（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black Star Secret Staff (7 days)",
+    "method": "exact_base_duration",
+    "source": "黑星秘杖（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dark Disciple Staff (7 days)",
+    "method": "exact_base_duration",
+    "source": "黑暗信徒法杖（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Black-Gold Arbiter (3 days)",
+    "method": "exact_base_duration",
+    "source": "黑金仲裁者（3天）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Black Dragon Shotgun (3 days)",
+    "method": "exact_base_duration",
+    "source": "黑龙霰弹枪（3天）",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Dragon-Gall Silver Spear - Three Kingdoms (3 days)",
+    "method": "exact_base_duration",
+    "source": "龙胆亮银枪-三国（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon Across Mountains and Seas Animated Spray (15 days)",
+    "method": "exact_base_duration",
+    "source": "龙行山海动态喷漆(15天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dragon Across Mountains and Seas Animated Spray (3 days)",
+    "method": "exact_base_duration",
+    "source": "龙行山海动态喷漆(3天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dragon Across Mountains and Seas Animated Spray (7 days)",
+    "method": "exact_base_duration",
+    "source": "龙行山海动态喷漆(7天)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Dragonfall MK1 - Leisurely Moments Skin Card",
+    "method": "exact_base_suffix",
+    "source": "龙陨-MK1-悠然时光换肤卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon Soul Ring (1 day)",
+    "method": "exact_base_duration",
+    "source": "龙魂之戒（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon Soul Ring (3 days)",
+    "method": "exact_base_duration",
+    "source": "龙魂之戒（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon Soul Armor (1 day)",
+    "method": "exact_base_duration",
+    "source": "龙魂之铠（1天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon Soul Armor (3 days)",
+    "method": "exact_base_duration",
+    "source": "龙魂之铠（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dragon Soul Imperial Seal (3 days)",
+    "method": "exact_base_duration",
+    "source": "龙魂玉玺（3天）",
+    "source_occurrences_in_v155": 1
+  }
+]

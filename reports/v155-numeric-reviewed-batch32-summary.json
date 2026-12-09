@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 105
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 105,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 105,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "71ae533abe612f09a8885ef3ed48afe700376906d5cd29116097f9643022fae0",
+  "terms_in_lexicon": 105,
+  "top_comment_counts": {
+    "不动时相机的远近": 1,
+    "冲刺判定半径": 1,
+    "冲刺路径盒高": 1,
+    "冲刺造成伤害的宽": 1,
+    "右键虫卵爆炸时产生线虫的初始速度大小": 1,
+    "右键追踪弹寻敌最大距离": 1,
+    "回血射弹特效移动速度": 1,
+    "宠物技能前方位置": 1,
+    "左键射速度": 1,
+    "左键附属射弹--跟踪与boss的夹角（小于这个值才会跟踪）": 1,
+    "影能波检测半径": 1,
+    "投放暗物质CD": 1,
+    "搜寻目标半径": 1,
+    "星舰普攻激光震荡波伤害半径": 1,
+    "武圣降临生效时间": 1,
+    "水流伤害": 1,
+    "波高": 1,
+    "玩家前方检测多远距离的怪": 1,
+    "蓄力射击最长时间": 1,
+    "链接伤害检测半径": 1
+  },
+  "total_source_occurrences": 210,
+  "version": "v155"
+}

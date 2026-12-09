@@ -1,0 +1,30 @@
+[
+  {
+    "english": "Z Rifle (7 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Z步枪（7天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Voucher Chest Worth 3000 NZ Points (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "价值3000NZ点购物券宝箱(3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Voucher Chest Worth 4000 NZ Points (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "价值4000NZ点购物券宝箱(3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shopping Voucher Chest Worth 4500 NZ Points (3 days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "价值4500NZ点购物券宝箱(3天）",
+    "source_occurrences_in_v155": 1
+  }
+]

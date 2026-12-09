@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 81
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 81,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 81,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "9f37b378177e7d8ba75d39c98edbc4c964aeb74f026549e09a8856faed8cac94",
+  "terms_in_lexicon": 81,
+  "top_comment_counts": {
+    "10的钱": 1,
+    "41星T+6光盾最大层数": 1,
+    "Buff层数": 1,
+    "Loop鼠标灵敏度限制": 1,
+    "V技能不落地最大生命周期": 1,
+    "V技能最大球数量": 1,
+    "buff持续时间（10秒）": 1,
+    "激光倒计时": 1,
+    "火墙伤害": 1,
+    "火墙的持续时间": 1,
+    "火焰二费_散射角度数值越小角度越小": 1,
+    "火虫自爆时长": 1,
+    "献祭强化打破后的射线数量": 1,
+    "第一次怪物刷新": 1,
+    "第二次怪物刷新（上一次刷后时间）": 1,
+    "腐蚀二费_散射角度": 1,
+    "蝙蝠群生命最大周期": 1,
+    "转阶段时间": 1,
+    "雷二费_散射角度数值越小角度越小": 1,
+    "黑潮状态下收到的伤害": 1
+  },
+  "total_source_occurrences": 81,
+  "version": "v155"
+}

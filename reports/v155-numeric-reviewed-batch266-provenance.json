@@ -1,0 +1,93 @@
+[
+  {
+    "english": "500;Air wall explosion push force against grounded monsters (do not change unless behavior is poor)",
+    "exact_comment_source": "空气墙爆炸产生的对地上的小怪推力的大小（除非表现不好否则不建议修改）",
+    "method": "curated_parameter_comment",
+    "source": "500;空气墙爆炸产生的对地上的小怪推力的大小（除非表现不好否则不建议修改）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Twin Star ion cluster chance to drop a secondary ion cluster on monster kill 50=50%",
+    "exact_comment_source": "双星离子团杀怪掉落次级离子团概率50=50%",
+    "method": "curated_parameter_comment",
+    "source": "50;双星离子团杀怪掉落次级离子团概率50=50%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;Basic attack chance to fire ice energy object (fire energy object is 100 minus this number) (integer)",
+    "exact_comment_source": "普攻发射冰能量体的概率(火能量体为100-这个数)(整数)",
+    "method": "curated_parameter_comment",
+    "source": "50;普攻发射冰能量体的概率(火能量体为100-这个数)(整数)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;                         Configure integer Divine Dragon Speed stack thresholds (1/2 running trail, 3 airborne trail)",
+    "exact_comment_source": "配置整数神龙之速层数阈值（1/2跑拖尾 3腾空拖尾）",
+    "method": "curated_parameter_comment",
+    "source": "5;                         配置整数神龙之速层数阈值（1/2跑拖尾 3腾空拖尾）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Capsule ammunition capacity special mode (new Mutation Battle map)",
+    "exact_comment_source": "扭蛋载弹量 特殊模式(变异战新图)",
+    "method": "curated_parameter_comment",
+    "source": "5;//扭蛋载弹量 特殊模式(变异战新图)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "60;Wingman turning space reserved before flight collision; stop below this distance to prevent passing through walls",
+    "exact_comment_source": "僚机飞行碰撞前预留的用来回转的空间,小于这个距离直接停止,防止穿墙",
+    "method": "curated_parameter_comment",
+    "source": "60;僚机飞行碰撞前预留的用来回转的空间,小于这个距离直接停止,防止穿墙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "750;Pull range (radius centered on scene, players inside the radius are unaffected)",
+    "exact_comment_source": "吸力范围(场景中心为圆心的半径，在半径内的玩家不受吸力)",
+    "method": "curated_parameter_comment",
+    "source": "750;吸力范围(场景中心为圆心的半径，在半径内的玩家不受吸力)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "80;Start boss phase one to phase 2 transition when health is below the specified percentage of total health",
+    "exact_comment_source": "boss血量小于总血量的百分之...时开始一阶段转2阶段",
+    "method": "curated_parameter_comment",
+    "source": "80;boss血量小于总血量的百分之...时开始一阶段转2阶段",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8182;Driver 1P view vertical angle range (45 degrees,(65535*45)/360)",
+    "exact_comment_source": "主驾1P视角上下角度范围(45度,(65535*45)/360)",
+    "method": "curated_parameter_comment",
+    "source": "8182;主驾1P视角上下角度范围(45度,(65535*45)/360)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8192;Javelin maximum target search pitch angle (0-65535 == 0 degrees-360 degrees)",
+    "exact_comment_source": "投枪寻敌最大检测俯仰角度(0-65535 == 0度-360度)",
+    "method": "curated_parameter_comment",
+    "source": "8192;投枪寻敌最大检测俯仰角度(0-65535 == 0度-360度)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8192;Maximum detection pitch angle (0-65535 == 0 degrees-360 degrees)",
+    "exact_comment_source": "最大检测俯仰角度(0-65535 == 0度-360度)",
+    "method": "curated_parameter_comment",
+    "source": "8192;最大检测俯仰角度(0-65535 == 0度-360度)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "8;HUD buff stack thresholds 2 5 8, change hud at 2 stacks 5 stacks 8 stacks",
+    "exact_comment_source": "每次HUD对应buff层数 2 5 8 即 2层 5层 8层改变hud",
+    "method": "curated_parameter_comment",
+    "source": "8;每次HUD对应buff层数 2 5 8 即 2层 5层 8层改变hud",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "900;Scythe phantom AOE damage Lv1",
+    "exact_comment_source": "镰刀虚影AOE伤害 Lv1",
+    "method": "curated_parameter_comment",
+    "source": "900;镰刀虚影AOE伤害 Lv1",
+    "source_occurrences_in_v155": 1
+  }
+]

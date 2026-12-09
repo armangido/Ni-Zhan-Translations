@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 76
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 75,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 76,
+  "original_draft_sha256": "38d17e20c16fc789d4b14f89e82acebc860ad04ee53f435bb0948a8e9b26a023",
+  "schema": 1,
+  "terminology_sha256": "639f4ba9ca3fde903fc019a0034155b3940cea04219af3a6364c24d66829f76d",
+  "terms_in_lexicon": 75,
+  "top_comment_counts": {
+    "/** 技能持续时间*/": 1,
+    "6星": 1,
+    "7星": 1,
+    "EMP范围": 1,
+    "V技能放置物生命周期": 1,
+    "充电间隔": 1,
+    "冲锋箭雨释放次数1800": 1,
+    "圣洁伤害": 2,
+    "大斧子伤害": 1,
+    "大蝙蝠群扣除San值": 1,
+    "导弹伤害范围": 1,
+    "小蝙蝠群最大血量": 1,
+    "每12个射弹生成一个攻速技能射弹": 1,
+    "水流生成频率": 1,
+    "激光模式激光伤害": 1,
+    "激光线速度": 1,
+    "狩猎蛛网蛛丝弹的发射数量": 1,
+    "腰带速度技能CD时间": 1,
+    "行走时地面残留伤害域生命周期": 1,
+    "载弹数量": 1
+  },
+  "total_source_occurrences": 76,
+  "version": "v155"
+}

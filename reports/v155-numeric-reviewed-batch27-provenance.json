@@ -1,0 +1,716 @@
+[
+  {
+    "english": "0.5;Window during left and right front punch recovery when the next combo can be performed; must not exceed PunchAttackBackTime",
+    "exact_comment_source": "左右前拳攻击后摇期间可以进行下次连击的窗口时间，不可大于PunchAttackBackTime",
+    "method": "curated_parameter_comment",
+    "source": "0.5;左右前拳攻击后摇期间可以进行下次连击的窗口时间，不可大于PunchAttackBackTime",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Normal projectile damage interval",
+    "exact_comment_source": "常态射弹伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;常态射弹伤害间隔",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Minimum detonation phase duration (seconds)",
+    "exact_comment_source": "引爆阶段最短持续时间（秒）",
+    "method": "curated_parameter_comment",
+    "source": "0.5;引爆阶段最短持续时间（秒）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Weak point damage percentage",
+    "exact_comment_source": "弱点伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "0.5;弱点伤害百分比",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Minimum damage increase HP threshold",
+    "exact_comment_source": "最小增伤 HP 阈值",
+    "method": "curated_parameter_comment",
+    "source": "0.5;最小增伤 HP 阈值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Successful block cooldown duration",
+    "exact_comment_source": "格挡成功CD时长",
+    "method": "curated_parameter_comment",
+    "source": "0.5;格挡成功CD时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Teddy bear size coefficient (N to the power of 0.4*this coefficient+1)",
+    "exact_comment_source": "玩具熊大小系数（N的0.4次方*该系数+1）",
+    "method": "curated_parameter_comment",
+    "source": "0.5;玩具熊大小系数（N的0.4次方*该系数+1）",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Teleport animation playback time (visual configuration)",
+    "exact_comment_source": "瞬移动作播放时间(表现配置)",
+    "method": "curated_parameter_comment",
+    "source": "0.5;瞬移动作播放时间(表现配置)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Teleport duration",
+    "exact_comment_source": "瞬移持续时间",
+    "method": "curated_parameter_comment",
+    "source": "0.5;瞬移持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;Natural decay rate",
+    "exact_comment_source": "自然消退速度",
+    "method": "curated_parameter_comment",
+    "source": "0.5;自然消退速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Initial flight speed",
+    "exact_comment_source": "飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "1000;飞行初速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1000;Charm spawn search distance",
+    "exact_comment_source": "魅惑生成检索距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;魅惑生成检索距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10080;Spore entanglement attack damage",
+    "exact_comment_source": "孢子缠绕攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "10080;孢子缠绕攻击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;                // Position in front of the player when the pet uses its skill",
+    "exact_comment_source": "宠物释放技能时，在玩家前的位置",
+    "method": "curated_parameter_comment",
+    "source": "100;                // 宠物释放技能时，在玩家前的位置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;//Sword Soul shield level 2 healing amount",
+    "exact_comment_source": "剑魂盾2级回血量",
+    "method": "curated_parameter_comment",
+    "source": "100;//剑魂盾2级回血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;//Missile explosion damage",
+    "exact_comment_source": "导弹爆炸伤害值",
+    "method": "curated_parameter_comment",
+    "source": "100;//导弹爆炸伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;//Asuka clone horizontal offset",
+    "exact_comment_source": "明日香分身水平偏移",
+    "method": "curated_parameter_comment",
+    "source": "100;//明日香分身水平偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;//Magnetic storm lift height",
+    "exact_comment_source": "磁暴抬高高度",
+    "method": "curated_parameter_comment",
+    "source": "100;//磁暴抬高高度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Central area size",
+    "exact_comment_source": "中心区域大小",
+    "method": "curated_parameter_comment",
+    "source": "100;中心区域大小",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Energy consumed per dash",
+    "exact_comment_source": "冲刺一次所需要消耗的能量值",
+    "method": "curated_parameter_comment",
+    "source": "100;冲刺一次所需要消耗的能量值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Dash energy consumption",
+    "exact_comment_source": "冲刺消耗能量",
+    "method": "curated_parameter_comment",
+    "source": "100;冲刺消耗能量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Dash damage area length",
+    "exact_comment_source": "冲刺造成伤害的长",
+    "method": "curated_parameter_comment",
+    "source": "100;冲刺造成伤害的长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Charge damage+",
+    "exact_comment_source": "冲撞伤害值+",
+    "method": "curated_parameter_comment",
+    "source": "100;冲撞伤害值+",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Spike damage area length",
+    "exact_comment_source": "刺造成伤害的长",
+    "method": "curated_parameter_comment",
+    "source": "100;刺造成伤害的长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Maximum life-steal amount per instance",
+    "exact_comment_source": "单次最大吸血数量",
+    "method": "curated_parameter_comment",
+    "source": "100;单次最大吸血数量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Chance to spawn nematodes when the right-click egg explodes (integer)",
+    "exact_comment_source": "右键虫卵爆炸时产生线虫的概率(整数)",
+    "method": "curated_parameter_comment",
+    "source": "100;右键虫卵爆炸时产生线虫的概率(整数)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Left and right hook flight acceleration",
+    "exact_comment_source": "左右勾拳飞行加速度",
+    "method": "curated_parameter_comment",
+    "source": "100;左右勾拳飞行加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Maximum skill energy",
+    "exact_comment_source": "技能最大能量值",
+    "method": "curated_parameter_comment",
+    "source": "100;技能最大能量值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Fortune pet position in front of the player",
+    "exact_comment_source": "招财进宝宠物前方位置",
+    "method": "curated_parameter_comment",
+    "source": "100;招财进宝宠物前方位置",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Duration, ignore this",
+    "exact_comment_source": "持续时间,不用管",
+    "method": "curated_parameter_comment",
+    "source": "100;持续时间,不用管",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Impact shockwave width",
+    "exact_comment_source": "撞击冲击波宽度",
+    "method": "curated_parameter_comment",
+    "source": "100;撞击冲击波宽度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Basic attack missile explosion range",
+    "exact_comment_source": "普攻飞弹爆炸范围",
+    "method": "curated_parameter_comment",
+    "source": "100;普攻飞弹爆炸范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Minimum length",
+    "exact_comment_source": "最短",
+    "method": "curated_parameter_comment",
+    "source": "100;最短",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Crystal spike tracking speed",
+    "exact_comment_source": "水晶尖刺追踪速度",
+    "method": "curated_parameter_comment",
+    "source": "100;水晶尖刺追踪速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Dog initial health",
+    "exact_comment_source": "狗的初始血量",
+    "method": "curated_parameter_comment",
+    "source": "100;狗的初始血量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "100;Charged cannon initial damage range",
+    "exact_comment_source": "聚能炮初始伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "100;聚能炮初始伤害范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "106112;Recovery",
+    "exact_comment_source": "回复",
+    "method": "curated_parameter_comment",
+    "source": "106112;回复",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "106113;Critical hit",
+    "exact_comment_source": "暴击",
+    "method": "curated_parameter_comment",
+    "source": "106113;暴击",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "106114;Movement",
+    "exact_comment_source": "移动",
+    "method": "curated_parameter_comment",
+    "source": "106114;移动",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10; // Gravity flag duration",
+    "exact_comment_source": "引力旗帜持续的时间",
+    "method": "curated_parameter_comment",
+    "source": "10; // 引力旗帜持续的时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;//Sword Soul shield spawns energy sword--spawn interval",
+    "exact_comment_source": "剑魂盾生成能量剑--生成周期",
+    "method": "curated_parameter_comment",
+    "source": "10;//剑魂盾生成能量剑--生成周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;//Left-click enhanced projectile--lifetime",
+    "exact_comment_source": "左键强化射弹--生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;//左键强化射弹--生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;//Maximum arcane energy fragments collected",
+    "exact_comment_source": "秘能碎片收集最大个数",
+    "method": "curated_parameter_comment",
+    "source": "10;//秘能碎片收集最大个数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Maximum active wave count",
+    "exact_comment_source": "主动波上限个数",
+    "method": "curated_parameter_comment",
+    "source": "10;主动波上限个数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;All-In Throw area effect duration",
+    "exact_comment_source": "乾坤一掷区域效果时间",
+    "method": "curated_parameter_comment",
+    "source": "10;乾坤一掷区域效果时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Companion spirit lifetime",
+    "exact_comment_source": "伴生灵生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;伴生灵生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Ice elemental circle lifetime",
+    "exact_comment_source": "冰元素法阵生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;冰元素法阵生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Slow chance (percentage)",
+    "exact_comment_source": "减速概率(百分比)",
+    "method": "curated_parameter_comment",
+    "source": "10;减速概率(百分比)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Area healing amount",
+    "exact_comment_source": "区域回血值",
+    "method": "curated_parameter_comment",
+    "source": "10;区域回血值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Right-click blade wave charge increase ratio",
+    "exact_comment_source": "右键刀波蓄力增加比例",
+    "method": "curated_parameter_comment",
+    "source": "10;右键刀波蓄力增加比例",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Right-click skill duration",
+    "exact_comment_source": "右键技能的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;右键技能的持续时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Right-click spawn cooldown",
+    "exact_comment_source": "右键生成CD时间",
+    "method": "curated_parameter_comment",
+    "source": "10;右键生成CD时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Maximum right-click spawn count",
+    "exact_comment_source": "右键生成最大个数",
+    "method": "curated_parameter_comment",
+    "source": "10;右键生成最大个数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Right-click egg lifetime",
+    "exact_comment_source": "右键虫卵生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;右键虫卵生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Healing effect duration",
+    "exact_comment_source": "回血效果持续我时间",
+    "method": "curated_parameter_comment",
+    "source": "10;回血效果持续我时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Slow while inside the blizzard",
+    "exact_comment_source": "在暴风雪里面减速",
+    "method": "curated_parameter_comment",
+    "source": "10;在暴风雪里面减速",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Base freeze chance",
+    "exact_comment_source": "基础冰冻概率",
+    "method": "curated_parameter_comment",
+    "source": "10;基础冰冻概率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Maximum spore infection transmissions",
+    "exact_comment_source": "孢子传染最大传染次数",
+    "method": "curated_parameter_comment",
+    "source": "10;孢子传染最大传染次数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Little bear lifetime",
+    "exact_comment_source": "小熊存在时间",
+    "method": "curated_parameter_comment",
+    "source": "10;小熊存在时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Energy lost per second after activating the skill",
+    "exact_comment_source": "开启技能后每秒减少多少能量",
+    "method": "curated_parameter_comment",
+    "source": "10;开启技能后每秒减少多少能量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Enhanced egg cooldown duration",
+    "exact_comment_source": "强化虫卵CD时长",
+    "method": "curated_parameter_comment",
+    "source": "10;强化虫卵CD时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Shadow appearance duration",
+    "exact_comment_source": "影子出现时长",
+    "method": "curated_parameter_comment",
+    "source": "10;影子出现时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Skill duration",
+    "exact_comment_source": "技能时间",
+    "method": "curated_parameter_comment",
+    "source": "10;技能时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Fortune random ingot guaranteed maximum",
+    "exact_comment_source": "招财进宝随机元宝保底最大值",
+    "method": "curated_parameter_comment",
+    "source": "10;招财进宝随机元宝保底最大值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Blizzard lifetime",
+    "exact_comment_source": "暴风雪生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;暴风雪生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Maximum simultaneous attack targets",
+    "exact_comment_source": "最多同时攻击目标数",
+    "method": "curated_parameter_comment",
+    "source": "10;最多同时攻击目标数",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Weapon damage increase duration",
+    "exact_comment_source": "武器增伤时间",
+    "method": "curated_parameter_comment",
+    "source": "10;武器增伤时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Healing amount per instance",
+    "exact_comment_source": "每次回血值",
+    "method": "curated_parameter_comment",
+    "source": "10;每次回血值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Fire one musical note every ten seconds",
+    "exact_comment_source": "每隔十秒发射一个音符",
+    "method": "curated_parameter_comment",
+    "source": "10;每隔十秒发射一个音符",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Energy restored on hit",
+    "exact_comment_source": "能量值命中恢复量",
+    "method": "curated_parameter_comment",
+    "source": "10;能量值命中恢复量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Wind circle lifetime",
+    "exact_comment_source": "风法阵生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;风法阵生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Charm duration",
+    "exact_comment_source": "魅惑时间",
+    "method": "curated_parameter_comment",
+    "source": "10;魅惑时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "10;Charm lifetime",
+    "exact_comment_source": "魅惑生命周期",
+    "method": "curated_parameter_comment",
+    "source": "10;魅惑生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "110000;Arrow damage (maximum value, originally fully charged damage; now only this value takes effect)",
+    "exact_comment_source": "弓箭伤害(最大值，原本为蓄满力伤害，现在只有该值生效)",
+    "method": "curated_parameter_comment",
+    "source": "110000;弓箭伤害(最大值，原本为蓄满力伤害，现在只有该值生效)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "110000;Arithmetic sequence term explosion damage; damage to monsters hit by arrows is calculated separately",
+    "exact_comment_source": "等差数列项的爆炸伤害，弓箭打中的怪的伤害和这个伤害分开计算",
+    "method": "curated_parameter_comment",
+    "source": "110000;等差数列项的爆炸伤害，弓箭打中的怪的伤害和这个伤害分开计算",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1100;        // Damage area vertical distance",
+    "exact_comment_source": "伤害范围上下距离",
+    "method": "curated_parameter_comment",
+    "source": "1100;        // 伤害范围上下距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "110;Camera Y offset",
+    "exact_comment_source": "摄像机Y偏移",
+    "method": "curated_parameter_comment",
+    "source": "110;摄像机Y偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "118;//Light attack distance",
+    "exact_comment_source": "轻击距离",
+    "method": "curated_parameter_comment",
+    "source": "118;//轻击距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "12.0;Second phase turning acceleration",
+    "exact_comment_source": "第二阶段转向加速度",
+    "method": "curated_parameter_comment",
+    "source": "12.0;第二阶段转向加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "120000;(Unused) attack damage when increasing attributes after all traps reach maximum level",
+    "exact_comment_source": "（无用）陷阱都满级了提升属性时的攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "120000;（无用）陷阱都满级了提升属性时的攻击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "12000;Maximum effective right-click distance, does not penetrate",
+    "exact_comment_source": "右键可以生效的最远距离，不穿透",
+    "method": "curated_parameter_comment",
+    "source": "12000;右键可以生效的最远距离，不穿透",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "12000;Starship bombardment damage",
+    "exact_comment_source": "星舰轰炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "12000;星舰轰炸伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1200;//Laser sweep speed",
+    "exact_comment_source": "激光扫射速度",
+    "method": "curated_parameter_comment",
+    "source": "1200;//激光扫射速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1200;Water wall radius",
+    "exact_comment_source": "水墙半径",
+    "method": "curated_parameter_comment",
+    "source": "1200;水墙半径",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "120;Crosshair Y-axis offset; positive values move it downward",
+    "exact_comment_source": "准星Y轴偏移量，正则向下移",
+    "method": "curated_parameter_comment",
+    "source": "120;准星Y轴偏移量，正则向下移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "125;Divine beast enemy search Z-axis offset",
+    "exact_comment_source": "神兽寻敌Z轴偏移",
+    "method": "curated_parameter_comment",
+    "source": "125;神兽寻敌Z轴偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "12;Dying ultimate downward thrust instant-kill damage box Z axis",
+    "exact_comment_source": "临终大招下戳直死伤害盒 Z轴",
+    "method": "curated_parameter_comment",
+    "source": "12;临终大招下戳直死伤害盒 Z轴",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "13000;//Left-click enhanced projectile--damage",
+    "exact_comment_source": "左键强化射弹--伤害",
+    "method": "curated_parameter_comment",
+    "source": "13000;//左键强化射弹--伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "14000;//Projectile damage while equipped with a secondary weapon",
+    "exact_comment_source": "拥有副武器，射弹伤害",
+    "method": "curated_parameter_comment",
+    "source": "14000;//拥有副武器，射弹伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "14000;//Basic attack chain lightning damage",
+    "exact_comment_source": "普攻闪电链伤害",
+    "method": "curated_parameter_comment",
+    "source": "14000;//普攻闪电链伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "14;Phase two second section break time",
+    "exact_comment_source": "二阶段第二节破损时间",
+    "method": "curated_parameter_comment",
+    "source": "14;二阶段第二节破损时间",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "150.0;Spore parabolic upward velocity component",
+    "exact_comment_source": "孢子抛物线向上速度分量",
+    "method": "curated_parameter_comment",
+    "source": "150.0;孢子抛物线向上速度分量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "150.0;Spore parabolic velocity multiplier",
+    "exact_comment_source": "孢子抛物线速度倍率",
+    "method": "curated_parameter_comment",
+    "source": "150.0;孢子抛物线速度倍率",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500.0;Skill detection range",
+    "exact_comment_source": "技能检测范围",
+    "method": "curated_parameter_comment",
+    "source": "1500.0;技能检测范围",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "15000;//Phase two damage",
+    "exact_comment_source": "二阶段伤害",
+    "method": "curated_parameter_comment",
+    "source": "15000;//二阶段伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500;//Left-click projectile maximum speed",
+    "exact_comment_source": "左键射弹最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//左键射弹最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500;//Left-click enhanced projectile--maximum speed",
+    "exact_comment_source": "左键强化射弹--最大速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;//左键强化射弹--最大速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500;//Accumulated damage threshold",
+    "exact_comment_source": "累计伤害量阈值",
+    "method": "curated_parameter_comment",
+    "source": "1500;//累计伤害量阈值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500;Phase three projectile flight speed",
+    "exact_comment_source": "三阶段射弹飞行速度",
+    "method": "curated_parameter_comment",
+    "source": "1500;三阶段射弹飞行速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500;Wingman enemy search range   The search range should exceed the attack range or enemies cannot be found",
+    "exact_comment_source": "僚机寻敌范围   寻敌的范围应该大于攻击范围，否则无法搜寻到敌人",
+    "method": "curated_parameter_comment",
+    "source": "1500;僚机寻敌范围   寻敌的范围应该大于攻击范围，否则无法搜寻到敌人",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500;Maximum crosshair distance; smaller values converge faster",
+    "exact_comment_source": "准星最远距离，数值越小聚拢越快",
+    "method": "curated_parameter_comment",
+    "source": "1500;准星最远距离，数值越小聚拢越快",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "1500;Right-click blade wave damage",
+    "exact_comment_source": "右键刀波伤害",
+    "method": "curated_parameter_comment",
+    "source": "1500;右键刀波伤害",
+    "source_occurrences_in_v155": 2
+  }
+]

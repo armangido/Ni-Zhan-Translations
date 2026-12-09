@@ -1,0 +1,282 @@
+[
+  {
+    "english": "0.005000000;;Vertical bullet spread base value (stationary)",
+    "exact_comment_source": ";垂直子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;;垂直子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005000000;;Vertical bullet spread adjustment per instance (stationary)",
+    "exact_comment_source": ";垂直子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.005000000;;垂直子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;;Vertical bullet spread base value (stationary)",
+    "exact_comment_source": ";垂直子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;;垂直子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.007000000;;Vertical bullet spread adjustment per instance (stationary)",
+    "exact_comment_source": ";垂直子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.007000000;;垂直子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.008000000;;Horizontal bullet spread base value (stationary)",
+    "exact_comment_source": ";水平子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.008000000;;水平子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.008000000;;Horizontal bullet spread adjustment per instance (stationary)",
+    "exact_comment_source": ";水平子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0.008000000;;水平子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "0.5;//Movement speed increase percentage after time compression (meaning: bonus percentage, for example 0.66 means +66% -> SpeedScale=1.66)",
+    "exact_comment_source": "时间压缩后增加移速百分比(语义: 加成百分比, 例如0.66 表示 +66% -> SpeedScale=1.66)",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//时间压缩后增加移速百分比(语义: 加成百分比, 例如0.66 表示 +66% -> SpeedScale=1.66)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;;Vertical bullet spread base value (stationary)",
+    "exact_comment_source": ";垂直子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;;垂直子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;;Vertical bullet spread adjustment per instance (stationary)",
+    "exact_comment_source": ";垂直子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;;垂直子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;;Horizontal bullet spread base value (stationary)",
+    "exact_comment_source": ";水平子弹散射基础值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;;水平子弹散射基础值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0;;Horizontal bullet spread adjustment per instance (stationary)",
+    "exact_comment_source": ";水平子弹散射每次修改值(原地)",
+    "method": "curated_parameter_comment",
+    "source": "0;;水平子弹散射每次修改值(原地)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.0;Reload speed; do not change arbitrarily; if this value is set to 2 times its original value, halve ClipChangeTime (otherwise behavior and visuals will not match)",
+    "exact_comment_source": "换弹速率，不可随意配置，如果此值修改为2倍，则ClipChangeTime修改为一半(否则会导致功能表现不匹配)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;换弹速率，不可随意配置，如果此值修改为2倍，则ClipChangeTime修改为一半(否则会导致功能表现不匹配)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.0;Extension to the electricity reduction time provided by wings (use a negative value to reduce it) (decimal)",
+    "exact_comment_source": "翅膀带来的电力值减少时间延长值(配置为负数可减少)(小数)",
+    "method": "curated_parameter_comment",
+    "source": "1.0;翅膀带来的电力值减少时间延长值(配置为负数可减少)(小数)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1.5;//Movement speed increase percentage after time compression (meaning: bonus percentage, for example 0.66 means +66% -> SpeedScale=1.66)",
+    "exact_comment_source": "时间压缩后增加移速百分比(语义: 加成百分比, 例如0.66 表示 +66% -> SpeedScale=1.66)",
+    "method": "curated_parameter_comment",
+    "source": "1.5;//时间压缩后增加移速百分比(语义: 加成百分比, 例如0.66 表示 +66% -> SpeedScale=1.66)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;/// Cooldown refund distance",
+    "exact_comment_source": "/ 返还CD距离",
+    "method": "curated_parameter_comment",
+    "source": "1000;/// 返还CD距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Dash cooldown (the code has a 0.5s detection buffer; cooldown begins on activation)",
+    "exact_comment_source": "冲刺CD（代码内有0.5s检测缓冲，释放即进入CD）",
+    "method": "curated_parameter_comment",
+    "source": "10;冲刺CD（代码内有0.5s检测缓冲，释放即进入CD）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "13;Dash cooldown (the code has a 0.5s detection buffer; cooldown begins on activation)",
+    "exact_comment_source": "冲刺CD（代码内有0.5s检测缓冲，释放即进入CD）",
+    "method": "curated_parameter_comment",
+    "source": "13;冲刺CD（代码内有0.5s检测缓冲，释放即进入CD）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "15000;//Venom damage per second to monsters within the venom area. Note: this is per second; if PoisonDamageInterval is less than 1 it scales with the interval, and actual damage per instance is PoisonDamageInterval*PoisonDamagePerSecond",
+    "exact_comment_source": "毒液每秒钟在毒液范围内对怪的伤害 注意：这里是每秒，也就是如果PoisonDamageInterval配小于1那么他会根据间隔时间去缩放，实际单次伤害是PoisonDamageInterval*PoisonDamagePerSecond",
+    "method": "curated_parameter_comment",
+    "source": "15000;//毒液每秒钟在毒液范围内对怪的伤害 注意：这里是每秒，也就是如果PoisonDamageInterval配小于1那么他会根据间隔时间去缩放，实际单次伤害是PoisonDamageInterval*PoisonDamagePerSecond",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "17;Zipline duration; return to the normal state after this time, may need to be adapted to the scene",
+    "exact_comment_source": "滑绳时间 过了这个时间恢复正常状态 也许要和场景适配",
+    "method": "curated_parameter_comment",
+    "source": "17;滑绳时间 过了这个时间恢复正常状态 也许要和场景适配",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Sale price discount rate",
+    "exact_comment_source": "出售价格折扣率",
+    "method": "curated_parameter_comment",
+    "source": "1;出售价格折扣率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Score increase per unit",
+    "exact_comment_source": "单位增长比分",
+    "method": "curated_parameter_comment",
+    "source": "1;单位增长比分",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Energy points consumed by the right-click skill",
+    "exact_comment_source": "右键技能消耗能量点数",
+    "method": "curated_parameter_comment",
+    "source": "1;右键技能消耗能量点数",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Sway delay",
+    "exact_comment_source": "摇摆延时",
+    "method": "curated_parameter_comment",
+    "source": "1;摇摆延时",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Score for killing a minion",
+    "exact_comment_source": "杀小怪积分",
+    "method": "curated_parameter_comment",
+    "source": "1;杀小怪积分",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Electricity added to the electromagnetic tower each time the weapon charges it (integer)",
+    "exact_comment_source": "武器给电磁塔充电时,每次给电磁塔增加的电力值(整数)",
+    "method": "curated_parameter_comment",
+    "source": "1;武器给电磁塔充电时,每次给电磁塔增加的电力值(整数)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Interval between weapon charges to the electromagnetic tower",
+    "exact_comment_source": "武器给电磁塔充电的时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;武器给电磁塔充电的时间间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Electricity added per electrified ember (integer)",
+    "exact_comment_source": "每个感电余烬增加的电力值(整数)",
+    "method": "curated_parameter_comment",
+    "source": "1;每个感电余烬增加的电力值(整数)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Electricity added per hit (integer)",
+    "exact_comment_source": "每次命中增加的电力值(整数)",
+    "method": "curated_parameter_comment",
+    "source": "1;每次命中增加的电力值(整数)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Energy restored per second (normal state)",
+    "exact_comment_source": "每秒恢复的能量值(正常状态)",
+    "method": "curated_parameter_comment",
+    "source": "1;每秒恢复的能量值(正常状态)",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Tesla electromagnetic tower connection attack interval",
+    "exact_comment_source": "特斯拉电磁塔连线攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;特斯拉电磁塔连线攻击间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Electromagnetic tower attack frequency",
+    "exact_comment_source": "电磁塔攻击频率",
+    "method": "curated_parameter_comment",
+    "source": "1;电磁塔攻击频率",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "1;Overheat bar consumption interval",
+    "exact_comment_source": "过热条消耗时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "1;过热条消耗时间间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2.0;Interval before the second right-click damage instance",
+    "exact_comment_source": "右键第二次产生伤害间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.0;右键第二次产生伤害间隔",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2.0;Delay before the dragon spawns in the scene",
+    "exact_comment_source": "场景内龙延迟多久生成",
+    "method": "curated_parameter_comment",
+    "source": "2.0;场景内龙延迟多久生成",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2.0;Time after firing during which the player is considered in combat",
+    "exact_comment_source": "开火多久内被认定为战斗态",
+    "method": "curated_parameter_comment",
+    "source": "2.0;开火多久内被认定为战斗态",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2.0;Overheat animation duration",
+    "exact_comment_source": "过热动画时长",
+    "method": "curated_parameter_comment",
+    "source": "2.0;过热动画时长",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "2;//Movement speed increase percentage after time compression (meaning: bonus percentage, for example 0.66 means +66% -> SpeedScale=1.66)",
+    "exact_comment_source": "时间压缩后增加移速百分比(语义: 加成百分比, 例如0.66 表示 +66% -> SpeedScale=1.66)",
+    "method": "curated_parameter_comment",
+    "source": "2;//时间压缩后增加移速百分比(语义: 加成百分比, 例如0.66 表示 +66% -> SpeedScale=1.66)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "500;/// Cooldown refund distance",
+    "exact_comment_source": "/ 返还CD距离",
+    "method": "curated_parameter_comment",
+    "source": "500;/// 返还CD距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Dash cooldown (the code has a 0.5s detection buffer; cooldown begins on activation)",
+    "exact_comment_source": "冲刺CD（代码内有0.5s检测缓冲，释放即进入CD）",
+    "method": "curated_parameter_comment",
+    "source": "5;冲刺CD（代码内有0.5s检测缓冲，释放即进入CD）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "750;/// Cooldown refund distance",
+    "exact_comment_source": "/ 返还CD距离",
+    "method": "curated_parameter_comment",
+    "source": "750;/// 返还CD距离",
+    "source_occurrences_in_v155": 1
+  }
+]

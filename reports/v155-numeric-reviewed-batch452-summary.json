@@ -1,0 +1,38 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 52
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 52,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 52,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "4b170b4e232e4a7d698bede03a4a684a7b3e47b24eb820ad7a264cadb520e8d8",
+  "terms_in_lexicon": 52,
+  "top_comment_counts": {
+    "双星离子团最大速度": 1,
+    "堕落穿刺1级穿透后的爆炸概率1=1%": 1,
+    "堕落穿刺2级穿透后的爆炸概率1=1%": 1,
+    "堕落穿刺3级穿透后的爆炸概率1=1%": 1,
+    "复仇之力一段弩枪普攻命中后掉落小红瓶的概率(整数)": 1,
+    "复仇之力三段步枪普攻命中后掉落小蓝瓶的概率(整数)": 1,
+    "复仇之力三段被动鲨鱼初始速度大小": 1,
+    "大雪球速度": 1,
+    "左键后备弹夹，PVE情况下，实际后备弹夹为 配置值*3": 1,
+    "抵消全局穿透衰减系数（默认0.75，只要穿透就会乘）": 1,
+    "激光前置弹夹": 1,
+    "狩猎蛛网朝天放大型蛛丝弹飞行速度": 1,
+    "穿透额外增加_单一": 1,
+    "自瞄触发最小角度（到达多少角度时停止自瞄）": 1,
+    "达到3连的Combo次数(DoubleComboBeginNum < TripleComboBeginNum < FlyBackMissileMaxComboNum)": 1,
+    "雷一费_跳射飞行速度": 1,
+    "雷三费_最大跳射次数": 1,
+    "黑魂之力1级特殊黑魂子弹消耗的子弹数，10=消耗10发(整数)": 1,
+    "黑魂之力2级特殊黑魂子弹消耗的子弹数，10=消耗10发(整数)": 1,
+    "黑魂之力3级特殊黑魂子弹消耗的子弹数，10=消耗10发(整数)": 1
+  },
+  "total_source_occurrences": 52,
+  "version": "v155"
+}

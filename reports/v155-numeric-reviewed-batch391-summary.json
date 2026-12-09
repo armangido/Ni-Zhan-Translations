@@ -1,0 +1,30 @@
+{
+  "by_method": {
+    "curated_parameter_comment": 12
+  },
+  "curated_only": true,
+  "distinct_comment_labels_used": 12,
+  "game_files_changed": 0,
+  "method": "source_exact_curated_numeric_comment",
+  "new_exact_source_mappings": 12,
+  "original_draft_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "schema": 1,
+  "terminology_sha256": "5fab787f7e90c99878eb9377d420916e1e20e8531859ef59d1b8bad8987508c3",
+  "terms_in_lexicon": 25,
+  "top_comment_counts": {
+    "中庭之塔电力值增加20%": 1,
+    "九界之塔电力值额外增加20%": 1,
+    "射日鸟end动画时长": 1,
+    "常态下，狐火球触发概率": 1,
+    "常态下，雷电球触发概率": 1,
+    "暗时刻移速上升": 1,
+    "枪灵能量弹增伤": 1,
+    "狐 减速效果": 1,
+    "绿龙基础增伤值": 1,
+    "绿龙增伤上限": 1,
+    "蓝龙基础增伤值": 1,
+    "蓝龙增伤上限": 1
+  },
+  "total_source_occurrences": 12,
+  "version": "v155"
+}

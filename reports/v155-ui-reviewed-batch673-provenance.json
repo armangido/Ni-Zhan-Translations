@@ -1,0 +1,324 @@
+[
+  {
+    "english": "All allies maximum health reduced by 40% --- active",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "我方全员生命上限降低40%---生效",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "All teammates benefit from this buff; the effect stacks.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "所有队友都可享受此buff，效果可叠加",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "While holding a machine gun weapon, damage dealt increases by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "手持机枪类型的武器时，造成伤害增加5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "While holding a rifle weapon, damage dealt increases by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "手持步枪类型的武器时，造成伤害增加5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "While holding a sniper rifle weapon, damage dealt increases by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "手持狙击枪类型的武器时，造成伤害增加5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "While holding a shotgun weapon, damage dealt increases by 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "手持霰弹类型的武器时，造成伤害增加5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After reloading, a 50% chance increases maximum health by 50 points, up to 10 stacks.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "换弹后有50%概率增加生命上限50点，最多叠加10层。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Historical highest single-match score,Rank change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,历史单局最高得分,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Mutation Battle total kills,Rank change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,变异战杀敌总数,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,NZ Points spent,Rank change,Reward",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,消费逆战点,排名变化,奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Crazy Team kills,Rank change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,疯狂团队杀敌数,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase elemental armament damage by 1% per 1 attribute point (not implemented for now).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升元素类型武装的伤害每1点属性增加1%（暂时不做）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase weapon damage by 1% per 1 attribute point.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升武器造成的伤害，每1点属性提升1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase armament damage by 1% per 1 attribute point.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升武装造成的伤害，每1点属性提升1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase technology armament damage by 1% per 1 attribute point (not implemented for now).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升科技类型武装的伤害每1点属性增加1%（暂时不做）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage of melee-triggered armaments by 1% per 1 attribute point.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升近战武器触发类型武装的伤害每1点属性增加1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increase damage of ranged-triggered armaments by 1% per 1 attribute point.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升远程武器触发类型武装的伤害每1点属性增加1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Attack power increases by 10%; the effect doubles in “Divine Movement” state.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "攻击力提升10%，进入“神行状态”效果翻倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Base critical damage is 150%; each 1 attribute point adds 1%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暴击后产生的伤害基础为150%，每1点属性额外增加1%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Critical chance increases by 10%; the effect doubles in “Divine Movement” state.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "暴击率提升10%，进入“神行状态”效果翻倍",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Moon Disorder, starting health decreases by 100 and starting attack power increases by 100%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "月球乱序内,初始血量减少100,初始攻击力提升100%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Weapons, items and other sources convert into a base damage multiplier used by inheriting armaments.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武器及道具等转化为基础伤害倍率，是继承类武装的伤害基础",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "When Armament Charge expires, lose only 1 stack and refresh the duration.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "武装聚能到期时仅失去1层，并刷新持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Restore health every 5 seconds: 2 attribute points restore 1 health.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每5秒回复一次生命值，每2点属性回复1点生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Each Armament Charge stack increases the team tactical attributes by 5% (does not stack).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每层武装聚能提升全队战术属性5%（不可叠加）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "After each Hunting Grounds or Tower Defense clear, Treasure Chest progress points +10.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "每次通关猎场或塔防后百宝箱闯关点+10",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Test affix unlock function -- test unlock 1 (10%~100%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "测试词条解锁功能--测试解锁1（10%~100%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Test affix unlock function -- test unlock 2 (10%~100%)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "测试词条解锁功能--测试解锁2（10%~100%）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Consume 1 Armament Charge stack to restore 10% of maximum health.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "消耗1层武装聚能，恢复最大生命值10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Consume all Armament Charge to fire an enhanced armament; each stack increases damage by 25%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "消耗全部武装聚能，发射强化武装，每层提升25%伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Consume all Armament Charge; each stack increases team tactical attributes by 3%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "消耗全部武装聚能，每层提升全队战术属性3%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Spend Glory Gold/Silver Coins to draw prizes and accumulate separate progress points.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "消耗荣耀金币/银币可进行奖品抽取，分别可累计进度点数。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select the button and spend 10 Chaos Energy to reroll current rewards.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "点击按钮，消耗10点混沌能量可刷新当前奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Select the button and spend 10 Wish Energy to add 1 reward.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "点击按钮，消耗10点祈愿能量可使奖励增加1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Experience gained on completing Hunting Grounds and Tower Defense matches +10%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场与塔防对局完成时获得的经验+10%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Hunting Grounds, immediately gain a large shield when health is critically low.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场内生命值极低时，立即获得高额护盾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "In Hunting Grounds, multiple monster kills restore health when health is low.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场内生命值较低时，多次击杀怪物可回复血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Starting gold +500 in Hunting Grounds. Active in: all Hunting Grounds (including seasonal modes).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场初始金币+500。生效模式：全猎场(含赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Movement speed +3% in Hunting Grounds. Active in: all Hunting Grounds (including seasonal modes).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎场移动速度+3%。生效模式：全猎场(含赛季)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "On player death, create an aura at that position granting invulnerability for 5 seconds.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玩家死亡后，会在原地生成一个光环，无敌，持续5秒",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "For each 10% health lost, damage increases by 10%, up to 90%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玩家每减少10%生命，伤害提升10%，最多提升90%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Below 20% health, every 5 seconds restore 10% health until full.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生命值低于20%时，每5秒恢复10%生命，直至回满。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Above 50% health, gain increased damage, reaching a maximum of 5% at full health.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生命值大于50%时可获得伤害增加，生命值满时幅度达到最大，最大为5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "At or below 50% health, gain increased damage; at or below 10% health it reaches the maximum of 5%.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生命值小于等于50%时可获得伤害增加，生命值小于等于10%时幅度达到最大，最大为5%",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Highest historical score in a single Survival match (all maps and difficulties)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "生存战单局历史最高得分(不区分地图和难度）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Divine Armory cooldown -15 seconds. Active in: all Hunting Grounds (including seasonal modes).",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神武宝库冷却时间-15秒。生效模式：全猎场(含赛季)",
+    "source_occurrences_in_v155": 1
+  }
+]

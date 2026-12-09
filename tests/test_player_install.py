@@ -1,0 +1,154 @@
+import io
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from contextlib import redirect_stdout
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parents[1] / "tools"
+sys.path.insert(0, str(TOOLS))
+import nzqq_f4_codec as codec  # noqa: E402
+import nzqq_tr as tr  # noqa: E402
+import player_install as pi  # noqa: E402
+
+REPO = Path(__file__).resolve().parents[1]
+V = "v999"
+TG_REL = "Config/DefaultTest.ini"
+EN_REL = "Localization/CHT/Engine.cht"
+
+
+def ini_bytes(*pairs):
+    body = "[Sec]\r\n" + "".join("%s=%s\r\n" % p for p in pairs)
+    return b"\xff\xfe" + body.encode("utf-16-le")
+
+
+def write_incoming(root, name, entries):
+    d = root / "translations" / V / "incoming"
+    d.mkdir(parents=True, exist_ok=True)
+    rows = [{"file": TG_REL, "section": "Sec", "key": k, "occurrence": 1, "source": s, "english": e}
+            for k, s, e in entries]
+    (d / (name + ".json")).write_text(json.dumps({"schema": 1, "version": V, "batch": name, "entries": rows}, ensure_ascii=False),
+                                      encoding="utf-8")
+
+
+class PlayerInstallTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.base = Path(tempfile.mkdtemp())
+        cls.shared = cls.base / "shared"
+        cls.shared.mkdir()
+        for sub in ("glossary", "overrides", "archive"):
+            shutil.copytree(REPO / sub, cls.shared / sub)
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.base, ignore_errors=True)
+
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp(dir=self.base))
+        self.root = self.d / "repo"
+        self.root.mkdir()
+        for sub in ("glossary", "overrides", "archive"):
+            (self.root / sub).symlink_to(self.shared / sub)
+        (self.root / "versions" / V).mkdir(parents=True)
+        self.client = self.d / "client"
+        self.tg = self.client / "TGame"
+        self.en = self.client / "Engine"
+        self.tg_orig = codec.encode(ini_bytes(("A", "你好"), ("B", "再见")))
+        self.en_orig = codec.encode(ini_bytes(("Z", "确定")))
+        for base, rel, data in ((self.tg, TG_REL, self.tg_orig), (self.en, EN_REL, self.en_orig)):
+            (base / rel).parent.mkdir(parents=True, exist_ok=True)
+            (base / rel).write_bytes(data)
+        self._manifests(self.tg_orig, self.en_orig)
+        write_incoming(self.root, "one", [("A", "你好", "Hello")])
+        self.old_root = tr.ROOT
+        tr.ROOT = self.root
+        self.args = ["--game-dir", str(self.tg), "--backup-root", str(self.d / "bk"), "--work-root", str(self.d / "wk")]
+
+    def tearDown(self):
+        tr.ROOT = self.old_root
+        shutil.rmtree(self.d, ignore_errors=True)
+
+    def _manifests(self, tg, en):
+        def m(rel, data):
+            return {"schema": 1, "version": V, "files": {rel: {"format": "f4_container", "sha256": tr.digest(data), "size": len(data)}}}
+        (self.root / "versions" / V / "manifest.json").write_text(json.dumps(m(TG_REL, tg)))
+        (self.root / "versions" / V / "engine-f4-source-manifest.json").write_text(json.dumps(m(EN_REL, en)))
+
+    def run_cmd(self, cmd):
+        out = io.StringIO()
+        with redirect_stdout(out):
+            rc = pi.main([cmd, *self.args])
+        return rc, out.getvalue()
+
+    def text(self, base, rel):
+        return codec.decode(( base / rel).read_bytes()).decode("utf-16")
+
+    def test_unknown_client_version_refused(self):
+        (self.tg / TG_REL).write_bytes(codec.encode(ini_bytes(("A", "完全不同"))))
+        (self.en / EN_REL).write_bytes(codec.encode(ini_bytes(("Z", "不同"))))
+        rc, out = self.run_cmd("install")
+        self.assertEqual(rc, 1)
+        self.assertIn("not supported yet", out)
+        self.assertFalse((self.d / "bk").exists())
+
+    def test_partly_changed_client_stops_with_file_list(self):
+        (self.en / EN_REL).write_bytes(codec.encode(ini_bytes(("Z", "不同"))))
+        rc, out = self.run_cmd("install")
+        self.assertEqual(rc, 1)
+        self.assertIn("Engine/" + EN_REL, out)
+        self.assertEqual((self.tg / TG_REL).read_bytes(), self.tg_orig)
+
+    def test_install_update_with_new_batch_and_uninstall(self):
+        rc, out = self.run_cmd("install")
+        self.assertEqual(rc, 0, out)
+        self.assertIn("English installed: 2 files", out)
+        self.assertNotIn("{", out)
+        t = self.text(self.tg, TG_REL)
+        self.assertIn("A=Hello", t)
+        self.assertIn("B=再见", t)
+        state = json.loads((self.d / "bk" / pi.STATE_NAME).read_text())
+        self.assertEqual(state["version"], V)
+        self.assertEqual(state["incoming"]["count"], 1)
+        self.assertIn("commit", state)
+        # same inputs: up to date
+        rc, out = self.run_cmd("update")
+        self.assertEqual(rc, 0)
+        self.assertIn("up to date", out)
+        rc, out = self.run_cmd("install")
+        self.assertIn("already installed", out)
+        # owner adds an incoming batch; plain install says run update
+        write_incoming(self.root, "two", [("B", "再见", "Goodbye")])
+        rc, out = self.run_cmd("install")
+        self.assertEqual(rc, 1)
+        self.assertIn("update.bat", out)
+        rc, out = self.run_cmd("update")
+        self.assertEqual(rc, 0, out)
+        t = self.text(self.tg, TG_REL)
+        self.assertIn("A=Hello", t)
+        self.assertIn("B=Goodbye", t)
+        state = json.loads((self.d / "bk" / pi.STATE_NAME).read_text())
+        self.assertEqual(state["incoming"]["count"], 2)
+        rc, out = self.run_cmd("uninstall")
+        self.assertEqual(rc, 0, out)
+        self.assertEqual((self.tg / TG_REL).read_bytes(), self.tg_orig)
+        self.assertEqual((self.en / EN_REL).read_bytes(), self.en_orig)
+        rc, out = self.run_cmd("uninstall")
+        self.assertIn("Nothing to undo", out)
+
+    def test_game_patched_file_is_left_alone_on_update(self):
+        self.assertEqual(self.run_cmd("install")[0], 0)
+        patched = codec.encode(ini_bytes(("A", "游戏更新")))
+        (self.tg / TG_REL).write_bytes(patched)
+        write_incoming(self.root, "two", [("B", "再见", "Goodbye")])
+        rc, out = self.run_cmd("update")
+        self.assertEqual(rc, 1)
+        self.assertIn("left alone", out)
+        self.assertIn(TG_REL, out)
+        self.assertEqual((self.tg / TG_REL).read_bytes(), patched)
+
+
+if __name__ == "__main__":
+    unittest.main()

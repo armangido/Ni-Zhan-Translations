@@ -1,0 +1,506 @@
+[
+  {
+    "english": "Pengyue Valley - Gilded",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "捧月沟流金",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Pengyue Valley - Hardcore",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "捧月沟硬核",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Skyscraper",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "摩天大楼",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Colosseum",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "斗兽场",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Mutation Zone",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新变异地带",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Industrial Park",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新工业园",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Beast Hunter Paradise A",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新猎魔乐园A",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Beast Hunter Paradise B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新猎魔乐园B",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Beast Hunter Paradise C",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新猎魔乐园C",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Beast Hunter Paradise D",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新猎魔乐园D",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Beast Hunter Paradise E",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新猎魔乐园E",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Beast Hunter Paradise F",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新猎魔乐园F",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Western Shadows",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新西部魅影",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "New Metropolis Terror",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新魔都惊魂",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sunset Station",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "日暮车站",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Time Ruins",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "时光遗迹",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Mong Kok Night",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "旺角黑夜",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Starlight Stadium",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星光球场",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Stardust Research Institute",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星尘研究所",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Crossing the Galaxy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星河飞渡",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Star Sea Insect Shadows",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星海虫影",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Star Ash: Lost Town",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星烬:失落小镇",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Starfall Farm",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星落农场",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Star Gate Fortress",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星门要塞",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Star Gate Fortress - Iron Wall",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "星门要塞-铁壁",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Eye of Doom",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "末日之眼",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Slaughter City",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "杀戮都市",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Dubi Town",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "杜比镇",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Polar Fortress",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "极地要塞",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Nuclear Power Plant",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "核电工厂",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Samba City Old Alley",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "桑巴城旧巷",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sakura Valley - Gilded",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱之谷流金",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sakura Valley - Hardcore",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱之谷硬核",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Sakura City Festival",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "樱都庆典",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Death Construction Site",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "死亡工地",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Temple of Water",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "水之神殿",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hydroelectric Station",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "水电站",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Worton Avenue",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沃顿大道",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Desert Airport",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沙漠机场",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Desert Lost City - Gilded",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沙漠迷城流金",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Desert Lost City - Hardcore",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "沙漠迷城硬核",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Oil Well",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "油井",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Offshore Platform",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "海上平台",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hainan",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "海南",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Haige House",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "海格之家",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Seaside Promenade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "海滨长廊",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Azure Sky Garden",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "海蓝天苑",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Hydraulics Workshop",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "液压车间",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Harbor",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "港口",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Macau",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "澳门",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Waterfall",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "瀑布",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Oil Refinery",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "炼油厂",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Alice Academy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "爱丽丝学院",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Beast Hunter Paradise",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "猎魔乐园",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Jade Dragon Fortress",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "玉龙要塞",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Snowflower City",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "瑞雪华都",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Crazy Town",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "疯狂小镇",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Everchanging Coast City",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "百变海岸城",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Mine",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "矿山",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Shattered Land",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "破碎之地",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Temple",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "神庙",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Altar",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "祭坛",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Forbidden Island - Dark Surge",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "禁魔岛-暗涌",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Secret Factory",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "秘密工厂",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Playful Children's Room",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "稚趣童房",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Assault Frontline",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "突袭前线",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ancient Jingjue City - Upper",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精绝古城上",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ancient Jingjue City - Lower",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精绝古城下",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ancient Jingjue City - Gilded",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精绝古城流金",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Ancient Jingjue City - Hardcore",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "精绝古城硬核",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Viking Settlement",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "维京聚落",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Cable Car Station",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "缆车车站",
+    "source_occurrences_in_v155": 3
+  }
+]

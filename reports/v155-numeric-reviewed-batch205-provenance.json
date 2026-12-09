@@ -1,0 +1,282 @@
+[
+  {
+    "english": "0.006;Must multiply by the number of mechs",
+    "exact_comment_source": "需要乘机甲数量",
+    "method": "curated_parameter_comment",
+    "source": "0.006;需要乘机甲数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;//Crystal cone firing interval",
+    "exact_comment_source": "结晶锥发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;//结晶锥发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.1;Crystal cone firing interval",
+    "exact_comment_source": "结晶锥发射间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.1;结晶锥发射间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;//Laser check interval",
+    "exact_comment_source": "激光检查间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;//激光检查间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.2;Laser check interval",
+    "exact_comment_source": "激光检查间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.2;激光检查间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.50; Damage reduction",
+    "exact_comment_source": "减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.50; 减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;//Spawn interval",
+    "exact_comment_source": "生成间隔",
+    "method": "curated_parameter_comment",
+    "source": "0.5;//生成间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.5;Damage reduction",
+    "exact_comment_source": "减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.5;减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.95;Special damage reduction multiplier",
+    "exact_comment_source": "特殊减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.95;特殊减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.995;//Special damage reduction multiplier",
+    "exact_comment_source": "特殊减伤倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.995;//特殊减伤倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.51;V skill internal cooldown",
+    "exact_comment_source": "V技能内置CD",
+    "method": "curated_parameter_comment",
+    "source": "1.51;V技能内置CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1.5; Burn duration",
+    "exact_comment_source": "燃烧时间",
+    "method": "curated_parameter_comment",
+    "source": "1.5; 燃烧时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1000;//Damage dealt to monsters",
+    "exact_comment_source": "对怪伤害值",
+    "method": "curated_parameter_comment",
+    "source": "1000;//对怪伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;               //Body hitbox damage",
+    "exact_comment_source": "身体伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "100;               //身体伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Damage area range",
+    "exact_comment_source": "伤害域范围",
+    "method": "curated_parameter_comment",
+    "source": "100;//伤害域范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;//Distance at which missiles stop tracking",
+    "exact_comment_source": "导弹停止追踪的距离",
+    "method": "curated_parameter_comment",
+    "source": "100;//导弹停止追踪的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100;Damage area range",
+    "exact_comment_source": "伤害域范围",
+    "method": "curated_parameter_comment",
+    "source": "100;伤害域范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;//Black hole duration",
+    "exact_comment_source": "黑洞持续时间",
+    "method": "curated_parameter_comment",
+    "source": "10;//黑洞持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Maximum count",
+    "exact_comment_source": "最大数量",
+    "method": "curated_parameter_comment",
+    "source": "10;最大数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "10;Activation cooldown",
+    "exact_comment_source": "释放cd",
+    "method": "curated_parameter_comment",
+    "source": "10;释放cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1200;//Laser radius",
+    "exact_comment_source": "激光半径",
+    "method": "curated_parameter_comment",
+    "source": "1200;//激光半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "120;V key skill cooldown",
+    "exact_comment_source": "V键技能CD时间",
+    "method": "curated_parameter_comment",
+    "source": "120;V键技能CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1750;Must multiply by the number of mechs",
+    "exact_comment_source": "需要乘机甲数量",
+    "method": "curated_parameter_comment",
+    "source": "1750;需要乘机甲数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;// Dash speed",
+    "exact_comment_source": "冲刺速度",
+    "method": "curated_parameter_comment",
+    "source": "1800;// 冲刺速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1800;Initial speed of piercing projectiles",
+    "exact_comment_source": "穿透射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "1800;穿透射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "1;//Explosion delay",
+    "exact_comment_source": "爆炸延迟",
+    "method": "curated_parameter_comment",
+    "source": "1;//爆炸延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;Explosion delay",
+    "exact_comment_source": "爆炸延迟",
+    "method": "curated_parameter_comment",
+    "source": "2.5;爆炸延迟",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Damage dealt to monsters",
+    "exact_comment_source": "对怪伤害值",
+    "method": "curated_parameter_comment",
+    "source": "2000;对怪伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2500;Dash speed",
+    "exact_comment_source": "冲刺速度",
+    "method": "curated_parameter_comment",
+    "source": "2500;冲刺速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "3000;//Initial speed of piercing projectiles",
+    "exact_comment_source": "穿透射弹飞行初速度",
+    "method": "curated_parameter_comment",
+    "source": "3000;//穿透射弹飞行初速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "32;Laser radius",
+    "exact_comment_source": "激光半径",
+    "method": "curated_parameter_comment",
+    "source": "32;激光半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "40;//V skill internal cooldown",
+    "exact_comment_source": "V技能内置CD",
+    "method": "curated_parameter_comment",
+    "source": "40;//V技能内置CD",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;         //Distance at which missiles stop tracking",
+    "exact_comment_source": "导弹停止追踪的距离",
+    "method": "curated_parameter_comment",
+    "source": "50;         //导弹停止追踪的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50; Body hitbox damage",
+    "exact_comment_source": "身体伤害盒伤害",
+    "method": "curated_parameter_comment",
+    "source": "50; 身体伤害盒伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "50;//V key skill cooldown",
+    "exact_comment_source": "V键技能CD时间",
+    "method": "curated_parameter_comment",
+    "source": "50;//V键技能CD时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Maximum count",
+    "exact_comment_source": "最大数量",
+    "method": "curated_parameter_comment",
+    "source": "5;//最大数量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;//Activation cooldown",
+    "exact_comment_source": "释放cd",
+    "method": "curated_parameter_comment",
+    "source": "5;//释放cd",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Burn duration",
+    "exact_comment_source": "燃烧时间",
+    "method": "curated_parameter_comment",
+    "source": "5;燃烧时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Spawn interval",
+    "exact_comment_source": "生成间隔",
+    "method": "curated_parameter_comment",
+    "source": "5;生成间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "5;Black hole duration",
+    "exact_comment_source": "黑洞持续时间",
+    "method": "curated_parameter_comment",
+    "source": "5;黑洞持续时间",
+    "source_occurrences_in_v155": 1
+  }
+]

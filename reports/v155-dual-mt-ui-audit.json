@@ -1,0 +1,23 @@
+{
+  "checked_source_strings": 2772,
+  "first_model_mapping_sha256": "e64d0ebdaa8921fe506fb4ff913498df4594ddeddb6b266d075fc87f1c288d3e",
+  "model_a": "Argos Chinese-English 1.9 CTranslate2",
+  "model_b": "NLLB-200 distilled 600M CTranslate2 INT8, private CC-BY-NC-4.0",
+  "notice": "No output has been human approved; model agreement is only an advisory indicator.",
+  "schema": 1,
+  "scope": "two independent NMT drafts for UI",
+  "second_model_mapping_sha256": "6e0f05a3ad96cfca9adf987f0d82a5eb9e5c21fce3b3b0bc443bc5779d0fadf4",
+  "stats": {
+    "both_require_structural_review": 42,
+    "both_structural_valid": 2087,
+    "different_english_text": 2673,
+    "first_only_structural_valid": 247,
+    "high_similarity": 332,
+    "low_similarity": 644,
+    "medium_similarity": 1796,
+    "reviewed_mapping_exists": 368,
+    "same_english_text": 99,
+    "second_only_structural_valid": 28
+  },
+  "version": "v155"
+}

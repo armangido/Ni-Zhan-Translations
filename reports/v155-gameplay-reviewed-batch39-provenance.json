@@ -1,0 +1,86 @@
+[
+  {
+    "english": "【Skill】 Increase the upward impulse of the second jump",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】增加二段跳跃的向上冲量",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "【Skill】 Movement speed while airborne",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】滞空时的移动速度",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "【Skill】 Maximum height of feet above the ground while airborne",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "【技能用】滞空脚离地最高的高度",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Elite elemental monster spawn probability",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "元素怪精英刷新概率",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "Fire three splitting shadow energy projectiles",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "发射三枚分裂的暗影能量弹",
+    "source_occurrences_in_v155": 11
+  },
+  {
+    "english": "Increase maximum armor health",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加战甲生命值上限",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Increase maximum armor energy",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "增加战甲能量值上限",
+    "source_occurrences_in_v155": 10
+  },
+  {
+    "english": "You do not have enough fragments. Open weapon supply crates to obtain more fragments.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您当前的碎片数目不足，请开启武器补给箱以获得更多的碎片",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "You do not have the upgrade item",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有升级道具",
+    "source_occurrences_in_v155": 17
+  },
+  {
+    "english": "Increase the tactical equipment limit",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "战术可装备上限提升",
+    "source_occurrences_in_v155": 21
+  },
+  {
+    "english": "Increase armor movement speed while airborne",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "提升战甲滞空时移动速度",
+    "source_occurrences_in_v155": 8
+  },
+  {
+    "english": "Reduce base armor energy consumption",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "降低战甲基础能量消耗",
+    "source_occurrences_in_v155": 7
+  }
+]

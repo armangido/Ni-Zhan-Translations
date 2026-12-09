@@ -1,0 +1,583 @@
+[
+  {
+    "english": "2.0;Time for ground spikes to reach the player",
+    "exact_comment_source": "地刺到达玩家的时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;地刺到达玩家的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Ground damage hitbox duration",
+    "exact_comment_source": "地面伤害盒的持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;地面伤害盒的持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Bullet destruction delay after hit",
+    "exact_comment_source": "子弹击中后延迟销毁时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;子弹击中后延迟销毁时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Tail damage multiplier",
+    "exact_comment_source": "尾巴伤害倍率",
+    "method": "curated_parameter_comment",
+    "source": "2.0;尾巴伤害倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Duration of forced retention of 1 health (seconds)",
+    "exact_comment_source": "强制保留1点血量效果持续时间（秒）",
+    "method": "curated_parameter_comment",
+    "source": "2.0;强制保留1点血量效果持续时间（秒）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Skill 4 interval between laser shots",
+    "exact_comment_source": "技能4每发激光发射间隔时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;技能4每发激光发射间隔时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Minimum skill duration",
+    "exact_comment_source": "技能持续最小时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;技能持续最小时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Power of Revenge reduced by picking up a small blue potion",
+    "exact_comment_source": "拾取小蓝瓶减少的复仇之力",
+    "method": "curated_parameter_comment",
+    "source": "2.0;拾取小蓝瓶减少的复仇之力",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Drone attack interval",
+    "exact_comment_source": "无人机攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.0;无人机攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Duration required to raise laser to level 2",
+    "exact_comment_source": "激光等级升2级所需要的持续时长",
+    "method": "curated_parameter_comment",
+    "source": "2.0;激光等级升2级所需要的持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Duration required to raise laser to level 3",
+    "exact_comment_source": "激光等级升3级所需要的持续时长",
+    "method": "curated_parameter_comment",
+    "source": "2.0;激光等级升3级所需要的持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Flame damage-over-time check time",
+    "exact_comment_source": "火焰持续伤害检测时间",
+    "method": "curated_parameter_comment",
+    "source": "2.0;火焰持续伤害检测时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Puppet spawn interval",
+    "exact_comment_source": "玩偶出生间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.0;玩偶出生间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Maximum movement speed bonus",
+    "exact_comment_source": "移速加成的最大值",
+    "method": "curated_parameter_comment",
+    "source": "2.0;移速加成的最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Red anchor attack frequency",
+    "exact_comment_source": "红色船锚攻击频率",
+    "method": "curated_parameter_comment",
+    "source": "2.0;红色船锚攻击频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Blue anchor attack frequency",
+    "exact_comment_source": "蓝色船锚攻击频率",
+    "method": "curated_parameter_comment",
+    "source": "2.0;蓝色船锚攻击频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Converted shield value multiplier",
+    "exact_comment_source": "转换的护盾值倍数",
+    "method": "curated_parameter_comment",
+    "source": "2.0;转换的护盾值倍数",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Warning appearance interval",
+    "exact_comment_source": "预警出现时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.0;预警出现时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.0;Flying Thunder God rotation change interval",
+    "exact_comment_source": "飞雷神改变一次旋转的时间间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.0;飞雷神改变一次旋转的时间间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.1;//Right-click firing interval",
+    "exact_comment_source": "右键射击间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.1;//右键射击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.1;Rabbit initial attack interval",
+    "exact_comment_source": "兔子初始攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.1;兔子初始攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.1;Second-stage damage trigger time",
+    "exact_comment_source": "第二段伤害触发时间",
+    "method": "curated_parameter_comment",
+    "source": "2.1;第二段伤害触发时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.35;White screen appearance delay",
+    "exact_comment_source": "出白屏的延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "2.35;出白屏的延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.4;v skill windup",
+    "exact_comment_source": "v技能前摇",
+    "method": "curated_parameter_comment",
+    "source": "2.4;v技能前摇",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.4;Talent 6 maximum attack bonus",
+    "exact_comment_source": "天赋6攻击加成最大值",
+    "method": "curated_parameter_comment",
+    "source": "2.4;天赋6攻击加成最大值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;//Shockwave delay",
+    "exact_comment_source": "冲击波延迟时间",
+    "method": "curated_parameter_comment",
+    "source": "2.5;//冲击波延迟时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;//Finger Ray skill duration",
+    "exact_comment_source": "手指射线技能持续时长",
+    "method": "curated_parameter_comment",
+    "source": "2.5;//手指射线技能持续时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;1-stack prism skill activation interval",
+    "exact_comment_source": "1层棱晶技能释放间隔",
+    "method": "curated_parameter_comment",
+    "source": "2.5;1层棱晶技能释放间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;Secondary damage area duration",
+    "exact_comment_source": "二次伤害域持续时间",
+    "method": "curated_parameter_comment",
+    "source": "2.5;二次伤害域持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;Dash speed percentage",
+    "exact_comment_source": "冲刺速度百分比",
+    "method": "curated_parameter_comment",
+    "source": "2.5;冲刺速度百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;Rock projectile explosion damage range",
+    "exact_comment_source": "岩石射弹爆炸伤害范围",
+    "method": "curated_parameter_comment",
+    "source": "2.5;岩石射弹爆炸伤害范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.5;Health recovery percentage when Blood Thorn Piercing kills a player",
+    "exact_comment_source": "血荆棘穿刺刺死玩家回血百分比",
+    "method": "curated_parameter_comment",
+    "source": "2.5;血荆棘穿刺刺死玩家回血百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2.6;Animation duration",
+    "exact_comment_source": "动作时长",
+    "method": "curated_parameter_comment",
+    "source": "2.6;动作时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;//Light tier three_health restored per Tick inside barrier",
+    "exact_comment_source": "光三费_屏障内每Tick回血量",
+    "method": "curated_parameter_comment",
+    "source": "20.0;//光三费_屏障内每Tick回血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;//Shield application cooldown",
+    "exact_comment_source": "套护盾冷却",
+    "method": "curated_parameter_comment",
+    "source": "20.0;//套护盾冷却",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;AOE damage timing configuration",
+    "exact_comment_source": "AOE伤害时间配置",
+    "method": "curated_parameter_comment",
+    "source": "20.0;AOE伤害时间配置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;Health restored per skill instance",
+    "exact_comment_source": "技能每次回血的量",
+    "method": "curated_parameter_comment",
+    "source": "20.0;技能每次回血的量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;Maximum extended skill duration",
+    "exact_comment_source": "最大可延长到的技能持续时间",
+    "method": "curated_parameter_comment",
+    "source": "20.0;最大可延长到的技能持续时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;Interval between attack rounds",
+    "exact_comment_source": "每轮攻击间隔",
+    "method": "curated_parameter_comment",
+    "source": "20.0;每轮攻击间隔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.0;Time required to accumulate one right-click",
+    "exact_comment_source": "积累一次右键需要的时间",
+    "method": "curated_parameter_comment",
+    "source": "20.0;积累一次右键需要的时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20.5;Healing time",
+    "exact_comment_source": "回血时间",
+    "method": "curated_parameter_comment",
+    "source": "20.5;回血时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200.0;//Right-click skill maximum speed",
+    "exact_comment_source": "右键技能最大速度",
+    "method": "curated_parameter_comment",
+    "source": "200.0;//右键技能最大速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200.0;RN energy cap reduction",
+    "exact_comment_source": "RN能量上限减少值",
+    "method": "curated_parameter_comment",
+    "source": "200.0;RN能量上限减少值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200.0;Ice spike damage radius",
+    "exact_comment_source": "冰刺伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "200.0;冰刺伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200.0;Endpoint explosion damage radius",
+    "exact_comment_source": "终点爆炸伤害半径",
+    "method": "curated_parameter_comment",
+    "source": "200.0;终点爆炸伤害半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200.0;Maximum lock-on height difference",
+    "exact_comment_source": "锁定的最大高度差",
+    "method": "curated_parameter_comment",
+    "source": "200.0;锁定的最大高度差",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000.0;Missile damage increased by 2000",
+    "exact_comment_source": "导弹伤害增加2000点",
+    "method": "curated_parameter_comment",
+    "source": "2000.0;导弹伤害增加2000点",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000.0;Drone enemy search distance",
+    "exact_comment_source": "无人机索敌距离",
+    "method": "curated_parameter_comment",
+    "source": "2000.0;无人机索敌距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000.0;Maximum lock-on distance",
+    "exact_comment_source": "锁定的最大距离",
+    "method": "curated_parameter_comment",
+    "source": "2000.0;锁定的最大距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000.0;Space-time shock damage",
+    "exact_comment_source": "时空震荡伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000.0;时空震荡伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000000;Damage cap",
+    "exact_comment_source": "伤害上限",
+    "method": "curated_parameter_comment",
+    "source": "20000000;伤害上限",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000000;Attack speed damage",
+    "exact_comment_source": "攻速伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000000;攻速伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200000;Small crystal health",
+    "exact_comment_source": "小水晶生命值",
+    "method": "curated_parameter_comment",
+    "source": "200000;小水晶生命值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200000;Damage per target",
+    "exact_comment_source": "每个目标的伤害",
+    "method": "curated_parameter_comment",
+    "source": "200000;每个目标的伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;//V key enhanced Little Fire Dragon explosion damage",
+    "exact_comment_source": "V键强化小火龙爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;//V键强化小火龙爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;//Mark explosion damage",
+    "exact_comment_source": "标记爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;//标记爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;//Black egg health",
+    "exact_comment_source": "黑蛋血",
+    "method": "curated_parameter_comment",
+    "source": "20000;//黑蛋血",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;21 stars",
+    "exact_comment_source": "21星",
+    "method": "curated_parameter_comment",
+    "source": "20000;21星",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Area damage on active upgrade",
+    "exact_comment_source": "主动升级时范围伤害值",
+    "method": "curated_parameter_comment",
+    "source": "20000;主动升级时范围伤害值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Ice burst damage",
+    "exact_comment_source": "冰爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;冰爆伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Projectile monster search range",
+    "exact_comment_source": "射弹寻怪范围",
+    "method": "curated_parameter_comment",
+    "source": "20000;射弹寻怪范围",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Detonation damage per instance",
+    "exact_comment_source": "引爆每次伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;引爆每次伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Starlight Laser movement speed",
+    "exact_comment_source": "星耀激光移动速度",
+    "method": "curated_parameter_comment",
+    "source": "20000;星耀激光移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Mech Battle mech health",
+    "exact_comment_source": "机甲战机甲血量",
+    "method": "curated_parameter_comment",
+    "source": "20000;机甲战机甲血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Mech health",
+    "exact_comment_source": "机甲血量",
+    "method": "curated_parameter_comment",
+    "source": "20000;机甲血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Extra burn damage per stack",
+    "exact_comment_source": "每层灼伤额外伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;每层灼伤额外伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Laser aerial movement speed",
+    "exact_comment_source": "激光空中移动速度",
+    "method": "curated_parameter_comment",
+    "source": "20000;激光空中移动速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Black hole stage two explosion damage",
+    "exact_comment_source": "黑洞二阶爆炸伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;黑洞二阶爆炸伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "20000;Black hole continuous stage two damage",
+    "exact_comment_source": "黑洞持续二阶伤害",
+    "method": "curated_parameter_comment",
+    "source": "20000;黑洞持续二阶伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;//Skill target-lock ray distance",
+    "exact_comment_source": "技能锁敌射线距离",
+    "method": "curated_parameter_comment",
+    "source": "2000;//技能锁敌射线距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;//Cable pull speed",
+    "exact_comment_source": "拉锁速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;//拉锁速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;//Crystal detonation damage",
+    "exact_comment_source": "晶石引爆伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;//晶石引爆伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;//Jump check distance",
+    "exact_comment_source": "跳跃判定距离",
+    "method": "curated_parameter_comment",
+    "source": "2000;//跳跃判定距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;V skill right-click attack damage",
+    "exact_comment_source": "V技能右键攻击伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;V技能右键攻击伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;V skill assimilated monster damage",
+    "exact_comment_source": "V技能同化怪物伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;V技能同化怪物伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;V skill assimilated monster health",
+    "exact_comment_source": "V技能同化怪物血量",
+    "method": "curated_parameter_comment",
+    "source": "2000;V技能同化怪物血量",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Three-tailed cat projectile speed",
+    "exact_comment_source": "三尾猫射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;三尾猫射弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Task two speed",
+    "exact_comment_source": "任务二的速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;任务二的速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Wingman projectile speed",
+    "exact_comment_source": "僚机发射的射弹速度",
+    "method": "curated_parameter_comment",
+    "source": "2000;僚机发射的射弹速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Wingman target search radius",
+    "exact_comment_source": "僚机搜索目标的半径",
+    "method": "curated_parameter_comment",
+    "source": "2000;僚机搜索目标的半径",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Radiance Mark extra damage",
+    "exact_comment_source": "光辉印记额外伤害",
+    "method": "curated_parameter_comment",
+    "source": "2000;光辉印记额外伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Dash animation distance",
+    "exact_comment_source": "冲刺动画距离",
+    "method": "curated_parameter_comment",
+    "source": "2000;冲刺动画距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "2000;Split warhead turn strength",
+    "exact_comment_source": "分裂弹头转向强度",
+    "method": "curated_parameter_comment",
+    "source": "2000;分裂弹头转向强度",
+    "source_occurrences_in_v155": 1
+  }
+]

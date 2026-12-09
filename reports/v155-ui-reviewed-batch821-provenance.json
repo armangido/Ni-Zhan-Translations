@@ -1,0 +1,30 @@
+[
+  {
+    "english": "Transformation Hero - Jormungandr",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身英雄-耶梦加得",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Chinese-Style Transformation Heroine",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "国风变身女英雄",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chinese-Style Transformation Heroine - Cool Elegance Skin",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "国风变身女英雄冷艳换肤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Chinese-Style Transformation Heroine Skin",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "国风变身女英雄换肤",
+    "source_occurrences_in_v155": 1
+  }
+]

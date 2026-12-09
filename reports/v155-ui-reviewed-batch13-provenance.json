@@ -1,0 +1,569 @@
+[
+  {
+    "english": "All of Yuan's skill effects",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "“元”的所有技能效果",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "All of Yuan's skill effects, with an enhanced active skill",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "“元”的所有技能效果，并强化主动技能",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Learn about Tower Defense item cards",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "了解塔防战道具卡",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Use a Rebirth Stone to reset attributes through rebirth",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "使用轮回石轮回重置属性",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Adventure Challenge",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "冒险挑战",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Dismantle a Divine Weapon 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "分解1次神武",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Create a Hero difficulty Tower Defense room",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "创建英雄难度塔防房间",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Upgrade Night Wyvern Divine Weapon Resonance 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级1次暗夜翼龙神兵共鸣",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Upgrade Night Hatchling Dragon talent 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级1次暗夜雏龙天赋",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Upgrade Night Wyvern Divine Weapon Resonance 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级3次暗夜翼龙神兵共鸣",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Upgrade Night Hatchling Dragon talent 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级3次暗夜雏龙天赋",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Upgrade Night Wyvern Divine Weapon Resonance 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级5次暗夜翼龙神兵共鸣",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Upgrade Night Hatchling Dragon talent 5 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "升级5次暗夜雏龙天赋",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Obtain by participating in events",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "参与活动获得",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Equip three skill cards at once",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "同时装备三个技能卡",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "After absorbing Moving Angel, the substitute duration and missile damage are increased by different amounts.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬动天使后，替身时间和导弹伤害都将得到不同程度的加强",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "After absorbing Christmas Moving Angel, the substitute duration and missile damage are increased by different amounts.",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "吞噬圣诞动天使后，替身时间和导弹伤害都将得到不同程度的加强",
+    "source_occurrences_in_v155": 36
+  },
+  {
+    "english": "Obtain by purchasing from the shop",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "商城购买获得",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Tank Battle",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "坦克战",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Install a Divine Weapon 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "安装1次神武",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Complete Time-Gilded Memories stages 10 times (III)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成10次时光流金关卡(叁)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Complete Time-Gilded Memories stages 10 times (I)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成10次时光流金关卡(壹)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Complete Time-Gilded Memories stages 10 times (II)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成10次时光流金关卡(贰)",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Complete 1 Team Deathmatch game",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成1局团竞模式",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Complete 1 Bomb Defusal game",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成1局爆破模式",
+    "source_occurrences_in_v155": 12
+  },
+  {
+    "english": "Complete a Time-Gilded Memories stage 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成1次时光流金关卡",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Complete 2 Bomb Defusal games",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成2局爆破模式",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Complete Time-Gilded Memories stages 3 times",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "完成3次时光流金关卡",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Raise a Divine Weapon to level 10",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "将一把神兵等级提升至10级",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Raise a Divine Weapon to level 15",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "将一把神兵等级提升至15级",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Raise a Divine Weapon to level 20",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "将一把神兵等级提升至20级",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Raise a Divine Weapon to level 5",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "将一把神兵等级提升至5级",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Equip Night Wyvern as a secondary pet",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "将暗夜翼龙装备为副宠",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Transform into Xiaoman - Summer Party to inherit her skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化小蛮-夏日派对后可继承其技能",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Transform into Azure Rabbit - Ali to inherit her skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化苍蓝萌兔-阿离后可继承其技能",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Transform into Cute Tiger - Xiaoxiao to inherit her skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化萌萌虎-筱筱后可继承其技能",
+    "source_occurrences_in_v155": 9
+  },
+  {
+    "english": "Transform into Azure Rabbit - Ashuo to inherit their skills",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "幻化蔚蓝潮兔-阿朔后可继承其技能",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Open a Secret Realm supply box once",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "开启一次秘境补给箱",
+    "source_occurrences_in_v155": 6
+  },
+  {
+    "english": "Reach Silver 1 in New Ranked",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "新排位赛达到白银1",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Reach Platinum 1 in New Ranked",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "新排位赛达到铂金1",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Reach Gold 1 in New Ranked",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "新排位赛达到黄金1",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Unlimited Firepower",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "无限火力",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 10%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升10%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 100%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升100%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 110%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升110%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 120%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升120%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 130%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升130%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 140%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升140%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 150%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升150%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 20%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升20%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 30%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升30%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 40%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升40%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 50%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升50%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 60%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升60%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 70%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升70%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 80%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升80%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Basic attack damage increased by 90%",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "普攻伤害提升90%",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Vermilion Bird's Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "朱雀庇佑",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Open the Tower Defense tab in the armory",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "查看仓库塔防页签",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Select a talent and spend Dragon Crystal to upgrade it",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "点击天赋消耗龙曜晶石即可升级",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Black Tortoise's Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "玄武庇佑",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "White Tiger's Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "白虎庇佑",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Complete 20 Growth Guide missions in total",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "累计完成20次成长指南任务",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Change any hero's skin 1 time",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "给任意英雄换肤1次",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Fuse 15 tactics",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚变15个战术",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Fuse 1 tactic",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚变1个战术",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Fuse 30 tactics",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚变30个战术",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Fuse 5 tactics",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "聚变5个战术",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "All of Lena's skill effects, with a slight increase to active skill damage",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "莱娜的所有技能效果，并略微提升主动技能伤害",
+    "source_occurrences_in_v155": 7
+  },
+  {
+    "english": "Equip a skill once",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "装备一次技能",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Equip any 1 talent skill",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "装备任意1个天赋技能",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Awaken Night Hatchling Dragon once",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒一次暗夜雏龙",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Awaken and max out all talents to unlock Divine Weapon Resonance",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "觉醒并升满全部天赋后解锁神兵共鸣",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Survive for value1 minutes during the season",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "赛季中存活value1分钟",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Deploy any 1 hero",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "部署任意1个英雄",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Defense state",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御状态",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Defense mastery",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "防御精通",
+    "source_occurrences_in_v155": 5
+  },
+  {
+    "english": "Azure Dragon's Blessing",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "青龙庇佑",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Claim skill card supplies",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取技能卡补给",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Claim Divine Weapon supplies （direct acquisition）",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取神兵补给（直接获取）",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Claim a Divine Weapon reward (direct acquisition)",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "领取神武奖励(直接获取)",
+    "source_occurrences_in_v155": 6
+  }
+]

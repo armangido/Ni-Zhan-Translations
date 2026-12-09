@@ -1,0 +1,548 @@
+[
+  {
+    "english": "-0.02;Normal damage percentage  level 1",
+    "exact_comment_source": "普通伤害百分比  1级",
+    "method": "curated_parameter_comment",
+    "source": "-0.02;普通伤害百分比  1级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-0.2;Firing speed",
+    "exact_comment_source": "射击速度",
+    "method": "curated_parameter_comment",
+    "source": "-0.2;射击速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-0.2;Non-weak-point damage percentage",
+    "exact_comment_source": "非弱点伤害百分比",
+    "method": "curated_parameter_comment",
+    "source": "-0.2;非弱点伤害百分比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-0.378;/// Second-stage movement speed",
+    "exact_comment_source": "/ 二段移速",
+    "method": "curated_parameter_comment",
+    "source": "-0.378;/// 二段移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-0.6;Talent 4 divine beast damage reduction",
+    "exact_comment_source": "天赋4神兽伤害降低",
+    "method": "curated_parameter_comment",
+    "source": "-0.6;天赋4神兽伤害降低",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-0.72;// V key movement speed",
+    "exact_comment_source": "V键移速",
+    "method": "curated_parameter_comment",
+    "source": "-0.72;// V键移速",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-1000; //Distance in front of the player pawn to spawn the waterspout",
+    "exact_comment_source": "玩家pawn向前生成水龙卷的距离",
+    "method": "curated_parameter_comment",
+    "source": "-1000; //玩家pawn向前生成水龙卷的距离",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-1000;//Z-axis value used to determine whether on the lower level",
+    "exact_comment_source": "用来判断是否在下层的z轴值",
+    "method": "curated_parameter_comment",
+    "source": "-1000;//用来判断是否在下层的z轴值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-100;Downward sword spawn position",
+    "exact_comment_source": "剑朝下出生位置",
+    "method": "curated_parameter_comment",
+    "source": "-100;剑朝下出生位置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-10922;First offset angle",
+    "exact_comment_source": "首个偏移角",
+    "method": "curated_parameter_comment",
+    "source": "-10922;首个偏移角",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-14900;//Spread height - high",
+    "exact_comment_source": "扩散高度 - 高",
+    "method": "curated_parameter_comment",
+    "source": "-14900;//扩散高度 - 高",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-14930;//Spread height - low",
+    "exact_comment_source": "扩散高度 - 低",
+    "method": "curated_parameter_comment",
+    "source": "-14930;//扩散高度 - 低",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-150.0;Minimum Power of Revenge",
+    "exact_comment_source": "复仇之力最小值",
+    "method": "curated_parameter_comment",
+    "source": "-150.0;复仇之力最小值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-15473;Initial angle, negative fires downward and positive upward",
+    "exact_comment_source": "初始角度,负值为向下发射，正值向上",
+    "method": "curated_parameter_comment",
+    "source": "-15473;初始角度,负值为向下发射，正值向上",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-18416.000000;Height 3 warning height",
+    "exact_comment_source": "高度3预警高度",
+    "method": "curated_parameter_comment",
+    "source": "-18416.000000;高度3预警高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-19448.000000;Height 2 warning height",
+    "exact_comment_source": "高度2预警高度",
+    "method": "curated_parameter_comment",
+    "source": "-19448.000000;高度2预警高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-20503.000000;Height 1 warning height",
+    "exact_comment_source": "高度1预警高度",
+    "method": "curated_parameter_comment",
+    "source": "-20503.000000;高度1预警高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-2;//Variable value 0 means outside the area and 1 means inside",
+    "exact_comment_source": "变动值 0为在区域外1为在区域内",
+    "method": "curated_parameter_comment",
+    "source": "-2;//变动值 0为在区域外1为在区域内",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-30;//Warning area common Z-axis offset",
+    "exact_comment_source": "警示区通用偏移Z轴",
+    "method": "curated_parameter_comment",
+    "source": "-30;//警示区通用偏移Z轴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-30;//Adjust warning area and stone crystal height",
+    "exact_comment_source": "调整警示区及石头水晶的高度",
+    "method": "curated_parameter_comment",
+    "source": "-30;//调整警示区及石头水晶的高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-40;Move Stargate-related elements downward",
+    "exact_comment_source": "星门相关整体下移",
+    "method": "curated_parameter_comment",
+    "source": "-40;星门相关整体下移",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-500;Grenade throw acceleration",
+    "exact_comment_source": "手雷投掷加速度值",
+    "method": "curated_parameter_comment",
+    "source": "-500;手雷投掷加速度值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-50;V skill laser device height",
+    "exact_comment_source": "V技能激光装置高度",
+    "method": "curated_parameter_comment",
+    "source": "-50;V技能激光装置高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-50;Surfing effect z-axis offset",
+    "exact_comment_source": "冲浪特效z轴偏移值",
+    "method": "curated_parameter_comment",
+    "source": "-50;冲浪特效z轴偏移值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-5160.000000;//Phase three platform height",
+    "exact_comment_source": "阶段三平台高度",
+    "method": "curated_parameter_comment",
+    "source": "-5160.000000;//阶段三平台高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-5490.000000;//Disc height",
+    "exact_comment_source": "圆盘高度",
+    "method": "curated_parameter_comment",
+    "source": "-5490.000000;//圆盘高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "-5750.000000;//Phase one platform height",
+    "exact_comment_source": "阶段一平台高度",
+    "method": "curated_parameter_comment",
+    "source": "-5750.000000;//阶段一平台高度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.000000;Piercing damage",
+    "exact_comment_source": "穿透伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.000000;穿透伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.0010;Slow applied to the player by water each time",
+    "exact_comment_source": "水每次给玩家施加的减速大小",
+    "method": "curated_parameter_comment",
+    "source": "0.0010;水每次给玩家施加的减速大小",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.001;Life-steal conversion ratio inside the electromagnetic field",
+    "exact_comment_source": "电磁领域下吸血转化比",
+    "method": "curated_parameter_comment",
+    "source": "0.001;电磁领域下吸血转化比",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.001;Recovery speed to maximum while moving",
+    "exact_comment_source": "移动回复至最大值速度",
+    "method": "curated_parameter_comment",
+    "source": "0.001;移动回复至最大值速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.002;Recovery speed to minimum while standing",
+    "exact_comment_source": "站立回复至最小值速度",
+    "method": "curated_parameter_comment",
+    "source": "0.002;站立回复至最小值速度",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005;                   Movement speed multiplier increase per stack",
+    "exact_comment_source": "每层增加移速倍率",
+    "method": "curated_parameter_comment",
+    "source": "0.005;                   每层增加移速倍率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.005;//Energy recovery ratio for scoped weak point hits",
+    "exact_comment_source": "开镜状态命中弱点恢复能量比率",
+    "method": "curated_parameter_comment",
+    "source": "0.005;//开镜状态命中弱点恢复能量比率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01; Companion spirit scale",
+    "exact_comment_source": "伴生灵缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.01; 伴生灵缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01; Wingman scale",
+    "exact_comment_source": "僚机缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.01; 僚机缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;//New additional damage increase",
+    "exact_comment_source": "新增额外增伤",
+    "method": "curated_parameter_comment",
+    "source": "0.01;//新增额外增伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;1% damage",
+    "exact_comment_source": "1%伤害",
+    "method": "curated_parameter_comment",
+    "source": "0.01;1%伤害",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Teleport delay duration",
+    "exact_comment_source": "传送延迟时长",
+    "method": "curated_parameter_comment",
+    "source": "0.01;传送延迟时长",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Helmet scale",
+    "exact_comment_source": "头盔缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.01;头盔缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Pet scale",
+    "exact_comment_source": "宠物缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.01;宠物缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Crossbow projectile damage frequency",
+    "exact_comment_source": "弩枪射弹伤害频率",
+    "method": "curated_parameter_comment",
+    "source": "0.01;弩枪射弹伤害频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Ring scale",
+    "exact_comment_source": "戒指缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.01;戒指缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Thrown weapon damage scale",
+    "exact_comment_source": "投掷武器伤害缩放",
+    "method": "curated_parameter_comment",
+    "source": "0.01;投掷武器伤害缩放",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Time required for the special triangle to activate the next point",
+    "exact_comment_source": "特殊三角形点亮下一个点所需时间",
+    "method": "curated_parameter_comment",
+    "source": "0.01;特殊三角形点亮下一个点所需时间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Player damage reduction against boss",
+    "exact_comment_source": "玩家对boss的减伤",
+    "method": "curated_parameter_comment",
+    "source": "0.01;玩家对boss的减伤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.01;Petrification chance",
+    "exact_comment_source": "石化概率",
+    "method": "curated_parameter_comment",
+    "source": "0.01;石化概率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02; Pistol movement speed bonus",
+    "exact_comment_source": "手枪的移动速度加成",
+    "method": "curated_parameter_comment",
+    "source": "0.02; 手枪的移动速度加成",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;//Damage hitbox size update frequency",
+    "exact_comment_source": "伤害盒大小更新频率",
+    "method": "curated_parameter_comment",
+    "source": "0.02;//伤害盒大小更新频率",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "0.02;Character damage increase per second",
+    "exact_comment_source": "人物每秒增伤数值",
+    "method": "curated_parameter_comment",
+    "source": "0.02;人物每秒增伤数值",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "750;//Energy required for weapon upgrade level three",
+    "exact_comment_source": "武器升级三级所需能量",
+    "method": "curated_parameter_comment",
+    "source": "750;//武器升级三级所需能量",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "750;Scene dragon and cloud spawn distance",
+    "exact_comment_source": "场景龙和云团生成距离",
+    "method": "curated_parameter_comment",
+    "source": "750;场景龙和云团生成距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "75;Detonation point distance in front of the player",
+    "exact_comment_source": "引爆点相对玩家身前的距离",
+    "method": "curated_parameter_comment",
+    "source": "75;引爆点相对玩家身前的距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "7;//Spawn interval cooldown",
+    "exact_comment_source": "生成间隔CD",
+    "method": "curated_parameter_comment",
+    "source": "7;//生成间隔CD",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "7;Camera backward movement speed",
+    "exact_comment_source": "摄像机后移速度",
+    "method": "curated_parameter_comment",
+    "source": "7;摄像机后移速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8.0;Enhanced egg damage duration",
+    "exact_comment_source": "强化虫卵伤害时长",
+    "method": "curated_parameter_comment",
+    "source": "8.0;强化虫卵伤害时长",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80000;Second-stage V melee basic attack damage",
+    "exact_comment_source": "二段V近战普攻伤害",
+    "method": "curated_parameter_comment",
+    "source": "80000;二段V近战普攻伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8000;PVE heavy attack damage",
+    "exact_comment_source": "PVE重击伤害",
+    "method": "curated_parameter_comment",
+    "source": "8000;PVE重击伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8000;Ray damage 8000",
+    "exact_comment_source": "射线伤害 8000",
+    "method": "curated_parameter_comment",
+    "source": "8000;射线伤害 8000",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;        // Damage range forward and backward distance",
+    "exact_comment_source": "伤害范围前后距离",
+    "method": "curated_parameter_comment",
+    "source": "800;        // 伤害范围前后距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;//Left-click enhanced projectile--speed",
+    "exact_comment_source": "左键强化射弹--速度",
+    "method": "curated_parameter_comment",
+    "source": "800;//左键强化射弹--速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;//Left-click secondary projectile--speed",
+    "exact_comment_source": "左键附属射弹--速度",
+    "method": "curated_parameter_comment",
+    "source": "800;//左键附属射弹--速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;//Maximum magnetic storm placement distance",
+    "exact_comment_source": "磁暴放置最大距离",
+    "method": "curated_parameter_comment",
+    "source": "800;//磁暴放置最大距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Maximum right-click egg placement distance",
+    "exact_comment_source": "右键虫卵最远放置距离",
+    "method": "curated_parameter_comment",
+    "source": "800;右键虫卵最远放置距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Left-click normal projectile--acceleration",
+    "exact_comment_source": "左键普通射弹--加速度",
+    "method": "curated_parameter_comment",
+    "source": "800;左键普通射弹--加速度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "800;Distance from player to soul impact orb spawn position",
+    "exact_comment_source": "灵魂冲击球体生成位置距离玩家的距离",
+    "method": "curated_parameter_comment",
+    "source": "800;灵魂冲击球体生成位置距离玩家的距离",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80;Dash path hitbox width",
+    "exact_comment_source": "冲刺路径盒宽",
+    "method": "curated_parameter_comment",
+    "source": "80;冲刺路径盒宽",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80;Icon x offset",
+    "exact_comment_source": "图标x偏移",
+    "method": "curated_parameter_comment",
+    "source": "80;图标x偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80;Projectile upward offset",
+    "exact_comment_source": "射弹向上偏移",
+    "method": "curated_parameter_comment",
+    "source": "80;射弹向上偏移",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "80;Wave width",
+    "exact_comment_source": "波宽",
+    "method": "curated_parameter_comment",
+    "source": "80;波宽",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8192;Maximum vertical pitch angle for right-click tracking projectile target search",
+    "exact_comment_source": "右键追踪弹寻敌最大上下俯仰角度",
+    "method": "curated_parameter_comment",
+    "source": "8192;右键追踪弹寻敌最大上下俯仰角度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8250;Enhanced egg damage",
+    "exact_comment_source": "强化虫卵伤害值",
+    "method": "curated_parameter_comment",
+    "source": "8250;强化虫卵伤害值",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "84;Maximum damage increase percentage 84%",
+    "exact_comment_source": "增加伤害上限百分比84%",
+    "method": "curated_parameter_comment",
+    "source": "84;增加伤害上限百分比84%",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "8;//Magnetic storm lifetime",
+    "exact_comment_source": "磁暴生命周期",
+    "method": "curated_parameter_comment",
+    "source": "8;//磁暴生命周期",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "90000;Energy cannon damage",
+    "exact_comment_source": "聚能炮的伤害",
+    "method": "curated_parameter_comment",
+    "source": "90000;聚能炮的伤害",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "90;Left and right straight punch attack angle",
+    "exact_comment_source": "左右直拳攻击角度",
+    "method": "curated_parameter_comment",
+    "source": "90;左右直拳攻击角度",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "999;//Override maximum ammunition recovery count",
+    "exact_comment_source": "子弹回复最大数目重写",
+    "method": "curated_parameter_comment",
+    "source": "999;//子弹回复最大数目重写",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "99;Energy deducted for the V key skill",
+    "exact_comment_source": "V键技能所需扣除能量值",
+    "method": "curated_parameter_comment",
+    "source": "99;V键技能所需扣除能量值",
+    "source_occurrences_in_v155": 2
+  }
+]

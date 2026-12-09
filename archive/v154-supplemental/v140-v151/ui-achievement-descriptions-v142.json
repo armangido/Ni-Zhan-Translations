@@ -1,0 +1,182 @@
+{
+  "version": 142,
+  "status": "offline_candidate_pending_client_visual_QA",
+  "remaining_source_rows": 161,
+  "files": [
+    {
+      "file": "TGAchievement.cht",
+      "sha256": "588034dad337a06fd1d0a1e4b2fe496e832e01d68c57e426a4c5273a7bc4ccba",
+      "encoding": "gb18030",
+      "entries": [
+        {
+          "line": 139,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10018_1",
+          "source": "全民排位中对敌的总伤害数达10，000",
+          "english": "Deal 10,000 total damage to enemies in Open Ranked."
+        },
+        {
+          "line": 142,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10018_2",
+          "source": "全民排位中对敌的总伤害数达100，000",
+          "english": "Deal 100,000 total damage to enemies in Open Ranked."
+        },
+        {
+          "line": 145,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10018_3",
+          "source": "全民排位中对敌的总伤害数达1，000，000",
+          "english": "Deal 1,000,000 total damage to enemies in Open Ranked."
+        },
+        {
+          "line": 151,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10020_0",
+          "source": "自己受到的有效伤害累积达500000（隐藏成就）",
+          "english": "Take 500,000 total effective damage. (Hidden achievement)"
+        },
+        {
+          "line": 214,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10032_0",
+          "source": "您累积获得了1000000GP",
+          "english": "Earn 1,000,000 GP in total."
+        },
+        {
+          "line": 217,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10034_0",
+          "source": "累积使用了1000次的喇叭喊话",
+          "english": "Send 1,000 megaphone messages in total."
+        },
+        {
+          "line": 220,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10035_0",
+          "source": "累积在战斗中使用了1000次的喷漆",
+          "english": "Use sprays 1,000 times in battle."
+        },
+        {
+          "line": 244,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10044_0",
+          "source": "累积在商城消费点券的数量达到50000",
+          "english": "Spend 50,000 shop credits in total."
+        },
+        {
+          "line": 343,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10089_0",
+          "source": "在爆破模式的胜利回合数累积达到5000次",
+          "english": "Win 5,000 rounds in Bomb Defusal."
+        },
+        {
+          "line": 352,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10092_0",
+          "source": "在爆破模式中一回合内在己方仅剩自己1人敌方有3人以上的情况下获得胜利",
+          "english": "Win a Bomb Defusal round as the last player on your team against at least three opponents."
+        },
+        {
+          "line": 358,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10094_0",
+          "source": "在歼灭模式的胜利回合数累积达到5000次",
+          "english": "Win 5,000 rounds in Elimination."
+        },
+        {
+          "line": 403,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10109_0",
+          "source": "在生存战任意难度的一局中达到300000得分",
+          "english": "Score 300,000 points in a single Survival match on any difficulty."
+        },
+        {
+          "line": 406,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10110_0",
+          "source": "在生存战的任意难度一局中用手枪获得50000得分",
+          "english": "Score 50,000 points with a pistol in a single Survival match on any difficulty."
+        },
+        {
+          "line": 409,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10111_0",
+          "source": "在生存战的任意难度一局中用近战武器获得30000得分",
+          "english": "Score 30,000 points with a melee weapon in a single Survival match on any difficulty."
+        },
+        {
+          "line": 421,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10115_0",
+          "source": "在生存战普通难度下在第六关前使所有的窗户都不会被怪物破坏",
+          "english": "On Normal in Survival, keep every window intact until Wave 6."
+        },
+        {
+          "line": 424,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10116_0",
+          "source": "在生存战的困难难度下在第五关前使所有的窗户都不会被怪物破坏",
+          "english": "On Hard in Survival, keep every window intact until Wave 5."
+        },
+        {
+          "line": 427,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10117_0",
+          "source": "在生存战的英雄难度下在第四关前使所有的窗户都不会被怪物破坏",
+          "english": "On Heroic in Survival, keep every window intact until Wave 4."
+        },
+        {
+          "line": 448,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10124_0",
+          "source": "在生存战中累积杀死了10000个塞伯格怪物",
+          "english": "Defeat 10,000 Cyborg enemies in Survival."
+        },
+        {
+          "line": 493,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10138_0",
+          "source": "在爆破战中当自己仅剩1滴血时获得单挑获胜（隐藏成就）",
+          "english": "Win a one-on-one fight in Bomb Defusal with only 1 HP left. (Hidden achievement)"
+        },
+        {
+          "line": 658,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10193_0",
+          "source": "在机甲战中操作机甲时保持血量在15000点以上并获得最终胜利，累积达成10次",
+          "english": "In Mech Battle, win while piloting a mech and keeping its HP above 15,000. Do this 10 times."
+        },
+        {
+          "line": 682,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10200_0",
+          "source": "在机甲战中使用人类连续对机甲造成10000点伤害而未阵亡",
+          "english": "As a human in Mech Battle, deal 10,000 damage to mechs without dying."
+        },
+        {
+          "line": 697,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10206_0",
+          "source": "在机甲战中使用吸附磁性雷一次同时炸死两名以上的机甲驾驶员",
+          "english": "In Mech Battle, use one sticky magnetic mine to eliminate at least two mech pilots at once."
+        },
+        {
+          "line": 700,
+          "section": "TGAchievementSystem",
+          "key": "AchiDescription_10207_0",
+          "source": "在机甲战中使用吸附磁性雷一次同时炸死三名以上的机甲驾驶员",
+          "english": "In Mech Battle, use one sticky magnetic mine to eliminate at least three mech pilots at once."
+        },
+        {
+          "line": 726,
+          "section": "TGAchievementSystem",
+          "key": "AchiName_10216_2",
+          "source": "五百人斩",
+          "english": "500 Eliminations"
+        }
+      ]
+    }
+  ]
+}

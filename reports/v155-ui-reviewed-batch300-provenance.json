@@ -1,0 +1,1563 @@
+[
+  {
+    "english": "AvatarRoom.ATD_mc.Cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.ATD_mc.Cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.ATD_mc.UpdateAndFinish_btn.Confirm Upgrade",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.ATD_mc.UpdateAndFinish_btn.确认升级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.ExpiredList_btn.Expired Items",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.ExpiredList_btn.过期道具",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.ItemList.BaoJian.Handbook",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.ItemList.BaoJian.图鉴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.RecordVideo_btn.Recording",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.RecordVideo_btn.录像",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.Talent_mc.Btn_ReSet.Reset Talents",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.Talent_mc.Btn_ReSet.天赋重置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.Talent_mc.Cancel_Btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.Talent_mc.Cancel_Btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.Talent_mc.Save_Btn.Save",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.Talent_mc.Save_Btn.保存",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.renderer0.confirmButton.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.renderer0.confirmButton.确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.renderer1.confirmButton.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.renderer1.confirmButton.确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.renderer2.confirmButton.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.renderer2.confirmButton.确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.renderer3.confirmButton.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.renderer3.confirmButton.确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.renderer4.confirmButton.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.renderer4.confirmButton.确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.renderer5.confirmButton.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.renderer5.confirmButton.确认",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "AvatarRoom.returnLobby_btn.Back",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "AvatarRoom.returnLobby_btn.返回",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.Achievement_btn.Achievements",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.Achievement_btn.成就",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.Activity_Btn.Events",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.Activity_Btn.活动",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "Background.Activity_Btn2.Daily Check-in",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.Activity_Btn2.签到",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.HappyMatch_btn.Happy Challenge",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.HappyMatch_btn.欢乐挑战赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.HappyMatch_btn1.Happy Challenge",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.HappyMatch_btn1.欢乐挑战赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.Lottery_btn.Shooting Range",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.Lottery_btn.靶场",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.Member_btn.Co-op Privileges",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.Member_btn.合作特权",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.MyMatch_btn.Public PK",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.MyMatch_btn.全民PK",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.MyMatch_btn.My Matches",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.MyMatch_btn.我的赛事",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.RankList_btn.Talents",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.RankList_btn.天赋",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.RankList_btn.Rankings",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.RankList_btn.排行",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.ShowCardButton.Cards",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.ShowCardButton.卡牌",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.SinglePersonGame_btn.Ranked Match",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.SinglePersonGame_btn.天梯赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.SinglePersonGame_btn1.Ranked Match",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.SinglePersonGame_btn1.天梯赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.StartMusicBtn.Turn Off Music",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.StartMusicBtn.关闭音乐",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.StopMusicBtn.Turn On Music",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.StopMusicBtn.开启音乐",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.TaskList_btn.Missions",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.TaskList_btn.任务",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.TaskList_btn.Benefits",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.TaskList_btn.福利",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.TeamGame_btn.Clan Match",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.TeamGame_btn.战队赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.TeamGame_btn1.Clan Match",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.TeamGame_btn1.战队赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.TeamRoom_Btn.Clan",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.TeamRoom_Btn.战队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.TechnologyTip_btn.Technical Test",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.TechnologyTip_btn.技术测试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.Technology_btn.Technical Test",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.Technology_btn.技术测试",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.TestBtn.Test Button",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.TestBtn.测试按钮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.avatarRoom_btn.Armory",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.avatarRoom_btn.仓库",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.gameQuit_btn.Exit Game",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.gameQuit_btn.退出游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.helphelp_btn.Help",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.helphelp_btn.帮帮",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.multiPlayerGame_btn.Standard Match",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.multiPlayerGame_btn.普通赛",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.newModeNotice_btn.Preview",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.newModeNotice_btn.预告",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.setting_btn.System Settings",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.setting_btn.系统设置",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Background.shopRoom_btn.Store",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Background.shopRoom_btn.商城",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "BuyTogether.Buy.Buy",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "BuyTogether.Buy.购买",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "BuyTogether.BuyCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "BuyTogether.BuyCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.BackgroundPanel.ADHandBookBtn.Handbook",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.BackgroundPanel.ADHandBookBtn.图鉴",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.BackgroundPanel.BtnInvite.Invite Teammates",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.BackgroundPanel.BtnInvite.邀请队员",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.BackgroundPanel.BtnQuitTeam.Leave Party",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.BackgroundPanel.BtnQuitTeam.退出小队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.BackgroundPanel.BtnReadyMatch.Ready",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.BackgroundPanel.BtnReadyMatch.准备",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.BackgroundPanel.BtnStartMatch.Start Matchmaking",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.BackgroundPanel.BtnStartMatch.开始匹配",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.BackgroundPanel.OlderNewerSystemBtn.Mentor Training",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.BackgroundPanel.OlderNewerSystemBtn.师徒训练",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.BagSkillPanel.btnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.BagSkillPanel.btnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.BagSkillPanel.btnOk.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.BagSkillPanel.btnOk.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.Bio3NaturePanel.btnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.Bio3NaturePanel.btnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.Bio3NaturePanel.btnOk.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.Bio3NaturePanel.btnOk.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.DropMeun_mc.Menu_Invite.Enable PVE Skill Tips",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.DropMeun_mc.Menu_Invite.开启PVE技能提示",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.DropMeun_mc.Menu_LastResult.Previous Match Results",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.DropMeun_mc.Menu_LastResult.上局战绩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.DropMeun_mc.Menu_Talent.Enable Talent Skill Tips",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.DropMeun_mc.Menu_Talent.开启天赋技能提示",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.TalentSkillPanel.btnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.TalentSkillPanel.btnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.TalentSkillPanel.btnOk.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.TalentSkillPanel.btnOk.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.roomAndChannel.EnterChannel_btn.Enter",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.roomAndChannel.EnterChannel_btn.进入",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ChannelList.roomAndChannel.Update_btn.Refresh",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ChannelList.roomAndChannel.Update_btn.刷新",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "CityChat.WhisperPanel.SendButton.Send",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "CityChat.WhisperPanel.SendButton.发送",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "CityChat.chatPanel.btnSend.Send",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "CityChat.chatPanel.btnSend.发送",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complaint.Cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Complaint.Cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Complaint.Confirm_btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Complaint.Confirm_btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "EncryptionBox.EncryptionBoxPanel.CloseBtn.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "EncryptionBox.EncryptionBoxPanel.CloseBtn.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "FriendWhisper.Whisper.Cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "FriendWhisper.Whisper.Cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "FriendWhisper.Whisper.Confirm_btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "FriendWhisper.Whisper.Confirm_btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "GiveSingle.gift_mc.cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "GiveSingle.gift_mc.cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "GiveSingle.gift_mc.confirm_btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "GiveSingle.gift_mc.confirm_btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "KickPlayerInGame.KickReasonPanel.KickCancelBtn.Cancel Vote",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "KickPlayerInGame.KickReasonPanel.KickCancelBtn.取消投票",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "KickPlayerInGame.KickReasonPanel.KickConfirmBtn.Vote",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "KickPlayerInGame.KickReasonPanel.KickConfirmBtn.投票",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LittleShopRoom.LittleShopPanel.BtnPlayMovie.Play Video",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LittleShopRoom.LittleShopPanel.BtnPlayMovie.播放视频",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LittleShopRoom.LittleShopPanel.BtnStopMovie.Stop Video",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LittleShopRoom.LittleShopPanel.BtnStopMovie.停止视频",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LoginLobby_MMCity.MenuMC.ChangeAvatar_btn.Change Outfit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LoginLobby_MMCity.MenuMC.ChangeAvatar_btn.换装",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LoginLobby_MMCity.MenuMC.Pray_btn.Pray",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LoginLobby_MMCity.MenuMC.Pray_btn.祈福",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LoginLobby_MMCity.MenuMC.StopMusicBtn.Turn On Music",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LoginLobby_MMCity.MenuMC.StopMusicBtn.开启音乐",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LoginLobby_MMCity.MenuMC.Task_btn.Missions",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LoginLobby_MMCity.MenuMC.Task_btn.任务",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LotteryUI.LotteryPanel.BuyBullet_A.Type A Bundle",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LotteryUI.LotteryPanel.BuyBullet_A.A型礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LotteryUI.LotteryPanel.BuyBullet_B.Type B Bundle",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LotteryUI.LotteryPanel.BuyBullet_B.B型礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LotteryUI.LotteryPanel.BuyBullet_C.Type C Bundle",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LotteryUI.LotteryPanel.BuyBullet_C.C型礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LotteryUI.LotteryPanel.BuyBullet_D.Type D Bundle",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LotteryUI.LotteryPanel.BuyBullet_D.D型礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LotteryUI.LotteryPanel.BuyBullet_E.Type E Bundle",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LotteryUI.LotteryPanel.BuyBullet_E.E型礼包",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "LotteryUI.LotteryPanel.Fire_btn.Ready to Fire",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "LotteryUI.LotteryPanel.Fire_btn.准备发射",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MessageBag.Panel.btnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MessageBag.Panel.btnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MessageBag.Panel.btnOk.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MessageBag.Panel.btnOk.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ModeChange.RootBtnPanel.Game_ChannelBtn.Custom Room",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ModeChange.RootBtnPanel.Game_ChannelBtn.自建房间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ModeChange.RootBtnPanel.Game_GuideBtn.Matchmaking Mode",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ModeChange.RootBtnPanel.Game_GuideBtn.匹配模式",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ModeChange.RootBtnPanel.Game_TeamBtn.Clan Room",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ModeChange.RootBtnPanel.Game_TeamBtn.战队房间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ModeGuide.AGAINST_ITEM.Btn_QuickGame.Quick Start",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ModeGuide.AGAINST_ITEM.Btn_QuickGame.快速开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ModeGuide.PVE_ITEM.Btn_QuickGame.Start Game",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ModeGuide.PVE_ITEM.Btn_QuickGame.开始游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ModeGuide.PVE_ITEM.Btn_QuickGame.Quick Start",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ModeGuide.PVE_ITEM.Btn_QuickGame.快速开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ModeGuide.PVP_ITEM.Btn_QuickGame.Start Game",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ModeGuide.PVP_ITEM.Btn_QuickGame.开始游戏",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ModeGuide.PVP_ITEM.Btn_QuickGame.Quick Start",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ModeGuide.PVP_ITEM.Btn_QuickGame.快速开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MultiPlayerRoom.ChangeFightModel_btn.Battle Mode",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MultiPlayerRoom.ChangeFightModel_btn.战斗模式",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MultiPlayerRoom.ChangeWatchModel_btn.Battle Mode",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MultiPlayerRoom.ChangeWatchModel_btn.战斗模式",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MultiPlayerRoom.CloseRedNameTip_btn.Battle Mode",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MultiPlayerRoom.CloseRedNameTip_btn.战斗模式",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MultiPlayerRoom.InviteFriend_btn.Invite Player",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MultiPlayerRoom.InviteFriend_btn.邀请玩家",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MultiPlayerRoom.MoreWatcher_btn.Mass Spectating",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MultiPlayerRoom.MoreWatcher_btn.万人观战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MultiPlayerRoom.ScoreBoard_Btn.Match History",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MultiPlayerRoom.ScoreBoard_Btn.战绩回顾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "MultiPlayerRoom.kickPlayer_btn.Kick Player",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "MultiPlayerRoom.kickPlayer_btn.踢出玩家",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.Commend_mc.btnNewPVE.Start Now",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.Commend_mc.btnNewPVE.立即开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.Commend_mc.btnNewTeam.Start Now",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.Commend_mc.btnNewTeam.立即开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.NewGuidePanel_mc.btn_Quit.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.NewGuidePanel_mc.btn_Quit.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.NewGuidePanel_mc.btn_Test1.Scene 1",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.NewGuidePanel_mc.btn_Test1.场景1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.NewGuidePanel_mc.btn_Test2.Scene 2",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.NewGuidePanel_mc.btn_Test2.场景2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.NewGuidePanel_mc.btn_Test3.Scene 3",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.NewGuidePanel_mc.btn_Test3.场景3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.NewGuidePanel_mc.btn_Test4.Scene Sequence",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.NewGuidePanel_mc.btn_Test4.场景串",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.NewGuide_mc.btn_BaseOP.Start Now",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.NewGuide_mc.btn_BaseOP.立即开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.NewGuide_mc.btn_CMOP.Start Now",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.NewGuide_mc.btn_CMOP.立即开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "NewGuide.NewGuide_mc.btn_ZOMBIE.Start Now",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "NewGuide.NewGuide_mc.btn_ZOMBIE.立即开始",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "OptionalMode.OptionalPanel.btnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "OptionalMode.OptionalPanel.btnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "OptionalMode.OptionalPanel.btnOk.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "OptionalMode.OptionalPanel.btnOk.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.CARD_ITEM1.ConvertBtn.Redeem",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.CARD_ITEM1.ConvertBtn.兑换",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.CARD_ITEM2.ConvertBtn.Redeem",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.CARD_ITEM2.ConvertBtn.兑换",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.CARD_ITEM3.ConvertBtn.Redeem",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.CARD_ITEM3.ConvertBtn.兑换",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.CARD_ITEM4.ConvertBtn.Redeem",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.CARD_ITEM4.ConvertBtn.兑换",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.CARD_ITEM5.ConvertBtn.Redeem",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.CARD_ITEM5.ConvertBtn.兑换",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.PVEEncouragement_mc.btnClose.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.PVEEncouragement_mc.btnClose.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.PVEEncouragement_mc.btnInroduce.Rules",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.PVEEncouragement_mc.btnInroduce.规则说明",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.PVEGetScore_mc.PVE1.Survival",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.PVEGetScore_mc.PVE1.生存战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.PVEGetScore_mc.PVE2.Defense",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.PVEGetScore_mc.PVE2.保卫战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.PVEGetScore_mc.PVE3.Suppression",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.PVEGetScore_mc.PVE3.围剿战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.PVEGetScore_mc.PVE4.Tower Defense",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.PVEGetScore_mc.PVE4.塔防战",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.PVEGetScore_mc.PVE5.Endless Tower Defense",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.PVEGetScore_mc.PVE5.无尽塔防",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.TabFinishBtn.Clear Rewards",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.TabFinishBtn.通关奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.TabGetScoreBtn.Score Rewards",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.TabGetScoreBtn.得分奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.instance7313.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.instance7313.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.instance7360.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.instance7360.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.instance7364.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.instance7364.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.instance7380.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.instance7380.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.instance7614.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.instance7614.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.instance7854.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.instance7854.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.renderer0.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.renderer0.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.renderer1.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.renderer1.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.renderer2.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.renderer2.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PVEEncouragement.renderer3.btnRight.Exit",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PVEEncouragement.renderer3.btnRight.退出",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropProcessMovie.DecomposeMC.Cancel_Btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropProcessMovie.DecomposeMC.Cancel_Btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropProcessMovie.DecomposeMC.Confirm_Btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropProcessMovie.DecomposeMC.Confirm_Btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropProcessMovie.HeadTitleMC.partTipBtn.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropProcessMovie.HeadTitleMC.partTipBtn.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropProcessMovie.ProficientPanel.ProficientTipBtn.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropProcessMovie.ProficientPanel.ProficientTipBtn.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropProcessMovie.SyntheticMC.CancelBtn.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropProcessMovie.SyntheticMC.CancelBtn.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropProcessMovie.SyntheticMC.DirectMakeTipBtn.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropProcessMovie.SyntheticMC.DirectMakeTipBtn.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropProcessMovie.SyntheticMC.PayMakeTipBtn.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropProcessMovie.SyntheticMC.PayMakeTipBtn.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropProcessMovie.SyntheticMC.ProficientTipBtn.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropProcessMovie.SyntheticMC.ProficientTipBtn.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropShiftMovie.PropShiftPanel.Cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropShiftMovie.PropShiftPanel.Cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "PropShiftMovie.PropShiftPanel.Confirm_btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "PropShiftMovie.PropShiftPanel.Confirm_btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "QTalkMaskPanel.Cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "QTalkMaskPanel.Cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "QTalkMaskPanel.Confirm_btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "QTalkMaskPanel.Confirm_btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "RankList.List_mc.GetAward_btn.Claim Reward",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "RankList.List_mc.GetAward_btn.领取奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "RecommandWeapon.CancelButton1.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "RecommandWeapon.CancelButton1.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "RoomList.TeamRoomListMC.UpdateBtn_My.Refresh",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "RoomList.TeamRoomListMC.UpdateBtn_My.刷新",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "RoomList.roomAndChannel.createRoom_btn.Create Room",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "RoomList.roomAndChannel.createRoom_btn.创建房间",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Scoreboard.Talking_mc.SendButton.Send",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Scoreboard.Talking_mc.SendButton.发送",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SecondPassword.ChangeSettings.BtnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SecondPassword.ChangeSettings.BtnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SecondPassword.ChangeSettings.BtnOK.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SecondPassword.ChangeSettings.BtnOK.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SecondPassword.ModifyPasswordInput.BtnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SecondPassword.ModifyPasswordInput.BtnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SecondPassword.ModifyPasswordInput.BtnOK.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SecondPassword.ModifyPasswordInput.BtnOK.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SecondPassword.PasswordInputvalidation.BtnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SecondPassword.PasswordInputvalidation.BtnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SecondPassword.PasswordInputvalidation.BtnOK.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SecondPassword.PasswordInputvalidation.BtnOK.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SecondPassword.SecondPasswordInput.BtnCancel.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SecondPassword.SecondPasswordInput.BtnCancel.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SecondPassword.SecondPasswordInput.BtnOK.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SecondPassword.SecondPasswordInput.BtnOK.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shield.Cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Shield.Cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shield.Confirm_btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "Shield.Confirm_btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "ShopRoom.RightTag.Menu1.Home",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ShopRoom.RightTag.Menu1.首页",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "ShopRoom.RightTag.Menu2.Weapons",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ShopRoom.RightTag.Menu2.武器",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "ShopRoom.RightTag.Menu3.Characters",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ShopRoom.RightTag.Menu3.角色",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "ShopRoom.RightTag.Menu4.Items",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ShopRoom.RightTag.Menu4.道具",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "ShopRoom.RightTag.Menu5.Clan",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ShopRoom.RightTag.Menu5.战队",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "ShopRoom.RightTag.Menu6.Not for Sale",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ShopRoom.RightTag.Menu6.非卖品",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "ShopRoom.RightTag.Menu7.Sets",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ShopRoom.RightTag.Menu7.套装",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "ShopRoom.RightTag.Menu8.Monthly Voucher",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "ShopRoom.RightTag.Menu8.月券",
+    "source_occurrences_in_v155": 2
+  },
+  {
+    "english": "SpectatorHUD.Player0.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player0.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player1.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player1.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player10.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player10.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player11.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player11.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player12.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player12.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player13.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player13.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player14.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player14.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player15.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player15.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player2.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player2.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player3.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player3.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player4.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player4.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player5.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player5.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player6.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player6.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player7.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player7.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player8.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player8.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SpectatorHUD.Player9.PlayerName.First Player Name",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "SpectatorHUD.Player9.PlayerName.第一个玩家的名字",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamDonateFund.btnCancel.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamDonateFund.btnCancel.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamMatch.GlobleMC.ScoreReviewBtn.Match History",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamMatch.GlobleMC.ScoreReviewBtn.战绩回顾",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamMatch.GlobleMC.TMDescriptionBtn.Clan Match Guide",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamMatch.GlobleMC.TMDescriptionBtn.战队赛说明",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.ChangePostPanel.Cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.ChangePostPanel.Cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.ChangePostPanel.Confirm_btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.ChangePostPanel.Confirm_btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.JoinTeamPanel.NextPage_btn.Next Page",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.JoinTeamPanel.NextPage_btn.下一页",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.JoinTeamPanel.PrePage_btn.Previous Page",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.JoinTeamPanel.PrePage_btn.上一页",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.MyTeamMatchMC.NextPage_btn.Next Page",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.MyTeamMatchMC.NextPage_btn.下一页",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.MyTeamMatchMC.PrePage_btn.Previous Page",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.MyTeamMatchMC.PrePage_btn.上一页",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.MyTeamMemberMC.FindSelf_btn.View Self",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.MyTeamMemberMC.FindSelf_btn.查看自己",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.MyTeamPanel.Dissolve_btn.Disband Clan",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.MyTeamPanel.Dissolve_btn.解散战队",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.MyTeamPanel.EnterTeamQTalk_btn.Clan Voice Chat",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.MyTeamPanel.EnterTeamQTalk_btn.战队语音",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.MyTeamPanel.GetReputitionDes_btn.How to Earn Reputation",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.MyTeamPanel.GetReputitionDes_btn.如何获得声望",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.MyTeamPanel.ReputationInfoList_btn.Reputation List",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.MyTeamPanel.ReputationInfoList_btn.声望清单",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.MyTeamPanel.TeamHelp_btn.Clan Help",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.MyTeamPanel.TeamHelp_btn.战队帮助",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.NamePanel.Confirm_btn.Create",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.NamePanel.Confirm_btn.创建",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.OnExpansionTeam_Panel.Cancel_btn.Cancel",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.OnExpansionTeam_Panel.Cancel_btn.取消",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.OnExpansionTeam_Panel.Confirm_btn.Confirm",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.OnExpansionTeam_Panel.Confirm_btn.确定",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.PageMC.NextPage_btn.Next Page",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.PageMC.NextPage_btn.下一页",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.PageMC.PrePage_btn.Previous Page",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.PageMC.PrePage_btn.上一页",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.WareHouseManagePanel.ChangeNameButton_0.Rename",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.WareHouseManagePanel.ChangeNameButton_0.改名",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.WareHouseManagePanel.ChangeNameButton_1.Rename",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.WareHouseManagePanel.ChangeNameButton_1.改名",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.WareHouseManagePanel.ChangeNameButton_2.Rename",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.WareHouseManagePanel.ChangeNameButton_2.改名",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.WareHouseManagePanel.ChangeNameButton_3.Rename",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.WareHouseManagePanel.ChangeNameButton_3.改名",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "TeamRoom.WareHouseManagePanel.DrawDropMenuConfirmButton.Confirm Submission",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "TeamRoom.WareHouseManagePanel.DrawDropMenuConfirmButton.确认提交",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "WebWindow.WindowsPanel.Cancel_btn.Close",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "WebWindow.WindowsPanel.Cancel_btn.关闭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "chat.AchievementPanel.GotoDetail.My Details",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "chat.AchievementPanel.GotoDetail.我的详情",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "chat.WhisperPanel.CloseButton.Send",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "chat.WhisperPanel.CloseButton.发送",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "chat.WhisperPanel.SendButton.Send",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "chat.WhisperPanel.SendButton.发送",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "chat.chatPanel.btnSend.Send",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "chat.chatPanel.btnSend.发送",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "roleInformation.RoleInfoPanel.ComplaintListBtn.Complaint List",
+    "method": "manual_exact_phrase",
+    "priority": "ui_config",
+    "source": "roleInformation.RoleInfoPanel.ComplaintListBtn.投诉清单",
+    "source_occurrences_in_v155": 1
+  }
+]
