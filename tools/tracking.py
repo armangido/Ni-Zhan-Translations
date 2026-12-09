@@ -60,9 +60,15 @@ def _hash_all(paths, tr, cache, workers, progress):
     return out
 
 
-def status(root, manifest, install_log_dir, tr, cache=None, workers=None, progress=False):
-    """Classify every tracked client file against the scanned manifest."""
+def status(root, manifest, install_log_dir, tr, cache=None, workers=None, progress=False,
+           baseline=None, save_baseline=False):
+    """Classify every tracked client file against the scanned manifest.
+
+    baseline: {rel: sha256} for .u/.upk packages saved by an earlier run.
+    save_baseline: record the current package hashes into baseline (in place).
+    """
     cache = {} if cache is None else cache
+    baseline = {} if baseline is None else baseline
     ours = installed_hashes(install_log_dir, tr)
     files = {}
     known = manifest["files"]
@@ -87,8 +93,19 @@ def status(root, manifest, install_log_dir, tr, cache=None, workers=None, progre
             files[rel] = "ours-installed"
         else:
             files[rel] = "changed-by-game"
+    if save_baseline:
+        baseline.clear()
+        baseline.update({rel: hashes[path] for rel, path in extra.items()})
     for rel, path in extra.items():
-        files[rel] = "ours-installed" if hashes[path] in ours.get(rel, ()) else "new"
+        current = hashes[path]
+        if rel in baseline:
+            files[rel] = "unchanged" if current == baseline[rel] else (
+                "ours-installed" if current in ours.get(rel, ()) else "changed-by-game")
+        else:
+            files[rel] = "ours-installed" if current in ours.get(rel, ()) else "new"
+    for rel in baseline:
+        if rel not in extra and rel not in files:
+            files[rel] = "missing"
     counts = {}
     for state in files.values():
         counts[state] = counts.get(state, 0) + 1

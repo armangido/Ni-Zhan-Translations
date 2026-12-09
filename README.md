@@ -554,6 +554,11 @@ Copy `tools/new_batch_template.json` to `translations/<version>/incoming/<batch>
     python tools/nzqq_tr.py history --backup-root BACKUPS [--game-dir D]
     python tools/nzqq_tr.py uninstall --game-dir D --backup-root BACKUPS [--stamp S] [--apply]
 
+Hashing is parallel (`--workers N`) and cached in `local/hash-cache-<version>.json` by size and
+modification time, so later runs only re-read changed files. Run once with `--save-baseline` to
+record every `.u`/`.upk` hash in `local/packages-baseline-<version>.json`; afterwards packages are
+reported as unchanged, changed-by-game, missing or new against that baseline.
+
 `status` is read-only and reports each file as unchanged, changed-by-game, ours-installed, new or missing (`.u`/`.upk` under CookedPC are tracked, never modified; files absent from the scanned manifest show as new, so rescan after a client update). `source-diff` lists added, removed and changed source strings between two extract/catalog exports, so only those enter review. `install` and `uninstall` are dry runs unless `--apply`. Install requires every target to match the manifest original (or an earlier install of ours), keeps originals and `install-log.json` under `BACKUPS/<UTC stamp>/` (outside the game dir), verifies written hashes and rolls back on failure. Uninstall restores a file only if it still has the installed hash and reports files the game has since patched.
 
 ## Scanning packages and movies for Chinese text

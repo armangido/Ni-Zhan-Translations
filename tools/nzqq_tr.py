@@ -1964,6 +1964,8 @@ def main():
     q.add_argument("--workers",type=int,help="parallel hashing threads (default min(8,cpus))")
     q.add_argument("--cache",type=Path,help="hash cache file (default local/hash-cache-<version>.json)")
     q.add_argument("--no-cache",action="store_true")
+    q.add_argument("--baseline",type=Path,help="package (.u/.upk) baseline file (default local/packages-baseline-<version>.json)")
+    q.add_argument("--save-baseline",action="store_true",help="record current .u/.upk hashes as the baseline")
     q=sub.add_parser("install",help="Install a packed private F4 package into a real client (dry run unless --apply)")
     q.add_argument("--game-dir",type=Path,required=True)
     q.add_argument("--version",required=True)
@@ -2208,7 +2210,14 @@ def main():
         if cache_path and cache_path.resolve().is_relative_to(root): raise ValueError("cache must be outside game dir")
         cache=load(cache_path) if cache_path and cache_path.is_file() else {}
         try:
-            result=tracking.status(root,m,args.install_log,sys.modules[__name__],cache=cache,workers=args.workers,progress=sys.stderr.isatty())
+            bpath=args.baseline or ROOT/"local"/("packages-baseline-"+args.version+".json")
+            if bpath.resolve().is_relative_to(root): raise ValueError("baseline must be outside game dir")
+            bdoc=load(bpath) if bpath.is_file() else {"version":args.version,"files":{}}
+            if bdoc.get("version")!=args.version: raise ValueError("baseline version mismatch")
+            result=tracking.status(root,m,args.install_log,sys.modules[__name__],cache=cache,workers=args.workers,progress=sys.stderr.isatty(),baseline=bdoc["files"],save_baseline=args.save_baseline)
+            if args.save_baseline:
+                save(bpath,bdoc)
+                print("saved baseline: %d packages -> %s"%(len(bdoc["files"]),bpath),file=sys.stderr)
         finally:
             if cache_path: save(cache_path,cache)
         if args.output:
