@@ -1320,6 +1320,20 @@
     {
       "active_glossary": true,
       "context": {
+        "attribute": "ExchangeItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 295,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Ice Spirit Gracie",
+      "source": "冰之精灵格蕾西",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
         "attribute": "CardName",
         "file": "Config/DefaultMainCityCardLibrary.ini",
         "key": "CommonCardInfoArray",
@@ -1431,6 +1445,20 @@
     {
       "active_glossary": true,
       "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 77,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Gilded Cannon",
+      "source": "加农炮鎏金",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
         "attribute": "EpicSetEntryName",
         "file": "Config/DefaultEpicSetSystem.ini",
         "key": "EpicSetEntryConfig",
@@ -1440,6 +1468,48 @@
       },
       "english": "Harmony",
       "source": "协韵",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 81,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Gilded Twin Blades",
+      "source": "双刀鎏金",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3151,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Dual-Trait Chip One",
+      "source": "双词条芯片一",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3152,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Dual-Trait Chip Two",
+      "source": "双词条芯片二",
       "status": "accepted, no validated writer identified for this structured field"
     },
     {
@@ -1743,6 +1813,20 @@
       "english": "Great Dragon's Nine Sons - Passive Damage Bonus",
       "source": "大龙生九子被动增伤",
       "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 576,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Heavenly King",
+      "source": "天王",
+      "status": "accepted, no validated writer identified for this structured field"
     },
     {
       "active_glossary": true,
@@ -2554,6 +2638,20 @@
       "english": "New Chip Four",
       "source": "新增芯片四",
       "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 523,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "New Hero Form",
+      "source": "新增英雄体",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
     },
     {
       "active_glossary": true,

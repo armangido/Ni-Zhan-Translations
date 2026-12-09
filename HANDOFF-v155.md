@@ -3,12 +3,12 @@
 ## Current checkpoint — 9 December 2026
 
 The branch is `translation/v155-remaining-1176`; draft PR #47 targets
-`translation/v155-framework`. The original queue has **18,795 accepted / 962
+`translation/v155-framework`. The original queue has **18,802 accepted / 955
 remaining**. Every one of the original 1,176 outstanding sources was reviewed:
-214 are active, 53 more are accepted without a validated writer, and 909 are
+221 are active, 53 more are accepted without a validated writer, and 902 are
 held, including 40 strict-format holds. The coverage tool counts the 53
-report-only pairs among the 962 remaining. See
-`reports/v155-review-batch854-coverage.json` and the consolidated
+report-only pairs among the 955 remaining. See
+`reports/v155-review-batch855-coverage.json` and the consolidated
 `reports/v155-remaining-holds-20261209.md`. Fifteen possible personal handles
 are represented there by SHA-256 and remain unchanged.
 

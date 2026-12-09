@@ -1,0 +1,51 @@
+[
+  {
+    "english": "Ice Spirit Gracie",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "冰之精灵格蕾西",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gilded Cannon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "加农炮鎏金",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Gilded Twin Blades",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "双刀鎏金",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dual-Trait Chip One",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "双词条芯片一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Dual-Trait Chip Two",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "双词条芯片二",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Heavenly King",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "天王",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "New Hero Form",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "新增英雄体",
+    "source_occurrences_in_v155": 1
+  }
+]
