@@ -1945,6 +1945,16 @@ def current_numeric_reviews(glossary, rows, corrections):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     sub=p.add_subparsers(dest="cmd",required=True)
+    q=sub.add_parser("status",help="Read-only: classify client files against the scanned manifest")
+    q.add_argument("--game-dir",type=Path,required=True)
+    q.add_argument("--version",required=True)
+    q.add_argument("--manifest",type=Path)
+    q.add_argument("--install-log",type=Path,help="backup root holding <stamp>/install-log.json")
+    q.add_argument("--output",type=Path,help="optional full per-file JSON report (outside the game dir)")
+    q=sub.add_parser("source-diff",help="Compare two extract/catalog exports")
+    q.add_argument("--old",type=Path,required=True)
+    q.add_argument("--new",type=Path,required=True)
+    q.add_argument("--output",type=Path,required=True)
     for cmd in ("scan","verify","extract","diff","stage","apply","restore"):
         q=sub.add_parser(cmd)
         q.add_argument("--game-dir",type=Path,required=True)
@@ -2114,6 +2124,27 @@ def main():
     q.add_argument("--version",required=True)
     q.add_argument("--todo-only",action="store_true")
     args=p.parse_args()
+    if args.cmd=="source-diff":
+        import tracking
+        result=tracking.source_diff(load(args.old),load(args.new))
+        save(args.output,result)
+        print(json.dumps(result["counts"]))
+        return 0
+    if args.cmd=="status":
+        import tracking
+        manifest_path(args.version)
+        root=args.game_dir.resolve()
+        if not root.is_dir(): raise ValueError("source directory missing")
+        m=load(args.manifest or manifest_path(args.version))
+        if args.version!=m["version"]: raise ValueError("version mismatch")
+        result=tracking.status(root,m,args.install_log,sys.modules[__name__])
+        if args.output:
+            if args.output.resolve().is_relative_to(root): raise ValueError("output must be outside game dir")
+            save(args.output,result)
+        print(json.dumps(result["counts"]))
+        for rel,state in result["files"].items():
+            if state!="unchanged": print(state,rel)
+        return 0
     if args.cmd=="catalog":
         from formats import catalog
         import bind_candidates
