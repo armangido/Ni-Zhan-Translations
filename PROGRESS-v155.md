@@ -1362,3 +1362,9 @@ In five hash-verified v155 UI packages, an on-host research audit found 374 SwfM
 - Catalog tests passed (15/15). The full suite ran 163 tests with one failure: `test_full_machine_draft_delivered_but_not_active_glossary` enumerates reviewed batches only through 833 and does not recognize batch 834. Resolve this test maintenance issue before claiming a passing suite or pushing the final result. No client files were changed.
 
 The offline test now recognizes later UI review batches only when their provenance and summary agree with the reviewed mappings; the 14 offline tests pass. A complete suite rerun is still required.
+
+
+## Batches 835–841 — partial review
+
+- Batches 834–841 considered 320 original queue sources: 10 accepted and 310 held. The coverage is **18,591 accepted / 1,166 remaining**; 856 of those remain unreviewed, including all 72 strict-format holds. See `reports/v155-remaining-holds-20261209.md` for reviewed holds. The next unreviewed entry follows the final batch 841 hold in original queue order.
+- Nine accepted reward names reuse the existing Holy Light and Holy Punishment item terminology. Map-name differences and Loading/Thirst/Domain Collapse remain unresolved; no overall reconciliation is claimed. No client files were modified. Full suite: **163 tests passed**.

@@ -3,12 +3,12 @@
 ## Current checkpoint — 30 November 2026
 
 The current branch is `translation/v155-remaining-1176`; the latest checkpoint is
-batch 834 (partial review; offline test updated to validate subsequent reviewed batch provenance). The design and step list below are the original
+batch 841 (partial review; offline test validates later reviewed batch provenance). The design and step list below are the original
 27 November handoff, not the current progress. Read `PROGRESS-v155.md` from
 its end and the current-status section of `README.md` before continuing.
 
-- The original review queue has 18,582 accepted sources and 1,175 remaining,
-  including 72 strict-format holds. Context-specific structured-field reviews
+- The original review queue has 18,591 accepted sources and 1,166 remaining,
+  including 72 strict-format holds. Batches 834–841 examined 320 sources: 10 accepted and 310 held; 856 sources remain unreviewed, including the strict-format holds. Context-specific structured-field reviews
   are additional work and do not necessarily change that queue count.
 - The latest verified private, uninstalled package is
   `local/v155-f4-private-packed-batch833-20261130/`. It contains 229 TGame and

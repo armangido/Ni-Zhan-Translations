@@ -1,0 +1,337 @@
+# v155 reviewed remaining holds — 9 December 2026
+
+This report combines the 310 holds from batches 834–841. It does not list the 856 remaining unreviewed sources, including 72 strict-format holds; those still need individual review.
+
+## Batch 834
+
+- `0上线了` — `Localization/CHT/TGameGfxUI.cht [GfxMovie_ChatBase] FriendOnlineMessageStringPart2`: The leading 0 and concatenation boundaries need runtime formatting evidence before translating this fragment.
+- `0下线了` — `Localization/CHT/TGameGfxUI.cht [GfxMovie_ChatBase] FriendOnlineMessageStringPart3`: The leading 0 and concatenation boundaries need runtime formatting evidence before translating this fragment.
+- `0您的好友` — `Localization/CHT/TGameGfxUI.cht [GfxMovie_ChatBase] FriendOnlineMessageStringPart1`: The leading 0 and concatenation boundaries need runtime formatting evidence before translating this fragment.
+- `0您的队友` — `Localization/CHT/TGameGfxUI.cht [GfxMovie_ChatBase] TeammateOnlineMessageStringPart1`: The leading 0 and concatenation boundaries need runtime formatting evidence before translating this fragment.
+- `""智慧"翼龙战斧"` — `Localization/CHT/TGWeapon.cht [TGWeap_ZHYLZF] PickupMessage`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `"必须获得"$WeaponName$"主武器"` — `Localization/CHT/UTGameUI.cht [GfxMovie_WeaponSuitResonate] ResonateCondition`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `<FONT COLOR="#FF0000" >您已被纳入防沉迷系统，游戏时间已超过3小时，因此任务奖励减半。</FONT>` — `Localization/CHT/TGTaskUI.cht [TGTaskMessage] AddictionHalf`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `<FONT COLOR="#FF0000" >您已被纳入防沉迷系统，游戏时间已超过5小时，因此无任务奖励。</FONT>` — `Localization/CHT/TGTaskUI.cht [TGTaskMessage] AddictionNone`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `<S34赛季>` — `Localization/CHT/UTGameUI.cht [GfxMovie_SinglePersonalMatch] MainTitle`: Angle delimiters may be interpreted as markup; establish their runtime meaning and safe format.
+- `一` — `Localization/CHT/TGAD33Game.cht [TGAD33HUD_StoryTextTips_Content] StoryTipsTextArray_AD33[11]`: Single-character story entry; establish whether this is a complete utterance, a sound effect, or truncated text from its actual use.
+- `中获得冠军` — `Localization/CHT/TGameGfxUI.cht [GfxMovie_ChatBase] HappyMatchNotificationPostText`: Concatenated announcement fragment needs confirmed spacing and surrounding formatting; leading English whitespace fails INI validation.
+- `卡` — `Localization/CHT/TGAD33Game.cht [TGAD33HUD_StoryTextTips_Content] StoryTipsTextArray_AD33[21]`: Single-character story entry; establish whether this is a complete utterance, a sound effect, or truncated text from its actual use.
+- `各` — `Localization/CHT/TGAD33Game.cht [TGAD33HUD_StoryTextTips_Content] StoryTipsTextArray_AD33[4]`: Single-character story entry; establish whether this is a complete utterance, a sound effect, or truncated text from its actual use.
+- `咯` — `Localization/CHT/TGAD33Game.cht [TGAD33HUD_StoryTextTips_Content] StoryTipsTextArray_AD33[18]`: Single-character story entry; establish whether this is a complete utterance, a sound effect, or truncated text from its actual use.
+- `在欢乐挑战赛` — `Localization/CHT/TGameGfxUI.cht [GfxMovie_ChatBase] HappyMatchNotificationMidText`: Concatenated announcement fragment needs confirmed spacing and surrounding formatting; leading English whitespace fails INI validation.
+- `库` — `Localization/CHT/TGAD33Game.cht [TGAD33HUD_StoryTextTips_Content] StoryTipsTextArray_AD33[12]`: Single-character story entry; establish whether this is a complete utterance, a sound effect, or truncated text from its actual use.
+- `战队频道已被过滤，回到房间可以打开屏蔽` — `Localization/CHT/TGameGfxUI.cht [GfxMovie_ChatInMatch] TeamChannelHadBeScreenYouCanEnableItBackToRoomString`: Source wording is ambiguous about enabling or disabling the filter; confirm intended UI action.
+- `按键"{KeyDescA}"和"{KeyDescB}"设定冲突，请重新设置。` — `Localization/CHT/TGameGfxUI.cht [GfxMovie_SystemSettings] KeyConflictString`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `既` — `Localization/CHT/TGAD33Game.cht [TGAD33HUD_StoryTextTips_Content] StoryTipsTextArray_AD33[39]`: Single-character story entry; establish whether this is a complete utterance, a sound effect, or truncated text from its actual use.
+- `确认退出任务？\n\n您未完成此次任务，退出以后您可以使用房间列表的"新手教学"按钮继续完成该任务` — `Localization/CHT/UTGameUI.cht [TGMessageBox] ReturnRoomFromTR`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `系统功能"Description"没有被设置热键，点击"确认"恢复原设置` — `Localization/CHT/UTGameUI.cht [TGMessageBox] ActionNeedHotKey`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `请先进行<FONT COLOR="#FE6F5F" >$LevelNeedMatchCount$</FONT>场评级赛解锁排行和技术评估` — `Localization/CHT/TGMatchUI.cht [MatchTipMessage] MatchLockTipContent`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `这` — `Localization/CHT/TGAD33Game.cht [TGAD33HUD_StoryTextTips_Content] StoryTipsTextArray_AD33[36]`: Single-character story entry; establish whether this is a complete utterance, a sound effect, or truncated text from its actual use.
+- `都` — `Localization/CHT/TGAD33Game.cht [TGAD33HUD_StoryTextTips_Content] StoryTipsTextArray_AD33[50]`: Single-character story entry; establish whether this is a complete utterance, a sound effect, or truncated text from its actual use.
+- `颗秒！` — `Localization/CHT/TGAchievement.cht [TGAchievementSystem] AchiName_11704_0`: Meaning and display context are insufficient; inspect the associated usage before accepting a translation.
+- `"解锁规则查看玩法说明"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_FiveEquipment] .EquipListConfig`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `【限时增伤】24~25年12月期间获得额外增伤效果` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_SwallowHeadSystem] HaveLimitBuffItemArray`: Date range wording and structured-field writer need verification before exact numeric equivalence can be approved.
+- `"PVE奖励规则说明"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `"z博士"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `"上海"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing identifier; prove it is display-only and not matched as a key.
+- `"专属礼包"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `"中国"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing identifier; prove it is display-only and not matched as a key.
+- `"云南"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing identifier; prove it is display-only and not matched as a key.
+- `"使用红包"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `"免费材料"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `"兑换券"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `"兑换水晶"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+- `"全屏模式"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .LinkedColorKeywordArray`: Chat color keyword may be matched at runtime; establish matching behavior before changing it.
+- `"八周年纪念币×5"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted or markup-bearing structured value needs verified parsing and an exact-format translation; no validated writer was established for this occurrence.
+
+## Batch 835
+
+- `"其他"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"内蒙古"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"冰与火"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted boss label; verify the established name and a validated writer.
+- `"北京"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"吉林"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"四川"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"圣冕"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_AvatarRoom] .SetNameArray`: Quoted set label; resolve conflicting established set terminology and establish a validated writer.
+- `"天梯信用星级说明"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"天津"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"宁夏"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"安徽"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"山东"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"山海"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_AvatarRoom] .SetNameArray`: Quoted set label; resolve conflicting established set terminology and establish a validated writer.
+- `"山西"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"幻域"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_AvatarRoom] .SetNameArray`: Quoted set label; resolve conflicting established set terminology and establish a validated writer.
+- `"广东"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"广西"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"新春限定 天极觉醒"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"新疆"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"查看教学"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"江苏"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"江西"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"河北"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"河南"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"浙江"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"海南"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"港澳台"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"湖北"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"湖南"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"版本更新"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"狰牙之力宝箱"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"珀晓"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .MechaNameArray`: Quoted mecha name; confirm the established name and a validated writer.
+- `"甘肃"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"福建"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"窗口设置"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .LinkedColorKeywordArray`: Potential chat keyword lookup; prove whether matching depends on this text and validate exact quoted format.
+- `"系统设置"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .LinkedColorKeywordArray`: Potential chat keyword lookup; prove whether matching depends on this text and validate exact quoted format.
+- `"苍幕"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .MechaNameArray`: Quoted mecha name; confirm the established name and a validated writer.
+- `"西藏"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"贵州"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"辽宁"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+
+## Batch 836
+
+- `"逆战充值"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"重庆"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Geographic value may be used for routing; prove display-only use and preserve quoted syntax.
+- `"金牌打手"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"铁翼狂龙"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"铁面"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"锋凌"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .MechaNameArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"陕西"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Geographic value may be used for routing; prove display-only use and preserve quoted syntax.
+- `"青海",` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Geographic value may be used for routing; prove display-only use and preserve quoted syntax.
+- `"黑龙江"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Geographic value may be used for routing; prove display-only use and preserve quoted syntax.
+- `进入生存状态，体力上限会幅度达到5.5%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `进入生存状态，体力上限会幅度达到6%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `进入生存状态，体力上限会幅度达到6.5%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `进入生存状态，体力上限会幅度达到7%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `进入生存状态，体力上限会幅度达到7.5%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `换肤高达` — `Config/DefaultItemLibrary.ini [UTGame.TGFPSItemLibrary] ItemDatas / ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `地域修罗皮肤道具` — `Config/DefaultItemLibrary.ini [UTGame.TGFPSItemLibrary] ItemDatas / ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `飓风神月换肤` — `Config/DefaultItemLibrary.ini [UTGame.TGFPSItemLibrary] ItemDatas / ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `神武光疏神舞` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `神武冰鸾凌霜` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `神武火狐焚天` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `神武雷鸣奔犼` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `神武风麟探首` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `剑龙-近战` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `科林亚斯` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Map name may be a runtime mapping key; establish all consumers and prove display-only use.
+- `强效腌制·樱花` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `强效腌制·高级樱花` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `夜狩安魂之箭` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `夜狩罪枷之锋` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `夜狩赎钟之鸣` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `成女伴生灵-圣洁邪魅合体` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `成女伴生灵系列-圣洁` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `洗浴冷场` — `Config/DefaultAvatarFavor.ini [TGameGfxUI.GfxMovie_AvatarFavorSystem] RoleVoiceInfoConfig / VoiceName`: Clarify the contextual meaning and confirm display-only use before accepting a name.
+- `800秀` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Map name may be a runtime mapping key; establish all consumers and prove display-only use.
+- `丛林-逆火.三周年` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `僵尸猎场：陨血之渊、时溯王座、时隙残响\n塔防战：圣光教会、榕根古刹、归墟\n点击前往【14周年福利商城】活动累计游戏28天领取全套夜狩套` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetWeaponConfig / EpicSetWeaponHaveWayTips`: Contains multiple map names and a multiline event description; reconcile canonical map names and independently check the full text and escape sequences.
+
+## Batch 837
+
+- `圣洁升级版` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / ExchangeItemName`: Confirm the associated item ID and exact established item or skin name.
+- `塔防战：虫鸣广场中掉落` — `Config/DefaultCommodityLibrary.ini [UTGame.TGFPSCommodityLibrary] RawCommodityDatas / sItemGetPath`: Contains a map name; resolve canonical map terminology and verify display-only usage.
+- `妖姬玛丽` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `审判-剪纸` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `床上俯视1` — `Config/DefaultAvatarFavor.ini [TGameGfxUI.GfxMovie_AvatarFavorSystem] RoleVoiceInfoConfig / VoiceName`: Determine whether this is a displayed voice label or a lookup identifier, and clarify the intended meaning.
+- `床上俯视2` — `Config/DefaultAvatarFavor.ini [TGameGfxUI.GfxMovie_AvatarFavorSystem] RoleVoiceInfoConfig / VoiceName`: Determine whether this is a displayed voice label or a lookup identifier, and clarify the intended meaning.
+- `强能旗帜` — `Config/DefaultSeasonSystem.ini [UTGame.TGLiZhanData] LiZhanSkillCardEntryConfig / SkillCardEntryName`: Confirm its display-only use and established terminology in context.
+- `成女伴生灵系列-邪魅` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / ExchangeItemName`: Confirm the associated item ID and exact established item or skin name.
+- `旌扬` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the canonical English suit name and determine whether this value is also used as a key.
+- `星瀚` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the canonical English suit name and determine whether this value is also used as a key.
+- `晶能虚空假面-白` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `智澜` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the canonical English suit name and determine whether this value is also used as a key.
+- `暗影双煞-圣焰` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `朱雀-剪纸` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `极寒冰神-复古` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `洗浴八级开始` — `Config/DefaultAvatarFavor.ini [TGameGfxUI.GfxMovie_AvatarFavorSystem] RoleVoiceInfoConfig / VoiceName`: Determine whether this is a displayed voice label or a lookup identifier, and clarify the intended meaning.
+- `洗浴开始` — `Config/DefaultAvatarFavor.ini [TGameGfxUI.GfxMovie_AvatarFavorSystem] RoleVoiceInfoConfig / VoiceName`: Determine whether this is a displayed voice label or a lookup identifier, and clarify the intended meaning.
+- `海王-剪纸` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `海王m4源代码` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `混沌-剪纸` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `焚灭` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the canonical English suit name and determine whether this value is also used as a key.
+- `猎场8小地图` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `猎狩` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the canonical English suit name and determine whether this value is also used as a key.
+- `生死瞬间` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `纪元-剪纸` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID and exact established item or skin name.
+- `艾玛塔城` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `英雄路` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `荒漠营地` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `荒漠补给站` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `荒野对战` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `荒野攻防` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `藏匿之地` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `虚空禁地` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `裂隙驿站` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `西部乡村` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+- `西部小镇` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential runtime map mapping key; prove display-only usage before translation.
+
+## Batch 838
+
+- `试炼之塔` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `诡境地宫上` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `诡境地宫下` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `货轮` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `赤色要塞` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `跨海大桥` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `辉光` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the established suit name and whether it is used as a lookup key.
+- `运动馆` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `逆战高校` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `造船厂` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `遗忘之桥` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `邪魅升级版` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / ExchangeItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `采石场` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `重力实验室` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `重庆` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Province selection may be a routing key; trace consumers to prove display-only use.
+- `钟楼广场` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `铸造厂` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `锐锋` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the established suit name and whether it is used as a lookup key.
+- `锦绣街` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `阶下之隔` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `陆行虎鲨_弥厄换肤` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `隐秘工厂` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `雪域迷踪流金` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `雪域迷踪硬核` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `雪山前哨` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `雾都河畔` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `风车小镇` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `香港` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Province selection may be a routing key; trace consumers to prove display-only use.
+- `驭电` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeTacticsManager] EndlessSuitCfg / SuitName`: Confirm the established suit name and whether it is used as a lookup key.
+- `高原矿区` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `高架桥` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `魔都假日` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `鲸跃沙丘` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `黄金之翼-觉醒` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `黄金朱雀` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `黄金白虎` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+- `黑暗复活节流金` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `黑暗复活节硬核` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `黑曜壁垒` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Potential map mapping key; trace its consumers to prove display-only use and reconcile canonical map terminology.
+- `龙魂` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the item ID, exact source-name match, and established English item or skin name.
+
+## Batch 839
+
+- `0.3; // 放置气质的前摇时间` — `Config/DefaultWeapon3.ini [TGWeapon.TGWeap_ScarJL] PutAttractFlagTime`: The comment is ambiguous; verify the intended action and preserve its numeric value and separators.
+- `10月塔防装置枪 换肤时限` — `Config/DefaultCommonDataLibrary.ini [UTGame.TGAvatarRoomData] TalentGrowUpWeaponList / WeaponName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `D区掉落2_日月法环-二阶` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `S18秘境武装爆伤卡-A级` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `TGAD19BossDukeD_AICmd_Action_StabSummon			 召唤地刺` — `Config/DefaultAD19.ini [TGAD19Game.TGAD19BossDukeD_AICmd_Action] CommandListHard`: Preserve the runtime command identifier and tab spacing; verify a safe writer for the appended comment.
+- `V键·青花碎影` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `V键技能-仁王西狩` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `V键技能-麟鸣于野` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `【掉落】猎魔人角色】` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `万象载具` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetSkillConfig / EpicSetSkillName`: Confirm the named skill and established English terminology in neighboring descriptions.
+- `世代之影（3天）*1` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `云南` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible routing identifier; trace consumers and prove display-only use.
+- `僵尸猎场：影溯·大都会、陨血之渊、时溯王座、时隙残响、沙渊蜃谋、深渊秘境\n塔防战：圣光教会、榕根古刹、归墟、逆神枢纽、泣魂古堡\n战令、成长指南及运营活动` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetDescConfig / EpicSetDescContent`: Resolve each map name against canonical terminology and review the complete multiline text and escaped newlines.
+- `僵尸猎场：影溯·大都会、陨血之渊、时溯王座、时隙残响、沙渊蜃谋、深渊秘境\n塔防战：圣光教会、榕根古刹、归墟、逆神枢纽、泣魂古堡\n战令及运营活动` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetDescConfig / EpicSetDescContent`: Resolve each map name against canonical terminology and review the complete multiline text and escaped newlines.
+- `光穹之晶loading（1天）` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `全刃扇射` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetSkillConfig / EpicSetSkillName`: Confirm the named skill and established English terminology in neighboring descriptions.
+- `全民八强爆破赛` — `Config/DefaultCommonDataLibrary.ini [UTGame.TGOnlineMyMatchData] MyMatchDetailArray / sMatchTitle`: Confirm event context and whether the competition title has established English terminology.
+- `内蒙古` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible routing identifier; trace consumers and prove display-only use.
+- `冰霜之核loading（1天）` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `刀锋无双异轨晶途` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Map-setting nickname may be matched by code; trace consumers and resolve the canonical map name.
+- `刀锋无双樱之谷` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Map-setting nickname may be matched by code; trace consumers and resolve the canonical map name.
+- `刀锋无双荒废都市` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Map-setting nickname may be matched by code; trace consumers and resolve the canonical map name.
+- `原子力量-水墨` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `变身女英雄高配` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `右键·龙影交织` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `右键技能-仙灵庇佑` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `右键技能-碧玉驻灵` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `喷射高度:(+76 \n飞行速度:(+56)` — `Config/DefaultArmorMechaProperty.ini [TGameGfxUI.GfxMovie_ArmorSkillSystem] MecaWarFramClientChipsInfoList / ChipWordDisStr`: Source has an unmatched parenthesis and newline escape; confirm intended numeric formatting from a reliable reference.
+- `四刃齐射` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetSkillConfig / EpicSetSkillName`: Confirm the named skill and established English terminology in neighboring descriptions.
+- `四川` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible routing identifier; trace consumers and prove display-only use.
+- `圣庭安魂` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetSkillConfig / EpicSetSkillName`: Confirm the named skill and established English terminology in neighboring descriptions.
+- `圣轮裁场` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetSkillConfig / EpicSetSkillName`: Confirm the named skill and established English terminology in neighboring descriptions.
+- `塔防ATD26纷争难度-背包（2阶）` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `天吼之拳` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm item ID and exact original name against the item library and established English terminology.
+- `天极玫瑰碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code to prove display-only use before any translation.
+- `女娲背饰碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code to prove display-only use before any translation.
+- `娲皇乾坤钺碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code to prove display-only use before any translation.
+- `宁夏` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible routing identifier; trace consumers and prove display-only use.
+- `尼录曼德森` — `Config/DefaultRougeMode.ini [TGameGfxUI.TGRougeModeMap] RougeMapElementa / RMEL_BossName`: Confirm the boss identity and established name, and whether the field is used as a key.
+- `山东` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible routing identifier; trace consumers and prove display-only use.
+
+## Batch 840
+
+- `山西` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `左键攻击-应尊` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `左键攻击-普化` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `幽蓝弧光A` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `广西` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `异变樱之都` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers, establish display-only use and reconcile canonical terminology.
+- `弧旋连斩` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetSkillConfig / EpicSetSkillName`: Confirm the named skill and established English terminology in neighboring descriptions.
+- `忍者毒雷` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `您未持有升级所需道具SY-X1【Xiong】` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemAchievedPathString`: Confirm item identity and established English item name, preserving the exact runtime identifier and symbols.
+- `您未持有升级所需道具霓虹*蔻可` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemAchievedPathString`: Confirm item identity and established English item name, preserving the exact runtime identifier and symbols.
+- `新春大吉-审判 （3天）` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `新春大吉-混沌 （3天）` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `新疆` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `时空回廊(临时用名)` — `Config/DefaultGame.ini [UTGame.UTGameViewportClient] +ChallengeLoadingTexSettings / NickName`: Possible map or mode mapping key; trace consumers, establish display-only use and reconcile canonical terminology.
+- `星图祭手环碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code to establish whether the value is display-only.
+- `星宿头盔低` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / ExchangeItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `星宿头盔升级道具` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `星宿头盔高` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `晶石中和仪（二阶）` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `晶石装置背饰2` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `晶石装置背饰3` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `晶能掌控手环碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code to establish whether the value is display-only.
+- `晶能虚空假面-紫` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `朱雀SCAR-碧血之蝎枪芯` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `机械长戟碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code to establish whether the value is display-only.
+- `极寒冰神-剪纸` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `枯萎之心手环一阶` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `枯萎之心手环二阶` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `梵火手雷碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code to establish whether the value is display-only.
+- `欢乐防线` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMatchTypeMappings / MatchTypeName`: Possible map or mode mapping key; trace consumers, establish display-only use and reconcile canonical terminology.
+- `江苏` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `江西` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `河北` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `河南` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `浙江` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `海王m4源代码枪芯` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `混沌-碧血之蝎枪芯` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm the associated item ID, exact original item or skin name, and established English terminology.
+- `湖北` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `湖南` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `溢价道具1` — `Config/DefaultHeavenGateSystem.ini [TGameGfxUI.GfxMovie_HeavenGateSystem] SparConfig / StorageDes`: Confirm the meaning of the placeholder-like item description and whether it is displayed.
+
+## Batch 841
+
+- `爆裂匕首碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `猎场13炼狱` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎罚` — `Config/DefaultCommonDataLibrary.ini [UTGame.TGOnlineLocalPlayerData] SoulBoxSolutionUnlockConfig / DisplayName`: Confirm the named ability or item, its established English terminology, and display-only use.
+- `猎魔乐园2A` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2B` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2C` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2D` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2E` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2F` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园A` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园B` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园C` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园D` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园E` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园F` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `玫瑰手环碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `甘肃` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `甲虫背包碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `疯狂团队战` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMatchTypeMappings / MatchTypeName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `白虎AK-碧血之蝎枪芯` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `矩形锁碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `碎星碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `福建` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `纪念雕像1` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `纪念雕像2` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `绿茵激斗` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMatchTypeMappings / MatchTypeName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `腐蚀-芯片lv2` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `莱娜-星尘弑影` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeWeaponManager] EndlessCollectionInfoList / ECIItemName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `蛇蛇载具升级道具` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `蛛网迷失碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `蜘蛛背包碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `蝎尾座碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `蝠刃碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `蝠弩碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `西藏` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `贵州` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `躲猫猫` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMatchTypeMappings / MatchTypeName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `辽宁` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `追裁` — `Config/DefaultCommonDataLibrary.ini [UTGame.TGOnlineLocalPlayerData] SoulBoxSolutionUnlockConfig / DisplayName`: Confirm the named ability or item, its established English terminology, and display-only use.
+- `陕西` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
