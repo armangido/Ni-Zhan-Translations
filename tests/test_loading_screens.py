@@ -100,8 +100,15 @@ class PackageRoundTrip(unittest.TestCase):
         self.assertEqual(len(new), len(data))
         pkg = upk_protected.parse(new)
         old = upk_protected.parse(data)
-        self.assertEqual([(e["name"], e["offset"], e["size"]) for e in pkg.exports],
-                         [(e["name"], e["offset"], e["size"]) for e in old.exports])
+        # The patched export keeps its offset but its SerialSize must be the real length (no zero padding:
+        # the engine aborts with "Serial size mismatch").  Every other export entry is unchanged.
+        self.assertEqual([(e["name"], e["offset"]) for e in pkg.exports], [(e["name"], e["offset"]) for e in old.exports])
+        for e0, e1 in zip(old.exports, pkg.exports):
+            if e0["name"] != "LoadingWord_Maya_3":
+                self.assertEqual(e0["size"], e1["size"])
+            else:
+                self.assertLessEqual(e1["size"], e0["size"])
+                self.assertEqual(new[e1["offset"] + e1["size"]:e0["offset"] + e0["size"]].strip(b"\0"), b"")
         for e0, e1 in zip(old.exports, pkg.exports):      # other exports untouched
             if e0["name"] != "LoadingWord_Maya_3":
                 self.assertEqual(data[e0["offset"]:e0["offset"] + e0["size"]], new[e1["offset"]:e1["offset"] + e1["size"]])
