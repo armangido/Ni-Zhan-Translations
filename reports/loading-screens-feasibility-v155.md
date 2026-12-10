@@ -110,3 +110,15 @@ AF has 77 HUD_Map packages, all present in v155 (0 AF-only). v155 has 322, so **
     Seashore_12_PBR Seashore_13 Seashore_13_2 Seashore_14 Seashore_15 Seashore_18 Seashore_2 Ship_11_PBR Ship_3 
     Ship_4_PBR Shrine_1 SkyCity Slum_1 SnowBerg SteamPunk_1 Tutorial_10 Tutorial_11 Tutorial_8_PBR Universe_10 
     Village WB1 WB_foundry Whitebox_01 World_10
+
+## 7. Generator phase (English LoadingWord, not yet integrated)
+
+* `tools/loading_screens.py render|build|build-all` renders the art, encodes DXT5 + LZO1X chunks
+  (`tools/ue3_texture_write.py`, `lzo1x.compress`) and writes a patched COPY of `HUD_Map_<map>.upk` (export size and
+  tables kept byte-identical; other exports untouched). Installer files are untouched.
+* Renderer tuned by coordinate search against the Assault Fire art (SSIM, 8x8 luminance): Seashore_3 0.672 -> 0.710,
+  Factory_1 0.621 -> 0.763, Maya_3 0.686 -> 0.740. Fonts: Liberation Serif Bold / Sans Narrow (Times New Roman Bold
+  is used automatically when present at /usr/share/fonts/truetype/msttcorefonts/).
+* `translations/v155/loading-screens.json`: 322 maps; 74 titles from AF art with typos fixed, 163 from the reviewed
+  v155 glossary, 85 fallbacks from the file name; `needs_review` marks fallbacks and long titles. Regenerate with
+  `tools/build_loading_names.py GAME_DIR`. Subtitles come from the game mode (map prefix); unknown modes get none.

@@ -125,3 +125,82 @@ def decompress(src, out_len=None):
             ip += s
         state = s
         first_literal_big = False
+
+
+def _ext(n):
+    """Length extension bytes: runs of 0 then the remainder (n is already reduced)."""
+    out = bytearray()
+    while n > 255:
+        out.append(0)
+        n -= 255
+    out.append(n)
+    return out
+
+
+def compress(src):
+    """Simple greedy LZO1X compressor (M2/M3 matches, 16 KiB window); output is accepted by any
+    LZO1X decoder, not size-optimal like lzo1x-999."""
+    src = bytes(src)
+    n = len(src)
+    out = bytearray()
+    table = {}
+    ip = lit0 = 0           # lit0 = start of pending literals
+    last_match_at = -1      # index in `out` of the last match's trailing 2-bit slot byte
+
+    def flush_literals(end, final=False):
+        nonlocal last_match_at
+        t = end - lit0
+        if t == 0:
+            return
+        if last_match_at >= 0 and t <= 3:
+            out[last_match_at] |= t
+        elif last_match_at < 0 and not out:
+            if t <= 238:
+                out.append(17 + t)
+            else:
+                out.append(0)
+                out.extend(_ext(t - 18))
+        elif t <= 18:
+            out.append(t - 3)
+        else:
+            out.append(0)
+            out.extend(_ext(t - 18))
+        out.extend(src[lit0:end])
+
+    while ip + 4 <= n:
+        key = src[ip:ip + 4]
+        cand = table.get(key)
+        table[key] = ip
+        if cand is None or ip - cand > 0x4000:
+            ip += 1
+            continue
+        ln = 4
+        while ip + ln < n and src[cand + ln] == src[ip + ln] and ln < 1 << 16:
+            ln += 1
+        off = ip - cand
+        flush_literals(ip)
+        if ln <= 8 and off <= 0x800:
+            out.append(((ln - 1) << 5) | (((off - 1) & 7) << 2))
+            out.append((off - 1) >> 3)
+            last_match_at = len(out) - 2
+        else:
+            if ln - 2 <= 31:
+                out.append(32 | (ln - 2))
+            else:
+                out.append(32)
+                out.extend(_ext(ln - 33))
+            out.append(((off - 1) << 2) & 0xFF)
+            out.append((off - 1) >> 6)
+            last_match_at = len(out) - 2
+        ip += ln
+        lit0 = ip
+    # trailing literals; a first literal run with no match yet is the stream start
+    t = n - lit0
+    if t:
+        if last_match_at >= 0 and t <= 3:
+            out[last_match_at] |= t
+            out.extend(src[lit0:n])
+        else:
+            flush_literals(n)
+    out.extend(b"\x11\x00\x00")
+    return bytes(out)

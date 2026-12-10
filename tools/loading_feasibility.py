@@ -26,9 +26,9 @@ def _run(args):
     subprocess.run(["convert"] + args, check=True)
 
 
-def _text_mask(path, text, font, size, xy):
+def _text_mask(path, text, font, size, xy, kern=0):
     _run(["-size", "%dx%d" % (W, H), "xc:black", "-font", font, "-pointsize", str(size), "-fill", "white",
-          "-gravity", "NorthWest", "-annotate", "+%d+%d" % xy, text, "-colorspace", "Gray", path])
+          "-kerning", str(kern), "-gravity", "NorthWest", "-annotate", "+%d+%d" % xy, text, "-colorspace", "Gray", path])
 
 
 def _grad(path, stops, y0, y1):
@@ -60,27 +60,30 @@ def _layer(tmp, mask, grad, outline, o_rgb, glow_sigma, glow_alpha, out):
 def render(title, sub_lines, out, tmp, params=P):
     p = params
     t_mask, t_grad, t_layer = tmp + "_tm.png", tmp + "_tg.png", tmp + "_tl.png"
-    _text_mask(t_mask, title, TITLE_FONT, p["title_size"], p["title_xy"])
+    _text_mask(t_mask, title, TITLE_FONT, p["title_size"], p["title_xy"], p.get("title_kern", 0))
     _grad(t_grad, p["fill_stops"], p["title_xy"][1] + 9, p["title_xy"][1] + 42)
     _layer(tmp + "_t", t_mask, t_grad, p["outline"], p["outline_rgb"], p["glow_sigma"], p["glow_alpha"], t_layer)
     layers = [t_layer]
     for i, line in enumerate(sub_lines):
         m, g, l = "%s_sm%d.png" % (tmp, i), "%s_sg%d.png" % (tmp, i), "%s_sl%d.png" % (tmp, i)
-        y = p["sub_y"][min(i, 1)]
+        y = p["sub_y"][0] + i * p.get("sub_lead", 26)
         x = p["sub_x"]
-        _text_mask(m, line, SUB_FONT, p["sub_size"], (x, y))
+        _text_mask(m, line, SUB_FONT, p["sub_size"], (x, y), p.get("sub_kern", 0))
         _grad(g, p["sub_stops"], y + 4, y + 24)
         _layer("%s_s%d" % (tmp, i), m, g, p["sub_outline"], p["outline_rgb"], 1.2, 0.4, l)
         layers.append(l)
     # bullet square, flare line and glow
     fx, fy = p["flare_xy"]
     bullet = tmp + "_b.png"
-    _run(["-size", "%dx%d" % (W, H), "xc:none", "-fill", "#181410", "-draw", "rectangle 20,65 37,82",
-          "-fill", "#d9cdbd", "-draw", "rectangle 22,67 35,80", bullet])
+    _run(["-size", "14x14", "gradient:#e6dccd-#7a6a58", "-bordercolor", "#181410", "-border", "2", "-background", "none",
+          "-gravity", "NorthWest", "-extent", "%dx%d-18-63" % (W, H), bullet])
     layers.append(bullet)
     flare = tmp + "_f.png"
     _run(["-size", "%dx%d" % (W, H), "xc:none", "-fill", p["line_rgb"], "-draw", "rectangle 0,53 330,53",
-          "-blur", "0x1", "-fill", "#8aa0ff", "-draw", "ellipse %d,%d 26,4 0,360" % (fx, fy), "-blur", "0x2", flare])
+          "-blur", "0x1", "(", "-size", "%dx%d" % (W, H), "xc:none", "-fill", "#6f86ff", "-draw",
+          "ellipse %d,%d 30,6 0,360" % (fx, fy), "-blur", "0x4", ")", "-composite",
+          "(", "-size", "%dx%d" % (W, H), "xc:none", "-fill", "#e8eeff", "-draw", "ellipse %d,%d 11,2.5 0,360" % (fx, fy),
+          "-blur", "0x1.5", ")", "-composite", flare])
     layers.append(flare)
     args = ["-size", "%dx%d" % (W, H), "xc:none"]
     for l in layers:
