@@ -1,0 +1,23 @@
+[
+  {
+    "english": "Night Hunter - Requiem Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜狩安魂之箭",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Night Hunter - Shackled Sin Blade",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜狩罪枷之锋",
+    "source_occurrences_in_v155": 4
+  },
+  {
+    "english": "Night Hunter - Toll of Redemption",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜狩赎钟之鸣",
+    "source_occurrences_in_v155": 4
+  }
+]

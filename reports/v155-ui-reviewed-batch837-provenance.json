@@ -1,0 +1,30 @@
+[
+  {
+    "english": "Light Divine Weapon - Holy Punishment Twin Blades",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光系神武-圣刑双刃",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Light Divine Weapon - Holy Punishment Battleaxe",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光系神武-圣刑战斧",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Light Divine Weapon - Holy Punishment Wakizashi",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光系神武-圣刑胁差",
+    "source_occurrences_in_v155": 3
+  },
+  {
+    "english": "Light Divine Weapon - Holy Punishment Spike",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "光系神武-圣刑锋刺",
+    "source_occurrences_in_v155": 3
+  }
+]

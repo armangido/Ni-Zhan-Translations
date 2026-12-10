@@ -1,0 +1,16 @@
+[
+  {
+    "english": "S18 Secret Realm Crit Damage Card - Grade B",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "S18秘境武装爆伤卡-B级",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Time-Reversal Ring Blade - Melee",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "逆时环刃-近战",
+    "source_occurrences_in_v155": 1
+  }
+]

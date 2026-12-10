@@ -14,18 +14,20 @@
     "source_occurrences_in_v155": 10
   },
   {
-    "english": "Load: Reload time reduced by 20%; for $num2$s after reloading, fire rate increases by $num1$",
+    "english": "Loading: Reload time reduced by 20%; for $num2$s after reloading, fire rate increases by $num1$",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "加载：换弹时间减少20%，换弹后$num2$s内射速提升$num1$",
-    "source_occurrences_in_v155": 10
+    "source_occurrences_in_v155": 10,
+    "terminology_reconciled_from": "Load: Reload time reduced by 20%; for $num2$s after reloading, fire rate increases by $num1$"
   },
   {
-    "english": "Load: Reload time reduced by 20%; fire rate increases for several seconds after reloading",
+    "english": "Loading: Reload time reduced by 20%; fire rate increases for several seconds after reloading",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "加载：换弹时间减少20%，换弹后数秒内射速提升",
-    "source_occurrences_in_v155": 10
+    "source_occurrences_in_v155": 10,
+    "terminology_reconciled_from": "Load: Reload time reduced by 20%; fire rate increases for several seconds after reloading"
   },
   {
     "english": "Soul-Devouring Mark: [Corrosion] damage is greatly increased, and the Shadow Domain applies [Corrosion] to targets;",
@@ -161,11 +163,12 @@
     "source_occurrences_in_v155": 10
   },
   {
-    "english": "Hunger: The skill can charge while in the backpack",
+    "english": "Thirst: The skill can charge while in the backpack",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "饥渴：技能能够在背包充能",
-    "source_occurrences_in_v155": 10
+    "source_occurrences_in_v155": 10,
+    "terminology_reconciled_from": "Hunger: The skill can charge while in the backpack"
   },
   {
     "english": "Dark Domain Spread: Killing a target creates a small Shadow Domain beneath it that deals continuous damage. Standing inside slowly restores energy;",

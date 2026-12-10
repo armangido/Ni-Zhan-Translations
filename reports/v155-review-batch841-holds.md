@@ -1,0 +1,44 @@
+# v155 batch 841 review holds
+
+All 40 entries remain held pending the evidence below.
+
+- `爆裂匕首碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `猎场13炼狱` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎罚` — `Config/DefaultCommonDataLibrary.ini [UTGame.TGOnlineLocalPlayerData] SoulBoxSolutionUnlockConfig / DisplayName`: Confirm the named ability or item, its established English terminology, and display-only use.
+- `猎魔乐园2A` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2B` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2C` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2D` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2E` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园2F` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园A` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园B` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园C` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园D` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园E` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `猎魔乐园F` — `Config/DefaultGame.ini [UTGame.TGGame] +GameMapSettings / NickName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `玫瑰手环碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `甘肃` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `甲虫背包碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `疯狂团队战` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMatchTypeMappings / MatchTypeName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `白虎AK-碧血之蝎枪芯` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `矩形锁碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `碎星碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `福建` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `纪念雕像1` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `纪念雕像2` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `绿茵激斗` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMatchTypeMappings / MatchTypeName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `腐蚀-芯片lv2` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `莱娜-星尘弑影` — `Config/DefaultEndlessMode.ini [PVEGame.EndlessModeWeaponManager] EndlessCollectionInfoList / ECIItemName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `蛇蛇载具升级道具` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm associated item ID and original item or skin name against the item library and established terminology.
+- `蛛网迷失碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `蜘蛛背包碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `蝎尾座碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `蝠刃碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `蝠弩碎片` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / FragmentType`: Possible fragment lookup key; trace matching code and establish whether the value is display-only.
+- `西藏` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `贵州` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `躲猫猫` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMatchTypeMappings / MatchTypeName`: Possible map or mode mapping key; trace consumers and reconcile canonical terminology.
+- `辽宁` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.
+- `追裁` — `Config/DefaultCommonDataLibrary.ini [UTGame.TGOnlineLocalPlayerData] SoulBoxSolutionUnlockConfig / DisplayName`: Confirm the named ability or item, its established English terminology, and display-only use.
+- `陕西` — `Config/DefaultMainCityChangeLineTable.ini [TGameGfxUI.GfxMovie_MainCityChangeLine] CityChangeLineInfoArray / ProvinceName`: Possible geographic routing identifier; trace consumers and prove display-only use.

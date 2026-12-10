@@ -1,0 +1,275 @@
+[
+  {
+    "english": "Phase One",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "一期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Phase Three",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "三期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Phase Two",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "二期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Elemental Chain Explosion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "元素链爆",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Biting Frost",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "凛霜",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Increases the number of right-click charges that can be stored (1~1)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "可积攒的右键储存数量提升（1~1）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Phase Four",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "四期",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Holy Crown - Night Hunt",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣冕·夜狩",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Sacred Radiance",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣辉",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Night Might",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜威",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Night Hunt Set",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "夜狩套",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Peak 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巅峰1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Peak 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巅峰2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Peak 3",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巅峰3",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Peak 4",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巅峰4",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Peak 5",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "巅峰5",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Shadow Corrosion",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽蚀",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Prismatic Blades",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "异色锋刃",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "You do not own M233.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "您未持有M233",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Total Missions,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,任务总数,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Defense Score,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,保卫战积分,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Extermination Score,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,围剿战积分,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Tank Battle Kills,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,坦克战杀敌数,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Tower Defense Score,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,塔防战积分,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Ladder Power,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,天梯赛战力,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Total Achievement Points,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,成就点总数,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Endless Tower Defense Score,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,无尽塔防积分,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Mecha Battle Score,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,机甲对战积分,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Mecha War EXP,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,机甲战经验,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Kills,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,杀敌数,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Total Headshots,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,爆头总数,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Survival Battle Score,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,生存战积分,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,Total Score,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,累积得分,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,EXP,Rank Change",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,经验值,排名变化",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Rank,Nickname,EXP,Rank Change,Reward",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "排名,昵称,经验值,排名变化,奖励",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Pilot a mech and turn the tide of battle.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "操控机甲，翻天覆地。",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Test Unlock 1",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "测试解锁1",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Test Unlock 2",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "测试解锁2",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Movement Speed (Not Yet Implemented)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "移动速度（暂时不做）",
+    "source_occurrences_in_v155": 1
+  }
+]

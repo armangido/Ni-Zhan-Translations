@@ -1,0 +1,749 @@
+{
+  "entries": [
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 649,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to attack with the stock; press V to disable this feature.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"可按右键进行枪托攻击，按V键可关闭该功能\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 626,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch between normal and three-round burst modes.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"右键可以在普通模式和三连发模式之间切换\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 654,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch between normal and four-round burst modes.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"右键可以在普通模式和四连发模式之间切换\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 632,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"While aiming, use the mouse wheel to adjust zoom; the weapon saves the setting.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"开镜后使用鼠标滚轮可调节放大倍数并被武器储存\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 652,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch attack forms.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按V键切换攻击形态\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 656,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch the Radiant Angel Blade's attack form.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按V键切换耀天使之刃的攻击形态\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 651,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch sound effects.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按V键切换音效\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 636,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch the Black Angel Blade's attack form.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按V键切换黑天使之刃的攻击形态\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 642,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to summon the Predator Drone.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按V键召唤无人机·猎食者\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 644,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch to deployed mode.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按V键可以切换为架设状态\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 639,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press X to switch the left-click attack mode.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按X键可切换左键攻击模式\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 627,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Hold right-click to keep the machine gun's rotating barrels spun up.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按住右键可以使机枪转轮持续预热\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 633,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Hold left-click to charge for more damage.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按住左键可蓄力使伤害更高\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 631,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch to grenade-launcher mode.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按右键切换为榴弹发射模式\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 634,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch to venom-spray mode.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按右键切换为毒液喷射模式\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 629,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to use the bayonet.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按右键可以使用刺刀\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 638,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to use the bayonet; press V to toggle its visibility.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按右键可以使用刺刀，V键可以切换刺刀显示\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 637,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch to deployed mode.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按右键可以切换为架设状态\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 628,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to use the optical scope.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按右键可以打开光学瞄准镜\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 630,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to aim with magnification.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"按右键可以进行放大瞄准\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 658,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Tap right-click to switch modes.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"点按右键可切换模式\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 653,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"The bow cannot fire until fully charged.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"蓄力时间不满，无法发射弓箭\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 641,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"When the progress bar is full, right-click to activate the skill.\"",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "\"进度条攒满，可按右键释放技能\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/TGTaskUI.cht",
+        "key": "AddictionHalf",
+        "kind": "complex_scalar",
+        "line": 125,
+        "section": "TGTaskMessage"
+      },
+      "english": "<FONT COLOR=\"#FF0000\" >You are subject to the anti-addiction system. Because your play time exceeds 3 hours, mission rewards are halved.</FONT>",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "<FONT COLOR=\"#FF0000\" >您已被纳入防沉迷系统，游戏时间已超过3小时，因此任务奖励减半。</FONT>",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/TGTaskUI.cht",
+        "key": "AddictionNone",
+        "kind": "complex_scalar",
+        "line": 126,
+        "section": "TGTaskMessage"
+      },
+      "english": "<FONT COLOR=\"#FF0000\" >You are subject to the anti-addiction system. Because your play time exceeds 5 hours, there are no mission rewards.</FONT>",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "<FONT COLOR=\"#FF0000\" >您已被纳入防沉迷系统，游戏时间已超过5小时，因此无任务奖励。</FONT>",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/TGameGfxUI.cht",
+        "key": "KeyConflictString",
+        "kind": "complex_scalar",
+        "line": 547,
+        "section": "GfxMovie_SystemSettings"
+      },
+      "english": "The bindings for \"{KeyDescA}\" and \"{KeyDescB}\" conflict. Please set them again.",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "按键\"{KeyDescA}\"和\"{KeyDescB}\"设定冲突，请重新设置。",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/UTGameUI.cht",
+        "key": "ActionNeedHotKey",
+        "kind": "complex_scalar",
+        "line": 1408,
+        "section": "TGMessageBox"
+      },
+      "english": "The system function \"Description\" has no hotkey assigned. Select \"Confirm\" to restore the previous settings.",
+      "reason": "Raw quote or tag serialization is rejected by the simple INI writer; a validated writer for this exact complex field has not been established.",
+      "source": "系统功能\"Description\"没有被设置热键，点击\"确认\"恢复原设置",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5329,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"PVE Reward Rules\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"PVE奖励规则说明\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1239,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Dr. Z\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"z博士\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5336,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Exclusive Bundle\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"专属礼包\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5327,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Use Red Packet\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"使用红包\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5335,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Free Materials\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"免费材料\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5331,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Exchange Voucher\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"兑换券\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5330,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Redeem Crystals\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"兑换水晶\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1241,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Ice and Fire\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"冰与火\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".SetNameArray",
+        "kind": "complex_scalar",
+        "line": 3086,
+        "section": "TGameGfxUI.GfxMovie_AvatarRoom"
+      },
+      "english": "\"Holy Crown\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"圣冕\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5328,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Ranked Credit Star Rating Guide\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"天梯信用星级说明\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".SetNameArray",
+        "kind": "complex_scalar",
+        "line": 3084,
+        "section": "TGameGfxUI.GfxMovie_AvatarRoom"
+      },
+      "english": "\"Illusion Realm\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"幻域\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5337,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"View Tutorial\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"查看教学\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5326,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Version Update\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"版本更新\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5333,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Fanged Beast Power Chest\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"狰牙之力宝箱\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5325,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"NZQQ Top-Up\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"逆战充值\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1240,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Elite Enforcer\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"金牌打手\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1237,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Iron Wing Dragon\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"铁翼狂龙\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1238,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Iron Mask\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"铁面\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/UTGameUI.cht",
+        "key": "ResonateCondition",
+        "kind": "complex_scalar",
+        "line": 2393,
+        "section": "GfxMovie_WeaponSuitResonate"
+      },
+      "english": "\"You must obtain \"$WeaponName$\" as a primary weapon\"",
+      "reason": "The original quote or markup serialization is rejected by the simple INI writer; no validated writer for this exact field has been established.",
+      "source": "\"必须获得\"$WeaponName$\"主武器\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/UTGameUI.cht",
+        "key": "ReturnRoomFromTR",
+        "kind": "complex_scalar",
+        "line": 1465,
+        "section": "TGMessageBox"
+      },
+      "english": "Leave the mission?\\n\\nYou have not completed it. After leaving, use the \"Beginner Tutorial\" button in the room list to continue.",
+      "reason": "The original quote or markup serialization is rejected by the simple INI writer; no validated writer for this exact field has been established.",
+      "source": "确认退出任务？\\n\\n您未完成此次任务，退出以后您可以使用房间列表的\"新手教学\"按钮继续完成该任务",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/TGMatchUI.cht",
+        "key": "MatchLockTipContent",
+        "kind": "complex_scalar",
+        "line": 107,
+        "section": "MatchTipMessage"
+      },
+      "english": "First complete <FONT COLOR=\"#FE6F5F\" >$LevelNeedMatchCount$</FONT> rating matches to unlock rankings and skill assessment.",
+      "reason": "The original quote or markup serialization is rejected by the simple INI writer; no validated writer for this exact field has been established.",
+      "source": "请先进行<FONT COLOR=\"#FE6F5F\" >$LevelNeedMatchCount$</FONT>场评级赛解锁排行和技术评估",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".EquipListConfig",
+        "kind": "complex_scalar",
+        "line": 5409,
+        "section": "TGameGfxUI.GfxMovie_FiveEquipment"
+      },
+      "english": "\"See the mode instructions for unlock rules.\"",
+      "reason": "The original quote or markup serialization is rejected by the simple INI writer; no validated writer for this exact field has been established.",
+      "source": "\"解锁规则查看玩法说明\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5332,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Eighth Anniversary Coins ×5\"",
+      "reason": "The original quote or markup serialization is rejected by the simple INI writer; no validated writer for this exact field has been established.",
+      "source": "\"八周年纪念币×5\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".SetNameArray",
+        "kind": "complex_scalar",
+        "line": 3085,
+        "section": "TGameGfxUI.GfxMovie_AvatarRoom"
+      },
+      "english": "\"Mountains and Seas\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"山海\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".MechaNameArray",
+        "kind": "complex_scalar",
+        "line": 1294,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Gray Curtain\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"苍幕\"",
+      "status": "accepted, no validated writer"
+    },
+    {
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5334,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"New Year special: Tianji Awakening\"",
+      "reason": "Outer quotes are part of this complex value; the simple INI writer rejects the raw target and no validated writer for this exact field was established.",
+      "source": "\"新春限定 天极觉醒\"",
+      "status": "accepted, no validated writer"
+    }
+  ],
+  "game_files_modified": 0,
+  "review_note": "Source and target retain their quote or tag structure and token/number sequences; no active glossary entry or writer was added.",
+  "schema": 1
+}
