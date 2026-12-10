@@ -119,7 +119,7 @@ def _drop_faint(rgba, thr):
 
 def replace_texture(data, export_name, rgba, w=512, h=128):
     """Return new package bytes with the named Texture2D replaced by `rgba` (w*h*4 bytes).  The export is
-    kept in place (table untouched) if it fits: faint alpha (<= 6, 10, 16, 24 in turn) is dropped until the
+    kept in place (its SerialSize set to the new length) if it fits: faint alpha (<= 6, 10, 16, 24 in turn) is dropped until the
     compressed texture fits the original export; otherwise it is appended before the footer."""
     pkg = upk_protected.parse(data)
     e = next(x for x in pkg.exports if x["name"] == export_name)
@@ -131,6 +131,6 @@ def replace_texture(data, export_name, rgba, w=512, h=128):
             break
     else:
         blob = build_export(data, pkg, e, img, w, h, pkg.data_end)
-    if len(blob) < e["size"]:       # keep the export table byte-identical: pad with zeros
-        blob += bytes(e["size"] - len(blob))
+    # Do not zero-pad a smaller blob: the engine checks the export's SerialSize against the bytes it
+    # actually reads ("Serial size mismatch: Got N, Expected M") and aborts.  rebuild() writes the real size.
     return upk_protected.rebuild(data, {e["index"]: blob})
