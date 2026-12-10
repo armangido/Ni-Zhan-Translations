@@ -1,0 +1,2522 @@
+{
+ "maps": {
+  "AD43-Europe": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "AD43-Europe"
+  },
+  "ATD": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "ATD"
+  },
+  "ATD_Laboratory": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "ATD Laboratory"
+  },
+  "Abyss": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Dragon Abyss Sanctuary",
+   "zh": "龙渊谧殿"
+  },
+  "Asia_CAT1_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Cable Car Station",
+   "zh": "缆车车站"
+  },
+  "Canyon": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mech Match - Face the power of Storm Mech.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Storm Rift",
+   "zh": "风暴峡谷"
+  },
+  "Capital_1": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "London",
+   "zh": "伦敦"
+  },
+  "Capital_100": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Nine Provinces Dragon Tomb",
+   "zh": "九州龙陵"
+  },
+  "Capital_101": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Sakura City Festival",
+   "zh": "樱都庆典"
+  },
+  "Capital_110": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Jingjue Ancient City",
+   "zh": "精绝古城"
+  },
+  "Capital_111": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 111",
+   "zh": "风车小镇"
+  },
+  "Capital_112": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Time Ruins",
+   "zh": "时光遗迹"
+  },
+  "Capital_114": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Star Gate Fortress - Iron Wall",
+   "zh": "星门要塞-铁壁"
+  },
+  "Capital_115": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Starfall Farm",
+   "zh": "星落农场"
+  },
+  "Capital_116": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Celebration Manor",
+   "zh": "庆典庄园"
+  },
+  "Capital_118": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Playful Children's Room",
+   "zh": "稚趣童房"
+  },
+  "Capital_119": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Luminous Wonderland",
+   "zh": "夜光奇境"
+  },
+  "Capital_12": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Old Town",
+   "zh": "老城区"
+  },
+  "Capital_120": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Battleground 11",
+   "zh": "猎场11"
+  },
+  "Capital_121": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Snowflower City",
+   "zh": "瑞雪华都"
+  },
+  "Capital_122": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Castle Garden",
+   "zh": "古堡花园"
+  },
+  "Capital_130": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Moon Cradle Valley",
+   "zh": "捧月沟"
+  },
+  "Capital_14": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mech Match - Face the power of Storm Mech.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Champion Land",
+   "zh": "凯旋之地"
+  },
+  "Capital_140": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Twilight Castle",
+   "zh": "暮光古堡"
+  },
+  "Capital_15": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "800 Show",
+   "zh": "800秀"
+  },
+  "Capital_150": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Metropolis Revisited",
+   "zh": "再临大都会"
+  },
+  "Capital_155": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Void Fortress",
+   "zh": "虚空要塞"
+  },
+  "Capital_16": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Capital 16",
+   "zh": "遗忘之桥"
+  },
+  "Capital_160": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Sakura City",
+   "zh": "樱之都"
+  },
+  "Capital_17": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Tower Defense - Deploy traps to prevent the base from being destroyed.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Alliance Mansion",
+   "zh": "联盟大厦"
+  },
+  "Capital_170": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Changbai Heavenly Realm",
+   "zh": "长白天境"
+  },
+  "Capital_18": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Pudong town",
+   "zh": "浦东小镇"
+  },
+  "Capital_180": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Snow Mountain Legend",
+   "zh": "雪山传说"
+  },
+  "Capital_18_PBR": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Dark Moon Deserted Town",
+   "zh": "暗月荒镇"
+  },
+  "Capital_19": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Rooftop",
+   "zh": "楼顶"
+  },
+  "Capital_190": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Twilight Realm",
+   "zh": "暮光之境"
+  },
+  "Capital_2": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "South Station",
+   "zh": "南站"
+  },
+  "Capital_20": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Metropolis",
+   "zh": "大都会"
+  },
+  "Capital_200": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 200",
+   "zh": "试炼之塔"
+  },
+  "Capital_21": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Capital 21",
+   "zh": "荒漠补给站"
+  },
+  "Capital_210": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 210",
+   "zh": "异变樱之都"
+  },
+  "Capital_22": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Tower Defense - Deploy traps to prevent the base from being destroyed.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Desert Temple"
+  },
+  "Capital_220": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City of Night",
+   "zh": "夜阑之都"
+  },
+  "Capital_221": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Moon lunar order",
+   "zh": "月球乱序"
+  },
+  "Capital_23": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Enchanted Town",
+   "zh": "迷情小镇"
+  },
+  "Capital_230": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Abandoned City",
+   "zh": "荒废都市"
+  },
+  "Capital_24": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Florence",
+   "zh": "佛罗伦萨"
+  },
+  "Capital_240": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Lasti Island",
+   "zh": "拉斯提岛"
+  },
+  "Capital_250": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Star Ash: Lost Town",
+   "zh": "星烬:失落小镇"
+  },
+  "Capital_26": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Western Shadows",
+   "zh": "西部魅影"
+  },
+  "Capital_260": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Castle of Terror",
+   "zh": "古堡惊魂"
+  },
+  "Capital_26_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Western Shadows",
+   "zh": "新西部魅影"
+  },
+  "Capital_27": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Cold Wind Station",
+   "zh": "寒风车站"
+  },
+  "Capital_270": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Bitter Moon",
+   "zh": "凛冽之月"
+  },
+  "Capital_28": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 28"
+  },
+  "Capital_280": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City of Dreams",
+   "zh": "筑梦之城"
+  },
+  "Capital_290": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Azure Lost City",
+   "zh": "蔚蓝迷城"
+  },
+  "Capital_3": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mech Match - Face the power of Storm Mech.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Sun Plaza"
+  },
+  "Capital_30": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Dark Easter",
+   "zh": "黑暗复活节"
+  },
+  "Capital_301": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Strange Realm Palace",
+   "zh": "诡境地宫"
+  },
+  "Capital_31": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Amusement Park",
+   "zh": "游乐园"
+  },
+  "Capital_310": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Machine Rebellion",
+   "zh": "智械之叛"
+  },
+  "Capital_32": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "No Man’s Land",
+   "zh": "无人区"
+  },
+  "Capital_320": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Beneath the Mirror Ruins",
+   "zh": "镜墟之下"
+  },
+  "Capital_33": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Haige House",
+   "zh": "海格之家"
+  },
+  "Capital_330": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Endless Beast",
+   "zh": "无间困兽"
+  },
+  "Capital_34": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Space station",
+   "zh": "空间站"
+  },
+  "Capital_340": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Festival Surge",
+   "zh": "庆典狂澜"
+  },
+  "Capital_35": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Capital 35",
+   "zh": "雾都河畔"
+  },
+  "Capital_350": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Storm Beyond the Clouds",
+   "zh": "离云惊变"
+  },
+  "Capital_36": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 36"
+  },
+  "Capital_360": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 360"
+  },
+  "Capital_370": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 370"
+  },
+  "Capital_38": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Colorful Paradise",
+   "zh": "缤纷乐园"
+  },
+  "Capital_380": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 380"
+  },
+  "Capital_390": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 390"
+  },
+  "Capital_4": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Horror City",
+   "zh": "魔都惊魂"
+  },
+  "Capital_40": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Jungle Shadows",
+   "zh": "丛林魅影"
+  },
+  "Capital_400": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 400"
+  },
+  "Capital_41": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Hydroelectric Station",
+   "zh": "水电站"
+  },
+  "Capital_410": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 410"
+  },
+  "Capital_420": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 420"
+  },
+  "Capital_43": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Paradise Lost",
+   "zh": "失乐园"
+  },
+  "Capital_44": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Raging Sand Temple",
+   "zh": "狂沙圣殿"
+  },
+  "Capital_45": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 45"
+  },
+  "Capital_46": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 46"
+  },
+  "Capital_47": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 47"
+  },
+  "Capital_48": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Skyscraper",
+   "zh": "摩天大楼"
+  },
+  "Capital_4_2": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 4 2",
+   "zh": "魔都假日"
+  },
+  "Capital_4_new": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Metropolis Terror",
+   "zh": "魔都惊魂"
+  },
+  "Capital_4_new32": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Metropolis Terror",
+   "zh": "新魔都惊魂"
+  },
+  "Capital_5": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Railway Station",
+   "zh": "火车站"
+  },
+  "Capital_50": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Sakura City",
+   "zh": "樱之城"
+  },
+  "Capital_53": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Fantasy Park",
+   "zh": "幻想乐园"
+  },
+  "Capital_54": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Halloween Kitchen",
+   "zh": "万圣节厨房"
+  },
+  "Capital_55": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Fantasy Museum",
+   "zh": "奇幻博物馆"
+  },
+  "Capital_5_PBR": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 5 PBR"
+  },
+  "Capital_6": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Bridge",
+   "zh": "跨海大桥"
+  },
+  "Capital_60": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Snowy Land Mystery",
+   "zh": "雪域迷踪"
+  },
+  "Capital_7": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 7",
+   "zh": "英雄路"
+  },
+  "Capital_70": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Forbidden Magic Island",
+   "zh": "禁魔岛"
+  },
+  "Capital_77": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Lost Star Palace",
+   "zh": "遗落星宫"
+  },
+  "Capital_78": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Nether Castle",
+   "zh": "幽冥古堡"
+  },
+  "Capital_80": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Desert Labyrinth",
+   "zh": "沙漠迷城"
+  },
+  "Capital_80HJ_H_Main": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 80HJ H Main"
+  },
+  "Capital_81": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Starry Ruins",
+   "zh": "星空遗迹"
+  },
+  "Capital_83": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Starry City",
+   "zh": "繁星都市"
+  },
+  "Capital_9": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Quarry"
+  },
+  "Capital_90": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Cherry Valley",
+   "zh": "樱之谷"
+  },
+  "Capital_90HJ": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 90HJ"
+  },
+  "Capital_91": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Capital 91",
+   "zh": "生死瞬间"
+  },
+  "Capital_99": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Star Gate Fortress",
+   "zh": "星门要塞"
+  },
+  "City_1": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 1"
+  },
+  "City_100_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Training Ground",
+   "zh": "训练场"
+  },
+  "City_11": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Jiahua Square",
+   "zh": "嘉华广场"
+  },
+  "City_12": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Transformation Laboratory",
+   "zh": "变形实验室"
+  },
+  "City_15": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Survival - Defend the center from Cyborgs attack.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Skyline City",
+   "zh": "天际城"
+  },
+  "City_17": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 17"
+  },
+  "City_19": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 19"
+  },
+  "City_2": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "City 2",
+   "zh": "隐秘工厂"
+  },
+  "City_20": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 20",
+   "zh": "逆战高校"
+  },
+  "City_21": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Vanna Hotel",
+   "zh": "凡纳酒店"
+  },
+  "City_22": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 22"
+  },
+  "City_3": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City of the Living Dead",
+   "zh": "活死人城"
+  },
+  "City_30": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Snow Town",
+   "zh": "冰雪小镇"
+  },
+  "City_5": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Passenger Terminal",
+   "zh": "客运中心"
+  },
+  "City_50": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "North Station",
+   "zh": "北站"
+  },
+  "City_52": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Starlight Stadium",
+   "zh": "星光球场"
+  },
+  "City_7": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 7"
+  },
+  "City_71": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 71"
+  },
+  "City_72": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 72"
+  },
+  "City_74": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 74"
+  },
+  "City_75": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 75"
+  },
+  "City_75_t": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 75 t"
+  },
+  "City_78": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 78"
+  },
+  "City_8": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Passenger Terminal",
+   "zh": "客运中心"
+  },
+  "City_80": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Bamboo Town Pavilion",
+   "zh": "竹町阁"
+  },
+  "City_85": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 85"
+  },
+  "City_86": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 86"
+  },
+  "City_87": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City 87"
+  },
+  "City_88": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City of Fate",
+   "zh": "命运之城"
+  },
+  "City_89": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Worton Avenue",
+   "zh": "沃顿大道"
+  },
+  "City_9": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "City of the Living Dead",
+   "zh": "活死人城"
+  },
+  "City_90": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Alice Academy",
+   "zh": "爱丽丝学院"
+  },
+  "City_92": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Mech Match - Face the power of Storm Mech.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "City 92",
+   "zh": "裂隙驿站"
+  },
+  "Europe_01": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Europe 01"
+  },
+  "Europe_ATD33_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Weeping Souls Castle",
+   "zh": "泣魂古堡"
+  },
+  "FactoryNew_112_PBR": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "FactoryNew 112 PBR"
+  },
+  "Factory_04": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 04"
+  },
+  "Factory_1": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Survival - Defend the center from Cyborgs attack.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Assembly Center",
+   "zh": "装配中心"
+  },
+  "Factory_10": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Parking Lot",
+   "zh": "停车场"
+  },
+  "Factory_100": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mech TDM - Autobots, roll out!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Angel City 2033",
+   "zh": "天使城2033"
+  },
+  "Factory_101": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mech Destruction - Drive a MECH to defend or destroy the base core.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Eye of Apocalypse",
+   "zh": "末日之眼"
+  },
+  "Factory_102": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Industrial Park",
+   "zh": "工业园"
+  },
+  "Factory_104": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Factory 104",
+   "zh": "西部乡村"
+  },
+  "Factory_105": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Secret Factory",
+   "zh": "秘密工厂"
+  },
+  "Factory_107": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 107",
+   "zh": "运动馆"
+  },
+  "Factory_108": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Shooting Gallery",
+   "zh": "射击馆"
+  },
+  "Factory_108_1": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Lingnan Suburbs",
+   "zh": "岭南市郊"
+  },
+  "Factory_109": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Offshore Platform",
+   "zh": "海上平台"
+  },
+  "Factory_11": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Abyss of Fire",
+   "zh": "火之深渊"
+  },
+  "Factory_111": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 111",
+   "zh": "锦绣街"
+  },
+  "Factory_113": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Molten Crisis",
+   "zh": "熔火危机"
+  },
+  "Factory_119": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Stardust Research Institute",
+   "zh": "星尘研究所"
+  },
+  "Factory_13": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Factory 13",
+   "zh": "13号工厂"
+  },
+  "Factory_130": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Nuclear Power Plant",
+   "zh": "核电工厂"
+  },
+  "Factory_13_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Desert Bazaar",
+   "zh": "沙漠集市"
+  },
+  "Factory_15": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Mong Kok Night",
+   "zh": "旺角黑夜"
+  },
+  "Factory_18": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Free-for-all - Take down everyone and you will be the winner.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Death Construction Site"
+  },
+  "Factory_19": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Sniper Match - Welcome to the battlefield for snipers only.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Slaughter City"
+  },
+  "Factory_2": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Elimination - Don't hesitate to kill every single enemy.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Supplies Warehouse"
+  },
+  "Factory_20": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mech Match - Face the power of Storm Mech.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Building Yard",
+   "zh": "造船厂"
+  },
+  "Factory_200": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Mist Sea Defense Line",
+   "zh": "雾海防线"
+  },
+  "Factory_201": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Thunder Canyon",
+   "zh": "雷鸣峡谷"
+  },
+  "Factory_202_PBR": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Factory 202 PBR",
+   "zh": "阶下之隔"
+  },
+  "Factory_204": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 204",
+   "zh": "黑曜壁垒"
+  },
+  "Factory_21": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mech Match - Face the power of Storm Mech.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Polar Fortress",
+   "zh": "极地要塞"
+  },
+  "Factory_22": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Virus Zone",
+   "zh": "变异地带"
+  },
+  "Factory_22_New": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Mutation Zone",
+   "zh": "变异地带"
+  },
+  "Factory_22_New32": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Mutation Zone",
+   "zh": "新变异地带"
+  },
+  "Factory_23": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Stone City",
+   "zh": "巨石城"
+  },
+  "Factory_24": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 24"
+  },
+  "Factory_26": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Storage Center",
+   "zh": "仓储中心"
+  },
+  "Factory_27": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Escape - GSDU must prevent Rangers from escaping through the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Lab D9",
+   "zh": "D9研究所"
+  },
+  "Factory_28": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Bloody Assault",
+   "zh": "血腥突击"
+  },
+  "Factory_280": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Threshold Sanctuary",
+   "zh": "阈界圣殿"
+  },
+  "Factory_29": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Factory 29",
+   "zh": "高原矿区"
+  },
+  "Factory_290": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Godbreaker Nexus",
+   "zh": "逆神枢纽"
+  },
+  "Factory_3": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Defense Match - Defend the base from Cyborgs attack!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Steel Forest",
+   "zh": "钢铁森林"
+  },
+  "Factory_300": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Return to the Abyss",
+   "zh": "归墟"
+  },
+  "Factory_31": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Ice Factory",
+   "zh": "冰工厂"
+  },
+  "Factory_310": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 310"
+  },
+  "Factory_31_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Ice Factory",
+   "zh": "新冰工厂"
+  },
+  "Factory_320": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 320"
+  },
+  "Factory_33": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Desert Airport",
+   "zh": "沙漠机场"
+  },
+  "Factory_330": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 330"
+  },
+  "Factory_340": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 340"
+  },
+  "Factory_35_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Snow World",
+   "zh": "新冰雪世界"
+  },
+  "Factory_35_simple": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Ice World",
+   "zh": "冰雪世界"
+  },
+  "Factory_37": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Industrial Park - Grey",
+   "zh": "工业园-灰"
+  },
+  "Factory_37_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Industrial Park",
+   "zh": "新工业园"
+  },
+  "Factory_38": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Resort",
+   "zh": "度假村"
+  },
+  "Factory_39": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 39"
+  },
+  "Factory_4": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Elimination - Don't hesitate to kill every single enemy.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Material Station",
+   "zh": "原料站"
+  },
+  "Factory_40": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Beast Hunter Paradise",
+   "zh": "猎魔乐园"
+  },
+  "Factory_41": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Shattered Land",
+   "zh": "破碎之地"
+  },
+  "Factory_41_2": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Withered Factory",
+   "zh": "凋零工厂"
+  },
+  "Factory_42": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Bay of Fear",
+   "zh": "恐惧海湾"
+  },
+  "Factory_43": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 43"
+  },
+  "Factory_44": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Seaside Promenade",
+   "zh": "海滨长廊"
+  },
+  "Factory_45": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Factory 45",
+   "zh": "钟楼广场"
+  },
+  "Factory_46": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Repair Shop",
+   "zh": "修理厂"
+  },
+  "Factory_5": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Domination - Capture the target position and hold it to gather resources.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Oil Well",
+   "zh": "油井"
+  },
+  "Factory_50": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 50"
+  },
+  "Factory_51": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Tomb of Demonic Shadows",
+   "zh": "古墓魔影"
+  },
+  "Factory_52": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Ancient City Street Battle",
+   "zh": "古城巷战"
+  },
+  "Factory_55": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Yan Dragon Ice City",
+   "zh": "阎龙冰城"
+  },
+  "Factory_56": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Raging Sea Ocean Liner",
+   "zh": "怒海巨轮"
+  },
+  "Factory_57": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Stargate Fortress",
+   "zh": "星门堡垒"
+  },
+  "Factory_6": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Distribution Room"
+  },
+  "Factory_7": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Prison",
+   "zh": "监狱"
+  },
+  "Factory_73": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 73"
+  },
+  "Factory_74": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 74"
+  },
+  "Factory_78": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Galactic Battleship",
+   "zh": "银河战舰"
+  },
+  "Factory_8": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Elimination - Don't hesitate to kill every single enemy.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Snow Valley",
+   "zh": "飞雪谷"
+  },
+  "Factory_83": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Defense Match - Defend the base from Cyborgs attack!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Shadow of Cyborgs"
+  },
+  "Factory_9": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Factory 9"
+  },
+  "Factory_Frontline": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Assault Frontline",
+   "zh": "突袭前线"
+  },
+  "Forge": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Fuel Station",
+   "zh": "燃料站"
+  },
+  "Grenade_1": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Grenade Match - Fire in the hole!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Ice Fortress",
+   "zh": "寒冰要塞"
+  },
+  "Grenade_2": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Grenade Match - Fire in the hole!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Winter Paradise",
+   "zh": "冰雪乐园"
+  },
+  "Grotto": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Dragonbone Sacred Tomb",
+   "zh": "龙骸圣冢"
+  },
+  "HJ": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "HJ"
+  },
+  "Immortal": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Soaring Dragon Pavilion",
+   "zh": "龙翱天阁"
+  },
+  "KZ": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "KZ"
+  },
+  "Knife_1": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Melee Match - Leave all behind, it's grenade time!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Sewer",
+   "zh": "下水道"
+  },
+  "Knife_2": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Melee Match - Leave all behind, it's grenade time!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Hydraulic Workshop",
+   "zh": "液压车间"
+  },
+  "Knife_3": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Melee Match - Leave all behind, it's grenade time!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Snow Outpost",
+   "zh": "雪山前哨"
+  },
+  "Knife_4": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Melee Match - Leave all behind, it's grenade time!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Colosseum",
+   "zh": "斗兽场"
+  },
+  "Knife_5": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Melee Match - Leave all behind, it's grenade time!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Gravity Lab",
+   "zh": "重力实验室"
+  },
+  "Knife_6": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Melee Match - Leave all behind, it's grenade time!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Waterfall",
+   "zh": "瀑布"
+  },
+  "Knife_7": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Melee Match - Leave all behind, it's grenade time!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Research Center",
+   "zh": "研究中心"
+  },
+  "Laboratory": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Divine Ruins Island",
+   "zh": "神墟遗岛"
+  },
+  "MMC-Community": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "MMC-Community"
+  },
+  "MMC_2": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Everchanging Coast City",
+   "zh": "百变海岸城"
+  },
+  "Maya_1": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Temple",
+   "zh": "神庙"
+  },
+  "Maya_11": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Maya 11"
+  },
+  "Maya_13": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Maya 13",
+   "zh": "高架桥"
+  },
+  "Maya_16": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Sunset Station",
+   "zh": "日暮车站"
+  },
+  "Maya_17": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Samba City Old Alley",
+   "zh": "桑巴城旧巷"
+  },
+  "Maya_2": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Maya Garden",
+   "zh": "玛雅花园"
+  },
+  "Maya_20": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Summer Cruise",
+   "zh": "夏日游轮"
+  },
+  "Maya_21": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Beyond the Veil",
+   "zh": "穿越帷幕"
+  },
+  "Maya_2_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Temple Ruins",
+   "zh": "圣殿遗迹"
+  },
+  "Maya_3": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Survival - Defend the center from Cyborgs attack.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Altar",
+   "zh": "祭坛"
+  },
+  "Maya_30": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Jungle Temple",
+   "zh": "丛林圣殿"
+  },
+  "Maya_31": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Nuclear Power Plant",
+   "zh": "核能电站"
+  },
+  "Maya_32": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Maya 32",
+   "zh": "科林亚斯"
+  },
+  "Maya_4": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Aztec",
+   "zh": "吊桥"
+  },
+  "Maya_5": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Sniper Match - Welcome to the battlefield for snipers only.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Mine"
+  },
+  "Maya_6": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Archaeological Base",
+   "zh": "考古基地"
+  },
+  "Maya_7": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "OCT Bay",
+   "zh": "欢乐海岸"
+  },
+  "Maya_8": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Survival - Defend the center from Cyborgs attack.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Tomb of the Undead",
+   "zh": "古墓尸变"
+  },
+  "Maya_9": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Rose Manor",
+   "zh": "蔷薇庄园"
+  },
+  "Nuke": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Nuke"
+  },
+  "Nuke_1": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Refinery",
+   "zh": "光电厂"
+  },
+  "Office_1": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Office",
+   "zh": "办公室"
+  },
+  "Outpost_1": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Outpost 1"
+  },
+  "Outpost_2": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Jade Dragon Fortress",
+   "zh": "玉龙要塞"
+  },
+  "Outpost_3": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Outpost 3"
+  },
+  "PEPT-PVPAI": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "PEPT-PVPAI"
+  },
+  "ROT": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "ROT"
+  },
+  "Seashore": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Seashore"
+  },
+  "SeashoreNew_1_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Seaside Town",
+   "zh": "新海滨小镇"
+  },
+  "Seashore_1": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Seashore Town",
+   "zh": "海滨小镇"
+  },
+  "Seashore_11": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Jiangnan Museum",
+   "zh": "江南博物馆"
+  },
+  "Seashore_12": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Mick City",
+   "zh": "米克城"
+  },
+  "Seashore_12_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Mick City",
+   "zh": "新米克城"
+  },
+  "Seashore_13": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Marketplace",
+   "zh": "集市"
+  },
+  "Seashore_13_2": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Marketplace",
+   "zh": "集市"
+  },
+  "Seashore_14": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Dubi Town",
+   "zh": "杜比镇"
+  },
+  "Seashore_15": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Tianfu Power Station",
+   "zh": "天府电站"
+  },
+  "Seashore_18": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Seashore 18",
+   "zh": "鲸跃沙丘"
+  },
+  "Seashore_2": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Azure Sky Garden",
+   "zh": "海蓝天苑"
+  },
+  "Seashore_3": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Neighborhoods"
+  },
+  "Seashore_4": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "The Beacon"
+  },
+  "Seashore_6": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Crazy TDM - Bring on the cutting-edge weapon system.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Crazy Town",
+   "zh": "疯狂小镇"
+  },
+  "Seashore_8": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Island Camp",
+   "zh": "海岛营地"
+  },
+  "Seashore_9": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Greece",
+   "zh": "希腊"
+  },
+  "Ship_11_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Research Ship",
+   "zh": "科考船"
+  },
+  "Ship_2": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Sniper Match - Welcome to the battlefield for snipers only.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Cargo Ship"
+  },
+  "Ship_3": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Ship 3"
+  },
+  "Ship_4": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Aircraft Carrier",
+   "zh": "航空母舰"
+  },
+  "Ship_4_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Drilling Platform",
+   "zh": "钻井平台"
+  },
+  "Ship_5": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Silent Dock",
+   "zh": "码头"
+  },
+  "Ship_6": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Ammunition Depot",
+   "zh": "弹药库"
+  },
+  "Ship_7": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Super TDM - Enlarge the battlefield and let the killing begin.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Harbor Entrance"
+  },
+  "Shrine_1": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Temple of Water",
+   "zh": "水之神殿"
+  },
+  "SkyCity": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Disordered Divine Realm",
+   "zh": "失序神界"
+  },
+  "Slum_1": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Slum 1",
+   "zh": "西部小镇"
+  },
+  "SnowBerg": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "SnowBerg"
+  },
+  "SteamPunk_1": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Winter Fortress",
+   "zh": "凛冬要塞"
+  },
+  "Tank": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Tank Match - King of land war, let enemies tremble in the fire!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Wild Frontier"
+  },
+  "Tank_2": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Tank Siege - Destroy the target building in the limited time.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Wild Frontier"
+  },
+  "Tank_3": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Tank Match - King of land war, let enemies tremble in the fire!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Ammar Tower"
+  },
+  "Tuscan": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Blood Castle",
+   "zh": "赤色要塞"
+  },
+  "Tutorial": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Tutorial",
+   "zh": "训练场"
+  },
+  "Tutorial_1": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "One-on-One - Two players are pitted against each other in a classic duel to the finish!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Desert Camp",
+   "zh": "荒漠营地"
+  },
+  "Tutorial_10": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Zombie Training Level",
+   "zh": "僵尸训练关"
+  },
+  "Tutorial_11": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Eastern City",
+   "zh": "东方市"
+  },
+  "Tutorial_2": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "One-on-One - Two players are pitted against each other in a classic duel to the finish!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Trenches"
+  },
+  "Tutorial_4": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Area 21",
+   "zh": "21区"
+  },
+  "Tutorial_5": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "Encirclement - Get in the position and smack down the enemy, move!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Hidden Place",
+   "zh": "藏匿之地"
+  },
+  "Tutorial_8": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "Damascus",
+   "zh": "大马士革"
+  },
+  "Tutorial_8_PBR": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "New Damascus",
+   "zh": "新大马士革"
+  },
+  "Tutorial_9": {
+   "needs_review": false,
+   "source": "assault-fire-art-corrected",
+   "subtitle": "One-on-One - Two players are pitted against each other in a classic duel to the finish!",
+   "subtitle_source": "assault-fire-art-corrected",
+   "title": "Base X",
+   "zh": "X基地"
+  },
+  "Universe_10": {
+   "needs_review": false,
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Lunar Frontier",
+   "zh": "月之边境"
+  },
+  "Village": {
+   "needs_review": true,
+   "review_reason": "title longer than 22 characters; check it fits",
+   "source": "v155-translation",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Dragon's Roar Misty Sea",
+   "zh": "龙吟雾海"
+  },
+  "WB1": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "WB1"
+  },
+  "WB_foundry": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "mode-from-map-prefix",
+   "title": "WB foundry",
+   "zh": "铸造厂"
+  },
+  "Whitebox_01": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "Whitebox 01"
+  },
+  "World_10": {
+   "needs_review": true,
+   "source": "fallback-from-file-name",
+   "subtitle": "",
+   "subtitle_source": "none",
+   "title": "World 10",
+   "zh": "虚空禁地"
+  }
+ },
+ "schema": 1
+}

@@ -61,3 +61,19 @@ If the menus misbehave, run `install.bat --no-ui` (or create an empty file `no-u
 or run uninstall.bat and then install again with `--no-ui`. Labels that are too long for their box:
 put a shorter English text in `overrides/ui-short.json` as `{"中文": "Short"}`; see
 `reports/ui-gfx-wide-labels-v155.json` for the longest ones.
+
+## Map loading screens (English titles)
+
+install.bat / update.bat also replace the title art on the map loading screens (the "LoadingWord" pictures in
+`TGame\CookedPC\UI\Maps\HUD_Map_*.upk`) with English text in the same style. The pictures are drawn on your PC
+from your own game files (nothing is downloaded or shared), which takes a few minutes. Requirements: the Windows
+fonts Times New Roman Bold and Arial Narrow (normally in `C:\Windows\Fonts`) and Python's Pillow package, which
+install.bat installs for you (`requirements.txt`). If either is missing the loading screens are skipped with a
+message and the rest of the translation still installs.
+
+Only maps whose English name was reviewed are changed, and only if your `HUD_Map_*.upk` is byte-identical to the
+supported game version (otherwise it is skipped, for example after a game update). Every new picture is read back
+and checked before it is installed. Some packages end up slightly larger than the original; the install output and
+the install state file list them. Originals are backed up and restored byte for byte by uninstall.bat.
+
+To skip this part run `install.bat --no-loading` (or create an empty file `no-loading.txt` next to install.bat).
