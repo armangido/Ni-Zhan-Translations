@@ -177,6 +177,14 @@ def plan_install(root,manifest,package,backup_root,tr):
 
 def install(root,manifest,package,backup_root,tr,apply=False,now=None):
     plan=plan_install(root,manifest,package,backup_root,tr)
+    return apply_plan(root,manifest["version"],plan,backup_root,tr,apply,now)
+
+
+def apply_plan(root,version,plan,backup_root,tr,apply=False,now=None):
+    """Back up originals, replace files transactionally, write the install log.
+
+    plan items: rel, state, data, original_sha256, installed_sha256, size, backup.
+    """
     todo=[p for p in plan if p["state"]!="already-installed"]
     if not apply or not todo:
         return {"applied":False,"stamp":None,"plan":[{k:p[k] for k in ("rel","state","original_sha256","installed_sha256","size")} for p in plan]}
@@ -187,7 +195,7 @@ def install(root,manifest,package,backup_root,tr,apply=False,now=None):
         n+=1; stamp=now.strftime("%Y%m%dT%H%M%SZ")+"-%d"%n
     dest=backup_root/stamp
     items=[]
-    log={"schema":1,"version":manifest["version"],"state":"pending","files":{}}
+    log={"schema":1,"version":version,"state":"pending","files":{}}
     for p in todo:
         rel=p["rel"]
         raw=(p["backup"] if p["backup"] else tr.safe_path(root,rel)).read_bytes()

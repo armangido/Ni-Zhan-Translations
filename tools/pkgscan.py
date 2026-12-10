@@ -18,6 +18,7 @@ import struct
 import zlib
 
 import gfx_readonly as gfx
+import upk_protected
 from formats import ini
 
 PKG_TAG = 0x9E2A83C1
@@ -103,6 +104,14 @@ def parse_package(data):
     if size < 64:
         raise Unreadable("file too small for a package header")
     tag = struct.unpack_from("<I", data, 0)[0]
+    if tag in upk_protected.TAGS:
+        try:
+            p = upk_protected.parse(data)
+        except upk_protected.Unsupported as e:
+            raise Unreadable("protected package not understood: %s" % e)
+        return {"version": None, "licensee": None, "protected": True, "names": p.names,
+                "name_range": p.name_range(), "notes": [],
+                "exports": [(e["offset"], e["offset"] + e["size"], e["name"]) for e in p.exports if e["size"]]}
     if tag != PKG_TAG:
         raise Unreadable("no UE3 package tag (encrypted, byte-swapped or not a package)")
     try:
@@ -263,7 +272,7 @@ def _decode(raw):
     return None, None
 
 
-def scan_movie(data):
+def scan_movie(data, scan_raw=True):
     """Return (rows, notes, partial_reason).  rows: dict(tag,id,offset,encoding,text)."""
     movie = decompress_movie(data)
     rows, notes, seen = [], {"undecoded_text_tags": 0}, set()
@@ -311,7 +320,7 @@ def scan_movie(data):
         if idx == 0:
             raise
         reason = "tag stream stopped: %s" % ex
-    for off, enc, text in raw_scan(movie):
+    for off, enc, text in (raw_scan(movie) if scan_raw else ()):
         if not any(text in s or s in text for s in seen):
             rows.append({"tag": "raw", "id": None, "tag_index": None, "sprite_path": None, "offset": off, "encoding": enc, "text": text})
     return rows, notes, reason
@@ -377,11 +386,18 @@ def scan_file(path, rel, known):
                 rep.update(status="unreadable", reason=str(e)); return rep, []
             if info["names"] is None or info["exports"] is None:
                 rep.update(status="partial", reason="; ".join(info["notes"]))
-            for off, enc, text in raw_scan(data):
+            # protected UI packages: payloads are binary UE3 objects (textures, meshes); a raw
+            # scan only produces noise, the movies are read structurally below
+            for off, enc, text in (() if info.get("protected") else raw_scan(data)):
                 rows.append({"file": rel, "package": rel, "export": attribute(off, info), "tag": None, "id": None,
                              "tag_index": None, "sprite_path": None, "offset": off, "encoding": enc, "text": text})
             embedded = []
-            for off, blob, _ in find_embedded_movies(data):
+            if info.get("protected"):
+                sources = ((lo + o, b, x) for lo, hi, _n in info["exports"]
+                           for o, b, x in find_embedded_movies(data[lo:hi]))
+            else:
+                sources = find_embedded_movies(data)
+            for off, blob, _ in sources:
                 try:
                     r, notes, reason = scan_movie(blob)
                 except gfx.FormatError as e:

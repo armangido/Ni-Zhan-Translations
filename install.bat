@@ -37,7 +37,7 @@ if not exist "%GAMEDIR%\Config" (
 :run
 echo Game folder: %GAMEDIR%
 echo.
-py -3.12 -X utf8 "%~dp0tools\player_install.py" install --game-dir "%GAMEDIR%"
+py -3.12 -X utf8 "%~dp0tools\player_install.py" install --game-dir "%GAMEDIR%" %*
 set RC=%ERRORLEVEL%
 echo.
 pause
