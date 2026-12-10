@@ -13,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
 import transactions  # noqa: E402
+import create_room_gfx  # noqa: E402
 import ui_package  # noqa: E402
 import upk_protected  # noqa: E402
 
@@ -81,11 +82,18 @@ def ui_files(game):
     return sorted(p for p in base.rglob("*.upk") if p.is_file() and not p.is_symlink())
 
 
-def patch_file(path, translate):
+def patch_ui_package(raw, translate, version, rel):
+    new, report = ui_package.patch_package(raw, translate)
+    if version == "v155" and rel == create_room_gfx.PATH:
+        new = create_room_gfx.patch_package(new)
+    return new, report
+
+
+def patch_file(path, translate, version=None, rel=None):
     raw = path.read_bytes()
     if not upk_protected.is_protected(raw[:4]):
         raise upk_protected.Unsupported("not a protected package")
-    new, report = ui_package.patch_package(raw, translate)
+    new, report = patch_ui_package(raw, translate, version, rel)
     return raw, new, report
 
 
@@ -142,7 +150,7 @@ def build_manifest(game, version, out_report=None):
     for p in ui_files(game):
         rel = p.relative_to(game).as_posix()
         try:
-            raw, new, report = patch_file(p, translate)
+            raw, new, report = patch_file(p, translate, version, rel)
         except upk_protected.Unsupported as e:
             skipped.append({"file": rel, "reason": str(e)}); continue
         if new == raw:
@@ -184,7 +192,7 @@ def plan(game, version, backup_root, translate=None, log=print):
             msgs.append("%s %s" % ("already patched:" if mine else "skipped (game file differs from the supported version):", rel))
             continue
         try:
-            new, report = ui_package.patch_package(raw, translate)
+            new, report = patch_ui_package(raw, translate, version, rel)
             verify(raw, new, report)
         except (ValueError, upk_protected.Unsupported) as e:
             msgs.append("skipped %s: %s" % (rel, e)); continue

@@ -16,7 +16,8 @@ import zlib
 from unittest.mock import patch
 
 import audit_structured_strings as structured
-from formats import catalog, ini
+import create_room_gfx
+from formats import catalog, create_room, ini
 import gfx_readonly
 import gfx_writer as gfx
 import nzqq_tr as tr
@@ -480,8 +481,10 @@ def ui_audit(audit, game):
             continue
         if manifest_ok:
             try:
-                new, report = ui_package.patch_package(raw, translate)
+                new, report = ui_install.patch_ui_package(raw, translate, "v155", rel)
                 ui_install.verify(raw, new, report)
+                if rel == create_room_gfx.PATH:
+                    result["Create Room display captions"] = len(create_room_gfx.LABELS)
             except GFX_EXCEPTIONS:
                 package_ok = False
                 result["rewrite_refused"] = True
@@ -576,11 +579,30 @@ def config_fields(text):
             yield i, section, key, field, kind, source
 
 
+def create_room_counts(rel, text):
+    counts = Counter()
+    for _, _, field, _, _, source, _ in create_room.caption_lists(rel, text):
+        counts[field] += bool(ini.HAN.search(source))
+    if rel == create_room.HELP_FILE:
+        counts["help descriptions"] = sum(bool(ini.HAN.search(source))
+                                          for _, _, _, _, source in create_room.help_spans(text))
+    if rel == create_room.ENGINE:
+        counts["MatchTypeName (eight PvE modes)"] = sum(
+            section == "UTGame.TGOnlineLogic" and key == "+TGMatchTypeMappings"
+            and field == "MatchTypeName" and source in create_room_gfx.LABELS
+            for _, section, key, field, _, source in config_fields(text))
+        counts["ModeTitle"] = sum(
+            section == "UTGame.TGModeGuideController" and key == ".TGPVEMODELIST" and field == "ModeTitle"
+            for _, section, key, field, _, _ in config_fields(text))
+    return counts
+
+
 def config_audit(audit, export, stage, source_root):
     actual_fields = set()
     pending = []
     contexts = defaultdict(dict)
     stats = Counter()
+    room_counts = defaultdict(Counter)
     for part in ("TGame", "Engine"):
         ref_name = "manifest.json" if part == "TGame" else "engine-f4-source-manifest.json"
         reference = tr.load(tr.ROOT / "versions/v155" / ref_name)["files"]
@@ -630,7 +652,11 @@ def config_audit(audit, export, stage, source_root):
                 after = Counter(config_fields(after_text))
                 stats[f"{part} staged files compared"] += 1
             else:
+                after_text = text
                 after = Counter(before)
+            if part == "TGame":
+                for label, contents in (("original", text), ("staged", after_text)):
+                    room_counts[label].update(create_room_counts(rel, contents))
             for row in before:
                 index, section, key, field, kind, source = row
                 loc = {"part": part, "file": rel, "section": section, "key": key}
@@ -673,6 +699,7 @@ def config_audit(audit, export, stage, source_root):
                   suggestion_status="existing wording, no writer proof" if guess else None,
                   syntax=kind, first_line=index + 1)
     audit.metadata["config"] = dict(stats)
+    audit.metadata["create_room_config_chinese"] = {k: dict(v) for k, v in room_counts.items()}
     return contexts
 
 
