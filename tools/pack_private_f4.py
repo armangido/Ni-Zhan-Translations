@@ -63,6 +63,9 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
     exported={row["path"]:row for row in audit["files"]}
     stage_manifest=tr.load(staged/"staged-manifest.json")
     staged_files=stage_manifest["files"]
+    room_captions = stage_manifest.get("create_room_captions")
+    if room_captions is not None and (room_captions != 1 or reference["version"] != "v155"):
+        raise ValueError("unsupported Create Room caption staging version")
     structured_mode=stage_manifest.get("structured_mode")
     if not tr.supported_structured_mode(structured_mode):
         raise ValueError("unsupported structured staging mode")
@@ -200,6 +203,10 @@ def pack(source_root,export_root,staged_root,ref_file,output_root,verify_all=Fal
         if incoming_entries:
             expected,extra=incoming_mod.apply_fields(rel,expected,incoming_entries)
             structured+=extra
+        if room_captions:
+            from formats import create_room
+            expected, extra = create_room.replace(rel, expected)
+            structured += extra
         n=simple+structured
         if structured_mode and (row.get("simple_changes")!=simple or
                                 row.get("structured_changes")!=structured):

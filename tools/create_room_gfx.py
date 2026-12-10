@@ -1,0 +1,121 @@
+"""Translate the legacy Create Room mode list at its AVM1 display setter."""
+import hashlib
+import struct
+
+import gfx_writer as gfx
+import ui_package
+import upk_protected
+
+PATH = "CookedPC/UI/CreateRoom.upk"
+LABELS = {
+    "僵尸猎场": "Z. Hunt",
+    "塔防战": "TD",
+    "僵尸秘境": "Z. Realm",
+    "欢乐防线": "Fun Def.",
+    "猎场番外篇": "Hunt Bonus",
+    "僵尸塔防": "Z. TD",
+    "无尽塔防": "Endl. TD",
+    "生存战": "Surv.",
+}
+SETTER = b"\x8e\x18\x00SetMatchTypeData\x00\x00\x00\x07\x2a\x00"
+BODY_LENGTH = 341
+BODY_SHA256 = "33a4f4199009fe37df85c24af9e47cf57947023fe127fa7b6309a2c145cd7001"
+
+GET_VARIABLE = b"\x1c"
+SET_VARIABLE = b"\x1d"
+DEFINE_LOCAL = b"\x3c"
+GET_MEMBER = b"\x4e"
+SET_MEMBER = b"\x4f"
+LESS = b"\x48"
+STRICT_EQUALS = b"\x66"
+NOT = b"\x12"
+INCREMENT = b"\x50"
+CALL_METHOD = b"\x52"
+INDEX = "nzTranslationIndex"
+ARRAY = "MatchTypeArray"
+
+
+def push(*values):
+    data = b"".join(b"\x00" + v.encode("utf-8") + b"\x00" if isinstance(v, str)
+                    else b"\x07" + struct.pack("<i", v) for v in values)
+    return b"\x96" + struct.pack("<H", len(data)) + data
+
+
+def branch(opcode, distance):
+    return struct.pack("<BHh", opcode, 2, distance)
+
+
+def setter_prefix():
+    # var MatchTypeArray = MatchTypeArray.slice(); use the local copy below
+    copy = (push(ARRAY, 0, ARRAY) + GET_VARIABLE + push("slice") + CALL_METHOD
+            + DEFINE_LOCAL + push(INDEX, 0) + DEFINE_LOCAL)
+    index = push(INDEX) + GET_VARIABLE
+    array = push(ARRAY) + GET_VARIABLE
+    item = array + index
+    check = index + array + push("length") + GET_MEMBER + LESS + NOT
+
+    cases = bytearray()
+    for source, english in LABELS.items():
+        replace = item + push(english) + SET_MEMBER
+        cases += item + GET_MEMBER + push(source) + STRICT_EQUALS + NOT
+        cases += branch(0x9D, len(replace)) + replace
+
+    advance = push(INDEX) + index + INCREMENT + SET_VARIABLE
+    body = cases + advance
+    # Exit into the original setter, whose relative branch offsets stay intact.
+    loop = check + branch(0x9D, len(body) + 5) + body
+    return copy + loop + branch(0x99, -len(loop) - 5)
+
+
+def movies(raw):
+    for export in upk_protected.parse(raw).exports:
+        if export["name"] != "CreateRoom":
+            continue
+        offset, size = export["offset"], export["size"]
+        payload = raw[offset:offset + size]
+        for length, start, count in ui_package.find_movies(payload):
+            yield export["index"], payload, length, start, count
+
+
+def setter_tag(movie):
+    if movie[:3] != b"GFX" or movie[3] < 7:
+        raise ValueError("unsupported Create Room movie")
+    # v155 keeps the setter in a top-level DoAction tag.
+    hits = [(hdr, start, end, long_form) for code, hdr, start, end, long_form
+            in gfx.split_tags(movie, gfx._rect_end(movie, 8) + 4, len(movie))
+            if code == 12 and SETTER in movie[start:end]]
+    if len(hits) != 1:
+        raise ValueError("expected one v155 Create Room setter tag")
+    return hits[0]
+
+
+def extend_setter(payload, prefix):
+    if payload.count(SETTER) != 1:
+        raise ValueError("ambiguous v155 Create Room setter")
+    size = payload.index(SETTER) + len(SETTER)
+    start = size + 2
+    end = start + BODY_LENGTH
+    length = struct.unpack_from("<H", payload, size)[0]
+    if length != BODY_LENGTH or hashlib.sha256(payload[start:end]).hexdigest() != BODY_SHA256:
+        raise ValueError("unexpected v155 Create Room setter bytecode")
+    return payload[:size] + struct.pack("<H", length + len(prefix)) + prefix + payload[start:]
+
+
+def patch_package(raw):
+    candidates = list(movies(raw))
+    if len(candidates) != 1:
+        raise ValueError("expected one v155 Create Room movie")
+    export, payload, length, start, count = candidates[0]
+    movie = payload[start:start + count]
+    tag, body, end, long_form = setter_tag(movie)
+    prefix = setter_prefix()
+    replaced = extend_setter(movie[body:end], prefix)
+    updated = movie[:tag] + gfx.tag_bytes(12, replaced, long_form) + movie[end:]
+    updated = updated[:4] + struct.pack("<I", len(updated)) + updated[8:]
+    value = struct.pack("<iii", len(updated) + 4, 0, len(updated))
+    data = payload[:length] + value + updated + payload[start + count:]
+    output = upk_protected.rebuild(raw, {export: data})
+    recovered = list(movies(output))
+    if len(recovered) != 1 or recovered[0][1] != data:
+        raise ValueError("Create Room movie failed package read-back")
+    return output

@@ -1,0 +1,258 @@
+{
+  "ContainedType1": {
+    "source_sha256": "2701e84267efa0f66fd59cf5cdb996b6986166dca69da8ec69af39e89e9a3ecc",
+    "english": "Special Weapons:@@Eliminate the opposing team using only the designated weapons."
+  },
+  "ContainedType2": {
+    "source_sha256": "736130d61d89efb15995b06cd298bd8c31b34f5d17bcf4bc4709f6628bd96d7b",
+    "english": "Duel:@@One player per side. Defeat your opponent."
+  },
+  "8193Type": {
+    "source_sha256": "c20b171e7a269020eabd46d4f9cb0ee639cf0ac314adab4b991fd5244b67e839",
+    "english": "Survival:@@Hold your ground together as wave after wave of cyborgs attacks. Surviving is the only way to win."
+  },
+  "8194Type": {
+    "source_sha256": "69e62ff0f43916c5df5847018551c1effb9116d6378c70bdd61210da2b11ee82",
+    "english": "Base Defense:@@Protect the base from the incoming hordes. Work together to keep it intact."
+  },
+  "8195Type": {
+    "source_sha256": "32762aefd4b5de1834a906fbe7b52fcd07bb6a3973bb8b5251810274f6b4e25f",
+    "english": "Manhunt:@@An elite squad has a classified mission: take out Iron Mask, the leader of an international terrorist organization."
+  },
+  "8197Type": {
+    "source_sha256": "35acba10dd77945c84e3df0a4e9c499bebee3706ee9c363b784bf544fb592af8",
+    "english": "Tower Defense:@@Place traps where they can do the most damage. Break the cyborg assault before the attackers reach the portal."
+  },
+  "8199Type": {
+    "source_sha256": "4be70542a9f42cae072f6fcba8e79dcc85dea0f1802b0540320f8e847326f3c5",
+    "english": "Endless Tower Defense:@@The waves never stop. How long can you hold out?"
+  },
+  "8200Type": {
+    "source_sha256": "9e6bae539b476cbd43bdb19bbf33aebfebd3ca36a87a9649751b160bae9a0703",
+    "english": "Demon Hunt:@@Enter a world where it is just you and the bosses!"
+  },
+  "8204Type": {
+    "source_sha256": "c4a24ffd1b25e9df102d9e653a8e0c58e070b925ec253f840b14729850c51f2f",
+    "english": "Zombie Tower Defense:@@Score as many team points as you can in 30 minutes!"
+  },
+  "8206Type": {
+    "source_sha256": "1df48c8a9766a0072bf31b146390aea4fdcce9a8a43aad6b8baebebf2fa2f622",
+    "english": "Fun Defense:@@Activate devices to earn traps, place them along the approach, and defend the core from the cyborg army!"
+  },
+  "8241Type": {
+    "source_sha256": "fdb60fc21449039accec3bffd247589a518540d4b1134a1e713ac392bd9c8daa",
+    "english": "Tower Defense Duel:@@Disrupt your opponents, strengthen your defenses, and clear every wave before they do!"
+  },
+  "4100Type": {
+    "source_sha256": "d8bc71698bafb32b047a472010983fd342b46c31a1338a5da626fc915a1438d0",
+    "english": "Free-for-All:@@There are no teams. Take out every opponent you encounter."
+  },
+  "4097Type": {
+    "source_sha256": "cce94ba049b2fbcb781c945688831a23ae1b5d4a3821e732d1a5615f83e97f39",
+    "english": "Defusal:@@Attackers must plant and detonate the C4 at a target site before time expires. Defenders must stop them. Players cannot respawn during a round."
+  },
+  "4098Type": {
+    "source_sha256": "c44cea983c48c822f8b2652072a149367480a6328616fd08193d02b87a3e1332",
+    "english": "Team Deathmatch:@@Eliminate the opposing team. Players respawn after death."
+  },
+  "4099Type": {
+    "source_sha256": "8e6c9325507d6d09294eb4c83439fa760b6114a34e10c40239bc5710b3fdceb5",
+    "english": "Elimination:@@Wipe out the opposing team before time expires. Players cannot respawn during a round."
+  },
+  "4102Type": {
+    "source_sha256": "4116d11f13d72c8cbe1224aa28bbc31d7fe68afdef999f7ee11249b62c0d7604",
+    "english": "Control Point:@@Fight over the resource point at the center of the map to earn more resources. Players respawn after death."
+  },
+  "4103Type": {
+    "source_sha256": "5c852470a7e26664be5521a60905453d433ab56a901a64942e85483b66a63969",
+    "english": "Escape:@@Before time runs out, the escape team must activate switch A or B and get at least one teammate to the exit. The defenders can guard either the switches or the exit. Players cannot respawn during a round."
+  },
+  "4104Type": {
+    "source_sha256": "2311ed05ea840958bb520c6fed29b07c0a5b27944be76fff9f5eaaaeb7934be3",
+    "english": "Large Team Deathmatch:@@The teams spawn at opposite ends of the map. Reach the kill target first or lead on kills when time expires. Players respawn after death. Up to 16 versus 16."
+  },
+  "4107Type": {
+    "source_sha256": "f46cfd61e2f81c0e9c486efa6d55cd6a177172d8e8eb1eb35f5dbbee87f4df13",
+    "english": "Classic Defusal:@@Start with a basic pistol and spend money on weapons during the match. Attackers must plant and detonate the C4 before time expires. Defenders must stop the detonation."
+  },
+  "4109Type": {
+    "source_sha256": "58462f1871e52182147db684d9797de7f3e3f10b44cdd1eb01619ac647a6785c",
+    "english": "Lone Hero:@@Eliminate the opposing team before time expires. When only 1 player remains on a team, they become a Hero with enhanced abilities and grow stronger as they fight. Players cannot respawn during a round."
+  },
+  "4113Type": {
+    "source_sha256": "58462f1871e52182147db684d9797de7f3e3f10b44cdd1eb01619ac647a6785c",
+    "english": "Lone Hero:@@Eliminate the opposing team before time expires. When only 1 player remains on a team, they become a Hero with enhanced abilities and grow stronger as they fight. Players cannot respawn during a round."
+  },
+  "4114Type": {
+    "source_sha256": "58462f1871e52182147db684d9797de7f3e3f10b44cdd1eb01619ac647a6785c",
+    "english": "Lone Hero:@@Eliminate the opposing team before time expires. When only 1 player remains on a team, they become a Hero with enhanced abilities and grow stronger as they fight. Players cannot respawn during a round."
+  },
+  "4116Type": {
+    "source_sha256": "51093b7a51dc65f340d27f677a05e076b3c59e16b84834a3b7e27debe2d88125",
+    "english": "Armored Escort:@@The attackers must escort the armored vehicle to its destination before time expires. The defenders must stop it. Teams play 2 rounds, one on each side. Players respawn after death."
+  },
+  "4120Type": {
+    "source_sha256": "f111309be20a59be6ae6e187420d30713a69cb916b6a4568ecb8f8931f63e500",
+    "english": "Blade Frenzy:@@Fight with blades and unleash awakening abilities."
+  },
+  "4122Type": {
+    "source_sha256": "30c3758278bbeb6e5ebf2b67139e6224ecbadef13ccd8c14063bfcc0d9953265",
+    "english": "Treasure Raiders:@@Smash crates to score points and set traps for the other team before time expires."
+  },
+  "4124Type": {
+    "source_sha256": "cce94ba049b2fbcb781c945688831a23ae1b5d4a3821e732d1a5615f83e97f39",
+    "english": "Defusal:@@Attackers must plant and detonate the C4 at a target site before time expires. Defenders must stop them. Players cannot respawn during a round."
+  },
+  "4125Type": {
+    "source_sha256": "c44cea983c48c822f8b2652072a149367480a6328616fd08193d02b87a3e1332",
+    "english": "Team Deathmatch:@@Eliminate the opposing team. Players respawn after death."
+  },
+  "512Type": {
+    "source_sha256": "480a0490e508019e4ddfc253b15bc1eaa4e98810a314d61522f5544edcaa9927",
+    "english": "Mech Battle:@@"
+  },
+  "513Type": {
+    "source_sha256": "41694ca2b6a3c7e9522fc6223b258be6b0b5642d5647e7034e9aee0c888d2208",
+    "english": "Mech Battle:@@Pilot a mech to repel the humans, or join the human team and work together to destroy the mechs."
+  },
+  "514Type": {
+    "source_sha256": "d18198cf49f8b35a6e94387d9718d675b02dd69173547197371912561c6b9b63",
+    "english": "Mech Team Deathmatch:@@Destroy the opposing team. Players respawn after death."
+  },
+  "515Type": {
+    "source_sha256": "00451f2fa9962b97b55d79a56c36a608ce997350dff7524016719d5f640d0c6b",
+    "english": "Tank Battle:@@Destroy the opposing tanks. Players respawn after death."
+  },
+  "516Type": {
+    "source_sha256": "9ef2ac3b5e902433517d60b409e517864ceb26625ef5653bc337202b6d9c5118",
+    "english": "Mutation:@@Humans must survive until the round ends or eliminate every mutant. Mutants must infect every surviving human."
+  },
+  "517Type": {
+    "source_sha256": "b08a14fbde5603d3941f236a25ef01a489c9f1295b44e5db0508cef222bb9691",
+    "english": "Crazy Team Deathmatch:@@Use the special weapons and items found on the map to take out the opposing team. Players respawn after death."
+  },
+  "518Type": {
+    "source_sha256": "ffddc7a3b747ecc4bc109e3ac846cd50b79f37396663cb4d8c6de169c2513edb",
+    "english": "Tank Siege:@@Be the first to destroy the enemy structure before time expires."
+  },
+  "519Type": {
+    "source_sha256": "ca29989c5a3196ff1a03989018643e2abdd4cab7fd4140bfb3d0645118110061",
+    "english": "Mech Showdown:@@Attackers must destroy the base core before time expires. Defenders must protect it. Teams switch sides halfway through the match. The team with more round wins takes the match."
+  },
+  "521Type": {
+    "source_sha256": "ff76bc4fe908ec10bc1975bf0fe96fd0ac2b7ef91ba141458f3ff7da1e9eb861",
+    "english": "Hero Showdown:@@There are 2 teams. Mutants collect crates and infect humans to evolve into the Mutant Queen. Humans can pick up crates for temporary boosts. Mutants win by infecting the humans and killing the Human Hero. Humans must run out the clock or eliminate the mutants."
+  },
+  "524Type": {
+    "source_sha256": "073f3a940aa32a4539b18d2e7ae7e8beecabf595d376f1a5656064808c4962a5",
+    "english": "Steel Warriors:@@Eliminate opponents to earn money and buy a mech in your spawn area."
+  },
+  "525Type": {
+    "source_sha256": "100db083d92d61af776c018a8350b80e9f9426f20b7a1ab0c4c43a86f47d5631",
+    "english": "Steel Warriors:@@Fight every other player in a free-for-all and call in a mech to help."
+  },
+  "526Type": {
+    "source_sha256": "073f3a940aa32a4539b18d2e7ae7e8beecabf595d376f1a5656064808c4962a5",
+    "english": "Steel Warriors:@@Eliminate opponents to earn money and buy a mech in your spawn area."
+  },
+  "527Type": {
+    "source_sha256": "3dfa889e7e74aa51562a89cd14212537c3e28eb9d0765fb7e745043e136c9fa5",
+    "english": "Mutation Frenzy:@@Humans must survive until the round ends or eliminate every mutant. Mutants must infect every surviving human."
+  },
+  "528Type": {
+    "source_sha256": "beaad514c9fd8bcdc6d223c9a6e9b60e67a876cab32c0ae952227ed22e33f496",
+    "english": "Hide and Seek:@@Play a new take on the childhood game!"
+  },
+  "529Type": {
+    "source_sha256": "3dfa889e7e74aa51562a89cd14212537c3e28eb9d0765fb7e745043e136c9fa5",
+    "english": "Mutation Frenzy:@@Humans must survive until the round ends or eliminate every mutant. Mutants must infect every surviving human."
+  },
+  "530Type": {
+    "source_sha256": "3dfa889e7e74aa51562a89cd14212537c3e28eb9d0765fb7e745043e136c9fa5",
+    "english": "Mutation Frenzy:@@Humans must survive until the round ends or eliminate every mutant. Mutants must infect every surviving human."
+  },
+  "531Type": {
+    "source_sha256": "beaad514c9fd8bcdc6d223c9a6e9b60e67a876cab32c0ae952227ed22e33f496",
+    "english": "Hide and Seek:@@Play a new take on the childhood game!"
+  },
+  "532Type": {
+    "source_sha256": "beaad514c9fd8bcdc6d223c9a6e9b60e67a876cab32c0ae952227ed22e33f496",
+    "english": "Hide and Seek:@@Play a new take on the childhood game!"
+  },
+  "534Type": {
+    "source_sha256": "6ce5b643a8df8988d02d6786342faaf744acd1b66618f11262ea4de750d2359a",
+    "english": "Soccer Showdown:@@Use light and heavy blade attacks to control the ball. Time your sprints, manage your stamina, and work together to rule the pitch."
+  },
+  "535Type": {
+    "source_sha256": "20ac025c175b2e4b99b9fc7840dafc2cf7a20d2ee483eb02609052a52cd9d2aa",
+    "english": "Water Balloon Battle:@@Water balloons are no grenades. Aim carefully to win."
+  },
+  "536Type": {
+    "source_sha256": "31f5669a35e619a818fc0ca7b536366cb214c8773e1626146566a59fa3910574",
+    "english": "Sniper Range:@@Shoot targets and go for a high score."
+  },
+  "537Type": {
+    "source_sha256": "9293b6efc89dcb44b12c306ca66189180f4e4dbcf49f3e9025231f90fbcc46af",
+    "english": "Archery:@@Skewer the balloons with your arrows."
+  },
+  "544Type": {
+    "source_sha256": "f597fc0699ae521ad59126dd81c3f04186135e29dd39c3883ccfbccf03acd2a5",
+    "english": "Cat and Mouse:@@Cats must catch every mouse and guard the cheese. Mice must dodge the cats and steal the cheese. At max level, a mouse can become a Mouse Eater and fight back."
+  },
+  "545Type": {
+    "source_sha256": "3450d774de30aa8a2a886f26cc322afcdc23fe9a7cc5dfa634848ad1b75129a3",
+    "english": "New Mech Mode: @@Test mode"
+  },
+  "546Type": {
+    "source_sha256": "86d8a393fa6c2fe0e0c492a8e81cf56022b66f113daf0553e90e837ed3cd17af",
+    "english": "Red Light, Green Light: @@There is danger in this playground game. Reach the finish line without letting Alice catch you moving."
+  },
+  "547Type": {
+    "source_sha256": "c955ba519834cca6e4f4e7ad61237ccd8ec3a4a69d17db255bb6bb5df63bd882",
+    "english": "Mech Storm:@@Capture objectives before time expires. The first team to reach the target score wins."
+  },
+  "548Type": {
+    "source_sha256": "38428e050939a97b1f1878275c70b7a0d2a7727eb1df5b15ccf1c8172599d1df",
+    "english": "No Escape:@@Search for clues and escape the danger. Or become the danger yourself."
+  },
+  "257Type": {
+    "source_sha256": "ba990ad233c69e82211adaf75d6bb183b69375348158b19a93117910b7067125",
+    "english": "Resource Raid:@@Humans earn points by collecting resources. Zombies must stop them and take them down. Teams switch sides at halftime. The higher score wins."
+  },
+  "258Type": {
+    "source_sha256": "f478a395c9d5c049e58d4f49e65fec45c19ed335ce957a793d13ff8a4f6289c2",
+    "english": "New Hunt:@@Humans and zombies score by killing opposing players. Teams switch sides at halftime. The higher score wins."
+  },
+  "259Type": {
+    "source_sha256": "7a6bdc02870cb51b1bf4ac6e338115506e661f2b82c3a4a39ec7306676fb6caa",
+    "english": "Zombie Survival:@@Stay alive while the zombies close in!"
+  },
+  "260Type": {
+    "source_sha256": "d3ed26546ede99a9bf5ad207da38b8a80f8616862a50ca9b07e81bc044a9bb91",
+    "english": "Zombie Hunt: Humanity has nowhere left to run. Coordinate your loadouts and share supplies. Stick together, fight through the hordes, and complete each objective on your way to the final showdown!"
+  },
+  "261Type": {
+    "source_sha256": "90c1765c019433dce7a7ce9d2271f32e83f655ba0c04146b1a2f5ca5a79f9239",
+    "english": "Zombie Defusal: Survivors must activate the target device before time expires and keep it running until it detonates. Zombies can pause the device to prevent the detonation. Teams switch sides each round."
+  },
+  "262Type": {
+    "source_sha256": "d59f326e7524b8ad20a64f631caeb543f9a9d0899104a6d15b99d51bc17fa87e",
+    "english": "Hunt:@@Humans and zombies score by killing opposing players. Teams switch sides at halftime. The higher score wins."
+  },
+  "264Type": {
+    "source_sha256": "b4b1c1f5da1bd91bae6f7d5cc850edb4a6e95cf1dec58fa72f7492ab6aef7766",
+    "english": "Zombie Hunt Bonus:@@The zombies are far stronger this time. You will not survive alone. Stick together and fight your way out!"
+  },
+  "266Type": {
+    "source_sha256": "825bf771455566cbb16bf622e20a207ca2dff040809fbed522eb9f4c3cb216b6",
+    "english": "Zombie Realm: Sinister technology has given each floor of the tower its own rules. Work together, climb to the top, and destroy the force behind it."
+  },
+  "267Type": {
+    "source_sha256": "f1d11d7a268c2d633cf68e4252c07a417dfcb1a73b84a1463705c422e30390d0",
+    "english": "Void Hunt: The Human Alliance has discovered a hostile civilization in the Void. It plans to tear open space and time with the power of the Sage’s skull and invade Earth. Join the offensive, take up the Alliance’s best gear, and stop the invasion!"
+  },
+  "269Type": {
+    "source_sha256": "969a384948307a1c6245096855eb0b2d8020c421940eada35aef295cf7c66cfc",
+    "english": "Enter the boundless chaos and challenge the strongest boss!"
+  }
+}
