@@ -26,9 +26,9 @@ def encode_dxt5(w, h, rgba):
         for bx in range(0, w, 4):
             px = []
             for j in range(4):
-                o = ((by + j) * w + bx) * 4
                 for i in range(4):
-                    px.append(rgba[o + 4 * i:o + 4 * i + 4])
+                    o = (min(by + j, h - 1) * w + min(bx + i, w - 1)) * 4
+                    px.append(rgba[o:o + 4])
             al = [p[3] for p in px]
             amin, amax = min(al), max(al)
             if amax == amin:
@@ -68,9 +68,18 @@ def make_chunk(raw):
     return head + b"".join(struct.pack("<II", c, u) for c, u in sizes) + b"".join(blocks)
 
 
-def build_export(old, pkg, export, raw, target_offset):
-    """New export payload for a one-mip texture: keep everything before the mip array, rewrite the
-    bulk header (size on disk, absolute offset) and payload, keep the trailing SizeX/SizeY."""
+def downscale(rgba, w, h, nw, nh):
+    """Box-filter resize via ImageMagick (premultiplied-safe enough for UI art)."""
+    import subprocess
+    r = subprocess.run(["convert", "-size", "%dx%d" % (w, h), "-depth", "8", "rgba:-", "-filter", "box", "-resize", "%dx%d!" % (nw, nh),
+                        "-depth", "8", "rgba:-"], input=bytes(rgba), capture_output=True, check=True)
+    return r.stdout
+
+
+def build_export(old, pkg, export, rgba, w, h, target_offset):
+    """New export payload for a DXT5 texture of any mip count: keep everything before the mip array, rewrite
+    each mip's bulk header (size on disk, absolute offset) and payload (chunk-compressed iff the original was),
+    keep each mip's trailing SizeX/SizeY.  Lower mips are box-downscaled from the base image."""
     b = old[export["offset"]:export["offset"] + export["size"]]
     props, at = ue3_texture.read_props(pkg, b)
     at += 16
@@ -79,23 +88,50 @@ def build_export(old, pkg, export, raw, target_offset):
     if n == 0:
         n = struct.unpack_from("<i", b, at)[0]
         at += 4
-    if n != 1:
-        raise ValueError("expected a single mip, got %d" % n)
-    flags, count, ondisk, _off = struct.unpack_from("<iiii", b, at)
-    tail = b[at + 16 + ondisk:]
-    chunk = make_chunk(raw)
-    hdr = struct.pack("<iiii", flags, len(raw), len(chunk), target_offset + at + 16)
-    return b[:at] + hdr + chunk + tail
+    head = b[:at]
+    body = bytearray()
+    pos = at
+    for k in range(n):
+        flags, count, ondisk, _off = struct.unpack_from("<iiii", b, pos)
+        payload = b[pos + 16:pos + 16 + ondisk]
+        mw, mh = struct.unpack_from("<ii", b, pos + 16 + ondisk)
+        pos += 16 + ondisk + 8
+        if (mw, mh) == (w, h):
+            img = rgba
+        else:
+            img = downscale(rgba, w, h, mw, mh)
+        raw = encode_dxt5(mw, mh, img)
+        if len(raw) != count:
+            raise ValueError("mip %d: encoded %d bytes, expected %d" % (k, len(raw), count))
+        data = make_chunk(raw) if payload[:4] == struct.pack("<I", CHUNK_TAG) else raw
+        start = target_offset + len(head) + len(body) + 16
+        body += struct.pack("<iiii", flags, count, len(data), start) + data + struct.pack("<ii", mw, mh)
+    return head + bytes(body) + b[pos:]
+
+
+def _drop_faint(rgba, thr):
+    """Zero pixels whose alpha is <= thr (invisible halo tails that only cost compressed size)."""
+    out = bytearray(rgba)
+    for i in range(3, len(out), 4):
+        if out[i] <= thr:
+            out[i - 3:i + 1] = b"\0\0\0\0"
+    return bytes(out)
 
 
 def replace_texture(data, export_name, rgba, w=512, h=128):
-    """Return new package bytes with the named Texture2D replaced by `rgba` (w*h*4 bytes)."""
+    """Return new package bytes with the named Texture2D replaced by `rgba` (w*h*4 bytes).  The export is
+    kept in place (table untouched) if it fits: faint alpha (<= 6, 10, 16, 24 in turn) is dropped until the
+    compressed texture fits the original export; otherwise it is appended before the footer."""
     pkg = upk_protected.parse(data)
     e = next(x for x in pkg.exports if x["name"] == export_name)
-    raw = encode_dxt5(w, h, rgba)
-    blob = build_export(data, pkg, e, raw, e["offset"])
-    if len(blob) > e["size"]:
-        blob = build_export(data, pkg, e, raw, pkg.data_end)
+    blob = None
+    for thr in (0, 6, 10, 16, 24):
+        img = _drop_faint(rgba, thr) if thr else rgba
+        blob = build_export(data, pkg, e, img, w, h, e["offset"])
+        if len(blob) <= e["size"]:
+            break
+    else:
+        blob = build_export(data, pkg, e, img, w, h, pkg.data_end)
     if len(blob) < e["size"]:       # keep the export table byte-identical: pad with zeros
         blob += bytes(e["size"] - len(blob))
     return upk_protected.rebuild(data, {e["index"]: blob})

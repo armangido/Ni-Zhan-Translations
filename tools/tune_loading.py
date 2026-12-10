@@ -26,11 +26,9 @@ STEPS = {
     "title_size": [-2, -1, 1, 2], "title_xy": "xy", "title_kern": [-.5, .5], "outline": [-1, 1], "glow_sigma": [-.5, .5],
     "glow_alpha": [-.15, .15], "sub_size": [-1, 1], "sub_x": [-1, 1], "sub_y": "suby", "sub_kern": [-.3, .3],
     "sub_lead": [-1, 1], "sub_outline": [-1, 1], "sub_glow_sigma": [-.4, .4], "sub_glow_alpha": [-.15, .15],
-    "flare_xy": "xy", "line_y": [-1, 1], "line_len": [-40, 40], "glow_rx": [-4, 4], "glow_ry": [-1.5, 1.5],
-    "glow_blur": [-1, 1], "core_rx": [-3, 3], "core_ry": [-1, 1], "bullet_size": [-1, 1], "bullet_xy": "xy",
+    "bullet_size": [-1, 1], "bullet_xy": "xy",
 }
-START = {"sub_glow_sigma": 1.2, "sub_glow_alpha": 0.4, "line_y": 53, "line_len": 330, "glow_rx": 30, "glow_ry": 6,
-         "glow_blur": 4, "core_rx": 11, "core_ry": 2.5, "bullet_size": 14, "bullet_xy": (20, 65)}
+START = {}
 
 
 def _ref_dir(out, af_game):
@@ -61,6 +59,53 @@ def _one(job):
 def evaluate(pool, params, ref, tmp, per_map=None):
     jobs = [(m, t, (per_map or {}).get(m, params), ref, tmp) for m, t in EVAL]
     return pool.map(_one, jobs)
+
+
+CROP = "340x22+0+43"      # flare region: the line across and the star on it
+FLARE_STEPS = {"core_sx": 1.5, "core_sy": 1.5, "streak_sx": 6, "streak_sy": 0.5, "halo_sx": 4, "halo_sy": 3, "halo_a": 0.15,
+               "streak_a": 0.15, "core_w": 0.2, "streak_w": 0.2, "line_alpha": 0.08, "line_fade0": 30, "line_len": 30}
+
+
+def _crop_raw(png):
+    import subprocess
+    return subprocess.run(["convert", png, "-background", "#46586a", "-flatten", "-crop", CROP, "+repage", "-depth", "8", "rgb:-"],
+                          capture_output=True, check=True).stdout
+
+
+def _flare_job(job):
+    m, title, params, ref, tmp = job
+    out = os.path.join(tmp, "o_%s_%d.png" % (m, os.getpid()))
+    L.render(title, B.MODES[B.AF[m][1]], out, params)
+    a, b = _crop_raw(os.path.join(ref, m + ".png")), _crop_raw(out)
+    return sum(abs(x - y) for x, y in zip(a, b)) / len(a)
+
+
+def flare_err(pool, params, ref, tmp):
+    return sum(pool.map(_flare_job, [(m, t, params, ref, tmp) for m, t in EVAL])) / len(EVAL)
+
+
+def search_flare(pool, ref, tmp, rounds=3):
+    """Tune ONLY the flare parameters against the crop around the flare (global SSIM is not used)."""
+    p = copy.deepcopy(L.PARAMS)
+    best = flare_err(pool, p, ref, tmp)
+    print("flare start", round(best, 3), flush=True)
+    for _ in range(rounds):
+        for k, st in FLARE_STEPS.items():
+            for d in (-st, st):
+                q = dict(p)
+                q[k] = round(max(0.05, p[k] + d), 3)
+                e = flare_err(pool, q, ref, tmp)
+                if e < best:
+                    best, p = e, q
+                    print(k, q[k], round(best, 3), flush=True)
+        for d in ((0, -1), (0, 1), (1, 0), (-1, 0), (0, .5), (0, -.5)):
+            q = dict(p)
+            q["flare_xy"] = (p["flare_xy"][0] + d[0], p["flare_xy"][1] + d[1])
+            e = flare_err(pool, q, ref, tmp)
+            if e < best:
+                best, p = e, q
+                print("flare_xy", q["flare_xy"], round(best, 3), flush=True)
+    return p, best
 
 
 def mean(rs, k="ssim"):
@@ -177,7 +222,12 @@ if __name__ == "__main__":
     L.set_font_dir(fonts)
     ref = _ref_dir(out, af)
     with mp.Pool(min(7, os.cpu_count() or 1), initializer=L.set_font_dir, initargs=(fonts,)) as pool:
-        if cmd == "search":
+        if cmd == "flare":
+            p, best = search_flare(pool, ref, out)
+            keys = list(FLARE_STEPS) + ["flare_xy"]
+            json.dump({k: p[k] for k in keys}, open(os.path.join(out, "flare.json"), "w"), indent=1)
+            print("best", best)
+        elif cmd == "search":
             p, best = search(pool, ref, out)
             json.dump(p, open(os.path.join(out, "params.json"), "w"), indent=1)
             print("best", best)

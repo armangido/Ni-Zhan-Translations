@@ -110,5 +110,29 @@ class PackageRoundTrip(unittest.TestCase):
         self.assertLess(col_err, 14)
 
 
+PKG100 = os.path.join(GAME, "CookedPC", "UI", "Maps", "HUD_Map_Capital_100.upk")
+
+
+@unittest.skipUnless(os.path.exists(PKG100) and shutil.which("convert"), "needs the v155 game dir and ImageMagick")
+class SmallStyleRoundTrip(unittest.TestCase):
+    def test_capital100_256x32(self):
+        data = open(PKG100, "rb").read()
+        with tempfile.TemporaryDirectory() as td:
+            png = os.path.join(td, "s.png")
+            LS.render_small("Dragon Tomb", png)
+            rgba = LS.read_rgba(png)
+            new = W.replace_texture(data, "LoadingWord_Capital_100", rgba, 256, 32)
+        pkg = upk_protected.parse(new)
+        e = next(x for x in pkg.exports if x["name"] == "LoadingWord_Capital_100")
+        tex = T.read_texture(new, pkg, e)
+        self.assertEqual((tex["width"], tex["height"]), (256, 32))
+        _, _, got = T.decode(tex)
+        n = 256 * 32
+        self.assertLess(sum(abs(rgba[4 * i + 3] - got[4 * i + 3]) for i in range(n)) / n, 3)
+        bg = next(x for x in pkg.exports if x["name"] == "LoadingBG_Capital_100")
+        old_bg = next(x for x in upk_protected.parse(data).exports if x["name"] == "LoadingBG_Capital_100")
+        self.assertEqual(new[bg["offset"]:bg["offset"] + bg["size"]], data[old_bg["offset"]:old_bg["offset"] + old_bg["size"]])
+
+
 if __name__ == "__main__":
     unittest.main()

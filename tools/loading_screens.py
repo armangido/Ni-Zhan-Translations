@@ -19,6 +19,7 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import loading_feasibility as lf  # noqa: E402
+import upk_protected  # noqa: E402
 import ue3_texture  # noqa: E402
 import ue3_texture_write  # noqa: E402
 
@@ -32,6 +33,23 @@ FONT_DIR = os.environ.get("NZ_FONT_DIR", "")      # optional folder with timesbd
 
 # Tuned against the Assault Fire English art (coordinate search on Seashore_3, Factory_1, Maya_3)
 PARAMS = {
+    'core_sx': 8.0,
+    'core_sy': 5.5,
+    'streak_sx': 30.0,
+    'streak_sy': 1.2,
+    'halo_sx': 16.0,
+    'halo_sy': 17.0,
+    'halo_a': 0.75,
+    'streak_a': 1.05,
+    'core_w': 1.1,
+    'streak_w': 1.0,
+    'line_alpha': 0.66,
+    'line_fade0': 120,
+    'line_len': 210,
+    'flare_xy': (72, 53.5),
+    'line_y': 53,
+    'glow_rgb': '#5f84ff',
+    'line_rgb': '#94a5e6',
     'title_size': 46,
     'title_xy': (16, 4),
     'title_kern': -0.5,
@@ -47,17 +65,8 @@ PARAMS = {
     'sub_kern': 0.5,
     'sub_outline': 3,
     'sub_stops': ['#e1dce7', '#cac1b7', '#ada39a', '#908472', '#73644c'],
-    'flare_xy': (71, 53),
-    'line_rgb': '#7b89bd',
     'sub_glow_sigma': 1.6,
     'sub_glow_alpha': 0.55,
-    'line_y': 53,
-    'line_len': 250,
-    'glow_rx': 22,
-    'glow_ry': 9.0,
-    'glow_blur': 2,
-    'core_rx': 17,
-    'core_ry': 4.5,
     'bullet_size': 14,
     'bullet_xy': (23, 64),
 }
@@ -164,20 +173,94 @@ def read_rgba(png):
     return subprocess.run(["convert", png, "-depth", "8", "rgba:-"], capture_output=True, check=True).stdout
 
 
+# Style 2: small centred title texture (256x32), plain white-silver gradient, thin dark outline and shadow
+SMALL = {"w": 256, "h": 32, "size": 26, "baseline": 26, "top": 5, "max_w": 244, "kern": 0,
+         "stops": ["#ffffff", "#f0f4f6", "#d8e4ea", "#b7d4de", "#b4d0dc"], "outline": 1, "shadow": (1, 1),
+         "outline_rgb": "#1c2c38", "shadow_rgb": "#0a141c", "shadow_alpha": 0.7}
+SMALL_FONTS = ["arialnb.ttf", "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf"]
+
+
+def render_small(title, out, sp=SMALL):
+    font = _font(SMALL_FONTS)
+    size = sp["size"]
+    w = text_width(title, font, size, sp["kern"])
+    if w > sp["max_w"]:
+        size = max(12, int(size * sp["max_w"] / w))
+        w = text_width(title, font, size, sp["kern"])
+    W, H = sp["w"], sp["h"]
+    x = max(0, (W - w) // 2)
+    with tempfile.TemporaryDirectory() as td:
+        j = lambda n: os.path.join(td, n)
+        run = lambda a: subprocess.run(["convert"] + a, check=True)
+        run(["-size", "%dx%d" % (W, H), "xc:black", "-font", font, "-pointsize", str(size), "-kerning", str(sp["kern"]), "-fill", "white",
+             "-annotate", "+%d+%d" % (x, sp["baseline"]), title, "-colorspace", "Gray", j("m.png")])
+        n = len(sp["stops"])
+        run(["-size", "1x%d" % n] + ["xc:%s" % c for c in sp["stops"]] + ["-append", "-filter", "triangle", "-resize",
+            "%dx%d!" % (W, sp["baseline"] - sp["top"]), "-background", sp["stops"][0], "-gravity", "North", "-extent",
+            "%dx%d+0-%d" % (W, H, sp["top"]), j("g.png")])
+        wa = lambda src, mask, dst: run([src, "(", mask, "-alpha", "off", ")", "-compose", "CopyOpacity", "-composite", dst])
+        wa(j("g.png"), j("m.png"), j("fill.png"))
+        run([j("m.png"), "-morphology", "Dilate", "Disk:%d" % sp["outline"], j("om.png")])
+        run(["-size", "%dx%d" % (W, H), "xc:" + sp["outline_rgb"], j("oc.png")])
+        wa(j("oc.png"), j("om.png"), j("out.png"))
+        sx, sy = sp["shadow"]
+        run([j("om.png"), "-roll", "+%d+%d" % (sx, sy), "-blur", "0x0.8", "-evaluate", "Multiply", str(sp["shadow_alpha"]), j("sm.png")])
+        run(["-size", "%dx%d" % (W, H), "xc:" + sp["shadow_rgb"], j("sc.png")])
+        wa(j("sc.png"), j("sm.png"), j("sh.png"))
+        run(["-size", "%dx%d" % (W, H), "xc:none", j("sh.png"), "-composite", j("out.png"), "-composite", j("fill.png"), "-composite", out])
+
+
+def title_for(names, map_name, export_name):
+    """English title for one LoadingWord export; variant suffixes (_H hardcore, HJ gilded) are spelled out."""
+    core = export_name.split("_", 1)[1] if "_" in export_name else map_name
+    hard = core.endswith("_H")
+    core = core[:-2] if hard else core
+    base = names.get(core) or names.get(map_name)
+    if base is None:
+        return None
+    t = base["title"] + (" (Hardcore)" if hard else "") + (" (Gilded)" if map_name == "HJ" else "")
+    return t, base["subtitle"]
+
+
 def build(map_name, out_dir, game=DEFAULT_GAME, names=None, keep_png=True):
+    """Patch every supported LoadingWord texture of the package (512x128 -> style 1, 256x32 -> style 2).
+    Returns (dst, old_size, new_size, patched, skipped)."""
     names = names or load_names()
-    n = names[map_name]
     src = os.path.join(game, "CookedPC", "UI", "Maps", "HUD_Map_%s.upk" % map_name)
     data = open(src, "rb").read()
+    pkg = upk_protected.parse(data)
     os.makedirs(out_dir, exist_ok=True)
-    png = os.path.join(out_dir, "LoadingWord_%s_en.png" % map_name)
-    render(n["title"], n["subtitle"], png, params_for(map_name))
-    new = ue3_texture_write.replace_texture(data, "LoadingWord_" + map_name, read_rgba(png))
+    cur, patched, skipped = data, [], []
+    for e in pkg.exports:
+        if not e["name"].lower().startswith("loadingword"):
+            continue
+        tt = title_for(names, map_name, e["name"])
+        try:
+            tex = ue3_texture.read_texture(cur, upk_protected.parse(cur), e)
+        except Exception as ex:
+            skipped.append((e["name"], "unreadable: %s" % ex))
+            continue
+        size = (tex["width"], tex["height"])
+        if tt is None:
+            skipped.append((e["name"], "no English name"))
+            continue
+        if tex["format"] != "PF_DXT5" or size not in ((512, 128), (256, 32)):
+            skipped.append((e["name"], "unsupported %s %dx%d" % (tex["format"], size[0], size[1])))
+            continue
+        png = os.path.join(out_dir, "%s_%s_en.png" % (map_name, e["name"]))
+        if size == (512, 128):
+            render(tt[0], tt[1], png, params_for(map_name))
+        else:
+            render_small(tt[0], png)
+        cur = ue3_texture_write.replace_texture(cur, e["name"], read_rgba(png), *size)
+        patched.append(e["name"])
+        if not keep_png:
+            os.remove(png)
+    if not patched:
+        raise ValueError("nothing patched: %s" % skipped)
     dst = os.path.join(out_dir, "HUD_Map_%s.upk" % map_name)
-    open(dst, "wb").write(new)
-    if not keep_png:
-        os.remove(png)
-    return dst, len(data), len(new)
+    open(dst, "wb").write(cur)
+    return dst, len(data), len(cur), patched, skipped
 
 
 def main(argv=None):
@@ -207,8 +290,8 @@ def main(argv=None):
     maps = [a.map] if a.cmd == "build" else sorted(names)
     for m in maps:
         try:
-            dst, old, new = build(m, a.out, a.game, names, keep_png=a.cmd == "build")
-            print("%s: %s (%d -> %d bytes)" % (m, dst, old, new))
+            dst, old, new, ok, skip = build(m, a.out, a.game, names, keep_png=a.cmd == "build")
+            print("%s: %s (%d -> %d bytes) patched=%s skipped=%s" % (m, dst, old, new, ok, skip))
         except Exception as e:      # keep going in build-all
             print("%s: FAILED %s" % (m, e), file=sys.stderr)
             if a.cmd == "build":

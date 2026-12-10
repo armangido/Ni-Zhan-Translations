@@ -22,20 +22,8 @@
    23,
    64
   ],
-  "core_rx": 23,
-  "core_ry": 3.5,
-  "flare_xy": [
-   71,
-   53
-  ],
   "glow_alpha": 0.7,
-  "glow_blur": 3,
-  "glow_rx": 22,
-  "glow_ry": 12.0,
   "glow_sigma": 2.0,
-  "line_len": 170,
-  "line_rgb": "#7b89bd",
-  "line_y": 53,
   "outline": 5,
   "outline_rgb": "#181410",
   "sub_glow_alpha": 0.55,

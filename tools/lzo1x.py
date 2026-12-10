@@ -168,15 +168,22 @@ def compress(src):
         out.extend(src[lit0:end])
 
     while ip + 4 <= n:
-        key = src[ip:ip + 4]
-        cand = table.get(key)
-        table[key] = ip
-        if cand is None or ip - cand > 0x4000:
+        key = src[ip:ip + 3]       # 3-byte hash chain, best of the last 48 candidates (longest, then nearest)
+        chain = table.setdefault(key, [])
+        best_ln, cand = 0, None
+        for c in reversed(chain[-48:]):
+            if ip - c > 0x4000:
+                break
+            m = 0
+            while ip + m < n and src[c + m] == src[ip + m] and m < 1 << 16:
+                m += 1
+            if m > best_ln:
+                best_ln, cand = m, c
+        chain.append(ip)
+        if cand is None or best_ln < 4 or (best_ln == 4 and ip - cand > 0x800):
             ip += 1
             continue
-        ln = 4
-        while ip + ln < n and src[cand + ln] == src[ip + ln] and ln < 1 << 16:
-            ln += 1
+        ln = best_ln
         off = ip - cand
         flush_literals(ip)
         if ln <= 8 and off <= 0x800:

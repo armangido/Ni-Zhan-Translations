@@ -18,7 +18,7 @@ P = {
     "fill_stops": ["#ffffff", "#f6f6ee", "#cdc2b4", "#948973", "#6a5844", "#d5be8b"],
     "sub_size": 27, "sub_x": 48, "sub_y": (62, 88), "sub_outline": 2,
     "sub_stops": ["#fffaf6", "#e8dfd5", "#cabfb4", "#8b8378", "#736552"],
-    "flare_xy": (75, 53), "line_rgb": "#7b89bd",
+    "flare_xy": (75, 53.5), "line_rgb": "#94a5e6",
 }
 
 
@@ -57,6 +57,35 @@ def _layer(tmp, mask, grad, outline, o_rgb, glow_sigma, glow_alpha, out):
           tmp + "_fill.png", "-composite", out])
 
 
+def _flare(tmp, p, out):
+    """Thin line across under the title plus a small lens-flare star centred ON the line: a bright
+    white-blue core, a short horizontal streak and a tight halo (all gaussians, drawn with -fx)."""
+    cx, cy = p["flare_xy"]
+    ly = p.get("line_y", 53)
+    sx = {k: p.get(k) for k in ("core_sx", "core_sy", "streak_sx", "streak_sy", "halo_sx", "halo_sy")}
+    expr_g = lambda sx_, sy_: "exp(-((i-%g)^2/(2*%g^2)+(j-%g)^2/(2*%g^2)))" % (cx, sx_, cy, sy_)
+    core = expr_g(sx["core_sx"], sx["core_sy"])
+    streak = expr_g(sx["streak_sx"], sx["streak_sy"])
+    halo = expr_g(sx["halo_sx"], sx["halo_sy"])
+    amask, wmask, lmask = tmp + "_fa.png", tmp + "_fw.png", tmp + "_fl.png"
+    sz = ["-size", "%dx%d" % (W, H), "xc:black"]
+    _run(sz + ["-fx", "min(1,%g*%s+%g*%s+%s)" % (p["halo_a"], halo, p["streak_a"], streak, core), "-colorspace", "Gray", amask])
+    _run(sz + ["-fx", "min(1,%g*%s+%g*%s)" % (p.get("core_w", 1.3), core, p.get("streak_w", 0.6), streak), "-colorspace", "Gray", wmask])
+    # the line: 2 px, flat then fading to nothing by line_len
+    f0, f1 = p.get("line_fade0", 150), p.get("line_len", 300)
+    _run(sz + ["-fx", "(j>=%d && j<=%d) ? %g*min(1,max(0,(%g-i)/%g)) : 0" % (ly, ly + 1, p.get("line_alpha", 0.82), f1, max(1, f1 - f0)),
+               "-colorspace", "Gray", lmask])
+    star = tmp + "_fs.png"
+    _run(["-size", "%dx%d" % (W, H), "xc:" + p.get("glow_rgb", "#5f84ff"), "(", "-size", "%dx%d" % (W, H), "xc:#f4f8ff", wmask,
+          "-alpha", "off", "-compose", "CopyOpacity", "-composite", ")", "-compose", "Over", "-composite", "-alpha", "off", star])
+    _with_alpha(star, amask, tmp + "_fstar.png")
+    line = tmp + "_fln.png"
+    _run(["-size", "%dx%d" % (W, H), "xc:" + p.get("line_rgb", "#94a5e6"), "-alpha", "off", line])
+    _with_alpha(line, lmask, line)
+    _run(["-size", "%dx%d" % (W, H), "xc:none", line, "-composite", tmp + "_fstar.png", "-composite", out])
+    return out
+
+
 def render(title, sub_lines, out, tmp, params=P):
     p = params
     t_mask, t_grad, t_layer = tmp + "_tm.png", tmp + "_tg.png", tmp + "_tl.png"
@@ -82,14 +111,7 @@ def render(title, sub_lines, out, tmp, params=P):
           "-gravity", "NorthWest", "-extent", "%dx%d-%d-%d" % (W, H, bx - 2, by - 2), bullet])
     layers.append(bullet)
     flare = tmp + "_f.png"
-    fy_line = p.get("line_y", 53)
-    _run(["-size", "%dx%d" % (W, H), "xc:none", "-fill", p["line_rgb"], "-draw", "rectangle 0,%d %d,%d" % (fy_line, p.get("line_len", 330), fy_line),
-          "-blur", "0x1", "(", "-size", "%dx%d" % (W, H), "xc:none", "-fill", p.get("glow_rgb", "#6f86ff"), "-draw",
-          "ellipse %d,%d %s,%s 0,360" % (fx, fy, p.get("glow_rx", 30), p.get("glow_ry", 6)), "-blur", "0x%s" % p.get("glow_blur", 4), ")", "-composite",
-          "(", "-size", "%dx%d" % (W, H), "xc:none", "-fill", "#e8eeff", "-draw",
-          "ellipse %d,%d %s,%s 0,360" % (fx, fy, p.get("core_rx", 11), p.get("core_ry", 2.5)),
-          "-blur", "0x1.5", ")", "-composite", flare])
-    layers.append(flare)
+    layers.append(_flare(tmp, p, flare))
     args = ["-size", "%dx%d" % (W, H), "xc:none"]
     for l in layers:
         args += [l, "-composite"]
