@@ -30,19 +30,30 @@ def short_overrides():
     return tr.load(p) if p.is_file() else {}
 
 
+def labelid_overrides():
+    p = tr.ROOT / "overrides" / "ui-labelid.json"
+    return tr.load(p) if p.is_file() else {}
+
+
 def make_translate(glossary=None):
     """Exact-match translator (surrounding whitespace is kept)."""
     glossary = tr.dictionary()[0] if glossary is None else glossary
     short = short_overrides()
 
-    def one(text):
+    labels = labelid_overrides()
+
+    def one(text, table=None):
         core = text.strip()
         if not core:
             return None
-        eng = short.get(core) or glossary.get(core)
+        eng = (table or {}).get(core) or short.get(core) or glossary.get(core)
         if not isinstance(eng, str) or not eng or "\0" in eng or eng == core:
             return None
         return text[:len(text) - len(text.lstrip())] + eng + text[len(text.rstrip()):]
+
+    def label(text):
+        """PlaceObject component properties (Scaleform labelID): short button wording first."""
+        return one(text, labels)
 
     def translate(text):
         r = one(text)
@@ -55,6 +66,7 @@ def make_translate(glossary=None):
             if n is not None:
                 parts[i], changed = n, True
         return "".join(parts) if changed else None
+    translate.label = label
     return translate
 
 

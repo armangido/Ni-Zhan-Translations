@@ -253,6 +253,101 @@ def abc_payload(abc, translate, ed, utf8_ok):
     return abc[:start] + body + abc[end:]
 
 
+# --------------------------------------------------------------- PlaceObject clip actions
+# Scaleform GFx::Controls components (buttons, tabs...) keep their inspectable
+# properties, e.g. ``labelID``, in an init clip action of the PlaceObject2/3 tag:
+# ConstantPool strings that the following Push actions index.  Only the pool
+# strings change; every enclosing length (pool action, clip record, tag) is rebuilt.
+CLIP_KEYPRESS = 0x00020000
+
+
+def _skip_bits_struct(p, at, kind):
+    """Byte offset after a MATRIX (kind 'm') or CXFORM (kind 'c') starting at ``at``."""
+    bitpos = at * 8
+
+    def bits(n):
+        nonlocal bitpos
+        if (bitpos + n + 7) // 8 > len(p):
+            raise Refused("truncated PlaceObject")
+        v = 0
+        for _ in range(n):
+            v = (v << 1) | ((p[bitpos >> 3] >> (7 - (bitpos & 7))) & 1)
+            bitpos += 1
+        return v
+
+    if kind == "m":
+        if bits(1):
+            n = bits(5); bits(n); bits(n)
+        if bits(1):
+            n = bits(5); bits(n); bits(n)
+        n = bits(5); bits(n); bits(n)
+    else:
+        has_add, has_mul = bits(1), bits(1)
+        n = bits(4)
+        if has_mul:
+            bits(n); bits(n); bits(n); bits(n)
+        if has_add:
+            bits(n); bits(n); bits(n); bits(n)
+    return (bitpos + 7) // 8
+
+
+def place_object_payload(p, v3, translate, ed, utf8_ok):
+    """PlaceObject2 (26) / PlaceObject3 (70): translate strings inside clip actions."""
+    f1, f2, at = p[0], 0, 1
+    if v3:
+        f2, at = p[1], 2
+    if not f1 & 0x80:
+        return p
+    at += 2                                     # depth
+    if v3 and (f2 & 0x08 or (f2 & 0x10 and f1 & 0x02)):
+        at = p.index(b"\0", at) + 1             # class name
+    if f1 & 0x02:
+        at += 2
+    if f1 & 0x04:
+        at = _skip_bits_struct(p, at, "m")
+    if f1 & 0x08:
+        at = _skip_bits_struct(p, at, "c")
+    if f1 & 0x10:
+        at += 2
+    if f1 & 0x20:
+        at = p.index(b"\0", at) + 1
+    if f1 & 0x40:
+        at += 2
+    if v3 and f2 & 0x01:
+        raise Refused("PlaceObject3 with filters")
+    if v3 and f2 & 0x02:
+        at += 1
+    if at + 6 > len(p):
+        raise Refused("truncated clip actions")
+    head_end = at + 6                           # reserved u16 + all-events u32
+    at = head_end
+    records = []
+    while True:
+        if at + 4 > len(p):
+            raise Refused("truncated clip action records")
+        flags = struct.unpack_from("<I", p, at)[0]
+        at += 4
+        if flags == 0:
+            break
+        if at + 4 > len(p):
+            raise Refused("truncated clip action record")
+        size = struct.unpack_from("<I", p, at)[0]
+        at += 4
+        if at + size > len(p):
+            raise Refused("clip action record overruns tag")
+        records.append((flags, p[at:at + size]))
+        at += size
+    if at != len(p):
+        raise Refused("bytes after clip actions")
+    out, changed = bytearray(p[:head_end]), False
+    for flags, body in records:
+        nb = actions_payload(body, 1 if flags & CLIP_KEYPRESS else 0, translate, ed, utf8_ok)
+        changed |= nb != body
+        out += struct.pack("<II", flags, len(nb)) + nb
+    out += b"\0\0\0\0"
+    return bytes(out) if changed else p
+
+
 # --------------------------------------------------------------- tag walk
 def rewrite_tags(data, at, end, translate, ed, utf8_ok):
     out = bytearray()
@@ -264,6 +359,15 @@ def rewrite_tags(data, at, end, translate, ed, utf8_ok):
             np_ = actions_payload(p, 0, translate, ed, utf8_ok)
         elif code == 59:
             np_ = actions_payload(p, 2, translate, ed, utf8_ok)
+        elif code in (26, 70):
+            snap = (len(ed.done), len(ed.skipped), len(ed.seen))
+            try:
+                np_ = place_object_payload(p, code == 70, getattr(translate, "label", translate), ed, utf8_ok)
+            except (Refused, ValueError, IndexError, struct.error) as e:
+                # one unparsable placement must not cost the whole movie
+                del ed.done[snap[0]:], ed.seen[snap[2]:]
+                ed.skipped[snap[1]:] = [("PlaceObject", "", "unparsed: %s" % e)]
+                np_ = p
         elif code == 82:
             e = p.find(b"\0", 4)
             if e < 0:
