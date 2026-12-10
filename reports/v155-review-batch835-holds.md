@@ -1,0 +1,44 @@
+# v155 batch 835 review holds
+
+All 40 entries remain held. Their queue sources include INI quotes, so proposed equally quoted English fails the existing INI validator; no writer is inferred. Geographic and potential matching keys additionally require proof of display-only use.
+
+- `"其他"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"内蒙古"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"冰与火"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted boss label; verify the established name and a validated writer.
+- `"北京"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"吉林"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"四川"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"圣冕"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_AvatarRoom] .SetNameArray`: Quoted set label; resolve conflicting established set terminology and establish a validated writer.
+- `"天梯信用星级说明"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"天津"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"宁夏"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"安徽"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"山东"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"山海"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_AvatarRoom] .SetNameArray`: Quoted set label; resolve conflicting established set terminology and establish a validated writer.
+- `"山西"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"幻域"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_AvatarRoom] .SetNameArray`: Quoted set label; resolve conflicting established set terminology and establish a validated writer.
+- `"广东"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"广西"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"新春限定 天极觉醒"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"新疆"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"查看教学"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"江苏"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"江西"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"河北"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"河南"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"浙江"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"海南"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"港澳台"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"湖北"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"湖南"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"版本更新"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"狰牙之力宝箱"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted web-window title; verify display-only use and a validated writer preserving its serialized quotes.
+- `"珀晓"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .MechaNameArray`: Quoted mecha name; confirm the established name and a validated writer.
+- `"甘肃"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"福建"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"窗口设置"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .LinkedColorKeywordArray`: Potential chat keyword lookup; prove whether matching depends on this text and validate exact quoted format.
+- `"系统设置"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .LinkedColorKeywordArray`: Potential chat keyword lookup; prove whether matching depends on this text and validate exact quoted format.
+- `"苍幕"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .MechaNameArray`: Quoted mecha name; confirm the established name and a validated writer.
+- `"西藏"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"贵州"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.
+- `"辽宁"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Potential geographic routing value; prove display-only use and validate exact quoted format.

@@ -1,8 +1,8 @@
 {
   "侵蚀烙印：【侵蚀】伤害提升": "Corrosion Mark: [Corrosion] damage increased",
   "加倍灌注：【暗影灌注】为普攻增伤提高": "Double Infusion: [Shadow Infusion] grants a larger normal attack damage bonus",
-  "加载：换弹时间减少20%，换弹后$num2$s内射速提升$num1$": "Load: Reload time reduced by 20%; for $num2$s after reloading, fire rate increases by $num1$",
-  "加载：换弹时间减少20%，换弹后数秒内射速提升": "Load: Reload time reduced by 20%; fire rate increases for several seconds after reloading",
+  "加载：换弹时间减少20%，换弹后$num2$s内射速提升$num1$": "Loading: Reload time reduced by 20%; for $num2$s after reloading, fire rate increases by $num1$",
+  "加载：换弹时间减少20%，换弹后数秒内射速提升": "Loading: Reload time reduced by 20%; fire rate increases for several seconds after reloading",
   "噬魂烙印：【侵蚀】伤害大幅提升，暗影领域会对目标施加【侵蚀】效果；": "Soul-Devouring Mark: [Corrosion] damage is greatly increased, and the Shadow Domain applies [Corrosion] to targets;",
   "影刃共鸣：子弹为缚影棘时，攻击频率提升": "Shadow Blade Resonance: Attack frequency increases when bullets are Shadowbinding Thorns",
   "无尽撕裂：缚影棘暴击概率提升": "Endless Rend: Shadowbinding Thorn critical chance increased",
@@ -22,6 +22,6 @@
   "近程伤害 <font color='#62C609'>+$num1$%</font>": "Close-range damage <font color='#62C609'>+$num1$%</font>",
   "远程伤害 <font color='#62C609'>+$num1$%</font>": "Long-range damage <font color='#62C609'>+$num1$%</font>",
   "领域坍缩：暗影领域伤害提升": "Domain Collapse: Shadow Domain damage increased",
-  "饥渴：技能能够在背包充能": "Hunger: The skill can charge while in the backpack",
+  "饥渴：技能能够在背包充能": "Thirst: The skill can charge while in the backpack",
   "黯域蔓延：击杀目标时，会在其脚下生成一个小型的暗影领域，持续造成伤害，站在此区域内会缓慢回复能量；": "Dark Domain Spread: Killing a target creates a small Shadow Domain beneath it that deals continuous damage. Standing inside slowly restores energy;"
 }

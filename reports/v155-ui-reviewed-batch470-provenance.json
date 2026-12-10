@@ -196,11 +196,12 @@
     "source_occurrences_in_v155": 11
   },
   {
-    "english": "Field Collapse",
+    "english": "Domain Collapse",
     "method": "manual_exact_phrase",
     "priority": "gameplay_config",
     "source": "领域坍缩",
-    "source_occurrences_in_v155": 10
+    "source_occurrences_in_v155": 10,
+    "terminology_reconciled_from": "Field Collapse"
   },
   {
     "english": "Thirst",

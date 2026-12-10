@@ -1,0 +1,3418 @@
+{
+  "client_files_modified": 0,
+  "entries": [
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5329,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"PVE Reward Rules\"",
+      "source": "\"PVE奖励规则说明\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1239,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Dr. Z\"",
+      "source": "\"z博士\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5336,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Exclusive Bundle\"",
+      "source": "\"专属礼包\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5327,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Use Red Packet\"",
+      "source": "\"使用红包\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5335,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Free Materials\"",
+      "source": "\"免费材料\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5331,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Exchange Voucher\"",
+      "source": "\"兑换券\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5330,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Redeem Crystals\"",
+      "source": "\"兑换水晶\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5332,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Eighth Anniversary Coins ×5\"",
+      "source": "\"八周年纪念币×5\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1241,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Ice and Fire\"",
+      "source": "\"冰与火\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 649,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to attack with the stock; press V to disable this feature.\"",
+      "source": "\"可按右键进行枪托攻击，按V键可关闭该功能\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 626,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch between normal and three-round burst modes.\"",
+      "source": "\"右键可以在普通模式和三连发模式之间切换\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 654,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch between normal and four-round burst modes.\"",
+      "source": "\"右键可以在普通模式和四连发模式之间切换\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".SetNameArray",
+        "kind": "complex_scalar",
+        "line": 3086,
+        "section": "TGameGfxUI.GfxMovie_AvatarRoom"
+      },
+      "english": "\"Holy Crown\"",
+      "source": "\"圣冕\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5328,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Ranked Credit Star Rating Guide\"",
+      "source": "\"天梯信用星级说明\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".SetNameArray",
+        "kind": "complex_scalar",
+        "line": 3085,
+        "section": "TGameGfxUI.GfxMovie_AvatarRoom"
+      },
+      "english": "\"Mountains and Seas\"",
+      "source": "\"山海\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".SetNameArray",
+        "kind": "complex_scalar",
+        "line": 3084,
+        "section": "TGameGfxUI.GfxMovie_AvatarRoom"
+      },
+      "english": "\"Illusion Realm\"",
+      "source": "\"幻域\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 632,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"While aiming, use the mouse wheel to adjust zoom; the weapon saves the setting.\"",
+      "source": "\"开镜后使用鼠标滚轮可调节放大倍数并被武器储存\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/UTGameUI.cht",
+        "key": "ResonateCondition",
+        "kind": "complex_scalar",
+        "line": 2393,
+        "section": "GfxMovie_WeaponSuitResonate"
+      },
+      "english": "\"You must obtain \"$WeaponName$\" as a primary weapon\"",
+      "source": "\"必须获得\"$WeaponName$\"主武器\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 652,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch attack forms.\"",
+      "source": "\"按V键切换攻击形态\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 656,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch the Radiant Angel Blade's attack form.\"",
+      "source": "\"按V键切换耀天使之刃的攻击形态\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 651,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch sound effects.\"",
+      "source": "\"按V键切换音效\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 636,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch the Black Angel Blade's attack form.\"",
+      "source": "\"按V键切换黑天使之刃的攻击形态\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 642,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to summon the Predator Drone.\"",
+      "source": "\"按V键召唤无人机·猎食者\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 644,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press V to switch to deployed mode.\"",
+      "source": "\"按V键可以切换为架设状态\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 639,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Press X to switch the left-click attack mode.\"",
+      "source": "\"按X键可切换左键攻击模式\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 627,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Hold right-click to keep the machine gun's rotating barrels spun up.\"",
+      "source": "\"按住右键可以使机枪转轮持续预热\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 633,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Hold left-click to charge for more damage.\"",
+      "source": "\"按住左键可蓄力使伤害更高\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 631,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch to grenade-launcher mode.\"",
+      "source": "\"按右键切换为榴弹发射模式\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 634,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch to venom-spray mode.\"",
+      "source": "\"按右键切换为毒液喷射模式\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 629,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to use the bayonet.\"",
+      "source": "\"按右键可以使用刺刀\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 638,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to use the bayonet; press V to toggle its visibility.\"",
+      "source": "\"按右键可以使用刺刀，V键可以切换刺刀显示\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 637,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to switch to deployed mode.\"",
+      "source": "\"按右键可以切换为架设状态\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 628,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to use the optical scope.\"",
+      "source": "\"按右键可以打开光学瞄准镜\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 630,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Right-click to aim with magnification.\"",
+      "source": "\"按右键可以进行放大瞄准\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5334,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"New Year special: Tianji Awakening\"",
+      "source": "\"新春限定 天极觉醒\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5337,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"View Tutorial\"",
+      "source": "\"查看教学\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 658,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"Tap right-click to switch modes.\"",
+      "source": "\"点按右键可切换模式\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5326,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Version Update\"",
+      "source": "\"版本更新\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5333,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"Fanged Beast Power Chest\"",
+      "source": "\"狰牙之力宝箱\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".MechaNameArray",
+        "kind": "complex_scalar",
+        "line": 1294,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Gray Curtain\"",
+      "source": "\"苍幕\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 653,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"The bow cannot fire until fully charged.\"",
+      "source": "\"蓄力时间不满，无法发射弓箭\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".EquipListConfig",
+        "kind": "complex_scalar",
+        "line": 5409,
+        "section": "TGameGfxUI.GfxMovie_FiveEquipment"
+      },
+      "english": "\"See the mode instructions for unlock rules.\"",
+      "source": "\"解锁规则查看玩法说明\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultEngine.ini",
+        "key": "+WeaponFirstUseTipsArray",
+        "kind": "complex_scalar",
+        "line": 641,
+        "section": "UTGame.TGOnlineClient"
+      },
+      "english": "\"When the progress bar is full, right-click to activate the skill.\"",
+      "source": "\"进度条攒满，可按右键释放技能\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".NewUITitleArray",
+        "kind": "complex_scalar",
+        "line": 5325,
+        "section": "TGameGfxUI.GfxMovie_WebWindow"
+      },
+      "english": "\"NZQQ Top-Up\"",
+      "source": "\"逆战充值\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1240,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Elite Enforcer\"",
+      "source": "\"金牌打手\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1237,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Iron Wing Dragon\"",
+      "source": "\"铁翼狂龙\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Config/DefaultUI.ini",
+        "key": ".BPBossNameArray",
+        "kind": "complex_scalar",
+        "line": 1238,
+        "section": "TGameGfxUI.GfxMovie_PlayerDetailInfo"
+      },
+      "english": "\"Iron Mask\"",
+      "source": "\"铁面\"",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ItemName",
+        "file": "Config/DefaultExchangeChallengeStarTable.ini",
+        "key": "ChallengeStarExchangeArray",
+        "kind": "quoted_field",
+        "line": 8,
+        "section": "TGameGfxUI.GfxMovie_ExchangeChallengeStar"
+      },
+      "english": "100 Gun Soul Point Card",
+      "source": "100枪魂点卡",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ItemName",
+        "file": "Config/DefaultExchangeChallengeStarTable.ini",
+        "key": "PKMedalExchangeArray",
+        "kind": "quoted_field",
+        "line": 18,
+        "section": "TGameGfxUI.GfxMovie_ExchangeChallengeStar"
+      },
+      "english": "100 Gun Soul Point Card (3 Days)",
+      "source": "100枪魂点卡（3天）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "PropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "LotteryInfoDatas",
+        "kind": "quoted_field",
+        "line": 11,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "200 Monthly Vouchers",
+      "source": "200点月券",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/TGTaskUI.cht",
+        "key": "AddictionHalf",
+        "kind": "complex_scalar",
+        "line": 125,
+        "section": "TGTaskMessage"
+      },
+      "english": "<FONT COLOR=\"#FF0000\" >You are subject to the anti-addiction system. Because your play time exceeds 3 hours, mission rewards are halved.</FONT>",
+      "source": "<FONT COLOR=\"#FF0000\" >您已被纳入防沉迷系统，游戏时间已超过3小时，因此任务奖励减半。</FONT>",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/TGTaskUI.cht",
+        "key": "AddictionNone",
+        "kind": "complex_scalar",
+        "line": 126,
+        "section": "TGTaskMessage"
+      },
+      "english": "<FONT COLOR=\"#FF0000\" >You are subject to the anti-addiction system. Because your play time exceeds 5 hours, there are no mission rewards.</FONT>",
+      "source": "<FONT COLOR=\"#FF0000\" >您已被纳入防沉迷系统，游戏时间已超过5小时，因此无任务奖励。</FONT>",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 1212,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "AK47 - White Tiger (3 Days)",
+      "source": "AK47-白虎（3天）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 5431,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "M4 - Azure Dragon (7 Days)",
+      "source": "M4-青龙(7天)",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "WeaponBoxItemArray",
+        "kind": "quoted_field",
+        "line": 5758,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "M4A1 - Azure Dragon",
+      "source": "M4A1青龙",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3862,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "S18 Secret Realm Crit Damage Card - Grade B",
+      "source": "S18秘境武装爆伤卡-B级",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3442,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "SCAR Vermilion Bird - Flying Together",
+      "source": "SCAR朱雀-比翼齐飞",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3427,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "SCAR Heavenly King - Labor Is Glorious",
+      "source": "Scar天王-劳动最光荣",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3440,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "SCAR Heavenly King - Extreme Core",
+      "source": "Scar天王-极限核心",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkillName",
+        "file": "Config/DefaultPetLibrary.ini",
+        "key": "TGPetAwakSkillMaps",
+        "kind": "quoted_field",
+        "line": 13,
+        "section": "UTGame.TGPetAwakeLibrary"
+      },
+      "english": "Z-Type Enhancer",
+      "source": "Z型强化器",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "TipsInfo",
+        "file": "Config/DefaultADChallengeGame.ini",
+        "key": "BuffTipsPoll",
+        "kind": "quoted_field",
+        "line": 271,
+        "section": "TGADBase.TGADBaseHUD_BossBuffTips"
+      },
+      "english": "For every 10% health lost, the boss is invulnerable for 5 seconds.",
+      "source": "boss每减少10%生命，无敌5秒",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3390,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "SCAR - Heavenly King",
+      "source": "scar-天王",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 2798,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "SCAR - Vermilion Bird Paper Kite (3 Days)",
+      "source": "scar-朱雀纸鸢（3天）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SeasonName",
+        "file": "Config/DefaultSeasonSystem.ini",
+        "key": "SeasonListConfig",
+        "kind": "quoted_field",
+        "line": 784,
+        "section": "UTGame.TGLiZhanData"
+      },
+      "english": "Phase One",
+      "source": "一期",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 188,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "All Arts as One",
+      "source": "万法归一",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SeasonName",
+        "file": "Config/DefaultSeasonSystem.ini",
+        "key": "SeasonListConfig",
+        "kind": "quoted_field",
+        "line": 786,
+        "section": "UTGame.TGLiZhanData"
+      },
+      "english": "Phase Three",
+      "source": "三期",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkillName",
+        "file": "Config/DefaultPetLibrary.ini",
+        "key": "TGPetAwakSkillMaps",
+        "kind": "quoted_field",
+        "line": 6,
+        "section": "UTGame.TGPetAwakeLibrary"
+      },
+      "english": "Unhealed Scar",
+      "source": "不愈伤痕",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkinTips",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "FirstWinBoxAwardItemArray",
+        "kind": "quoted_field",
+        "line": 6272,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Choose either this item or Phantom Spear.",
+      "source": "与鬼影长枪只可选其一",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkinTips",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "FirstWinBoxAwardItemArray",
+        "kind": "quoted_field",
+        "line": 6258,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Choose either this item or Ghost Warrior Raikiri.",
+      "source": "与鬼武雷切只可选其一",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkinTips",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "FirstWinBoxAwardItemArray",
+        "kind": "quoted_field",
+        "line": 6270,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Choose either this item or Ghostflame Spear.",
+      "source": "与鬼焰长枪只可选其一",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkinTips",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "FirstWinBoxAwardItemArray",
+        "kind": "quoted_field",
+        "line": 6256,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Choose either this item or Ghostflame Raikiri.",
+      "source": "与鬼焰雷切只可选其一",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 178,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Full Understanding",
+      "source": "了然于胸",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SeasonName",
+        "file": "Config/DefaultSeasonSystem.ini",
+        "key": "SeasonListConfig",
+        "kind": "quoted_field",
+        "line": 785,
+        "section": "UTGame.TGLiZhanData"
+      },
+      "english": "Phase Two",
+      "source": "二期",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "WeaponName",
+        "file": "Config/DefaultLegendWeapon.ini",
+        "key": "LegendWeaponConfig",
+        "kind": "quoted_field",
+        "line": 237,
+        "section": "TGameGfxUI.GfxMovie_LegendWeapon"
+      },
+      "english": "Cloud Sword",
+      "source": "云剑",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_legend_weapons"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "WeaponName",
+        "file": "Config/DefaultLegendWeapon.ini",
+        "key": "LegendWeaponConfig",
+        "kind": "quoted_field",
+        "line": 238,
+        "section": "TGameGfxUI.GfxMovie_LegendWeapon"
+      },
+      "english": "Cloud Staff",
+      "source": "云棍",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_legend_weapons"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "WeaponName",
+        "file": "Config/DefaultLegendWeapon.ini",
+        "key": "LegendWeaponConfig",
+        "kind": "quoted_field",
+        "line": 239,
+        "section": "TGameGfxUI.GfxMovie_LegendWeapon"
+      },
+      "english": "Cloud Hammer",
+      "source": "云锤",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_legend_weapons"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 1242,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Five Elements Fan",
+      "source": "五行扇",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 1243,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Five Elements Fan (7 Days)",
+      "source": "五行扇（7天）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CardName",
+        "file": "Config/DefaultMainCityCardLibrary.ini",
+        "key": "CommonCardInfoArray",
+        "kind": "quoted_field",
+        "line": 32,
+        "section": "UTGame.TGOnlineCityCardData"
+      },
+      "english": "Benelli",
+      "source": "伯耐利",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_cards"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkillCardName",
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SkillCardArray",
+        "kind": "quoted_field",
+        "line": 499,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Essence Power",
+      "source": "元之力",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkillCardName",
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SkillCardArray",
+        "kind": "quoted_field",
+        "line": 503,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Essence Release",
+      "source": "元之挥",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SkillCardName",
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SkillCardArray",
+        "kind": "quoted_field",
+        "line": 498,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Essence Gathering",
+      "source": "元之聚",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetTalentName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetTalentConfig",
+        "kind": "quoted_field",
+        "line": 14,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Elemental Chain Explosion",
+      "source": "元素链爆",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 565,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Light Moon",
+      "source": "光系神武-圣光之月",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 566,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Light Twin Blades",
+      "source": "光系神武-圣光双刀",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 567,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Light Dancing Fan",
+      "source": "光系神武-圣光舞扇",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 562,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Punishment Fist",
+      "source": "光系神武-圣刑之拳",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 560,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Punishment Dagger",
+      "source": "光系神武-圣刑匕首",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 564,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Punishment Twin Blades",
+      "source": "光系神武-圣刑双刃",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 559,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Punishment Battleaxe",
+      "source": "光系神武-圣刑战斧",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 561,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Punishment Wakizashi",
+      "source": "光系神武-圣刑胁差",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 563,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Light Divine Weapon - Holy Punishment Spike",
+      "source": "光系神武-圣刑锋刺",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "sMatchTitle",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "MyMatchDetailArray",
+        "kind": "quoted_field",
+        "line": 1897,
+        "section": "UTGame.TGOnlineMyMatchData"
+      },
+      "english": "Open Top Eight Knife Fight Tournament",
+      "source": "全民八强刀战赛",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "sMatchTitle",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "MyMatchDetailArray",
+        "kind": "quoted_field",
+        "line": 1895,
+        "section": "UTGame.TGOnlineMyMatchData"
+      },
+      "english": "Open Top Eight Team Tournament",
+      "source": "全民八强团队赛",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ExchangeItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 295,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Ice Spirit Gracie",
+      "source": "冰之精灵格蕾西",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CardName",
+        "file": "Config/DefaultMainCityCardLibrary.ini",
+        "key": "CommonCardInfoArray",
+        "kind": "quoted_field",
+        "line": 30,
+        "section": "UTGame.TGOnlineCityCardData"
+      },
+      "english": "Ice Death",
+      "source": "冰亡",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_cards"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 19,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Biting Frost",
+      "source": "凛霜",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "WeaponName",
+        "file": "Config/DefaultLegendWeapon.ini",
+        "key": "LegendWeaponConfig",
+        "kind": "quoted_field",
+        "line": 205,
+        "section": "TGameGfxUI.GfxMovie_LegendWeapon"
+      },
+      "english": "Phoenix Power Warhammer",
+      "source": "凤翔动力战锤",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_legend_weapons"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 180,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Masterful",
+      "source": "出神入化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultADGame.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGADBase.ADBaseSkill_HighBorn"
+      },
+      "english": "Noble Birth",
+      "source": "出身名门",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 572,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Xingtian (5 Days)",
+      "source": "刑天（5天）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 171,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Beginner",
+      "source": "初学乍练",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 173,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "First Steps",
+      "source": "初窥门径",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 77,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Gilded Cannon",
+      "source": "加农炮鎏金",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 25,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Harmony",
+      "source": "协韵",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 81,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Gilded Twin Blades",
+      "source": "双刀鎏金",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3151,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Dual-Trait Chip One",
+      "source": "双词条芯片一",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3152,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Dual-Trait Chip Two",
+      "source": "双词条芯片二",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultAD44.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGAD44Game.TGAD44_Skill_ChangeToHeroFrankstein"
+      },
+      "english": "Transform: Frankenstein Boss",
+      "source": "变身Boss-弗兰克斯坦",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultPVEGame.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "PVEGame.PVESkill_ChangeToFemaleHeroLowVersion"
+      },
+      "english": "Female Hero Transformation (Basic)",
+      "source": "变身女英雄低配版",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultPVEGame.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "PVEGame.PVESkill_ChangeToFemaleHeroHighVersion"
+      },
+      "english": "Female Hero Transformation (Advanced)",
+      "source": "变身女英雄高配版",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "WeaponBoxItemArray",
+        "kind": "quoted_field",
+        "line": 5750,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Transforming Heroine Rita",
+      "source": "变身英雄丽塔",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryHandBookDesc",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 30,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Increases the number of right-click charges that can be stored (1~1)",
+      "source": "可积攒的右键储存数量提升（1~1）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 1162,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Hades Sword",
+      "source": "哈迪斯之剑",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "SeasonName",
+        "file": "Config/DefaultSeasonSystem.ini",
+        "key": "SeasonListConfig",
+        "kind": "quoted_field",
+        "line": 787,
+        "section": "UTGame.TGLiZhanData"
+      },
+      "english": "Phase Four",
+      "source": "四期",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CoreEntranceTitle",
+        "file": "Config/DefaultSeasonSystem.ini",
+        "key": "LiZhanCoreSparIconTipsConfig",
+        "kind": "quoted_field",
+        "line": 956,
+        "section": "UTGame.TGLiZhanData"
+      },
+      "english": "Causality Rend (Talent)",
+      "source": "因果律撕（天赋）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "TabName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "ResourceTabInfoArr",
+        "kind": "quoted_field",
+        "line": 3171,
+        "section": "TGameGfxUI.GfxMovie_ResourceManagement"
+      },
+      "english": "Team Competition",
+      "source": "团竞",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ScoreName",
+        "file": "Config/DefaultTeamPostRight.ini",
+        "key": "TGFundMappings",
+        "kind": "quoted_field",
+        "line": 37,
+        "section": "UTGame.TGOnlineTeamData"
+      },
+      "english": "Wealthy Clan",
+      "source": "土豪战队",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetGroupName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetGroupNameConfig",
+        "kind": "quoted_field",
+        "line": 207,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Holy Crown - Night Hunt",
+      "source": "圣冕·夜狩",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 617,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Imprisoned Holy Soul",
+      "source": "圣囚之魂",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 22,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Sacred Radiance",
+      "source": "圣辉",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultADChallengeGame.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGADBase.ADChallengeSkill_Fill_ResurrectionAddInvincibleTime"
+      },
+      "english": "Increase the limit on Revive Coins used to extend respawn invincibility.",
+      "source": "增加重生无敌时间复活币使用上限",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 26,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Night Might",
+      "source": "夜威",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultSkill.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "PVEGame.Skill_HangItemYejin"
+      },
+      "english": "Night Ember Bracelet increases movement speed.",
+      "source": "夜烬手环增加移动速度移动速度",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetGroupNameFreeName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetGroupNameConfig",
+        "kind": "quoted_field",
+        "line": 207,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Night Hunt Set",
+      "source": "夜狩套",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 4365,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Night Hunter - Requiem Arrow",
+      "source": "夜狩安魂之箭",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 4364,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Night Hunter - Shackled Sin Blade",
+      "source": "夜狩罪枷之锋",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 4363,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Night Hunter - Toll of Redemption",
+      "source": "夜狩赎钟之鸣",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 2966,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Grand Elementalist Anna\t(3 Days)",
+      "source": "大元素使-安娜\t（3天）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3501,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Greater Goddess of Fate - Elementalist",
+      "source": "大司命-元素使",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ScoreName",
+        "file": "Config/DefaultTeamPostRight.ini",
+        "key": "TGFundMappings",
+        "kind": "quoted_field",
+        "line": 38,
+        "section": "UTGame.TGOnlineTeamData"
+      },
+      "english": "Magnate",
+      "source": "大富豪",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 190,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "The Great Way Is Simple",
+      "source": "大道至简",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultSkill.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "PVEGame.Skill_FifthSwordNineDragonBig"
+      },
+      "english": "Great Dragon's Nine Sons - Passive Damage Bonus",
+      "source": "大龙生九子被动增伤",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 576,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Heavenly King",
+      "source": "天王",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 620,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Requiem Arrow",
+      "source": "安魂之箭",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 312,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Cold Heaven’s Fury Upgrade Item",
+      "source": "寒天之怒升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 313,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Cold Heaven’s Fury Ring Awakening Upgrade",
+      "source": "寒天之怒戒指觉醒升级",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ScoreName",
+        "file": "Config/DefaultTeamPostRight.ini",
+        "key": "TGFundMappings",
+        "kind": "quoted_field",
+        "line": 36,
+        "section": "UTGame.TGOnlineTeamData"
+      },
+      "english": "Well-Off Team",
+      "source": "小康战队",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3498,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Lesser Goddess of Fate - Elementalist",
+      "source": "少司命-元素使",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Localization/CHT/TGTaskUI.cht",
+        "key": "Game",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGTaskMisc"
+      },
+      "english": "match",
+      "source": "局",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "DanName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "NewPVPDanInfoList",
+        "kind": "quoted_field",
+        "line": 901,
+        "section": "UTGame.TGOnlineLocalPersonalGameData"
+      },
+      "english": "Peak 1",
+      "source": "巅峰1",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "DanName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "NewPVPDanInfoList",
+        "kind": "quoted_field",
+        "line": 902,
+        "section": "UTGame.TGOnlineLocalPersonalGameData"
+      },
+      "english": "Peak 2",
+      "source": "巅峰2",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "DanName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "NewPVPDanInfoList",
+        "kind": "quoted_field",
+        "line": 903,
+        "section": "UTGame.TGOnlineLocalPersonalGameData"
+      },
+      "english": "Peak 3",
+      "source": "巅峰3",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "DanName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "NewPVPDanInfoList",
+        "kind": "quoted_field",
+        "line": 904,
+        "section": "UTGame.TGOnlineLocalPersonalGameData"
+      },
+      "english": "Peak 4",
+      "source": "巅峰4",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "DanName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "NewPVPDanInfoList",
+        "kind": "quoted_field",
+        "line": 905,
+        "section": "UTGame.TGOnlineLocalPersonalGameData"
+      },
+      "english": "Peak 5",
+      "source": "巅峰5",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardItemName_4",
+        "file": "Config/DefaultTGAchievementAward.ini",
+        "key": "AchievementAwardEntrys",
+        "kind": "quoted_field",
+        "line": 10,
+        "section": "UTGame.TGAchievementAwardManager"
+      },
+      "english": "Entrenching Shovel (7 Days)",
+      "source": "工兵铲（7天）",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ExchangeItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 278,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Azure Arc",
+      "source": "幽蓝弧光",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 278,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Azure Arc Upgrade Item",
+      "source": "幽蓝弧光升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 279,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Azure Arc Upgrade Item 2",
+      "source": "幽蓝弧光升级道具2",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 21,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Shadow Corrosion",
+      "source": "幽蚀",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetTalentName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetTalentConfig",
+        "kind": "quoted_field",
+        "line": 15,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Prismatic Blades",
+      "source": "异色锋刃",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 29,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Godslayer",
+      "source": "弑神",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ItemName_1",
+        "file": "Config/DefaultAvatarChar.ini",
+        "key": "SwitchStateRoleConfigArray",
+        "kind": "quoted_field",
+        "line": 6870,
+        "section": "UTGame.TGUIAvatarWidget"
+      },
+      "english": "Dreamweaver Butterfly - Darina",
+      "source": "引梦之蝶-达瑞娜",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 177,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "At Ease",
+      "source": "得心应手",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemAchievedPathString",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 310,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "You do not own M233.",
+      "source": "您未持有M233",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemAchievedPathString",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 299,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "You do not own the SY-X1【Xiong】 upgrade item.",
+      "source": "您未持有升级道具SY-X1【Xiong】",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemAchievedPathString",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 172,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "You do not own the Abyss Eye Crystal Soul rewind item.",
+      "source": "您未持有回溯道具深渊之瞳晶魂",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemAchievedPathString",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 171,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "You do not own the Sky Heart Crystal Soul rewind item.",
+      "source": "您未持有回溯道具苍穹之心晶魂",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemAchievedPathString",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 74,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "You do not own Arctic Ice God - Retro!",
+      "source": "您未持有极寒冰神-复古！",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemAchievedPathString",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 173,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "You do not own the Wenxuan Outfit item.",
+      "source": "您未持有道具-温玄服饰",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemAchievedPathString",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 175,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "You do not own the Zixuan Outfit item.",
+      "source": "您未持有道具-紫轩服饰",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemAchievedPathString",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 300,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "You do not own Neon Partner: Neon-Xiong.",
+      "source": "您未持有霓虹协同*蔻熊（Neon-Xiong）",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "HobbieName",
+        "file": "Config/DefaultTeamPostRight.ini",
+        "key": "TGTeamHobbieMappings",
+        "kind": "quoted_field",
+        "line": 128,
+        "section": "UTGame.TGOnlineTeamData"
+      },
+      "english": "We Are a Women's Team",
+      "source": "我们是女队",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 182,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Unrivaled Skill",
+      "source": "技冠群伦",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/TGameGfxUI.cht",
+        "key": "KeyConflictString",
+        "kind": "complex_scalar",
+        "line": 547,
+        "section": "GfxMovie_SystemSettings"
+      },
+      "english": "The bindings for \"{KeyDescA}\" and \"{KeyDescB}\" conflict. Please set them again.",
+      "source": "按键\"{KeyDescA}\"和\"{KeyDescB}\"设定冲突，请重新设置。",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 22,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Total Missions,Rank Change",
+      "source": "排名,昵称,任务总数,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 14,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Defense Score,Rank Change",
+      "source": "排名,昵称,保卫战积分,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 16,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Extermination Score,Rank Change",
+      "source": "排名,昵称,围剿战积分,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 18,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Tank Battle Kills,Rank Change",
+      "source": "排名,昵称,坦克战杀敌数,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 21,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Tower Defense Score,Rank Change",
+      "source": "排名,昵称,塔防战积分,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 6,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Ladder Power,Rank Change",
+      "source": "排名,昵称,天梯赛战力,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 11,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Total Achievement Points,Rank Change",
+      "source": "排名,昵称,成就点总数,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 24,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Endless Tower Defense Score,Rank Change",
+      "source": "排名,昵称,无尽塔防积分,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 17,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Mecha Battle Score,Rank Change",
+      "source": "排名,昵称,机甲对战积分,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 19,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Mecha War EXP,Rank Change",
+      "source": "排名,昵称,机甲战经验,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 38,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Kills,Rank Change",
+      "source": "排名,昵称,杀敌数,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 23,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Total Headshots,Rank Change",
+      "source": "排名,昵称,爆头总数,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 13,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Survival Battle Score,Rank Change",
+      "source": "排名,昵称,生存战积分,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 40,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,Total Score,Rank Change",
+      "source": "排名,昵称,累积得分,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 10,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,EXP,Rank Change",
+      "source": "排名,昵称,经验值,排名变化",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "Titles",
+        "file": "Config/DefaultRankList.ini",
+        "key": "RankListTypeArray",
+        "kind": "quoted_field",
+        "line": 35,
+        "section": "UTGame.TGRankListManager"
+      },
+      "english": "Rank,Nickname,EXP,Rank Change,Reward",
+      "source": "排名,昵称,经验值,排名变化,奖励",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ModeDescribe",
+        "file": "Config/DefaultEngine.ini",
+        "key": ".TGAGAINSTMODELIST",
+        "kind": "quoted_field",
+        "line": 1210,
+        "section": "UTGame.TGModeGuideController"
+      },
+      "english": "Pilot a mech and turn the tide of battle.",
+      "source": "操控机甲，翻天覆地。",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 4766,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "Blood Severance Upgrade Item",
+      "source": "断血升级道具",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3147,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Seven",
+      "source": "新增芯片七",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3143,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Three",
+      "source": "新增芯片三",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3149,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Nine",
+      "source": "新增芯片九",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3142,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Two",
+      "source": "新增芯片二",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3145,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Five",
+      "source": "新增芯片五",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3148,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Eight",
+      "source": "新增芯片八",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3146,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Six",
+      "source": "新增芯片六",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3150,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Ten",
+      "source": "新增芯片十",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "GameChestExchange_ItemName",
+        "file": "Config/DefaultPVECryptWeaponBox.ini",
+        "key": "GameChestItemArray",
+        "kind": "quoted_field",
+        "line": 3144,
+        "section": "UTGame.TGOnlineADBoxData"
+      },
+      "english": "New Chip Four",
+      "source": "新增芯片四",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 523,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "New Hero Form",
+      "source": "新增英雄体",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SchemeNameArray",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Plan One",
+      "source": "方案一",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SchemeNameArray",
+        "kind": "simple_ini",
+        "occurrence": 3,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Plan Three",
+      "source": "方案三",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SchemeNameArray",
+        "kind": "simple_ini",
+        "occurrence": 2,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Plan Two",
+      "source": "方案二",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SchemeNameArray",
+        "kind": "simple_ini",
+        "occurrence": 5,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Plan Five",
+      "source": "方案五",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SchemeNameArray",
+        "kind": "simple_ini",
+        "occurrence": 6,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Plan Six",
+      "source": "方案六",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SchemeNameArray",
+        "kind": "simple_ini",
+        "occurrence": 4,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Plan Four",
+      "source": "方案四",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultKZBaseSkill.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGKZBase.KZActiveSkill_SuperKiller"
+      },
+      "english": "Unrivaled",
+      "source": "无双",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetRefineRankName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetRefineRankConfig",
+        "kind": "quoted_field",
+        "line": 185,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Formless",
+      "source": "无形无相",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 321,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Liluka of Space-Time - Collectible Divine Weapon - Radiance",
+      "source": "时空之莉露卡-典藏神器-耀",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 266,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Crystal Thorn Storm Upgrade Item",
+      "source": "晶刺风暴升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AchieveItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 273,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Crystal Neutralizer Tier Three",
+      "source": "晶石中和仪（三阶）",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ExchangeItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 269,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Crystal Device Back Accessory 1",
+      "source": "晶石装置背饰1",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AchieveItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 271,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Crystal Device Back Accessory 4",
+      "source": "晶石装置背饰4",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "sNPCName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "TGMMCityNPCMaps",
+        "kind": "quoted_field",
+        "line": 1838,
+        "section": "UTGame.TGOnlineMMCityData"
+      },
+      "english": "Rising Star",
+      "source": "未来之星",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 20,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Arctic Ice God - Gilded",
+      "source": "极寒冰神鎏金版",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AchieveItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 230,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Withered Heart Bracelet (Tier Three)",
+      "source": "枯萎之心手环三阶",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 319,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Dream Butterfly Ring - Collectible Divine Weapon - Radiance",
+      "source": "梦蝶幻戒-典藏神器-耀",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 318,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Dream Butterfly Ring - Radiance Upgrade Item",
+      "source": "梦蝶幻戒耀升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetTalentName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetTalentConfig",
+        "kind": "quoted_field",
+        "line": 16,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Last Echo of Remaining Rounds",
+      "source": "残弹绝响",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 35,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Test Unlock 1",
+      "source": "测试解锁1",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetEntryName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetEntryConfig",
+        "kind": "quoted_field",
+        "line": 36,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Test Unlock 2",
+      "source": "测试解锁2",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 265,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Tide Controller Upgrade Item",
+      "source": "浪潮支配者升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "NewPVPSeasonName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "NewPVPSeasonNameListConfig",
+        "kind": "quoted_field",
+        "line": 866,
+        "section": "UTGame.TGOnlineLocalPersonalGameData"
+      },
+      "english": "Rise of Chaos",
+      "source": "混乱崛起",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ScoreName",
+        "file": "Config/DefaultTeamPostRight.ini",
+        "key": "TGFundMappings",
+        "kind": "quoted_field",
+        "line": 35,
+        "section": "UTGame.TGOnlineTeamData"
+      },
+      "english": "Basic Needs Met",
+      "source": "温饱之家",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "StorageDes",
+        "file": "Config/DefaultHeavenGateSystem.ini",
+        "key": "SparConfig",
+        "kind": "quoted_field",
+        "line": 16,
+        "section": "TGameGfxUI.GfxMovie_HeavenGateSystem"
+      },
+      "english": "Premium-Priced Item 3",
+      "source": "溢价道具3",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "StorageDes",
+        "file": "Config/DefaultHeavenGateSystem.ini",
+        "key": "SparConfig",
+        "kind": "quoted_field",
+        "line": 17,
+        "section": "TGameGfxUI.GfxMovie_HeavenGateSystem"
+      },
+      "english": "Premium-Priced Item 4",
+      "source": "溢价道具4",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "StorageDes",
+        "file": "Config/DefaultHeavenGateSystem.ini",
+        "key": "SparConfig",
+        "kind": "quoted_field",
+        "line": 18,
+        "section": "TGameGfxUI.GfxMovie_HeavenGateSystem"
+      },
+      "english": "Premium-Priced Item 5",
+      "source": "溢价道具5",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "NewPVPSeasonName",
+        "file": "Config/DefaultCommonDataLibrary.ini",
+        "key": "NewPVPSeasonNameListConfig",
+        "kind": "quoted_field",
+        "line": 868,
+        "section": "UTGame.TGOnlineLocalPersonalGameData"
+      },
+      "english": "Ashland King",
+      "source": "烬土称王",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 79,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Electromagnetic Gun - Gilded",
+      "source": "电磁枪鎏金",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 83,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Electromagnetic Arm - Gilded",
+      "source": "电磁臂鎏金",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 296,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Coiling Dragon Backpack Upgrade Item",
+      "source": "盘龙背包升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 297,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Coiling Dragon Backpack Upgrade Item 2",
+      "source": "盘龙背包升级道具2",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/UTGameUI.cht",
+        "key": "ReturnRoomFromTR",
+        "kind": "complex_scalar",
+        "line": 1465,
+        "section": "TGMessageBox"
+      },
+      "english": "Leave the mission?\\n\\nYou have not completed it. After leaving, use the \"Beginner Tutorial\" button in the room list to continue.",
+      "source": "确认退出任务？\\n\\n您未完成此次任务，退出以后您可以使用房间列表的\"新手教学\"按钮继续完成该任务",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultSkill.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "PVEGame.Skill_Shinratensei"
+      },
+      "english": "Shinra Tensei",
+      "source": "神罗天征",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "YDSD10Detail",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "Movement Speed (Not Yet Implemented)",
+      "source": "移动速度（暂时不做）",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/UTGameUI.cht",
+        "key": "ActionNeedHotKey",
+        "kind": "complex_scalar",
+        "line": 1408,
+        "section": "TGMessageBox"
+      },
+      "english": "The system function \"Description\" has no hotkey assigned. Select \"Confirm\" to restore the previous settings.",
+      "source": "系统功能\"Description\"没有被设置热键，点击\"确认\"恢复原设置",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 323,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Crimson Shadow Blades Upgrade Item",
+      "source": "红影千刃升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "EpicSetTalentName",
+        "file": "Config/DefaultEpicSetSystem.ini",
+        "key": "EpicSetTalentConfig",
+        "kind": "quoted_field",
+        "line": 13,
+        "section": "UTGame.TGEpicSetSystemData"
+      },
+      "english": "Pure Essence Flame",
+      "source": "纯元之焰",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 309,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Crimson Feather Companion Awakening Upgrade",
+      "source": "绯羽伴生灵觉醒升级",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 308,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Crimson Feather Upgrade Item",
+      "source": "绯羽升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 314,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Void Mask Upgrade Item",
+      "source": "虚空假面升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 315,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Void Mask Helmet Awakening Upgrade",
+      "source": "虚空假面头盔道具觉醒升级",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CostItemName",
+        "file": "Config/DefaultUpgradeItemManager.ini",
+        "key": "UpgradeItemTable",
+        "kind": "quoted_field",
+        "line": 316,
+        "section": "UTGame.AvatarRoomUpgradeItemManager"
+      },
+      "english": "Void Mask Recolor Upgrade Item",
+      "source": "虚空假面换色升级道具",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_upgrade_items / structured_upgrade_paths"
+    },
+    {
+      "active_glossary": false,
+      "context": {
+        "attribute": "",
+        "file": "Localization/CHT/TGMatchUI.cht",
+        "key": "MatchLockTipContent",
+        "kind": "complex_scalar",
+        "line": 107,
+        "section": "MatchTipMessage"
+      },
+      "english": "First complete <FONT COLOR=\"#FE6F5F\" >$LevelNeedMatchCount$</FONT> rating matches to unlock rankings and skill assessment.",
+      "source": "请先进行<FONT COLOR=\"#FE6F5F\" >$LevelNeedMatchCount$</FONT>场评级赛解锁排行和技术评估",
+      "status": "accepted, no validated writer; not activated because raw quote or markup serialization fails the simple INI writer"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultSkill.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "PVEGame.Skill_EnhanceDamageByMoney"
+      },
+      "english": "Damage Loan",
+      "source": "贷款伤害",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 618,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Toll of Redemption",
+      "source": "赎钟之鸣",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "AwardPropName",
+        "file": "Config/DefaultLotteryLibrary.ini",
+        "key": "BestFragmentDatas",
+        "kind": "quoted_field",
+        "line": 491,
+        "section": "UTGame.TGLotteryLibrary"
+      },
+      "english": "Time-Reversal Ring Blade - Melee",
+      "source": "逆时环刃-近战",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_fragment_names"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultADChallengeGame.ini",
+        "key": "Title",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGADBase.ADChallengeSkill_B3Partner_GrenadeMakeBossStone"
+      },
+      "english": "When a grenade hits a target, there is a 5% chance to stun the boss for 3 seconds.",
+      "source": "通手雷命中目标后，有5%概率使boss造成眩晕，持续3秒。",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CardName",
+        "file": "Config/DefaultMainCityCardLibrary.ini",
+        "key": "CommonCardInfoArray",
+        "kind": "quoted_field",
+        "line": 69,
+        "section": "UTGame.TGOnlineCityCardData"
+      },
+      "english": "Engraved Dragon AWM",
+      "source": "雕龙AWM",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_cards"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "ECIItemName",
+        "file": "Config/DefaultEndlessMode.ini",
+        "key": "EndlessCollectionInfoList",
+        "kind": "quoted_field",
+        "line": 118,
+        "section": "PVEGame.EndlessModeWeaponManager"
+      },
+      "english": "Enchantress Series",
+      "source": "魅姬系列",
+      "status": "accepted, no validated writer identified for this structured field"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "attribute": "CardName",
+        "file": "Config/DefaultMainCityCardLibrary.ini",
+        "key": "CommonCardInfoArray",
+        "kind": "quoted_field",
+        "line": 40,
+        "section": "UTGame.TGOnlineCityCardData"
+      },
+      "english": "Black Dragon Shotgun",
+      "source": "黑龙霰弹",
+      "status": "existing field-specific writer may support the record, but no new field mapping was registered: structured_cards"
+    },
+    {
+      "active_glossary": true,
+      "context": {
+        "file": "Config/DefaultRougeMode.ini",
+        "key": "SH18Detail",
+        "kind": "simple_ini",
+        "occurrence": 1,
+        "section": "TGameGfxUI.GfxMovie_RougeEndlessMode"
+      },
+      "english": "(Not available in Phase 1)",
+      "source": "（1期不上）",
+      "status": "simple INI writer supports this form; this review did not stage it"
+    }
+  ],
+  "schema": 1,
+  "scope": "All newly reviewed source pairs, including report-only accepted complex values; excludes corrections to pre-existing strict holds",
+  "stage_or_install_performed": false
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "english": "AK47 - White Tiger (3 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "AK47-白虎（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M4 - Azure Dragon (7 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "M4-青龙(7天)",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "M4A1 - Azure Dragon",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "M4A1青龙",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Vermilion Bird - Flying Together",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "SCAR朱雀-比翼齐飞",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Heavenly King - Labor Is Glorious",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Scar天王-劳动最光荣",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR Heavenly King - Extreme Core",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "Scar天王-极限核心",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR - Heavenly King",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "scar-天王",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "SCAR - Vermilion Bird Paper Kite (3 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "scar-朱雀纸鸢（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Choose either this item or Phantom Spear.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "与鬼影长枪只可选其一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Choose either this item or Ghost Warrior Raikiri.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "与鬼武雷切只可选其一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Choose either this item or Ghostflame Spear.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "与鬼焰长枪只可选其一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Choose either this item or Ghostflame Raikiri.",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "与鬼焰雷切只可选其一",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Crystal Neutralizer Tier Three",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "晶石中和仪（三阶）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Withered Heart Bracelet (Tier Three)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "枯萎之心手环三阶",
+    "source_occurrences_in_v155": 1
+  }
+]

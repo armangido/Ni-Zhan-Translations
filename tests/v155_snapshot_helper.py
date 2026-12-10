@@ -17,6 +17,13 @@ def batch5_glossary():
         if result.keys() & entries.keys():
             raise ValueError("duplicate source in historical glossary")
         result.update(entries)
+    # Reconstruct the wording used by the historical snapshots before the
+    # later strict-format review corrected these catalog entries in place.
+    for row in tr.load(tr.ROOT / "reports/v155-strict-format-resolved-20261209.json")["accepted"]:
+        if row["source"] in result:
+            if result[row["source"]] != row["english"]:
+                raise ValueError("strict-format provenance does not match current glossary")
+            result[row["source"]] = row["prior_english"]
     # Later format reviews move held catalog entries into a reviewed file.
     # Restore their original wording when reconstructing the batch-5 snapshot.
     for row in tr.format_corrections():

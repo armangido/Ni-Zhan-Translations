@@ -1,0 +1,39 @@
+# v155 batch 836 review holds
+
+Five reward names were accepted after checking the item glossary and their reward-name contexts; the `FragmentType` fields remain untouched. The remaining 35 sources need the evidence below.
+
+- `"逆战充值"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_WebWindow] .NewUITitleArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"重庆"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Geographic value may be used for routing; prove display-only use and preserve quoted syntax.
+- `"金牌打手"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"铁翼狂龙"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"铁面"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .BPBossNameArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"锋凌"` — `Config/DefaultUI.ini [TGameGfxUI.GfxMovie_PlayerDetailInfo] .MechaNameArray`: Quoted array entry fails the INI validator; verify its runtime use and a validated writer.
+- `"陕西"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Geographic value may be used for routing; prove display-only use and preserve quoted syntax.
+- `"青海",` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Geographic value may be used for routing; prove display-only use and preserve quoted syntax.
+- `"黑龙江"` — `Config/DefaultUI.ini [UTGame.TGOnlineChatManager] .ChatZoneProvince`: Geographic value may be used for routing; prove display-only use and preserve quoted syntax.
+- `进入生存状态，体力上限会幅度达到5.5%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `进入生存状态，体力上限会幅度达到6%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `进入生存状态，体力上限会幅度达到6.5%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `进入生存状态，体力上限会幅度达到7%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `进入生存状态，体力上限会幅度达到7.5%` — `Config/DefaultUI.ini [UTGame.TGNaturalSkillData] .TGMassacreTalentList / nTalentDescription`: Malformed source says the maximum stamina “reaches” a percentage without a clear increase; determine the actual effect before translating.
+- `换肤高达` — `Config/DefaultItemLibrary.ini [UTGame.TGFPSItemLibrary] ItemDatas / ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `地域修罗皮肤道具` — `Config/DefaultItemLibrary.ini [UTGame.TGFPSItemLibrary] ItemDatas / ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `飓风神月换肤` — `Config/DefaultItemLibrary.ini [UTGame.TGFPSItemLibrary] ItemDatas / ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `神武光疏神舞` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `神武冰鸾凌霜` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `神武火狐焚天` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `神武雷鸣奔犼` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `神武风麟探首` — `Config/DefaultTradingCenter.ini [TGameGfxUI.GfxMovie_TradingCenter] TradingCenterItemDataArray / TC_ItemType`: Trading-center item type may be a lookup key; prove whether it is display-only before translating.
+- `剑龙-近战` — `Config/DefaultLotteryLibrary.ini [UTGame.TGLotteryLibrary] BestFragmentDatas / AwardPropName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `科林亚斯` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Map name may be a runtime mapping key; establish all consumers and prove display-only use.
+- `强效腌制·樱花` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `强效腌制·高级樱花` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `夜狩安魂之箭` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `夜狩罪枷之锋` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `夜狩赎钟之鸣` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `成女伴生灵-圣洁邪魅合体` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / AchieveItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `成女伴生灵系列-圣洁` — `Config/DefaultUpgradeItemManager.ini [UTGame.AvatarRoomUpgradeItemManager] UpgradeItemTable / CostItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `洗浴冷场` — `Config/DefaultAvatarFavor.ini [TGameGfxUI.GfxMovie_AvatarFavorSystem] RoleVoiceInfoConfig / VoiceName`: Clarify the contextual meaning and confirm display-only use before accepting a name.
+- `800秀` — `Config/DefaultEngine.ini [UTGame.TGOnlineLogic] +TGMapMappings / MapName`: Map name may be a runtime mapping key; establish all consumers and prove display-only use.
+- `丛林-逆火.三周年` — `Config/DefaultPVECryptWeaponBox.ini [UTGame.TGOnlineADBoxData] GameChestItemArray / GameChestExchange_ItemName`: Confirm the exact item identity and established English name against its item ID and neighboring records.
+- `僵尸猎场：陨血之渊、时溯王座、时隙残响\n塔防战：圣光教会、榕根古刹、归墟\n点击前往【14周年福利商城】活动累计游戏28天领取全套夜狩套` — `Config/DefaultEpicSetSystem.ini [UTGame.TGEpicSetSystemData] EpicSetWeaponConfig / EpicSetWeaponHaveWayTips`: Contains multiple map names and a multiline event description; reconcile canonical map names and independently check the full text and escape sequences.

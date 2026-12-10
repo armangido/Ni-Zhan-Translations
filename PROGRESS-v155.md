@@ -1354,3 +1354,41 @@ In five hash-verified v155 UI packages, an on-host research audit found 374 SwfM
 
 - Reviewed **80 more exact sources**, including skill titles and chest labels, independently checked for meaning and context. The original queue has **18,581 accepted / 1,176 remaining**, including 72 strict INI holds; see `reports/v155-review-batch833-coverage.json`. Item-library IDs support the contextual Bone-Eater Wakizashi name in batch 833. The remaining queue includes potential location/map/fragment identifiers, unsupported quoted fields and unresolved names; not every remaining entry has been fully investigated.
 - The packer recomputed staged edits, verified **382 original TGame roundtrips**, and reopened **229 TGame outputs**. Five staged hashes changed from batch 813. Four Engine outputs and their manifest were copied and hash-checked. Private package: `local/v155-f4-private-packed-batch833-20261130/`; uninstalled and not tested in game. **163 tests passed.** Some accepted strings remain outside validated writer scopes.
+
+
+## Batch 834 — partial review (9 December 2026)
+
+- Accepted one exact source, `局` → `match`, in the task-unit context; 39 initial entries are held for the reasons in `reports/v155-review-batch834-holds.md`. Coverage is **18,582 accepted / 1,175 remaining**, including 72 strict-format holds. Not all remaining strings have been reviewed.
+- Catalog tests passed (15/15). The full suite ran 163 tests with one failure: `test_full_machine_draft_delivered_but_not_active_glossary` enumerates reviewed batches only through 833 and does not recognize batch 834. Resolve this test maintenance issue before claiming a passing suite or pushing the final result. No client files were changed.
+
+The offline test now recognizes later UI review batches only when their provenance and summary agree with the reviewed mappings; the 14 offline tests pass. A complete suite rerun is still required.
+
+
+## Batches 835–841 — partial review
+
+- Batches 834–841 considered 320 original queue sources: 10 accepted and 310 held. The coverage is **18,591 accepted / 1,166 remaining**; 856 of those remain unreviewed, including all 72 strict-format holds. See `reports/v155-remaining-holds-20261209.md` for reviewed holds. The next unreviewed entry follows the final batch 841 hold in original queue order.
+- Nine accepted reward names reuse the existing Holy Light and Holy Punishment item terminology. Map-name differences and Loading/Thirst/Domain Collapse remain unresolved; no overall reconciliation is claimed. No client files were modified. Full suite: **163 tests passed**.
+
+
+## Further partial review — batches 842–843
+
+- Accepted four additional sources; coverage is **18,595 accepted / 1,162 remaining**. Recorded 37 additional contextual holds and 388 city or FragmentType identifier holds. Overall 735 are reviewed holds and 427 are unreviewed, including all 72 strict-format holds. See `reports/v155-remaining-holds-20261209.md`.
+- Full test suite: **163 passed**. Map-name reconciliation and the remaining source review are unfinished. No client files were modified.
+
+
+## Final source review and remaining safety holds (9 December 2026)
+
+- Reviewed all **1,176** sources outstanding at batch 833. Of these, **214** are active, **53** more are accepted without a validated writer, and **909** are held, including **40 strict-format holds**. Coverage remains **18,795 accepted / 962 remaining** because it counts the 53 report-only pairs as remaining. The 32 cleared strict holds retain exact numeric and token equivalence; their original and revised wording is recorded in `reports/v155-strict-format-resolved-20261209.json`. All remaining sources, locations and needed evidence are in `reports/v155-remaining-holds-20261209.md`; 15 possible player-like handles are hashed to keep them private.
+- Across ability titles, colored tiers and descriptions, standardized **Loading**, **Thirst** and **Domain Collapse**. The 26 global/first-win map differences remain blocked on proof that original v155 map-string consumers treat the relevant values as display-only. Preferred terms and field-level evidence are in `reports/v155-map-and-ability-terminology-20261209.md`; no potentially identifying map fields were altered.
+- Of 235 newly reviewed source pairs, 161 have no identified validated writer (including all 53 report-only pairs), 54 may have an existing field writer but were not registered with it, and 20 are simple INI sources. `reports/v155-accepted-writer-status-20261209.json` lists each status. No client files were staged, packed or installed. The full test suite passed **166/166**, including the 163 pre-existing tests; no in-game validation is claimed.
+
+
+## Further held-label review — batch 855
+
+- Accepted seven more exact source labels after checking their original records and catalog context. Coverage is **18,802 accepted / 955 remaining**, including 53 accepted report-only pairs; **902** remain held, including 40 strict-format holds. The original v155 script consumers needed to prove the map-mapping fields display-only were not found in the local translation exports. See the updated holds and terminology reports.
+- The new labels are recorded in `reports/v155-accepted-writer-status-20261209.json`; all **166 tests passed**. No client files were staged or modified.
+
+
+## Catalog evidence follow-up — batch 856
+
+- Accepted three Night Hunter reward names after checking all 12 occurrences against their original item IDs and the established item glossary. Coverage is **18,805 accepted / 952 remaining**, including 53 accepted report-only pairs; **899** remain held. No validated writer was established for these chest fields.
