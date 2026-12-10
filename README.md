@@ -577,3 +577,13 @@ reported as unchanged, changed-by-game, missing or new against that baseline.
 Strictly read-only (output must lie outside the game dir; keep it under `local/`, out of Git). Default globs: `CookedPC/**/*.u`, `CookedPC/**/*.upk`, `**/*.gfx`. Each string row has file/package, export (by byte range), tag type, character ID or tag index, offset, encoding, text and covered/missing against the glossary and overrides (exact match). The summary lists per-file counts and totals.
 
 Honest limits: UE3 headers are parsed best effort; compressed packages, packages without the UE3 tag, and truncated headers are reported `unreadable` with a reason and are not scanned. If the name or export table does not validate the file is `partial` (raw scan only, no export names). Strings inside exports come from a raw UTF-16LE/UTF-8/GB18030 scan, so the heuristics can give false positives or misses and do not decode serialized property structure. Scaleform movies (`.gfx`, or located inside packages by signature, CFX/CWS zlib supported) are read with `gfx_readonly`, including nested sprites: DefineEditText initial text, AS1/2 constant pools and pushes (DoAction/DoInitAction) and AVM2 constant pools (DoABC). DefineText/DefineText2 use glyph indices and are only counted; any other text is found by the raw scan (reported as tag `raw`, with offsets). Tag offsets are not available from the reader, so tag index and sprite path are reported instead.
+
+## English map loading screens
+
+`tools/loading_screens.py` (renderer, DXT5/LZO1X writer, CLI `render`, `build`, `build-all`), `tools/loading_render.py`
+(Pillow drawing), `tools/loading_install.py` (manifest + transactional install part "Loading") and
+`tools/tune_loading.py` (development tuner against the Assault Fire art, needs ImageMagick; not used on player PCs).
+`translations/v155/loading-screens.json` holds the English titles (`needs_review` maps are rejected: never built,
+never installed), `translations/v155/loading-style.json` the tuned style, and `versions/v155/loading-manifest.json`
+the original sha256 of every package the installer may patch. Players: see PLAYERS.md (`--no-loading` opts out).
+Fonts, art and generated packages are never committed.

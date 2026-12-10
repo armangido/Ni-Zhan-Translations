@@ -7,11 +7,20 @@ import tempfile
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
-import loading_screens as LS  # noqa: E402
+try:
+    import loading_screens as LS  # noqa: E402
+except ImportError as exc:      # Pillow is only needed for the optional loading screens
+    raise unittest.SkipTest("Pillow not installed: %s" % exc)
 import lzo1x  # noqa: E402
 import ue3_texture as T  # noqa: E402
 import ue3_texture_write as W  # noqa: E402
 import upk_protected  # noqa: E402
+
+try:
+    import PIL  # noqa: F401
+    HAVE_PIL = True
+except ImportError:
+    HAVE_PIL = False
 
 GAME = os.environ.get("NZ_V155_GAME", LS.DEFAULT_GAME)
 PKG = os.path.join(GAME, "CookedPC", "UI", "Maps", "HUD_Map_Maya_3.upk")
@@ -79,7 +88,7 @@ class NamesTests(unittest.TestCase):
         self.assertTrue(any(v["needs_review"] for v in d.values()))
 
 
-@unittest.skipUnless(os.path.exists(PKG) and shutil.which("convert"), "needs the v155 game dir and ImageMagick")
+@unittest.skipUnless(os.path.exists(PKG) and HAVE_PIL, "needs the v155 game dir and Pillow")
 class PackageRoundTrip(unittest.TestCase):
     def test_maya3_patch_decodes_back(self):
         data = open(PKG, "rb").read()
@@ -113,7 +122,7 @@ class PackageRoundTrip(unittest.TestCase):
 PKG100 = os.path.join(GAME, "CookedPC", "UI", "Maps", "HUD_Map_Capital_100.upk")
 
 
-@unittest.skipUnless(os.path.exists(PKG100) and shutil.which("convert"), "needs the v155 game dir and ImageMagick")
+@unittest.skipUnless(os.path.exists(PKG100) and HAVE_PIL, "needs the v155 game dir and Pillow")
 class SmallStyleRoundTrip(unittest.TestCase):
     def test_capital100_256x32(self):
         data = open(PKG100, "rb").read()

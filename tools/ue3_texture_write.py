@@ -69,11 +69,10 @@ def make_chunk(raw):
 
 
 def downscale(rgba, w, h, nw, nh):
-    """Box-filter resize via ImageMagick (premultiplied-safe enough for UI art)."""
-    import subprocess
-    r = subprocess.run(["convert", "-size", "%dx%d" % (w, h), "-depth", "8", "rgba:-", "-filter", "box", "-resize", "%dx%d!" % (nw, nh),
-                        "-depth", "8", "rgba:-"], input=bytes(rgba), capture_output=True, check=True)
-    return r.stdout
+    """Box-filter resize (premultiplied) with Pillow; only needed for textures with lower mips."""
+    from PIL import Image
+    img = Image.frombytes("RGBA", (w, h), bytes(rgba)).convert("RGBa").resize((nw, nh), Image.BOX).convert("RGBA")
+    return img.tobytes()
 
 
 def build_export(old, pkg, export, rgba, w, h, target_offset):

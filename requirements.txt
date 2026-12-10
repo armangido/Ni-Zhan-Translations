@@ -1,0 +1,2 @@
+# Only needed for the optional English loading screens (install.bat installs it; the rest is standard library)
+pillow==11.3.0

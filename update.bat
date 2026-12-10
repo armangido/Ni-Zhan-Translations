@@ -53,6 +53,9 @@ echo Note: this folder is not a git checkout, so I cannot download updates.
 echo If you want the newest translations, download the repo again and replace this folder first.
 echo.
 :build
+rem Pillow draws the English loading screens; if it cannot be installed that part is skipped, the rest still works
+py -3.12 -m pip install --disable-pip-version-check --user -q -r "%~dp0requirements.txt" >nul 2>&1
+if errorlevel 1 echo Note: could not install Pillow, so the loading screens will be skipped.
 py -3.12 -X utf8 "%~dp0tools\player_install.py" update --game-dir "%GAMEDIR%" %*
 set RC=%ERRORLEVEL%
 :done

@@ -11,14 +11,11 @@ CookedPC/UI/Maps/HUD_Map_<map>.upk into DIR.  The game directory is only read.  
 import argparse
 import json
 import os
-import shutil
-import subprocess
 import sys
-import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import loading_feasibility as lf  # noqa: E402
+import loading_render as R  # noqa: E402
 import upk_protected  # noqa: E402
 import ue3_texture  # noqa: E402
 import ue3_texture_write  # noqa: E402
@@ -26,9 +23,13 @@ import ue3_texture_write  # noqa: E402
 DEFAULT_GAME = "/mnt/media/NiZhan155Version/逆战/TGame"
 NAMES = os.path.join(HERE, "..", "translations", "v155", "loading-screens.json")
 
+# Font search: FONT_DIR (--font-dir / NZ_FONT_DIR), then the Windows fonts folder, then Liberation (Linux dev hosts).
+# Real Times New Roman Bold / Arial Narrow are what the art was tuned for; a substitute is used with a warning.
 TITLE_FONTS = ["timesbd.ttf", "/usr/share/fonts/truetype/msttcorefonts/Times_New_Roman_Bold.ttf",
-               "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"]
-SUB_FONTS = ["arialn.ttf", "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Regular.ttf"]
+               "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf", "times.ttf"]
+SUB_FONTS = ["arialn.ttf", "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Regular.ttf", "arial.ttf"]
+SMALL_FONTS = ["arialnb.ttf", "arialnbd.ttf", "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf", "arialbd.ttf"]
+PREFERRED = {"timesbd.ttf", "arialn.ttf", "arialnb.ttf", "arialnbd.ttf"}
 FONT_DIR = os.environ.get("NZ_FONT_DIR", "")      # optional folder with timesbd.ttf / arialn.ttf (never committed)
 
 # Tuned against the Assault Fire English art (coordinate search on Seashore_3, Factory_1, Maya_3)
@@ -81,18 +82,40 @@ def set_font_dir(path):
     FONT_DIR = path or ""
 
 
+def _search_dirs():
+    dirs = [FONT_DIR] if FONT_DIR else []
+    win = os.environ.get("WINDIR") or os.environ.get("SystemRoot")
+    if win:
+        dirs.append(os.path.join(win, "Fonts"))
+    return dirs
+
+
 def _font(cands):
     for f in cands:
-        full = f if os.path.isabs(f) else (os.path.join(FONT_DIR, f) if FONT_DIR else "")
-        if full and os.path.exists(full):
-            return full
-    return cands[-1]
+        paths = [f] if os.path.isabs(f) else [os.path.join(d, f) for d in _search_dirs()]
+        for full in paths:
+            if os.path.exists(full):
+                return full
+    raise FileNotFoundError("none of the fonts %s found (looked in %s)" % (", ".join(cands), _search_dirs() or "no font folder"))
+
+
+def font_report():
+    """-> (ok, [warning lines]).  ok is False if no usable font exists for some style."""
+    warns, ok = [], True
+    for label, cands in (("title", TITLE_FONTS), ("subtitle", SUB_FONTS), ("small title", SMALL_FONTS)):
+        try:
+            f = _font(cands)
+            if os.path.basename(f).lower() not in PREFERRED:
+                warns.append("%s font: substitute %s used (the art was tuned for %s); the look will differ" % (
+                    label, os.path.basename(f), cands[0]))
+        except FileNotFoundError as e:
+            ok = False
+            warns.append("%s font missing: %s" % (label, e))
+    return ok, warns
 
 
 def text_width(text, font, size, kern=0):
-    r = subprocess.run(["convert", "-font", font, "-pointsize", str(size), "-kerning", str(kern),
-                        "label:" + text, "-format", "%w", "info:"], capture_output=True, text=True, check=True)
-    return int(r.stdout)
+    return R.text_width(text, font, size, kern)
 
 
 def wrap_chars(text, limit, max_lines=2):
@@ -105,20 +128,6 @@ def wrap_chars(text, limit, max_lines=2):
         else:
             cur = t
     return lines + [cur] if cur else lines
-
-
-def wrap(text, font, size, kern, max_w, max_lines=2):
-    words, lines, cur = text.split(), [], ""
-    for w in words:
-        t = (cur + " " + w).strip()
-        if cur and text_width(t, font, size, kern) > max_w and len(lines) < max_lines - 1:
-            lines.append(cur)
-            cur = w
-        else:
-            cur = t
-    if cur:
-        lines.append(cur)
-    return lines
 
 
 def load_style(path=STYLE):
@@ -140,10 +149,11 @@ def params_for(map_name=None, style=None):
     return p
 
 
-def render(title, subtitle, out, params=None):
+def render_image(title, subtitle, params=None):
+    """Style 1 (512x128 RGBA PIL image) and the wrapped subtitle lines."""
     p = dict(params or PARAMS)
-    lf.TITLE_FONT, lf.SUB_FONT = _font(TITLE_FONTS), _font(SUB_FONTS)
-    w = text_width(title, lf.TITLE_FONT, p["title_size"], p["title_kern"])
+    tf, sf = _font(TITLE_FONTS), _font(SUB_FONTS)
+    w = text_width(title, tf, p["title_size"], p["title_kern"])
     if w > TITLE_MAX_W:      # long title: shrink, and keep outline/halo proportional (size-aware)
         k = max(24, int(p["title_size"] * TITLE_MAX_W / w)) / p["title_size"]
         p["title_size"] = int(p["title_size"] * k)
@@ -154,14 +164,15 @@ def render(title, subtitle, out, params=None):
         # the AF art breaks lines at about 46 characters (its font is wider than Arial Narrow, so a pixel
         # limit alone would not reproduce the same breaks); a line still wider than the canvas shrinks the font
         lines = wrap_chars(subtitle, SUB_MAX_CHARS)
-        w = max(text_width(t, lf.SUB_FONT, p["sub_size"], p["sub_kern"]) for t in lines)
+        w = max(text_width(t, sf, p["sub_size"], p["sub_kern"]) for t in lines)
         if w > SUB_MAX_W:
             p["sub_size"] = round(p["sub_size"] * SUB_MAX_W / w, 1)
-    with tempfile.TemporaryDirectory() as td:
-        lf.render(title, lines, out, os.path.join(td, "x"), p)
-        if not lines:        # no subtitle: drop the bullet square drawn by the shared renderer
-            subprocess.run(["convert", out, "-region", "20x20+18+63", "-alpha", "set", "-channel", "A",
-                            "-evaluate", "set", "0", "+channel", out], check=True)
+    return R.render_style1(title, lines, p, tf, sf), lines
+
+
+def render(title, subtitle, out, params=None):
+    img, lines = render_image(title, subtitle, params)
+    img.save(out)
     return lines
 
 
@@ -170,44 +181,27 @@ def load_names(path=NAMES):
 
 
 def read_rgba(png):
-    return subprocess.run(["convert", png, "-depth", "8", "rgba:-"], capture_output=True, check=True).stdout
+    from PIL import Image
+    return Image.open(png).convert("RGBA").tobytes()
 
 
 # Style 2: small centred title texture (256x32), plain white-silver gradient, thin dark outline and shadow
 SMALL = {"w": 256, "h": 32, "size": 26, "baseline": 26, "top": 5, "max_w": 244, "kern": 0,
          "stops": ["#ffffff", "#f0f4f6", "#d8e4ea", "#b7d4de", "#b4d0dc"], "outline": 1, "shadow": (1, 1),
          "outline_rgb": "#1c2c38", "shadow_rgb": "#0a141c", "shadow_alpha": 0.7}
-SMALL_FONTS = ["arialnb.ttf", "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf"]
 
 
-def render_small(title, out, sp=SMALL):
+def render_small_image(title, sp=SMALL):
     font = _font(SMALL_FONTS)
     size = sp["size"]
     w = text_width(title, font, size, sp["kern"])
     if w > sp["max_w"]:
         size = max(12, int(size * sp["max_w"] / w))
-        w = text_width(title, font, size, sp["kern"])
-    W, H = sp["w"], sp["h"]
-    x = max(0, (W - w) // 2)
-    with tempfile.TemporaryDirectory() as td:
-        j = lambda n: os.path.join(td, n)
-        run = lambda a: subprocess.run(["convert"] + a, check=True)
-        run(["-size", "%dx%d" % (W, H), "xc:black", "-font", font, "-pointsize", str(size), "-kerning", str(sp["kern"]), "-fill", "white",
-             "-annotate", "+%d+%d" % (x, sp["baseline"]), title, "-colorspace", "Gray", j("m.png")])
-        n = len(sp["stops"])
-        run(["-size", "1x%d" % n] + ["xc:%s" % c for c in sp["stops"]] + ["-append", "-filter", "triangle", "-resize",
-            "%dx%d!" % (W, sp["baseline"] - sp["top"]), "-background", sp["stops"][0], "-gravity", "North", "-extent",
-            "%dx%d+0-%d" % (W, H, sp["top"]), j("g.png")])
-        wa = lambda src, mask, dst: run([src, "(", mask, "-alpha", "off", ")", "-compose", "CopyOpacity", "-composite", dst])
-        wa(j("g.png"), j("m.png"), j("fill.png"))
-        run([j("m.png"), "-morphology", "Dilate", "Disk:%d" % sp["outline"], j("om.png")])
-        run(["-size", "%dx%d" % (W, H), "xc:" + sp["outline_rgb"], j("oc.png")])
-        wa(j("oc.png"), j("om.png"), j("out.png"))
-        sx, sy = sp["shadow"]
-        run([j("om.png"), "-roll", "+%d+%d" % (sx, sy), "-blur", "0x0.8", "-evaluate", "Multiply", str(sp["shadow_alpha"]), j("sm.png")])
-        run(["-size", "%dx%d" % (W, H), "xc:" + sp["shadow_rgb"], j("sc.png")])
-        wa(j("sc.png"), j("sm.png"), j("sh.png"))
-        run(["-size", "%dx%d" % (W, H), "xc:none", j("sh.png"), "-composite", j("out.png"), "-composite", j("fill.png"), "-composite", out])
+    return R.render_style2(title, sp, font, size)
+
+
+def render_small(title, out, sp=SMALL):
+    render_small_image(title, sp).save(out)
 
 
 def title_for(names, map_name, export_name):
@@ -222,14 +216,21 @@ def title_for(names, map_name, export_name):
     return t, base["subtitle"]
 
 
-def build(map_name, out_dir, game=DEFAULT_GAME, names=None, keep_png=True):
-    """Patch every supported LoadingWord texture of the package (512x128 -> style 1, 256x32 -> style 2).
-    Returns (dst, old_size, new_size, patched, skipped)."""
+def is_approved(names, map_name):
+    """Maps flagged needs_review are rejected by the owner: never generated, never installed."""
+    n = names.get(map_name)
+    return bool(n) and not n.get("needs_review")
+
+
+def build_bytes(map_name, data, names=None, allow_review=False):
+    """Patch every supported LoadingWord texture of the package bytes `data` (512x128 -> style 1,
+    256x32 -> style 2).  Returns (new_bytes, patched export names, [(export, reason)] skipped).  Every patched
+    texture is decoded back with our reader and compared to the source image (alpha error, structure,
+    other exports untouched); a package that fails any check raises ValueError."""
     names = names or load_names()
-    src = os.path.join(game, "CookedPC", "UI", "Maps", "HUD_Map_%s.upk" % map_name)
-    data = open(src, "rb").read()
+    if not allow_review and not is_approved(names, map_name):
+        raise ValueError("map is not approved (needs_review or unknown)")
     pkg = upk_protected.parse(data)
-    os.makedirs(out_dir, exist_ok=True)
     cur, patched, skipped = data, [], []
     for e in pkg.exports:
         if not e["name"].lower().startswith("loadingword"):
@@ -247,20 +248,49 @@ def build(map_name, out_dir, game=DEFAULT_GAME, names=None, keep_png=True):
         if tex["format"] != "PF_DXT5" or size not in ((512, 128), (256, 32)):
             skipped.append((e["name"], "unsupported %s %dx%d" % (tex["format"], size[0], size[1])))
             continue
-        png = os.path.join(out_dir, "%s_%s_en.png" % (map_name, e["name"]))
         if size == (512, 128):
-            render(tt[0], tt[1], png, params_for(map_name))
+            img, _ = render_image(tt[0], tt[1], params_for(map_name))
         else:
-            render_small(tt[0], png)
-        cur = ue3_texture_write.replace_texture(cur, e["name"], read_rgba(png), *size)
+            img = render_small_image(tt[0])
+        rgba = img.tobytes()
+        prev, cur = cur, ue3_texture_write.replace_texture(cur, e["name"], rgba, *size)
+        _check_written(cur, prev, e["name"], rgba, size)
         patched.append(e["name"])
-        if not keep_png:
-            os.remove(png)
     if not patched:
         raise ValueError("nothing patched: %s" % skipped)
+    return cur, patched, skipped
+
+
+def _check_written(new, old, export_name, rgba, size):
+    """Read-back round trip: parse, header/footer, untouched exports, decoded alpha close to the source."""
+    pkg, opkg = upk_protected.parse(new), upk_protected.parse(old)
+    if new[:125] != old[:125] or new[-128:] != old[-128:]:
+        raise ValueError("protected header/footer changed")
+    if [e["name"] for e in pkg.exports] != [e["name"] for e in opkg.exports]:
+        raise ValueError("export table changed")
+    e = next(x for x in pkg.exports if x["name"] == export_name)
+    tex = ue3_texture.read_texture(new, pkg, e)
+    if (tex["format"], tex["width"], tex["height"]) != ("PF_DXT5",) + size:
+        raise ValueError("written texture has the wrong format/size")
+    _, _, got = ue3_texture.decode(tex)
+    n = size[0] * size[1]
+    alpha_err = sum(abs(rgba[4 * i + 3] - got[4 * i + 3]) for i in range(n)) / n
+    if alpha_err > 3.5:
+        raise ValueError("read-back alpha error %.2f too large" % alpha_err)
+    for x, o in zip(pkg.exports, opkg.exports):        # by table position: names can repeat
+        if x["name"] != export_name and new[x["offset"]:x["offset"] + x["size"]] != old[o["offset"]:o["offset"] + o["size"]]:
+            raise ValueError("unrelated export %s changed" % x["name"])
+
+
+def build(map_name, out_dir, game=DEFAULT_GAME, names=None, keep_png=True, allow_review=False):
+    names = names or load_names()
+    src = os.path.join(game, "CookedPC", "UI", "Maps", "HUD_Map_%s.upk" % map_name)
+    data = open(src, "rb").read()
+    os.makedirs(out_dir, exist_ok=True)
+    new, patched, skipped = build_bytes(map_name, data, names, allow_review)
     dst = os.path.join(out_dir, "HUD_Map_%s.upk" % map_name)
-    open(dst, "wb").write(cur)
-    return dst, len(data), len(cur), patched, skipped
+    open(dst, "wb").write(new)
+    return dst, len(data), len(new), patched, skipped
 
 
 def main(argv=None):
@@ -279,18 +309,22 @@ def main(argv=None):
         b.add_argument("--font-dir", default=FONT_DIR)
         if c == "build":
             b.add_argument("--map", required=True)
+            b.add_argument("--allow-review", action="store_true", help="dev only: build a needs_review map")
     a = ap.parse_args(argv)
-    if shutil.which("convert") is None:
-        ap.error("ImageMagick `convert` not found")
-    set_font_dir(a.font_dir)
+    set_font_dir(a.font_dir if hasattr(a, "font_dir") else "")
+    ok, warns = font_report()
+    for w in warns:
+        print("WARNING:", w, file=sys.stderr)
+    if not ok:
+        ap.error("no usable fonts")
     if a.cmd == "render":
         print(render(a.title, a.subtitle, a.out, params_for()))
         return 0
     names = load_names(a.names)
-    maps = [a.map] if a.cmd == "build" else sorted(names)
+    maps = [a.map] if a.cmd == "build" else sorted(m for m in names if is_approved(names, m))
     for m in maps:
         try:
-            dst, old, new, ok, skip = build(m, a.out, a.game, names, keep_png=a.cmd == "build")
+            dst, old, new, ok, skip = build(m, a.out, a.game, names, allow_review=getattr(a, "allow_review", False))
             print("%s: %s (%d -> %d bytes) patched=%s skipped=%s" % (m, dst, old, new, ok, skip))
         except Exception as e:      # keep going in build-all
             print("%s: FAILED %s" % (m, e), file=sys.stderr)
