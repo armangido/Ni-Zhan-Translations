@@ -55,12 +55,12 @@ def make_manifest(game, version, log=print):
     return {"schema": 1, "version": version, "files": files}, rejected
 
 
-def plan(game, version, backup_root, builder=None, check_fonts=True, log=print):
+def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, *, manifest_file=None):
     """-> (items for transactions.apply_plan, messages, summary).  Never raises for one bad package."""
-    mp = manifest_path(version)
+    mp = manifest_path(version) if manifest_file is None else manifest_file
     summary = {"installed": [], "skipped": [], "grown": [], "warnings": []}
     if not mp.is_file():
-        return [], ["no loading-screen manifest for this version"], summary
+        return [], ["no %s for this version" % mp.name], summary
     manifest = tr.load(mp)
     if builder is None:
         try:
@@ -109,8 +109,8 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print):
     return items, msgs, summary
 
 
-def install(game, version, backup_root, apply=True, builder=None, check_fonts=True, log=print):
-    items, msgs, summary = plan(game, version, backup_root, builder, check_fonts, log)
+def install(game, version, backup_root, apply=True, builder=None, check_fonts=True, log=print, *, manifest_file=None):
+    items, msgs, summary = plan(game, version, backup_root, builder, check_fonts, log, manifest_file=manifest_file)
     if items:
         res = transactions.apply_plan(game, version, items, backup_root, tr, apply=apply)
         if not res["applied"]:

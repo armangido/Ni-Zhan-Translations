@@ -124,8 +124,8 @@ class OptOutTests(unittest.TestCase):
     def run_main(self, args, env_extra=None):
         seen = {}
 
-        def fake(game, backup, work, verbose, ui=True, loading=True):
-            seen.update(ui=ui, loading=loading)
+        def fake(game, backup, work, verbose, ui=True, loading=True, scoreboard=True):
+            seen.update(ui=ui, loading=loading, scoreboard=scoreboard)
             return 0
         td = tempfile.mkdtemp()
         game = Path(td) / "TGame"
@@ -139,6 +139,10 @@ class OptOutTests(unittest.TestCase):
         self.assertFalse(self.run_main(["--no-loading"])["loading"])
         self.assertFalse(self.run_main([], {"NZQQ_NO_LOADING": "1"})["loading"])
         self.assertTrue(self.run_main(["--no-loading"])["ui"])
+
+    def test_scoreboard_opt_out(self):
+        self.assertTrue(self.run_main([])["scoreboard"])
+        self.assertFalse(self.run_main(["--no-scoreboard"])["scoreboard"])
 
     def test_part_registered(self):
         self.assertIn("Loading", pi.PARTS)

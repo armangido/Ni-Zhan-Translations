@@ -1,0 +1,112 @@
+"""Repaint the ten baked PvE scoreboard captions in the player's SVHUD package."""
+import os
+from pathlib import Path
+
+import loading_install
+import nzqq_tr as tr
+import ue3_texture as texture
+import ue3_texture_write as writer
+import upk_protected
+
+REL = "CookedPC/PVE/SVHUD.upk"
+SIZE = (512, 768)
+
+
+def target(pkg):
+    return next(e for e in pkg.exports if e["name"] == "TabScoreBG"
+                and e["outer"] > 0 and pkg.exports[e["outer"] - 1]["name"] == "Textures"
+                and e["class_index"] < 0
+                and pkg.imports[-e["class_index"] - 1]["name"] == "Texture2D")
+
+
+def caption_font(size):
+    from PIL import ImageFont
+
+    for path in (Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts" / "arialbd.ttf",
+                 Path("/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf"),
+                 Path("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf")):
+        if path.is_file():
+            return ImageFont.truetype(str(path), size)
+    return ImageFont.load_default(size=size)
+
+
+def repaint(raw, w, h, captions):
+    from PIL import Image, ImageDraw
+
+    source = Image.frombytes("RGBA", (w, h), bytes(texture.decode_dxt(raw, w, h, "PF_DXT5")))
+    image = source.copy()
+    draw = ImageDraw.Draw(image)
+    pixels = source.load()
+    blocks = set()
+    for caption in captions.values():
+        l, t, r, b = caption["box"]
+        if not (0 < l < r < w and 0 < t < b < h):
+            raise ValueError("caption box outside the texture")
+        label = caption["english"]
+        for size in range(min(14, b - t), 0, -1):
+            font = caption_font(size)
+            x0, y0, x1, y1 = draw.textbbox((0, 0), label, font=font)
+            if x1 - x0 <= r - l and y1 - y0 <= b - t:
+                break
+        else:
+            raise ValueError("caption does not fit: " + label)
+
+        # Interpolate across each row to retain the panel's vertical shading.
+        for y in range(t, b):
+            left, right = pixels[l - 1, y], pixels[r, y]
+            span = r - l + 1
+            for x in range(l, r):
+                weight = x - l + 1
+                draw.point((x, y), tuple(round((a * (span - weight) + z * weight) / span)
+                                         for a, z in zip(left, right)))
+        glyphs = sorted(source.crop((l, t, r, b)).getdata(),
+                        key=lambda p: sum(p[:3]) * p[3])
+        colour = glyphs[len(glyphs) * 95 // 100]
+        # Column headings and the rewards title are centered in the source.
+        x = l + (r - l - (x1 - x0)) // 2 if t < 140 or label == "Stage Rewards" else l
+        y = t + (b - t - (y1 - y0)) // 2
+        overlay = Image.new("RGBA", (r - l, b - t))
+        ImageDraw.Draw(overlay).text((x - l - x0, y - t - y0), label, font=font, fill=colour)
+        image.alpha_composite(overlay, (l, t))
+        blocks.update((bx, by) for by in range(t // 4, (b + 3) // 4)
+                      for bx in range(l // 4, (r + 3) // 4))
+
+    result = bytearray(raw)
+    for bx, by in blocks:
+        x, y = bx * 4, by * 4
+        offset = (by * ((w + 3) // 4) + bx) * 16
+        patch = image.crop((x, y, min(x + 4, w), min(y + 4, h)))
+        result[offset:offset + 16] = writer.encode_dxt5(*patch.size, patch.tobytes())
+    return bytes(result)
+
+
+def build_bytes(data, captions):
+    pkg = upk_protected.parse(data)
+    export = target(pkg)
+    original = texture.read_texture(data, pkg, export)
+    if original["format"] != "PF_DXT5" or len(original["mips"]) != 1:
+        raise ValueError("expected one PF_DXT5 mip")
+    w, h, raw = original["mips"][0]
+    if (w, h) != SIZE or len(raw) != w * h:
+        raise ValueError("unexpected scoreboard mip size")
+    changed = repaint(raw, w, h, captions)
+    blob = writer.build_export(data, pkg, export, None, w, h, export["offset"], base_dxt5=changed)
+    if len(blob) > export["size"]:
+        blob = writer.build_export(data, pkg, export, None, w, h, pkg.data_end, base_dxt5=changed)
+    new = upk_protected.rebuild(data, {export["index"]: blob})
+    parsed = upk_protected.parse(new)
+    written = target(parsed)
+    if written["size"] != len(blob) or texture.read_texture(new, parsed, written)["mips"] != [(w, h, changed)]:
+        raise ValueError("scoreboard texture read-back failed")
+    return new
+
+
+def install(game, version, backup_root, apply=True):
+    manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
+
+    def build(rel, raw):
+        captions = tr.load(tr.ROOT / "overrides" / "scoreboard-captions.json")
+        return build_bytes(raw, captions), ["Textures.TabScoreBG"]
+
+    return loading_install.install(game, version, backup_root, apply=apply, builder=build,
+                                   check_fonts=False, manifest_file=manifest)
