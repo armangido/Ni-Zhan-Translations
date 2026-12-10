@@ -1,4 +1,4 @@
-"""Write a replacement Texture2D (PF_DXT5, single 512x128 mip) into a COPY of a Tencent protected
+"""Write a replacement Texture2D (PF_DXT5) into a COPY of a Tencent protected
 HUD package: DXT5 encoder, UE3 chunk wrapper, and export rebuild.  Pure Python."""
 import struct
 
@@ -75,7 +75,7 @@ def downscale(rgba, w, h, nw, nh):
     return img.tobytes()
 
 
-def build_export(old, pkg, export, rgba, w, h, target_offset):
+def build_export(old, pkg, export, rgba, w, h, target_offset, *, base_dxt5=None):
     """New export payload for a DXT5 texture of any mip count: keep everything before the mip array, rewrite
     each mip's bulk header (size on disk, absolute offset) and payload (chunk-compressed iff the original was),
     keep each mip's trailing SizeX/SizeY.  Lower mips are box-downscaled from the base image."""
@@ -96,10 +96,9 @@ def build_export(old, pkg, export, rgba, w, h, target_offset):
         mw, mh = struct.unpack_from("<ii", b, pos + 16 + ondisk)
         pos += 16 + ondisk + 8
         if (mw, mh) == (w, h):
-            img = rgba
+            raw = base_dxt5 if base_dxt5 is not None else encode_dxt5(w, h, rgba)
         else:
-            img = downscale(rgba, w, h, mw, mh)
-        raw = encode_dxt5(mw, mh, img)
+            raw = encode_dxt5(mw, mh, downscale(rgba, w, h, mw, mh))
         if len(raw) != count:
             raise ValueError("mip %d: encoded %d bytes, expected %d" % (k, len(raw), count))
         data = make_chunk(raw) if payload[:4] == struct.pack("<I", CHUNK_TAG) else raw

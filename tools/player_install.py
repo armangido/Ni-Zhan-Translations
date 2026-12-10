@@ -37,7 +37,7 @@ if os.name == "nt":  # the stock encoder needs OpenSSL, which Windows lacks
 STATE_NAME = "player-install.json"
 UNSUPPORTED = ("This game version is not supported yet. Please wait for an update of this "
                "translation repo (run update.bat later). Nothing was changed.")
-PARTS = ("TGame", "Engine", "UI", "Loading")   # UI = gfx text in CookedPC/UI/*.upk (--no-ui); Loading = map loading screens (--no-loading)
+PARTS = ("TGame", "Engine", "UI", "Loading", "Scoreboard")
 
 
 class Stop(Exception):
@@ -82,7 +82,7 @@ def supported_versions():
 
 
 def part_dirs(game):
-    return {"TGame": game, "Engine": game.parent / "Engine", "UI": game, "Loading": game}
+    return {"TGame": game, "Engine": game.parent / "Engine", "UI": game, "Loading": game, "Scoreboard": game}
 
 
 def installed_hashes(backup_root):
@@ -189,7 +189,7 @@ def build(game, version, work_root, verbose):
     package = work / "package"
     counts = {}
     for part, root in part_dirs(game).items():
-        if part in ("UI", "Loading"):
+        if part not in ("TGame", "Engine"):
             continue
         ref = tr.ROOT / "versions" / version / ("manifest.json" if part == "TGame" else "engine-f4-source-manifest.json")
         export = work / "export" / part
@@ -215,7 +215,7 @@ def installed_count(res):
     return sum(1 for r in res.values() for p in r["plan"] if p["state"] != "already-installed")
 
 
-def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, loading=True):
+def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, loading=True, scoreboard=True):
     info = detect(game, backup_root)
     version = info["version"]
     digest = content_digest(version)
@@ -238,6 +238,14 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, l
     n = sum(counts.values())
     ui_note = install_ui(game, version, backup_root, verbose) if ui else None
     load_note, load_info = install_loading(game, version, backup_root, verbose) if loading else (None, None)
+    if scoreboard:
+        import scoreboard_texture
+
+        count, messages, _summary = scoreboard_texture.install(game, version, backup_root / "Scoreboard")
+        for message in messages:
+            say("Scoreboard: " + message)
+        if count:
+            say("Scoreboard: translated PvE captions.")
     inc = incoming_mod.summary(incoming_mod.load_all(tr, version))
     tr.save(backup_root / STATE_NAME, {
         "schema": 1, "state": "installed", "version": version, "commit": repo_commit(),
@@ -336,7 +344,7 @@ def do_uninstall(game, backup_root, verbose):
     return restored, left
 
 
-def do_update(game, backup_root, work_root, verbose, ui=True, loading=True):
+def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scoreboard=True):
     info = detect_for_update(game, backup_root)
     state = read_state(backup_root)
     if info is not None:
@@ -351,7 +359,7 @@ def do_update(game, backup_root, work_root, verbose, ui=True, loading=True):
         raise Stop("The game changed some files after the last install (listed above). They were left "
                    "alone. The game was probably updated: wait until this repo supports the new game "
                    "version, then run install.bat.")
-    return do_install(game, backup_root, work_root, verbose, ui=ui, loading=loading)
+    return do_install(game, backup_root, work_root, verbose, ui=ui, loading=loading, scoreboard=scoreboard)
 
 
 def detect_for_update(game, backup_root):
@@ -370,6 +378,7 @@ def main(argv=None):
     p.add_argument("--verbose", action="store_true")
     p.add_argument("--no-ui", action="store_true", help="do not translate the gfx UI packages (button/tab labels)")
     p.add_argument("--no-loading", action="store_true", help="do not translate the map loading screens")
+    p.add_argument("--no-scoreboard", action="store_true", help="do not translate the PvE scoreboard texture")
     a = p.parse_args(argv)
     no_loading = a.no_loading or bool(os.environ.get("NZQQ_NO_LOADING")) or (tr.ROOT / "no-loading.txt").exists()
     no_ui = a.no_ui or bool(os.environ.get("NZQQ_NO_UI")) or (tr.ROOT / "no-ui.txt").exists()
@@ -382,9 +391,9 @@ def main(argv=None):
             return 1
     try:
         if a.command == "install":
-            return do_install(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading)
+            return do_install(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard)
         if a.command == "update":
-            return do_update(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading)
+            return do_update(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard)
         _, left = do_uninstall(game, backup, a.verbose)
         return 1 if left else 0
     except Stop as e:
