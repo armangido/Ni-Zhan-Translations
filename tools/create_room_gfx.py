@@ -8,14 +8,14 @@ import upk_protected
 
 PATH = "CookedPC/UI/CreateRoom.upk"
 LABELS = {
-    "僵尸猎场": "Z. Hunt",
-    "塔防战": "TD",
-    "僵尸秘境": "Z. Realm",
-    "欢乐防线": "Fun Def.",
-    "猎场番外篇": "Hunt Bonus",
-    "僵尸塔防": "Z. TD",
-    "无尽塔防": "Endl. TD",
-    "生存战": "Surv.",
+    "僵尸猎场": "Zombie Hunt",
+    "塔防战": "Tower Def.",
+    "僵尸秘境": "Zombie Realm",
+    "欢乐防线": "Fun Defense",
+    "猎场番外篇": "Hunt Extra",
+    "僵尸塔防": "Zombie TD",
+    "无尽塔防": "Endless TD",
+    "生存战": "Survival",
 }
 SETTER = b"\x8e\x18\x00SetMatchTypeData\x00\x00\x00\x07\x2a\x00"
 BODY_LENGTH = 341

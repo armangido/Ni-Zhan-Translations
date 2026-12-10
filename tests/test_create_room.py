@@ -13,6 +13,9 @@ import label_width
 import nzqq_f4_codec as codec
 
 
+DROPDOWN_EM = 6.5
+
+
 class CreateRoomTests(unittest.TestCase):
     def test_only_proven_caption_arrays_are_admitted(self):
         self.assertEqual({scope[1:] for scope in room.CAPTIONS}, {
@@ -31,7 +34,7 @@ class CreateRoomTests(unittest.TestCase):
         )
         changed, count = room.replace(room.ENGINE, original)
         expected = original.replace('PlayerCounts=("10人")', 'PlayerCounts=("10")', 1)
-        expected = expected.replace('"普通", "深渊难度1"', '"Nrm.", "Abyss 1"')
+        expected = expected.replace('"普通", "深渊难度1"', '"Normal", "Abyss 1"')
         self.assertEqual((changed, count), (expected, 3))
         self.assertEqual(room.replace(room.ENGINE, changed), (changed, 0))
         self.assertEqual(room.replace("Config/Other.ini", original), (original, 0))
@@ -41,7 +44,9 @@ class CreateRoomTests(unittest.TestCase):
             for source, english in pair.items():
                 with self.subTest(source=source):
                     self.assertTrue(ini.valid(source, english))
-                    self.assertFalse(label_width.Label("room", source, english, ()).over_budget)
+                    # Dropdown items sit in a fixed box (~6.5 em at the dialog font, owner screenshot
+                    # 2026-12-10), so the budget is the box, not 1.10 x the Chinese width.
+                    self.assertLessEqual(label_width.width_units(english) / 100, DROPDOWN_EM, english)
 
     def test_help_needs_exact_key_source_number_and_delimiter(self):
         source = "测试：@@坚持30分钟，等待%02d名队员。"

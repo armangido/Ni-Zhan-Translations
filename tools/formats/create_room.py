@@ -10,9 +10,9 @@ ENGINE = "Config/DefaultEngine.ini"
 COMMON = "Config/DefaultCommonDataLibrary.ini"
 
 DIFFICULTIES = {
-    "简单": "Easy", "普通": "Nrm.", "困难": "Hard", "英雄": "Hero",
-    "高级英雄": "Hero+", "炼狱": "Purg", "艳后的宝藏": "Queen Loot",
-    "法老的宝藏": "Phar. Loot", "秘境": "Rlm.", "纷争": "Feud",
+    "简单": "Easy", "普通": "Normal", "困难": "Hard", "英雄": "Hero",
+    "高级英雄": "Hero+", "炼狱": "Purgatory", "艳后的宝藏": "Queen Loot",
+    "法老的宝藏": "Pharaoh Loot", "秘境": "Realm", "纷争": "Feud",
     "时光猎场": "Time Hunt", "永恒的宝藏": "Eternal",
     **{f"深渊难度{i}": f"Abyss {i}" for i in range(1, 11)},
     **{f"无尽深渊{i}": f"Endless {i}" for i in range(1, 21)},
