@@ -1,26 +1,322 @@
 {
+  "\"已经被": {
+    "english": "\" is already used by ",
+    "reason": "Runtime key-binding conflict message fragment, assembled with key and command names; not a fixed caption."
+  },
   "个": {
     "english": " items",
     "reason": "Quantity suffix needs its leading space and a readable unit after the number."
+  },
+  "主动": {
+    "english": "Active",
+    "reason": "Active is the standard ability-type caption paired with Passive; the source has only two Han characters. Requires owner visual fit review."
   },
   "仓库": {
     "english": "Depot",
     "reason": "The established inventory destination needs a distinct name from the equipped loadout."
   },
+  "件": {
+    "english": " items",
+    "reason": "The item suffix needs its leading space after the number."
+  },
+  "充值": {
+    "english": "Top Up",
+    "reason": "Top Up is the standard currency-purchase action; shorter Buy or Fund would change or obscure the meaning."
+  },
+  "免费1/1": {
+    "english": "Free 1/1",
+    "reason": "Free plus the preserved 1/1 count exceeds the heuristic budget by only 0.084 em; keeping the full availability label avoids an opaque abbreviation. Requires owner visual fit review."
+  },
+  "共创": {
+    "english": "Co-Create",
+    "reason": "Collaborative creation feature; Co-Create preserves the feature meaning, unlike Co-op gameplay or Create alone."
+  },
+  "关": {
+    "english": "Off",
+    "reason": "Standard Off state has no shorter unambiguous English label; labelID-only to protect narrative glyphs."
+  },
+  "刀": {
+    "english": "Knife",
+    "reason": "Knife is the standard weapon category, replacing a single Han character. A single-letter code would hide the category. Requires owner visual fit review."
+  },
   "剩余": {
     "english": "Left ",
     "reason": "In concatenated GFX counters the prefix needs its trailing space before the number."
+  },
+  "合金": {
+    "english": "Alloy",
+    "reason": "The full material name Alloy exceeds the heuristic by only 0.02 em."
+  },
+  "否": {
+    "english": "No",
+    "reason": "Standard No confirmation exceeds the one-character budget by 0.04 em."
+  },
+  "回归好礼": {
+    "english": "Welcome Back",
+    "reason": "Welcome-back reward heading: retain natural wording; reducing this to Gift would lose the returning-player context. Requires visual review."
   },
   "图鉴": {
     "english": "Codex",
     "reason": "The established collection browser name distinguishes it from general Help."
   },
+  "基础属性": {
+    "english": "Base Stats",
+    "reason": "Base-stat heading must remain distinct from total/effective stats; the short conventional phrase exceeds the estimate."
+  },
+  "外观描述": {
+    "english": "Look Info",
+    "reason": "Short appearance-information label is only 0.24 em over; further abbreviation would obscure the content."
+  },
   "天": {
     "english": " days",
     "reason": "The day suffix needs its leading space after the number."
   },
-  "件": {
-    "english": " items",
-    "reason": "The item suffix needs its leading space after the number."
+  "天琉、赭阳": {
+    "english": "Celestial Glaze, Ochre Sun",
+    "reason": "Two named dyes: retain catalog wording Celestial Glaze and Ochre Sun instead of conflating named colors. Requires visual review."
+  },
+  "完美": {
+    "english": "Perfect",
+    "reason": "Perfect is a quality/result grade; shortening it to Best or Max would change its meaning. Requires owner visual fit review."
+  },
+  "局内长按": {
+    "english": "In-Game Hold",
+    "reason": "Instruction must retain that holding the control applies in a match; dropping In-Game changes the condition."
+  },
+  "已装备1": {
+    "english": "Equipped 1",
+    "reason": "Equipped-state label includes the original numeric marker 1; retain the recognizable state instead of ambiguous On."
+  },
+  "已购": {
+    "english": "Owned",
+    "reason": "Owned is the standard purchase-state label; shorter alternatives can be mistaken for purchase commands."
+  },
+  "开": {
+    "english": "On",
+    "reason": "Standard On state is 1.14 em versus a 1.10-em source budget; labelID-only to protect narrative glyphs."
+  },
+  "张图": {
+    "english": " maps",
+    "reason": "Runtime map-count suffix needs the plural noun and a separating English space after the number."
+  },
+  "弦乐版": {
+    "english": "Strings",
+    "reason": "Strings is the concise musical variant name; avoid the ambiguous game abbreviation Str."
+  },
+  "当前 天赋": {
+    "english": "Current Talent",
+    "reason": "Distinguish the current talent from other selectable talents; preserve the comparison heading."
+  },
+  "当前 天赋1": {
+    "english": "Current Talent 1",
+    "reason": "Distinguish the current talent from other selectable talents and preserve the original numeric marker 1."
+  },
+  "当权": {
+    "english": "In Power",
+    "reason": "Achievement title In Power preserves the meaning; Rule can be read as an instruction."
+  },
+  "必出": {
+    "english": "Guaranteed",
+    "reason": "Guaranteed reward text must retain certainty; shorter vague words would change the reward promise."
+  },
+  "恭喜【": {
+    "english": "Congratulations [",
+    "reason": "Runtime congratulation prefix precedes a dynamic name. This is sentence text, not a standalone button caption."
+  },
+  "投掷扩展": {
+    "english": "Throwable Slot",
+    "reason": "Equipment category must identify the throwable expansion slot; Throws alone omits the slot function."
+  },
+  "挚友.LV1": {
+    "english": "Close Friend.LV1",
+    "reason": "Bond-rank title keeps the Close Friend relationship and exact .LV1 rank token."
+  },
+  "推荐方案": {
+    "english": "Suggested",
+    "reason": "Suggested identifies a recommended preset; retain natural wording instead of an ambiguous generic Preset heading."
+  },
+  "新轮回": {
+    "english": "New Cycle",
+    "reason": "New Cycle is a campaign heading; dropping New changes its meaning."
+  },
+  "无天赋与词条效果": {
+    "english": "No Talent/Affix FX",
+    "reason": "Compact status message distinguishes inactive talent/affix effects from missing talent/affix ownership; only 0.10 em over."
+  },
+  "星瀚": {
+    "english": "Starsea",
+    "reason": "Named tactic; Starsea follows the existing Black Tortoise Starsea Shield terminology."
+  },
+  "映照": {
+    "english": "Reflect",
+    "reason": "Reflect matches the established Divine Weapon action wording. A shorter unrelated action would change the mechanic."
+  },
+  "映照中...": {
+    "english": "Reflect...",
+    "reason": "Reflect action progress must retain its ellipsis; the estimate exceeds the budget by 0.12 em."
+  },
+  "是": {
+    "english": "Yes",
+    "reason": "Standard Yes confirmation has no shorter unambiguous English label; labelID-only to protect narrative glyphs."
+  },
+  "智澜": {
+    "english": "Mindwave",
+    "reason": "Named tactic; Mindwave preserves both parts of the name without an opaque abbreviation."
+  },
+  "未领取": {
+    "english": "Unclaimed",
+    "reason": "Unclaimed is distinct from unavailable, unowned and pending; retain the correct reward state."
+  },
+  "机械熊之刃(永久)": {
+    "english": "Mech Bear Blade (Perm.)",
+    "reason": "Keep the distinctive mechanical-bear blade item name and permanent duration; Mech and Perm. already abbreviate it."
+  },
+  "橙色": {
+    "english": "Orange",
+    "reason": "Use the full standard rarity color Orange; single-letter or invented abbreviations can confuse rarity grades."
+  },
+  "死亡": {
+    "english": "Deaths",
+    "reason": "Deaths is the standard scoreboard statistic; abbreviating it to Dths harms readability."
+  },
+  "每日礼包": {
+    "english": "Daily Gift",
+    "reason": "Daily Gift is the shortest natural reward caption retaining frequency and item type; only 0.04 em over."
+  },
+  "洗练词条": {
+    "english": "Roll Affix",
+    "reason": "Roll Affix keeps the affected property explicit; only 0.04 em over."
+  },
+  "海军基地": {
+    "english": "Naval Base",
+    "reason": "Retain the catalog map name Naval Base rather than substituting a different place name."
+  },
+  "消耗【神秘轮回石】×1": {
+    "english": "Cost [Mysterious Rebirth Stone] ×1",
+    "reason": "Consumption sentence contains a specific item name and exact multiplication/count token; do not shorten away the distinguishing Mysterious name."
+  },
+  "消耗永恒血池x1": {
+    "english": "Eternal Blood Pool x1",
+    "reason": "Dynamic consumption text names Eternal Blood Pool and retains x1; shortening the proper item name could identify the wrong resource."
+  },
+  "满月版": {
+    "english": "Full Moon",
+    "reason": "Full Moon is the concise variant name; dropping Full changes the named variant."
+  },
+  "灵蚀": {
+    "english": "Blight",
+    "reason": "Blight is the shortest clear effect name for Spirit Blight; a one-letter abbreviation would be opaque. Requires owner visual fit review."
+  },
+  "烬海牧灵": {
+    "english": "Embersea Shepherd",
+    "reason": "Named Wisp feature; Embersea Shepherd preserves the full distinctive name."
+  },
+  "爆发": {
+    "english": "Burst",
+    "reason": "Burst is the combat-role term; DPS or Power would change its meaning."
+  },
+  "猎场模式": {
+    "english": "Battleground",
+    "reason": "Battleground is the established mode term; substituting Hunt or generic PVE would change terminology."
+  },
+  "生存、个人不能投票": {
+    "english": "Survival/FFA: No Vote",
+    "reason": "Rule text must name both modes where voting is disabled; this is an HTML instruction fragment, not a button."
+  },
+  "符": {
+    "english": "Charm",
+    "reason": "Single-character talisman counter unit needs an intelligible English noun; Charm is the compact term."
+  },
+  "紫色": {
+    "english": "Purple",
+    "reason": "Use the full standard rarity color Purple; arbitrary abbreviations can confuse rarity grades."
+  },
+  "级PVP奖励": {
+    "english": " Lv. PVP Rewards",
+    "reason": "Runtime level-number suffix retains Lv., PVP and Rewards with a separator; removing any of these changes the dynamic label's meaning."
+  },
+  "级特权奖励": {
+    "english": " Lv. Perk Rewards",
+    "reason": "Runtime level-number suffix retains Lv., Perk and Rewards with a separator; this is concatenated reward text."
+  },
+  "级解锁": {
+    "english": " Lv. Unlock",
+    "reason": "Runtime numeric level suffix keeps both the level unit and unlock state, with a separating English space."
+  },
+  "级非PVE奖励": {
+    "english": " Lv. Non-PVE Rewards",
+    "reason": "Runtime level-number suffix retains Lv., Non-PVE and Rewards with a separator; shortening it to PVP would incorrectly narrow eligibility."
+  },
+  "续航": {
+    "english": "Sustain",
+    "reason": "Sustain is the combat-role term and differs from health or stamina."
+  },
+  "绿色": {
+    "english": "Green",
+    "reason": "Use the full standard rarity color Green; avoid nonstandard rarity abbreviations."
+  },
+  "虎王81-1式": {
+    "english": "Tiger King Type 81-1",
+    "reason": "Canonical catalog weapon name Tiger King Type 81-1; abbreviating the distinctive name can make weapon identification ambiguous. Requires owner visual fit review."
+  },
+  "补给": {
+    "english": "Supply",
+    "reason": "Supply is the shortest unambiguous standard caption for this supply action; Sup. is unclear in a two-character button."
+  },
+  "衰减": {
+    "english": "Falloff",
+    "reason": "Falloff is the correct attenuation setting; Drop or Fade would be ambiguous."
+  },
+  "被动": {
+    "english": "Passive",
+    "reason": "Passive is the shortest standard ability-type caption that remains clearly distinct from Active; the source has only two Han characters. Requires owner visual fit review."
+  },
+  "裂解": {
+    "english": "Scrap",
+    "reason": "Scrap identifies the dismantling action; shorter Split would incorrectly imply stack splitting."
+  },
+  "解锁": {
+    "english": "Unlock",
+    "reason": "Unlock distinguishes this action from Open or Equip."
+  },
+  "词条": {
+    "english": "Trait",
+    "reason": "Trait is the shortest natural singular caption for the two-Han attribute label. Requires owner visual fit review."
+  },
+  "说": {
+    "english": "says",
+    "reason": "Runtime chat connector: the shortest natural English verb exceeds the single-Han source width."
+  },
+  "逐战": {
+    "english": "Battle Run",
+    "reason": "Battle Run names the battle progression feature; a generic Run label would be confused with a movement or launch action."
+  },
+  "重置": {
+    "english": "Reset",
+    "reason": "Reset is the standard unambiguous action; shortening to Rst would obscure the action."
+  },
+  "雷": {
+    "english": "Bolt",
+    "reason": "Single-character lightning element label uses the concise English noun Bolt; an initial alone would be ambiguous."
+  },
+  "青记、沧溟、橙墟、紫绡": {
+    "english": "Azure Mark, Deep Sea, Orange Ruins, Violet Silk",
+    "reason": "Four distinct named dyes preserve their order and catalog terms (Deep Sea, Orange Ruins, Violet Silk); do not collapse them to generic colors. Requires visual review."
+  },
+  "非PVE": {
+    "english": "Non-PVE",
+    "reason": "Non-PVE preserves the exclusion; replacing it with PVP would narrow the mode eligibility incorrectly."
+  },
+  "非PVE奖励": {
+    "english": "Non-PVE Rewards",
+    "reason": "Non-PVE Rewards preserves both the exclusion and reward type; removing either changes the category."
+  },
+  "魂匣": {
+    "english": "Soul Box",
+    "reason": "Soul Box is the named feature; either word alone would be ambiguous."
+  },
+  "）次": {
+    "english": ") times",
+    "reason": "Runtime counter suffix closes a parenthesis and supplies the English count unit times."
   }
 }

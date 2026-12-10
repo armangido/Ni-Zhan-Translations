@@ -22,11 +22,12 @@ class LabelWidthTests(unittest.TestCase):
         self.assertEqual(labels.width_units("<FONT>中</FONT>{0}%s\\n"), 100)
 
     def test_shipped_short_forms_fit_or_have_an_exact_exception(self):
-        tables = ui.short_overrides(), ui.labelid_overrides()
+        tables = ui.short_overrides(), ui.labelid_overrides(), ui.gfx_overrides()
         allowed = labels.allowances()
         used = set()
         for surface, pairs in [
-            ("gfx", (*tables[0].items(), *tables[1].items())),
+            ("gfx", (*tables[0].items(), *tables[1].items(),
+                     *((s, e) for s, e in tables[2].items() if labels.is_label(s)))),
             ("f4", [(row["source"], row["english"])
                     for row in tr.load(tr.ROOT / "overrides/bindings.json")]),
         ]:
