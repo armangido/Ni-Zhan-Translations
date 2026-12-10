@@ -1,0 +1,26 @@
+{
+  "个": {
+    "english": " items",
+    "reason": "Quantity suffix needs its leading space and a readable unit after the number."
+  },
+  "仓库": {
+    "english": "Depot",
+    "reason": "The established inventory destination needs a distinct name from the equipped loadout."
+  },
+  "剩余": {
+    "english": "Left ",
+    "reason": "In concatenated GFX counters the prefix needs its trailing space before the number."
+  },
+  "图鉴": {
+    "english": "Codex",
+    "reason": "The established collection browser name distinguishes it from general Help."
+  },
+  "天": {
+    "english": " days",
+    "reason": "The day suffix needs its leading space after the number."
+  },
+  "件": {
+    "english": " items",
+    "reason": "The item suffix needs its leading space after the number."
+  }
+}
