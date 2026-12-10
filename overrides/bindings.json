@@ -1,1 +1,274 @@
-[]
+[
+  {
+    "english": "Rnd",
+    "file": "Localization/CHT/TGTaskUI.cht",
+    "key": "Round",
+    "occurrence": 1,
+    "section": "TGTaskMisc",
+    "source": "回合"
+  },
+  {
+    "english": "m",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "MTimer",
+    "occurrence": 1,
+    "section": "GfxMovie_ScoreboardBase",
+    "source": "分"
+  },
+  {
+    "english": "s",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "MTimerSecond",
+    "occurrence": 1,
+    "section": "GfxMovie_ScoreboardBase",
+    "source": "秒"
+  },
+  {
+    "english": "N/A",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "DescLastGameStatesNone",
+    "occurrence": 1,
+    "section": "GfxMovie_SinglePersonalMatch",
+    "source": "暂无"
+  },
+  {
+    "english": "TD Score",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "SeasonAwardATDScore",
+    "occurrence": 1,
+    "section": "GfxMovie_SeasonAwardFlow",
+    "source": "塔防积分"
+  },
+  {
+    "english": "PvP",
+    "file": "Localization/CHT/TGameGfxUI_New.cht",
+    "key": "CategoryNames",
+    "occurrence": 1,
+    "section": "GfxMovie_CreateRoom_New",
+    "source": "竞技模式"
+  },
+  {
+    "english": "PvE",
+    "file": "Localization/CHT/TGameGfxUI_New.cht",
+    "key": "CategoryNames",
+    "occurrence": 2,
+    "section": "GfxMovie_CreateRoom_New",
+    "source": "闯关模式"
+  },
+  {
+    "english": "Versus",
+    "file": "Localization/CHT/TGameGfxUI_New.cht",
+    "key": "CategoryNames",
+    "occurrence": 3,
+    "section": "GfxMovie_CreateRoom_New",
+    "source": "对抗模式"
+  },
+  {
+    "english": "All Rooms",
+    "file": "Localization/CHT/TGameGfxUI_New.cht",
+    "key": "FindRoomTitleLoc",
+    "occurrence": 1,
+    "section": "GfxMovie_RoomList_New",
+    "source": "全区找房"
+  },
+  {
+    "english": "About",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "EnterModeSelecte",
+    "occurrence": 1,
+    "section": "TGButtonText",
+    "source": "模式介绍"
+  },
+  {
+    "english": "See Depot",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "GotoStoreCheck",
+    "occurrence": 1,
+    "section": "TGButtonText",
+    "source": "去仓库查看"
+  },
+  {
+    "english": "Claim",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "CanDrawBtn",
+    "occurrence": 1,
+    "section": "TGPVEStoreGrowTip",
+    "source": "可领用"
+  },
+  {
+    "english": "PvP",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "PVPModeName",
+    "occurrence": 1,
+    "section": "TGFindRoomList",
+    "source": "竞技模式"
+  },
+  {
+    "english": "PvE",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "PVEModeName",
+    "occurrence": 1,
+    "section": "TGFindRoomList",
+    "source": "闯关模式"
+  },
+  {
+    "english": "Versus",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "PVMModeName",
+    "occurrence": 1,
+    "section": "TGFindRoomList",
+    "source": "对抗模式"
+  },
+  {
+    "english": "To Depot",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "AvatarRoomChestBtn",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "进入仓库"
+  },
+  {
+    "english": "Rnd",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "RoundRuleSuffixName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "回合"
+  },
+  {
+    "english": "m",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "ScoreRuleSuffixName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "分"
+  },
+  {
+    "english": "s",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "ReliveRuleSuffixName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "秒"
+  },
+  {
+    "english": "Respawn",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "NewRivivalTimeDropLabel",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "复活时间"
+  },
+  {
+    "english": "Fuse Bits",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "RandomExchangeString",
+    "occurrence": 1,
+    "section": "GfxMovie_LotteryTips",
+    "source": "碎片合成"
+  },
+  {
+    "english": "Guide",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "NoviceVideoTitle",
+    "occurrence": 1,
+    "section": "TG_WebMessage",
+    "source": "模式教学"
+  },
+  {
+    "english": "Rank Rules",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "PersonalMatchTitle",
+    "occurrence": 1,
+    "section": "TG_WebMessage",
+    "source": "排位赛说明"
+  },
+  {
+    "english": "Withdraw",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "CancelApplyBtnLabel",
+    "occurrence": 1,
+    "section": "TGMyMatchInfo",
+    "source": "取消报名"
+  },
+  {
+    "english": "Ranked",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "MyMatchBtnLabel",
+    "occurrence": 1,
+    "section": "TGLoginLobby",
+    "source": "新排位赛"
+  },
+  {
+    "english": "Ranked",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "MMCityBtnLabel",
+    "occurrence": 1,
+    "section": "TGLoginLobby",
+    "source": "新排位赛"
+  },
+  {
+    "english": "Swap Kit",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "GameBagUITitle",
+    "occurrence": 1,
+    "section": "TGGameBagTip",
+    "source": "切换背包"
+  },
+  {
+    "english": "CQC",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "MeleeWeaponBtnName",
+    "occurrence": 1,
+    "section": "TGPropHandBookTip",
+    "source": "近战"
+  },
+  {
+    "english": "Prev",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "PreBtnLabel",
+    "occurrence": 1,
+    "section": "TGPropHandBookTip",
+    "source": "上一页"
+  },
+  {
+    "english": "Kit",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "CatObject_1413",
+    "occurrence": 1,
+    "section": "CatObjectName",
+    "source": "背包"
+  },
+  {
+    "english": "Fuse Bits",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "FragmentTitle",
+    "occurrence": 1,
+    "section": "GfxMovie_AvatarRoom_New",
+    "source": "碎片合成"
+  },
+  {
+    "english": "Rank Rules",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "RuleLabel",
+    "occurrence": 1,
+    "section": "GfxMovie_SinglePersonalMatch",
+    "source": "排位赛说明"
+  },
+  {
+    "english": "TD Score",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "SeasonAwardATDScore",
+    "occurrence": 1,
+    "section": "GfxMovie_SeasonAwardFlow",
+    "source": "塔防积分"
+  },
+  {
+    "english": "R&D",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "ChangePanel_btDevelopment",
+    "occurrence": 1,
+    "section": "GfxMovie_ArmorSystem",
+    "source": "研发"
+  }
+]
