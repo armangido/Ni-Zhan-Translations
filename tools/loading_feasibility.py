@@ -70,19 +70,24 @@ def render(title, sub_lines, out, tmp, params=P):
         x = p["sub_x"]
         _text_mask(m, line, SUB_FONT, p["sub_size"], (x, y), p.get("sub_kern", 0))
         _grad(g, p["sub_stops"], y + 4, y + 24)
-        _layer("%s_s%d" % (tmp, i), m, g, p["sub_outline"], p["outline_rgb"], 1.2, 0.4, l)
+        _layer("%s_s%d" % (tmp, i), m, g, p["sub_outline"], p["outline_rgb"], p.get("sub_glow_sigma", 1.2), p.get("sub_glow_alpha", 0.4), l)
         layers.append(l)
     # bullet square, flare line and glow
     fx, fy = p["flare_xy"]
+    bs = p.get("bullet_size", 14)
+    bx, by = p.get("bullet_xy", (20, 65))
     bullet = tmp + "_b.png"
-    _run(["-size", "14x14", "gradient:#e6dccd-#7a6a58", "-bordercolor", "#181410", "-border", "2", "-background", "none",
-          "-gravity", "NorthWest", "-extent", "%dx%d-18-63" % (W, H), bullet])
+    _run(["-size", "%dx%d" % (bs, bs), "gradient:%s-%s" % (p.get("bullet_top", "#e6dccd"), p.get("bullet_bot", "#7a6a58")),
+          "-bordercolor", "#181410", "-border", "2", "-background", "none",
+          "-gravity", "NorthWest", "-extent", "%dx%d-%d-%d" % (W, H, bx - 2, by - 2), bullet])
     layers.append(bullet)
     flare = tmp + "_f.png"
-    _run(["-size", "%dx%d" % (W, H), "xc:none", "-fill", p["line_rgb"], "-draw", "rectangle 0,53 330,53",
-          "-blur", "0x1", "(", "-size", "%dx%d" % (W, H), "xc:none", "-fill", "#6f86ff", "-draw",
-          "ellipse %d,%d 30,6 0,360" % (fx, fy), "-blur", "0x4", ")", "-composite",
-          "(", "-size", "%dx%d" % (W, H), "xc:none", "-fill", "#e8eeff", "-draw", "ellipse %d,%d 11,2.5 0,360" % (fx, fy),
+    fy_line = p.get("line_y", 53)
+    _run(["-size", "%dx%d" % (W, H), "xc:none", "-fill", p["line_rgb"], "-draw", "rectangle 0,%d %d,%d" % (fy_line, p.get("line_len", 330), fy_line),
+          "-blur", "0x1", "(", "-size", "%dx%d" % (W, H), "xc:none", "-fill", p.get("glow_rgb", "#6f86ff"), "-draw",
+          "ellipse %d,%d %s,%s 0,360" % (fx, fy, p.get("glow_rx", 30), p.get("glow_ry", 6)), "-blur", "0x%s" % p.get("glow_blur", 4), ")", "-composite",
+          "(", "-size", "%dx%d" % (W, H), "xc:none", "-fill", "#e8eeff", "-draw",
+          "ellipse %d,%d %s,%s 0,360" % (fx, fy, p.get("core_rx", 11), p.get("core_ry", 2.5)),
           "-blur", "0x1.5", ")", "-composite", flare])
     layers.append(flare)
     args = ["-size", "%dx%d" % (W, H), "xc:none"]

@@ -49,6 +49,24 @@ class Dxt5Tests(unittest.TestCase):
         self.assertLess(col_err, 12)
 
 
+class StyleTests(unittest.TestCase):
+    def test_style_defaults_and_per_map(self):
+        st = LS.load_style()
+        self.assertEqual(len(st["per_map"]) > 50, True)
+        d = LS.params_for("Not_An_AF_Map", st)
+        self.assertEqual(d["fill_stops"], st["default"]["title"] if "title" in st["default"] else st["default"]["fill_stops"])
+        m = LS.params_for("Maya_3", st)
+        self.assertEqual(len(m["fill_stops"]), len(d["fill_stops"]))
+        self.assertIsInstance(m["title_xy"], tuple)
+
+    def test_wrap_and_font_dir(self):
+        self.assertEqual(LS.wrap_chars("Survival - Defend the center from Cyborgs attack.", 46),
+                         ["Survival - Defend the center from Cyborgs", "attack."])
+        LS.set_font_dir("/nonexistent")
+        self.assertTrue(LS._font(LS.TITLE_FONTS).endswith(".ttf"))
+        LS.set_font_dir("")
+
+
 class NamesTests(unittest.TestCase):
     def test_all_maps_named(self):
         d = json.load(open(LS.NAMES, encoding="utf-8"))["maps"]
