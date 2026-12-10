@@ -1,5 +1,6 @@
 """Audit v155 translations with a deterministic, font-independent width estimate."""
 import argparse
+import json
 from dataclasses import dataclass
 import re
 import unicodedata
@@ -76,7 +77,8 @@ def gfx_labels(rows, explicit):
     """Group repeated occurrences of a caption by source and current English."""
     grouped = {}
     tables = (("ui-short.json", ui.short_overrides()),
-              ("ui-labelid.json", ui.labelid_overrides()))
+              ("ui-labelid.json", ui.labelid_overrides()),
+              ("ui-gfx.json", ui.gfx_overrides()))
     for row in rows:
         source = row["source"]
         if is_label(source, explicit):
@@ -112,6 +114,8 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--check", action="store_true",
                         help="return failure if any unapproved overflow remains")
+    parser.add_argument("--update-existing", action="store_true",
+                        help="refresh an existing debt report; refuse new unapproved pairs or locations")
     args = parser.parse_args()
     manifest, rows = ui.build_manifest(args.game_dir.resolve(), "v155")
     pinned = tr.load(ui.manifest_path("v155"))["files"]
@@ -122,8 +126,39 @@ def main():
     labels = [*gfx_labels(rows, explicit), *catalog_labels(explicit)]
     allowed = allowances()
     overflow = [label for label in labels if label.over_budget and not is_allowed(label, allowed)]
-    tr.save(args.output, {"labels_checked": len(labels),
-                          "over_budget": [label.report_row() for label in overflow]})
+    rows = [label.report_row() for label in overflow]
+    if args.update_existing:
+        previous = tr.load(args.output)
+        known = {(r["surface"], r["source"], r["english"], location)
+                 for r in previous["remaining_overflow"] for location in r["used_in"]}
+        added = [r for r in rows if any(
+            (r["surface"], r["source"], r["english"], location) not in known
+            for location in r["used_in"])]
+        if added:
+            parser.error(f"{len(added)} new unapproved overflows; shorten or add exact justified allowances: {added[:10]}")
+        row_key = lambda row: (row["surface"], row["source"], row["english"], tuple(row["used_in"]))
+        order = {row_key(row): index for index, row in enumerate(previous["remaining_overflow"])}
+        rows.sort(key=lambda row: order.get(row_key(row), len(order)))
+        previous["remaining_overflow"] = rows
+        previous["allow_listed"] = [label.report_row() | {"reason": allowed[label.source]["reason"]}
+                                    for label in labels if label.over_budget and is_allowed(label, allowed)]
+        previous["summary"].update(labels_checked_after=len(labels),
+                                   remaining_over_budget=len(rows),
+                                   allow_listed=len(previous["allow_listed"]))
+        previous["generation"] = "tools/label_width.py --update-existing; includes GFX-only overrides"
+        # Preserve the established one-record-per-line review format and key order.
+        chunks = []
+        for key, value in previous.items():
+            if isinstance(value, list):
+                body = ",\n".join("    " + json.dumps(row, ensure_ascii=False,
+                                                      separators=(",", ":")) for row in value)
+                chunks.append("  " + json.dumps(key) + ": [\n" + body + "\n  ]")
+            else:
+                body = json.dumps(value, ensure_ascii=False, indent=2).replace("\n", "\n  ")
+                chunks.append("  " + json.dumps(key) + ": " + body)
+        args.output.write_text("{\n" + ",\n".join(chunks) + "\n}\n", encoding="utf-8")
+    else:
+        tr.save(args.output, {"labels_checked": len(labels), "over_budget": rows})
     print(f"{len(labels)} labels checked, {len(overflow)} over budget")
     return int(args.check and bool(overflow))
 

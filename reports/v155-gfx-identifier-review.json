@@ -1,0 +1,262 @@
+{
+  "excluded_global_keys": {
+    "乌列尔": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "HeavenGateSystem",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "加百列": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "HeavenGateSystem",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "归墟柱子": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "ShanHaiSparSystem",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "技能详情": {
+      "evidence": [
+        {
+          "action_offset": 28,
+          "evidence": "Push class 'ArmorSkillDetailslView'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "ArmorUIRight",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "昆仑柱子": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "ShanHaiSparSystem",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "暗部": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "AvatarFavorSystem",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Mark.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "查看信息": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "AddTeammate",
+          "package": "CookedPC/UI/AddTeammate.upk"
+        },
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "AddTeammate",
+          "package": "CookedPC/UI/TGUI_Movies.upk"
+        },
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "TeamRoom",
+          "package": "CookedPC/UI/TGUI_Movies.upk"
+        },
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "AddTeammate",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI.upk"
+        },
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "TeamRoom",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI.upk"
+        },
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "TeamSystemNew",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI.upk"
+        },
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "TeamRoom",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+        },
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "TeamRoom",
+          "package": "CookedPC/UI/TeamRoom.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "查看奖池": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "ArmorMakeChipDialog",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "祈愿": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": true,
+          "movie": "TwinWishesSystem",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "能量周上限": {
+      "evidence": [
+        {
+          "action_offset": 30,
+          "evidence": "Push class 'gfx.controls.RadioButton'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "RougeEndlessMode",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_TCenter.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "评分": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "SeasonSystem_MatchAD",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "雷泽柱子": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "ShanHaiSparSystem",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    },
+    "青丘柱子": {
+      "evidence": [
+        {
+          "action_offset": 25,
+          "evidence": "Push class 'gfx.controls.Button'; GetVariable; Push [symbol, 2, Object]; GetVariable; Push registerClass; CallMethod",
+          "global_mapping": false,
+          "kind": "registerClass linkage",
+          "label_mapping": false,
+          "movie": "ShanHaiSparSystem",
+          "package": "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+        }
+      ],
+      "reason": "Confirmed ActionScript identifier collision; exclude from the global GFX exact-string table. Retain a labelID-only mapping only where that caption usage is proven."
+    }
+  },
+  "scan": {
+    "collisions": 13,
+    "counts": {
+      "action_blocks": 279192,
+      "functions": 197582,
+      "movies": 639,
+      "packages": 42,
+      "try_blocks": 8
+    },
+    "errors": [],
+    "mapping_sources_checked": 1890,
+    "scope": "DoAction/DoInitAction, nested functions, With and Try bodies; constant pools scoped per block"
+  }
+}
