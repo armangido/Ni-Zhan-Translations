@@ -426,6 +426,18 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch831.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch832.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch833.json"))
+        # Later reviewed batches must have the same provenance and review report
+        # as earlier manually curated batches; do not import the draft itself.
+        for path in (tr.ROOT / "glossary").glob("v155-ui-reviewed-batch*.json"):
+            batch = int(path.stem.removeprefix("v155-ui-reviewed-batch"))
+            if batch <= 833:
+                continue
+            provenance = tr.load(tr.ROOT / "reports" / f"v155-ui-reviewed-batch{batch}-provenance.json")
+            summary = tr.load(tr.ROOT / "reports" / f"v155-ui-reviewed-batch{batch}-summary.json")
+            reviewed = tr.load(path)
+            self.assertEqual(summary["accepted_new_sources"], len(reviewed))
+            self.assertEqual({r["source"]: r["english"] for r in provenance}, reviewed)
+            new_reviews.update(reviewed)
         for source in set(preview)&set(existing):
             self.assertIn(source,new_reviews)
             self.assertTrue(ini.valid(source,existing[source]))
@@ -761,6 +773,17 @@ class MTUtilityTests(unittest.TestCase):
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch831.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch832.json"))
         new_reviews.update(tr.load(tr.ROOT/"glossary/v155-ui-reviewed-batch833.json"))
+        # Later accepted reviews must also have matching exact-pair provenance.
+        for path in (tr.ROOT / "glossary").glob("v155-ui-reviewed-batch*.json"):
+            batch = int(path.stem.removeprefix("v155-ui-reviewed-batch"))
+            if batch <= 833:
+                continue
+            reviewed = tr.load(path)
+            provenance = tr.load(tr.ROOT / "reports" / f"v155-ui-reviewed-batch{batch}-provenance.json")
+            summary = tr.load(tr.ROOT / "reports" / f"v155-ui-reviewed-batch{batch}-summary.json")
+            self.assertEqual(summary["accepted_new_sources"], len(reviewed))
+            self.assertEqual({r["source"]: r["english"] for r in provenance}, reviewed)
+            new_reviews.update(reviewed)
         for row in rows:
             source=row["source"]
             if source in existing:

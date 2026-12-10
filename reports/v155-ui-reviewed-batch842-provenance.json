@@ -1,0 +1,23 @@
+[
+  {
+    "english": "100 Gun Soul Point Card",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100枪魂点卡",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "100 Gun Soul Point Card (3 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "100枪魂点卡（3天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "200 Monthly Vouchers",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "200点月券",
+    "source_occurrences_in_v155": 1
+  }
+]

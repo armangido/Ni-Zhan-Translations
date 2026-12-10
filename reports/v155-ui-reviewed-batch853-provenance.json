@@ -1,0 +1,58 @@
+[
+  {
+    "english": "Phoenix Power Warhammer",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "凤翔动力战锤",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Xingtian (5 Days)",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "刑天（5天）",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Transforming Heroine Rita",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "变身英雄丽塔",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Hades Sword",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "哈迪斯之剑",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Imprisoned Holy Soul",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "圣囚之魂",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Requiem Arrow",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "安魂之箭",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Azure Arc",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "幽蓝弧光",
+    "source_occurrences_in_v155": 1
+  },
+  {
+    "english": "Toll of Redemption",
+    "method": "manual_exact_phrase",
+    "priority": "gameplay_config",
+    "source": "赎钟之鸣",
+    "source_occurrences_in_v155": 1
+  }
+]
