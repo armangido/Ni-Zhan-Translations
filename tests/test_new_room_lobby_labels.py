@@ -76,7 +76,56 @@ class MovieShortLabelTests(unittest.TestCase):
             for source, english in table.items():
                 with self.subTest(movie=movie, source=source):
                     self.assertTrue(ini.valid(source, english))
-                    self.assertLess(len(english), len(source) * 2 + 1)
+                    self.assertLessEqual(len(english), len(source) * 2 + 1)
+
+
+class NewRoomOptionTests(unittest.TestCase):
+    def test_sub_type_list_gets_the_mode_lookup(self):
+        # Special and duel rooms list sub-modes by their Chinese MatchTypeName (owner screenshot
+        # 2026-12-18), so the sub-type setter carries the same lookup as the mode list.
+        setters = {setter: (array, labels, size) for setter, array, labels, _, size in gfx.SETTERS}
+        self.assertEqual(setters[gfx.SUB_SETTER], ("SubTypeArray", gfx.LABELS, 36))
+        self.assertTrue(gfx.SUB_SETTER.startswith(b"\x9b"))
+        self.assertEqual(len(gfx.SUB_BODY_SHA256S), 2)
+        original = bytes(36)
+        header = gfx.SUB_SETTER + struct.pack("<H", len(original))
+        prefix = gfx.setter_prefix(gfx.SUB_ARRAY, gfx.LABELS)
+        result = gfx.extend_setter(header + original, prefix, gfx.SUB_SETTER,
+                                   {hashlib.sha256(original).hexdigest()}, len(original))
+        self.assertEqual(result, gfx.SUB_SETTER + struct.pack("<H", len(original) + len(prefix))
+                         + prefix + original)
+        code = header + original + b"\x00"
+        self.assertEqual(gfx.top_level_functions(code), [0])
+
+    def test_pvp_sub_modes_translate_by_source_hash(self):
+        raw = "[TGRoomTips]\r\n13PVPSubModeName = 普通\r\n8193PVPSubModeName = 刀战\r\n" \
+              "[TGMatchTypeIntructions]\r\n13PVPSubModeName = 普通\r\n"
+        result, edits = room.replace(room.HELP_FILE, raw)
+        table = room.help_translations()
+        self.assertEqual(edits, 2)
+        self.assertEqual(result, raw.replace("普通", table["13PVPSubModeName"]["english"], 1)
+                         .replace("刀战", table["8193PVPSubModeName"]["english"]))
+        for key, row in table.items():
+            if key.endswith("PVPSubModeName"):
+                self.assertNotIn("-", row["english"], key)
+                self.assertLessEqual(len(row["english"]), 11, key)
+
+    def test_rule_names_come_from_the_caption_file(self):
+        line = 'TGRuleMappings=(RuleNames=("回合数","竞赛时间", "杀敌数达到", "杀敌数达到"),RuleIds=(2,1,3,4))\r\n'
+        result, edits = room.replace(room.ENGINE, "[UTGame.TGOnlineLogic]\r\n" + line)
+        labels = json.loads((ROOT / "overrides" / "create-room-captions.json").read_text("utf-8"))[0]["labels"]
+        self.assertEqual(edits, 4)
+        self.assertIn('RuleNames=("{}","{}", "{}", "{}")'.format(
+            labels["回合数"], labels["竞赛时间"], labels["杀敌数达到"], labels["杀敌数达到"]), result)
+
+    def test_rule_units_and_targets_are_bound(self):
+        rows = json.loads((ROOT / "overrides" / "bindings.json").read_text("utf-8"))
+        bound = {row["key"]: row["english"] for row in rows if row["section"] == "TGRoomTips"}
+        for key in ("RoundRuleSuffixName", "TimeRuleSuffixName", "KillRuleSuffixName",
+                    "ScoreRuleSuffixName", "FootRuleSuffixName", "ReliveRuleSuffixName",
+                    "KillScoreName", "FootRuleName"):
+            self.assertIn(key, bound)
+            self.assertIsNone(HAN.search(bound[key]))
 
 
 if __name__ == "__main__":

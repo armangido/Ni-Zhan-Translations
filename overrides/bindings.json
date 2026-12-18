@@ -136,7 +136,7 @@
     "source": "回合"
   },
   {
-    "english": "m",
+    "english": "pts",
     "file": "Localization/CHT/UTGameUI.cht",
     "key": "ScoreRuleSuffixName",
     "occurrence": 1,
@@ -270,5 +270,53 @@
     "occurrence": 1,
     "section": "GfxMovie_ArmorSystem",
     "source": "研发"
+  },
+  {
+    "english": "min",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "TimeRuleSuffixName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "分钟"
+  },
+  {
+    "english": "kills",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "KillRuleSuffixName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "人"
+  },
+  {
+    "english": "goals",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "FootRuleSuffixName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "个球"
+  },
+  {
+    "english": "Score Target",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "KillScoreName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "杀敌积分达到"
+  },
+  {
+    "english": "Goal Target",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "FootRuleName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "进球数达到"
+  },
+  {
+    "english": "0",
+    "file": "Localization/CHT/TGameGfxUI_New.cht",
+    "key": "DefaultObserverNumLoc",
+    "occurrence": 1,
+    "section": "GfxMovie_CreateRoom_New",
+    "source": "0人"
   }
 ]

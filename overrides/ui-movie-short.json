@@ -6,10 +6,19 @@
       "操作": "Menu"
     },
     "Background_New": {
-      "活动": "Evts"
+      "活动": "Evts",
+      "全民排位": "Ranked"
     },
     "ChannelList": {
       "活动": "Evts"
+    },
+    "Background": {
+      "全民排位": "Ranked"
+    },
+    "CreateRoom": {
+      "子类型": "Subtype",
+      "录像功能": "Record",
+      "己方战队房间": "Clan Only"
     }
   }
 }

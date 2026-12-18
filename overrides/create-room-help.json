@@ -326,5 +326,73 @@
   "545DefaultName": {
     "source_sha256": "482c248403e5bea4b6d7ad1ed2cb5d80cd8ff9f61c628353c2c0ae326e9edf36",
     "english": "Humans VS Mechs"
+  },
+  "8192PVPSubModeName": {
+    "source_sha256": "de907d10df98b498985b3f8f88402858e8817869a114aacc6919a0cec71fb3d6",
+    "english": "Normal"
+  },
+  "8193PVPSubModeName": {
+    "source_sha256": "b26a3408e8234ad91dd0f7ecb2b596b8a6952b3b15c816fc10bb5eb5647016a7",
+    "english": "Knife"
+  },
+  "8194PVPSubModeName": {
+    "source_sha256": "f127cfca5df4c13768fddb623dc6d98c4d4422fe17a0549b3ae054e957819fd3",
+    "english": "Sniper"
+  },
+  "8195PVPSubModeName": {
+    "source_sha256": "8ce1c3a47fe3df5f97e8c7bce9f5c588224b353499d4f93920d6325fcbcafd58",
+    "english": "Rifle"
+  },
+  "8196PVPSubModeName": {
+    "source_sha256": "477c859612b20487f522630fbe51218c249983d9896c1126f752fcf155e4ee97",
+    "english": "Pistol"
+  },
+  "8197PVPSubModeName": {
+    "source_sha256": "b39a47c50795cd40b222e77d55c3bf8c1a1a4efe97571a2f15ab1af7ba110207",
+    "english": "Grenade"
+  },
+  "8198PVPSubModeName": {
+    "source_sha256": "e4e263cdc749e25bd22118dcb1d054c874acada2c76f180f2a0ee1a61345a750",
+    "english": "SMG"
+  },
+  "8199PVPSubModeName": {
+    "source_sha256": "d4574987b99fc88a3a853ef3263932017dfbf0b68666377108606f8aec2c599f",
+    "english": "Shotgun"
+  },
+  "8200PVPSubModeName": {
+    "source_sha256": "b1519643797bcbcedaa3b00e3f20b377538d73bc7c737a8687e042f7e83a743a",
+    "english": "MG"
+  },
+  "8PVPSubModeName": {
+    "source_sha256": "586a931836b6bcaf6697d68293f97e25f83fea1e3bf22f6d39cb54187f1e96e3",
+    "english": "Cash Cap"
+  },
+  "9PVPSubModeName": {
+    "source_sha256": "532025595b883ecab6c140f0010d0728212845e6c53115bafd4fa038fdd972fc",
+    "english": "No Cash Cap"
+  },
+  "12PVPSubModeName": {
+    "source_sha256": "5c55a67935af8f4508ba05d6d81c9eb240a2ea0ba886d8428b985e305470da3f",
+    "english": "All"
+  },
+  "13PVPSubModeName": {
+    "source_sha256": "de907d10df98b498985b3f8f88402858e8817869a114aacc6919a0cec71fb3d6",
+    "english": "Normal"
+  },
+  "14PVPSubModeName": {
+    "source_sha256": "2251eaf725bf69b484da3b12d0fe96cbd02e5563379ccdd8979dfcbc0964ad8e",
+    "english": "Single Site"
+  },
+  "15PVPSubModeName": {
+    "source_sha256": "caeca5ec8eebaf37a410a61eefc098974aba49b21a610c37479bbd9670ba8c02",
+    "english": "Defusal"
+  },
+  "16PVPSubModeName": {
+    "source_sha256": "acdf17f4e9c43ea0a24a172a5781935e75d53286f3fbbd096e6f80dd8b10a60e",
+    "english": "Team"
+  },
+  "17PVPSubModeName": {
+    "source_sha256": "d96ff8c8fd1585cadd2ea637d48b1f749343934316336c04c20291d627b4c218",
+    "english": "Three Sites"
   }
 }

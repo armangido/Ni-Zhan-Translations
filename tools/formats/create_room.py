@@ -29,6 +29,13 @@ CAPTIONS = {
     (COMMON, "UTGame.TGOnlineLocalPlayerData", "TGMatchWorldMappings", "ModeTypeNameArray"):
         {"竞技模式": "PvP", "闯关模式": "PvE", "对抗模式": "Versus"},
 }
+# Further caption arrays live in overrides/create-room-captions.json, which holds their text.
+CAPTION_FILE = Path(__file__).resolve().parents[2] / "overrides/create-room-captions.json"
+for _row in json.loads(CAPTION_FILE.read_text(encoding="utf-8")):
+    _scope = (_row["file"], _row["section"], _row["key"], _row["field"])
+    if _scope in CAPTIONS or not isinstance(_row["labels"], dict):
+        raise ValueError("invalid Create Room caption row")
+    CAPTIONS[_scope] = dict(_row["labels"])
 
 QUOTED = r'"[^"\\\r\n]*"'
 LIST = rf"{QUOTED}(?:[ \t]*,[ \t]*{QUOTED})*"
@@ -87,21 +94,27 @@ def replace(rel, text):
 
 HELP_FILE = "Localization/CHT/UTGameUI.cht"
 HELP_SECTION = "TGMatchTypeIntructions"
-# Mode help (\d+Type) and the default room name each mode fills in (\d+DefaultName). These
-# keys start with a digit, so the generic INI reader skips them.
-HELP_KEY = r"\d+Type|\d+DefaultName|ContainedType[12]"
-HELP_ENTRY = re.compile(rf"[ \t]*({HELP_KEY})[ \t]*=[ \t]*(.+?)[ \t]*")
+# Mode help (\d+Type), the default room name each mode fills in (\d+DefaultName) and the PvP
+# sub-type names the New Room dialog lists (\d+PVPSubModeName). These keys start with a digit,
+# so the generic INI reader skips them.
+HELP_KEYS = {
+    HELP_SECTION: r"\d+Type|\d+DefaultName|ContainedType[12]",
+    "TGRoomTips": r"\d+PVPSubModeName",
+}
+HELP_KEY = "|".join(HELP_KEYS.values())
+HELP_ENTRIES = {section: re.compile(rf"[ \t]*({key})[ \t]*=[ \t]*(.+?)[ \t]*")
+                for section, key in HELP_KEYS.items()}
 
 
 def help_spans(text):
-    """Yield numeric mode-ID help and default room-name values with formatting whitespace excluded."""
+    """Yield numeric mode-ID help, default room-name and sub-type values with formatting whitespace excluded."""
     section = ""
     for index, line in enumerate(text.splitlines()):
         header = ini.SECTION.fullmatch(line)
         if header:
             section = header[1]
-        elif section == HELP_SECTION:
-            entry = HELP_ENTRY.fullmatch(line)
+        elif section in HELP_ENTRIES:
+            entry = HELP_ENTRIES[section].fullmatch(line)
             if entry:
                 yield index, entry[1], entry.start(2), entry.end(2), entry[2]
 

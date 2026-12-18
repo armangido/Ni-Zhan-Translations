@@ -1,4 +1,4 @@
-"""Translate the New Room mode and map lists at their AVM1 display setters."""
+"""Translate the New Room mode, sub-type and map lists at their AVM1 display setters."""
 import hashlib
 import json
 import struct
@@ -51,6 +51,13 @@ BODY_SHA256 = "33a4f4199009fe37df85c24af9e47cf57947023fe127fa7b6309a2c145cd7001"
 BODY_SHA256S = {BODY_SHA256, "49013fb3c09cd634eb6a71e27635e7c5565674272ffc2a8025726ad9afaa645f"}
 MAP_BODY_SHA256S = {"bac04bbb87ed9a7106acbdc77ae3b758aa097774861477ca8a294ea8c7fae7d5",
                     "fbc71bae7ed59995943089ca84ee41438faae74f114190b0953cc10f99738c48"}
+# The sub-type list is a plain DefineFunction (v1). Contained modes such as the special and
+# one-on-one rooms fill it with the Chinese MatchTypeName of each sub-mode, so it gets the
+# same mode lookup (owner screenshot 2026-12-18).
+SUB_SETTER = b"\x9b\x18\x00SetSubMatchTypeData\x00\x00\x00"
+SUB_BODY_LENGTH = 36
+SUB_BODY_SHA256S = {"5f2317ef3e179a18d9e8592f6c4a1f0cba546325693fc7a4033ee0439964a6fd",
+                    "a0041581a355e72e1b5ebbdbee4b6b1a8d662c13d6beda4549af846db0c03226"}
 
 GET_VARIABLE = b"\x1c"
 SET_VARIABLE = b"\x1d"
@@ -69,6 +76,7 @@ TABLE = "nzTranslationTable"
 VALUE = "nzTranslationValue"
 ARRAY = "MatchTypeArray"
 MAP_ARRAY = "MapArray"
+SUB_ARRAY = "SubTypeArray"
 PAIRS_PER_PUSH = 200
 
 
@@ -127,15 +135,16 @@ def setter_tag(movie):
     return hits[0]
 
 
-def extend_setter(payload, prefix, setter=SETTER, hashes=None):
+def extend_setter(payload, prefix, setter=SETTER, hashes=None, body_length=None):
     hashes = BODY_SHA256S if hashes is None else hashes
+    body_length = BODY_LENGTH if body_length is None else body_length
     if payload.count(setter) != 1:
         raise ValueError("ambiguous v155 Create Room setter")
     size = payload.index(setter) + len(setter)
     start = size + 2
-    end = start + BODY_LENGTH
+    end = start + body_length
     length = struct.unpack_from("<H", payload, size)[0]
-    if length != BODY_LENGTH or hashlib.sha256(payload[start:end]).hexdigest() not in hashes:
+    if length != body_length or hashlib.sha256(payload[start:end]).hexdigest() not in hashes:
         raise ValueError("unexpected v155 Create Room setter bytecode")
     if length + len(prefix) > 0xFFFF:
         raise ValueError("Create Room setter prefix too large")
@@ -143,7 +152,7 @@ def extend_setter(payload, prefix, setter=SETTER, hashes=None):
 
 
 def top_level_functions(code):
-    """Offsets of top-level DefineFunction2 actions; refuses top-level branches, which a longer
+    """Offsets of top-level DefineFunction and DefineFunction2 actions; refuses top-level branches, which a longer
     function body would break."""
     p, found = 0, []
     while p < len(code):
@@ -163,6 +172,11 @@ def top_level_functions(code):
     return found
 
 
+SETTERS = ((SETTER, ARRAY, LABELS, BODY_SHA256S, BODY_LENGTH),
+           (MAP_SETTER, MAP_ARRAY, MAP_LABELS, MAP_BODY_SHA256S, BODY_LENGTH),
+           (SUB_SETTER, SUB_ARRAY, LABELS, SUB_BODY_SHA256S, SUB_BODY_LENGTH))
+
+
 def patch_package(raw):
     candidates = list(movies(raw))
     if len(candidates) != 1:
@@ -172,11 +186,10 @@ def patch_package(raw):
     tag, body, end, long_form = setter_tag(movie)
     replaced = movie[body:end]
     tops = top_level_functions(replaced)
-    for setter, array, labels, hashes in ((SETTER, ARRAY, LABELS, BODY_SHA256S),
-                                          (MAP_SETTER, MAP_ARRAY, MAP_LABELS, MAP_BODY_SHA256S)):
+    for setter, array, labels, hashes, size in SETTERS:
         if replaced.count(setter) != 1 or replaced.index(setter) not in tops:
             raise ValueError("expected one top-level v155 Create Room setter")
-        replaced = extend_setter(replaced, setter_prefix(array, labels), setter, hashes)
+        replaced = extend_setter(replaced, setter_prefix(array, labels), setter, hashes, size)
         tops = top_level_functions(replaced)
     updated = movie[:tag] + gfx.tag_bytes(12, replaced, long_form) + movie[end:]
     updated = updated[:4] + struct.pack("<I", len(updated)) + updated[8:]

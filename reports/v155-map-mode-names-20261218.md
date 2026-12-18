@@ -71,3 +71,16 @@ v154 translated these names by editing `MatchTypeName` in `DefaultEngine.ini` (`
 - Default room names (`<n>DefaultName` in UTGameUI) are translated through `overrides/create-room-help.json`, keyed by the source text's SHA-256. Spectator counts drop the 人 suffix.
 - Overflowing captions are shortened in `overrides/ui-short.json`. Labels that need a different short form in one movie only go in the new `overrides/ui-movie-short.json` (friends list Lvl/Menu, lobby Evts).
 - The lobby event banner titles and the "loading" banners are images, not text; they are not translatable through text data.
+
+## Round 4: every New Room option list
+
+The dialog's own movie text was already fully English; the remaining Chinese came from game data the scripts pass in at runtime (traced in `GfxMovie_CreateRoom`, `GfxMovie_BaseRoom` and `TGOnlineChannelController.GetTargetData` / `GetTargetValueData`).
+
+- Sub-type list, PvP modes: `Localize("TGRoomTips", "<id>PVPSubModeName")`. These keys start with a digit, so they are translated like the mode help, through `overrides/create-room-help.json` keyed by source SHA-256 (all 17 ids).
+- Sub-type list, special and duel rooms: filled with each sub-mode's Chinese `MatchTypeName`. The `SetSubMatchTypeData` setter (a v1 DefineFunction, body 36 bytes) now carries the same mode lookup as the mode list, in all three copies of the dialog.
+- Rule list: `TGRuleMappings` RuleNames in DefaultEngine, now a caption array whose text lives in the new `overrides/create-room-captions.json`. The rot-mode and football rule names (`KillScoreName`, `FootRuleName`) are bound in `overrides/bindings.json`.
+- Rule values and respawn: number plus a TGRoomTips unit with no space between (`16Rnd`, `10min`, `50kills`, `100pts`, `5goals`, `5s`). `ScoreRuleSuffixName` was "m", which read as minutes; it is now "pts".
+- Spectator default `DefaultObserverNumLoc` (0人) is now `0`.
+- Cut-off captions: 子类型 Subtype (the hyphen in Sub-type wrapped), 录像功能 Record, 己方战队房间 Clan Only, and the lobby top bar 全民排位 Ranked (90 px box at 20 px). These are per-movie entries in `overrides/ui-movie-short.json`.
+- Not text: the banner art (寒冬深入探索 and the others) and the "loading" banners are images.
+- Not changed: the long TGRoomTips HTML notices (PvE hero/purgatory entry requirements) and the room-list respawn words are not part of the New Room dialog.

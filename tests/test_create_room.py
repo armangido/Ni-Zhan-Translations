@@ -25,6 +25,7 @@ class CreateRoomTests(unittest.TestCase):
             ("UTGame.TGOnlineLogic", "TGObserverCountMappings", "PlayerCounts"),
             ("UTGame.TGOnlineLogic", "TGPVESubModeTypeMappings", "SubModeTypeNames"),
             ("UTGame.TGOnlineLocalPlayerData", "TGMatchWorldMappings", "ModeTypeNameArray"),
+            ("UTGame.TGOnlineLogic", "TGRuleMappings", "RuleNames"),
         })
         original = (
             '[UTGame.TGOnlineLogic]\r\n'
