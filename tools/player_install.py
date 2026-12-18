@@ -225,7 +225,10 @@ def installed_count(res):
     return sum(1 for r in res.values() for p in r["plan"] if p["state"] != "already-installed")
 
 
-def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, loading=True, scoreboard=True):
+def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, loading=True, scoreboard=True,
+               kept_loading=None):
+    """kept_loading: (loading info, loading cache key) from the previous install when update decided the
+    loading screens installed now are still up to date; they were not uninstalled and are not drawn again."""
     info = detect(game, backup_root)
     version = info["version"]
     digest = content_digest(version)
@@ -247,7 +250,17 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, l
         raise Stop("Install failed; nothing was changed.")
     n = sum(counts.values())
     ui_note = install_ui(game, version, backup_root, verbose) if ui else None
-    load_note, load_info = install_loading(game, version, backup_root, verbose) if loading else (None, None)
+    load_cache = None
+    if kept_loading is not None:
+        load_info, load_cache = kept_loading
+        load_note = ("Loading screens: unchanged since the last install, kept as they are (%d maps, nothing "
+                     "redrawn)." % load_info.get("installed", 0))
+    elif loading:
+        load_note, load_info = install_loading(game, version, backup_root, verbose)
+        if load_info and load_info.get("installed") and not load_info.get("error"):
+            load_cache = loading_cache_key(game, version)
+    else:
+        load_note, load_info = None, None
     if scoreboard:
         import scoreboard_texture
 
@@ -259,7 +272,7 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, l
     inc = incoming_mod.summary(incoming_mod.load_all(tr, version))
     tr.save(backup_root / STATE_NAME, {
         "schema": 1, "state": "installed", "version": version, "commit": repo_commit(),
-        "content_sha256": digest, "incoming": inc, "files": n, "loading": load_info,
+        "content_sha256": digest, "incoming": inc, "files": n, "loading": load_info, "loading_cache": load_cache,
         "time": datetime.datetime.now(datetime.timezone.utc).isoformat()})
     shutil.rmtree(work, ignore_errors=True)
     say("English installed: %d files. To undo run uninstall.bat" % n)
@@ -306,6 +319,29 @@ def install_loading(game, version, backup_root, verbose):
         return "Loading screens were NOT installed (%s). The rest of the translation is installed." % e, {"error": str(e)}
 
 
+def loading_cache_key(game, version):
+    """What the installed loading screens were drawn from + what is on disk now; None if unknown."""
+    try:
+        import loading_install
+        return loading_install.cache_key(game, version)
+    except Exception:  # noqa: BLE001 - unknown just means "draw them again"
+        return None
+
+
+def loading_unchanged(game, version, backup_root, state):
+    """True when the loading screens installed now are exactly what drawing them again would give: same titles,
+    style, drawing code, fonts, Pillow and game packages as at the last install, and every listed package still
+    holds what that install left there (nothing missing, replaced or restored)."""
+    if not state or state.get("state") != "installed" or state.get("version") != version:
+        return False
+    prev, info = state.get("loading_cache"), state.get("loading") or {}
+    if not prev or info.get("error") or not info.get("installed"):
+        return False
+    if not installed_hashes(backup_root).get("Loading"):
+        return False
+    return loading_cache_key(game, version) == prev
+
+
 def _install_package(game, version, package, backup_root):
     old = sys.argv
     sys.argv = ["nzqq_tr.py", "install", "--game-dir", str(game), "--engine-dir", str(part_dirs(game)["Engine"]),
@@ -316,11 +352,14 @@ def _install_package(game, version, package, backup_root):
         sys.argv = old
 
 
-def do_uninstall(game, backup_root, verbose):
+def do_uninstall(game, backup_root, verbose, keep=()):
+    """keep: parts left installed (update keeps loading screens that are still up to date)."""
     dirs = part_dirs(game)
     restored, already, left = 0, 0, []
     found = False
     for part in PARTS:
+        if part in keep:
+            continue
         b = backup_root / part
         if not b.is_dir() or not dirs[part].is_dir():
             continue
@@ -365,13 +404,18 @@ def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scor
                 and state.get("content_sha256") == digest):
             say("English is already up to date (translations from commit %s). Nothing to do." % str(state.get("commit"))[:10])
             return 0
+    kept = None
+    if loading and info is not None and loading_unchanged(game, info["version"], backup_root, state):
+        kept = (state["loading"], state["loading_cache"])
+        say("The map loading screens have not changed since the last install, so they are kept (no redraw).")
     say("Removing the previous install...")
-    _, left = do_uninstall(game, backup_root, verbose)
+    _, left = do_uninstall(game, backup_root, verbose, keep=("Loading",) if kept else ())
     if left:
         raise Stop("The game changed some files after the last install (listed above). They were left "
                    "alone. The game was probably updated: wait until this repo supports the new game "
                    "version, then run install.bat.")
-    return do_install(game, backup_root, work_root, verbose, ui=ui, loading=loading, scoreboard=scoreboard)
+    return do_install(game, backup_root, work_root, verbose, ui=ui, loading=loading, scoreboard=scoreboard,
+                      kept_loading=kept)
 
 
 def detect_for_update(game, backup_root):
