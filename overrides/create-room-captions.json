@@ -1,0 +1,13 @@
+[
+  {
+    "file": "Config/DefaultEngine.ini",
+    "section": "UTGame.TGOnlineLogic",
+    "key": "TGRuleMappings",
+    "field": "RuleNames",
+    "labels": {
+      "回合数": "Rounds",
+      "竞赛时间": "Time Limit",
+      "杀敌数达到": "Kill Target"
+    }
+  }
+]

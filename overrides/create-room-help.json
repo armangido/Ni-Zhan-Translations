@@ -29,7 +29,7 @@
   },
   "8200Type": {
     "source_sha256": "9e6bae539b476cbd43bdb19bbf33aebfebd3ca36a87a9649751b160bae9a0703",
-    "english": "Demon Hunt:@@Enter a world where it is just you and the bosses!"
+    "english": "Demon Hunter Paradise:@@Enter a world where it is just you and the bosses!"
   },
   "8204Type": {
     "source_sha256": "c4a24ffd1b25e9df102d9e653a8e0c58e070b925ec253f840b14729850c51f2f",
@@ -254,5 +254,145 @@
   "269Type": {
     "source_sha256": "969a384948307a1c6245096855eb0b2d8020c421940eada35aef295cf7c66cfc",
     "english": "Enter the boundless chaos and challenge the strongest boss!"
+  },
+  "4097DefaultName": {
+    "source_sha256": "d1a45443d231e202d0dd7747bd37325f7d4cdc68242fdb724b20058642e1c8e0",
+    "english": "Assault! Demolition! Team Glory!"
+  },
+  "4103DefaultName": {
+    "source_sha256": "082b43fe591e5f65a6cff36b933a19cd32dc55ea5235de1535a87b63a024f1b6",
+    "english": "Life-and-Death Chase!"
+  },
+  "513DefaultName": {
+    "source_sha256": "1a1f8bcf67b01c72526fb6f91b0daf7f940ec3b4c37a33e4ea9555232b202652",
+    "english": "Mechs on the Rampage!"
+  },
+  "514DefaultName": {
+    "source_sha256": "1a1f8bcf67b01c72526fb6f91b0daf7f940ec3b4c37a33e4ea9555232b202652",
+    "english": "Mechs on the Rampage!"
+  },
+  "515DefaultName": {
+    "source_sha256": "96401c7599748cef6d4e5116d28633cee7765658fda1a5d5962d7173485094fe",
+    "english": "Iron Resolve, Heavy Assault!"
+  },
+  "516DefaultName": {
+    "source_sha256": "b59b2c15348ad1644cbde7918bb09b05b268bb2f3512b0bbb40b30d01fd6eeac",
+    "english": "The Ghost King Strikes!"
+  },
+  "517DefaultName": {
+    "source_sha256": "660a5e3db038410eb935bc24b027403eab586d9463c38b5c67e364e67802bf9d",
+    "english": "Insane Heavy Firepower!"
+  },
+  "519DefaultName": {
+    "source_sha256": "0ef3e0dfd083749ee234d5158994fdd0a53c1e530ff9d89f02548b3c954eebe6",
+    "english": "Five Mechs, Ace vs Ace!"
+  },
+  "521DefaultName": {
+    "source_sha256": "831901ca42d208bf5166f4f02f4340a9bae2c8bc897c7a84087ba5e5bef2f938",
+    "english": "The Empress Arrives: Final Duel."
+  },
+  "8193DefaultName": {
+    "source_sha256": "090ef07b2f31d149bfd7748ed5d29abf21278a5097eede53e6a86604b807b1a1",
+    "english": "Rally and Defend! Survive!"
+  },
+  "8194DefaultName": {
+    "source_sha256": "08bcb3accc61cddf8a0ca5323fa12ffc0eb2d4a61f932c9ab7bd807b562b73b4",
+    "english": "Defend the Core Together!"
+  },
+  "8195DefaultName": {
+    "source_sha256": "ab46026511a14b45376207f8909c8475a4db35f57032729f8740f0fe99c79bd1",
+    "english": "Hunt Down Iron Mask!"
+  },
+  "8197DefaultName": {
+    "source_sha256": "afd4a0bef1423c02b222209f4e0827ae0b54099ce374fda61d8b7689538950be",
+    "english": "Traps Are the Key!"
+  },
+  "257DefaultName": {
+    "source_sha256": "507bbd93ecb1b05aa31a8ae9874701b042d6c185d8aad154a7b79f34b5a6e222",
+    "english": "Doomsday! Zombie Siege"
+  },
+  "258DefaultName": {
+    "source_sha256": "5d8522612ebfdc20f1bf2db77310149c1739ec66c88b02d6652f5c78bcf1de0e",
+    "english": "Hunt Every Enemy"
+  },
+  "259DefaultName": {
+    "source_sha256": "3ba72a818d99984454f9580d5959f148d0855a50d60500f3ee9dc9309b89ab00",
+    "english": "Stay Alive, Avoid Zombies!"
+  },
+  "262DefaultName": {
+    "source_sha256": "5d8522612ebfdc20f1bf2db77310149c1739ec66c88b02d6652f5c78bcf1de0e",
+    "english": "Hunt Every Enemy"
+  },
+  "545DefaultName": {
+    "source_sha256": "482c248403e5bea4b6d7ad1ed2cb5d80cd8ff9f61c628353c2c0ae326e9edf36",
+    "english": "Humans VS Mechs"
+  },
+  "8192PVPSubModeName": {
+    "source_sha256": "de907d10df98b498985b3f8f88402858e8817869a114aacc6919a0cec71fb3d6",
+    "english": "Normal"
+  },
+  "8193PVPSubModeName": {
+    "source_sha256": "b26a3408e8234ad91dd0f7ecb2b596b8a6952b3b15c816fc10bb5eb5647016a7",
+    "english": "Knife"
+  },
+  "8194PVPSubModeName": {
+    "source_sha256": "f127cfca5df4c13768fddb623dc6d98c4d4422fe17a0549b3ae054e957819fd3",
+    "english": "Sniper"
+  },
+  "8195PVPSubModeName": {
+    "source_sha256": "8ce1c3a47fe3df5f97e8c7bce9f5c588224b353499d4f93920d6325fcbcafd58",
+    "english": "Rifle"
+  },
+  "8196PVPSubModeName": {
+    "source_sha256": "477c859612b20487f522630fbe51218c249983d9896c1126f752fcf155e4ee97",
+    "english": "Pistol"
+  },
+  "8197PVPSubModeName": {
+    "source_sha256": "b39a47c50795cd40b222e77d55c3bf8c1a1a4efe97571a2f15ab1af7ba110207",
+    "english": "Grenade"
+  },
+  "8198PVPSubModeName": {
+    "source_sha256": "e4e263cdc749e25bd22118dcb1d054c874acada2c76f180f2a0ee1a61345a750",
+    "english": "SMG"
+  },
+  "8199PVPSubModeName": {
+    "source_sha256": "d4574987b99fc88a3a853ef3263932017dfbf0b68666377108606f8aec2c599f",
+    "english": "Shotgun"
+  },
+  "8200PVPSubModeName": {
+    "source_sha256": "b1519643797bcbcedaa3b00e3f20b377538d73bc7c737a8687e042f7e83a743a",
+    "english": "MG"
+  },
+  "8PVPSubModeName": {
+    "source_sha256": "586a931836b6bcaf6697d68293f97e25f83fea1e3bf22f6d39cb54187f1e96e3",
+    "english": "Cash Cap"
+  },
+  "9PVPSubModeName": {
+    "source_sha256": "532025595b883ecab6c140f0010d0728212845e6c53115bafd4fa038fdd972fc",
+    "english": "No Cash Cap"
+  },
+  "12PVPSubModeName": {
+    "source_sha256": "5c55a67935af8f4508ba05d6d81c9eb240a2ea0ba886d8428b985e305470da3f",
+    "english": "All"
+  },
+  "13PVPSubModeName": {
+    "source_sha256": "de907d10df98b498985b3f8f88402858e8817869a114aacc6919a0cec71fb3d6",
+    "english": "Normal"
+  },
+  "14PVPSubModeName": {
+    "source_sha256": "2251eaf725bf69b484da3b12d0fe96cbd02e5563379ccdd8979dfcbc0964ad8e",
+    "english": "Single Site"
+  },
+  "15PVPSubModeName": {
+    "source_sha256": "caeca5ec8eebaf37a410a61eefc098974aba49b21a610c37479bbd9670ba8c02",
+    "english": "Defusal"
+  },
+  "16PVPSubModeName": {
+    "source_sha256": "acdf17f4e9c43ea0a24a172a5781935e75d53286f3fbbd096e6f80dd8b10a60e",
+    "english": "Team"
+  },
+  "17PVPSubModeName": {
+    "source_sha256": "d96ff8c8fd1585cadd2ea637d48b1f749343934316336c04c20291d627b4c218",
+    "english": "Three Sites"
   }
 }

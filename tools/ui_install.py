@@ -36,6 +36,12 @@ def labelid_overrides():
     return tr.load(p) if p.is_file() else {}
 
 
+def movie_overrides():
+    """Short labels for one movie only (keyed by the movie's export name, any package)."""
+    p = tr.ROOT / "overrides" / "ui-movie-short.json"
+    return tr.load(p)["movies"] if p.is_file() else {}
+
+
 def gfx_overrides():
     p = tr.ROOT / "overrides" / "ui-gfx.json"
     return tr.load(p) if p.is_file() else {}
@@ -48,33 +54,39 @@ def make_translate(glossary=None):
     gfx = gfx_overrides()
 
     labels = labelid_overrides()
+    movies = movie_overrides()
 
-    def one(text, table=None):
+    def one(text, table=None, movie=None):
         core = text.strip()
         if not core:
             return None
-        eng = (table or {}).get(core) or short.get(core) or gfx.get(core) or glossary.get(core)
+        eng = ((movie or {}).get(core) or (table or {}).get(core) or short.get(core) or gfx.get(core)
+               or glossary.get(core))
         if not isinstance(eng, str) or not eng or "\0" in eng or eng == core:
             return None
         return text[:len(text) - len(text.lstrip())] + eng + text[len(text.rstrip()):]
 
-    def label(text):
-        """PlaceObject component properties (Scaleform labelID): short button wording first."""
-        return one(text, labels)
+    def build(movie=None):
+        def label(text):
+            """PlaceObject component properties (Scaleform labelID): short button wording first."""
+            return one(text, labels, movie)
 
-    def translate(text):
-        r = one(text)
-        if r is not None or "<" not in text:
-            return r
-        # Scaleform HTML text: translate only the text nodes, keep every tag byte for byte
-        parts, changed = re.split(r"(<[^>]*>)", text), False
-        for i in range(0, len(parts), 2):
-            n = one(parts[i])
-            if n is not None:
-                parts[i], changed = n, True
-        return "".join(parts) if changed else None
-    translate.label = label
-    return translate
+        def translate(text):
+            r = one(text, None, movie)
+            if r is not None or "<" not in text:
+                return r
+            # Scaleform HTML text: translate only the text nodes, keep every tag byte for byte
+            parts, changed = re.split(r"(<[^>]*>)", text), False
+            for i in range(0, len(parts), 2):
+                n = one(parts[i], None, movie)
+                if n is not None:
+                    parts[i], changed = n, True
+            return "".join(parts) if changed else None
+        translate.label = label
+        translate.for_movie = lambda name: build(movies.get(name)) if movies.get(name) else translate
+        return translate
+
+    return build()
 
 
 def ui_files(game):
@@ -84,7 +96,7 @@ def ui_files(game):
 
 def patch_ui_package(raw, translate, version, rel):
     new, report = ui_package.patch_package(raw, translate)
-    if version == "v155" and rel == create_room_gfx.PATH:
+    if version == "v155" and rel in create_room_gfx.PATHS:
         new = create_room_gfx.patch_package(new)
     return new, report
 

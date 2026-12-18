@@ -7,9 +7,17 @@
     "english": " items",
     "reason": "Quantity suffix needs its leading space and a readable unit after the number."
   },
+  "个球": {
+    "english": "goals",
+    "reason": "New Room rule-value unit after a number (e.g. 10goals) in a 6.5 em dropdown; the unit has room there (reviewed 2026-12-18)."
+  },
   "主动": {
     "english": "Active",
     "reason": "Active is the standard ability-type caption paired with Passive; the source has only two Han characters. Requires owner visual fit review."
+  },
+  "人": {
+    "english": "kills",
+    "reason": "New Room rule-value unit after a number (e.g. 10kills) in a 6.5 em dropdown; the unit has room there (reviewed 2026-12-18)."
   },
   "仓库": {
     "english": "Depot",
@@ -38,6 +46,10 @@
   "刀": {
     "english": "Knife",
     "reason": "Knife is the standard weapon category, replacing a single Han character. A single-letter code would hide the category. Requires owner visual fit review."
+  },
+  "分": {
+    "english": "pts",
+    "reason": "New Room rule-value unit after a number (e.g. 10pts) in a 6.5 em dropdown; the unit has room there (reviewed 2026-12-18)."
   },
   "剩余": {
     "english": "Left ",
@@ -115,6 +127,10 @@
     "english": "In Power",
     "reason": "Achievement title In Power preserves the meaning; Rule can be read as an instruction."
   },
+  "录像功能": {
+    "english": "Recording",
+    "reason": "New Room caption box is 108 px at 22 px: 9 half-width letters fit (measured 2026-12-18)."
+  },
   "必出": {
     "english": "Guaranteed",
     "reason": "Guaranteed reward text must retain certainty; shorter vague words would change the reward promise."
@@ -187,6 +203,10 @@
     "english": "Roll Affix",
     "reason": "Roll Affix keeps the affected property explicit; only 0.04 em over."
   },
+  "活动": {
+    "english": "Event",
+    "reason": "Lobby icon caption box is 46 px at 16 px: 5 half-width letters fit; the narrower Background_New and ChannelList boxes use Evts from ui-movie-short.json (measured 2026-12-18)."
+  },
   "海军基地": {
     "english": "Naval Base",
     "reason": "Retain the catalog map name Naval Base rather than substituting a different place name."
@@ -222,6 +242,10 @@
   "生存、个人不能投票": {
     "english": "Survival/FFA: No Vote",
     "reason": "Rule text must name both modes where voting is disabled; this is an HTML instruction fragment, not a button."
+  },
+  "竞赛地图": {
+    "english": "Tourney Map",
+    "reason": "New Room caption box is 139 px at 22 px: 11 half-width letters fit (measured 2026-12-18)."
   },
   "符": {
     "english": "Charm",

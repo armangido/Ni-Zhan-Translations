@@ -1,25 +1,63 @@
-"""Translate the legacy Create Room mode list at its AVM1 display setter."""
+"""Translate the New Room mode, sub-type and map lists at their AVM1 display setters."""
 import hashlib
+import json
 import struct
+from pathlib import Path
 
 import gfx_writer as gfx
 import ui_package
 import upk_protected
 
 PATH = "CookedPC/UI/CreateRoom.upk"
-LABELS = {
-    "僵尸猎场": "Zombie Hunt",
-    "塔防战": "Tower Def.",
-    "僵尸秘境": "Zombie Realm",
-    "欢乐防线": "Fun Defense",
-    "猎场番外篇": "Hunt Extra",
-    "僵尸塔防": "Zombie TD",
-    "无尽塔防": "Endless TD",
-    "生存战": "Survival",
-}
+# The New Room dialog ships in three packages. The game's lobby preloads TGUI_Movies_NewUI
+# (DefaultLobbyPreloadPackages.ini) and the old 1024x768 UI keeps its own copy, so a patch to
+# CreateRoom.upk alone leaves the list the player sees in Chinese (owner test 2026-12-18).
+PATHS = (PATH, "CookedPC/UI/TGUI_Movies_NewUI.upk", "CookedPC/UI/TGUI_Movies.upk")
+# Names come from translations/v155/maps-modes.json, the one map/mode table. The dropdown
+# boxes are ~6.5 em wide, so the table's short_labels give wider names a short label for these
+# lists; the rest show in full. This file holds no translation text.
+# Lookups are keyed by both the Chinese and the table English, because the INI names may
+# arrive either way depending on whether an older INI translation is installed.
+MODE_TABLE = Path(__file__).resolve().parents[1] / "translations" / "v155" / "maps-modes.json"
+
+
+def _labels(kind):
+    table = json.loads(MODE_TABLE.read_text("utf-8"))
+    short = table["short_labels"][kind]
+    labels = {}
+    for source, english in table[kind].items():
+        label = short.get(source, english)
+        labels[source] = label
+        if english != label:
+            labels[english] = label
+    return labels
+
+
+def mode_labels():
+    return _labels("modes")
+
+
+def map_labels():
+    return _labels("maps")
+
+
+LABELS = mode_labels()
+MAP_LABELS = map_labels()
 SETTER = b"\x8e\x18\x00SetMatchTypeData\x00\x00\x00\x07\x2a\x00"
+MAP_SETTER = b"\x8e\x12\x00SetMapData\x00\x00\x00\x07\x2a\x00"
 BODY_LENGTH = 341
 BODY_SHA256 = "33a4f4199009fe37df85c24af9e47cf57947023fe127fa7b6309a2c145cd7001"
+# TGUI_Movies.upk holds the same setters with other constant-pool indexes (same disassembly).
+BODY_SHA256S = {BODY_SHA256, "49013fb3c09cd634eb6a71e27635e7c5565674272ffc2a8025726ad9afaa645f"}
+MAP_BODY_SHA256S = {"bac04bbb87ed9a7106acbdc77ae3b758aa097774861477ca8a294ea8c7fae7d5",
+                    "fbc71bae7ed59995943089ca84ee41438faae74f114190b0953cc10f99738c48"}
+# The sub-type list is a plain DefineFunction (v1). Contained modes such as the special and
+# one-on-one rooms fill it with the Chinese MatchTypeName of each sub-mode, so it gets the
+# same mode lookup (owner screenshot 2026-12-18).
+SUB_SETTER = b"\x9b\x18\x00SetSubMatchTypeData\x00\x00\x00"
+SUB_BODY_LENGTH = 36
+SUB_BODY_SHA256S = {"5f2317ef3e179a18d9e8592f6c4a1f0cba546325693fc7a4033ee0439964a6fd",
+                    "a0041581a355e72e1b5ebbdbee4b6b1a8d662c13d6beda4549af846db0c03226"}
 
 GET_VARIABLE = b"\x1c"
 SET_VARIABLE = b"\x1d"
@@ -31,8 +69,15 @@ STRICT_EQUALS = b"\x66"
 NOT = b"\x12"
 INCREMENT = b"\x50"
 CALL_METHOD = b"\x52"
+INIT_OBJECT = b"\x43"
+TYPE_OF = b"\x44"
 INDEX = "nzTranslationIndex"
+TABLE = "nzTranslationTable"
+VALUE = "nzTranslationValue"
 ARRAY = "MatchTypeArray"
+MAP_ARRAY = "MapArray"
+SUB_ARRAY = "SubTypeArray"
+PAIRS_PER_PUSH = 200
 
 
 def push(*values):
@@ -45,26 +90,27 @@ def branch(opcode, distance):
     return struct.pack("<BHh", opcode, 2, distance)
 
 
-def setter_prefix():
-    # var MatchTypeArray = MatchTypeArray.slice(); use the local copy below
-    copy = (push(ARRAY, 0, ARRAY) + GET_VARIABLE + push("slice") + CALL_METHOD
-            + DEFINE_LOCAL + push(INDEX, 0) + DEFINE_LOCAL)
+def setter_prefix(array=ARRAY, labels=None):
+    """var A = A.slice(); var t = {source: label, ...}; for each i: if t[A[i]] is a string, A[i] = it."""
+    labels = LABELS if labels is None else labels
+    copy = (push(array, 0, array) + GET_VARIABLE + push("slice") + CALL_METHOD + DEFINE_LOCAL)
+    pairs = [value for item in labels.items() for value in item]
+    table = push(TABLE)
+    for i in range(0, len(pairs), PAIRS_PER_PUSH * 2):
+        table += push(*pairs[i:i + PAIRS_PER_PUSH * 2])
+    table += push(len(labels)) + INIT_OBJECT + DEFINE_LOCAL + push(INDEX, 0) + DEFINE_LOCAL
     index = push(INDEX) + GET_VARIABLE
-    array = push(ARRAY) + GET_VARIABLE
-    item = array + index
-    check = index + array + push("length") + GET_MEMBER + LESS + NOT
-
-    cases = bytearray()
-    for source, english in LABELS.items():
-        replace = item + push(english) + SET_MEMBER
-        cases += item + GET_MEMBER + push(source) + STRICT_EQUALS + NOT
-        cases += branch(0x9D, len(replace)) + replace
-
+    items = push(array) + GET_VARIABLE
+    check = index + items + push("length") + GET_MEMBER + LESS + NOT
+    lookup = push(VALUE, TABLE) + GET_VARIABLE + items + index + GET_MEMBER + GET_MEMBER + DEFINE_LOCAL
+    value = push(VALUE) + GET_VARIABLE
+    replace = items + index + value + SET_MEMBER
+    test = value + TYPE_OF + push("string") + STRICT_EQUALS + NOT + branch(0x9D, len(replace))
     advance = push(INDEX) + index + INCREMENT + SET_VARIABLE
-    body = cases + advance
+    body = lookup + test + replace + advance
     # Exit into the original setter, whose relative branch offsets stay intact.
     loop = check + branch(0x9D, len(body) + 5) + body
-    return copy + loop + branch(0x99, -len(loop) - 5)
+    return copy + table + loop + branch(0x99, -len(loop) - 5)
 
 
 def movies(raw):
@@ -89,16 +135,46 @@ def setter_tag(movie):
     return hits[0]
 
 
-def extend_setter(payload, prefix):
-    if payload.count(SETTER) != 1:
+def extend_setter(payload, prefix, setter=SETTER, hashes=None, body_length=None):
+    hashes = BODY_SHA256S if hashes is None else hashes
+    body_length = BODY_LENGTH if body_length is None else body_length
+    if payload.count(setter) != 1:
         raise ValueError("ambiguous v155 Create Room setter")
-    size = payload.index(SETTER) + len(SETTER)
+    size = payload.index(setter) + len(setter)
     start = size + 2
-    end = start + BODY_LENGTH
+    end = start + body_length
     length = struct.unpack_from("<H", payload, size)[0]
-    if length != BODY_LENGTH or hashlib.sha256(payload[start:end]).hexdigest() != BODY_SHA256:
+    if length != body_length or hashlib.sha256(payload[start:end]).hexdigest() not in hashes:
         raise ValueError("unexpected v155 Create Room setter bytecode")
+    if length + len(prefix) > 0xFFFF:
+        raise ValueError("Create Room setter prefix too large")
     return payload[:size] + struct.pack("<H", length + len(prefix)) + prefix + payload[start:]
+
+
+def top_level_functions(code):
+    """Offsets of top-level DefineFunction and DefineFunction2 actions; refuses top-level branches, which a longer
+    function body would break."""
+    p, found = 0, []
+    while p < len(code):
+        op = code[p]
+        if op < 0x80:
+            p += 1
+            continue
+        end = p + 3 + struct.unpack_from("<H", code, p + 1)[0]
+        if op in (0x8E, 0x9B):
+            found.append(p)
+            end += struct.unpack_from("<H", code, end - 2)[0]
+        elif op in (0x99, 0x9D, 0x94, 0x8F):
+            raise ValueError("unexpected top-level branch in Create Room actions")
+        p = end
+    if p != len(code):
+        raise ValueError("Create Room actions do not parse")
+    return found
+
+
+SETTERS = ((SETTER, ARRAY, LABELS, BODY_SHA256S, BODY_LENGTH),
+           (MAP_SETTER, MAP_ARRAY, MAP_LABELS, MAP_BODY_SHA256S, BODY_LENGTH),
+           (SUB_SETTER, SUB_ARRAY, LABELS, SUB_BODY_SHA256S, SUB_BODY_LENGTH))
 
 
 def patch_package(raw):
@@ -108,8 +184,13 @@ def patch_package(raw):
     export, payload, length, start, count = candidates[0]
     movie = payload[start:start + count]
     tag, body, end, long_form = setter_tag(movie)
-    prefix = setter_prefix()
-    replaced = extend_setter(movie[body:end], prefix)
+    replaced = movie[body:end]
+    tops = top_level_functions(replaced)
+    for setter, array, labels, hashes, size in SETTERS:
+        if replaced.count(setter) != 1 or replaced.index(setter) not in tops:
+            raise ValueError("expected one top-level v155 Create Room setter")
+        replaced = extend_setter(replaced, setter_prefix(array, labels), setter, hashes, size)
+        tops = top_level_functions(replaced)
     updated = movie[:tag] + gfx.tag_bytes(12, replaced, long_form) + movie[end:]
     updated = updated[:4] + struct.pack("<I", len(updated)) + updated[8:]
     value = struct.pack("<iii", len(updated) + 4, 0, len(updated))

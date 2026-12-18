@@ -106,6 +106,10 @@ def read_glossary(root):
             for k, v in d.items():
                 if isinstance(v, str):
                     gl.setdefault(k, v)
+    # The map/mode table is the one source for map names, so loading screens match the lobby.
+    table = json.load(open(os.path.join(root, "translations", "v155", "maps-modes.json"), encoding="utf-8"))
+    gl.update(table["maps"])
+    gl.update(table["modes"])
     return gl
 
 

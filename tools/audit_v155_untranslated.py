@@ -587,7 +587,7 @@ def create_room_counts(rel, text):
         counts["help descriptions"] = sum(bool(ini.HAN.search(source))
                                           for _, _, _, _, source in create_room.help_spans(text))
     if rel == create_room.ENGINE:
-        counts["MatchTypeName (eight PvE modes)"] = sum(
+        counts["MatchTypeName (Create Room modes)"] = sum(
             section == "UTGame.TGOnlineLogic" and key == "+TGMatchTypeMappings"
             and field == "MatchTypeName" and source in create_room_gfx.LABELS
             for _, section, key, field, _, source in config_fields(text))

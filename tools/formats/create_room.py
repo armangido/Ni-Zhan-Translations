@@ -21,11 +21,21 @@ DIFFICULTIES = {
 CAPTIONS = {
     (ENGINE, "UTGame.TGOnlineLogic", "TGPlayerCountMappings", "PlayerCounts"):
         {f"{i}人": str(i) for i in (*range(2, 33, 2), 250)},
+    # New Room spectator-count dropdown, same "N人" captions.
+    (ENGINE, "UTGame.TGOnlineLogic", "TGObserverCountMappings", "PlayerCounts"):
+        {f"{i}人": str(i) for i in range(2, 15, 2)},
     (ENGINE, "UTGame.TGOnlineLogic", "TGPVESubModeTypeMappings", "SubModeTypeNames"):
         DIFFICULTIES,
     (COMMON, "UTGame.TGOnlineLocalPlayerData", "TGMatchWorldMappings", "ModeTypeNameArray"):
         {"竞技模式": "PvP", "闯关模式": "PvE", "对抗模式": "Versus"},
 }
+# Further caption arrays live in overrides/create-room-captions.json, which holds their text.
+CAPTION_FILE = Path(__file__).resolve().parents[2] / "overrides/create-room-captions.json"
+for _row in json.loads(CAPTION_FILE.read_text(encoding="utf-8")):
+    _scope = (_row["file"], _row["section"], _row["key"], _row["field"])
+    if _scope in CAPTIONS or not isinstance(_row["labels"], dict):
+        raise ValueError("invalid Create Room caption row")
+    CAPTIONS[_scope] = dict(_row["labels"])
 
 QUOTED = r'"[^"\\\r\n]*"'
 LIST = rf"{QUOTED}(?:[ \t]*,[ \t]*{QUOTED})*"
@@ -84,18 +94,27 @@ def replace(rel, text):
 
 HELP_FILE = "Localization/CHT/UTGameUI.cht"
 HELP_SECTION = "TGMatchTypeIntructions"
-HELP_ENTRY = re.compile(r"[ \t]*(\d+Type|ContainedType[12])[ \t]*=[ \t]*(.+?)[ \t]*")
+# Mode help (\d+Type), the default room name each mode fills in (\d+DefaultName) and the PvP
+# sub-type names the New Room dialog lists (\d+PVPSubModeName). These keys start with a digit,
+# so the generic INI reader skips them.
+HELP_KEYS = {
+    HELP_SECTION: r"\d+Type|\d+DefaultName|ContainedType[12]",
+    "TGRoomTips": r"\d+PVPSubModeName",
+}
+HELP_KEY = "|".join(HELP_KEYS.values())
+HELP_ENTRIES = {section: re.compile(rf"[ \t]*({key})[ \t]*=[ \t]*(.+?)[ \t]*")
+                for section, key in HELP_KEYS.items()}
 
 
 def help_spans(text):
-    """Yield numeric mode-ID help values with formatting whitespace excluded."""
+    """Yield numeric mode-ID help, default room-name and sub-type values with formatting whitespace excluded."""
     section = ""
     for index, line in enumerate(text.splitlines()):
         header = ini.SECTION.fullmatch(line)
         if header:
             section = header[1]
-        elif section == HELP_SECTION:
-            entry = HELP_ENTRY.fullmatch(line)
+        elif section in HELP_ENTRIES:
+            entry = HELP_ENTRIES[section].fullmatch(line)
             if entry:
                 yield index, entry[1], entry.start(2), entry.end(2), entry[2]
 
@@ -104,7 +123,7 @@ def help_spans(text):
 def help_translations():
     path = Path(__file__).resolve().parents[2] / "overrides/create-room-help.json"
     table = json.loads(path.read_text(encoding="utf-8"))
-    if any(not re.fullmatch(r"\d+Type|ContainedType[12]", key) or not re.fullmatch(r"[0-9a-f]{64}", row["source_sha256"])
+    if any(not re.fullmatch(HELP_KEY, key) or not re.fullmatch(r"[0-9a-f]{64}", row["source_sha256"])
            for key, row in table.items()):
         raise ValueError("invalid Create Room help translation")
     return table

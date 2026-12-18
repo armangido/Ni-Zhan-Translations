@@ -66,7 +66,9 @@ def patch_package(raw, translate):
         payload = bytes(raw[e["offset"]:e["offset"] + e["size"]])
         if not any(m in payload for m in MAGICS):
             continue
-        new, edits, notes = patch_payload(payload, translate)
+        # A movie may carry its own short labels (overrides/ui-movie-short.json).
+        movie_translate = translate.for_movie(e["name"]) if hasattr(translate, "for_movie") else translate
+        new, edits, notes = patch_payload(payload, movie_translate)
         for n in notes:
             report["notes"].append({"export": e["name"], "note": n})
         done = [d for ed in edits for d in ed.done]
