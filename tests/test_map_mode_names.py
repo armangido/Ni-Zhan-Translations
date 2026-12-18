@@ -67,6 +67,14 @@ class MapModeNameTests(unittest.TestCase):
                  if e.get("zh") in NAMES and e["zh"] not in LOADING_ART_EXCEPTIONS and e["title"] != NAMES[e["zh"]]]
         self.assertEqual(wrong, [])
 
+    def test_short_labels_live_in_the_table_not_the_script(self):
+        short = TABLE["short_labels"]["labels"]
+        self.assertTrue(set(short) <= set(TABLE["modes"]))
+        for source, label in short.items():
+            self.assertNotEqual(label, TABLE["modes"][source], source)
+        script = (ROOT / "tools" / "create_room_gfx.py").read_text("utf-8")
+        self.assertIsNone(re.search(r"[\u4e00-\u9fff]", script))
+
     def test_create_room_labels_follow_the_table(self):
         for source, english in TABLE["modes"].items():
             with self.subTest(source=source):

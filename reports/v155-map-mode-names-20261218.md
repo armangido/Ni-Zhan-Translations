@@ -28,7 +28,7 @@ updated for the renamed pairs only.
 
 `tools/create_room_gfx.py` now builds its labels from the table instead of the old 8-mode list, so all
 modes in the Create Room dropdown show English. Names longer than the box get a short label
-(`SHORT`, about 6.5 em), for example 无尽塔防 Endless TD, 猎场番外篇 Hunt Bonus, 变异战 Mutation.
+(`short_labels` in `translations/v155/maps-modes.json`, about 6.5 em; used by this list only), for example 无尽塔防 Endless TD, 猎场番外篇 Hunt Bonus, 变异战 Mutation.
 
 ## Fields kept Chinese on purpose
 

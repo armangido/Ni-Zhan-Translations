@@ -17,6 +17,37 @@
   "ItemDatas ItemName": "Held in reports/v155-remaining-holds-20261209.md.",
   "SeasonSystemMainMenuMaps MainMenuName": "Consumer not traced yet; kept Chinese until shown to be display-only."
  },
+ "short_labels": {
+  "about": "Short labels for the New Room mode dropdown only (box is about 6.5 em wide). Modes not listed show their full name from modes. Not applied anywhere else in the UI.",
+  "labels": {
+   "123木头人": "123 Freeze",
+   "新爆破": "New Defusal",
+   "新猎魔乐园": "Demon Hunt+",
+   "超级团队": "Large TDM",
+   "疯狂团队战": "Crazy TDM",
+   "无尽塔防": "Endless TD",
+   "机甲团队战": "Mech TDM",
+   "僵尸塔防": "Zombie TD",
+   "新团竞": "New TDM",
+   "欢乐水球": "Water Balloon",
+   "异变猎场": "Mutated Hunt",
+   "32人变异": "32P Mutation",
+   "16人变异": "16P Mutation",
+   "激斗塔防": "TD Duel",
+   "无限重生": "Inf. Respawn",
+   "猎场番外篇": "Hunt Bonus",
+   "绿茵激斗": "Soccer",
+   "团队战": "Team DM",
+   "变异狂潮": "Mut. Frenzy",
+   "特殊战": "Special Wpn",
+   "铁甲护卫": "Escort",
+   "钢铁战士": "Steel Warrior",
+   "英雄对决": "Hero Duel",
+   "机甲对战": "Mech Duel",
+   "塔防战": "Tower Def.",
+   "变异战": "Mutation"
+  }
+ },
  "modes": {
   "123木头人": "123 Red Light, Green Light",
   "16人变异": "16-Player Mutation",

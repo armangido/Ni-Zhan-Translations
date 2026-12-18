@@ -14,44 +14,19 @@ PATH = "CookedPC/UI/CreateRoom.upk"
 # CreateRoom.upk alone leaves the list the player sees in Chinese (owner test 2026-12-18).
 PATHS = (PATH, "CookedPC/UI/TGUI_Movies_NewUI.upk", "CookedPC/UI/TGUI_Movies.upk")
 # Mode names come from translations/v155/maps-modes.json, the one map/mode table. The dropdown
-# box is ~6.5 em wide, so names wider than that get a short label here; the rest show in full.
+# box is ~6.5 em wide, so the table's short_labels give the wider names a short label for this
+# list; the rest show in full. This file holds no translation text.
 # Cases are keyed by both the Chinese and the table English, because MatchTypeName may arrive
 # either way depending on whether the INI translation is installed.
 MODE_TABLE = Path(__file__).resolve().parents[1] / "translations" / "v155" / "maps-modes.json"
-SHORT = {
-    "123木头人": "123 Freeze",
-    "新爆破": "New Defusal",
-    "新猎魔乐园": "Demon Hunt+",
-    "超级团队": "Large TDM",
-    "疯狂团队战": "Crazy TDM",
-    "无尽塔防": "Endless TD",
-    "机甲团队战": "Mech TDM",
-    "僵尸塔防": "Zombie TD",
-    "新团竞": "New TDM",
-    "欢乐水球": "Water Balloon",
-    "异变猎场": "Mutated Hunt",
-    "32人变异": "32P Mutation",
-    "16人变异": "16P Mutation",
-    "激斗塔防": "TD Duel",
-    "无限重生": "Inf. Respawn",
-    "猎场番外篇": "Hunt Bonus",
-    "绿茵激斗": "Soccer",
-    "团队战": "Team DM",
-    "变异狂潮": "Mut. Frenzy",
-    "特殊战": "Special Wpn",
-    "铁甲护卫": "Escort",
-    "钢铁战士": "Steel Warrior",
-    "英雄对决": "Hero Duel",
-    "机甲对战": "Mech Duel",
-    "塔防战": "Tower Def.",
-    "变异战": "Mutation",
-}
 
 
 def mode_labels():
+    table = json.loads(MODE_TABLE.read_text("utf-8"))
+    short = table["short_labels"]["labels"]
     labels = {}
-    for source, english in json.loads(MODE_TABLE.read_text("utf-8"))["modes"].items():
-        label = SHORT.get(source, english)
+    for source, english in table["modes"].items():
+        label = short.get(source, english)
         labels[source] = label
         if english != label:
             labels[english] = label
