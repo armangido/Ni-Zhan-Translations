@@ -22,6 +22,7 @@ class CreateRoomTests(unittest.TestCase):
     def test_only_proven_caption_arrays_are_admitted(self):
         self.assertEqual({scope[1:] for scope in room.CAPTIONS}, {
             ("UTGame.TGOnlineLogic", "TGPlayerCountMappings", "PlayerCounts"),
+            ("UTGame.TGOnlineLogic", "TGObserverCountMappings", "PlayerCounts"),
             ("UTGame.TGOnlineLogic", "TGPVESubModeTypeMappings", "SubModeTypeNames"),
             ("UTGame.TGOnlineLocalPlayerData", "TGMatchWorldMappings", "ModeTypeNameArray"),
         })
@@ -42,7 +43,7 @@ class CreateRoomTests(unittest.TestCase):
         self.assertEqual(room.replace("Config/Other.ini", original), (original, 0))
 
     def test_labels_preserve_numbers_and_fit_budget(self):
-        for pair in (*room.CAPTIONS.values(), gfx.LABELS):
+        for pair in (*room.CAPTIONS.values(), gfx.LABELS, gfx.MAP_LABELS):
             for source, english in pair.items():
                 with self.subTest(source=source):
                     self.assertTrue(ini.valid(source, english))

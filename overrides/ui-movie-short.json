@@ -1,0 +1,15 @@
+{
+  "about": "Short labels that apply inside one movie only, keyed by the movie's export name (in every package that holds it). For a word whose usual English is right elsewhere but runs past a narrower box in this movie.",
+  "movies": {
+    "GeneralPlayerList": {
+      "军衔": "Lvl",
+      "操作": "Menu"
+    },
+    "Background_New": {
+      "活动": "Evts"
+    },
+    "ChannelList": {
+      "活动": "Evts"
+    }
+  }
+}

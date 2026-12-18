@@ -254,5 +254,77 @@
   "269Type": {
     "source_sha256": "969a384948307a1c6245096855eb0b2d8020c421940eada35aef295cf7c66cfc",
     "english": "Enter the boundless chaos and challenge the strongest boss!"
+  },
+  "4097DefaultName": {
+    "source_sha256": "d1a45443d231e202d0dd7747bd37325f7d4cdc68242fdb724b20058642e1c8e0",
+    "english": "Assault! Demolition! Team Glory!"
+  },
+  "4103DefaultName": {
+    "source_sha256": "082b43fe591e5f65a6cff36b933a19cd32dc55ea5235de1535a87b63a024f1b6",
+    "english": "Life-and-Death Chase!"
+  },
+  "513DefaultName": {
+    "source_sha256": "1a1f8bcf67b01c72526fb6f91b0daf7f940ec3b4c37a33e4ea9555232b202652",
+    "english": "Mechs on the Rampage!"
+  },
+  "514DefaultName": {
+    "source_sha256": "1a1f8bcf67b01c72526fb6f91b0daf7f940ec3b4c37a33e4ea9555232b202652",
+    "english": "Mechs on the Rampage!"
+  },
+  "515DefaultName": {
+    "source_sha256": "96401c7599748cef6d4e5116d28633cee7765658fda1a5d5962d7173485094fe",
+    "english": "Iron Resolve, Heavy Assault!"
+  },
+  "516DefaultName": {
+    "source_sha256": "b59b2c15348ad1644cbde7918bb09b05b268bb2f3512b0bbb40b30d01fd6eeac",
+    "english": "The Ghost King Strikes!"
+  },
+  "517DefaultName": {
+    "source_sha256": "660a5e3db038410eb935bc24b027403eab586d9463c38b5c67e364e67802bf9d",
+    "english": "Insane Heavy Firepower!"
+  },
+  "519DefaultName": {
+    "source_sha256": "0ef3e0dfd083749ee234d5158994fdd0a53c1e530ff9d89f02548b3c954eebe6",
+    "english": "Five Mechs, Ace vs Ace!"
+  },
+  "521DefaultName": {
+    "source_sha256": "831901ca42d208bf5166f4f02f4340a9bae2c8bc897c7a84087ba5e5bef2f938",
+    "english": "The Empress Arrives: Final Duel."
+  },
+  "8193DefaultName": {
+    "source_sha256": "090ef07b2f31d149bfd7748ed5d29abf21278a5097eede53e6a86604b807b1a1",
+    "english": "Rally and Defend! Survive!"
+  },
+  "8194DefaultName": {
+    "source_sha256": "08bcb3accc61cddf8a0ca5323fa12ffc0eb2d4a61f932c9ab7bd807b562b73b4",
+    "english": "Defend the Core Together!"
+  },
+  "8195DefaultName": {
+    "source_sha256": "ab46026511a14b45376207f8909c8475a4db35f57032729f8740f0fe99c79bd1",
+    "english": "Hunt Down Iron Mask!"
+  },
+  "8197DefaultName": {
+    "source_sha256": "afd4a0bef1423c02b222209f4e0827ae0b54099ce374fda61d8b7689538950be",
+    "english": "Traps Are the Key!"
+  },
+  "257DefaultName": {
+    "source_sha256": "507bbd93ecb1b05aa31a8ae9874701b042d6c185d8aad154a7b79f34b5a6e222",
+    "english": "Doomsday! Zombie Siege"
+  },
+  "258DefaultName": {
+    "source_sha256": "5d8522612ebfdc20f1bf2db77310149c1739ec66c88b02d6652f5c78bcf1de0e",
+    "english": "Hunt Every Enemy"
+  },
+  "259DefaultName": {
+    "source_sha256": "3ba72a818d99984454f9580d5959f148d0855a50d60500f3ee9dc9309b89ab00",
+    "english": "Stay Alive, Avoid Zombies!"
+  },
+  "262DefaultName": {
+    "source_sha256": "5d8522612ebfdc20f1bf2db77310149c1739ec66c88b02d6652f5c78bcf1de0e",
+    "english": "Hunt Every Enemy"
+  },
+  "545DefaultName": {
+    "source_sha256": "482c248403e5bea4b6d7ad1ed2cb5d80cd8ff9f61c628353c2c0ae326e9edf36",
+    "english": "Humans VS Mechs"
   }
 }

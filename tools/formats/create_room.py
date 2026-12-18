@@ -21,6 +21,9 @@ DIFFICULTIES = {
 CAPTIONS = {
     (ENGINE, "UTGame.TGOnlineLogic", "TGPlayerCountMappings", "PlayerCounts"):
         {f"{i}人": str(i) for i in (*range(2, 33, 2), 250)},
+    # New Room spectator-count dropdown, same "N人" captions.
+    (ENGINE, "UTGame.TGOnlineLogic", "TGObserverCountMappings", "PlayerCounts"):
+        {f"{i}人": str(i) for i in range(2, 15, 2)},
     (ENGINE, "UTGame.TGOnlineLogic", "TGPVESubModeTypeMappings", "SubModeTypeNames"):
         DIFFICULTIES,
     (COMMON, "UTGame.TGOnlineLocalPlayerData", "TGMatchWorldMappings", "ModeTypeNameArray"):
@@ -84,11 +87,14 @@ def replace(rel, text):
 
 HELP_FILE = "Localization/CHT/UTGameUI.cht"
 HELP_SECTION = "TGMatchTypeIntructions"
-HELP_ENTRY = re.compile(r"[ \t]*(\d+Type|ContainedType[12])[ \t]*=[ \t]*(.+?)[ \t]*")
+# Mode help (\d+Type) and the default room name each mode fills in (\d+DefaultName). These
+# keys start with a digit, so the generic INI reader skips them.
+HELP_KEY = r"\d+Type|\d+DefaultName|ContainedType[12]"
+HELP_ENTRY = re.compile(rf"[ \t]*({HELP_KEY})[ \t]*=[ \t]*(.+?)[ \t]*")
 
 
 def help_spans(text):
-    """Yield numeric mode-ID help values with formatting whitespace excluded."""
+    """Yield numeric mode-ID help and default room-name values with formatting whitespace excluded."""
     section = ""
     for index, line in enumerate(text.splitlines()):
         header = ini.SECTION.fullmatch(line)
@@ -104,7 +110,7 @@ def help_spans(text):
 def help_translations():
     path = Path(__file__).resolve().parents[2] / "overrides/create-room-help.json"
     table = json.loads(path.read_text(encoding="utf-8"))
-    if any(not re.fullmatch(r"\d+Type|ContainedType[12]", key) or not re.fullmatch(r"[0-9a-f]{64}", row["source_sha256"])
+    if any(not re.fullmatch(HELP_KEY, key) or not re.fullmatch(r"[0-9a-f]{64}", row["source_sha256"])
            for key, row in table.items()):
         raise ValueError("invalid Create Room help translation")
     return table

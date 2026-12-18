@@ -64,3 +64,10 @@ research menu Name.
 The New Room movie ships in three packages: `CookedPC/UI/CreateRoom.upk`, `CookedPC/UI/TGUI_Movies_NewUI.upk` (1920x1080, preloaded by the lobby per `DefaultLobbyPreloadPackages.ini`) and `CookedPC/UI/TGUI_Movies.upk` (old 1024x768 UI). The display patch was only applied to `CreateRoom.upk`, so the list the player sees did not change. `create_room_gfx.PATHS` now covers all three. `TGUI_Movies.upk` carries the same `SetMatchTypeData` setter with different constant-pool indexes (identical disassembly), so its body hash is accepted as a second guard value. A read-only `ui_install.plan()` against the v155 install plans all three with the prefix and no skips.
 
 v154 translated these names by editing `MatchTypeName` in `DefaultEngine.ini` (`archive/v154/patches/Config/DefaultEngine.ini/v82.json`). v155 keeps that field Chinese because the scripts look modes up by those Chinese names, so the display-only patch is used instead.
+
+## Round 3: map list, room names, overflow, lobby labels
+
+- New Room map list (SetMapData) is now translated in all three copies of the dialog, the same way as the mode list. Names and short labels live in `translations/v155/maps-modes.json` (`short_labels.maps`); the patch script holds no translation text.
+- Default room names (`<n>DefaultName` in UTGameUI) are translated through `overrides/create-room-help.json`, keyed by the source text's SHA-256. Spectator counts drop the 人 suffix.
+- Overflowing captions are shortened in `overrides/ui-short.json`. Labels that need a different short form in one movie only go in the new `overrides/ui-movie-short.json` (friends list Lvl/Menu, lobby Evts).
+- The lobby event banner titles and the "loading" banners are images, not text; they are not translatable through text data.

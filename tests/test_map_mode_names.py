@@ -68,7 +68,7 @@ class MapModeNameTests(unittest.TestCase):
         self.assertEqual(wrong, [])
 
     def test_short_labels_live_in_the_table_not_the_script(self):
-        short = TABLE["short_labels"]["labels"]
+        short = TABLE["short_labels"]["modes"]
         self.assertTrue(set(short) <= set(TABLE["modes"]))
         for source, label in short.items():
             self.assertNotEqual(label, TABLE["modes"][source], source)
