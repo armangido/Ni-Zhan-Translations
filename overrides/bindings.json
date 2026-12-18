@@ -318,5 +318,29 @@
     "occurrence": 1,
     "section": "GfxMovie_CreateRoom_New",
     "source": "0人"
+  },
+  {
+    "english": "pc",
+    "file": "Localization/CHT/utgame.cht",
+    "key": "UnitName_Num",
+    "occurrence": 1,
+    "section": "TGOnlineShopData",
+    "source": "个"
+  },
+  {
+    "english": "d",
+    "file": "Localization/CHT/utgame.cht",
+    "key": "UnitName_Day",
+    "occurrence": 1,
+    "section": "TGOnlineShopData",
+    "source": "天"
+  },
+  {
+    "english": "h",
+    "file": "Localization/CHT/utgame.cht",
+    "key": "UnitName_Hour",
+    "occurrence": 1,
+    "section": "TGOnlineShopData",
+    "source": "小时"
   }
 ]
