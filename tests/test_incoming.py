@@ -46,6 +46,17 @@ class IncomingTests(unittest.TestCase):
             self.assertIn("Other=New word",out); self.assertIn('Name="名字",Id=1',out); self.assertIn('Name="Name2",Id=2',out)
             self.assertEqual(tr.load(d/"o/staged-manifest.json")["files"]["Config/A.ini"]["changes"],3)
             self.assertEqual((root/"Config/A.ini").read_text(encoding="utf-8"),GAME["Config/A.ini"])
+    def test_prefixed_array_keys(self):
+        text=('[UTGame.TGOnlineLogic]\r\n'
+              '+TGMapMappings = (MapIndex = 1,MapName = "樱之都", MapId = 387)\r\n'
+              'TGMapMappings=(MapName="樱之都")\r\n'
+              '+TGMapMappings = (MapIndex = 2,MapName = "樱之谷", MapId = 388)\r\n')
+        e=lambda key,occ,src,eng: dict(file="Config/E.ini",section="UTGame.TGOnlineLogic",key=key,occurrence=occ,field="MapName",source=src,english=eng)
+        out,n=incoming.apply_fields("Config/E.ini",text,[e("+TGMapMappings",2,"樱之谷","Sakura Valley"),e("+TGMapMappings",1,"樱之都","Sakura Capital")])
+        self.assertEqual(n,2)
+        self.assertIn('MapName = "Sakura Capital", MapId = 387',out)
+        self.assertIn('MapName = "Sakura Valley", MapId = 388',out)
+        self.assertIn('TGMapMappings=(MapName="樱之都")',out)  # unprefixed key is counted separately
     def test_validation(self):
         base={"file":"f","section":"s","key":"k","source":"取消 %d","english":"Cancel %d"}
         incoming.validate(doc([base]),"v999")

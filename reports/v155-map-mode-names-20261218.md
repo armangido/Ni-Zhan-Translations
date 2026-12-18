@@ -1,0 +1,60 @@
+# v155 map and mode names (2026-12-18)
+
+Goal: every map and mode name has one English name, used the same way everywhere.
+
+## The table
+
+`translations/v155/maps-modes.json` holds 59 mode names and 336 map names, one English name each,
+keyed by the Chinese source text. `tests/test_map_mode_names.py` keeps it one-to-one and checks that
+every whole-name entry in `glossary/`, `overrides/` and `translations/v155/incoming/` (except the
+deliberately short `overrides/ui-short.json` and the generic word 普通) and every loading-screen title
+uses it.
+
+How names were picked:
+
+- Official Assault Fire names first, where the corrected Assault Fire loading art has them
+  (`loading-screens.json` entries with source `assault-fire-art-corrected`), for example
+  吊桥 Aztec, 光电厂 Refinery, 码头 Silent Dock, 变异地带 Virus Zone, 魔都惊魂 Horror City.
+- Otherwise the name the repo already used most, then a plain readable translation.
+- Exceptions: 训练场 stays Training Ground (also the lobby button; the art says Tutorial);
+  樱都庆典 is Sakura Festival and 诡境地宫 is Haunted Palace, to fit the 22-character
+  loading-title budget; 变异战 keeps the reviewed Mutation Mode.
+
+Existing whole-name entries were updated to the table (about 140 lines). Reviewed records that pin
+the English (`reports/v155-new-mapping-provenance.json`, `reports/label-overflow-v155.json`) were
+updated for the renamed pairs only.
+
+## New Room mode list
+
+`tools/create_room_gfx.py` now builds its labels from the table instead of the old 8-mode list, so all
+modes in the Create Room dropdown show English. Names longer than the box get a short label
+(`SHORT`, about 6.5 em), for example 无尽塔防 Endless TD, 猎场番外篇 Hunt Bonus, 变异战 Mutation.
+
+## Fields kept Chinese on purpose
+
+Some INI fields are read by game code as lookup keys. Translating them in the INI could break
+matchmaking or map logic, so `translations/v155/incoming/maps-modes-20261218.json` leaves them alone
+(listed in `held_fields` and tested):
+
+| Field | Evidence |
+| --- | --- |
+| DefaultEngine `+TGMatchTypeMappings` MatchTypeName | TGameGfxUI `FindModeNameIndex` searches names from `GetQuickGameModeNames` and is called with Chinese literals (个人战, 团队战, 爆破战, 保卫战, 生存战) |
+| DefaultEngine `+TGMapMappings` MapName | Script compares and assigns Chinese literals (`MapName == "祭坛"`, `MapName = "异变樱之都"`, `CurMapType = "时光流金"`); held in v155-remaining-holds-20261209 |
+| DefaultGame `+GameMapSettings` NickName, DefaultEngine `+MapFpsBindArray` MapName | Possible runtime map keys; held in v155-remaining-holds-20261209 |
+| RMEL_BossName, ItemDatas ItemName | Held in v155-remaining-holds-20261209 |
+| `+PMLoadingTexSettings` NickName, SeasonSystemMainMenuMaps MainMenuName | Consumer not traced yet |
+
+The batch translates the fields shown as display text only: `+LoadingTexSettings` NickName (385),
+SeasonBookConfig MapName (looked up by MapId, set with `SetString("MapName")`), first-win box MapName
+(already translated by the repo's first-win map overrides),
+achievement ClassifyName, adventure StatusName, DefaultUI mode-list ModeName and ModeTitle, and the
+research menu Name.
+
+## Follow-ups
+
+- Map names that come from `+TGMapMappings` MapName (the room map picker and room list) stay Chinese
+  until a display-side patch translates them where they are drawn, like the New Room mode labels.
+- Longer reviewed item and quest text that mentions a map or mode inside a sentence still uses the
+  wording it was reviewed with; those strings are pinned by review records and were left as reviewed.
+- 下水道 The Sewer and 码头 Silent Dock now overflow the catalog label budget where the old shorter
+  names fit; they are recorded in `reports/label-overflow-v155.json` with the other known overflows.

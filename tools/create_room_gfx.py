@@ -1,22 +1,60 @@
 """Translate the legacy Create Room mode list at its AVM1 display setter."""
 import hashlib
+import json
 import struct
+from pathlib import Path
 
 import gfx_writer as gfx
 import ui_package
 import upk_protected
 
 PATH = "CookedPC/UI/CreateRoom.upk"
-LABELS = {
-    "僵尸猎场": "Zombie Hunt",
-    "塔防战": "Tower Def.",
-    "僵尸秘境": "Zombie Realm",
-    "欢乐防线": "Fun Defense",
-    "猎场番外篇": "Hunt Extra",
-    "僵尸塔防": "Zombie TD",
+# Mode names come from translations/v155/maps-modes.json, the one map/mode table. The dropdown
+# box is ~6.5 em wide, so names wider than that get a short label here; the rest show in full.
+# Cases are keyed by both the Chinese and the table English, because MatchTypeName may arrive
+# either way depending on whether the INI translation is installed.
+MODE_TABLE = Path(__file__).resolve().parents[1] / "translations" / "v155" / "maps-modes.json"
+SHORT = {
+    "123木头人": "123 Freeze",
+    "新爆破": "New Defusal",
+    "新猎魔乐园": "Demon Hunt+",
+    "超级团队": "Large TDM",
+    "疯狂团队战": "Crazy TDM",
     "无尽塔防": "Endless TD",
-    "生存战": "Survival",
+    "机甲团队战": "Mech TDM",
+    "僵尸塔防": "Zombie TD",
+    "新团竞": "New TDM",
+    "欢乐水球": "Water Balloon",
+    "异变猎场": "Mutated Hunt",
+    "32人变异": "32P Mutation",
+    "16人变异": "16P Mutation",
+    "激斗塔防": "TD Duel",
+    "无限重生": "Inf. Respawn",
+    "猎场番外篇": "Hunt Bonus",
+    "绿茵激斗": "Soccer",
+    "团队战": "Team DM",
+    "变异狂潮": "Mut. Frenzy",
+    "特殊战": "Special Wpn",
+    "铁甲护卫": "Escort",
+    "钢铁战士": "Steel Warrior",
+    "英雄对决": "Hero Duel",
+    "机甲对战": "Mech Duel",
+    "塔防战": "Tower Def.",
+    "变异战": "Mutation",
 }
+
+
+def mode_labels():
+    labels = {}
+    for source, english in json.loads(MODE_TABLE.read_text("utf-8"))["modes"].items():
+        label = SHORT.get(source, english)
+        labels[source] = label
+        if english != label:
+            labels[english] = label
+    return labels
+
+
+LABELS = mode_labels()
 SETTER = b"\x8e\x18\x00SetMatchTypeData\x00\x00\x00\x07\x2a\x00"
 BODY_LENGTH = 341
 BODY_SHA256 = "33a4f4199009fe37df85c24af9e47cf57947023fe127fa7b6309a2c145cd7001"

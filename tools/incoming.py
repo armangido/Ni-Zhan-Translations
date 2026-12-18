@@ -11,6 +11,9 @@ replaces only FieldName="source" inside that record's value.
 import re
 from formats import ini, catalog
 
+# UE3 array lines may start with +, - or . (e.g. +TGMapMappings=(...)); the key keeps
+# that prefix, so occurrences of "+Key" and "Key" are counted separately.
+FIELD_KEY = re.compile(r"[ \t]*([.+-]?[A-Za-z_][\w.\[\]()+-]*)[ \t]*=")
 KEYS = {"file", "section", "key", "occurrence", "source", "english", "note", "field"}
 
 
@@ -97,10 +100,10 @@ def apply_fields(rel, text, entries):
         if m:
             section = m.group(1)
             continue
-        m = ini.ENTRY.fullmatch(body)
+        m = FIELD_KEY.match(body)
         if not m:
             continue
-        key = m.group(1).split("=", 1)[0].strip()
+        key = m.group(1)
         counts[(section, key)] = counts.get((section, key), 0) + 1
         for e in wanted.get((section, key, counts[(section, key)]), ()):
             pat = re.compile(r'(\b' + re.escape(e["field"]) + r'\s*=\s*")' + re.escape(e["source"]) + '"')
