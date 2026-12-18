@@ -2,6 +2,7 @@
 
 # Ni Zhan English translations
 
+Mostly AI translated and coded, so there might be inaccuracy in translations
 A version-independent, exact-source Chinese-to-English translation repository. Original v154 mappings, patch records and historical documentation are preserved in archive/v154; the annotated v154-final tag preserves the original tools and entire repository state.
 
 ## Data layout
