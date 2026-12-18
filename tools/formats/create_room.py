@@ -29,13 +29,17 @@ CAPTIONS = {
     (COMMON, "UTGame.TGOnlineLocalPlayerData", "TGMatchWorldMappings", "ModeTypeNameArray"):
         {"竞技模式": "PvP", "闯关模式": "PvE", "对抗模式": "Versus"},
 }
-# Further caption arrays live in overrides/create-room-captions.json, which holds their text.
-CAPTION_FILE = Path(__file__).resolve().parents[2] / "overrides/create-room-captions.json"
-for _row in json.loads(CAPTION_FILE.read_text(encoding="utf-8")):
-    _scope = (_row["file"], _row["section"], _row["key"], _row["field"])
-    if _scope in CAPTIONS or not isinstance(_row["labels"], dict):
-        raise ValueError("invalid Create Room caption row")
-    CAPTIONS[_scope] = dict(_row["labels"])
+# Further caption arrays live in data files, which hold their text: the Create Room lists in
+# overrides/create-room-captions.json and the Depot tabs in overrides/depot-captions.json.
+OVERRIDES = Path(__file__).resolve().parents[2] / "overrides"
+CAPTION_FILE = OVERRIDES / "create-room-captions.json"
+CAPTION_FILES = (CAPTION_FILE, OVERRIDES / "depot-captions.json")
+for _file in CAPTION_FILES:
+    for _row in json.loads(_file.read_text(encoding="utf-8")):
+        _scope = (_row["file"], _row["section"], _row["key"], _row["field"])
+        if _scope in CAPTIONS or not isinstance(_row["labels"], dict):
+            raise ValueError("invalid caption row in " + _file.name)
+        CAPTIONS[_scope] = dict(_row["labels"])
 
 QUOTED = r'"[^"\\\r\n]*"'
 LIST = rf"{QUOTED}(?:[ \t]*,[ \t]*{QUOTED})*"
