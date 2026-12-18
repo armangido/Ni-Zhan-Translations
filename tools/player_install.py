@@ -255,7 +255,7 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, l
         for message in messages:
             say("Scoreboard: " + message)
         if count:
-            say("Scoreboard: translated PvE captions.")
+            say("Scoreboard: translated the scoreboard captions.")
     inc = incoming_mod.summary(incoming_mod.load_all(tr, version))
     tr.save(backup_root / STATE_NAME, {
         "schema": 1, "state": "installed", "version": version, "commit": repo_commit(),
@@ -390,7 +390,7 @@ def main(argv=None):
     p.add_argument("--verbose", action="store_true")
     p.add_argument("--no-ui", action="store_true", help="do not translate the gfx UI packages (button/tab labels)")
     p.add_argument("--no-loading", action="store_true", help="do not translate the map loading screens")
-    p.add_argument("--no-scoreboard", action="store_true", help="do not translate the PvE scoreboard texture")
+    p.add_argument("--no-scoreboard", action="store_true", help="do not translate the scoreboard textures (PvE and PvP Tab scoreboards)")
     a = p.parse_args(argv)
     no_loading = a.no_loading or bool(os.environ.get("NZQQ_NO_LOADING")) or (tr.ROOT / "no-loading.txt").exists()
     no_ui = a.no_ui or bool(os.environ.get("NZQQ_NO_UI")) or (tr.ROOT / "no-ui.txt").exists()
