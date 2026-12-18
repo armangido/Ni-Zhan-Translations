@@ -1,0 +1,102 @@
+[
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "TGAvatarTag1Array",
+    "field": "TagNameArray",
+    "labels": {
+      "武器": "Arms", "角色": "Chars", "道具": "Items", "百宝箱": "Chest",
+      "收藏": "Favs", "礼物": "Gifts", "皮肤": "Skins"
+    }
+  },
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "TGAvatarMenuArray",
+    "field": "MenuNameArray",
+    "labels": {
+      "武器": "Arms", "角色": "Chars", "道具": "Items", "百宝箱": "Chest",
+      "收藏": "Favs", "礼物": "Gifts", "皮肤": "Skins"
+    }
+  },
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "TGAvatarTag2Array",
+    "field": "TagNameArray",
+    "labels": {
+      "全部": "All",
+      "主武器": "Primary", "副武器": "Sidearm", "近身武器": "Melee", "投掷武器": "Throw",
+      "武器零件": "Parts", "升级武器": "Upgrade", "挂件": "Charms",
+      "角色": "Chars", "专属": "Unique", "饰品": "Gear",
+      "个性化": "Style", "宠物": "Pets", "伴生灵": "Spirits", "载具": "Rides",
+      "守护者": "Guard", "宝箱": "Crates", "功能": "Utility",
+      "说明": "Info", "闯关": "PvE",
+      "收到的礼物": "Received", "发送的礼物": "Sent"
+    }
+  },
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "TGAvatarSubMenuArray",
+    "field": "MenuNameArray",
+    "labels": {
+      "全部": "All",
+      "主武器": "Primary", "副武器": "Sidearm", "近身武器": "Melee", "投掷武器": "Throw",
+      "武器零件": "Parts", "升级武器": "Upgrade",
+      "角色": "Chars", "专属": "Unique", "头饰": "Head", "背饰": "Back", "手环": "Wrist", "戒指": "Rings",
+      "喷漆道具": "Sprays", "竞技类": "PvP", "闯关类": "PvE", "弹匣类": "Mags", "其他": "Other",
+      "活动道具": "Events", "宝箱": "Crates", "芯片": "Chips",
+      "收到的礼物": "Received", "发送的礼物": "Sent",
+      "说明": "Info", "闯关": "PvE"
+    }
+  },
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "TGAvatarTag3Array",
+    "field": "TagNameArray",
+    "labels": {
+      "主武器": "Primary", "步枪": "Rifles", "狙击枪": "Snipers", "机枪": "LMGs",
+      "冲锋枪": "SMGs", "霰弹枪": "Shotguns",
+      "投掷武器": "Throw", "高爆": "HE", "闪光": "Flash", "烟雾": "Smoke",
+      "角色": "Chars", "PVE": "PvE", "守卫者": "Defender", "突击者": "Attacker",
+      "专属": "Unique", "头部": "Head", "面部": "Face", "腰部": "Waist", "其它": "Other",
+      "饰品": "Gear", "头饰": "Headwear", "背饰": "Back", "手环": "Wrist", "戒指": "Rings",
+      "个性化": "Style", "角色边框": "Frames", "大厅背景": "Lobby BG", "脚步特效": "Footsteps",
+      "喷漆": "Sprays", "房间边框": "Room Frame", "动作舞蹈": "Emotes", "枪口特效": "Muzzle FX",
+      "功能": "Utility", "加成道具": "Boosts", "变异": "Mutation", "塔防": "Tower Def",
+      "猎场": "Zombie Hunt", "升级道具": "Upgrades", "芯片": "Chips", "契约": "Contracts",
+      "史诗镶嵌": "Epic Inlays", "活动道具": "Events", "碎片": "Shards"
+    }
+  },
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "WeaponThreeMenu",
+    "field": "MenuNameArray",
+    "labels": {
+      "主武器": "Primary", "步枪": "Rifles", "狙击枪": "Snipers", "机枪": "LMGs",
+      "冲锋枪": "SMGs", "霰弹枪": "Shotguns"
+    }
+  },
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "TGAvatarPVPMenuArray",
+    "field": "TagNameArray",
+    "labels": {
+      "全部": "All", "沙鹰": "Deagle", "匕首": "Dagger", "蝴蝶刀": "Butterfly",
+      "高爆雷": "HE", "闪光弹": "Flash", "烟雾弹": "Smoke"
+    }
+  },
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "TGAvatarAllPVPMenu",
+    "field": "TagNameArray",
+    "labels": {
+      "全部": "All"
+    }
+  }
+]

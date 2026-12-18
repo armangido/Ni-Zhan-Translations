@@ -587,4 +587,9 @@ Honest limits: UE3 headers are parsed best effort; compressed packages, packages
 `translations/v155/loading-screens.json` holds the English titles (`needs_review` maps are rejected: never built,
 never installed), `translations/v155/loading-style.json` the tuned style, and `versions/v155/loading-manifest.json`
 the original sha256 of every package the installer may patch. Players: see PLAYERS.md (`--no-loading` opts out).
+`player_install.py update` keeps the installed screens (does not uninstall/redraw the Loading part) when
+`loading_install.cache_key()` still matches the `loading_cache` saved in the install state: a hash of the titles,
+style, loading manifest, `loading_install.py` plus every tools module `loading_screens.py` imports (followed
+transitively), the fonts in use and the Pillow/FreeType version, together with the current hash of every package
+in the manifest.
 Fonts, art and generated packages are never committed.

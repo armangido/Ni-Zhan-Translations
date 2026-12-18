@@ -81,4 +81,11 @@ supported game version (otherwise it is skipped, for example after a game update
 and checked before it is installed. Some packages end up slightly larger than the original; the install output and
 the install state file list them. Originals are backed up and restored byte for byte by uninstall.bat.
 
+update.bat only draws the loading screens again when something about them changed: an English map name, the
+style, the drawing code, the fonts, the Pillow version or your game's map packages. Otherwise it keeps the screens
+already installed and says "The map loading screens have not changed since the last install, so they are kept".
+If one of the installed packages is missing or no longer what the last install wrote, they are drawn again. The
+first update after this change still draws them once, because older installs did not record what they were drawn
+from.
+
 To skip this part run `install.bat --no-loading` (or create an empty file `no-loading.txt` next to install.bat).
