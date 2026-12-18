@@ -84,7 +84,7 @@ def ui_files(game):
 
 def patch_ui_package(raw, translate, version, rel):
     new, report = ui_package.patch_package(raw, translate)
-    if version == "v155" and rel == create_room_gfx.PATH:
+    if version == "v155" and rel in create_room_gfx.PATHS:
         new = create_room_gfx.patch_package(new)
     return new, report
 

@@ -1,4 +1,5 @@
 import hashlib
+import json
 from pathlib import Path
 import shutil
 import sys
@@ -8,6 +9,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import create_room_gfx as gfx
+import ui_install
 from formats import create_room as room, ini
 import label_width
 import nzqq_f4_codec as codec
@@ -74,11 +76,27 @@ class CreateRoomTests(unittest.TestCase):
         self.assertEqual(ini.decode(codec.decode(encoded)), (updated, encoding, bom))
         self.assertEqual(edits, 1)
 
+    def test_every_shipped_new_room_movie_is_patched(self):
+        # The lobby preloads TGUI_Movies_NewUI, so CreateRoom.upk alone left the list Chinese.
+        self.assertEqual(set(gfx.PATHS), {"CookedPC/UI/CreateRoom.upk",
+                                          "CookedPC/UI/TGUI_Movies_NewUI.upk",
+                                          "CookedPC/UI/TGUI_Movies.upk"})
+        manifest = json.loads((Path(__file__).resolve().parents[1] / "versions" / "v155"
+                               / "ui-manifest.json").read_text(encoding="utf-8"))
+        self.assertTrue(set(gfx.PATHS) <= set(manifest["files"]))
+        self.assertEqual(len(gfx.BODY_SHA256S), 2)
+        with patch.object(ui_install.ui_package, "patch_package", lambda raw, translate: (raw, [])), \
+                patch.object(ui_install.create_room_gfx, "patch_package", lambda raw: raw + b"!"):
+            for rel in gfx.PATHS:
+                self.assertEqual(ui_install.patch_ui_package(b"x", None, "v155", rel)[0], b"x!", rel)
+            other = "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"
+            self.assertEqual(ui_install.patch_ui_package(b"x", None, "v155", other)[0], b"x")
+
     def test_display_prefix_preserves_existing_setter_and_rejects_drift(self):
         original = b"\x99\x02\x00\x00\x00"
         header = gfx.SETTER + len(original).to_bytes(2, "little")
         with patch.object(gfx, "BODY_LENGTH", len(original)), patch.object(
-                gfx, "BODY_SHA256", hashlib.sha256(original).hexdigest()):
+                gfx, "BODY_SHA256S", {hashlib.sha256(original).hexdigest()}):
             prefix = gfx.setter_prefix()
             result = gfx.extend_setter(header + original + b"trailer", prefix)
             self.assertEqual(result, gfx.SETTER + (len(original) + len(prefix)).to_bytes(2, "little")

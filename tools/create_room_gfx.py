@@ -9,6 +9,10 @@ import ui_package
 import upk_protected
 
 PATH = "CookedPC/UI/CreateRoom.upk"
+# The New Room dialog ships in three packages. The game's lobby preloads TGUI_Movies_NewUI
+# (DefaultLobbyPreloadPackages.ini) and the old 1024x768 UI keeps its own copy, so a patch to
+# CreateRoom.upk alone leaves the list the player sees in Chinese (owner test 2026-12-18).
+PATHS = (PATH, "CookedPC/UI/TGUI_Movies_NewUI.upk", "CookedPC/UI/TGUI_Movies.upk")
 # Mode names come from translations/v155/maps-modes.json, the one map/mode table. The dropdown
 # box is ~6.5 em wide, so names wider than that get a short label here; the rest show in full.
 # Cases are keyed by both the Chinese and the table English, because MatchTypeName may arrive
@@ -58,6 +62,8 @@ LABELS = mode_labels()
 SETTER = b"\x8e\x18\x00SetMatchTypeData\x00\x00\x00\x07\x2a\x00"
 BODY_LENGTH = 341
 BODY_SHA256 = "33a4f4199009fe37df85c24af9e47cf57947023fe127fa7b6309a2c145cd7001"
+# TGUI_Movies.upk holds the same setter with other constant-pool indexes (same disassembly).
+BODY_SHA256S = {BODY_SHA256, "49013fb3c09cd634eb6a71e27635e7c5565674272ffc2a8025726ad9afaa645f"}
 
 GET_VARIABLE = b"\x1c"
 SET_VARIABLE = b"\x1d"
@@ -134,7 +140,7 @@ def extend_setter(payload, prefix):
     start = size + 2
     end = start + BODY_LENGTH
     length = struct.unpack_from("<H", payload, size)[0]
-    if length != BODY_LENGTH or hashlib.sha256(payload[start:end]).hexdigest() != BODY_SHA256:
+    if length != BODY_LENGTH or hashlib.sha256(payload[start:end]).hexdigest() not in BODY_SHA256S:
         raise ValueError("unexpected v155 Create Room setter bytecode")
     return payload[:size] + struct.pack("<H", length + len(prefix)) + prefix + payload[start:]
 
