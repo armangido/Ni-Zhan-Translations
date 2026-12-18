@@ -38,9 +38,10 @@ DEPOT_MENUS = (
     'TGAvatarSubMenuArray = (nBindType= 15, MenuValueArray = (0,1),MenuNameArray =("说明","闯关"))\r\n'
     'WeaponThreeMenu = (MenuValueArray = (-1,0,1,2,3,4),MenuNameArray =("主武器","步枪","狙击枪","机枪","冲锋枪","霰弹枪"))\r\n'
 )
-# The item buttons hold "Equip" whole and cut "Renew", so a short label may be no wider than "Equip".
-BUTTON_BUDGET = label_width.width_units("Equip")
-BUTTONS = ("卸下", "续费", "删除", "比较", "展示", "幻化", "装备", "使用")
+# In game the card buttons show "Ext." whole but cut "Remove" after "Rem" and "Equip" after "Equi",
+# so a short label may be no wider than "Ext.".
+BUTTON_BUDGET = label_width.width_units("Ext.")
+BUTTONS = ("卸下", "解除", "续费", "删除", "比较", "展示", "幻化", "装备", "待装备", "使用")
 
 
 class DepotTabTests(unittest.TestCase):
@@ -88,6 +89,9 @@ class DepotButtonTests(unittest.TestCase):
     def test_short_buttons_stay_inside_the_depot(self):
         self.assertEqual(self.depot("续费"), "Ext.")
         self.assertEqual(self.depot("卸下"), "Off")
+        # The unequip button on weapon cards reads 解除, not 卸下.
+        self.assertEqual(self.depot("解除"), "Off")
+        self.assertEqual(self.depot("装备"), "Use")
         self.assertEqual(self.depot("删除"), "Del")
         # Other screens keep the full words.
         self.assertEqual(self.translate.for_movie("ShopRoom")("续费"), "Renew")
