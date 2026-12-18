@@ -81,6 +81,6 @@ The dialog's own movie text was already fully English; the remaining Chinese cam
 - Rule list: `TGRuleMappings` RuleNames in DefaultEngine, now a caption array whose text lives in the new `overrides/create-room-captions.json`. The rot-mode and football rule names (`KillScoreName`, `FootRuleName`) are bound in `overrides/bindings.json`.
 - Rule values and respawn: number plus a TGRoomTips unit with no space between (`16Rnd`, `10min`, `50kills`, `100pts`, `5goals`, `5s`). `ScoreRuleSuffixName` was "m", which read as minutes; it is now "pts".
 - Spectator default `DefaultObserverNumLoc` (0人) is now `0`.
-- Cut-off captions: 子类型 Subtype (the hyphen in Sub-type wrapped), 录像功能 Record, 己方战队房间 Clan Only, and the lobby top bar 全民排位 Ranked (90 px box at 20 px). These are per-movie entries in `overrides/ui-movie-short.json`.
+- Cut-off captions: 子类型 Subtype (the hyphen in Sub-type wrapped), 录像功能 Record, 己方战队房间 Clan Only, and the lobby top bar 全民排位 Open (90 px box at 20 px; the tab beside it already reads Ranked, owner screenshot 2026-12-18). These are per-movie entries in `overrides/ui-movie-short.json`.
 - Not text: the banner art (寒冬深入探索 and the others) and the "loading" banners are images.
 - Not changed: the long TGRoomTips HTML notices (PvE hero/purgatory entry requirements) and the room-list respawn words are not part of the New Room dialog.
