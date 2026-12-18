@@ -26,7 +26,8 @@ class CreateRoomTests(unittest.TestCase):
             ("UTGame.TGOnlineLogic", "TGPVESubModeTypeMappings", "SubModeTypeNames"),
             ("UTGame.TGOnlineLocalPlayerData", "TGMatchWorldMappings", "ModeTypeNameArray"),
             ("UTGame.TGOnlineLogic", "TGRuleMappings", "RuleNames"),
-        })
+        } | {(row["section"], row["key"], row["field"]) for row in json.loads(
+            (Path(room.__file__).resolve().parents[2] / "overrides/depot-captions.json").read_text("utf-8"))})
         original = (
             '[UTGame.TGOnlineLogic]\r\n'
             '+TGMatchTypeMappings=(MatchTypeName="僵尸猎场",MatchTypeId=260,Maps=(113))\r\n'

@@ -19,6 +19,23 @@
       "子类型": "Subtype",
       "录像功能": "Record",
       "己方战队房间": "Clan Only"
+    },
+    "AvatarRoom": {
+      "卸下": "Off",
+      "续费": "Ext.",
+      "删除": "Del",
+      "比较": "Vs",
+      "展示": "Show",
+      "幻化": "Look",
+      "期限:": "Time:",
+      "用途:": "Use:",
+      "不限": "Any",
+      "隐藏已装备": "Hide Equip",
+      "显示已装备": "Show Equip"
+    },
+    "AvatarEquipDetail": {
+      "隐藏全部详情": "Hide",
+      "展开全部详情": "Show"
     }
   }
 }
