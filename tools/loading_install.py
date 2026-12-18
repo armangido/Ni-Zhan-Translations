@@ -7,6 +7,8 @@ fail the read-back check are not listed).  A package whose sha256 differs (game 
 Needs Pillow and the Windows fonts (Times New Roman Bold, Arial Narrow); without them nothing is installed.
 """
 import argparse
+import ast
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -17,10 +19,103 @@ import transactions  # noqa: E402
 
 PART = "Loading"
 MAPS_DIR = "CookedPC/UI/Maps"
+TOOLS = Path(__file__).resolve().parent
+CACHE_SCHEMA = 1
 
 
 def manifest_path(version):
     return tr.ROOT / "versions" / version / "loading-manifest.json"
+
+
+# ---------- "are the installed screens still up to date?" (used by update.bat to skip the redraw) ----------
+
+def renderer_modules(start="loading_screens"):
+    """tools/*.py modules the drawing code is made of: `start` and everything it imports from tools/, followed
+    transitively (static imports only, read with ast, so Pillow is not needed).  nzqq_tr / transactions are not
+    reached from loading_screens: they only record the install, they never change a pixel."""
+    seen, todo = set(), [start]
+    while todo:
+        m = todo.pop()
+        p = TOOLS / (m + ".py")
+        if m in seen or not p.is_file():
+            continue
+        seen.add(m)
+        for node in ast.walk(ast.parse(p.read_text(encoding="utf-8"))):
+            if isinstance(node, ast.Import):
+                todo.extend(a.name.split(".")[0] for a in node.names)
+            elif isinstance(node, ast.ImportFrom) and node.module and not node.level:
+                todo.append(node.module.split(".")[0])
+    return sorted(seen)
+
+
+def _renderer_info():
+    try:
+        import PIL
+        from PIL import features
+        return "pillow %s freetype %s" % (PIL.__version__, features.version("freetype2"))
+    except Exception:  # noqa: BLE001 - only part of the fingerprint
+        return "no pillow"
+
+
+def input_digest(version, ls=None):
+    """sha256 over everything that decides how the screens are drawn: the English titles, the tuned style, the
+    loading manifest (original package hashes = game version), the drawing code, the fonts that would be used and
+    the Pillow/FreeType version.  None when it cannot be worked out (Pillow missing, no manifest): then the screens
+    are always drawn again.  `ls` is the loading_screens module (tests pass a stand-in)."""
+    mp = manifest_path(version)
+    if not mp.is_file():
+        return None
+    if ls is None:
+        try:
+            import loading_screens as ls
+        except ImportError:
+            return None
+    h = hashlib.sha256()
+
+    def add(label, data):
+        h.update(label.encode("utf-8") + b"\0" + data + b"\0")
+
+    def add_file(label, path):
+        p = Path(path)
+        add(label, p.read_bytes() if p.is_file() else b"<missing>")
+
+    add("schema", str(CACHE_SCHEMA).encode())
+    add("version", version.encode())
+    add_file("manifest", mp)
+    add_file("names", ls.NAMES)
+    add_file("style", ls.STYLE)
+    for m in ["loading_install"] + renderer_modules():
+        add_file("tools/%s.py" % m, TOOLS / (m + ".py"))
+    for label in ("TITLE_FONTS", "SUB_FONTS", "SMALL_FONTS"):
+        try:
+            f = ls._font(getattr(ls, label))
+            add_file("font %s %s" % (label, Path(f).name.lower()), f)
+        except FileNotFoundError:
+            add("font %s" % label, b"<missing>")
+    add("renderer", _renderer_info().encode())
+    return h.hexdigest()
+
+
+def disk_fingerprint(game, version):
+    """sha256 over the current hash of every package the manifest lists (missing files count too).  Any later
+    change to one of them (game update, repair, file deleted or replaced) changes the fingerprint."""
+    mp = manifest_path(version)
+    if not mp.is_file():
+        return None
+    h = hashlib.sha256()
+    for rel in sorted(tr.load(mp)["files"]):
+        p = tr.safe_path(game, rel)
+        h.update(rel.encode("utf-8") + b"\0" + (tr.filehash(p) if p.is_file() else "missing").encode() + b"\0")
+    return h.hexdigest()
+
+
+def cache_key(game, version, ls=None):
+    """{"inputs", "files"} describing the screens as they are now, or None when unknown."""
+    inputs = input_digest(version, ls)
+    if inputs is None:
+        return None
+    files = disk_fingerprint(game, version)
+    return None if files is None else {"schema": CACHE_SCHEMA, "inputs": inputs, "files": files}
 
 
 def _builder():

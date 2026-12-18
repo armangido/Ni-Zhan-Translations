@@ -33,7 +33,8 @@ def write_incoming(root, name, entries):
                                       encoding="utf-8")
 
 
-class PlayerInstallTests(unittest.TestCase):
+class ClientRepoCase(unittest.TestCase):
+    """A tiny repo + client (one TGame and one Engine F4 file); no tests of its own."""
     @classmethod
     def setUpClass(cls):
         cls.base = Path(tempfile.mkdtemp())
@@ -86,6 +87,8 @@ class PlayerInstallTests(unittest.TestCase):
     def text(self, base, rel):
         return codec.decode(( base / rel).read_bytes()).decode("utf-16")
 
+
+class PlayerInstallTests(ClientRepoCase):
     def test_unknown_client_version_refused(self):
         (self.tg / TG_REL).write_bytes(codec.encode(ini_bytes(("A", "完全不同"))))
         (self.en / EN_REL).write_bytes(codec.encode(ini_bytes(("Z", "不同"))))
