@@ -55,8 +55,10 @@ def make_manifest(game, version, log=print):
     return {"schema": 1, "version": version, "files": files}, rejected
 
 
-def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, *, manifest_file=None):
-    """-> (items for transactions.apply_plan, messages, summary).  Never raises for one bad package."""
+def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, *, manifest_file=None, progress=None):
+    """-> (items for transactions.apply_plan, messages, summary).  Never raises for one bad package.
+
+    progress, if given, is called as progress(done, total, note) instead of logging every 25 maps."""
     mp = manifest_path(version) if manifest_file is None else manifest_file
     summary = {"installed": [], "skipped": [], "grown": [], "warnings": []}
     if not mp.is_file():
@@ -80,7 +82,9 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
     items, msgs = [], list(summary["warnings"])
     todo = sorted(manifest["files"].items())
     for n, (rel, ref) in enumerate(todo, 1):
-        if n % 25 == 0:
+        if progress is not None:
+            progress(n - 1, len(todo), ref.get("map") or Path(rel).stem)
+        elif n % 25 == 0:
             log("  loading screens: %d / %d" % (n, len(todo)))
         path = tr.safe_path(game, rel)
         if not path.is_file():
@@ -104,13 +108,17 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
         summary["installed"].append(rel)
         if len(new) != len(raw):
             summary["grown"].append("%s (%d -> %d bytes)" % (rel, len(raw), len(new)))
+    if progress is not None:
+        progress(len(todo), len(todo), "saving" if items else "")
     for rel, why in summary["skipped"]:
         msgs.append("skipped %s: %s" % (rel, why))
     return items, msgs, summary
 
 
-def install(game, version, backup_root, apply=True, builder=None, check_fonts=True, log=print, *, manifest_file=None):
-    items, msgs, summary = plan(game, version, backup_root, builder, check_fonts, log, manifest_file=manifest_file)
+def install(game, version, backup_root, apply=True, builder=None, check_fonts=True, log=print, *, manifest_file=None,
+            progress=None):
+    items, msgs, summary = plan(game, version, backup_root, builder, check_fonts, log, manifest_file=manifest_file,
+                                progress=progress)
     if items:
         res = transactions.apply_plan(game, version, items, backup_root, tr, apply=apply)
         if not res["applied"]:

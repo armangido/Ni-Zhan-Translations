@@ -18,7 +18,12 @@ No game files are included here and **nothing is uploaded anywhere**.
 2. Double-click **install.bat**.
 3. It looks for the game in `D:\WeGameApps\逆战\TGame` and `C:\WeGameApps\逆战\TGame`.
    If it cannot find it, paste the path of your `TGame` folder.
-4. Wait a few minutes. It ends with: `English installed: N files. To undo run uninstall.bat`
+4. Wait a few minutes. The slow steps (building the English files, the UI packages and the
+   loading screens) each show a progress bar with a rough time left, for example
+   `Loading screens [############------------------]  40%  100/250  about 2 min left`.
+   It ends with: `English installed: N files. To undo run uninstall.bat`
+   (When the output goes to a file instead of the window, or you set `NZQQ_NO_PROGRESS=1`,
+   you get a plain line every 10% instead of the bar.)
 
 If the game is not exactly the supported version (or was already changed by
 something else), it stops and tells you. Nothing is changed in that case.
