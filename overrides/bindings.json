@@ -318,5 +318,13 @@
     "occurrence": 1,
     "section": "GfxMovie_CreateRoom_New",
     "source": "0人"
+  },
+  {
+    "english": "Rebirth: visit a main city",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "ReBornTipsMsg",
+    "occurrence": 1,
+    "section": "GfxMovie_LoginLobby",
+    "source": "请前往主城了解转生流程"
   }
 ]
