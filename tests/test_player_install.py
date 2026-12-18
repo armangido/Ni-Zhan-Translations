@@ -106,6 +106,8 @@ class PlayerInstallTests(unittest.TestCase):
         self.assertEqual(rc, 0, out)
         self.assertIn("English installed: 2 files", out)
         self.assertNotIn("{", out)
+        self.assertIn("Building: 100% (6/6)", out)   # progress lines (not a console, so no \r bar)
+        self.assertNotIn("\r", out)
         t = self.text(self.tg, TG_REL)
         self.assertIn("A=Hello", t)
         self.assertIn("B=再见", t)
