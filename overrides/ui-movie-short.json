@@ -1,5 +1,5 @@
 {
-  "about": "Short labels that apply inside one movie only, keyed by the movie's export name (in every package that holds it). For a word whose usual English is right elsewhere but runs past a narrower box in this movie.",
+  "about": "Short labels that apply inside one movie only, keyed by the movie's export name (in every package that holds it). For a word whose usual English is right elsewhere but runs past a narrower box in this movie. A single space drops a word that English does not need (the rank counter's 名 after the number, so 第 3 名 reads #3).",
   "movies": {
     "GeneralPlayerList": {
       "军衔": "Lvl",
@@ -39,6 +39,24 @@
     "AvatarEquipDetail": {
       "隐藏全部详情": "Hide",
       "展开全部详情": "Show"
+    },
+    "ScoreBoard": {
+      "第": "#",
+      "名": " "
+    },
+    "NewPVPMatch": {
+      "第": "#",
+      "名": " "
+    },
+    "PVPAccounts": {
+      "第": "#",
+      "名": " "
+    },
+    "SystemSettings": {
+      "低": "Low",
+      "中": "Med",
+      "关": "Off",
+      "开": "On"
     }
   }
 }
