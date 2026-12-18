@@ -97,6 +97,17 @@ class DepotButtonTests(unittest.TestCase):
         self.assertEqual(self.translate.for_movie("ShopRoom")("续费"), "Renew")
         self.assertEqual(self.translate("删除"), "Delete")
 
+    def test_item_card_equip_button_reads_on(self):
+        # Item cards (grenades, melee) take their equip label from UTGameUI TGAvatarRoomTips, not the movie.
+        text = "[TGAvatarRoomTips]\r\nEquipBtnLabel = 装备\r\nUseBtnLabel = 使用\r\n[Other]\r\nEquipBtnLabel = 装备\r\n"
+        glossary, bindings = tr.dictionary()
+        rows = {(r.section, r.key): tr.lookup("Localization/CHT/UTGameUI.cht", r, glossary, bindings)
+                for r in ini.records(text)}
+        self.assertEqual(rows[("TGAvatarRoomTips", "EquipBtnLabel")], "On")
+        self.assertEqual(rows[("TGAvatarRoomTips", "UseBtnLabel")], "Use")
+        self.assertEqual(rows[("Other", "EquipBtnLabel")], "Equip")
+        self.assertLessEqual(label_width.width_units("On"), BUTTON_BUDGET)
+
     def test_filters_and_side_button_are_short(self):
         self.assertEqual(self.depot("隐藏已装备"), "Hide Equip")
         self.assertEqual(self.depot("期限:"), "Time:")
