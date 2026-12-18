@@ -91,7 +91,7 @@ class DepotButtonTests(unittest.TestCase):
         self.assertEqual(self.depot("卸下"), "Off")
         # The unequip button on weapon cards reads 解除, not 卸下.
         self.assertEqual(self.depot("解除"), "Off")
-        self.assertEqual(self.depot("装备"), "Use")
+        self.assertEqual(self.depot("装备"), "On")
         self.assertEqual(self.depot("删除"), "Del")
         # Other screens keep the full words.
         self.assertEqual(self.translate.for_movie("ShopRoom")("续费"), "Renew")
