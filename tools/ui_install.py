@@ -168,8 +168,10 @@ def build_manifest(game, version, out_report=None):
 
 
 # ------------------------------------------------------------------ install
-def plan(game, version, backup_root, translate=None, log=print):
-    """-> (plan items for transactions.apply_plan, messages).  Never raises for one bad file."""
+def plan(game, version, backup_root, translate=None, log=print, progress=None):
+    """-> (plan items for transactions.apply_plan, messages).  Never raises for one bad file.
+
+    progress, if given, is called as progress(done, total, note) as packages are checked."""
     mp = manifest_path(version)
     if not mp.is_file():
         return [], ["no UI manifest for this version"]
@@ -181,7 +183,10 @@ def plan(game, version, backup_root, translate=None, log=print):
             for rel, e in lg["files"].items():
                 prev.setdefault(rel, []).append((d, e))
     items, msgs = [], []
-    for rel, ref in sorted(manifest["files"].items()):
+    todo = sorted(manifest["files"].items())
+    for n, (rel, ref) in enumerate(todo):
+        if progress is not None:
+            progress(n, len(todo), Path(rel).name)
         path = tr.safe_path(game, rel)
         if not path.is_file():
             msgs.append("skipped %s: file not found" % rel); continue
@@ -200,11 +205,13 @@ def plan(game, version, backup_root, translate=None, log=print):
             continue
         items.append({"rel": rel, "state": "original", "data": new, "original_sha256": ref["sha256"],
                       "installed_sha256": tr.digest(new), "size": len(new), "backup": None})
+    if progress is not None:
+        progress(len(todo), len(todo), "saving" if items else "")
     return items, msgs
 
 
-def install(game, version, backup_root, apply=True):
-    items, msgs = plan(game, version, backup_root)
+def install(game, version, backup_root, apply=True, progress=None):
+    items, msgs = plan(game, version, backup_root, progress=progress)
     if not items:
         return 0, msgs
     res = transactions.apply_plan(game, version, items, backup_root, tr, apply=apply)

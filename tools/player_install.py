@@ -29,6 +29,7 @@ import incoming as incoming_mod  # noqa: E402
 import export_f4_localizations as exporter  # noqa: E402
 import pack_private_f4 as packer  # noqa: E402
 import nzqq_f4_codec as codec  # noqa: E402
+import install_progress  # noqa: E402
 
 if os.name == "nt":  # the stock encoder needs OpenSSL, which Windows lacks
     import nzqq_f4_win
@@ -59,6 +60,11 @@ def quiet(verbose, fn, *a, **k):
         return fn(*a, **k)
     with contextlib.redirect_stdout(io.StringIO()):
         return fn(*a, **k)
+
+
+def new_bar(label, total, verbose):
+    """A progress bar on the console; plain lines when output is redirected or --verbose prints in between."""
+    return install_progress.Bar(label, total, live=False if verbose else None)
 
 
 def cli(verbose, *argv):
@@ -188,24 +194,28 @@ def build(game, version, work_root, verbose):
         shutil.rmtree(work)
     package = work / "package"
     counts = {}
-    for part, root in part_dirs(game).items():
-        if part not in ("TGame", "Engine"):
-            continue
-        ref = tr.ROOT / "versions" / version / ("manifest.json" if part == "TGame" else "engine-f4-source-manifest.json")
-        export = work / "export" / part
-        staged = work / "staged" / part
-        quiet(verbose, exporter.export, root, export, ref)
-        mf = work / "export" / (part + "-manifest.json")
-        tr.save(mf, tr.scan(export, version))
-        cli(verbose, "stage", "--game-dir", export, "--version", version, "--manifest", mf,
-            "--output", staged, "--all")
-        try:
-            quiet(verbose, packer.pack, root, export, staged, ref, package / part, verify_all=True)
-        except ValueError as e:
-            if "no changed files" in str(e):
-                continue
-            raise
-        counts[part] = len(tr.load(package / part / "private-f4-manifest.json")["files"])
+    parts = [(part, root) for part, root in part_dirs(game).items() if part in ("TGame", "Engine")]
+    with new_bar("Building", 3 * len(parts), verbose) as bar:
+        for i, (part, root) in enumerate(parts):
+            ref = tr.ROOT / "versions" / version / ("manifest.json" if part == "TGame" else "engine-f4-source-manifest.json")
+            export = work / "export" / part
+            staged = work / "staged" / part
+            bar.update(3 * i, part + ": reading game files")
+            quiet(verbose, exporter.export, root, export, ref)
+            mf = work / "export" / (part + "-manifest.json")
+            tr.save(mf, tr.scan(export, version))
+            bar.update(3 * i + 1, part + ": adding English")
+            cli(verbose, "stage", "--game-dir", export, "--version", version, "--manifest", mf,
+                "--output", staged, "--all")
+            bar.update(3 * i + 2, part + ": packing")
+            try:
+                quiet(verbose, packer.pack, root, export, staged, ref, package / part, verify_all=True)
+            except ValueError as e:
+                if "no changed files" in str(e):
+                    continue
+                raise
+            counts[part] = len(tr.load(package / part / "private-f4-manifest.json")["files"])
+        bar.update(3 * len(parts), "")
     if not counts:
         raise Stop("The translations changed no files for this client; nothing to install.")
     return package, counts, work
@@ -265,7 +275,8 @@ def install_ui(game, version, backup_root, verbose):
     try:
         import ui_install
         say("Translating button and tab labels in the UI packages (large files, please wait)...")
-        n, msgs = ui_install.install(game, version, backup_root / "UI")
+        with new_bar("UI packages", 0, verbose) as bar:
+            n, msgs = ui_install.install(game, version, backup_root / "UI", progress=bar)
         if verbose or n == 0:
             for m in msgs:
                 say("  " + m)
@@ -280,7 +291,8 @@ def install_loading(game, version, backup_root, verbose):
     try:
         import loading_install
         say("Generating English map loading screens (this takes a few minutes)...")
-        n, msgs, summ = loading_install.install(game, version, backup_root / "Loading", log=say)
+        with new_bar("Loading screens", 0, verbose) as bar:
+            n, msgs, summ = loading_install.install(game, version, backup_root / "Loading", log=say, progress=bar)
         for m in msgs[: (len(msgs) if verbose or n == 0 else 5)]:
             say("  " + m)
         info = {"installed": n, "skipped": len(summ["skipped"]), "grown": summ["grown"], "warnings": summ["warnings"]}
