@@ -75,8 +75,27 @@ class MovieShortLabelTests(unittest.TestCase):
         for movie, table in ui_install.movie_overrides().items():
             for source, english in table.items():
                 with self.subTest(movie=movie, source=source):
+                    if english == " ":  # drops a word English does not need
+                        self.assertEqual(len(source), 1)
+                        continue
                     self.assertTrue(ini.valid(source, english))
                     self.assertLessEqual(len(english), len(source) * 2 + 1)
+
+    def test_rank_counter_reads_as_a_number(self):
+        # 第 3 名 is built as "第" + rank + "名" (NewPVPMatch code) or as two boxes around the number (ScoreBoard).
+        for movie in ("ScoreBoard", "NewPVPMatch", "PVPAccounts"):
+            with self.subTest(movie=movie):
+                translate = ui_install.make_translate({}).for_movie(movie)
+                self.assertEqual(translate("第") + "3" + translate("名"), "#3 ")
+                html = '<p align="left"><font face="$simhei_bold" size="26"><b>名</b></font></p>'
+                self.assertEqual(translate(html), html.replace("名", " "))
+        self.assertIsNone(ui_install.make_translate({}).for_movie("HelpMenu")("名"))
+
+    def test_settings_levels_match_the_existing_high(self):
+        translate = ui_install.make_translate({"高": "High"}).for_movie("SystemSettings")
+        self.assertEqual([translate(w) for w in "低中高"], ["Low", "Med", "High"])
+        self.assertEqual(translate.label("关"), "Off")
+        self.assertEqual(translate.label("开"), "On")
 
 
 class NewRoomOptionTests(unittest.TestCase):

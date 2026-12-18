@@ -69,6 +69,21 @@ class GfxOverrideTests(unittest.TestCase):
         self.assertEqual(fresh_bindings, bindings)
         self.assertNotIn("界面独有", fresh)
 
+    def test_mark_help_pieces_join_into_english(self):
+        # The Mark growth help is three code strings shown back to back; the word 图鉴总览 is split across two.
+        translate = ui.make_translate()
+        first = translate("收集道具和史诗套可领取印记经验，不同品质及不同类型的道具有不同的印记经验值，前往【图鉴总")
+        second = translate("览】界面可查看详情,历史道具的激活以系统上线时仓库内道具为准。")
+        self.assertIn("[Codex] screen", first + second)
+        streak = translate("领取印记每日奖励时可获得印记经验,连续登陆天数越多,可领取的印记经验越多,(连续登录1-7天每日1经验，连续登录")
+        self.assertTrue(streak.endswith("daily; "))
+        for text in (first, second, streak):
+            self.assertFalse(gfx_writer.gfx_has_han(text))
+        # Each help line is a one-line box about 44 em wide (the streak lines about 50 em).
+        later = translate("8-15天每日2经验，连续登录16天以上每日3经验）,每日奖励需要当日领取,过期不保留,每日0点刷新")
+        for text, room in ((first, 44), (second, 44), (streak, 50), (later, 50)):
+            self.assertLessEqual(label_width.width_units(text), room * 100)
+
     def test_fragmented_html_uses_complete_sentence(self):
         pairs = ui.gfx_overrides()
         source = next(s for s in pairs if "诱饵装置，可以" in s and "<" in s)
