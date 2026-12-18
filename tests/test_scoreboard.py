@@ -19,7 +19,9 @@ PILLOW = importlib.util.find_spec("PIL") is not None
 GAME = Path(os.environ.get("NZ_V155_GAME", ""))
 
 
-def synthetic_package():
+def synthetic_package(zeros=0, small_mip=False):
+    """One DXT5 TabScoreBG texture.  zeros: extra zero dwords before the mip count (v155 has one or three);
+    small_mip: add an uncompressed half-size second mip."""
     names = ["Core", "Class", "Texture2D", "Textures", "TabScoreBG",
              "Format", "ByteProperty", "PF_DXT5", "None"]
     table = b"".join(struct.pack("<i", len(n) + 1) + n.encode() + bytes(9) for n in names)
@@ -40,11 +42,16 @@ def synthetic_package():
     chunk = (struct.pack("<4I", writer.CHUNK_TAG, writer.BLOCK, len(stream), w * h)
              + struct.pack("<2I", comp, writer.BLOCK) * 3 + stream)
     props = bytes(4) + struct.pack("<10i", 5, 0, 6, 0, 8, 0, 7, 0, 7, 0)
-    head = props + struct.pack("<2i", 8, 0) + bytes(16) + struct.pack("<i", 1)
+    head = props + struct.pack("<2i", 8, 0) + bytes(16 + 4 * zeros) + struct.pack("<i", 2 if small_mip else 1)
     other = b"unrelated export"
     offset = start + len(other)
     blob = (head + struct.pack("<4i", 0, w * h, len(chunk), offset + len(head) + 16)
-            + chunk + struct.pack("<2i", w, h) + b"tail")
+            + chunk + struct.pack("<2i", w, h))
+    if small_mip:
+        half = black * (w * h // 4 // 16)
+        blob += (struct.pack("<4i", 0, len(half), len(half), offset + len(blob) + 16)
+                 + half + struct.pack("<2i", w // 2, h // 2))
+    blob += b"tail"
 
     def entry(outer, name, size, offset):
         return struct.pack("<6iQ2i", -1, 0, outer, name, 0, 0, 1 << 20, size, offset) + bytes(28)
@@ -124,6 +131,51 @@ class ScoreboardTests(unittest.TestCase):
             self.assertEqual(player_install.do_uninstall(game, backups, False), (1, []))
             self.assertEqual(score.tr.digest(path.read_bytes()), sha)
 
+    def test_tab_textures_roundtrip(self):
+        original = synthetic_package()
+        spec = {"Textures.TabScoreBG": {"size": list(score.SIZE), "captions": [
+            {"source": "\u6740\u654c", "english": "Kills", "box": [8, 4, 30, 18], "room": [2, 44]},
+            {"source": "\u9635\u4ea1", "english": "Deaths", "box": [60, 4, 90, 18]}]}}
+        new = score.build_textures(original, spec)
+        old_pkg, new_pkg = upk.parse(original), upk.parse(new)
+        old_e = score.find_texture(old_pkg, "Textures.TabScoreBG")
+        new_e = score.find_texture(new_pkg, "Textures.TabScoreBG")
+        w, h, raw = texture.read_texture(original, old_pkg, old_e)["mips"][0]
+        captions = [dict({"size": score.TAB_FONT_SIZE}, **c) for c in spec["Textures.TabScoreBG"]["captions"]]
+        self.assertEqual(texture.read_texture(new, new_pkg, new_e)["mips"], [(w, h, score.repaint(raw, w, h, captions))])
+        with self.assertRaises(ValueError):
+            score.build_textures(original, {"Textures.TabScoreBG": {"size": [64, 64], "captions": []}})
+        with self.assertRaises(ValueError):
+            score.build_textures(original, {"Textures.Missing": {"size": list(score.SIZE), "captions": []}})
+
+    def test_lower_mips_are_rebuilt_after_three_zero_dwords(self):
+        original = synthetic_package(zeros=3, small_mip=True)
+        spec = {"Textures.TabScoreBG": {"size": list(score.SIZE), "font_size": 12, "captions": [
+            {"source": "\u6392\u540d", "english": "Rank", "box": [8, 4, 40, 18], "align": "left", "room": [8, 120]}]}}
+        old = texture.read_texture(original, upk.parse(original), score.find_texture(upk.parse(original), "Textures.TabScoreBG"))
+        new = score.build_textures(original, spec)
+        pkg = upk.parse(new)
+        tex = texture.read_texture(new, pkg, score.find_texture(pkg, "Textures.TabScoreBG"))
+        w, h = score.SIZE
+        self.assertEqual([m[:2] for m in tex["mips"]], [(w, h), (w // 2, h // 2)])
+        self.assertNotEqual(tex["mips"][0][2], old["mips"][0][2])
+        self.assertNotEqual(tex["mips"][1][2], old["mips"][1][2])
+        self.assertEqual(len(tex["mips"][1][2]), len(old["mips"][1][2]))
+
+    def test_left_aligned_label_starts_at_the_box(self):
+        original = synthetic_package()
+        pkg = upk.parse(original)
+        w, h, raw = texture.read_texture(original, pkg, score.target(pkg))["mips"][0]
+        box = [8, 4, 100, 18]
+        left = texture.decode_dxt(score.repaint(raw, w, h, [{"english": "Rank", "box": box, "align": "left",
+                                                              "room": [8, 200]}]), w, h, "PF_DXT5")
+        centered = texture.decode_dxt(score.repaint(raw, w, h, [{"english": "Rank", "box": box, "room": [8, 200]}]),
+                                      w, h, "PF_DXT5")
+        moved = [x for y in range(4, 18) for x in range(w)
+                 if left[(y * w + x) * 4:(y * w + x) * 4 + 3] != centered[(y * w + x) * 4:(y * w + x) * 4 + 3]]
+        self.assertTrue(moved)
+        self.assertLess(min(moved), 20)
+
     @unittest.skipUnless((GAME / score.REL).is_file() and PILLOW, "v155 game and Pillow required")
     def test_v155_package_dry_run(self):
         original = (GAME / score.REL).read_bytes()
@@ -137,3 +189,47 @@ class ScoreboardTests(unittest.TestCase):
             count, messages, summary = score.install(game, "v155", root / "Scoreboard", apply=False)
             self.assertFalse(summary["skipped"], messages)
             self.assertEqual(path.read_bytes(), original)
+
+
+class TabCaptionDataTests(unittest.TestCase):
+    """Checks of overrides/tab-scoreboard-captions.json that need neither Pillow nor the game."""
+
+    def packages(self):
+        data = score.tr.load(score.tr.ROOT / "overrides" / score.TAB_CAPTIONS)
+        return {rel: textures for rel, textures in data.items() if rel != "_comment"}
+
+    def test_captions_fit_their_textures(self):
+        packages = self.packages()
+        self.assertGreaterEqual(len(packages[score.TAB_REL]), 20)
+        self.assertGreaterEqual(len(packages), 13)
+        for rel, textures in packages.items():
+            self.assertTrue(rel.startswith("CookedPC/") and rel.endswith(".upk"), rel)
+            for path, spec in textures.items():
+                w, h = spec["size"]
+                self.assertTrue(spec["captions"], path)
+                self.assertTrue(set(spec) <= {"size", "font_size", "captions"}, path)
+                for c in spec["captions"]:
+                    l, t, r, b = c["box"]
+                    self.assertTrue(0 < l < r < w and 0 < t < b < h, (path, c))
+                    room_l, room_r = c.get("room", (l, r))
+                    self.assertTrue(0 <= room_l <= l and r <= room_r <= w, (path, c))
+                    self.assertIn(c.get("align", "center"), ("center", "left"), (path, c))
+                    self.assertTrue(c["source"] and c["english"], (path, c))
+                    self.assertFalse(any("\u4e00" <= ch <= "\u9fff" for ch in c["english"]), (path, c))
+
+    def test_manifest_lists_every_package(self):
+        manifest = score.tr.load(score.tr.ROOT / "versions/v155/scoreboard-manifest.json")
+        self.assertEqual(set(manifest["files"]), {score.REL} | set(self.packages()))
+
+    @unittest.skipUnless((GAME / score.TAB_REL).is_file(), "v155 game required")
+    def test_v155_tab_textures_exist(self):
+        for rel, textures in self.packages().items():
+            data = (GAME / rel).read_bytes()
+            pkg = upk.parse(data)
+            for path, spec in textures.items():
+                found = score.find_textures(pkg, path)
+                self.assertTrue(found, (rel, path))
+                for export in found:
+                    tex = texture.read_texture(data, pkg, export)
+                    self.assertEqual(tex["format"], "PF_DXT5", path)
+                    self.assertEqual(list(tex["mips"][0][:2]), spec["size"], path)

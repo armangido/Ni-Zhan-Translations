@@ -1,4 +1,8 @@
-"""Repaint the ten baked PvE scoreboard captions in the player's SVHUD package."""
+"""Repaint the scoreboard captions that are baked into textures.
+
+PvE: the ten captions of Textures.TabScoreBG in CookedPC/PVE/SVHUD.upk (overrides/scoreboard-captions.json).
+PvP: the column headings and side names of every Tab scoreboard background in CookedPC/UI/TG_InGameHud.upk
+(overrides/tab-scoreboard-captions.json, one entry per texture "Group.Name")."""
 import os
 from pathlib import Path
 
@@ -10,6 +14,9 @@ import upk_protected
 
 REL = "CookedPC/PVE/SVHUD.upk"
 SIZE = (512, 768)
+TAB_REL = "CookedPC/UI/TG_InGameHud.upk"
+TAB_CAPTIONS = "tab-scoreboard-captions.json"
+TAB_FONT_SIZE = 11  # the PvP headings are about 11 px tall; a texture can set "font_size", a caption "size"
 
 
 def target(pkg):
@@ -17,6 +24,22 @@ def target(pkg):
                 and e["outer"] > 0 and pkg.exports[e["outer"] - 1]["name"] == "Textures"
                 and e["class_index"] < 0
                 and pkg.imports[-e["class_index"] - 1]["name"] == "Texture2D")
+
+
+def find_textures(pkg, path):
+    """Every Texture2D export named "Group.Name" (a few packages carry the same texture twice)."""
+    outer, name = path.split(".")
+    return [e for e in pkg.exports
+            if e["name"] == name and e["outer"] > 0 and pkg.exports[e["outer"] - 1]["name"] == outer
+            and e["class_index"] < 0 and pkg.imports[-e["class_index"] - 1]["name"] == "Texture2D"]
+
+
+def find_texture(pkg, path):
+    """The first Texture2D export named "Group.Name"."""
+    found = find_textures(pkg, path)
+    if not found:
+        raise ValueError("texture not found: " + path)
+    return found[0]
 
 
 def caption_font(size):
@@ -38,15 +61,19 @@ def repaint(raw, w, h, captions):
     draw = ImageDraw.Draw(image)
     pixels = source.load()
     blocks = set()
-    for caption in captions.values():
+    for caption in (captions.values() if isinstance(captions, dict) else captions):
         l, t, r, b = caption["box"]
         if not (0 < l < r < w and 0 < t < b < h):
             raise ValueError("caption box outside the texture")
         label = caption["english"]
-        for size in range(min(14, b - t), 0, -1):
+        # "room" lets a label use the empty bar beside the source text; it never shrinks the repainted box.
+        room_l, room_r = caption.get("room", (l, r))
+        if not (0 <= room_l <= l and r <= room_r <= w):
+            raise ValueError("caption room must contain the box")
+        for size in range(min(caption.get("size", 14), b - t), 0, -1):
             font = caption_font(size)
             x0, y0, x1, y1 = draw.textbbox((0, 0), label, font=font)
-            if x1 - x0 <= r - l and y1 - y0 <= b - t:
+            if x1 - x0 <= room_r - room_l and y1 - y0 <= b - t:
                 break
         else:
             raise ValueError("caption does not fit: " + label)
@@ -62,14 +89,21 @@ def repaint(raw, w, h, captions):
         glyphs = sorted(source.crop((l, t, r, b)).getdata(),
                         key=lambda p: sum(p[:3]) * p[3])
         colour = glyphs[len(glyphs) * 95 // 100]
-        # Column headings and the rewards title are centered in the source.
-        x = l + (r - l - (x1 - x0)) // 2 if t < 140 or label == "Stage Rewards" else l
+        if caption.get("align") == "left":
+            # Row labels start where the source text started.
+            x = min(l, room_r - (x1 - x0))
+        elif "room" in caption:
+            # Keep the label over its column: centered on the source text, inside the room.
+            x = min(max((l + r - (x1 - x0)) // 2, room_l), room_r - (x1 - x0))
+        else:
+            # Column headings and the rewards title are centered in the source.
+            x = l + (r - l - (x1 - x0)) // 2 if t < 140 or label == "Stage Rewards" else l
         y = t + (b - t - (y1 - y0)) // 2
-        overlay = Image.new("RGBA", (r - l, b - t))
-        ImageDraw.Draw(overlay).text((x - l - x0, y - t - y0), label, font=font, fill=colour)
-        image.alpha_composite(overlay, (l, t))
+        overlay = Image.new("RGBA", (room_r - room_l, b - t))
+        ImageDraw.Draw(overlay).text((x - room_l - x0, y - t - y0), label, font=font, fill=colour)
+        image.alpha_composite(overlay, (room_l, t))
         blocks.update((bx, by) for by in range(t // 4, (b + 3) // 4)
-                      for bx in range(l // 4, (r + 3) // 4))
+                      for bx in range(room_l // 4, (room_r + 3) // 4))
 
     result = bytearray(raw)
     for bx, by in blocks:
@@ -101,10 +135,45 @@ def build_bytes(data, captions):
     return new
 
 
+def build_textures(data, textures):
+    """Repaint several textures of one package: {"Group.Name": {"size": [w, h], "captions": [...]}}.
+    Every export of that name is repainted; lower mips, where a texture has them, are rebuilt from the new image."""
+    for path, spec in sorted(textures.items()):
+        count = len(find_textures(upk_protected.parse(data), path))
+        if not count:
+            raise ValueError("texture not found: " + path)
+        captions = [dict({"size": spec.get("font_size", TAB_FONT_SIZE)}, **c) for c in spec["captions"]]
+        for k in range(count):
+            pkg = upk_protected.parse(data)
+            export = find_textures(pkg, path)[k]
+            original = texture.read_texture(data, pkg, export)
+            if original["format"] != "PF_DXT5":
+                raise ValueError(path + ": expected PF_DXT5")
+            w, h, raw = original["mips"][0]
+            if [w, h] != list(spec["size"]) or len(raw) != w * h:
+                raise ValueError(path + ": unexpected mip size")
+            changed = repaint(raw, w, h, captions)
+            rgba = texture.decode_dxt(changed, w, h, "PF_DXT5") if len(original["mips"]) > 1 else None
+            blob = writer.build_export(data, pkg, export, rgba, w, h, export["offset"], base_dxt5=changed)
+            if len(blob) > export["size"]:
+                blob = writer.build_export(data, pkg, export, rgba, w, h, pkg.data_end, base_dxt5=changed)
+            data = upk_protected.rebuild(data, {export["index"]: blob})
+            parsed = upk_protected.parse(data)
+            written = find_textures(parsed, path)[k]
+            mips = texture.read_texture(data, parsed, written)["mips"]
+            if (written["size"] != len(blob) or mips[0] != (w, h, changed)
+                    or [m[:2] for m in mips] != [m[:2] for m in original["mips"]]):
+                raise ValueError(path + ": texture read-back failed")
+    return data
+
+
 def install(game, version, backup_root, apply=True):
     manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
 
     def build(rel, raw):
+        if rel != REL:
+            textures = tr.load(tr.ROOT / "overrides" / TAB_CAPTIONS)[rel]
+            return build_textures(raw, textures), sorted(textures)
         captions = tr.load(tr.ROOT / "overrides" / "scoreboard-captions.json")
         return build_bytes(raw, captions), ["Textures.TabScoreBG"]
 
