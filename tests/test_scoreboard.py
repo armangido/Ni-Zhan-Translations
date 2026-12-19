@@ -124,6 +124,23 @@ class ScoreboardTests(unittest.TestCase):
             self.assertEqual(player_install.do_uninstall(game, backups, False), (1, []))
             self.assertEqual(score.tr.digest(path.read_bytes()), sha)
 
+    def test_tab_textures_roundtrip(self):
+        original = synthetic_package()
+        spec = {"Textures.TabScoreBG": {"size": list(score.SIZE), "captions": [
+            {"source": "\u6740\u654c", "english": "Kills", "box": [8, 4, 30, 18], "room": [2, 44]},
+            {"source": "\u9635\u4ea1", "english": "Deaths", "box": [60, 4, 90, 18]}]}}
+        new = score.build_textures(original, spec)
+        old_pkg, new_pkg = upk.parse(original), upk.parse(new)
+        old_e = score.find_texture(old_pkg, "Textures.TabScoreBG")
+        new_e = score.find_texture(new_pkg, "Textures.TabScoreBG")
+        w, h, raw = texture.read_texture(original, old_pkg, old_e)["mips"][0]
+        captions = [dict({"size": score.TAB_FONT_SIZE}, **c) for c in spec["Textures.TabScoreBG"]["captions"]]
+        self.assertEqual(texture.read_texture(new, new_pkg, new_e)["mips"], [(w, h, score.repaint(raw, w, h, captions))])
+        with self.assertRaises(ValueError):
+            score.build_textures(original, {"Textures.TabScoreBG": {"size": [64, 64], "captions": []}})
+        with self.assertRaises(ValueError):
+            score.build_textures(original, {"Textures.Missing": {"size": list(score.SIZE), "captions": []}})
+
     @unittest.skipUnless((GAME / score.REL).is_file() and PILLOW, "v155 game and Pillow required")
     def test_v155_package_dry_run(self):
         original = (GAME / score.REL).read_bytes()
@@ -137,3 +154,37 @@ class ScoreboardTests(unittest.TestCase):
             count, messages, summary = score.install(game, "v155", root / "Scoreboard", apply=False)
             self.assertFalse(summary["skipped"], messages)
             self.assertEqual(path.read_bytes(), original)
+
+
+class TabCaptionDataTests(unittest.TestCase):
+    """Checks of overrides/tab-scoreboard-captions.json that need neither Pillow nor the game."""
+
+    def test_captions_fit_their_textures(self):
+        data = score.tr.load(score.tr.ROOT / "overrides" / score.TAB_CAPTIONS)
+        textures = data[score.TAB_REL]
+        self.assertGreaterEqual(len(textures), 20)
+        for path, spec in textures.items():
+            w, h = spec["size"]
+            self.assertTrue(spec["captions"], path)
+            for c in spec["captions"]:
+                l, t, r, b = c["box"]
+                self.assertTrue(0 < l < r < w and 0 < t < b < h, (path, c))
+                room_l, room_r = c.get("room", (l, r))
+                self.assertTrue(0 <= room_l <= l and r <= room_r <= w, (path, c))
+                self.assertTrue(c["source"] and c["english"], (path, c))
+                self.assertFalse(any("\u4e00" <= ch <= "\u9fff" for ch in c["english"]), (path, c))
+
+    def test_manifest_lists_both_packages(self):
+        manifest = score.tr.load(score.tr.ROOT / "versions/v155/scoreboard-manifest.json")
+        self.assertIn(score.REL, manifest["files"])
+        self.assertIn(score.TAB_REL, manifest["files"])
+
+    @unittest.skipUnless((GAME / score.TAB_REL).is_file(), "v155 game required")
+    def test_v155_tab_textures_exist(self):
+        data = (GAME / score.TAB_REL).read_bytes()
+        pkg = upk.parse(data)
+        textures = score.tr.load(score.tr.ROOT / "overrides" / score.TAB_CAPTIONS)[score.TAB_REL]
+        for path, spec in textures.items():
+            tex = texture.read_texture(data, pkg, score.find_texture(pkg, path))
+            self.assertEqual(tex["format"], "PF_DXT5", path)
+            self.assertEqual([list(m[:2]) for m in tex["mips"]], [spec["size"]], path)
