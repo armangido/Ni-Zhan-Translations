@@ -57,16 +57,23 @@ def unchunk(b, at, ondisk):
     return bytes(out)
 
 
+def mip_count(b, at):
+    """(mip count, offset of the first mip) after a Texture2D's properties: 12 zero bytes and a skip-offset
+    dword (observed identical in v155 and PH), then one or three zero dwords in v155 packages, then the count."""
+    at += 16
+    for _ in range(4):
+        n = struct.unpack_from("<i", b, at)[0]
+        at += 4
+        if n:
+            break
+    return n, at
+
+
 def read_texture(data, pkg, export):
     """Return dict(format, width, height, mips=[(w, h, bytes)]) for a Texture2D export."""
     b = data[export["offset"]:export["offset"] + export["size"]]
     props, at = read_props(pkg, b)
-    at += 16            # 12 zero bytes + skip-offset dword (observed identical in v155 and PH)
-    nmips = struct.unpack_from("<i", b, at)[0]
-    at += 4
-    if nmips == 0:      # v155 packages carry one extra zero dword before the mip count
-        nmips = struct.unpack_from("<i", b, at)[0]
-        at += 4
+    nmips, at = mip_count(b, at)
     if not 0 < nmips < 32:
         raise ValueError("implausible mip count %r" % nmips)
     mips = []
