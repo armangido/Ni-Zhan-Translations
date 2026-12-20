@@ -1,0 +1,125 @@
+import os
+from pathlib import Path
+import struct
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import lzo1x
+import player_install
+import script_strings as ss
+
+ROOT = Path(__file__).resolve().parents[1]
+GAME = Path(os.environ.get("NZ_V155_GAME", ""))
+REL = "CookedPC/TGameGfxUI.u"
+
+
+def let_unicode(index, text):
+    # Tag2NameArray[index] = "text";  (EX_Let, EX_DynArrayElement, IntConstByte, local, EX_UnicodeStringConst)
+    return b"\x0f\x10\x2c" + bytes([index]) + b"\x48\xa2\x1c\x00\x00\x34" + text.encode("utf-16-le") + b"\0\0"
+
+
+def synthetic_package(code, block=64):
+    """Protected header + one compressed chunk of small blocks + mirrored footer, like v155 TGameGfxUI.u."""
+    header_size = 40
+    summary = bytes(range(8, header_size))
+    blocks = [code[i:i + block] for i in range(0, len(code), block)]
+    comp = [lzo1x.compress(b) for b in blocks]
+    chunk = struct.pack("<4I", ss.CHUNK_TAG, block, sum(map(len, comp)), len(code))
+    chunk += b"".join(struct.pack("<II", len(c), len(b)) for c, b in zip(comp, blocks)) + b"".join(comp)
+    head = struct.pack("<II", 0x3E27A900, header_size) + summary
+    return head + chunk + summary + bytes(11)
+
+
+class ScriptStringTests(unittest.TestCase):
+    def test_replacement_keeps_every_code_offset(self):
+        code = (b"\x0b" * 30 + let_unicode(3, "说明_闯关") + b"\x0f\x10\x2c\x03\x48\xa1\x1c\x00\x00\x1f0_1\x00"
+                + let_unicode(5, "收到的礼物_发送的礼物") + b"\x04\x0b\x53" + bytes(range(256)) * 2)
+        raw = synthetic_package(code)
+        new, counts = ss.patch(raw, {"说明_闯关": "Info_PvE", "收到的礼物_发送的礼物": "Received_Sent"})
+        self.assertEqual(counts, {"说明_闯关": 1, "收到的礼物_发送的礼物": 1})
+        self.assertEqual(len(new), len(raw))
+        self.assertEqual(new[:40], raw[:40])
+        self.assertEqual(new[-43:], raw[-43:])
+        plain = ss.decompress(new)
+        self.assertEqual(len(plain), len(code))
+        self.assertIn(b"\x48\xa2\x1c\x00\x00\x1fInfo_PvE\x00\x0b\x0b\x0b\x0f", plain)
+        self.assertIn(b"\x1fReceived_Sent\x00" + b"\x0b" * 10 + b"\x04\x0b\x53", plain)
+        self.assertNotIn("说明".encode("utf-16-le"), plain)
+        # everything else in the code is untouched
+        self.assertEqual(plain.replace(b"\x1fInfo_PvE\x00\x0b\x0b\x0b", b"X" * 13)[:30], code[:30])
+
+    def test_nothing_to_replace_returns_the_same_bytes(self):
+        raw = synthetic_package(let_unicode(1, "全部") * 3)
+        new, counts = ss.patch(raw, {"说明_闯关": "Info_PvE"})
+        self.assertEqual(new, raw)
+        self.assertEqual(counts, {"说明_闯关": 0})
+
+    def test_too_long_or_non_ascii_is_refused(self):
+        raw = synthetic_package(let_unicode(3, "说明_闯关"))
+        with self.assertRaises(ss.Unsupported):
+            ss.patch(raw, {"说明_闯关": "Information_PvE"})
+        with self.assertRaises(ss.Unsupported):
+            ss.patch(raw, {"说明_闯关": "Infó_PvE"})
+
+    def test_unknown_layout_is_refused(self):
+        raw = bytearray(synthetic_package(let_unicode(3, "说明_闯关")))
+        raw[-20] ^= 0xFF  # footer no longer mirrors the header
+        with self.assertRaises(ss.Unsupported):
+            ss.chunks(bytes(raw))
+
+    def test_labels_match_the_depot_sub_tab_captions(self):
+        captions = player_install.tr.load(ROOT / "overrides" / "depot-captions.json")
+        words = {}
+
+        def walk(node):
+            if isinstance(node, dict):
+                for k, v in node.items():
+                    if isinstance(v, str):
+                        words.setdefault(k, v)
+                    walk(v)
+            elif isinstance(node, list):
+                for v in node:
+                    walk(v)
+        walk(captions)
+        for source, english in ss.strings_for(REL, ROOT).items():
+            with self.subTest(source=source):
+                self.assertEqual(english.split("_"), [words[s] for s in source.split("_")])
+                ss.encode(source, english)  # fits its slot
+
+    def test_install_and_uninstall_restore_sha256(self):
+        original = synthetic_package(b"\x0b" * 10 + let_unicode(3, "说明_闯关") + let_unicode(5, "收到的礼物_发送的礼物"))
+        with tempfile.TemporaryDirectory() as scratch:
+            root = Path(scratch)
+            game, backups = root / "TGame", root / "backups"
+            path = game / REL
+            path.parent.mkdir(parents=True)
+            path.write_bytes(original)
+            tr = player_install.tr
+            sha = tr.digest(original)
+            (root / "versions/v155").mkdir(parents=True)
+            tr.save(root / "versions/v155/script-manifest.json", {"files": {REL: {"sha256": sha, "size": len(original)}}})
+            (root / "overrides").mkdir()
+            tr.save(root / "overrides/script-strings.json",
+                    {"files": {REL: {"说明_闯关": "Info_PvE", "收到的礼物_发送的礼物": "Received_Sent"}}})
+            with patch.object(tr, "ROOT", root):
+                count, messages, _ = ss.install(game, "v155", backups / "Script")
+            self.assertEqual(count, 1, messages)
+            self.assertIn(b"Info_PvE", ss.decompress(path.read_bytes()))
+            self.assertEqual(player_install.do_uninstall(game, backups, False), (1, []))
+            self.assertEqual(tr.digest(path.read_bytes()), sha)
+
+    @unittest.skipUnless((GAME / REL).is_file(), "v155 game required")
+    def test_v155_package(self):
+        original = (GAME / REL).read_bytes()
+        self.assertEqual(player_install.tr.digest(original),
+                         player_install.tr.load(ROOT / "versions/v155/script-manifest.json")["files"][REL]["sha256"])
+        new, counts = ss.patch(original, ss.strings_for(REL, ROOT))
+        self.assertEqual(set(counts.values()), {1})
+        self.assertEqual(len(new), len(original))
+
+
+if __name__ == "__main__":
+    unittest.main()

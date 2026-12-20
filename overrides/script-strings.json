@@ -1,0 +1,9 @@
+{
+  "about": "Chinese string constants written straight into compiled UnrealScript, keyed by package. Each English text replaces the constant in place, so it must be plain ASCII and no longer than the slot (UTF-16 characters x 2 + 1). The Depot sub-tab lists are split on \"_\" in game, one label per tab; the labels match depot-captions.json.",
+  "files": {
+    "CookedPC/TGameGfxUI.u": {
+      "说明_闯关": "Info_PvE",
+      "收到的礼物_发送的礼物": "Received_Sent"
+    }
+  }
+}
