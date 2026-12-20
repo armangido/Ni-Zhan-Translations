@@ -90,7 +90,9 @@ class CreateRoomTests(unittest.TestCase):
         self.assertEqual(len(gfx.BODY_SHA256S), 2)
         with patch.object(ui_install.ui_package, "patch_package", lambda raw, translate: (raw, [])), \
                 patch.object(ui_install.create_room_gfx, "patch_package", lambda raw: raw + b"!"), \
-                patch.object(ui_install.help_menu_gfx, "patch_package", lambda raw: (raw, [])):
+                patch.object(ui_install.help_menu_gfx, "patch_package", lambda raw: (raw, [])), \
+                patch.object(ui_install.channel_list_gfx, "patch_package", lambda raw: raw), \
+                patch.object(ui_install.room_settings_gfx, "patch_package", lambda raw: raw):
             for rel in gfx.PATHS:
                 self.assertEqual(ui_install.patch_ui_package(b"x", None, "v155", rel)[0], b"x!", rel)
             other = "CookedPC/UI/TGUI_Movies_NewUI_Two.upk"

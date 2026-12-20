@@ -358,5 +358,13 @@
     "occurrence": 1,
     "section": "TGOnlineShopData",
     "source": "小时"
+  },
+  {
+    "english": "Stats",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "PreMatchScoreName",
+    "occurrence": 1,
+    "section": "TGRoomTips",
+    "source": "上局战绩"
   }
 ]

@@ -9,8 +9,21 @@
       "活动": "Evts",
       "全民排位": "Open"
     },
+    "Chat": {
+      "招募": "Recr."
+    },
+    "QuitOption": {
+      "选择好友密语": "Whisper",
+      "屏蔽聊天与语音": "Mute Chat/Voice",
+      "屏蔽玩家语音[K]": "Mute Voices [K]",
+      "投票踢人(": "Vote Kick (",
+      "脱离卡死": "Unstuck",
+      "透视关闭": "X-ray Off",
+      "视线关闭": "Sight Off"
+    },
     "ChannelList": {
-      "活动": "Evts"
+      "活动": "Evts",
+      "上局战绩": "Stats"
     },
     "Background": {
       "全民排位": "Open"
