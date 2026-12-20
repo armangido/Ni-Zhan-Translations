@@ -38,7 +38,7 @@ if os.name == "nt":  # the stock encoder needs OpenSSL, which Windows lacks
 STATE_NAME = "player-install.json"
 UNSUPPORTED = ("This game version is not supported yet. Please wait for an update of this "
                "translation repo (run update.bat later). Nothing was changed.")
-PARTS = ("TGame", "Engine", "UI", "Loading", "Scoreboard")
+PARTS = ("TGame", "Engine", "UI", "Loading", "Scoreboard", "Script")
 
 
 class Stop(Exception):
@@ -88,7 +88,7 @@ def supported_versions():
 
 
 def part_dirs(game):
-    return {"TGame": game, "Engine": game.parent / "Engine", "UI": game, "Loading": game, "Scoreboard": game}
+    return {"TGame": game, "Engine": game.parent / "Engine", "UI": game, "Loading": game, "Scoreboard": game, "Script": game}
 
 
 def installed_hashes(backup_root):
@@ -226,7 +226,7 @@ def installed_count(res):
 
 
 def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, loading=True, scoreboard=True,
-               kept_loading=None):
+               kept_loading=None, script=True):
     """kept_loading: (loading info, loading cache key) from the previous install when update decided the
     loading screens installed now are still up to date; they were not uninstalled and are not drawn again."""
     info = detect(game, backup_root)
@@ -269,6 +269,8 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, l
             say("Scoreboard: " + message)
         if count:
             say("Scoreboard: translated PvE captions.")
+    if script:
+        install_script(game, version, backup_root)
     inc = incoming_mod.summary(incoming_mod.load_all(tr, version))
     tr.save(backup_root / STATE_NAME, {
         "schema": 1, "state": "installed", "version": version, "commit": repo_commit(),
@@ -342,6 +344,20 @@ def loading_unchanged(game, version, backup_root, state):
     return loading_cache_key(game, version) == prev
 
 
+def install_script(game, version, backup_root):
+    """Labels written into compiled script code (Depot Chest/Gifts sub-tabs).  Never fails the main install."""
+    try:
+        import script_strings
+
+        count, messages, _summary = script_strings.install(game, version, backup_root / "Script")
+        for message in messages:
+            say("Script labels: " + message)
+        if count:
+            say("Script labels: translated the Depot sub-tabs.")
+    except Exception as e:  # noqa: BLE001 - the F4 text is already installed and valid
+        say("Script labels were NOT installed (%s). The rest of the translation is installed." % e)
+
+
 def _install_package(game, version, package, backup_root):
     old = sys.argv
     sys.argv = ["nzqq_tr.py", "install", "--game-dir", str(game), "--engine-dir", str(part_dirs(game)["Engine"]),
@@ -395,7 +411,7 @@ def do_uninstall(game, backup_root, verbose, keep=()):
     return restored, left
 
 
-def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scoreboard=True):
+def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scoreboard=True, script=True):
     info = detect_for_update(game, backup_root)
     state = read_state(backup_root)
     if info is not None:
@@ -415,7 +431,7 @@ def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scor
                    "alone. The game was probably updated: wait until this repo supports the new game "
                    "version, then run install.bat.")
     return do_install(game, backup_root, work_root, verbose, ui=ui, loading=loading, scoreboard=scoreboard,
-                      kept_loading=kept)
+                      kept_loading=kept, script=script)
 
 
 def detect_for_update(game, backup_root):
@@ -435,6 +451,7 @@ def main(argv=None):
     p.add_argument("--no-ui", action="store_true", help="do not translate the gfx UI packages (button/tab labels)")
     p.add_argument("--no-loading", action="store_true", help="do not translate the map loading screens")
     p.add_argument("--no-scoreboard", action="store_true", help="do not translate the PvE scoreboard texture")
+    p.add_argument("--no-script", action="store_true", help="do not translate labels inside compiled script code")
     a = p.parse_args(argv)
     no_loading = a.no_loading or bool(os.environ.get("NZQQ_NO_LOADING")) or (tr.ROOT / "no-loading.txt").exists()
     no_ui = a.no_ui or bool(os.environ.get("NZQQ_NO_UI")) or (tr.ROOT / "no-ui.txt").exists()
@@ -447,9 +464,11 @@ def main(argv=None):
             return 1
     try:
         if a.command == "install":
-            return do_install(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard)
+            return do_install(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard,
+                              script=not a.no_script)
         if a.command == "update":
-            return do_update(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard)
+            return do_update(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard,
+                              script=not a.no_script)
         _, left = do_uninstall(game, backup, a.verbose)
         return 1 if left else 0
     except Stop as e:
