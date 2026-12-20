@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
+import help_menu_gfx  # noqa: E402
 import ui_package  # noqa: E402
 import upk_protected  # noqa: E402
 
@@ -95,6 +96,9 @@ def ui_files(game):
 
 
 def patch_ui_package(raw, translate, version, rel):
+    if version == "v155" and rel in help_menu_gfx.PATHS:
+        # One-character Help lines first; the glossary pass then sees English and empty boxes only.
+        raw, _lines = help_menu_gfx.patch_package(raw)
     new, report = ui_package.patch_package(raw, translate)
     if version == "v155" and rel in create_room_gfx.PATHS:
         new = create_room_gfx.patch_package(new)

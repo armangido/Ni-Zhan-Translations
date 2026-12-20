@@ -1,0 +1,26 @@
+{
+  "_comment": "Help menu key tables and mode rules, drawn one character per box. Keys: the whole Chinese line as the game shows it. tools/help_menu_gfx.py writes the English into the line's first box and widens it.",
+  "lines": {
+    "选择背包": "Switch Loadout",
+    "在出生点范围内点击B可以切换背包": "Press B in the spawn area to switch loadouts",
+    "安置炸弹": "Plant Bomb",
+    "在炸弹安置点按5键切换出炸弹，并按住鼠标": "At a bomb site, press 5 and hold the mouse",
+    "拆除炸弹": "Defuse Bomb",
+    "接近并面对已经安置的炸弹，按住E键": "Face a planted bomb up close and hold E",
+    "更换子弹": "Reload",
+    "当弹夹子弹不多时，按R键可以更换子弹": "Press R to reload when your magazine runs low",
+    "同阵营成员名显示/关闭": "Teammate Names On/Off",
+    "每次按insert键，同阵营成员名会显示或关闭": "Press Insert to show or hide teammate names",
+    "调节鼠标灵敏度": "Mouse Sensitivity",
+    "Pageup键提高鼠标灵敏度/Pagedown键降低鼠标灵敏度": "PgUp/PgDn raise/lower mouse sensitivity",
+    "调节开镜后鼠标灵敏度": "Scoped Sensitivity",
+    "+键提高开镜后鼠标移动速度/-键降低开镜后鼠标移动速度": "+/- raise/lower mouse speed while scoped",
+    "静走": "Walk Quietly",
+    "在移动中按shift，不会发出声音，但移动速度减慢": "Press Shift while moving: silent but slower",
+    "玩家分为两个阵营，只能使用近身武器进行战斗。": "Two teams fight with melee weapons only.",
+    "胜利目标：击杀所有敌对阵营的玩家获得回合胜利。": "Goal: kill every enemy to win the round.",
+    "玩家分为两个阵营，只能使用狙击枪作为武器进行战斗。": "Two teams fight with sniper rifles only.",
+    "胜利目标：率先达成指定的阵营击杀数，或在指定的时间内完成更多的阵营击杀数。": "Goal: reach the team kill target first, or have more team kills when time runs out.",
+    "玩家分为两个阵营，只能使用辅助武器进行战斗。": "Two teams fight with sidearms only."
+  }
+}
