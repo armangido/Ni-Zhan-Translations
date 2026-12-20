@@ -10,6 +10,13 @@ import lzo1x
 import upk_protected
 
 BULK_COMPRESSED_TAG = 0x9E2A83C1
+LZO_FLAG = 0x10
+OODLE_FLAG = 0x100   # chunk blocks are Oodle-compressed (a few v155 HUD textures)
+oodle = None         # decode(block, raw_length) -> bytes for Oodle chunks; set by the installer (see oodle.py)
+
+
+class OodleUnavailable(ValueError):
+    pass
 
 
 def read_props(pkg, b, at=4):
@@ -38,8 +45,8 @@ def read_props(pkg, b, at=4):
             props[names[ni]] = raw
 
 
-def unchunk(b, at, ondisk):
-    """Decode a UE3 compressed bulk chunk starting at the 0x9E2A83C1 tag."""
+def unchunk(b, at, ondisk, decode=None):
+    """Decode a UE3 compressed bulk chunk starting at the 0x9E2A83C1 tag (LZO blocks unless `decode` is given)."""
     tag, blocksize, ctot, utot = struct.unpack_from("<IIII", b, at)
     if tag != BULK_COMPRESSED_TAG:
         raise ValueError("no compressed chunk tag")
@@ -52,7 +59,7 @@ def unchunk(b, at, ondisk):
         p += 8
     out = bytearray()
     for c, u in blocks:
-        out += lzo1x.decompress(b[p:p + c], u)
+        out += (decode or lzo1x.decompress)(bytes(b[p:p + c]), u)
         p += c
     return bytes(out)
 
@@ -82,7 +89,9 @@ def read_texture(data, pkg, export):
         at += 16
         payload = b[at:at + ondisk]
         if payload[:4] == struct.pack("<I", BULK_COMPRESSED_TAG):
-            raw = unchunk(payload, 0, ondisk)
+            if flags & OODLE_FLAG and oodle is None:
+                raise OodleUnavailable("Oodle-compressed texture and no Oodle library")
+            raw = unchunk(payload, 0, ondisk, oodle if flags & OODLE_FLAG else None)
         else:
             raw = bytes(payload)
         at += ondisk

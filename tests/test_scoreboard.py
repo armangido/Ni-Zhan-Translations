@@ -9,6 +9,8 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import lzo1x
+import oodle
 import player_install
 import scoreboard_texture as score
 import ue3_texture as texture
@@ -19,9 +21,10 @@ PILLOW = importlib.util.find_spec("PIL") is not None
 GAME = Path(os.environ.get("NZ_V155_GAME", ""))
 
 
-def synthetic_package(zeros=0, small_mip=False):
+def synthetic_package(zeros=0, small_mip=False, oodle=False):
     """One DXT5 TabScoreBG texture.  zeros: extra zero dwords before the mip count (v155 has one or three);
-    small_mip: add an uncompressed half-size second mip."""
+    small_mip: add an uncompressed half-size second mip; oodle: mark the chunk Oodle-compressed (flag 0x100; the
+    blocks stay LZO, so a test can stand in lzo1x for the Oodle library)."""
     names = ["Core", "Class", "Texture2D", "Textures", "TabScoreBG",
              "Format", "ByteProperty", "PF_DXT5", "None"]
     table = b"".join(struct.pack("<i", len(n) + 1) + n.encode() + bytes(9) for n in names)
@@ -45,7 +48,7 @@ def synthetic_package(zeros=0, small_mip=False):
     head = props + struct.pack("<2i", 8, 0) + bytes(16 + 4 * zeros) + struct.pack("<i", 2 if small_mip else 1)
     other = b"unrelated export"
     offset = start + len(other)
-    blob = (head + struct.pack("<4i", 0, w * h, len(chunk), offset + len(head) + 16)
+    blob = (head + struct.pack("<4i", texture.OODLE_FLAG if oodle else 0, w * h, len(chunk), offset + len(head) + 16)
             + chunk + struct.pack("<2i", w, h))
     if small_mip:
         half = black * (w * h // 4 // 16)
@@ -162,6 +165,24 @@ class ScoreboardTests(unittest.TestCase):
         self.assertNotEqual(tex["mips"][1][2], old["mips"][1][2])
         self.assertEqual(len(tex["mips"][1][2]), len(old["mips"][1][2]))
 
+    def test_oodle_texture_is_written_back_lzo(self):
+        original = synthetic_package(oodle=True)
+        spec = {"Textures.TabScoreBG": {"size": list(score.SIZE), "font_size": 12, "captions": [
+            {"source": "\u6392\u540d", "english": "Rank", "box": [8, 4, 40, 18], "room": [4, 80]}]}}
+        with patch.object(texture, "oodle", lzo1x.decompress):
+            new = score.build_textures(original, spec)
+        pkg = upk.parse(new)
+        export = score.find_texture(pkg, "Textures.TabScoreBG")
+        b = payload(new, export)
+        _props, at = texture.read_props(pkg, b)
+        _n, at = texture.mip_count(b, at)
+        flags = struct.unpack_from("<i", b, at)[0]
+        self.assertFalse(flags & texture.OODLE_FLAG)
+        self.assertTrue(flags & texture.LZO_FLAG)
+        with patch.object(texture, "oodle", None):
+            tex = texture.read_texture(new, pkg, export)  # the game and these tools read it without Oodle
+        self.assertEqual(tex["mips"][0][:2], score.SIZE)
+
     def test_left_aligned_label_starts_at_the_box(self):
         original = synthetic_package()
         pkg = upk.parse(original)
@@ -189,6 +210,29 @@ class ScoreboardTests(unittest.TestCase):
             count, messages, summary = score.install(game, "v155", root / "Scoreboard", apply=False)
             self.assertFalse(summary["skipped"], messages)
             self.assertEqual(path.read_bytes(), original)
+
+
+class OodleTests(unittest.TestCase):
+    def test_oodle_texture_needs_a_decoder(self):
+        original = synthetic_package(oodle=True)
+        pkg = upk.parse(original)
+        with patch.object(texture, "oodle", None):
+            with self.assertRaises(texture.OodleUnavailable):
+                texture.read_texture(original, pkg, score.target(pkg))
+        with patch.object(texture, "oodle", lzo1x.decompress):
+            self.assertEqual(texture.read_texture(original, pkg, score.target(pkg))["mips"][0][:2], score.SIZE)
+
+    def test_numbered_texture_key_picks_one_export(self):
+        pkg = upk.parse(synthetic_package())
+        self.assertEqual(len(score.find_textures(pkg, "Textures.TabScoreBG")), 1)
+        self.assertEqual(score.find_textures(pkg, "Textures.TabScoreBG#0"), score.find_textures(pkg, "Textures.TabScoreBG"))
+        self.assertEqual(score.find_textures(pkg, "Textures.TabScoreBG#1"), [])
+
+    def test_no_library_means_no_decoder(self):
+        with patch.dict(os.environ, {"NZ_OODLE_LIB": ""}), patch.object(oodle.os, "name", "posix"):
+            self.assertIsNone(oodle.load("/nowhere/TGame"))
+        with patch.dict(os.environ, {"NZ_OODLE_LIB": "/nowhere/liboodle.so"}):
+            self.assertIsNone(oodle.load())
 
 
 class TabCaptionDataTests(unittest.TestCase):
@@ -222,6 +266,7 @@ class TabCaptionDataTests(unittest.TestCase):
         self.assertEqual(set(manifest["files"]), {score.REL} | set(self.packages()))
 
     @unittest.skipUnless((GAME / score.TAB_REL).is_file(), "v155 game required")
+    @patch.object(texture, "oodle", oodle.load(GAME))
     def test_v155_tab_textures_exist(self):
         for rel, textures in self.packages().items():
             data = (GAME / rel).read_bytes()
@@ -230,6 +275,9 @@ class TabCaptionDataTests(unittest.TestCase):
                 found = score.find_textures(pkg, path)
                 self.assertTrue(found, (rel, path))
                 for export in found:
-                    tex = texture.read_texture(data, pkg, export)
+                    try:
+                        tex = texture.read_texture(data, pkg, export)
+                    except texture.OodleUnavailable:  # set NZ_OODLE_LIB to check these too
+                        continue
                     self.assertEqual(tex["format"], "PF_DXT5", path)
                     self.assertEqual(list(tex["mips"][0][:2]), spec["size"], path)

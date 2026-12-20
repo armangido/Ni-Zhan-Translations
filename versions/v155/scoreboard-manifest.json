@@ -1,8 +1,20 @@
 {
   "files": {
+    "CookedPC/ATD/UI/ATDHUD.upk": {
+      "sha256": "f88c0656972f708e7c1c0b71f441406262b3371ed0f2dd6a0dd1abf20a2073d9",
+      "size": 5750543
+    },
     "CookedPC/ATD/UI/PVPTDHUD.upk": {
       "sha256": "a55609da9dfc27159cfa55800d593901e8675c62e23afc56f5c3e1e3cd1d4aae",
       "size": 2644903
+    },
+    "CookedPC/Bio/BioHUD.upk": {
+      "sha256": "75e9253b9773abaa3ed68afbc7e4b15cde799773b508fba815fde64f57de2cc4",
+      "size": 3194557
+    },
+    "CookedPC/PVE/ADHUD.upk": {
+      "sha256": "cfdd0a6ce8ced70169c178cd98bf0f5ce1a41867d57dcff56eb9cf3e473fc249",
+      "size": 36672902
     },
     "CookedPC/PVE/BPHUD.upk": {
       "sha256": "77380aa2242a9947a723ec9879b01211847938a89af6504f80480ae170222d25",
@@ -31,6 +43,10 @@
     "CookedPC/TFGame/HUD/TGTFHUD.upk": {
       "sha256": "bc7515c2ff5d22f22e80be1b97e0900ea43a29c7e35216e484d561a00e952de5",
       "size": 584434
+    },
+    "CookedPC/TGSportGame/TGFootBallGameContent.upk": {
+      "sha256": "5a95462275e86711d24cde7d2a693706fecd9a8125d1547482a0cf71294f0566",
+      "size": 4678565
     },
     "CookedPC/TGSportGame/TGTSGameContent.upk": {
       "sha256": "0adf9ef0e90624b17aa8ec001e634feeb3d2d03b3c202f67ee3e8983aec0cb3d",
