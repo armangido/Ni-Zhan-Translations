@@ -1,0 +1,13 @@
+{
+  "about": "Lobby Queue tab (ChannelList movie). The game's script passes these names to the movie at run time, so they are swapped at display only (tools/channel_list_gfx.py); config keeps the Chinese names that script looks things up by. categories: the four big category buttons (box about 7 letters wide at this size; the small English line under each comes from the game data). lists: Mode, Sub-Mode and Map list entries that are not mode or map names in translations/v155/maps-modes.json, which supplies the rest.",
+  "categories": {
+    "推荐玩法": "Featured",
+    "竞技玩法": "PvP",
+    "闯关玩法": "PvE",
+    "对抗玩法": "Versus",
+    "僵尸玩法": "Zombies"
+  },
+  "lists": {
+    "随机地图": "Random Map"
+  }
+}

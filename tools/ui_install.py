@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
+import channel_list_gfx  # noqa: E402
 import ui_package  # noqa: E402
 import upk_protected  # noqa: E402
 
@@ -98,6 +99,8 @@ def patch_ui_package(raw, translate, version, rel):
     new, report = ui_package.patch_package(raw, translate)
     if version == "v155" and rel in create_room_gfx.PATHS:
         new = create_room_gfx.patch_package(new)
+    if version == "v155" and rel in channel_list_gfx.PATHS:
+        new = channel_list_gfx.patch_package(new)
     return new, report
 
 
