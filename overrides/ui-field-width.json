@@ -1,0 +1,23 @@
+{
+  "about": "Right-aligned labels that may grow to the LEFT (the right edge stays put), per movie, keyed by the label's Chinese text; the number is the label's minimum width in movie pixels. Only right-aligned text fields are widened, and only into space that is empty in game. Settings (SystemSettings): the key-binding labels on the Controls and Game tabs are right-aligned against their key boxes with room to their left, so they keep full English words instead of being cut (owner screenshots 2026-12-20).",
+  "movies": {
+    "SystemSettings": {
+      "前进": 100,
+      "换弹夹": 90,
+      "武器切换": 120,
+      "蹲下": 85,
+      "武器特殊功能": 165,
+      "投掷武器切出": 165,
+      "拾取丢弃": 165,
+      "跳跃": 70,
+      "伴生灵技能": 130,
+      "技能触发": 160,
+      "雷达": 80,
+      "积分板切出": 130,
+      "截取画面": 180,
+      "喷漆": 80,
+      "快速队伍聊天": 185,
+      "快速全体聊天": 185
+    }
+  }
+}

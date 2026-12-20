@@ -1,8 +1,11 @@
 """Guarded text-only editor for Scaleform GFX / SWF movies.
 
 Changes ONLY text: DefineEditText initial text, AS1/AS2 constant-pool and
-push strings, AVM2 (ABC) string constants.  Never touches shapes, fonts or
-bitmaps.  Every length (tag, sprite, movie) is recomputed; anything that is
+push strings, AVM2 (ABC) string constants.  Two opt-in layout helpers, both
+driven by per-movie override files: a right-aligned label may grow to the
+left (ui-field-width.json), and a static text listed by its glyphs becomes a
+same-ID text field with English (ui-static-text.json).  Never touches shapes,
+fonts or bitmaps.  Every length (tag, sprite, movie) is recomputed; anything that is
 not understood raises ``Refused`` so the caller can skip the movie.
 
 ``translate(text) -> str | None`` decides what is replaced (exact match only).
@@ -61,6 +64,7 @@ class Edits:
         self.done = []       # (kind, old, new)
         self.skipped = []    # (kind, old, reason)
         self.seen = []       # every decodable string met (for verification)
+        self.resized = []    # (source text, old width px, new width px)
 
 
 def _tr(translate, raw, kind, ed, utf8_ok=True):
@@ -88,9 +92,47 @@ def gfx_has_han(text):
 
 
 # --------------------------------------------------------------- DefineEditText
+def read_rect(p, at):
+    """SWF RECT at `at` -> ([xmin, xmax, ymin, ymax] in twips, end offset)."""
+    nbits = p[at] >> 3
+    size = (5 + 4 * nbits + 7) // 8
+    bits = int.from_bytes(p[at:at + size], "big")
+    vals = []
+    for i in range(4):
+        v = (bits >> (size * 8 - 5 - nbits * (i + 1))) & ((1 << nbits) - 1)
+        vals.append(v - (1 << nbits) if nbits and v >> (nbits - 1) else v)
+    return vals, at + size
+
+
+def rect_bytes(vals):
+    nbits = max(max(v.bit_length() + 1 for v in vals), 1)
+    if nbits > 31:
+        raise Refused("RECT value out of range")
+    bits = nbits
+    for v in vals:
+        bits = (bits << nbits) | (v & ((1 << nbits) - 1))
+    size = (5 + 4 * nbits + 7) // 8
+    return (bits << (size * 8 - 5 - 4 * nbits)).to_bytes(size, "big")
+
+
+def _widen(p, at_rect, rect_end, flags, layout_at, text, translate, ed):
+    """Grow a right-aligned field to the left so a longer label fits; the right edge stays put."""
+    widths = getattr(translate, "widths", None)
+    want = (widths or {}).get(text.strip())
+    if not want or not flags & 0x0020 or p[layout_at] != 1:   # right-aligned only
+        return p
+    vals, _ = read_rect(p, at_rect)
+    old = vals[1] - vals[0]
+    if want * 20 <= old:
+        return p
+    vals[0] = vals[1] - int(round(want * 20))
+    ed.resized.append((text.strip(), old / 20, want))
+    return p[:at_rect] + rect_bytes(vals) + p[rect_end:]
+
+
 def edit_text_payload(p, translate, ed, utf8_ok):
     end = len(p)
-    at = _rect_end(p, 2)
+    rect_end = at = _rect_end(p, 2)
     flags = int.from_bytes(p[at:at + 2], "big")
     at += 2
 
@@ -110,6 +152,7 @@ def edit_text_payload(p, translate, ed, utf8_ok):
         at += 4
     if flags & 0x0200:
         at += 2
+    layout_at = at
     if flags & 0x0020:
         at += 9
     e = cstr(at)                      # variable name
@@ -119,8 +162,112 @@ def edit_text_payload(p, translate, ed, utf8_ok):
     e = cstr(at)
     if e + 1 != end:
         raise Refused("trailing DefineEditText bytes")
-    new = _tr(translate, p[at:e], "DefineEditText", ed, utf8_ok)
-    return p if new is None else p[:at] + new + b"\0"
+    source = p[at:e]
+    new = _tr(translate, source, "DefineEditText", ed, utf8_ok)
+    out = p if new is None else p[:at] + new + b"\0"
+    if new is not None:
+        out = _widen(out, 2, rect_end, flags, layout_at, source.decode("utf-8"), translate, ed)
+    return out
+
+
+# --------------------------------------------------------------- DefineText (static text)
+class _Bits:
+    def __init__(self, data, at):
+        self.d, self.pos = data, at * 8
+
+    def u(self, n):
+        v = 0
+        for _ in range(n):
+            if self.pos >> 3 >= len(self.d):
+                raise Refused("truncated bit field")
+            v = (v << 1) | ((self.d[self.pos >> 3] >> (7 - (self.pos & 7))) & 1)
+            self.pos += 1
+        return v
+
+    def s(self, n):
+        v = self.u(n)
+        return v - (1 << n) if n and v >> (n - 1) else v
+
+    def end(self):
+        return (self.pos + 7) >> 3
+
+
+def static_text(p, tag):
+    """DefineText/DefineText2 -> dict(id, rect twips, tx, ty, font, height, color, glyphs) or Refused."""
+    cid = int.from_bytes(p[:2], "little")
+    rect, at = read_rect(p, 2)
+    b = _Bits(p, at)
+    if b.u(1):
+        raise Refused("scaled static text")
+    if b.u(1):
+        raise Refused("rotated static text")
+    n = b.u(5)
+    tx, ty = b.s(n), b.s(n)
+    at = b.end()
+    gbits, abits = p[at], p[at + 1]
+    at += 2
+    font = color = height = None
+    glyphs = []
+    while True:
+        if at >= len(p):
+            raise Refused("unterminated DefineText")
+        flags = p[at]
+        at += 1
+        if flags == 0:
+            break
+        if flags & 0x08:
+            font = int.from_bytes(p[at:at + 2], "little"); at += 2
+        if flags & 0x04:
+            k = 4 if tag == 33 else 3
+            color = bytes(p[at:at + k]) + (b"\xff" if k == 3 else b""); at += k
+        if flags & 0x01:
+            at += 2
+        if flags & 0x02:
+            at += 2
+        if flags & 0x08:
+            height = int.from_bytes(p[at:at + 2], "little"); at += 2
+        count = p[at]
+        at += 1
+        b = _Bits(p, at)
+        for _ in range(count):
+            glyphs.append(b.u(gbits))
+            b.s(abits)
+        at = b.end()
+    if at != len(p):
+        raise Refused("trailing DefineText bytes")
+    return dict(id=cid, rect=rect, tx=tx, ty=ty, font=font, height=height, color=color, glyphs=glyphs)
+
+
+def static_text_payload(p, tag, translate, ed):
+    """Swap one static text (drawn glyphs, no characters) for a same-ID read-only text field with English.
+
+    The field keeps the font, size and colour, and its right edge stays where the drawn text ended.
+    Returns (tag code, payload)."""
+    table = getattr(translate, "static", None)
+    if not table:
+        return tag, p
+    try:
+        st = static_text(p, tag)
+    except (Refused, IndexError) as e:
+        ed.skipped.append(("DefineText", "", "unparsed: %s" % e))
+        return tag, p
+    hit = table.get(" ".join(str(g) for g in st["glyphs"]))
+    if not hit or st["font"] is None or st["height"] is None:
+        return tag, p
+    english = hit["english"].encode("utf-8")
+    if b"\0" in english:
+        raise Refused("translation contains NUL")
+    x1, y0, y1 = st["rect"][1] + st["tx"], st["rect"][2] + st["ty"], st["rect"][3] + st["ty"]
+    x0 = x1 - int(round(hit["width"] * 20))
+    rect = rect_bytes([x0, x1 + 40, y0 - 20, y1 + 60])
+    flags = 0x8D31  # HasText ReadOnly HasTextColor HasFont / HasLayout NoSelect UseOutlines
+    layout = bytes([1]) + bytes(6) + (40).to_bytes(2, "little")   # right-aligned, leading 2 px
+    body = (st["id"].to_bytes(2, "little") + rect + flags.to_bytes(2, "big") + st["font"].to_bytes(2, "little")
+            + st["height"].to_bytes(2, "little") + (st["color"] or b"\xff\xff\xff\xff") + layout + b"\0"
+            + english + b"\0")
+    ed.done.append(("DefineText", hit["source"], hit["english"]))
+    ed.seen.append(hit["english"])
+    return 37, body
 
 
 # --------------------------------------------------------------- AS1/AS2
@@ -353,8 +500,11 @@ def rewrite_tags(data, at, end, translate, ed, utf8_ok):
     out = bytearray()
     for code, hdr, ps, pe, long_form in split_tags(data, at, end):
         p = bytes(data[ps:pe])
+        out_code = code
         if code == 37:
             np_ = edit_text_payload(p, translate, ed, utf8_ok)
+        elif code in (11, 33):
+            out_code, np_ = static_text_payload(p, code, translate, ed)
         elif code == 12:
             np_ = actions_payload(p, 0, translate, ed, utf8_ok)
         elif code == 59:
@@ -386,7 +536,7 @@ def rewrite_tags(data, at, end, translate, ed, utf8_ok):
         if np_ is p:
             out += data[hdr:pe]
         else:
-            out += tag_bytes(code, np_, long_form)
+            out += tag_bytes(out_code, np_, long_form)
     return bytes(out)
 
 

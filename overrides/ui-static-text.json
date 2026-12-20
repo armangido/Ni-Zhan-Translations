@@ -1,0 +1,22 @@
+{
+  "about": "Static texts (drawn glyphs with no characters, so the text pass cannot see them) replaced by a read-only text field with the same character ID, font, size and colour, right-aligned where the drawn text ended. Keyed per movie by the glyph indices of the $simhei_bold font in gfxfontlib, in drawing order; source is the Chinese the glyphs draw (read from the owner's screenshots), width is the new field's width in movie pixels.",
+  "movies": {
+    "SystemSettings": {
+      "4966 5874 18601 16254 6383": {
+        "source": "快捷键调整",
+        "english": "Hotkeys",
+        "width": 118
+      },
+      "1280 3892 26": {
+        "source": "内容:",
+        "english": "Message:",
+        "width": 110
+      },
+      "3905 16232 13669 1571 2649 3208 26": {
+        "source": "密语自动回复:",
+        "english": "Auto-Reply:",
+        "width": 147
+      }
+    }
+  }
+}
