@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 import channel_list_gfx as queue
+import room_settings_gfx as rooms
 import create_room_gfx as room
 import gfx_readonly
 import nzqq_tr as tr
@@ -127,7 +128,55 @@ class QueueTabPatchTests(unittest.TestCase):
         self.assertIn("channel_list_gfx.patch_package", (ROOT / "tools/ui_install.py").read_text("utf-8"))
 
 
+class RoomSettingsTests(unittest.TestCase):
+    def setters(self):
+        out, bodies = {}, {}
+        for i, (name, (opcode, array, kind, _length, _hashes)) in enumerate(rooms.SETTERS.items()):
+            body = bytes([0x17]) * (3 + i)
+            bodies[name] = body
+            out[name] = (opcode, array, kind, len(body), {hashlib.sha256(body).hexdigest()})
+        code = b"".join(function(n, b, rooms.SETTERS[n][0] == 0x8E) for n, b in bodies.items()) + b"\0"
+        return out, bodies, code
+
+    def test_lists_and_names_get_the_new_room_labels(self):
+        self.assertEqual(rooms.labels("modes"), room.mode_labels())
+        maps = rooms.labels("maps")
+        self.assertEqual(maps["樱之谷流金"], room.map_labels()["樱之谷流金"])
+        self.assertEqual(maps["随机地图"], "Random Map")
+        # the names in the owner's room screenshot
+        for name in ("刀锋乱舞", "躲猫猫", "变异狂潮", "钢铁战士", "变异战", "英雄对决", "僵尸猎杀", "机甲战", "机甲对战",
+                     "机战风暴", "坦克战", "疯狂团队战"):
+            self.assertFalse(HAN.search(rooms.labels("modes")[name]), name)
+
+    def test_every_setter_gets_its_prefix(self):
+        setters, bodies, code = self.setters()
+        new = rooms.patch_movie(movie(code), setters)
+        patched = [p for path, c, p in gfx_readonly.nested_tags(new) if c == 12][0]
+        for name, body in bodies.items():
+            prefix = rooms.prefix_for(name)
+            size_at, start = queue.function_header(patched, name, rooms.SETTERS[name][0])
+            self.assertEqual(struct.unpack_from("<H", patched, size_at)[0], len(prefix) + len(body))
+            self.assertEqual(patched[start:start + len(prefix) + len(body)], prefix + body)
+        with self.assertRaises(ValueError):
+            rooms.patch_movie(new, setters)
+
+    def test_argument_prefix_rewrites_register_one(self):
+        prefix = rooms.argument_prefix({"躲猫猫": "Hide and Seek"})
+        self.assertIn("躲猫猫".encode() + b"\0\0Hide and Seek\0", prefix)
+        self.assertIn(b"\x96\x02\x00\x04\x01", prefix)          # push r1
+        self.assertTrue(prefix.endswith(b"\x87\x01\x00\x01\x17"))  # r1 = value; pop
+        self.assertEqual(rooms.PATHS, ("CookedPC/UI/TGUI_Movies_NewUI.upk",))
+
+
 class LobbyFitTests(unittest.TestCase):
+    def test_room_buttons_are_short(self):
+        reviewed = tr.load(ROOT / "glossary" / "v155-ui-reviewed-batch300.json")
+        self.assertEqual(reviewed["MultiPlayerRoom.kickPlayer_btn.踢出玩家"], "MultiPlayerRoom.kickPlayer_btn.Kick")
+        self.assertEqual(reviewed["MultiPlayerRoom.InviteFriend_btn.邀请玩家"], "MultiPlayerRoom.InviteFriend_btn.Invite")
+        bindings = {row["key"]: row["english"] for row in tr.load(ROOT / "overrides" / "bindings.json")}
+        self.assertLessEqual(len(bindings["PreMatchScoreName"]), 9)
+        self.assertLessEqual(len(ui_install.movie_overrides()["Chat"]["招募"]), 5)
+
     def test_previous_match_button_is_short(self):
         movies = ui_install.movie_overrides()
         self.assertLessEqual(len(movies["ChannelList"]["上局战绩"]), 7)

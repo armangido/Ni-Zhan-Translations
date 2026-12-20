@@ -127,14 +127,14 @@ def patch_actions(code, setters=None):
     return code
 
 
-def _find(data, at, end, path=()):
-    """Yield (path of (hdr, start, end, long_form, code) tags down to a DoAction, its payload span)."""
+def _find(data, at, end, names, path=()):
+    """Yield the path of (code, hdr, start, end, long_form) tags down to each DoAction holding all names."""
     for code, hdr, start, stop, long_form in gfx.split_tags(data, at, end):
         here = path + ((code, hdr, start, stop, long_form),)
-        if code == 12 and all(n.encode() + b"\0" in data[start:stop] for n in SETTERS):
+        if code == 12 and all(n.encode() + b"\0" in data[start:stop] for n in names):
             yield here
         elif code == 39:
-            yield from _find(data, start + 4, stop, here)
+            yield from _find(data, start + 4, stop, names, here)
 
 
 def _replace(data, path, payload):
@@ -148,25 +148,30 @@ def _replace(data, path, payload):
     return _replace(data, path[:-1], parent)
 
 
-def action_tag(movie):
+def action_tag(movie, names=None):
     if movie[:3] != b"GFX" or movie[3] < 7:
-        raise ValueError("unsupported Queue tab movie")
-    hits = list(_find(movie, gfx._rect_end(movie, 8) + 4, len(movie)))
+        raise ValueError("unsupported %s movie" % EXPORT)
+    hits = list(_find(movie, gfx._rect_end(movie, 8) + 4, len(movie), SETTERS if names is None else names))
     if len(hits) != 1:
-        raise ValueError("expected one v155 Queue tab action tag")
+        raise ValueError("expected one v155 action tag holding %s" % ", ".join(names or SETTERS))
     return hits[0]
+
+
+def replace_actions(movie, path, code):
+    """Movie with the DoAction at the end of path holding code instead (sprite and movie sizes fixed)."""
+    updated = _replace(movie, path, code)
+    return updated[:4] + struct.pack("<I", len(updated)) + updated[8:]
 
 
 def patch_movie(movie, setters=None):
     path = action_tag(movie)
     _code, _hdr, start, stop, _long = path[-1]
-    updated = _replace(movie, path, patch_actions(movie[start:stop], setters))
-    return updated[:4] + struct.pack("<I", len(updated)) + updated[8:]
+    return replace_actions(movie, path, patch_actions(movie[start:stop], setters))
 
 
-def movies(raw):
+def movies(raw, name=EXPORT):
     for export in upk_protected.parse(raw).exports:
-        if export["name"] != EXPORT:
+        if export["name"] != name:
             continue
         payload = raw[export["offset"]:export["offset"] + export["size"]]
         for length, start, count in ui_package.find_movies(payload):
