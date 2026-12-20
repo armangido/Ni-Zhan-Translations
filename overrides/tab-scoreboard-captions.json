@@ -1,5 +1,5 @@
 {
-  "_comment": "Column headings and side names baked into the PvP Tab scoreboard backgrounds (TG_InGameHud.upk). box = area repainted [left, top, right, bottom) in texture pixels; room = left/right limit for the English label (defaults to the box); size = largest font size (default 11).",
+  "_comment": "Column headings and side names baked into the Tab scoreboard backgrounds, per package and texture (\"Group.Name\"; every export of that name is repainted). box = area repainted [left, top, right, bottom) in texture pixels; room = left/right limit for the English label (defaults to the box); size = largest font size for one caption, font_size = the same for a whole texture (default 11); align \"left\" starts the label at the box's left edge instead of centering it.",
   "CookedPC/UI/TG_InGameHud.upk": {
     "CM.Tab_G_Team_bg": {"size": [1024, 1024], "captions": [
       {"source": "阵营", "english": "Side", "box": [19, 6, 51, 20], "room": [8, 56]},
@@ -298,6 +298,305 @@
     ]},
     "TabScore.TabScore_TaskPanelTitle": {"size": [128, 64], "captions": [
       {"source": "任务进度", "english": "Progress", "box": [1, 1, 75, 20], "size": 14}
+    ]}
+  },
+  "CookedPC/ATD/UI/PVPTDHUD.upk": {
+    "Textures.Tab": {"size": [1024, 512], "font_size": 13, "captions": [
+      {"source": "阵营", "english": "Side", "box": [31, 4, 62, 20], "room": [14, 80]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [82, 4, 139, 20], "room": [80, 200]},
+      {"source": "昵称", "english": "Nickname", "box": [229, 4, 259, 20], "room": [170, 320]},
+      {"source": "战队", "english": "Clan", "box": [374, 5, 404, 21], "room": [320, 470]},
+      {"source": "积分", "english": "Points", "box": [536, 5, 566, 20], "room": [480, 620]},
+      {"source": "杀敌/阵亡", "english": "Kills/Deaths", "box": [675, 5, 741, 20], "room": [620, 800]},
+      {"source": "杀怪", "english": "Mob Kills", "box": [845, 4, 875, 20], "room": [800, 940]},
+      {"source": "阵营", "english": "Side", "box": [31, 266, 62, 282], "room": [14, 80]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [82, 266, 139, 282], "room": [80, 200]},
+      {"source": "昵称", "english": "Nickname", "box": [228, 266, 258, 282], "room": [170, 320]},
+      {"source": "战队", "english": "Clan", "box": [375, 266, 405, 282], "room": [320, 470]},
+      {"source": "积分", "english": "Points", "box": [536, 267, 566, 282], "room": [480, 620]},
+      {"source": "杀敌/阵亡", "english": "Kills/Deaths", "box": [675, 267, 741, 282], "room": [620, 800]},
+      {"source": "杀怪", "english": "Mob Kills", "box": [845, 266, 875, 282], "room": [800, 940]},
+      {"source": "突击者", "english": "Attackers", "box": [20, 200, 74, 219], "room": [14, 80], "size": 15},
+      {"source": "守卫者", "english": "Guards", "box": [22, 463, 69, 481], "room": [14, 80], "size": 15}
+    ]}
+  },
+  "CookedPC/TFGame/HUD/TGTFHUD.upk": {
+    "Texture.TabScore_Gov_bg": {"size": [1024, 1024], "font_size": 12, "captions": [
+      {"source": "阵营", "english": "Side", "box": [29, 4, 60, 22], "room": [14, 80]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [81, 5, 133, 19], "room": [80, 180]},
+      {"source": "昵称", "english": "Nickname", "box": [226, 4, 253, 18], "room": [180, 320]},
+      {"source": "得分", "english": "Score", "box": [379, 4, 405, 18], "room": [330, 450]},
+      {"source": "杀敌", "english": "Kills", "box": [489, 5, 515, 18], "room": [455, 528]},
+      {"source": "阵亡", "english": "Deaths", "box": [544, 5, 570, 18], "room": [528, 585]},
+      {"source": "阵营", "english": "Side", "box": [29, 266, 60, 284], "room": [14, 80]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [81, 268, 133, 282], "room": [80, 180]},
+      {"source": "昵称", "english": "Nickname", "box": [226, 268, 253, 282], "room": [180, 320]},
+      {"source": "得分", "english": "Score", "box": [379, 269, 405, 283], "room": [330, 450]},
+      {"source": "杀敌", "english": "Kills", "box": [489, 269, 515, 282], "room": [455, 528]},
+      {"source": "阵亡", "english": "Deaths", "box": [538, 269, 564, 282], "room": [528, 585]},
+      {"source": "守卫者", "english": "Guards", "box": [22, 203, 69, 221], "room": [14, 80], "size": 15},
+      {"source": "突击者", "english": "Attackers", "box": [20, 464, 74, 483], "room": [14, 80], "size": 15}
+    ]},
+    "Texture.TabScore_Reb_bg": {"size": [1024, 1024], "font_size": 12, "captions": [
+      {"source": "阵营", "english": "Side", "box": [29, 4, 60, 22], "room": [14, 80]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [81, 6, 133, 20], "room": [80, 180]},
+      {"source": "昵称", "english": "Nickname", "box": [226, 6, 253, 20], "room": [180, 320]},
+      {"source": "得分", "english": "Score", "box": [379, 4, 405, 18], "room": [330, 450]},
+      {"source": "杀敌", "english": "Kills", "box": [489, 7, 515, 20], "room": [455, 528]},
+      {"source": "阵亡", "english": "Deaths", "box": [538, 7, 564, 20], "room": [528, 585]},
+      {"source": "阵营", "english": "Side", "box": [29, 266, 60, 284], "room": [14, 80]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [78, 266, 135, 283], "room": [78, 180]},
+      {"source": "昵称", "english": "Nickname", "box": [226, 266, 253, 280], "room": [180, 320]},
+      {"source": "得分", "english": "Score", "box": [379, 267, 405, 281], "room": [330, 450]},
+      {"source": "杀敌", "english": "Kills", "box": [489, 267, 515, 280], "room": [455, 528]},
+      {"source": "阵亡", "english": "Deaths", "box": [544, 267, 570, 280], "room": [528, 585]},
+      {"source": "突击者", "english": "Attackers", "box": [20, 202, 74, 221], "room": [14, 80], "size": 15},
+      {"source": "守卫者", "english": "Guards", "box": [22, 464, 69, 483], "room": [14, 80], "size": 15}
+    ]}
+  },
+  "CookedPC/TGSportGame/TGTSGameContent.upk": {
+    "Texture.TabScore_bg": {"size": [1024, 1024], "font_size": 12, "captions": [
+      {"source": "本局排名", "english": "Rank", "box": [6, 6, 58, 20], "room": [2, 90]},
+      {"source": "昵称", "english": "Nickname", "box": [128, 6, 155, 20], "room": [90, 200]},
+      {"source": "战队", "english": "Clan", "box": [246, 6, 272, 20], "room": [200, 310]},
+      {"source": "得分", "english": "Score", "box": [344, 6, 369, 20], "room": [310, 395]},
+      {"source": "命中", "english": "Hits", "box": [415, 6, 439, 20], "room": [395, 452]},
+      {"source": "失误", "english": "Misses", "box": [465, 6, 490, 20], "room": [452, 512]}
+    ]}
+  },
+  "CookedPC/TWM/UI/TWMGameUIAsset.upk": {
+    "TabScoreBoard.Tab": {"size": [1024, 512], "font_size": 13, "captions": [
+      {"source": "阵营", "english": "Side", "box": [31, 4, 62, 20], "room": [14, 78]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [82, 4, 139, 20], "room": [78, 200]},
+      {"source": "昵称", "english": "Nickname", "box": [229, 4, 259, 20], "room": [170, 320]},
+      {"source": "战队", "english": "Clan", "box": [374, 5, 404, 21], "room": [320, 470]},
+      {"source": "积分", "english": "Points", "box": [536, 5, 566, 20], "room": [480, 620]},
+      {"source": "阵营", "english": "Side", "box": [31, 266, 62, 282], "room": [14, 78]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [82, 266, 139, 282], "room": [78, 200]},
+      {"source": "昵称", "english": "Nickname", "box": [228, 266, 258, 282], "room": [170, 320]},
+      {"source": "战队", "english": "Clan", "box": [375, 266, 405, 282], "room": [320, 470]},
+      {"source": "积分", "english": "Points", "box": [537, 267, 566, 282], "room": [480, 620]},
+      {"source": "突击者", "english": "Attackers", "box": [20, 200, 74, 219], "room": [14, 80], "size": 15},
+      {"source": "守卫者", "english": "Guards", "box": [22, 463, 69, 481], "room": [14, 80], "size": 15}
+    ]},
+    "TabScoreBoard.score_bg02": {"size": [1024, 512], "font_size": 13, "captions": [
+      {"source": "阵营", "english": "Side", "box": [31, 4, 62, 20], "room": [14, 78]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [75, 4, 134, 20], "room": [75, 200]},
+      {"source": "昵称", "english": "Nickname", "box": [229, 4, 259, 20], "room": [170, 320]},
+      {"source": "战队", "english": "Clan", "box": [374, 5, 404, 21], "room": [320, 470]},
+      {"source": "积分", "english": "Points", "box": [536, 5, 566, 20], "room": [480, 620]},
+      {"source": "阵营", "english": "Side", "box": [31, 266, 62, 282], "room": [14, 78]},
+      {"source": "阵营排名", "english": "Team Rank", "box": [78, 266, 134, 282], "room": [78, 200]},
+      {"source": "昵称", "english": "Nickname", "box": [228, 266, 258, 282], "room": [170, 320]},
+      {"source": "战队", "english": "Clan", "box": [375, 266, 405, 282], "room": [320, 470]},
+      {"source": "积分", "english": "Points", "box": [537, 267, 566, 282], "room": [480, 620]},
+      {"source": "突击者", "english": "Attackers", "box": [20, 200, 74, 219], "room": [14, 80], "size": 15},
+      {"source": "守卫者", "english": "Guards", "box": [22, 463, 69, 481], "room": [14, 80], "size": 15}
+    ]},
+    "TabScoreBoard.TabScore": {"size": [1024, 512], "font_size": 13, "captions": [
+      {"source": "阵营", "english": "Side", "box": [35, 8, 67, 24], "room": [20, 86]},
+      {"source": "昵称", "english": "Nickname", "box": [233, 8, 263, 24], "room": [150, 360]},
+      {"source": "得分", "english": "Score", "box": [444, 9, 474, 24], "room": [380, 505]},
+      {"source": "总分", "english": "Total", "box": [550, 9, 579, 23], "room": [505, 620]},
+      {"source": "阵营", "english": "Side", "box": [35, 270, 67, 286], "room": [20, 86]},
+      {"source": "昵称", "english": "Nickname", "box": [233, 270, 263, 286], "room": [150, 360]},
+      {"source": "得分", "english": "Score", "box": [444, 271, 474, 286], "room": [380, 505]},
+      {"source": "总分", "english": "Total", "box": [551, 271, 580, 285], "room": [505, 620]},
+      {"source": "突击者", "english": "Attackers", "box": [25, 204, 79, 223], "room": [20, 86], "size": 15},
+      {"source": "守卫者", "english": "Guards", "box": [27, 467, 74, 485], "room": [20, 86], "size": 15}
+    ]},
+    "TabScoreBoard.TabScore_1": {"size": [1024, 512], "font_size": 13, "captions": [
+      {"source": "阵营", "english": "Side", "box": [30, 9, 60, 25], "room": [12, 80]},
+      {"source": "昵称", "english": "Nickname", "box": [226, 9, 256, 25], "room": [150, 350]},
+      {"source": "得分", "english": "Score", "box": [437, 10, 467, 25], "room": [380, 500]},
+      {"source": "总分", "english": "Total", "box": [543, 10, 571, 24], "room": [500, 620]},
+      {"source": "阵营", "english": "Side", "box": [30, 160, 60, 176], "room": [12, 80]},
+      {"source": "昵称", "english": "Nickname", "box": [226, 160, 256, 176], "room": [150, 350]},
+      {"source": "得分", "english": "Score", "box": [437, 161, 467, 176], "room": [380, 500]},
+      {"source": "总分", "english": "Total", "box": [544, 161, 573, 175], "room": [500, 620]},
+      {"source": "突击者", "english": "Attackers", "box": [19, 116, 70, 134], "room": [12, 80], "size": 15},
+      {"source": "守卫者", "english": "Guards", "box": [20, 269, 70, 286], "room": [12, 80], "size": 15}
+    ]}
+  },
+  "CookedPC/UI/CATHUD.upk": {
+    "Texture.CATTabBoard": {"size": [1024, 1024], "font_size": 12, "captions": [
+      {"source": "排名", "english": "Rank", "box": [11, 3, 37, 19], "room": [4, 80]},
+      {"source": "昵称", "english": "Nickname", "box": [149, 6, 172, 19], "room": [100, 220]},
+      {"source": "得分", "english": "Score", "box": [265, 6, 288, 19], "room": [220, 330]},
+      {"source": "排名", "english": "Rank", "box": [435, 3, 460, 19], "room": [427, 500]},
+      {"source": "昵称", "english": "Nickname", "box": [573, 6, 596, 19], "room": [520, 640]},
+      {"source": "得分", "english": "Score", "box": [688, 6, 712, 19], "room": [640, 760]}
+    ]},
+    "Texture.CATTabBoard32": {"size": [1024, 1024], "font_size": 12, "captions": [
+      {"source": "排名", "english": "Rank", "box": [11, 3, 37, 19], "room": [4, 80]},
+      {"source": "昵称", "english": "Nickname", "box": [149, 6, 172, 19], "room": [100, 220]},
+      {"source": "得分", "english": "Score", "box": [265, 6, 288, 19], "room": [220, 330]},
+      {"source": "排名", "english": "Rank", "box": [435, 3, 460, 19], "room": [427, 500]},
+      {"source": "昵称", "english": "Nickname", "box": [573, 6, 596, 19], "room": [520, 640]},
+      {"source": "得分", "english": "Score", "box": [688, 6, 712, 19], "room": [640, 760]}
+    ]}
+  },
+  "CookedPC/UI/TGJokerHUD.upk": {
+    "Textrue.Tab_BG": {"size": [2048, 1024], "font_size": 18, "captions": [
+      {"source": "排名", "english": "Rank", "box": [447, 174, 488, 193], "room": [440, 560]},
+      {"source": "昵称", "english": "Nickname", "box": [681, 174, 722, 194], "room": [600, 800]},
+      {"source": "战队", "english": "Clan", "box": [890, 174, 931, 194], "room": [810, 1010]},
+      {"source": "分数", "english": "Score", "box": [1069, 174, 1112, 194], "room": [1010, 1160]},
+      {"source": "杀敌", "english": "Kills", "box": [1196, 174, 1238, 194], "room": [1160, 1280]},
+      {"source": "占领", "english": "Captures", "box": [1319, 174, 1359, 193], "room": [1280, 1400]},
+      {"source": "生存", "english": "Survival", "box": [1430, 174, 1473, 194], "room": [1400, 1530]}
+    ]}
+  },
+  "CookedPC/UI/TGDeadspaceHUD.upk": {
+    "Textures.Score_Bkgd": {"size": [1024, 1024], "font_size": 15, "captions": [
+      {"source": "排名", "english": "Rank", "box": [107, 206, 144, 224], "room": [102, 170]},
+      {"source": "阵营", "english": "Side", "box": [195, 206, 233, 225], "room": [170, 270]},
+      {"source": "昵称", "english": "Nickname", "box": [320, 206, 357, 224], "room": [270, 450]},
+      {"source": "分数", "english": "Score", "box": [523, 206, 561, 225], "room": [450, 620]},
+      {"source": "生存", "english": "Survival", "box": [675, 206, 713, 224], "room": [620, 760]},
+      {"source": "阵亡", "english": "Deaths", "box": [807, 206, 844, 224], "room": [760, 900]}
+    ]},
+    "Textures.Score_NewBkgd": {"size": [1024, 512], "font_size": 20, "captions": [
+      {"source": "排名", "english": "Rank", "box": [110, 138, 155, 161], "room": [84, 200]},
+      {"source": "阵营", "english": "Side", "box": [265, 138, 312, 161], "room": [200, 380]},
+      {"source": "昵称", "english": "Nickname", "box": [465, 138, 511, 161], "room": [380, 640]},
+      {"source": "分数", "english": "Score", "box": [763, 138, 810, 161], "room": [640, 940]}
+    ]}
+  },
+  "CookedPC/PVE/IFHUD.upk": {
+    "Textures.TabScoreBG": {"size": [512, 768], "font_size": 14, "captions": [
+      {"source": "排名", "english": "Rank", "box": [24, 151, 52, 167], "room": [20, 80]},
+      {"source": "昵称", "english": "Player", "box": [116, 152, 145, 166], "room": [80, 210]},
+      {"source": "战队", "english": "Clan", "box": [261, 152, 290, 167], "room": [210, 320]},
+      {"source": "本局得分", "english": "Score", "box": [354, 151, 411, 167], "room": [320, 430]},
+      {"source": "当前时长", "english": "Elapsed", "box": [64, 358, 120, 373], "align": "left", "room": [64, 224]},
+      {"source": "我的最高得分", "english": "Best Score", "box": [294, 358, 379, 373], "align": "left", "room": [294, 454]},
+      {"source": "当前个人分数", "english": "Your Score", "box": [64, 384, 149, 399], "align": "left", "room": [64, 224]},
+      {"source": "我的最高杀敌", "english": "Best Kills", "box": [293, 384, 379, 399], "align": "left", "room": [293, 453]},
+      {"source": "当前关卡奖励", "english": "Stage Rewards", "box": [218, 414, 302, 430], "room": [100, 410]},
+      {"source": "掉落列表", "english": "Drops", "box": [63, 425, 120, 441], "align": "left", "room": [63, 223]},
+      {"source": "观察者", "english": "Spectators", "box": [235, 577, 277, 591], "room": [212, 300]}
+    ]}
+  },
+  "CookedPC/PVE/LDHUD.upk": {
+    "Textures.TabScoreBG": {"size": [512, 768], "font_size": 14, "captions": [
+      {"source": "排名", "english": "Rank", "box": [25, 119, 53, 135], "room": [20, 80]},
+      {"source": "昵称", "english": "Player", "box": [117, 120, 146, 134], "room": [80, 210]},
+      {"source": "战队", "english": "Clan", "box": [262, 120, 291, 135], "room": [210, 320]},
+      {"source": "本局得分", "english": "Score", "box": [355, 119, 412, 135], "room": [320, 430]},
+      {"source": "当前时长", "english": "Elapsed", "box": [64, 268, 120, 283], "align": "left", "room": [64, 224]},
+      {"source": "我的最高得分", "english": "Best Score", "box": [293, 268, 379, 283], "align": "left", "room": [293, 453]},
+      {"source": "当前个人分数", "english": "Your Score", "box": [63, 294, 149, 309], "align": "left", "room": [63, 223]},
+      {"source": "我的最高杀敌", "english": "Best Kills", "box": [293, 295, 380, 309], "align": "left", "room": [293, 453]},
+      {"source": "当前关卡奖励", "english": "Stage Rewards", "box": [216, 327, 300, 342], "room": [100, 410]},
+      {"source": "掉落列表", "english": "Drops", "box": [32, 344, 91, 360], "align": "left", "room": [32, 192]},
+      {"source": "观察者", "english": "Spectators", "box": [235, 491, 277, 505], "room": [212, 300]}
+    ]}
+  },
+  "CookedPC/PVE/WB1HUD.upk": {
+    "Textures.WB1TabScoreBG": {"size": [512, 768], "font_size": 14, "captions": [
+      {"source": "排名", "english": "Rank", "box": [25, 119, 53, 135], "room": [20, 80]},
+      {"source": "昵称", "english": "Player", "box": [117, 120, 146, 134], "room": [80, 210]},
+      {"source": "战队", "english": "Clan", "box": [262, 120, 291, 135], "room": [210, 320]},
+      {"source": "本局得分", "english": "Score", "box": [355, 119, 412, 135], "room": [320, 430]},
+      {"source": "当前时长", "english": "Elapsed", "box": [64, 385, 120, 400], "align": "left", "room": [64, 224]},
+      {"source": "我的最高得分", "english": "Best Score", "box": [293, 385, 379, 400], "align": "left", "room": [293, 453]},
+      {"source": "当前个人分数", "english": "Your Score", "box": [63, 411, 149, 426], "align": "left", "room": [63, 223]},
+      {"source": "我的最高杀敌", "english": "Best Kills", "box": [293, 412, 380, 426], "align": "left", "room": [293, 453]},
+      {"source": "当前关卡BOSS-", "english": "Stage Boss -", "box": [157, 445, 265, 460], "room": [100, 410]}
+    ]},
+    "Textures.BossScoreEXBkg_Tokarev": {"size": [1024, 1000], "font_size": 16, "captions": [
+      {"source": "本关得分奖励", "english": "Stage Score Rewards", "box": [455, 118, 566, 138], "room": [380, 640]},
+      {"source": "排名", "english": "Rank", "box": [133, 162, 168, 181], "room": [118, 250]},
+      {"source": "综合评价", "english": "Rating", "box": [308, 162, 381, 182], "room": [250, 415]},
+      {"source": "收益", "english": "Earnings", "box": [431, 162, 468, 181], "room": [415, 505]},
+      {"source": "排名", "english": "Rank", "box": [530, 162, 565, 181], "room": [516, 650]},
+      {"source": "综合评价", "english": "Rating", "box": [705, 162, 778, 182], "room": [650, 812]},
+      {"source": "收益", "english": "Earnings", "box": [828, 162, 865, 181], "room": [812, 905]}
+    ]}
+  },
+  "CookedPC/PVE/BPHUD.upk": {
+    "Texture.BP_Tab_4_BG": {"size": [512, 768], "font_size": 14, "captions": [
+      {"source": "排名", "english": "Rank", "box": [25, 119, 53, 135], "room": [20, 80]},
+      {"source": "昵称", "english": "Player", "box": [117, 120, 146, 134], "room": [80, 210]},
+      {"source": "战队", "english": "Clan", "box": [262, 120, 291, 135], "room": [210, 320]},
+      {"source": "本局得分", "english": "Score", "box": [355, 119, 412, 135], "room": [320, 430]},
+      {"source": "当前时长", "english": "Elapsed", "box": [64, 267, 120, 282], "align": "left", "room": [64, 224]},
+      {"source": "我的最高得分", "english": "Best Score", "box": [293, 267, 379, 282], "align": "left", "room": [293, 453]},
+      {"source": "当前个人分数", "english": "Your Score", "box": [63, 294, 149, 308], "align": "left", "room": [63, 223]},
+      {"source": "我的最高杀敌", "english": "Best Kills", "box": [293, 294, 380, 308], "align": "left", "room": [293, 453]},
+      {"source": "当前 BOSS", "english": "Current Boss", "box": [217, 327, 290, 341], "room": [100, 410]},
+      {"source": "掉落列表", "english": "Drops", "box": [32, 343, 91, 359], "align": "left", "room": [32, 192]},
+      {"source": "观察者", "english": "Spectators", "box": [235, 490, 277, 504], "room": [212, 300]}
+    ]},
+    "Texture.RankingScore_bg": {"size": [512, 512], "font_size": 18, "captions": [
+      {"source": "个人评分", "english": "Your Rating", "box": [218, 76, 293, 96], "room": [170, 340]},
+      {"source": "攻击Boss", "english": "Boss Damage", "box": [84, 122, 165, 141], "align": "left", "room": [84, 314]},
+      {"source": "个人伤亡", "english": "Your Deaths", "box": [85, 167, 158, 186], "align": "left", "room": [85, 315]},
+      {"source": "复活币使用", "english": "Revive Coins Used", "box": [85, 211, 175, 230], "align": "left", "room": [85, 315]},
+      {"source": "完成时间", "english": "Clear Time", "box": [85, 252, 157, 271], "align": "left", "room": [85, 315]},
+      {"source": "胜利奖励", "english": "Victory Bonus", "box": [85, 295, 157, 314], "align": "left", "room": [85, 315]},
+      {"source": "总 计：", "english": "Total:", "box": [170, 360, 221, 380], "align": "left", "room": [170, 400]}
+    ]}
+  },
+  "CookedPC/PVE/PVEHUD.upk": {
+    "Textures.ADTabScoreBG": {"size": [512, 768], "font_size": 14, "captions": [
+      {"source": "排名", "english": "Rank", "box": [25, 119, 53, 135], "room": [20, 80]},
+      {"source": "昵称", "english": "Player", "box": [117, 120, 146, 134], "room": [80, 210]},
+      {"source": "战队", "english": "Clan", "box": [262, 120, 291, 135], "room": [210, 320]},
+      {"source": "本局得分", "english": "Score", "box": [355, 119, 412, 135], "room": [320, 430]},
+      {"source": "当前时长", "english": "Elapsed", "box": [64, 385, 120, 400], "align": "left", "room": [64, 224]},
+      {"source": "我的最高得分", "english": "Best Score", "box": [293, 385, 379, 400], "align": "left", "room": [293, 453]},
+      {"source": "当前个人分数", "english": "Your Score", "box": [63, 411, 149, 426], "align": "left", "room": [63, 223]},
+      {"source": "我的最高杀敌", "english": "Best Kills", "box": [293, 412, 380, 426], "align": "left", "room": [293, 453]},
+      {"source": "当前关卡BOSS-", "english": "Stage Boss -", "box": [157, 445, 265, 460], "room": [100, 410]},
+      {"source": "掉落列表", "english": "Drops", "box": [32, 461, 91, 477], "align": "left", "room": [32, 192]},
+      {"source": "观察者", "english": "Spectators", "box": [235, 608, 277, 622], "room": [212, 300]}
+    ]},
+    "Textures.ADTabScoreBG_7": {"size": [512, 768], "font_size": 14, "captions": [
+      {"source": "排名", "english": "Rank", "box": [25, 119, 53, 135], "room": [20, 80]},
+      {"source": "昵称", "english": "Player", "box": [117, 120, 146, 134], "room": [80, 210]},
+      {"source": "战队", "english": "Clan", "box": [262, 120, 291, 135], "room": [210, 320]},
+      {"source": "本局得分", "english": "Score", "box": [355, 119, 412, 135], "room": [320, 430]},
+      {"source": "当前时长", "english": "Elapsed", "box": [64, 385, 120, 400], "align": "left", "room": [64, 224]},
+      {"source": "我的最高得分", "english": "Best Score", "box": [293, 385, 379, 400], "align": "left", "room": [293, 453]},
+      {"source": "当前个人分数", "english": "Your Score", "box": [63, 411, 149, 426], "align": "left", "room": [63, 223]},
+      {"source": "我的最高杀敌", "english": "Best Kills", "box": [293, 412, 380, 426], "align": "left", "room": [293, 453]},
+      {"source": "当前关卡BOSS-", "english": "Stage Boss -", "box": [157, 445, 265, 460], "room": [100, 410]},
+      {"source": "掉落列表", "english": "Drops", "box": [32, 461, 91, 477], "align": "left", "room": [32, 192]},
+      {"source": "观察者", "english": "Spectators", "box": [235, 608, 277, 622], "room": [212, 300]}
+    ]},
+    "Textures.ADTabScoreBG_02": {"size": [512, 768], "font_size": 14, "captions": [
+      {"source": "排名", "english": "Rank", "box": [25, 39, 53, 55], "room": [20, 80]},
+      {"source": "昵称", "english": "Player", "box": [117, 40, 146, 54], "room": [80, 210]},
+      {"source": "战队", "english": "Clan", "box": [262, 40, 291, 55], "room": [210, 320]},
+      {"source": "本局得分", "english": "Score", "box": [355, 39, 412, 55], "room": [320, 430]},
+      {"source": "当前时长", "english": "Elapsed", "box": [64, 304, 120, 319], "align": "left", "room": [64, 224]},
+      {"source": "我的最高得分", "english": "Best Score", "box": [293, 304, 379, 319], "align": "left", "room": [293, 453]},
+      {"source": "当前个人分数", "english": "Your Score", "box": [63, 330, 149, 345], "align": "left", "room": [63, 223]},
+      {"source": "我的最高杀敌", "english": "Best Kills", "box": [293, 331, 380, 345], "align": "left", "room": [293, 453]},
+      {"source": "当前关卡BOSS-", "english": "Stage Boss -", "box": [157, 461, 265, 476], "room": [100, 410]},
+      {"source": "星级挑战目标", "english": "Star Goals", "box": [214, 355, 299, 371], "room": [195, 320]},
+      {"source": "掉落列表", "english": "Drops", "box": [32, 477, 91, 493], "align": "left", "room": [32, 192]},
+      {"source": "观察者", "english": "Spectators", "box": [235, 624, 277, 638], "room": [212, 300]}
+    ]},
+    "Textures.BPTabScoreBG": {"size": [512, 768], "font_size": 14, "captions": [
+      {"source": "排名", "english": "Rank", "box": [25, 119, 53, 135], "room": [20, 80]},
+      {"source": "昵称", "english": "Player", "box": [117, 120, 146, 134], "room": [80, 210]},
+      {"source": "战队", "english": "Clan", "box": [262, 120, 291, 135], "room": [210, 320]},
+      {"source": "本局得分", "english": "Score", "box": [355, 119, 412, 135], "room": [320, 430]},
+      {"source": "当前时长", "english": "Elapsed", "box": [64, 385, 120, 400], "align": "left", "room": [64, 224]},
+      {"source": "我的最高得分", "english": "Best Score", "box": [293, 385, 379, 400], "align": "left", "room": [293, 453]},
+      {"source": "当前个人分数", "english": "Your Score", "box": [63, 411, 149, 426], "align": "left", "room": [63, 223]},
+      {"source": "我的最高杀敌", "english": "Best Kills", "box": [293, 412, 380, 426], "align": "left", "room": [293, 453]},
+      {"source": "当前 BOSS", "english": "Current Boss", "box": [217, 445, 290, 459], "room": [100, 410]},
+      {"source": "掉落列表", "english": "Drops", "box": [32, 461, 91, 477], "align": "left", "room": [32, 192]},
+      {"source": "观察者", "english": "Spectators", "box": [235, 608, 277, 622], "room": [212, 300]}
+    ]},
+    "Textures.ADTabScoreBG_Endless": {"size": [596, 572], "font_size": 16, "captions": [
+      {"source": "当前武器", "english": "Current Weapon", "box": [266, 8, 333, 26], "room": [150, 446]},
+      {"source": "当前战术", "english": "Current Tactic", "box": [266, 132, 333, 150], "room": [150, 446]},
+      {"source": "武器属性", "english": "Weapon Stats", "box": [265, 395, 333, 413], "room": [150, 446]}
     ]}
   }
 }

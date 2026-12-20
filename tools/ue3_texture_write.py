@@ -81,12 +81,7 @@ def build_export(old, pkg, export, rgba, w, h, target_offset, *, base_dxt5=None)
     keep each mip's trailing SizeX/SizeY.  Lower mips are box-downscaled from the base image."""
     b = old[export["offset"]:export["offset"] + export["size"]]
     props, at = ue3_texture.read_props(pkg, b)
-    at += 16
-    n = struct.unpack_from("<i", b, at)[0]
-    at += 4
-    if n == 0:
-        n = struct.unpack_from("<i", b, at)[0]
-        at += 4
+    n, at = ue3_texture.mip_count(b, at)
     head = b[:at]
     body = bytearray()
     pos = at
