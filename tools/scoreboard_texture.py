@@ -27,11 +27,14 @@ def target(pkg):
 
 
 def find_textures(pkg, path):
-    """Every Texture2D export named "Group.Name" (a few packages carry the same texture twice)."""
+    """Every Texture2D export named "Group.Name" (a few packages carry the same texture twice); "Group.Name#k"
+    is the k-th of them only, for two same-named textures that differ."""
+    path, _, only = path.partition("#")
     outer, name = path.split(".")
-    return [e for e in pkg.exports
-            if e["name"] == name and e["outer"] > 0 and pkg.exports[e["outer"] - 1]["name"] == outer
-            and e["class_index"] < 0 and pkg.imports[-e["class_index"] - 1]["name"] == "Texture2D"]
+    found = [e for e in pkg.exports
+             if e["name"] == name and e["outer"] > 0 and pkg.exports[e["outer"] - 1]["name"] == outer
+             and e["class_index"] < 0 and pkg.imports[-e["class_index"] - 1]["name"] == "Texture2D"]
+    return found[int(only):int(only) + 1] if only else found
 
 
 def find_texture(pkg, path):
@@ -177,5 +180,8 @@ def install(game, version, backup_root, apply=True):
         captions = tr.load(tr.ROOT / "overrides" / "scoreboard-captions.json")
         return build_bytes(raw, captions), ["Textures.TabScoreBG"]
 
+    if texture.oodle is None:
+        import oodle
+        texture.oodle = oodle.load(game)  # the game's own Oodle library, for the few Oodle-compressed textures
     return loading_install.install(game, version, backup_root, apply=apply, builder=build,
                                    check_fonts=False, manifest_file=manifest)

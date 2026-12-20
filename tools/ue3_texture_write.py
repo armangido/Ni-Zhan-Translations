@@ -97,6 +97,8 @@ def build_export(old, pkg, export, rgba, w, h, target_offset, *, base_dxt5=None)
         if len(raw) != count:
             raise ValueError("mip %d: encoded %d bytes, expected %d" % (k, len(raw), count))
         data = make_chunk(raw) if payload[:4] == struct.pack("<I", CHUNK_TAG) else raw
+        if flags & ue3_texture.OODLE_FLAG:  # written back LZO-compressed, which every reader here and the game decode
+            flags = (flags & ~ue3_texture.OODLE_FLAG) | ue3_texture.LZO_FLAG
         start = target_offset + len(head) + len(body) + 16
         body += struct.pack("<iiii", flags, count, len(data), start) + data + struct.pack("<ii", mw, mh)
     return head + bytes(body) + b[pos:]
