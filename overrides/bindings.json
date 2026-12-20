@@ -318,5 +318,13 @@
     "occurrence": 1,
     "section": "GfxMovie_CreateRoom_New",
     "source": "0人"
+  },
+  {
+    "english": "On",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "EquipBtnLabel",
+    "occurrence": 1,
+    "section": "TGAvatarRoomTips",
+    "source": "装备"
   }
 ]
