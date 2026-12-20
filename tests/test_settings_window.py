@@ -65,7 +65,7 @@ class FieldWidthTests(unittest.TestCase):
 
     def test_right_aligned_label_grows_left_and_keeps_its_right_edge(self):
         data = movie((37, edit_text(406, [-40, 1030, -40, 500], "跳跃", 1)))
-        new, ed = gfx_writer.edit_movie(data, self.translate({"跳跃": 70}))
+        new, ed = gfx_writer.edit_movie(data, self.translate({"跳跃": [53.5, 70]}))
         rect, text = fields(new)[406]
         self.assertEqual(text, "Jump")
         self.assertEqual(rect, [1030 - 1400, 1030, -40, 500])
@@ -74,7 +74,7 @@ class FieldWidthTests(unittest.TestCase):
     def test_left_aligned_or_already_wide_labels_stay(self):
         data = movie((37, edit_text(505, [-40, 870, -40, 500], "跳跃", 0)),
                      (37, edit_text(292, [-40, 2000, -40, 500], "雷达", 1)))
-        new, ed = gfx_writer.edit_movie(data, self.translate({"跳跃": 70, "雷达": 80}))
+        new, ed = gfx_writer.edit_movie(data, self.translate({"跳跃": [43.5, 70], "雷达": [102, 80]}))
         got = fields(new)
         self.assertEqual(got[505], ([-40, 870, -40, 500], "Jump"))
         self.assertEqual(got[292], ([-40, 2000, -40, 500], "Radar"))
@@ -83,10 +83,17 @@ class FieldWidthTests(unittest.TestCase):
     def test_only_settings_labels_are_widened(self):
         widths = ui_install.field_width_overrides()
         self.assertEqual(set(widths), {"SystemSettings"})
-        for source, px in widths["SystemSettings"].items():
+        for source, (measured, px) in widths["SystemSettings"].items():
             with self.subTest(source=source):
                 self.assertTrue(gfx_writer.gfx_has_han(source))
-                self.assertTrue(40 <= px <= 200)
+                self.assertTrue(measured < px <= 200)
+
+    def test_old_ui_layout_is_left_alone(self):
+        # TGUI_Movies has the same movie with narrower boxes; only the measured layout grows.
+        data = movie((37, edit_text(406, [-40, 740, -40, 500], "跳跃", 1)))
+        new, ed = gfx_writer.edit_movie(data, self.translate({"跳跃": [53.5, 70]}))
+        self.assertEqual(fields(new)[406], ([-40, 740, -40, 500], "Jump"))
+        self.assertEqual(ed.resized, [])
         self.assertEqual(ui_install.make_translate({}).for_movie("ShopRoom").widths, {})
 
 

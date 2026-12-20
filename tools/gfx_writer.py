@@ -118,12 +118,13 @@ def rect_bytes(vals):
 def _widen(p, at_rect, rect_end, flags, layout_at, text, translate, ed):
     """Grow a right-aligned field to the left so a longer label fits; the right edge stays put."""
     widths = getattr(translate, "widths", None)
-    want = (widths or {}).get(text.strip())
-    if not want or not flags & 0x0020 or p[layout_at] != 1:   # right-aligned only
+    row = (widths or {}).get(text.strip())
+    if not row or not flags & 0x0020 or p[layout_at] != 1:   # right-aligned only
         return p
+    measured, want = row
     vals, _ = read_rect(p, at_rect)
     old = vals[1] - vals[0]
-    if want * 20 <= old:
+    if abs(old - measured * 20) > 20 or want * 20 <= old:     # another layout of the movie: leave it
         return p
     vals[0] = vals[1] - int(round(want * 20))
     ed.resized.append((text.strip(), old / 20, want))
