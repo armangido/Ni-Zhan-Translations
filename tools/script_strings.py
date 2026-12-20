@@ -20,6 +20,14 @@ the English text, a zero byte, then 0x0B (EX_Nothing, an empty statement) as fil
 blocks that change are recompressed; every chunk keeps its place and span in the file (a smaller
 chunk is zero-padded), because the opaque header holds the chunk table.  A replacement that does
 not fit, or a chunk that would grow, is refused, never guessed.
+
+A package that is not compressed (v155 UTGame.u: the protected header is followed straight by the
+UE3 package) holds its Chinese text as serialized string defaults instead, e.g. the chat channel tags
+"[系统]", "[大厅]" in the chat manager's defaults. A Unicode FString is a negative int32 length
+(characters + 1) followed by zero-terminated UTF-16; it is replaced in place by an ANSI FString of the
+*same byte size*: positive length, the English padded with trailing spaces, a zero byte. The
+property and array sizes around it therefore stay valid. Only text between the header and the
+mirrored footer is touched, and only exact FString runs are matched.
 """
 import struct
 
@@ -101,8 +109,52 @@ def encode(source, english):
     return old, new + bytes([EX_NOTHING]) * (len(old) - len(new))
 
 
+def encode_fstring(source, english):
+    """Old and new byte runs of one serialized string default (same length; English space-padded)."""
+    old = struct.pack("<i", -(len(source) + 1)) + source.encode("utf-16-le") + b"\0\0"
+    if not english or not all(0x20 <= ord(ch) < 0x7F for ch in english):
+        raise Unsupported("replacement must be printable ASCII: %r" % english)
+    size = len(old) - 4
+    if len(english) + 1 > size:
+        raise Unsupported("%r is too long for %r (at most %d characters)" % (english, source, size - 1))
+    new = struct.pack("<i", size) + english.ljust(size - 1).encode("ascii") + b"\0"
+    return old, new
+
+
+def compressed(data):
+    """True for a protected header followed by UE3 compressed chunks, False for a plain package."""
+    if len(data) < 16 or struct.unpack_from("<I", data, 0)[0] not in TAGS:
+        raise Unsupported("not a Tencent protected package")
+    at = struct.unpack_from("<I", data, 4)[0]
+    if not 8 <= at < len(data) - 4:
+        raise Unsupported("implausible header size")
+    return struct.unpack_from("<I", data, at)[0] == CHUNK_TAG
+
+
+def patch_plain(data, table_):
+    """String defaults in an uncompressed protected package. -> (new bytes, {source: count})."""
+    at = struct.unpack_from("<I", data, 4)[0]
+    foot = len(data) - (at - 8 + 11)
+    if foot <= at or bytes(data[8:at]) != bytes(data[foot:foot + at - 8]):
+        raise Unsupported("footer does not mirror the header; unknown layout")
+    out, counts = bytearray(data), {}
+    for source, english in table_.items():
+        old, new = encode_fstring(source, english)
+        n, pos = 0, out.find(old, at, foot)
+        while pos >= 0:
+            out[pos:pos + len(old)] = new
+            n += 1
+            pos = out.find(old, pos + len(new), foot)
+        counts[source] = n
+    if len(out) != len(data) or out[:at] != data[:at] or out[foot:] != data[foot:]:
+        raise Unsupported("patched package changed outside the package body")
+    return bytes(out), counts
+
+
 def patch(data, table_):
     """table_: {Chinese source: English}.  -> (new bytes, {source: count replaced})."""
+    if not compressed(data):
+        return patch_plain(data, table_)
     table = chunks(data)
     plain = bytearray(decompress(data, table))
     original = bytes(plain)
