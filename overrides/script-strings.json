@@ -1,9 +1,28 @@
 {
-  "about": "Chinese string constants written straight into compiled UnrealScript, keyed by package. Each English text replaces the constant in place, so it must be plain ASCII and no longer than the slot (UTF-16 characters x 2 + 1). The Depot sub-tab lists are split on \"_\" in game, one label per tab; the labels match depot-captions.json.",
+  "about": "Chinese string constants written straight into compiled UnrealScript, keyed by package. Each English text replaces the constant in place, so it must be plain ASCII and no longer than the slot (UTF-16 characters x 2 + 1). The Depot sub-tab lists are split on \"_\" in game, one label per tab; the labels match depot-captions.json. CookedPC/UTGame.u is not compressed: there the entries are serialized string defaults (the chat channel tags shown before chat and system lines), replaced by an ANSI string of the same byte size padded with spaces, so each English text may be at most UTF-16 characters x 2 + 1 long.",
   "files": {
     "CookedPC/TGameGfxUI.u": {
       "说明_闯关": "Info_PvE",
       "收到的礼物_发送的礼物": "Received_Sent"
+    },
+    "CookedPC/UTGame.u": {
+      "[系统]": "[System]",
+      "[大厅]": "[Lobby]",
+      "[房间]": "[Room]",
+      "[战队]": "[Clan]",
+      "[全体]": "[All]",
+      "[同盟]": "[Ally]",
+      "[好友]": "[Friend]",
+      "[队友]": "[Team]",
+      "[私人]": "[Private]",
+      "[全频道通知]": "[Channel Alert]",
+      "[全房间通知]": "[Room Alert]",
+      "[全服务器通知]": "[Server Alert]",
+      "[全战队通知]": "[Clan Alert]",
+      "[个人通知]": "[Alert]",
+      "[大喇叭]": "[Megaphone]",
+      "[天梯小队]": "[Rank Squad]",
+      "[战队赛小队]": "[Clan Squad]"
     }
   }
 }

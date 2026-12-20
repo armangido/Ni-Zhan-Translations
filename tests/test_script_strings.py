@@ -121,5 +121,58 @@ class ScriptStringTests(unittest.TestCase):
         self.assertEqual(len(new), len(original))
 
 
+def unicode_fstring(text):
+    return struct.pack("<i", -(len(text) + 1)) + text.encode("utf-16-le") + b"\0\0"
+
+
+def plain_package(body):
+    """Protected header + uncompressed package body + mirrored footer, like v155 UTGame.u."""
+    header_size = 40
+    summary = bytes(range(8, header_size))
+    head = struct.pack("<II", 0x3E27A900, header_size) + summary
+    return head + struct.pack("<I", 0x9E2A83C1 ^ 1) + body + summary + bytes(11)
+
+
+class ChatTagTests(unittest.TestCase):
+    REL = "CookedPC/UTGame.u"
+
+    def test_string_defaults_keep_their_byte_size(self):
+        # StrProperty tag (size 14) holding "[系统]", then an array of two channel tags.
+        body = (b"\xb7\x2b\0\0\0\0\0\0\xcf\xea\0\0\0\0\0\0" + struct.pack("<Q", 14) + unicode_fstring("[系统]")
+                + struct.pack("<i", 2) + unicode_fstring("[系统]") + unicode_fstring("[大厅]") + b"\x01" * 50)
+        raw = plain_package(body)
+        new, counts = ss.patch(raw, {"[系统]": "[System]", "[大厅]": "[Lobby]"})
+        self.assertEqual(counts, {"[系统]": 2, "[大厅]": 1})
+        self.assertEqual(len(new), len(raw))
+        self.assertEqual(new.count(struct.pack("<i", 10) + b"[System] \0"), 2)
+        self.assertIn(struct.pack("<i", 10) + b"[Lobby]  \0", new)
+        self.assertEqual(new[:48], raw[:48])
+        self.assertEqual(new[-43:], raw[-43:])
+        self.assertEqual(ss.patch(new, {"[系统]": "[System]"}), (new, {"[系统]": 0}))
+
+    def test_string_default_too_long_is_refused(self):
+        with self.assertRaises(ss.Unsupported):
+            ss.encode_fstring("[系统]", "[System!!!]")
+        with self.assertRaises(ss.Unsupported):
+            ss.encode_fstring("[系统]", "[系统]")
+
+    def test_every_chat_tag_fits(self):
+        table = ss.strings_for(self.REL, ROOT)
+        self.assertEqual(table["[系统]"], "[System]")
+        for source, english in table.items():
+            old, new = ss.encode_fstring(source, english)
+            self.assertEqual(len(old), len(new), source)
+
+    @unittest.skipUnless((GAME / "CookedPC/UTGame.u").is_file(), "v155 game required")
+    def test_v155_chat_tags(self):
+        original = (GAME / self.REL).read_bytes()
+        self.assertEqual(player_install.tr.digest(original),
+                         player_install.tr.load(ROOT / "versions/v155/script-manifest.json")["files"][self.REL]["sha256"])
+        new, counts = ss.patch(original, ss.strings_for(self.REL, ROOT))
+        self.assertEqual(counts["[系统]"], 2)
+        self.assertNotIn(0, counts.values())
+        self.assertEqual(len(new), len(original))
+
+
 if __name__ == "__main__":
     unittest.main()
