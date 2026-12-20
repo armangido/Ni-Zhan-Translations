@@ -69,7 +69,7 @@ def _tr(translate, raw, kind, ed, utf8_ok=True):
     except UnicodeDecodeError:
         return None
     ed.seen.append(text)
-    if not gfx_has_han(text):
+    if not gfx_has_han(text) and not any(k in text for k in getattr(translate, "latin", ())):
         return None
     if not utf8_ok:
         ed.skipped.append((kind, text, "movie version < 6 (code page text)"))

@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
+import gfx_writer  # noqa: E402
 import ui_package  # noqa: E402
 import upk_protected  # noqa: E402
 
@@ -83,6 +84,8 @@ def make_translate(glossary=None):
                     parts[i], changed = n, True
             return "".join(parts) if changed else None
         translate.label = label
+        # Latin-only text is normally left alone; a movie may still fix one exact string (a typo in the game).
+        translate.latin = tuple(k for k in (movie or {}) if not gfx_writer.gfx_has_han(k))
         translate.for_movie = lambda name: build(movies.get(name)) if movies.get(name) else translate
         return translate
 

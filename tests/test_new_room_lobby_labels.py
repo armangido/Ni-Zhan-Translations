@@ -78,7 +78,8 @@ class MovieShortLabelTests(unittest.TestCase):
                     if english == " ":  # drops a word English does not need
                         self.assertEqual(len(source), 1)
                         continue
-                    self.assertTrue(ini.valid(source, english))
+                    # Movie text is Flash text, not ini: "\r" stacks a label in a narrow vertical tab.
+                    self.assertTrue(ini.valid(source, english.replace("\r", " ")))
                     self.assertLessEqual(len(english), len(source) * 2 + 1)
 
     def test_rank_counter_reads_as_a_number(self):
@@ -149,3 +150,45 @@ class NewRoomOptionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProfileWindowTests(unittest.TestCase):
+    """Character profile window (roleInformation movie, owner's screenshot of 2026-12-18)."""
+
+    def setUp(self):
+        self.movie = ui_install.make_translate({"军衔总览": "Rank Overview", "经典射击": "Classic shooting"}).for_movie(
+            "roleInformation")
+
+    def test_cut_off_labels_get_this_movies_short_wording(self):
+        table = ui_install.movie_overrides()["roleInformation"]
+        for source in ("军衔总览", "设置名片", "显示战绩隐私信息", "显示天梯赛等级", "(取代军衔等级)", "天梯赛战绩",
+                       "近战武器杀敌：", "误杀次数：", "断线率：", "杀敌/阵亡", "不计", "印记值"):
+            with self.subTest(source=source):
+                self.assertEqual(self.movie(source), table[source])
+                self.assertLessEqual(len(table[source]), 16)
+        self.assertEqual(ui_install.make_translate({"军衔总览": "Rank Overview"})("军衔总览"), "Rank Overview")
+
+    def test_vertical_tabs_stack_one_short_chunk_per_line(self):
+        for source, lines in (("经典射击", 4), ("僵尸射击", 4), ("通用", 2)):
+            with self.subTest(source=source):
+                label = self.movie(source)
+                self.assertLessEqual(len(label.split("\r")), lines)
+                self.assertTrue(all(len(part) <= 3 for part in label.split("\r")))
+
+    def test_latin_typo_is_fixed_inside_html_only_in_this_movie(self):
+        import gfx_writer
+        html = "<p align='center'><font size='15'>ROLEINRORMATION</font></p>"
+        ed = gfx_writer.Edits()
+        new = gfx_writer._tr(self.movie, html.encode(), "DefineEditText", ed)
+        self.assertEqual(new.decode(), html.replace("ROLEINRORMATION", "ROLE INFORMATION"))
+        other = ui_install.make_translate({}).for_movie("PersonalMatch")
+        self.assertIsNone(gfx_writer._tr(other, html.encode(), "DefineEditText", gfx_writer.Edits()))
+        self.assertIsNone(gfx_writer._tr(self.movie, b"textField", "AS constant", gfx_writer.Edits()))
+
+    def test_rebirth_tooltip_has_a_short_binding(self):
+        rows = [r for r in json.loads((ROOT / "overrides/bindings.json").read_text("utf-8"))
+                if r["key"] == "ReBornTipsMsg"]
+        self.assertEqual([(r["file"], r["section"]) for r in rows],
+                         [("Localization/CHT/TGameGfxUI.cht", "GfxMovie_LoginLobby")])
+        self.assertLessEqual(len(rows[0]["english"]), 33)
+        self.assertTrue(ini.valid(rows[0]["source"], rows[0]["english"]))
