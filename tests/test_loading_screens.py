@@ -150,5 +150,178 @@ class SmallStyleRoundTrip(unittest.TestCase):
         self.assertEqual(new[bg["offset"]:bg["offset"] + bg["size"]], data[old_bg["offset"]:old_bg["offset"] + old_bg["size"]])
 
 
+class TitleForTests(unittest.TestCase):
+    NAMES = {
+        "Factory_50": {"title": "Demon Hunter Challenge", "subtitle": "Hunt - sub", "variants": {
+            "Factory_50_A": {"title": "Elite Enforcer"}, "Factory_50_B": {"title": "Tina", "subtitle": "own"}}},
+        "Capital_100": {"title": "Dragon Tomb", "subtitle": ""},
+        "Capital_90": {"title": "Sakura Valley", "subtitle": ""},
+        "HJ": {"title": "Gilded", "subtitle": ""},
+    }
+
+    def test_variants_per_picture(self):
+        self.assertEqual(LS.title_for(self.NAMES, "Factory_50", "LoadingWord_Factory_50_A"), ("Elite Enforcer", "Hunt - sub"))
+        self.assertEqual(LS.title_for(self.NAMES, "Factory_50", "LoadingWord_Factory_50_B"), ("Tina", "own"))
+        self.assertEqual(LS.title_for(self.NAMES, "Factory_50", "LoadingWord_Factory_50_Z"),
+                         ("Demon Hunter Challenge", "Hunt - sub"))
+
+    def test_hj_gilded_and_hardcore(self):
+        self.assertEqual(LS.title_for(self.NAMES, "HJ", "LoadingWord_Capital_100")[0], "Dragon Tomb (Gilded)")
+        self.assertEqual(LS.title_for(self.NAMES, "HJ", "LoadingWord_Capital_90_H")[0], "Sakura Valley (Hardcore)")
+        self.assertEqual(LS.title_for(self.NAMES, "Capital_100", "LoadingWord_Capital_100_H")[0], "Dragon Tomb (Hardcore)")
+
+    def test_committed_variants_match_pictures(self):
+        d = json.load(open(LS.NAMES, encoding="utf-8"))["maps"]
+        self.assertEqual(sorted(d["Factory_50"]["variants"]), ["Factory_50_%s" % c for c in "ABCDEF"])
+        self.assertIn("Seashore_IM", d["Seashore"]["variants"])
+        for k, v in d.items():
+            if v["source"] == "fallback-from-file-name":
+                self.assertTrue(v["needs_review"], k)
+                self.assertIn("no LoadingWord title picture", v.get("review_reason", ""), k)
+
+
+class ComposeLargeTests(unittest.TestCase):
+    @staticmethod
+    def solid(w, h, px):
+        return bytes(px) * (w * h)
+
+    def test_tall_picture_keeps_panels(self):
+        title = self.solid(512, 128, (1, 2, 3, 4))
+        old = bytearray(self.solid(512, 512, (9, 9, 9, 9)))
+        out = LS.compose_large(title, bytes(old), (512, 512))      # no gap: block is the full 128 rows
+        self.assertEqual(len(out), 512 * 512 * 4)
+        self.assertEqual(out[:512 * 128 * 4], title)
+        self.assertEqual(out[512 * 128 * 4:], old[512 * 128 * 4:])
+        old[95 * 2048:103 * 2048] = bytes(8 * 2048)                # the v155 gap above the first panel
+        self.assertEqual(LS.title_band(bytes(old), 512, 512), 95)
+        out = LS.compose_large(title, bytes(old), (512, 512))
+        self.assertEqual(out[:95 * 2048], title[:95 * 2048])
+        self.assertEqual(out[95 * 2048:], bytes(old[95 * 2048:]))  # first panel row (103) kept whole
+
+    def test_thin_strip_and_wide_picture_cleared(self):
+        title = self.solid(512, 128, (1, 2, 3, 4))
+        out = LS.compose_large(title, self.solid(512, 136, (9, 9, 9, 9)), (512, 136))
+        self.assertEqual(out[:512 * 128 * 4], title)
+        self.assertEqual(out[512 * 128 * 4:].strip(b"\0"), b"")
+        out = LS.compose_large(title, self.solid(1024, 128, (9, 9, 9, 9)), (1024, 128))
+        for y in (0, 64, 127):
+            row = out[y * 1024 * 4:(y + 1) * 1024 * 4]
+            self.assertEqual(row[:2048], title[y * 2048:(y + 1) * 2048])
+            self.assertEqual(row[2048:].strip(b"\0"), b"")
+
+    def test_sizes(self):
+        self.assertTrue(LS.is_large((512, 512)))
+        self.assertTrue(LS.is_large((1024, 128)))
+        self.assertFalse(LS.is_large((512, 128)))
+        self.assertFalse(LS.is_large((256, 32)))
+        self.assertFalse(LS.is_large((256, 256)))
+
+
+def _pkg(name):
+    return os.path.join(GAME, "CookedPC", "UI", "Maps", "HUD_Map_%s.upk" % name)
+
+
+@unittest.skipUnless(os.path.exists(_pkg("Factory_280")) and HAVE_PIL, "needs the v155 game dir and Pillow")
+class GamePackageCases(unittest.TestCase):
+    """Packages the first manifest could not build (the 2026-12-21 check of the 114 Chinese loading screens)."""
+
+    def build(self, name):
+        data = open(_pkg(name), "rb").read()
+        new, patched, skipped = LS.build_bytes(name, data)
+        return data, new, patched, skipped
+
+    def test_repeated_name_patches_the_real_texture(self):
+        data, new, patched, skipped = self.build("Factory_280")      # stub + real LoadingWord_Factory_280
+        self.assertEqual(patched, ["LoadingWord_Factory_280"])
+        pos = [i for i, e in enumerate(upk_protected.parse(data).exports) if e["name"] == "LoadingWord_Factory_280"]
+        self.assertEqual(len(pos), 2)
+        with self.assertRaises(ValueError):
+            W.replace_texture(data, "LoadingWord_Factory_280", bytes(512 * 128 * 4), position=pos[0] - 1 if pos[0] else 1)
+
+    def test_tall_picture(self):
+        data, new, patched, _ = self.build("Capital_111")              # 512x512 with trap-hint panels
+        pkg = upk_protected.parse(new)
+        e = next(x for x in pkg.exports if x["name"] == "LoadingWord_Capital_111")
+        tex = T.read_texture(new, pkg, e)
+        self.assertEqual((tex["width"], tex["height"]), (512, 512))
+
+
+@unittest.skipUnless(os.path.exists(_pkg("Asia_CAT1_PBR")) and HAVE_PIL and os.environ.get("NZ_OODLE_LIB"),
+                     "needs the v155 game dir, Pillow and an Oodle library (NZ_OODLE_LIB)")
+class OodlePackageCase(unittest.TestCase):
+    def test_oodle_title_written_back(self):
+        import oodle
+        old = T.oodle
+        T.oodle = oodle.load()
+        try:
+            data = open(_pkg("Asia_CAT1_PBR"), "rb").read()
+            new, patched, _ = LS.build_bytes("Asia_CAT1_PBR", data)
+        finally:
+            T.oodle = old
+        self.assertEqual(patched, ["LoadingWord_Asia_CAT1_PBR"])
+        pkg = upk_protected.parse(new)
+        e = next(x for x in pkg.exports if x["name"] == "LoadingWord_Asia_CAT1_PBR")
+        self.assertEqual(T.read_texture(new, pkg, e)["width"], 512)     # LZO now: readable without Oodle
+
+
+class SubtitleTableTests(unittest.TestCase):
+    def test_picture_line_wins(self):
+        names = {"Ship_4": {"title": "Aircraft Carrier", "subtitle": "TDM line"}}
+        subs = {"Ship_4/LoadingWord_Ship_4_Pistol": "Pistol line", "Ship_4/LoadingWord_Tutorial": ""}
+        self.assertEqual(LS.title_for(names, "Ship_4", "LoadingWord_Ship_4", subs), ("Aircraft Carrier", "TDM line"))
+        self.assertEqual(LS.title_for(names, "Ship_4", "LoadingWord_Ship_4_Pistol", subs), ("Aircraft Carrier", "Pistol line"))
+        self.assertEqual(LS.title_for(names, "Ship_4", "LoadingWord_Tutorial", subs), ("Aircraft Carrier", ""))
+
+    def test_committed_table(self):
+        d = json.load(open(LS.SUBTITLES, encoding="utf-8"))
+        names = LS.load_names()
+        self.assertGreater(len(d["pictures"]), 250)
+        for key, zh in d["pictures"].items():
+            m, export = key.split("/", 1)
+            self.assertIn(m, names, key)
+            self.assertTrue(export.lower().startswith("loadingword"), key)
+            self.assertIn(zh, d["lines"], key)
+        for zh, en in d["lines"].items():
+            self.assertEqual(bool(zh), bool(en), zh)
+            lines = LS.wrap_chars(en, LS.SUB_MAX_CHARS)
+            self.assertLessEqual(len(lines), 2, en)
+            self.assertTrue(all(len(t) <= 48 for t in lines), en)
+        self.assertEqual(LS.load_subtitles()["Abyss/LoadingWord_Abyss"],
+                         "Tower Defense - Deploy traps to prevent the base from being destroyed.")
+
+
+class PanelTests(unittest.TestCase):
+    def test_committed_panels(self):
+        panels = LS.load_panels()
+        self.assertEqual(len(panels), 9)
+        short = LS.load_subtitles(short=True)
+        for key, rows in panels.items():
+            self.assertIn(key, short)
+            self.assertLessEqual(len(short[key]), 52, key)       # one line in the 95-row title block
+            for r in rows:
+                x0, y0, x1, y1 = r["box"]
+                self.assertTrue(0 <= x0 < x1 <= 512 and 95 <= y0 < y1 <= 512, key)
+                self.assertTrue(r["en"] and r["zh"], key)
+
+    @unittest.skipUnless(HAVE_PIL, "needs Pillow")
+    def test_paint_refills_box_and_draws_text(self):
+        w, h = 512, 256
+        img = bytearray()
+        for y in range(h):
+            for x in range(w):
+                img += bytes((x // 2, x // 2, x // 2, 255))            # horizontal gradient panel
+        for y in range(150, 160):                                       # "Chinese text"
+            for x in range(120, 200):
+                img[(y * w + x) * 4:(y * w + x) * 4 + 4] = bytes((250, 230, 190, 255))
+        try:
+            LS._font(LS.SMALL_FONTS)
+        except FileNotFoundError:
+            self.skipTest("no font")
+        out = LS.paint_panels(bytes(img), (w, h), [{"en": "Hi", "box": [110, 145, 300, 165]}])
+        px = lambda x, y: out[(y * w + x) * 4:(y * w + x) * 4 + 4]
+        self.assertEqual(px(250, 155)[:3], bytes((125, 125, 125)))     # old text gone, gradient restored
+        self.assertEqual(px(400, 155), img[(155 * w + 400) * 4:(155 * w + 400) * 4 + 4])   # outside untouched
+
+
 if __name__ == "__main__":
     unittest.main()

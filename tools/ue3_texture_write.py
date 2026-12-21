@@ -113,12 +113,20 @@ def _drop_faint(rgba, thr):
     return bytes(out)
 
 
-def replace_texture(data, export_name, rgba, w=512, h=128):
+def replace_texture(data, export_name, rgba, w=512, h=128, *, position=None):
     """Return new package bytes with the named Texture2D replaced by `rgba` (w*h*4 bytes).  The export is
     kept in place (its SerialSize set to the new length) if it fits: faint alpha (<= 6, 10, 16, 24 in turn) is dropped until the
-    compressed texture fits the original export; otherwise it is appended before the footer."""
+    compressed texture fits the original export; otherwise it is appended before the footer.
+
+    position (the export's place in the export table) picks one export when the name repeats: some packages
+    keep an empty stub and the real texture under the same name, and the first one by name is the stub."""
     pkg = upk_protected.parse(data)
-    e = next(x for x in pkg.exports if x["name"] == export_name)
+    if position is not None:
+        e = pkg.exports[position]
+        if e["name"] != export_name:
+            raise ValueError("export %d is %s, not %s" % (position, e["name"], export_name))
+    else:
+        e = next(x for x in pkg.exports if x["name"] == export_name)
     blob = None
     for thr in (0, 6, 10, 16, 24):
         img = _drop_faint(rgba, thr) if thr else rgba
