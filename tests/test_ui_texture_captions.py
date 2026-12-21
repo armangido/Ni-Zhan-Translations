@@ -55,6 +55,17 @@ class TableTests(unittest.TestCase):
         self.assertTrue(0 < l and r < spec["size"][0] and 0 <= t and b <= spec["size"][1])
         self.assertEqual(len(spec["mip_sha256"]), 64)
 
+    def test_every_caption_box_holds_its_glyphs(self):
+        for name, spec in captions.table(ROOT)[REL].items():
+            for c in spec.get("captions", [spec]):
+                with self.subTest(name=name, source=c["source"]):
+                    l, t, r, b = c["box"]
+                    gl, gt, gr, gb = c["glyphs"]
+                    self.assertTrue(l <= gl < gr <= r and t <= gt < gb <= b)
+                    self.assertTrue(0 < l and r < spec["size"][0] and 0 <= t and b <= spec["size"][1])
+        self.assertEqual(sorted(captions.table(ROOT)[REL]), ["MultiPlayerRoom_I530", "MultiPlayerRoom_I533",
+                                                             "MultiPlayerRoom_I536", "MultiPlayerRoom_I539"])
+
     def test_ui_install_patches_the_banner_package(self):
         self.assertIn(REL, captions.paths())
         self.assertIn(REL, ui_install.tr.load(ui_install.manifest_path("v155"))["files"])
@@ -106,12 +117,17 @@ class GameTests(unittest.TestCase):
         raw = (GAME / REL).read_bytes()
         notes = []
         new = captions.patch_package(raw, REL, report=notes)
-        self.assertEqual(notes, ["MultiPlayerRoom_I530: 玩家列表 -> Player List"])
+        self.assertEqual(notes, ["MultiPlayerRoom_I530: 玩家列表 -> Player List",
+                                 "MultiPlayerRoom_I533: 单挑模式 SIGNLE MODE -> Duel Mode",
+                                 "MultiPlayerRoom_I536: 机甲-突击者 -> Mech Attackers, 守卫者 -> Defenders",
+                                 "MultiPlayerRoom_I539: 队 -> Team, 队 -> Team"])
         self.assertEqual(new[:125], raw[:125])
         self.assertEqual(new[-128:], raw[-128:])
         pkg = upk_protected.parse(new)
         tex = ue3_texture.read_texture(new, pkg, captions._export(pkg, "MultiPlayerRoom_I530"))
         self.assertEqual([m[:2] for m in tex["mips"]], [(1024, 128)])
+        for name in ("MultiPlayerRoom_I533", "MultiPlayerRoom_I536", "MultiPlayerRoom_I539"):
+            self.assertEqual(ue3_texture.read_texture(new, pkg, captions._export(pkg, name))["format"], "PF_DXT5")
         self.assertEqual(captions.patch_package(new, REL, report=[]), new)  # not the original any more: left alone
 
 

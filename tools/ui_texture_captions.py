@@ -2,7 +2,8 @@
 
 The in-room player list header is not text at all: TGUI_Movies_NewUI.upk draws the Texture2D
 MultiPlayerRoom_I530 (1024x128, DXT1, one Oodle-compressed mip) with 玩家列表 painted in the middle.
-overrides/ui-texture-captions.json lists such textures per package. For each one the Chinese is
+overrides/ui-texture-captions.json lists such textures per package (one caption, or several under
+"captions": the Single Mode, Versus and Team A / Team B banners of the same panel). For each one the Chinese is
 painted out (each row of the box is filled by blending the pixels just left and right of it, which
 keeps the banner's shading), the English is drawn centered in the box in the colour of the original
 glyphs with a soft dark shadow, and only the 4x4 blocks inside the box are encoded again. The base
@@ -71,8 +72,8 @@ def repaint(rgba, w, h, spec):
             k = x - l + 1
             draw.point((x, y), tuple(round((p * (span - k) + q * k) / span) for p, q in zip(left, right)))
     crop = source.crop(tuple(spec.get("glyphs", spec["box"]))).tobytes()
-    glyphs = sorted((tuple(crop[i:i + 4]) for i in range(0, len(crop), 4)), key=lambda p: sum(p[:3]))
-    colour = glyphs[len(glyphs) * 99 // 100][:3] + (255,)
+    glyphs = sorted((tuple(crop[i:i + 4]) for i in range(0, len(crop), 4)), key=lambda p: sum(p[:3]) * p[3])
+    colour = glyphs[len(glyphs) * 99 // 100]
     label = spec["english"]
     room = r - l - 2 * spec.get("margin", 8)
     for size in range(spec["font_size"], 7, -1):
@@ -82,10 +83,13 @@ def repaint(rgba, w, h, spec):
             break
     else:
         raise ValueError("caption does not fit: " + label)
-    x = l + (r - l - (x1 - x0)) // 2 - x0
+    if spec.get("align") == "left":
+        x = l + spec.get("margin", 8) - x0
+    else:
+        x = l + (r - l - (x1 - x0)) // 2 - x0
     y = t + (b - t - (y1 - y0)) // 2 - y0
     shadow = Image.new("RGBA", image.size, (0, 0, 0, 0))
-    ImageDraw.Draw(shadow).text((x + 1, y + 2), label, font=font, fill=(0, 0, 0, spec.get("shadow", 150)))
+    ImageDraw.Draw(shadow).text((x + 1, y + 2), label, font=font, fill=(0, 0, 0, round(spec.get("shadow", 150) * colour[3] / 255)))
     shadow = shadow.filter(ImageFilter.GaussianBlur(2))
     image.alpha_composite(shadow.crop((l, t, r, b)), (l, t))
     text = Image.new("RGBA", image.size, (0, 0, 0, 0))
@@ -143,7 +147,10 @@ def patch_package(raw, rel, specs=None, report=None):
         if len(original["mips"]) != 1:
             raise ValueError("%s: expected one mip" % name)
         _, _, rgba = texture.decode(original)
-        changed = _blocks(mip, w, h, fmt, repaint(rgba, w, h, spec), spec["box"])
+        changed = mip
+        for caption in spec.get("captions", [spec]):
+            rgba = repaint(rgba, w, h, caption)
+            changed = _blocks(changed, w, h, fmt, rgba, caption["box"])
         blob = writer.build_export(data, pkg, export, None, w, h, export["offset"], base_dxt5=changed, fmt=fmt)
         if len(blob) > export["size"]:
             blob = writer.build_export(data, pkg, export, None, w, h, pkg.data_end, base_dxt5=changed, fmt=fmt)
@@ -153,5 +160,6 @@ def patch_package(raw, rel, specs=None, report=None):
         if written["size"] != len(blob) or texture.read_texture(data, parsed, written)["mips"] != [(w, h, changed)]:
             raise ValueError("%s: texture read-back failed" % name)
         if report is not None:
-            report.append("%s: %s -> %s" % (name, spec["source"], spec["english"]))
+            report.append("%s: %s" % (name, ", ".join("%s -> %s" % (c["source"], c["english"])
+                                                       for c in spec.get("captions", [spec]))))
     return data
