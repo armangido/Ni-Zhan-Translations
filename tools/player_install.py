@@ -345,7 +345,7 @@ def loading_unchanged(game, version, backup_root, state):
 
 
 def install_script(game, version, backup_root):
-    """Labels written into compiled script code (Depot Chest/Gifts sub-tabs).  Never fails the main install."""
+    """Labels written into compiled script code (Depot sub-tabs, chat tags, room difficulty).  Never fails the main install."""
     try:
         import script_strings
 
@@ -353,7 +353,7 @@ def install_script(game, version, backup_root):
         for message in messages:
             say("Script labels: " + message)
         if count:
-            say("Script labels: translated the Depot sub-tabs.")
+            say("Script labels: translated the Depot sub-tabs, chat tags and room difficulty names.")
     except Exception as e:  # noqa: BLE001 - the F4 text is already installed and valid
         say("Script labels were NOT installed (%s). The rest of the translation is installed." % e)
 
