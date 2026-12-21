@@ -84,6 +84,8 @@ def input_digest(version, ls=None):
     add_file("manifest", mp)
     add_file("names", ls.NAMES)
     add_file("style", ls.STYLE)
+    add_file("subtitles", ls.SUBTITLES)
+    add_file("panels", ls.PANELS)
     for m in ["loading_install"] + renderer_modules():
         add_file("tools/%s.py" % m, TOOLS / (m + ".py"))
     for label in ("TITLE_FONTS", "SUB_FONTS", "SMALL_FONTS"):
@@ -118,6 +120,24 @@ def cache_key(game, version, ls=None):
     return None if files is None else {"schema": CACHE_SCHEMA, "inputs": inputs, "files": files}
 
 
+def use_oodle(game):
+    """A few title pictures are Oodle-compressed: decode them with the game's own Oodle library (see oodle.py).
+    Without one those maps are skipped, as before.  The patched pictures are written back LZO-compressed."""
+    import ue3_texture
+    if ue3_texture.oodle is None:
+        import oodle
+        ue3_texture.oodle = oodle.load(game)
+    return ue3_texture.oodle is not None
+
+
+def names_digest(ls=None):
+    """sha256 of the English titles file the manifest was built from (the manifest test compares it)."""
+    if ls is None:
+        import loading_screens as ls
+    data = json.loads(Path(ls.NAMES).read_text(encoding="utf-8"))     # parsed: line endings do not count
+    return tr.digest(json.dumps(data, sort_keys=True, ensure_ascii=False).encode("utf-8"))
+
+
 def _builder():
     import loading_screens as ls
     names = ls.load_names()
@@ -132,6 +152,7 @@ def _builder():
 def make_manifest(game, version, log=print):
     """Original hashes of every approved package that builds and passes the read-back check."""
     build, ls = _builder()
+    use_oodle(game)
     names = ls.load_names()
     files, rejected = {}, {}
     for p in sorted((Path(game) / MAPS_DIR).glob("HUD_Map_*.upk")):
@@ -147,7 +168,7 @@ def make_manifest(game, version, log=print):
             continue
         files["%s/%s" % (MAPS_DIR, p.name)] = {"map": m, "size": len(raw), "sha256": tr.digest(raw),
                                                "exports": patched, "grows": len(new) != len(raw)}
-    return {"schema": 1, "version": version, "files": files}, rejected
+    return {"schema": 1, "version": version, "names_sha256": names_digest(ls), "files": files}, rejected
 
 
 def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, *, manifest_file=None, progress=None):
@@ -164,6 +185,7 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
             builder, ls = _builder()
         except ImportError as e:
             return [], ["Pillow is not installed (%s); loading screens skipped. Run: py -3.12 -m pip install pillow" % e], summary
+        use_oodle(game)
         if check_fonts:
             ok, warns = ls.font_report()
             summary["warnings"] = warns

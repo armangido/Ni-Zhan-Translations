@@ -208,6 +208,8 @@ class FingerprintTests(unittest.TestCase):
         self.names.write_text('{"maps": {"A": {"title": "Alpha"}}}')
         self.style = self.td / "loading-style.json"
         self.style.write_text('{"params": {}}')
+        self.subs = self.td / "loading-subtitles.json"
+        self.subs.write_text('{"lines": {"zh": "Mode - line"}, "pictures": {"A/LoadingWord_A": "zh"}}')
         self.fonts = self.td / "fonts"
         self.fonts.mkdir()
         for f in ("timesbd.ttf", "arialn.ttf", "arialnb.ttf"):
@@ -218,7 +220,8 @@ class FingerprintTests(unittest.TestCase):
                 if (self.fonts / c).is_file():
                     return str(self.fonts / c)
             raise FileNotFoundError(c)
-        self.ls = types.SimpleNamespace(NAMES=str(self.names), STYLE=str(self.style), TITLE_FONTS=["timesbd.ttf", "times.ttf"],
+        self.ls = types.SimpleNamespace(NAMES=str(self.names), STYLE=str(self.style), SUBTITLES=str(self.subs), PANELS=str(self.td / "loading-panels.json"),
+                                        TITLE_FONTS=["timesbd.ttf", "times.ttf"],
                                         SUB_FONTS=["arialn.ttf", "arial.ttf"], SMALL_FONTS=["arialnb.ttf", "arialbd.ttf"], _font=find)
 
     def digest(self):
@@ -232,6 +235,7 @@ class FingerprintTests(unittest.TestCase):
         changes = {
             "title": lambda: self.names.write_text('{"maps": {"A": {"title": "Alpha 2"}}}'),
             "style": lambda: self.style.write_text('{"params": {"outline": 4}}'),
+            "mode line": lambda: self.subs.write_text('{"lines": {"zh": "Mode - other"}, "pictures": {"A/LoadingWord_A": "zh"}}'),
             "manifest (game version)": lambda: self.mp.write_text(self.mp.read_text().replace(sha(b"original"), sha(b"v156"))),
             "font bytes": lambda: (self.fonts / "arialn.ttf").write_bytes(b"other font"),
             "substitute font": lambda: ((self.fonts / "timesbd.ttf").unlink(), (self.fonts / "times.ttf").write_bytes(b"t")),

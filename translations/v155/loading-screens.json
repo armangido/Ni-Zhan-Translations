@@ -1,25 +1,28 @@
 {
  "maps": {
   "AD43-Europe": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "AD43-Europe"
+   "title": "Shadow Revisited - Metropolis",
+   "zh": "影溯·大都会"
   },
   "ATD": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
    "title": "ATD"
   },
   "ATD_Laboratory": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "ATD Laboratory"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Tower Defense - Set up defenses and hold off the monster invasion together!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Divine Ruins Island",
+   "zh": "神墟遗岛"
   },
   "Abyss": {
    "needs_review": false,
@@ -54,8 +57,7 @@
    "zh": "伦敦"
   },
   "Capital_100": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -95,8 +97,7 @@
    "zh": "时光遗迹"
   },
   "Capital_114": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -120,8 +121,7 @@
    "zh": "庆典庄园"
   },
   "Capital_118": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -241,8 +241,7 @@
    "zh": "联盟大厦"
   },
   "Capital_170": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -266,8 +265,7 @@
    "zh": "雪山传说"
   },
   "Capital_18_PBR": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
    "subtitle_source": "mode-from-map-prefix",
@@ -434,11 +432,12 @@
    "zh": "凛冽之月"
   },
   "Capital_28": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Capital 28"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "read-from-title-art",
+   "title": "End of Days Database",
+   "zh": "末日数据库"
   },
   "Capital_280": {
    "needs_review": false,
@@ -504,8 +503,7 @@
    "zh": "无人区"
   },
   "Capital_320": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -553,8 +551,7 @@
    "zh": "雾都河畔"
   },
   "Capital_350": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -563,24 +560,27 @@
   },
   "Capital_36": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
    "title": "Capital 36"
   },
   "Capital_360": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "Capital 360"
+   "title": "Arctic Secret Realm",
+   "zh": "极冰秘域"
   },
   "Capital_370": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "Capital 370"
+   "title": "City-Devouring Purple Nightmare",
+   "zh": "噬都紫魇"
   },
   "Capital_38": {
    "needs_review": false,
@@ -591,18 +591,20 @@
    "zh": "缤纷乐园"
   },
   "Capital_380": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "Capital 380"
+   "title": "Divergent Crystal Route",
+   "zh": "异轨晶途"
   },
   "Capital_390": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "Capital 390"
+   "title": "Mirage of the Sand Abyss",
+   "zh": "沙渊蜃谋"
   },
   "Capital_4": {
    "needs_review": false,
@@ -621,11 +623,12 @@
    "zh": "丛林魅影"
   },
   "Capital_400": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "Capital 400"
+   "title": "Echoes of the Time Rift",
+   "zh": "时隙残响"
   },
   "Capital_41": {
    "needs_review": false,
@@ -636,18 +639,20 @@
    "zh": "水电站"
   },
   "Capital_410": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "Capital 410"
+   "title": "Throne of Time",
+   "zh": "时溯王座"
   },
   "Capital_420": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "Capital 420"
+   "title": "Bloodfall Abyss",
+   "zh": "陨血之渊"
   },
   "Capital_43": {
    "needs_review": false,
@@ -667,6 +672,7 @@
   },
   "Capital_45": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -674,6 +680,7 @@
   },
   "Capital_46": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -681,6 +688,7 @@
   },
   "Capital_47": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -759,11 +767,12 @@
    "zh": "奇幻博物馆"
   },
   "Capital_5_PBR": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Capital 5 PBR"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "read-from-title-art",
+   "title": "New Train Station",
+   "zh": "新火车站"
   },
   "Capital_6": {
    "needs_review": false,
@@ -823,6 +832,7 @@
   },
   "Capital_80HJ_H_Main": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -861,6 +871,7 @@
   },
   "Capital_90HJ": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -883,11 +894,12 @@
    "zh": "星门要塞"
   },
   "City_1": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "City 1"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Mutation - Human or Mutation camp? Only evolution can decide.",
+   "subtitle_source": "read-from-title-art",
+   "title": "Horror City",
+   "zh": "魔都惊魂"
   },
   "City_100_PBR": {
    "needs_review": false,
@@ -906,8 +918,7 @@
    "zh": "嘉华广场"
   },
   "City_12": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -924,6 +935,7 @@
   },
   "City_17": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -931,6 +943,7 @@
   },
   "City_19": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -962,14 +975,14 @@
   },
   "City_22": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
    "title": "City 22"
   },
   "City_3": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1010,6 +1023,7 @@
   },
   "City_7": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1017,6 +1031,7 @@
   },
   "City_71": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1024,6 +1039,7 @@
   },
   "City_72": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1031,27 +1047,31 @@
   },
   "City_74": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
    "title": "City 74"
   },
   "City_75": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "City 75"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "read-from-title-art",
+   "title": "Bamboo Town Pavilion",
+   "zh": "竹町阁"
   },
   "City_75_t": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "City 75 t"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "3-Site Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "read-from-title-art",
+   "title": "Bamboo Town Pavilion: 3 Sites",
+   "zh": "竹町阁:三点"
   },
   "City_78": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1075,6 +1095,7 @@
   },
   "City_85": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1082,6 +1103,7 @@
   },
   "City_86": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1089,6 +1111,7 @@
   },
   "City_87": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1111,8 +1134,7 @@
    "zh": "沃顿大道"
   },
   "City_9": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1137,6 +1159,7 @@
   },
   "Europe_01": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1151,14 +1174,16 @@
    "zh": "泣魂古堡"
   },
   "FactoryNew_112_PBR": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "FactoryNew 112 PBR"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Western World",
+   "zh": "西部世界"
   },
   "Factory_04": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1277,8 +1302,7 @@
    "zh": "熔火危机"
   },
   "Factory_119": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1318,8 +1342,7 @@
    "zh": "旺角黑夜"
   },
   "Factory_18": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "assault-fire-art-corrected",
    "subtitle": "Free-for-all - Take down everyone and you will be the winner.",
    "subtitle_source": "assault-fire-art-corrected",
@@ -1420,11 +1443,12 @@
    "zh": "巨石城"
   },
   "Factory_24": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Factory 24"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Border Bridge",
+   "zh": "边境桥"
   },
   "Factory_26": {
    "needs_review": false,
@@ -1499,11 +1523,12 @@
    "zh": "冰工厂"
   },
   "Factory_310": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Factory 310"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Tower Defense - Set up defenses and hold off the monster invasion together!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Banyan Root Temple",
+   "zh": "榕根古刹"
   },
   "Factory_31_PBR": {
    "needs_review": false,
@@ -1514,11 +1539,12 @@
    "zh": "新冰工厂"
   },
   "Factory_320": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Factory 320"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Tower Defense - Set up defenses and hold off the monster invasion together!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Church of Holy Light",
+   "zh": "圣光教会"
   },
   "Factory_33": {
    "needs_review": false,
@@ -1530,17 +1556,19 @@
   },
   "Factory_330": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
    "title": "Factory 330"
   },
   "Factory_340": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Factory 340"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Tower Defense - Set up defenses and hold off the monster invasion together!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Insectsong Plaza",
+   "zh": "虫鸣广场"
   },
   "Factory_35_PBR": {
    "needs_review": false,
@@ -1583,11 +1611,12 @@
    "zh": "度假村"
   },
   "Factory_39": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Factory 39"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Zombie Demolition - Zombies must stop the survivors from blowing up the target!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Snowfield",
+   "zh": "雪原"
   },
   "Factory_4": {
    "needs_review": false,
@@ -1631,6 +1660,7 @@
   },
   "Factory_43": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1669,15 +1699,41 @@
    "zh": "油井"
   },
   "Factory_50": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Factory 50"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Demon Hunter Challenge - The demon slayer's road is a lonely watch!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Demon Hunter Challenge",
+   "variants": {
+    "Factory_50_A": {
+     "title": "Elite Enforcer",
+     "zh": "金牌打手"
+    },
+    "Factory_50_B": {
+     "title": "Millennial Corpse King",
+     "zh": "千年尸王"
+    },
+    "Factory_50_C": {
+     "title": "Corpse Dragon - Flappy",
+     "zh": "尸龙-弗莱皮"
+    },
+    "Factory_50_D": {
+     "title": "Crocodile Priest",
+     "zh": "鳄鱼祭祀"
+    },
+    "Factory_50_E": {
+     "title": "Tina",
+     "zh": "缇娜"
+    },
+    "Factory_50_F": {
+     "title": "Corpse Knight",
+     "zh": "尸骑士"
+    }
+   },
+   "zh": "猎魔挑战"
   },
   "Factory_51": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1685,8 +1741,7 @@
    "zh": "古墓魔影"
   },
   "Factory_52": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
    "subtitle_source": "mode-from-map-prefix",
@@ -1734,17 +1789,19 @@
   },
   "Factory_73": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
    "title": "Factory 73"
   },
   "Factory_74": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "Factory 74"
+   "title": "Top Secret Mission: Q",
+   "zh": "绝密行动: Q"
   },
   "Factory_78": {
    "needs_review": false,
@@ -1771,6 +1828,7 @@
   },
   "Factory_9": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1817,15 +1875,15 @@
    "zh": "龙骸圣冢"
   },
   "HJ": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
+   "needs_review": false,
+   "source": "read-from-title-art",
    "subtitle": "",
    "subtitle_source": "none",
-   "title": "HJ"
+   "title": "Gilded",
+   "zh": "流金/硬核"
   },
   "Immortal": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1834,6 +1892,7 @@
   },
   "KZ": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1904,15 +1963,15 @@
    "zh": "神墟遗岛"
   },
   "MMC-Community": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "MMC-Community"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Main City - Earn EXP, reputation, tech and talent points, and take the city with your clan.",
+   "subtitle_source": "read-from-title-art",
+   "title": "Coast City",
+   "zh": "海岸城"
   },
   "MMC_2": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -1929,6 +1988,7 @@
   },
   "Maya_11": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -2070,11 +2130,12 @@
    "zh": "蔷薇庄园"
   },
   "Nuke": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Nuke"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "read-from-title-art",
+   "title": "Oil Refinery",
+   "zh": "炼油厂"
   },
   "Nuke_1": {
    "needs_review": false,
@@ -2093,11 +2154,12 @@
    "zh": "办公室"
   },
   "Outpost_1": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Outpost 1"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Steel Warriors TDM - Mech kill +3, human kill +1, mercenaries only give money.",
+   "subtitle_source": "read-from-title-art",
+   "title": "Thousand Feather Peak",
+   "zh": "千羽峰"
   },
   "Outpost_2": {
    "needs_review": false,
@@ -2108,32 +2170,43 @@
    "zh": "玉龙要塞"
   },
   "Outpost_3": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Outpost 3"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Competitive - Smash crates in time to score, and set traps for your rivals!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Desert Ruins",
+   "zh": "荒漠古迹"
   },
   "PEPT-PVPAI": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "PEPT-PVPAI"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Training Ground - Train again and again to become a top gun!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Virtual Training Ground",
+   "zh": "虚拟训练场"
   },
   "ROT": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
    "title": "ROT"
   },
   "Seashore": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Seashore"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
+   "subtitle_source": "read-from-title-art",
+   "title": "Seashore Town",
+   "variants": {
+    "Seashore_IM": {
+     "subtitle": "Free-for-all - Take down everyone and you will be the winner.",
+     "title": "Seashore Town",
+     "zh": "海滨小镇"
+    }
+   },
+   "zh": "海滨小镇"
   },
   "SeashoreNew_1_PBR": {
    "needs_review": false,
@@ -2277,11 +2350,12 @@
    "title": "Cargo Ship"
   },
   "Ship_3": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "Ship 3"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Team Deathmatch - Eliminate enemies in sight!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Ammunition Depot",
+   "zh": "弹药库"
   },
   "Ship_4": {
    "needs_review": false,
@@ -2331,8 +2405,7 @@
    "zh": "水之神殿"
   },
   "SkyCity": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -2348,11 +2421,12 @@
    "zh": "西部小镇"
   },
   "SnowBerg": {
-   "needs_review": true,
-   "source": "fallback-from-file-name",
-   "subtitle": "",
-   "subtitle_source": "none",
-   "title": "SnowBerg"
+   "needs_review": false,
+   "source": "read-from-title-art",
+   "subtitle": "Fun Defense - Spring the traps, hold off the Cyborgs and protect the core!",
+   "subtitle_source": "read-from-title-art",
+   "title": "Viking Settlement",
+   "zh": "维京聚落"
   },
   "SteamPunk_1": {
    "needs_review": false,
@@ -2479,8 +2553,7 @@
    "zh": "月之边境"
   },
   "Village": {
-   "needs_review": true,
-   "review_reason": "title longer than 22 characters; check it fits",
+   "needs_review": false,
    "source": "v155-translation",
    "subtitle": "",
    "subtitle_source": "none",
@@ -2489,6 +2562,7 @@
   },
   "WB1": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",
@@ -2504,6 +2578,7 @@
   },
   "Whitebox_01": {
    "needs_review": true,
+   "review_reason": "package has no LoadingWord title picture; nothing to draw",
    "source": "fallback-from-file-name",
    "subtitle": "",
    "subtitle_source": "none",

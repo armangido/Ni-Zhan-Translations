@@ -1,0 +1,288 @@
+{
+ "schema": 1,
+ "about": "Hint text in the panels under the title block of the 512x512 / 512x256 loading pictures. box = [x0, y0, x1, y1] (pixels, end exclusive) holding one Chinese line; it is repainted from the rows just above and below it (\"fill\": \"blend\", the panel's own gradient) or cleared (\"fill\": \"clear\", transparent background), then the English is drawn in the colour of the Chinese text. Read from the v155 pictures, 2026-12-21.",
+ "pictures": {
+  "Capital_111/LoadingWord_Capital_111": [
+   {
+    "zh": "对该平台装置长按E键可开启随机平台陷阱",
+    "en": "Hold E on a platform device: random platform trap",
+    "box": [
+     104,
+     119,
+     432,
+     138
+    ]
+   },
+   {
+    "zh": "对该墙面装置长按E键可开启随机墙面陷阱",
+    "en": "Hold E on a wall device: random wall trap",
+    "box": [
+     104,
+     173,
+     432,
+     192
+    ]
+   }
+  ],
+  "Capital_112/LoadingWord_Capital_112": [
+   {
+    "zh": "对该平台装置长按E键可开启随机平台陷阱",
+    "en": "Hold E on a platform device: random platform trap",
+    "box": [
+     104,
+     119,
+     432,
+     138
+    ]
+   },
+   {
+    "zh": "对该墙面装置长按E键可开启随机墙面陷阱",
+    "en": "Hold E on a wall device: random wall trap",
+    "box": [
+     104,
+     173,
+     432,
+     192
+    ]
+   }
+  ],
+  "Capital_114/LoadingWord_Capital_114": [
+   {
+    "zh": "对该平台装置长按E键可开启随机平台陷阱",
+    "en": "Hold E on a platform device: random platform trap",
+    "box": [
+     104,
+     119,
+     432,
+     138
+    ]
+   },
+   {
+    "zh": "对该墙面装置长按E键可开启随机墙面陷阱",
+    "en": "Hold E on a wall device: random wall trap",
+    "box": [
+     104,
+     173,
+     432,
+     192
+    ]
+   }
+  ],
+  "Capital_115/LoadingWord_Capital_115": [
+   {
+    "zh": "对该平台装置长按E键可开启随机平台陷阱",
+    "en": "Hold E on a platform device: random platform trap",
+    "box": [
+     104,
+     119,
+     432,
+     138
+    ]
+   },
+   {
+    "zh": "对该墙面装置长按E键可开启随机墙面陷阱",
+    "en": "Hold E on a wall device: random wall trap",
+    "box": [
+     104,
+     173,
+     432,
+     192
+    ]
+   }
+  ],
+  "Capital_99/LoadingWord_Capital_99": [
+   {
+    "zh": "对该平台装置长按E键可开启随机平台陷阱",
+    "en": "Hold E on a platform device: random platform trap",
+    "box": [
+     104,
+     119,
+     432,
+     138
+    ]
+   },
+   {
+    "zh": "对该墙面装置长按E键可开启随机墙面陷阱",
+    "en": "Hold E on a wall device: random wall trap",
+    "box": [
+     104,
+     173,
+     432,
+     192
+    ]
+   }
+  ],
+  "Factory_107/LoadingWord_Factory_107": [
+   {
+    "zh": "如保龄球般的超大水球",
+    "en": "A huge water balloon, like a bowling ball",
+    "box": [
+     94,
+     109,
+     432,
+     127
+    ]
+   },
+   {
+    "zh": "一次投掷三枚水球",
+    "en": "Throws three water balloons at once",
+    "box": [
+     94,
+     143,
+     432,
+     161
+    ]
+   },
+   {
+    "zh": "地面范围减速水球",
+    "en": "Ground balloon that slows an area",
+    "box": [
+     94,
+     178,
+     432,
+     196
+    ]
+   }
+  ],
+  "Factory_108/LoadingWord_Factory_108": [
+   {
+    "zh": "击中靶心3分，内环2分，外环1分",
+    "en": "Bullseye 3 pts, inner ring 2, outer ring 1",
+    "box": [
+     94,
+     109,
+     432,
+     127
+    ]
+   },
+   {
+    "zh": "误导靶，失误击碎扣1分",
+    "en": "Decoy target: hitting it costs 1 pt",
+    "box": [
+     94,
+     143,
+     432,
+     161
+    ]
+   },
+   {
+    "zh": "在环数得分上额外加1分",
+    "en": "+1 pt on top of the ring score",
+    "box": [
+     94,
+     178,
+     432,
+     196
+    ]
+   },
+   {
+    "zh": "在环数得分上额外加2分",
+    "en": "+2 pts on top of the ring score",
+    "box": [
+     94,
+     212,
+     432,
+     230
+    ]
+   }
+  ],
+  "Factory_108_1/LoadingWord_Factory_108_1": [
+   {
+    "zh": "上升速度缓，命中得1分",
+    "en": "Rises slowly, 1 pt per hit",
+    "box": [
+     94,
+     109,
+     432,
+     127
+    ]
+   },
+   {
+    "zh": "上升速度稍快，命中得2分",
+    "en": "Rises a bit faster, 2 pts per hit",
+    "box": [
+     94,
+     144,
+     432,
+     162
+    ]
+   },
+   {
+    "zh": "上升速度快，命中得3分",
+    "en": "Rises fast, 3 pts per hit",
+    "box": [
+     94,
+     178,
+     432,
+     196
+    ]
+   },
+   {
+    "zh": "可引爆周边气球",
+    "en": "Sets off the balloons around it",
+    "box": [
+     94,
+     211,
+     432,
+     229
+    ]
+   },
+   {
+    "zh": "命中得分随机1-6分",
+    "en": "Random 1-6 pts per hit",
+    "box": [
+     94,
+     245,
+     432,
+     263
+    ]
+   }
+  ],
+  "Capital_53/LoadingWord_Capital_53": [
+   {
+    "zh": "7月18日 ~ 8月28日",
+    "en": "Jul 18 - Aug 28",
+    "box": [
+     20,
+     100,
+     200,
+     119
+    ],
+    "fill": "clear",
+    "outline": true
+   },
+   {
+    "zh": "每天完成猫鼠大战活动，赢取猫鼠专属奖励",
+    "en": "Play Cat and Mouse every day to win exclusive rewards",
+    "box": [
+     20,
+     123,
+     480,
+     145
+    ],
+    "fill": "clear",
+    "outline": true
+   },
+   {
+    "zh": "鼠星人背包",
+    "en": "Mouse Backpack",
+    "box": [
+     50,
+     220,
+     145,
+     238
+    ]
+   },
+   {
+    "zh": "咸鱼",
+    "en": "Salted Fish",
+    "box": [
+     195,
+     220,
+     290,
+     238
+    ]
+   }
+  ]
+ }
+}

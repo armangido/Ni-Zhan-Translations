@@ -114,6 +114,9 @@ class ManifestTests(unittest.TestCase):
         names = json.loads((TOOLS.parent / "translations" / "v155" / "loading-screens.json").read_text())["maps"]
         ui = json.loads((TOOLS.parent / "versions" / "v155" / "ui-manifest.json").read_text())["files"]
         self.assertGreater(len(mf["files"]), 150)
+        # Rebuild the manifest whenever the titles change (loading_install.py manifest --game-dir ...): a
+        # stale manifest leaves newly named maps Chinese, as happened to 25 maps after the map-name table.
+        self.assertEqual(mf.get("names_sha256"), li.names_digest(), "loading-manifest.json is older than loading-screens.json")
         for rel, e in mf["files"].items():
             self.assertFalse(names[e["map"]]["needs_review"], rel)
             self.assertEqual(len(e["sha256"]), 64)
