@@ -19,6 +19,7 @@ import gfx_writer  # noqa: E402
 import help_menu_gfx  # noqa: E402
 import room_settings_gfx  # noqa: E402
 import ui_package  # noqa: E402
+import ui_texture_captions  # noqa: E402
 import upk_protected  # noqa: E402
 
 UI_DIR = "CookedPC/UI"
@@ -134,6 +135,13 @@ def patch_ui_package(raw, translate, version, rel):
         new = channel_list_gfx.patch_package(new)
     if version == "v155" and rel in room_settings_gfx.PATHS:
         new = room_settings_gfx.patch_package(new)
+    if version == "v155" and rel in ui_texture_captions.paths():
+        # Text painted into textures (the room's player list banner). Needs Pillow and the game's Oodle
+        # library; without them the texture stays as it is and the labels above still install.
+        try:
+            new = ui_texture_captions.patch_package(new, rel, report=report.setdefault("textures", []))
+        except ui_texture_captions.Unavailable as e:
+            report.setdefault("textures", []).append("left alone: %s" % e)
     return new, report
 
 
@@ -216,6 +224,18 @@ def build_manifest(game, version, out_report=None):
 
 
 # ------------------------------------------------------------------ install
+def use_oodle(game):
+    """Oodle-compressed textures (the room banner) are read with the game's own Oodle library, as the loading
+    screens and scoreboards are. Without it those textures are left alone."""
+    import ue3_texture
+    if ue3_texture.oodle is None:
+        try:
+            import oodle
+            ue3_texture.oodle = oodle.load(game)
+        except Exception:  # noqa: BLE001 - no library just means the texture is skipped
+            pass
+
+
 def plan(game, version, backup_root, translate=None, log=print, progress=None):
     """-> (plan items for transactions.apply_plan, messages).  Never raises for one bad file.
 
@@ -225,6 +245,7 @@ def plan(game, version, backup_root, translate=None, log=print, progress=None):
         return [], ["no UI manifest for this version"]
     manifest = tr.load(mp)
     translate = translate or make_translate()
+    use_oodle(game)
     prev = {}
     for _stamp, d, lg in transactions._logs(backup_root, tr):
         if lg.get("state") in ("installed", "partial-uninstall"):
