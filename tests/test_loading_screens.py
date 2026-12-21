@@ -290,5 +290,38 @@ class SubtitleTableTests(unittest.TestCase):
                          "Tower Defense - Deploy traps to prevent the base from being destroyed.")
 
 
+class PanelTests(unittest.TestCase):
+    def test_committed_panels(self):
+        panels = LS.load_panels()
+        self.assertEqual(len(panels), 9)
+        short = LS.load_subtitles(short=True)
+        for key, rows in panels.items():
+            self.assertIn(key, short)
+            self.assertLessEqual(len(short[key]), 52, key)       # one line in the 95-row title block
+            for r in rows:
+                x0, y0, x1, y1 = r["box"]
+                self.assertTrue(0 <= x0 < x1 <= 512 and 95 <= y0 < y1 <= 512, key)
+                self.assertTrue(r["en"] and r["zh"], key)
+
+    @unittest.skipUnless(HAVE_PIL, "needs Pillow")
+    def test_paint_refills_box_and_draws_text(self):
+        w, h = 512, 256
+        img = bytearray()
+        for y in range(h):
+            for x in range(w):
+                img += bytes((x // 2, x // 2, x // 2, 255))            # horizontal gradient panel
+        for y in range(150, 160):                                       # "Chinese text"
+            for x in range(120, 200):
+                img[(y * w + x) * 4:(y * w + x) * 4 + 4] = bytes((250, 230, 190, 255))
+        try:
+            LS._font(LS.SMALL_FONTS)
+        except FileNotFoundError:
+            self.skipTest("no font")
+        out = LS.paint_panels(bytes(img), (w, h), [{"en": "Hi", "box": [110, 145, 300, 165]}])
+        px = lambda x, y: out[(y * w + x) * 4:(y * w + x) * 4 + 4]
+        self.assertEqual(px(250, 155)[:3], bytes((125, 125, 125)))     # old text gone, gradient restored
+        self.assertEqual(px(400, 155), img[(155 * w + 400) * 4:(155 * w + 400) * 4 + 4])   # outside untouched
+
+
 if __name__ == "__main__":
     unittest.main()
