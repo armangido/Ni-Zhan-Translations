@@ -1,5 +1,23 @@
 {
   "files": {
+    "CookedPC/UI/Maps/HUD_Map_AD43-Europe.upk": {
+      "exports": [
+        "LoadingWord_Europe_AD43"
+      ],
+      "grows": true,
+      "map": "AD43-Europe",
+      "sha256": "9022766851b734e53a4aea85626b223c2bf10870e1bf1f799b8824d465d40677",
+      "size": 1105726
+    },
+    "CookedPC/UI/Maps/HUD_Map_ATD_Laboratory.upk": {
+      "exports": [
+        "LoadingWordLaboratory"
+      ],
+      "grows": true,
+      "map": "ATD_Laboratory",
+      "sha256": "3b50c7a03bb45a2a63c95be90768cf40a3ff10946cdd96e5e4931b52484b836f",
+      "size": 461424
+    },
     "CookedPC/UI/Maps/HUD_Map_Abyss.upk": {
       "exports": [
         "LoadingWord_Abyss"
@@ -8,6 +26,15 @@
       "map": "Abyss",
       "sha256": "86728ab3dd08b9491cc5a75678a6f2ae2b9beabff97a6af6600b87633043a593",
       "size": 731709
+    },
+    "CookedPC/UI/Maps/HUD_Map_Asia_CAT1_PBR.upk": {
+      "exports": [
+        "LoadingWord_Asia_CAT1_PBR"
+      ],
+      "grows": false,
+      "map": "Asia_CAT1_PBR",
+      "sha256": "1d7f0e3fd57077b179ff63bc09222b0eff52794d987e72e63e7ef771c84237f8",
+      "size": 659561
     },
     "CookedPC/UI/Maps/HUD_Map_Canyon.upk": {
       "exports": [
@@ -28,6 +55,15 @@
       "sha256": "262844af36751e6a7b23b9748edf98ee63191df5b7fd5227ce5f1a943f6215d8",
       "size": 490564
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_100.upk": {
+      "exports": [
+        "LoadingWord_Capital_100"
+      ],
+      "grows": true,
+      "map": "Capital_100",
+      "sha256": "e829c6795c9062707e5086e2c3b96904373c3d65ab333ebaff0cd0f05a04f29f",
+      "size": 563741
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_101.upk": {
       "exports": [
         "LoadingWord_Capital_101"
@@ -47,6 +83,42 @@
       "sha256": "4eec658d962831251fd5955148d6fc84cd110197df4a920e86c0c908aad6b9e2",
       "size": 721868
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_111.upk": {
+      "exports": [
+        "LoadingWord_Capital_111"
+      ],
+      "grows": false,
+      "map": "Capital_111",
+      "sha256": "e0ec3cff6b519f5ca55333e8a03f5e5a7ed94cf793c52d819a024cea813ff28f",
+      "size": 439164
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_112.upk": {
+      "exports": [
+        "LoadingWord_Capital_112"
+      ],
+      "grows": false,
+      "map": "Capital_112",
+      "sha256": "adc394f539faeac4a0a00580dcbafe6da4bb48726639370c9c5f6318ff3e9700",
+      "size": 638363
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_114.upk": {
+      "exports": [
+        "LoadingWord_Capital_114"
+      ],
+      "grows": false,
+      "map": "Capital_114",
+      "sha256": "47dd9b63250a9e197825cbcd0d766e1c2d721f9dbc955cc2f28ae78eae92dd4e",
+      "size": 196294
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_115.upk": {
+      "exports": [
+        "LoadingWord_Capital_115"
+      ],
+      "grows": false,
+      "map": "Capital_115",
+      "sha256": "d1323bfbe5d97d53d378c806c22fbbf965c093c36d290095a1f544979d9b619b",
+      "size": 590671
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_116.upk": {
       "exports": [
         "LoadingWord_Capital_116"
@@ -55,6 +127,15 @@
       "map": "Capital_116",
       "sha256": "3fef21541d6d84c93f10e89b169f32f4e469f879191d8f389921a098cede250e",
       "size": 512578
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_118.upk": {
+      "exports": [
+        "LoadingWord_Capital_118"
+      ],
+      "grows": false,
+      "map": "Capital_118",
+      "sha256": "cdf9b0f751c0a635580e0cbd4ca105474828cbabec652e4872a0e3feb6617cb4",
+      "size": 473046
     },
     "CookedPC/UI/Maps/HUD_Map_Capital_119.upk": {
       "exports": [
@@ -133,7 +214,7 @@
       "exports": [
         "LoadingWord_Capital_15"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Capital_15",
       "sha256": "0cd35f52b6f236dcae87a8d0a594fe1d7f7072f80ccfcdf0220b5006e7150b35",
       "size": 454333
@@ -156,6 +237,15 @@
       "sha256": "8515359665cbacad9e3fe4aa8e17c2e3d961a8f6ac0167b7577d1c8a8f205576",
       "size": 635388
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_16.upk": {
+      "exports": [
+        "LoadingWord_Capital_16"
+      ],
+      "grows": false,
+      "map": "Capital_16",
+      "sha256": "e86eb0ed6eddc2e19f90e0cbe095ca1c50f271616db6a303abfd44669c388cd9",
+      "size": 501268
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_160.upk": {
       "exports": [
         "LoadingWord_Capital_160"
@@ -175,6 +265,15 @@
       "sha256": "02e43644c4801746e6cdf0fc97ea2530bb9bf71c87ddf3bd5e32a974202819b5",
       "size": 430005
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_170.upk": {
+      "exports": [
+        "LoadingWord_Capital_170"
+      ],
+      "grows": true,
+      "map": "Capital_170",
+      "sha256": "d95d29b6fbc5dd2b62e3bcfbad23b426702b902ca35f8b24d726422764cc23fd",
+      "size": 610498
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_18.upk": {
       "exports": [
         "LoadingWord_Capital_18",
@@ -193,6 +292,15 @@
       "map": "Capital_180",
       "sha256": "2236736a5589b0a7b525f7352ef7d79e31106cb35ade678ae0e5db78a312dc2c",
       "size": 1148976
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_18_PBR.upk": {
+      "exports": [
+        "LoadingWord_Capital_18_PBR"
+      ],
+      "grows": true,
+      "map": "Capital_18_PBR",
+      "sha256": "9fbca68eb6cd6392a4bb8b99d097922faaec4ef6e74d88448265b7a24d2de68e",
+      "size": 413670
     },
     "CookedPC/UI/Maps/HUD_Map_Capital_19.upk": {
       "exports": [
@@ -230,6 +338,33 @@
       "map": "Capital_20",
       "sha256": "c919fc5b1bffe71e1553ff766deea1330c08162326e59116d9e4a01877c15125",
       "size": 796094
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_200.upk": {
+      "exports": [
+        "LoadingWord_Capital_200"
+      ],
+      "grows": false,
+      "map": "Capital_200",
+      "sha256": "f802103292f9fc50379065208ad28f8567af3c212f3edc40eb49d6933bc3ed81",
+      "size": 396682
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_21.upk": {
+      "exports": [
+        "LoadingWord_Capital_21"
+      ],
+      "grows": false,
+      "map": "Capital_21",
+      "sha256": "73eab54232f88ca27366001216ca0f763a2c79606f4a5b74089542ab1525e909",
+      "size": 457733
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_210.upk": {
+      "exports": [
+        "LoadingWord_Capital_210"
+      ],
+      "grows": false,
+      "map": "Capital_210",
+      "sha256": "df8ba81997998a39fa57009ee25c0ceb181212f4310d28dc0d0e03d299880f7b",
+      "size": 525985
     },
     "CookedPC/UI/Maps/HUD_Map_Capital_22.upk": {
       "exports": [
@@ -299,7 +434,7 @@
       "exports": [
         "LoadingWord_Capital_250"
       ],
-      "grows": false,
+      "grows": true,
       "map": "Capital_250",
       "sha256": "be73b8192de24823152bf52846cfcbe75a14f58633aff768aad141510e59d74b",
       "size": 607403
@@ -351,6 +486,15 @@
       "map": "Capital_270",
       "sha256": "838e958b75172f07f77b87ae349feac39734793f5cb7601014a8847dc2e39835",
       "size": 551266
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_28.upk": {
+      "exports": [
+        "LoadingWord_Capital_28"
+      ],
+      "grows": false,
+      "map": "Capital_28",
+      "sha256": "4e6c6c7fa42300b272c34ff37440d8cdd197dd4aaf40572338f4471d5c265f4f",
+      "size": 450782
     },
     "CookedPC/UI/Maps/HUD_Map_Capital_280.upk": {
       "exports": [
@@ -426,6 +570,15 @@
       "sha256": "5915e76f4d47be59f4e61b5d94abce4bbd712333bc1d49a3f221447979fdadec",
       "size": 463288
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_320.upk": {
+      "exports": [
+        "LoadingWord_Capital_320"
+      ],
+      "grows": true,
+      "map": "Capital_320",
+      "sha256": "1dd0c379e8d147a8f87508bc75f55491caa1fb97abe14f5ac2e19b3b012f98d1",
+      "size": 759708
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_33.upk": {
       "exports": [
         "LoadingWord_Capital_33"
@@ -463,6 +616,42 @@
       "sha256": "9d11502c1fc78a266d4221c485f084d511242c2d53539d97976a092b531a630f",
       "size": 795836
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_35.upk": {
+      "exports": [
+        "LoadingWord_Capital_35"
+      ],
+      "grows": true,
+      "map": "Capital_35",
+      "sha256": "59a84485beba3f418c8e14a8593a0389e0faa027cc66cee80c53c46ee44ed5c5",
+      "size": 498547
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_350.upk": {
+      "exports": [
+        "LoadingWord_Capital_350"
+      ],
+      "grows": true,
+      "map": "Capital_350",
+      "sha256": "26c8569b5abaa31ca89391ccccc89c3b7f3464083501845eaeccd36e7a3b2e80",
+      "size": 535973
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_360.upk": {
+      "exports": [
+        "LoadingWord_Capital_360_PBR"
+      ],
+      "grows": true,
+      "map": "Capital_360",
+      "sha256": "f085b3e7ea727954a85aa9d55791b7a668365118468f59d7375020c54d9f7eae",
+      "size": 828292
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_370.upk": {
+      "exports": [
+        "LoadingWord_Capital_370_PBR"
+      ],
+      "grows": true,
+      "map": "Capital_370",
+      "sha256": "ac1cbad93cf0b39cfb461bdfafc7e4f454eb15ae71b0592a8c8e79dfd7648814",
+      "size": 763890
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_38.upk": {
       "exports": [
         "LoadingWord_Capital_38_1",
@@ -473,6 +662,24 @@
       "map": "Capital_38",
       "sha256": "9b94d7a44e714a726688f36b9c878987c2ed565b662cff4b15a9299ffcd68cb0",
       "size": 507292
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_380.upk": {
+      "exports": [
+        "LoadingWord_Capital_380_PBR"
+      ],
+      "grows": true,
+      "map": "Capital_380",
+      "sha256": "01a43f00ffa6a7f05e5c355b2779facfb71c587194560226174fff19f22adefb",
+      "size": 663569
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_390.upk": {
+      "exports": [
+        "LoadingWord_Capital_390_PBR"
+      ],
+      "grows": true,
+      "map": "Capital_390",
+      "sha256": "0616543c2f490ef70c5a9db3150daf621cead8853fa4e670a8df2c82ebf1ea30",
+      "size": 610181
     },
     "CookedPC/UI/Maps/HUD_Map_Capital_4.upk": {
       "exports": [
@@ -493,6 +700,15 @@
       "sha256": "e277d43aa5b8ef4a3e609aad280a9df40a4c1aa87fc7ccbc93a0b3b31cd510ec",
       "size": 600677
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_400.upk": {
+      "exports": [
+        "LoadingWord_Capital_400_PBR"
+      ],
+      "grows": true,
+      "map": "Capital_400",
+      "sha256": "935a67561ea8819119352469e40edd296436b518052d4edc9f04229e99bdf8a6",
+      "size": 631809
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_41.upk": {
       "exports": [
         "LoadingWord_Capital_41"
@@ -501,6 +717,24 @@
       "map": "Capital_41",
       "sha256": "7a1615ebffa3d83c793c319768b34140a621888cf228f5cce1eee899ee15d57f",
       "size": 445796
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_410.upk": {
+      "exports": [
+        "LoadingWord_Capital_410_PBR"
+      ],
+      "grows": false,
+      "map": "Capital_410",
+      "sha256": "66cfcba2d41c5e65a71c5e7cae1911dcea1691237cbbb158de53793abc0e7412",
+      "size": 578833
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_420.upk": {
+      "exports": [
+        "LoadingWord_Capital_420_PBR"
+      ],
+      "grows": true,
+      "map": "Capital_420",
+      "sha256": "63f41fed565232ba45c0f3541b7c49fbeaaef97a40956d0bea2ea86532f267f0",
+      "size": 400163
     },
     "CookedPC/UI/Maps/HUD_Map_Capital_43.upk": {
       "exports": [
@@ -530,6 +764,15 @@
       "sha256": "cbbe5c24ea6be222ce9980a34543d89931e5d10cf5823177ead277aa7b38bcf2",
       "size": 431052
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_4_2.upk": {
+      "exports": [
+        "LoadingWord_Capital_4_2"
+      ],
+      "grows": false,
+      "map": "Capital_4_2",
+      "sha256": "ce4ee6cda6e7972909e798f0a09c8b960cde87ee87c4428d13069d5ef6b839bf",
+      "size": 521860
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_4_new.upk": {
       "exports": [
         "LoadingWord_Capital_4_Bio2_new",
@@ -547,7 +790,7 @@
         "LoadingWord_Capital_4_Bio3_new32",
         "LoadingWord_Capital_4_new"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Capital_4_new32",
       "sha256": "a0faeb592cf86e013f3aedf4a2263b37234386065b29e7d45a8862cb00e450c2",
       "size": 661138
@@ -571,6 +814,15 @@
       "sha256": "7b91f30a7d8e7f95cc14f57d88faf4423099e25431d121c9eed312fe8ed6cc79",
       "size": 599946
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_53.upk": {
+      "exports": [
+        "LoadingWord_Capital_53"
+      ],
+      "grows": false,
+      "map": "Capital_53",
+      "sha256": "55f3c827c4027bec137cdb0d46a338e8667de02177d16d7b2aacad231700c6ae",
+      "size": 539701
+    },
     "CookedPC/UI/Maps/HUD_Map_Capital_54.upk": {
       "exports": [
         "LoadingWord_Capital_54"
@@ -588,6 +840,15 @@
       "map": "Capital_55",
       "sha256": "51e027f28dec54b8383c9a429217da8cbfd43230c72acd0ec9283f59f85d2e3e",
       "size": 512780
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_5_PBR.upk": {
+      "exports": [
+        "LoadingWord_Capital_5_PBR"
+      ],
+      "grows": false,
+      "map": "Capital_5_PBR",
+      "sha256": "f834e17358075a86949abbcf5d2a33d461e23bb7273a6f5a980386f7be4033d6",
+      "size": 1013411
     },
     "CookedPC/UI/Maps/HUD_Map_Capital_6.upk": {
       "exports": [
@@ -607,6 +868,15 @@
       "map": "Capital_60",
       "sha256": "781baf2db29ff90350807e28f262e1d3eb8a4f2ff18706eb047e14417cb3d4f6",
       "size": 680260
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_7.upk": {
+      "exports": [
+        "LoadingWord_Capital_7_2"
+      ],
+      "grows": false,
+      "map": "Capital_7",
+      "sha256": "8b61727994088e129b27420e3268a205f20d0854eb1f4ad2f6d843a9ab0c0333",
+      "size": 490026
     },
     "CookedPC/UI/Maps/HUD_Map_Capital_70.upk": {
       "exports": [
@@ -680,6 +950,33 @@
       "sha256": "7137232d0624965b298c47c6749591b02108ecfaafa78433aa673680bad47d1d",
       "size": 573190
     },
+    "CookedPC/UI/Maps/HUD_Map_Capital_91.upk": {
+      "exports": [
+        "LoadingWord_Capital_91"
+      ],
+      "grows": false,
+      "map": "Capital_91",
+      "sha256": "c4badd9a19a9795ec5af7b806533c186cb3eb3aba43abc51b75d14eee11e0e89",
+      "size": 458718
+    },
+    "CookedPC/UI/Maps/HUD_Map_Capital_99.upk": {
+      "exports": [
+        "LoadingWord_Capital_99"
+      ],
+      "grows": false,
+      "map": "Capital_99",
+      "sha256": "dd58a5d6af1596d3a855365de2ee860d1bdaef57a24faec0f948f0cea0518678",
+      "size": 431262
+    },
+    "CookedPC/UI/Maps/HUD_Map_City_1.upk": {
+      "exports": [
+        "LoadingWord_City_1"
+      ],
+      "grows": false,
+      "map": "City_1",
+      "sha256": "8d98acc5de7a9adabaf83741c3198308e98e015629164253254aff379d0ba2e5",
+      "size": 488637
+    },
     "CookedPC/UI/Maps/HUD_Map_City_100_PBR.upk": {
       "exports": [
         "LoadingWord_City_100_PBR"
@@ -698,6 +995,15 @@
       "sha256": "cbeb7386290f1cffdd00644b9375a4a9e26a0570adcc274c05b69121dab46417",
       "size": 478150
     },
+    "CookedPC/UI/Maps/HUD_Map_City_12.upk": {
+      "exports": [
+        "LoadingWord_City_12"
+      ],
+      "grows": false,
+      "map": "City_12",
+      "sha256": "41013e0f2c58c79d1b59c5a5342b80fae2320e8598fe64fb245ec704bc008f97",
+      "size": 482099
+    },
     "CookedPC/UI/Maps/HUD_Map_City_15.upk": {
       "exports": [
         "LoadingWord_City_15"
@@ -707,6 +1013,24 @@
       "sha256": "23bedeb5aeac10e5ba1705e8c51823d5c277bab194a9c950f77e6d1f9c0b4b43",
       "size": 471182
     },
+    "CookedPC/UI/Maps/HUD_Map_City_2.upk": {
+      "exports": [
+        "LoadingWord_City_2"
+      ],
+      "grows": true,
+      "map": "City_2",
+      "sha256": "3112ec00d87760e1843aa4eb62a95f6cc5c62e437fd2e5c0290eeaea443554ba",
+      "size": 480287
+    },
+    "CookedPC/UI/Maps/HUD_Map_City_20.upk": {
+      "exports": [
+        "LoadingWord_City_20"
+      ],
+      "grows": false,
+      "map": "City_20",
+      "sha256": "be0cd47df54e49c2402c4361cf75efeb4762db82bdba117b11038e1a27a54812",
+      "size": 500873
+    },
     "CookedPC/UI/Maps/HUD_Map_City_21.upk": {
       "exports": [
         "LoadingWord_City_21"
@@ -715,6 +1039,15 @@
       "map": "City_21",
       "sha256": "27776cd836255865909f9c02fa8c4448412bffcd56fb8cc894a332eebb153b3b",
       "size": 531107
+    },
+    "CookedPC/UI/Maps/HUD_Map_City_3.upk": {
+      "exports": [
+        "LoadingWord_City_3"
+      ],
+      "grows": false,
+      "map": "City_3",
+      "sha256": "fbcf4e859c8fa73d5a53bbd90070f86a8c80c7a0bc376cd3c09d9de00a97beea",
+      "size": 484604
     },
     "CookedPC/UI/Maps/HUD_Map_City_30.upk": {
       "exports": [
@@ -752,6 +1085,24 @@
       "sha256": "59a84c5f520cdb3f2b14382a1041812273ba3639e8b926de6332dfde9b8a80f2",
       "size": 494453
     },
+    "CookedPC/UI/Maps/HUD_Map_City_75.upk": {
+      "exports": [
+        "LoadingWord_City_75"
+      ],
+      "grows": true,
+      "map": "City_75",
+      "sha256": "e43ecc26ad0796394df924e73873d1c260c161acb9f1a2095b9bf133b534d2ad",
+      "size": 637040
+    },
+    "CookedPC/UI/Maps/HUD_Map_City_75_t.upk": {
+      "exports": [
+        "LoadingWord_City_75_t"
+      ],
+      "grows": false,
+      "map": "City_75_t",
+      "sha256": "fc01027cd4da37604f061cf4c09463f9a2a9535373078fa43ab83381ffcd7595",
+      "size": 492180
+    },
     "CookedPC/UI/Maps/HUD_Map_City_8.upk": {
       "exports": [
         "LoadingWord_City_8"
@@ -760,6 +1111,15 @@
       "map": "City_8",
       "sha256": "e9866e8f99665631fd964905180b22805b7bd8657e47810b8f5badc3c828eed4",
       "size": 445746
+    },
+    "CookedPC/UI/Maps/HUD_Map_City_80.upk": {
+      "exports": [
+        "LoadingWord_City_80"
+      ],
+      "grows": false,
+      "map": "City_80",
+      "sha256": "2e008d40a0e615c7681b6ab8de7f954102a770114d0ddec905a0a2a60c22de3a",
+      "size": 508344
     },
     "CookedPC/UI/Maps/HUD_Map_City_88.upk": {
       "exports": [
@@ -774,10 +1134,19 @@
       "exports": [
         "LoadingWord_City_89"
       ],
-      "grows": true,
+      "grows": false,
       "map": "City_89",
       "sha256": "af2087cf8fc9427a34342bf57b00bdb1a1a6c8bdcacde832700f62a9caa69a5f",
       "size": 506813
+    },
+    "CookedPC/UI/Maps/HUD_Map_City_9.upk": {
+      "exports": [
+        "LoadingWord_City_9"
+      ],
+      "grows": false,
+      "map": "City_9",
+      "sha256": "3ba41fa74993874b60f206469bdb7fa0b3a497212d11687702194f1096e66b9f",
+      "size": 441416
     },
     "CookedPC/UI/Maps/HUD_Map_City_90.upk": {
       "exports": [
@@ -788,6 +1157,15 @@
       "sha256": "6c30d07072d982efc8f99b316086e9e605d3d9f96ba6b7f80f2ee31c90a998bc",
       "size": 410116
     },
+    "CookedPC/UI/Maps/HUD_Map_City_92.upk": {
+      "exports": [
+        "LoadingWord_City_92"
+      ],
+      "grows": false,
+      "map": "City_92",
+      "sha256": "d71f410cbe7f5e50d0dd9de8f352898631f215bb2114d18b36ff0d6941e80386",
+      "size": 647788
+    },
     "CookedPC/UI/Maps/HUD_Map_Europe_ATD33_PBR.upk": {
       "exports": [
         "LoadingWord_Europe_330_PBR"
@@ -796,6 +1174,15 @@
       "map": "Europe_ATD33_PBR",
       "sha256": "7047d611f8a03efc3c4935c43d9389ee78359997a18599384d8e7e68180e9b5b",
       "size": 783147
+    },
+    "CookedPC/UI/Maps/HUD_Map_FactoryNew_112_PBR.upk": {
+      "exports": [
+        "LoadingWord_Factory_112"
+      ],
+      "grows": false,
+      "map": "FactoryNew_112_PBR",
+      "sha256": "40228da94aeac8aca016e22b62442afe349fd957ffbc67e6c20c1e099a672111",
+      "size": 623988
     },
     "CookedPC/UI/Maps/HUD_Map_Factory_1.upk": {
       "exports": [
@@ -842,6 +1229,15 @@
       "sha256": "25060f40860247e88a41409cf33c71d5d1d5f18a5b9b18e4c9355f1ff70c85ed",
       "size": 451264
     },
+    "CookedPC/UI/Maps/HUD_Map_Factory_104.upk": {
+      "exports": [
+        "LoadingWord_Factory_104"
+      ],
+      "grows": true,
+      "map": "Factory_104",
+      "sha256": "f7c95e7f0679c9a42211cc3cbf838cf15f5e8ac08a6088bac2b843f907145a77",
+      "size": 663946
+    },
     "CookedPC/UI/Maps/HUD_Map_Factory_105.upk": {
       "exports": [
         "LoadingWord_Factory_105"
@@ -850,6 +1246,42 @@
       "map": "Factory_105",
       "sha256": "9f3a7a9969cb0d7048a711bc0de8d494bcfc5e78c835e953b2d71da97b8bd03d",
       "size": 430025
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_107.upk": {
+      "exports": [
+        "LoadingWord_Factory_107"
+      ],
+      "grows": false,
+      "map": "Factory_107",
+      "sha256": "26e771ccb9ac2c87244d19fbea5096d734f50469c7622daf6ec5334b005139bc",
+      "size": 408414
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_108.upk": {
+      "exports": [
+        "LoadingWord_Factory_108"
+      ],
+      "grows": false,
+      "map": "Factory_108",
+      "sha256": "376027bb3a85e2e09d0d0e0216a84aa74e36687990edc4319344898046f1aa04",
+      "size": 385802
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_108_1.upk": {
+      "exports": [
+        "LoadingWord_Factory_108_1"
+      ],
+      "grows": false,
+      "map": "Factory_108_1",
+      "sha256": "426cc243c7b954fdc0792dc4330fe3403759b4b0ba10f11170cac7429a95f151",
+      "size": 417589
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_109.upk": {
+      "exports": [
+        "LoadingWord_Factory_109"
+      ],
+      "grows": false,
+      "map": "Factory_109",
+      "sha256": "0d71a56f2da608f098d75b14f9f0dddeb9fb7ac3c9ef659aed72f263b9e24958",
+      "size": 542590
     },
     "CookedPC/UI/Maps/HUD_Map_Factory_11.upk": {
       "exports": [
@@ -860,6 +1292,15 @@
       "sha256": "25405026cdc4938f253d453ceae85ed10ad3b930b38b7ef31c2434dc062cf975",
       "size": 456569
     },
+    "CookedPC/UI/Maps/HUD_Map_Factory_111.upk": {
+      "exports": [
+        "LoadingWord_Factory_111"
+      ],
+      "grows": false,
+      "map": "Factory_111",
+      "sha256": "7881257ac0a2ef45c270874b10058566c11be65fc7a2c8c3564a21c19c969c28",
+      "size": 466299
+    },
     "CookedPC/UI/Maps/HUD_Map_Factory_113.upk": {
       "exports": [
         "LoadingWord_Factory_113"
@@ -868,6 +1309,15 @@
       "map": "Factory_113",
       "sha256": "f5b7d542c90e42a4ddff6c1e5e04f0dedd65eb7dbf64d99484a4fd006be5719b",
       "size": 653858
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_119.upk": {
+      "exports": [
+        "LoadingWord_Factory_119"
+      ],
+      "grows": false,
+      "map": "Factory_119",
+      "sha256": "eb22dec72f225d4fe56ae41fd6c9cf6619320e264ac8ae92e11570bdcc402b50",
+      "size": 543302
     },
     "CookedPC/UI/Maps/HUD_Map_Factory_13.upk": {
       "exports": [
@@ -883,7 +1333,7 @@
       "exports": [
         "LoadingWord_Factory_130"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Factory_130",
       "sha256": "91227fa87ff9175160404b2d57e4f6bcca8bb041648c71dba8113a9984195b33",
       "size": 651688
@@ -891,7 +1341,8 @@
     "CookedPC/UI/Maps/HUD_Map_Factory_13_PBR.upk": {
       "exports": [
         "LoadingWord_Factory_13",
-        "LoadingWord_Factory_13_IM"
+        "LoadingWord_Factory_13_IM",
+        "LoadingWord_Factory_13_SKB"
       ],
       "grows": false,
       "map": "Factory_13_PBR",
@@ -906,6 +1357,15 @@
       "map": "Factory_15",
       "sha256": "83e01d7b413101ad81810b51d4d13db4ba2db462df787a40f7ce0c63279072d1",
       "size": 450040
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_18.upk": {
+      "exports": [
+        "LoadingWord_Factory_18"
+      ],
+      "grows": false,
+      "map": "Factory_18",
+      "sha256": "bcfcccbeaf1d0830646a4a4a4b3b5ab0ae4053d83977938fb590aaae0456c4f1",
+      "size": 488590
     },
     "CookedPC/UI/Maps/HUD_Map_Factory_19.upk": {
       "exports": [
@@ -951,6 +1411,24 @@
       "map": "Factory_201",
       "sha256": "9b07c4663194ad76762ad67df3d4c3c4f72e32a48617b3aca10995aab4fdc52f",
       "size": 754864
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_202_PBR.upk": {
+      "exports": [
+        "LoadingWord_Factory_202_PBR"
+      ],
+      "grows": true,
+      "map": "Factory_202_PBR",
+      "sha256": "8cc5d550904669ff51b572d0cf8199d40907c033817c0eb3e619017471524dc9",
+      "size": 586132
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_204.upk": {
+      "exports": [
+        "LoadingWord_Factory_204"
+      ],
+      "grows": false,
+      "map": "Factory_204",
+      "sha256": "360fc78105893a16db99e1d13d5d208d5616dc79fe0c4512b412cc69d2c59106",
+      "size": 425437
     },
     "CookedPC/UI/Maps/HUD_Map_Factory_21.upk": {
       "exports": [
@@ -998,6 +1476,15 @@
       "sha256": "587be8a4ee1d9fe9a9086daad327a8cccd889c1b62058869b7b2e39ed439a720",
       "size": 504460
     },
+    "CookedPC/UI/Maps/HUD_Map_Factory_24.upk": {
+      "exports": [
+        "LoadingWord_Factory_24"
+      ],
+      "grows": false,
+      "map": "Factory_24",
+      "sha256": "38740cf24330c0615ea6d0a070f5a9cdee3a409417308fcc05be36a3f22fb5d0",
+      "size": 458194
+    },
     "CookedPC/UI/Maps/HUD_Map_Factory_26.upk": {
       "exports": [
         "LoadingWord_Factory_26"
@@ -1025,6 +1512,24 @@
       "map": "Factory_28",
       "sha256": "bd9ccc9321e05089cdfbdbee5a26ab9efba4cd1f3a9be78bad2d1e7f19479f2f",
       "size": 480621
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_280.upk": {
+      "exports": [
+        "LoadingWord_Factory_280"
+      ],
+      "grows": false,
+      "map": "Factory_280",
+      "sha256": "6fbbffabb9dc6519eca889dab047d58fa9de6bd849404823184929a5308cb5a4",
+      "size": 656500
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_29.upk": {
+      "exports": [
+        "LoadingWord_Factory_29"
+      ],
+      "grows": false,
+      "map": "Factory_29",
+      "sha256": "f8d804199f22cd195918ea3305fb48d5bea57dd379c704b003395255ebd75e5d",
+      "size": 450139
     },
     "CookedPC/UI/Maps/HUD_Map_Factory_290.upk": {
       "exports": [
@@ -1063,6 +1568,15 @@
       "sha256": "ee8a88a1d46d568dd7c6ba3e2397b7e551c3fb7fbc01a3c238d708bf9387a7e2",
       "size": 435343
     },
+    "CookedPC/UI/Maps/HUD_Map_Factory_310.upk": {
+      "exports": [
+        "LoadingWord_Factory_310_PBR"
+      ],
+      "grows": true,
+      "map": "Factory_310",
+      "sha256": "359a266da54dea2191fd9d3acd96fc4a214c9008e5c5b8ab11574aad0f9fbe07",
+      "size": 533092
+    },
     "CookedPC/UI/Maps/HUD_Map_Factory_31_PBR.upk": {
       "exports": [
         "LoadingWord_Factory_31"
@@ -1072,6 +1586,15 @@
       "sha256": "964e069ac76027fe8f3bc6706f5b0bc6d85f451d112f08ebff90cc01753809d6",
       "size": 474400
     },
+    "CookedPC/UI/Maps/HUD_Map_Factory_320.upk": {
+      "exports": [
+        "LoadingWord_Factory_320_PBR"
+      ],
+      "grows": true,
+      "map": "Factory_320",
+      "sha256": "c05fc88042d66c105d85e06b71697615ac533aaf6ccf63979b0255f108e3ef0c",
+      "size": 495501
+    },
     "CookedPC/UI/Maps/HUD_Map_Factory_33.upk": {
       "exports": [
         "LoadingWord_Factory_33"
@@ -1080,6 +1603,15 @@
       "map": "Factory_33",
       "sha256": "e53bde90ecc379258e2a2d5222fd03168eb2afe27a0b256bc754b734b6a23156",
       "size": 440156
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_340.upk": {
+      "exports": [
+        "LoadingWord_Factory_340_PBR"
+      ],
+      "grows": true,
+      "map": "Factory_340",
+      "sha256": "8bab3ef84ff6b1bea4642580f1f1bb338522ff2b7c9f8956d9c5de64ce25622c",
+      "size": 789741
     },
     "CookedPC/UI/Maps/HUD_Map_Factory_35_PBR.upk": {
       "exports": [
@@ -1128,6 +1660,15 @@
       "sha256": "bb48731343462546a4875dfa5449668057e375d41219898ea7ae62cf62a8de62",
       "size": 444269
     },
+    "CookedPC/UI/Maps/HUD_Map_Factory_39.upk": {
+      "exports": [
+        "LoadingWord_Factory_39"
+      ],
+      "grows": true,
+      "map": "Factory_39",
+      "sha256": "691c61e853f3b4c8cf59cfcfa6a2ac354cc5a83e4bf7792e74a5eae6a2f7055b",
+      "size": 429183
+    },
     "CookedPC/UI/Maps/HUD_Map_Factory_4.upk": {
       "exports": [
         "LoadingWord_Factory_4"
@@ -1150,7 +1691,7 @@
       "exports": [
         "LoadingWord_Factory_41"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Factory_41",
       "sha256": "11aa475f0f39b8ab2ce4c5205d095ea921f7a7cc6853dae580209f5d596f1460",
       "size": 501325
@@ -1183,6 +1724,15 @@
       "sha256": "2aadfa3b82f610bd5c62411677cfe2f8afa800a0ff2fe564a2d2ae108edfb486",
       "size": 503879
     },
+    "CookedPC/UI/Maps/HUD_Map_Factory_45.upk": {
+      "exports": [
+        "LoadingWord_Factory_45"
+      ],
+      "grows": true,
+      "map": "Factory_45",
+      "sha256": "32af8362e526ea74777b993f9bdea8430a57aa4030bcf4ca376bf2731f750073",
+      "size": 582326
+    },
     "CookedPC/UI/Maps/HUD_Map_Factory_46.upk": {
       "exports": [
         "LoadingWord_Factory_46"
@@ -1200,6 +1750,38 @@
       "map": "Factory_5",
       "sha256": "72b82a24b2580e8fd6d31c2c9fa5f0878c16e91a627de0d274d61c899ca2a138",
       "size": 464013
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_50.upk": {
+      "exports": [
+        "LoadingWord_Factory_50_A",
+        "LoadingWord_Factory_50_B",
+        "LoadingWord_Factory_50_C",
+        "LoadingWord_Factory_50_D",
+        "LoadingWord_Factory_50_E",
+        "LoadingWord_Factory_50_F"
+      ],
+      "grows": true,
+      "map": "Factory_50",
+      "sha256": "639c9b40ab9d1c46c52f28e21053073c43f5257d44f5655b19c3a9a870b42344",
+      "size": 528283
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_51.upk": {
+      "exports": [
+        "LoadingWord_Factory_51"
+      ],
+      "grows": false,
+      "map": "Factory_51",
+      "sha256": "57fe6f6af2c1f4181128d12714f4e9e64475236238444d91d5f396066fe7ee42",
+      "size": 502800
+    },
+    "CookedPC/UI/Maps/HUD_Map_Factory_52.upk": {
+      "exports": [
+        "LoadingWord_Factory_52"
+      ],
+      "grows": true,
+      "map": "Factory_52",
+      "sha256": "26e54cd18344c5e67cf2fb00fab90db5f90bf322ad61122eba2f7174288c4d00",
+      "size": 467012
     },
     "CookedPC/UI/Maps/HUD_Map_Factory_55.upk": {
       "exports": [
@@ -1247,6 +1829,15 @@
       "sha256": "81d5e279b7913a6b982a5af229b5a60bab0aec062a098615c41c4338b4e14667",
       "size": 462241
     },
+    "CookedPC/UI/Maps/HUD_Map_Factory_74.upk": {
+      "exports": [
+        "LoadingWord_Factory_74"
+      ],
+      "grows": false,
+      "map": "Factory_74",
+      "sha256": "c422f328783d040bee85d81fcc5947d985d70048a26dee336a425ab241143d0d",
+      "size": 502006
+    },
     "CookedPC/UI/Maps/HUD_Map_Factory_78.upk": {
       "exports": [
         "LoadingWord_Factory_78"
@@ -1261,7 +1852,7 @@
         "LoadingWord_Factory_8",
         "LoadingWord_Factory_8_2"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Factory_8",
       "sha256": "3dceb6241ee379d385ce9d55d7a0fc0a3b799d6f3f32e6798e3de20ee5ae96b5",
       "size": 487639
@@ -1319,6 +1910,31 @@
       "map": "Grotto",
       "sha256": "8c8ae38d5cb967ca363d24875cff425aae38191be924934acc7fcccb514819b6",
       "size": 754419
+    },
+    "CookedPC/UI/Maps/HUD_Map_HJ.upk": {
+      "exports": [
+        "LoadingWord_Capital_100",
+        "LoadingWord_Capital_100_H",
+        "LoadingWord_Capital_130",
+        "LoadingWord_Capital_130_H",
+        "LoadingWord_Capital_80",
+        "LoadingWord_Capital_80_H",
+        "LoadingWord_Capital_90",
+        "LoadingWord_Capital_90_H"
+      ],
+      "grows": true,
+      "map": "HJ",
+      "sha256": "d5b82daa93d804117c998944768544f254a87fd73684ddfb94c6c90b395805ed",
+      "size": 1744613
+    },
+    "CookedPC/UI/Maps/HUD_Map_Immortal.upk": {
+      "exports": [
+        "LoadingWord_Immortal"
+      ],
+      "grows": false,
+      "map": "Immortal",
+      "sha256": "24b2b096066ce1917b079943ab8482a57f37e2f69ac69efb0be1340447dd1384",
+      "size": 1222387
     },
     "CookedPC/UI/Maps/HUD_Map_Knife_1.upk": {
       "exports": [
@@ -1393,6 +2009,24 @@
       "sha256": "b5062acc88c03440728c173ae5bc1e19a4cf708d40afb80d15b99c965e72e91f",
       "size": 790909
     },
+    "CookedPC/UI/Maps/HUD_Map_MMC-Community.upk": {
+      "exports": [
+        "LoadingWord_MMC-Community"
+      ],
+      "grows": true,
+      "map": "MMC-Community",
+      "sha256": "e7f4c804072d17e6fe1de568620ca4d76928af21e4023e7fe774835849c88dca",
+      "size": 481524
+    },
+    "CookedPC/UI/Maps/HUD_Map_MMC_2.upk": {
+      "exports": [
+        "LoadingWord_MMC_2"
+      ],
+      "grows": false,
+      "map": "MMC_2",
+      "sha256": "0f9597f9afbcf305c77e403ee782e5131452977bc0c1dcdf3e04f74c8794dd73",
+      "size": 485423
+    },
     "CookedPC/UI/Maps/HUD_Map_Maya_1.upk": {
       "exports": [
         "LoadingWord_Maya_1"
@@ -1401,6 +2035,15 @@
       "map": "Maya_1",
       "sha256": "d4c7b57d780f517482188dd3effd635e0f725d58e74997522bb191fe3d94a314",
       "size": 494349
+    },
+    "CookedPC/UI/Maps/HUD_Map_Maya_13.upk": {
+      "exports": [
+        "LoadingWord_Maya_13"
+      ],
+      "grows": false,
+      "map": "Maya_13",
+      "sha256": "d0caedc63a0c2efbece57b9564c503ff1e6bb417709af9e35cf825c3cd647263",
+      "size": 511306
     },
     "CookedPC/UI/Maps/HUD_Map_Maya_16.upk": {
       "exports": [
@@ -1484,11 +2127,20 @@
       "sha256": "11e6b60798827d2dc3810473f944252c8ff403290645b7878f32c7e9864895bf",
       "size": 1216616
     },
+    "CookedPC/UI/Maps/HUD_Map_Maya_32.upk": {
+      "exports": [
+        "LoadingWord_Maya_32"
+      ],
+      "grows": false,
+      "map": "Maya_32",
+      "sha256": "1e3820c0515eb7636abead1e3bc053cdd3d079be310ff8a112fe54169704f2b3",
+      "size": 583607
+    },
     "CookedPC/UI/Maps/HUD_Map_Maya_4.upk": {
       "exports": [
         "LoadingWord_Maya_4"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Maya_4",
       "sha256": "ab9b2523852cbab738855e23e66a2bad7fcef18ab8b6e54b76dac40c2f6b27f9",
       "size": 499168
@@ -1542,6 +2194,15 @@
       "sha256": "60a3a0e0ec26909f5b37d4a2dfe3206d61573269eaf616c629e10158d7c6b4af",
       "size": 456166
     },
+    "CookedPC/UI/Maps/HUD_Map_Nuke.upk": {
+      "exports": [
+        "LoadingWord_Nuke"
+      ],
+      "grows": true,
+      "map": "Nuke",
+      "sha256": "16446642255b38436883d8e9f31275f6b1ac657c4759413053480bb5e118f3c3",
+      "size": 479472
+    },
     "CookedPC/UI/Maps/HUD_Map_Nuke_1.upk": {
       "exports": [
         "LoadingWord_Nuke_1"
@@ -1560,6 +2221,15 @@
       "sha256": "6c66582fc226e2fd0a7c2c127f9d1df3894f6e2c7691da5dedfcea81dca42373",
       "size": 604326
     },
+    "CookedPC/UI/Maps/HUD_Map_Outpost_1.upk": {
+      "exports": [
+        "LoadingWord_Outpost_1_B"
+      ],
+      "grows": true,
+      "map": "Outpost_1",
+      "sha256": "8ae2776dc183965df6f7f981aa7dbeccbd9f693a84d2de55b0d2c8732fe1669a",
+      "size": 498206
+    },
     "CookedPC/UI/Maps/HUD_Map_Outpost_2.upk": {
       "exports": [
         "LoadingWord_ROTP-Outpost_2"
@@ -1568,6 +2238,34 @@
       "map": "Outpost_2",
       "sha256": "24b669316d7764da63c4b98e8a757b3bc2076054581a82c996d49e9e9f4ff3ed",
       "size": 479339
+    },
+    "CookedPC/UI/Maps/HUD_Map_Outpost_3.upk": {
+      "exports": [
+        "LoadingWord_Outpost_3"
+      ],
+      "grows": false,
+      "map": "Outpost_3",
+      "sha256": "1884b442b6e986bd3ffb0f10d9354be8cdafb70f4fa6a46884456f9df6b9c2f0",
+      "size": 651085
+    },
+    "CookedPC/UI/Maps/HUD_Map_PEPT-PVPAI.upk": {
+      "exports": [
+        "LoadingWord_PEPT-PVPAI"
+      ],
+      "grows": false,
+      "map": "PEPT-PVPAI",
+      "sha256": "ba21113ae363211b9847697a18136832082ba4d46a936f6ee675743312c411f5",
+      "size": 422923
+    },
+    "CookedPC/UI/Maps/HUD_Map_Seashore.upk": {
+      "exports": [
+        "LoadingWord_Seashore",
+        "LoadingWord_Seashore_IM"
+      ],
+      "grows": false,
+      "map": "Seashore",
+      "sha256": "0a064bad49e26377058108078fbeb238694a97db7c1db164a0746ad03008537d",
+      "size": 514260
     },
     "CookedPC/UI/Maps/HUD_Map_SeashoreNew_1_PBR.upk": {
       "exports": [
@@ -1645,16 +2343,25 @@
       "exports": [
         "LoadingWord_Seashore_15"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Seashore_15",
       "sha256": "172038ee4b2d613af79b9d8786aebfe63f5e3d9d20b28c85a19d8162948c21ac",
       "size": 556291
+    },
+    "CookedPC/UI/Maps/HUD_Map_Seashore_18.upk": {
+      "exports": [
+        "LoadingWord_Seashore_18"
+      ],
+      "grows": false,
+      "map": "Seashore_18",
+      "sha256": "bc40eda3702901457bec08c5af779524928a5997b80516e3c680c8596f47cb13",
+      "size": 656585
     },
     "CookedPC/UI/Maps/HUD_Map_Seashore_2.upk": {
       "exports": [
         "LoadingWord_Seashore_2"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Seashore_2",
       "sha256": "9fa17d227a5bd4e1d7e2702008a111c83bc5c4ad5fafbf20ffa635bdb8d23fe3",
       "size": 478288
@@ -1699,7 +2406,7 @@
       "exports": [
         "LoadingWord_Seashore_9"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Seashore_9",
       "sha256": "8b5227ce193b7f7d8c76562a6dc0b45b01b64c3a227743ea94e084b2151fe368",
       "size": 453742
@@ -1708,7 +2415,7 @@
       "exports": [
         "LoadingWord_Ship_11_PBR"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Ship_11_PBR",
       "sha256": "6279d3ca17c48335f11912f2a7b8c030a275d06f544e5ef5ae8e73435a58eecc",
       "size": 589298
@@ -1717,10 +2424,19 @@
       "exports": [
         "LoadingWord_Ship_2"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Ship_2",
       "sha256": "76dedd82995027992950c15787dadab72479e692233e324cf2e6352b21a22bf7",
       "size": 448395
+    },
+    "CookedPC/UI/Maps/HUD_Map_Ship_3.upk": {
+      "exports": [
+        "LoadingWord_Ship_3"
+      ],
+      "grows": false,
+      "map": "Ship_3",
+      "sha256": "40a48812f563f74b5213e2efe50be230749e03f4a8fa9b3b9e9c41e7c4c6895f",
+      "size": 433347
     },
     "CookedPC/UI/Maps/HUD_Map_Ship_4.upk": {
       "exports": [
@@ -1776,6 +2492,33 @@
       "map": "Shrine_1",
       "sha256": "fda1267ed1f3fe0778d109851724fcd45dda00d11ec568adadd8576001a52a3c",
       "size": 717782
+    },
+    "CookedPC/UI/Maps/HUD_Map_SkyCity.upk": {
+      "exports": [
+        "LoadingWord_SkyCity"
+      ],
+      "grows": false,
+      "map": "SkyCity",
+      "sha256": "dbe1ff49706286c0706fcd8f546c41716c411c8eb1c9d148b1b7e1f3b0ec4cd2",
+      "size": 1862555
+    },
+    "CookedPC/UI/Maps/HUD_Map_Slum_1.upk": {
+      "exports": [
+        "LoadingWord_Slum_1"
+      ],
+      "grows": false,
+      "map": "Slum_1",
+      "sha256": "bd39189ae35b84b63918f354fbfd97623ddd4370798c933a02e85925c511b00d",
+      "size": 438827
+    },
+    "CookedPC/UI/Maps/HUD_Map_SnowBerg.upk": {
+      "exports": [
+        "LoadingWord_SnowBerg"
+      ],
+      "grows": false,
+      "map": "SnowBerg",
+      "sha256": "219be060ec0c4d954d981b7bff2da5ab2c0bd7d1b0fe2ec051dc2943c0048b10",
+      "size": 638466
     },
     "CookedPC/UI/Maps/HUD_Map_SteamPunk_1.upk": {
       "exports": [
@@ -1835,7 +2578,7 @@
       "exports": [
         "LoadingWord_Tutorial_1"
       ],
-      "grows": true,
+      "grows": false,
       "map": "Tutorial_1",
       "sha256": "11c0f152942456ebdd6b70933694c4218d7365d93d091823251f144e97c9c787",
       "size": 455062
@@ -1894,6 +2637,15 @@
       "sha256": "7677fcbb327e8fd4ca538d3342236122a5eeab89d83d643d28acf33a82bba2f5",
       "size": 471375
     },
+    "CookedPC/UI/Maps/HUD_Map_Tutorial_8_PBR.upk": {
+      "exports": [
+        "LoadingWord_Tutorial_8_PBR"
+      ],
+      "grows": false,
+      "map": "Tutorial_8_PBR",
+      "sha256": "edc2b76f2dc9f4c67f52d0dec07b1a609252e75277da838e2443bfa233dfddf5",
+      "size": 544328
+    },
     "CookedPC/UI/Maps/HUD_Map_Tutorial_9.upk": {
       "exports": [
         "LoadingWord_Tutorial_9"
@@ -1911,8 +2663,36 @@
       "map": "Universe_10",
       "sha256": "82f13f5b9cbf10ad3f0691ec614134cab0ec5766d99edf098f81c7dd5e0f87ac",
       "size": 635987
+    },
+    "CookedPC/UI/Maps/HUD_Map_Village.upk": {
+      "exports": [
+        "LoadingWord_Village"
+      ],
+      "grows": false,
+      "map": "Village",
+      "sha256": "3fc1071d27850a10caed0c24f1df4967bd5bcb2d8db3914b97ed1b8bdd517a2f",
+      "size": 787575
+    },
+    "CookedPC/UI/Maps/HUD_Map_WB_foundry.upk": {
+      "exports": [
+        "LoadingWord_WB_foundry"
+      ],
+      "grows": false,
+      "map": "WB_foundry",
+      "sha256": "f7e85c055069efd68c0f1fa85c1171c411a19b00bcca5d61a862f3356e736b39",
+      "size": 447057
+    },
+    "CookedPC/UI/Maps/HUD_Map_World_10.upk": {
+      "exports": [
+        "LoadingWord_World_10"
+      ],
+      "grows": true,
+      "map": "World_10",
+      "sha256": "c69474f048e691d592d7165b558ebed524bfe38892bab054f4aa7b5a33416ea2",
+      "size": 516670
     }
   },
+  "names_sha256": "e340796b02d650e3d4ef418f2eb2cfd1af5fe7983bef7e7b2ebf4b15555acd1d",
   "schema": 1,
   "version": "v155"
 }
