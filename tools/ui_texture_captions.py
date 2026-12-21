@@ -70,7 +70,8 @@ def repaint(rgba, w, h, spec):
         for x in range(l, r):
             k = x - l + 1
             draw.point((x, y), tuple(round((p * (span - k) + q * k) / span) for p, q in zip(left, right)))
-    glyphs = sorted(source.crop(tuple(spec.get("glyphs", spec["box"]))).getdata(), key=lambda p: sum(p[:3]))
+    crop = source.crop(tuple(spec.get("glyphs", spec["box"]))).tobytes()
+    glyphs = sorted((tuple(crop[i:i + 4]) for i in range(0, len(crop), 4)), key=lambda p: sum(p[:3]))
     colour = glyphs[len(glyphs) * 99 // 100][:3] + (255,)
     label = spec["english"]
     room = r - l - 2 * spec.get("margin", 8)

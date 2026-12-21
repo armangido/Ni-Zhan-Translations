@@ -145,7 +145,8 @@ class HelpMenuInstallTests(unittest.TestCase):
                 patch.object(ui_install.ui_package, "patch_package", lambda raw, tr: (calls.append(raw) or raw, [])), \
                 patch.object(ui_install.create_room_gfx, "patch_package", lambda raw: raw), \
                 patch.object(ui_install.channel_list_gfx, "patch_package", lambda raw: raw), \
-                patch.object(ui_install.room_settings_gfx, "patch_package", lambda raw: raw):
+                patch.object(ui_install.room_settings_gfx, "patch_package", lambda raw: raw), \
+                patch.object(ui_install.ui_texture_captions, "patch_package", lambda raw, rel, report=None: raw):
             for rel in h.PATHS:
                 self.assertEqual(ui_install.patch_ui_package(b"x", None, "v155", rel)[0], b"xh")
             self.assertEqual(ui_install.patch_ui_package(b"x", None, "v155", "CookedPC/UI/ShopRoom.upk")[0], b"x")

@@ -138,10 +138,11 @@ def patch_ui_package(raw, translate, version, rel):
     if version == "v155" and rel in ui_texture_captions.paths():
         # Text painted into textures (the room's player list banner). Needs Pillow and the game's Oodle
         # library; without them the texture stays as it is and the labels above still install.
+        notes = report.setdefault("textures", []) if isinstance(report, dict) else []
         try:
-            new = ui_texture_captions.patch_package(new, rel, report=report.setdefault("textures", []))
+            new = ui_texture_captions.patch_package(new, rel, report=notes)
         except ui_texture_captions.Unavailable as e:
-            report.setdefault("textures", []).append("left alone: %s" % e)
+            notes.append("left alone: %s" % e)
     return new, report
 
 
