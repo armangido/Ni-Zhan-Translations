@@ -46,6 +46,18 @@ def movie_overrides():
     return tr.load(p)["movies"] if p.is_file() else {}
 
 
+def field_width_overrides():
+    """Minimum widths (movie pixels) for right-aligned labels of one movie, keyed by the label's Chinese text."""
+    p = tr.ROOT / "overrides" / "ui-field-width.json"
+    return tr.load(p)["movies"] if p.is_file() else {}
+
+
+def static_text_overrides():
+    """Static texts (drawn glyphs) to replace by an English text field, per movie, keyed by glyph indices."""
+    p = tr.ROOT / "overrides" / "ui-static-text.json"
+    return tr.load(p)["movies"] if p.is_file() else {}
+
+
 def gfx_overrides():
     p = tr.ROOT / "overrides" / "ui-gfx.json"
     return tr.load(p) if p.is_file() else {}
@@ -59,6 +71,8 @@ def make_translate(glossary=None):
 
     labels = labelid_overrides()
     movies = movie_overrides()
+    widths = field_width_overrides()
+    statics = static_text_overrides()
 
     def one(text, table=None, movie=None):
         core = text.strip()
@@ -70,15 +84,12 @@ def make_translate(glossary=None):
             return None
         return text[:len(text) - len(text.lstrip())] + eng + text[len(text.rstrip()):]
 
-    def build(movie=None):
+    def build(movie=None, width=None, static=None):
         def label(text):
             """PlaceObject component properties (Scaleform labelID): short button wording first."""
             return one(text, labels, movie)
 
-        def translate(text):
-            r = one(text, None, movie)
-            if r is not None or "<" not in text:
-                return r
+        def nodes(text):
             # Scaleform HTML text: translate only the text nodes, keep every tag byte for byte
             parts, changed = re.split(r"(<[^>]*>)", text), False
             for i in range(0, len(parts), 2):
@@ -86,10 +97,22 @@ def make_translate(glossary=None):
                 if n is not None:
                     parts[i], changed = n, True
             return "".join(parts) if changed else None
+
+        def translate(text):
+            if movie and "<" in text and any(p.strip() in movie for p in re.split(r"<[^>]*>", text) if p.strip()):
+                # this movie's own short wording beats a whole-HTML catalog entry
+                return nodes(text)
+            r = one(text, None, movie)
+            if r is not None or "<" not in text:
+                return r
+            return nodes(text)
         translate.label = label
         # Latin-only text is normally left alone; a movie may still fix one exact string (a typo in the game).
         translate.latin = tuple(k for k in (movie or {}) if not gfx_writer.gfx_has_han(k))
-        translate.for_movie = lambda name: build(movies.get(name)) if movies.get(name) else translate
+        translate.widths = width or {}
+        translate.static = static or {}
+        translate.for_movie = lambda name: (build(movies.get(name), widths.get(name), statics.get(name))
+                                            if movies.get(name) or widths.get(name) or statics.get(name) else translate)
         return translate
 
     return build()
