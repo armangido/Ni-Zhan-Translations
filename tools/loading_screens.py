@@ -245,18 +245,27 @@ def is_large(size):
     return size not in (STYLE1, STYLE2) and size[0] >= STYLE1[0] and size[1] >= STYLE1[1]
 
 
+def title_band(old_rgba, w, h):
+    """Rows 0..band-1 hold the title block of a larger picture: it ends at the first fully transparent row
+    after row 64 (the gap above the first panel, row 95 in every v155 picture), or at row 128."""
+    for y in range(64, min(h, STYLE1[1])):
+        row = old_rgba[y * w * 4:y * w * 4 + STYLE1[0] * 4]
+        if max(row[3::4]) <= 8:
+            return y
+    return STYLE1[1]
+
+
 def compose_large(title_rgba, old_rgba, size):
-    """RGBA bytes of a size[0] x size[1] picture: the 512x128 English title block at the top left, the
-    original art below it kept as it is.  When the strip below is too low to be a separate panel
-    (512x136), or the picture is wider than the block (1024x128, a longer subtitle line), everything
-    outside the block is cleared, since it is the rest of the Chinese title."""
+    """RGBA bytes of a size[0] x size[1] picture: the English title block at the top left, the original art
+    below it kept as it is (trap hints, event panels).  When the strip below the 512x128 block is too low to
+    be a separate panel (512x136), or the picture is wider than the block (1024x128, a longer subtitle line),
+    everything outside the block is cleared, since it is the rest of the Chinese title."""
     w, h = size
     keep_below = w == STYLE1[0] and h - STYLE1[1] >= SMALL_REST
+    band = title_band(old_rgba, w, h) if keep_below else STYLE1[1]
     out = bytearray(old_rgba) if keep_below else bytearray(w * h * 4)
-    if keep_below:
-        out[:w * STYLE1[1] * 4] = bytes(w * STYLE1[1] * 4)
     bw = STYLE1[0] * 4
-    for y in range(STYLE1[1]):
+    for y in range(band):
         out[y * w * 4:y * w * 4 + bw] = title_rgba[y * bw:(y + 1) * bw]
     return bytes(out)
 

@@ -187,11 +187,16 @@ class ComposeLargeTests(unittest.TestCase):
 
     def test_tall_picture_keeps_panels(self):
         title = self.solid(512, 128, (1, 2, 3, 4))
-        old = self.solid(512, 512, (9, 9, 9, 9))
-        out = LS.compose_large(title, old, (512, 512))
+        old = bytearray(self.solid(512, 512, (9, 9, 9, 9)))
+        out = LS.compose_large(title, bytes(old), (512, 512))      # no gap: block is the full 128 rows
         self.assertEqual(len(out), 512 * 512 * 4)
         self.assertEqual(out[:512 * 128 * 4], title)
         self.assertEqual(out[512 * 128 * 4:], old[512 * 128 * 4:])
+        old[95 * 2048:103 * 2048] = bytes(8 * 2048)                # the v155 gap above the first panel
+        self.assertEqual(LS.title_band(bytes(old), 512, 512), 95)
+        out = LS.compose_large(title, bytes(old), (512, 512))
+        self.assertEqual(out[:95 * 2048], title[:95 * 2048])
+        self.assertEqual(out[95 * 2048:], bytes(old[95 * 2048:]))  # first panel row (103) kept whole
 
     def test_thin_strip_and_wide_picture_cleared(self):
         title = self.solid(512, 128, (1, 2, 3, 4))
