@@ -74,6 +74,8 @@ PARAMS = {
 STYLE = os.path.join(HERE, "..", "translations", "v155", "loading-style.json")
 # Mode line under the title, per picture ("map/export" -> Chinese line -> English), read from the game's pictures
 SUBTITLES = os.path.join(HERE, "..", "translations", "v155", "loading-subtitles.json")
+# Hint text in the panels under the title block of the taller pictures (trap hints, score rules, event panel)
+PANELS = os.path.join(HERE, "..", "translations", "v155", "loading-panels.json")
 TITLE_MAX_W = 480 - 16
 SUB_MAX_W = 458
 SUB_MAX_CHARS = 46
@@ -151,8 +153,9 @@ def params_for(map_name=None, style=None):
     return p
 
 
-def render_image(title, subtitle, params=None):
-    """Style 1 (512x128 RGBA PIL image) and the wrapped subtitle lines."""
+def render_image(title, subtitle, params=None, max_lines=2):
+    """Style 1 (512x128 RGBA PIL image) and the wrapped subtitle lines.  max_lines=1 keeps the mode line on
+    one line (shrinking the font if needed): pictures with panels under the title have no room for a second."""
     p = dict(params or PARAMS)
     tf, sf = _font(TITLE_FONTS), _font(SUB_FONTS)
     w = text_width(title, tf, p["title_size"], p["title_kern"])
@@ -165,7 +168,7 @@ def render_image(title, subtitle, params=None):
     if subtitle:
         # the AF art breaks lines at about 46 characters (its font is wider than Arial Narrow, so a pixel
         # limit alone would not reproduce the same breaks); a line still wider than the canvas shrinks the font
-        lines = wrap_chars(subtitle, SUB_MAX_CHARS)
+        lines = wrap_chars(subtitle, SUB_MAX_CHARS) if max_lines > 1 else [subtitle]
         w = max(text_width(t, sf, p["sub_size"], p["sub_kern"]) for t in lines)
         if w > SUB_MAX_W:
             p["sub_size"] = round(p["sub_size"] * SUB_MAX_W / w, 1)
@@ -206,12 +209,64 @@ def render_small(title, out, sp=SMALL):
     render_small_image(title, sp).save(out)
 
 
-def load_subtitles(path=SUBTITLES):
-    """{"map/export": English mode line} for every picture whose line was read from the game ("" = no line)."""
+def load_subtitles(path=SUBTITLES, short=False):
+    """{"map/export": English mode line} for every picture whose line was read from the game ("" = no line).
+    short=True prefers the one-line versions made for pictures with panels under the title."""
     if not os.path.exists(path):
         return {}
     d = json.load(open(path, encoding="utf-8"))
-    return {k: d["lines"][zh] for k, zh in d["pictures"].items()}
+    shorts = d.get("short", {}) if short else {}
+    return {k: shorts.get(zh, d["lines"][zh]) for k, zh in d["pictures"].items()}
+
+
+def load_panels(path=PANELS):
+    """{"map/export": [{"en", "box", "fill", "outline"}, ...]} hint lines in the panels of the taller pictures."""
+    if not os.path.exists(path):
+        return {}
+    return json.load(open(path, encoding="utf-8"))["pictures"]
+
+
+def _text_colour(img, box):
+    """Average colour of the brightest pixels in box: the colour the Chinese hint text was drawn in."""
+    px = list(img.crop(box).getdata())
+    px = [q for q in px if q[3] > 200]
+    if not px:
+        return (230, 220, 200, 255)
+    px.sort(key=lambda q: q[0] + q[1] + q[2])
+    top = px[-max(1, len(px) // 25):]
+    return tuple(sum(q[i] for q in top) // len(top) for i in range(3)) + (255,)
+
+
+def paint_panels(rgba, size, rows):
+    """Replace the Chinese hint lines of a taller picture: each box is refilled from the rows just above and
+    below it (the panel's own gradient), or cleared where the line sits on a transparent background, and the
+    English is drawn in the Chinese text's colour, shrunk to fit the box."""
+    from PIL import Image, ImageDraw, ImageFont
+    img = Image.frombytes("RGBA", size, bytes(rgba))
+    px = img.load()
+    font_path = _font(SMALL_FONTS)
+    for row in rows:
+        x0, y0, x1, y1 = row["box"]
+        colour = _text_colour(img, (x0, y0, x1, y1))
+        for x in range(x0, x1):
+            top, bot = px[x, y0], px[x, y1 - 1]
+            for y in range(y0, y1):
+                if row.get("fill") == "clear":
+                    px[x, y] = (0, 0, 0, 0)
+                else:
+                    t = (y - y0) / max(1, y1 - 1 - y0)
+                    px[x, y] = tuple(int(a + (b - a) * t + .5) for a, b in zip(top, bot))
+        avail, size_px = x1 - x0 - 6, 15
+        font = ImageFont.truetype(font_path, size_px)
+        while size_px > 9 and font.getlength(row["en"]) > avail:
+            size_px -= 1
+            font = ImageFont.truetype(font_path, size_px)
+        d = ImageDraw.Draw(img)
+        asc, desc = font.getmetrics()
+        ty = (y0 + y1) // 2 - (asc + desc) // 2
+        d.text((x0 + 3, ty), row["en"], font=font, fill=colour,
+               stroke_width=1 if row.get("outline") else 0, stroke_fill=(30, 22, 16, 255))
+    return img.tobytes()
 
 
 def title_for(names, map_name, export_name, subtitles=None):
@@ -265,6 +320,11 @@ def is_large(size):
     return size not in (STYLE1, STYLE2) and size[0] >= STYLE1[0] and size[1] >= STYLE1[1]
 
 
+def keeps_panels(size):
+    """Taller pictures keep the art under their title block (see compose_large)."""
+    return is_large(size) and size[0] == STYLE1[0] and size[1] - STYLE1[1] >= SMALL_REST
+
+
 def title_band(old_rgba, w, h):
     """Rows 0..band-1 hold the title block of a larger picture: it ends at the first fully transparent row
     after row 64 (the gap above the first panel, row 95 in every v155 picture), or at row 128."""
@@ -281,7 +341,7 @@ def compose_large(title_rgba, old_rgba, size):
     be a separate panel (512x136), or the picture is wider than the block (1024x128, a longer subtitle line),
     everything outside the block is cleared, since it is the rest of the Chinese title."""
     w, h = size
-    keep_below = w == STYLE1[0] and h - STYLE1[1] >= SMALL_REST
+    keep_below = keeps_panels(size)
     band = title_band(old_rgba, w, h) if keep_below else STYLE1[1]
     out = bytearray(old_rgba) if keep_below else bytearray(w * h * 4)
     bw = STYLE1[0] * 4
@@ -300,6 +360,7 @@ def build_bytes(map_name, data, names=None, allow_review=False, subtitles=None):
     if not allow_review and not is_approved(names, map_name):
         raise ValueError("map is not approved (needs_review or unknown)")
     subtitles = load_subtitles() if subtitles is None else subtitles
+    short_subtitles, panels = load_subtitles(short=True), load_panels()
     pkg = upk_protected.parse(data)
     cur, patched, skipped = data, [], []
     for pos, e in enumerate(pkg.exports):
@@ -321,6 +382,13 @@ def build_bytes(map_name, data, names=None, allow_review=False, subtitles=None):
             continue
         if size == STYLE2:
             rgba = render_small_image(tt[0]).tobytes()
+        elif keeps_panels(size):        # 95-row title block, hint panels below: one mode line, panels translated
+            key = "%s/%s" % (map_name, e["name"])
+            sub = short_subtitles.get(key, tt[1]) if subtitles else tt[1]
+            img, _ = render_image(tt[0], sub, params_for(map_name), max_lines=1)
+            rgba = compose_large(img.tobytes(), bytes(ue3_texture.decode(tex)[2]), size)
+            if panels.get(key):
+                rgba = paint_panels(rgba, size, panels[key])
         else:
             img, _ = render_image(tt[0], tt[1], params_for(map_name))
             rgba = img.tobytes()

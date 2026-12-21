@@ -220,7 +220,7 @@ class FingerprintTests(unittest.TestCase):
                 if (self.fonts / c).is_file():
                     return str(self.fonts / c)
             raise FileNotFoundError(c)
-        self.ls = types.SimpleNamespace(NAMES=str(self.names), STYLE=str(self.style), SUBTITLES=str(self.subs),
+        self.ls = types.SimpleNamespace(NAMES=str(self.names), STYLE=str(self.style), SUBTITLES=str(self.subs), PANELS=str(self.td / "loading-panels.json"),
                                         TITLE_FONTS=["timesbd.ttf", "times.ttf"],
                                         SUB_FONTS=["arialn.ttf", "arial.ttf"], SMALL_FONTS=["arialnb.ttf", "arialbd.ttf"], _font=find)
 

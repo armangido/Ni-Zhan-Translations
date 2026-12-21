@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "about": "Mode line under each map's title, per picture (map/export). Chinese as read from the game's own LoadingWord picture (v155, 2026-12-21); English uses the Assault Fire wording where that game shows the same line. An empty line means the picture has none.",
+ "about": "Mode line under each map's title, per picture (map/export). Chinese as read from the game's own LoadingWord picture (v155, 2026-12-21); English uses the Assault Fire wording where that game shows the same line. An empty line means the picture has none. \"short\" holds a one-line version for pictures with hint panels under a 95-row title block.",
  "lines": {
   "": "",
   "三点爆破战：守卫者必须阻止突击者爆破目标地点！": "3-Site Search & Destroy - GSDU must prevent Rangers from blowing up the target position.",
@@ -359,5 +359,12 @@
   "Universe_10/LoadingWord_Universe_10": "塔防：布设防御装置，协力阻挡怪物入侵！",
   "Village/LoadingWord_Village": "塔防：布设防御装置，协力阻挡怪物入侵！",
   "WB_foundry/LoadingWord_WB_foundry": "团队：尽可能多的消灭敌人获取胜利！"
+ },
+ "short": {
+  "射箭：一箭穿球，射个痛快！": "Archery - Pop the balloons and enjoy!",
+  "欢乐水球：水球不是手雷，瞄准对手才能致胜！": "Water Balloon Fun - Aim at rivals to win!",
+  "欢乐防线：开启机关陷阱，抵御赛博格，保卫核心！": "Fun Defense - Spring traps and guard the core!",
+  "狙击打靶：狙击打靶，挑战高分！": "Sniper Targets - Go for a high score!",
+  "猫鼠大战：利用地形躲避追捕，并偷取奶酪！": "Cat and Mouse - Dodge the hunters, steal the cheese!"
  }
 }

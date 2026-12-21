@@ -85,6 +85,7 @@ def input_digest(version, ls=None):
     add_file("names", ls.NAMES)
     add_file("style", ls.STYLE)
     add_file("subtitles", ls.SUBTITLES)
+    add_file("panels", ls.PANELS)
     for m in ["loading_install"] + renderer_modules():
         add_file("tools/%s.py" % m, TOOLS / (m + ".py"))
     for label in ("TITLE_FONTS", "SUB_FONTS", "SMALL_FONTS"):
