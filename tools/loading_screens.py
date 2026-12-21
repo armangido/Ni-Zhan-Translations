@@ -205,15 +205,27 @@ def render_small(title, out, sp=SMALL):
 
 
 def title_for(names, map_name, export_name):
-    """English title for one LoadingWord export; variant suffixes (_H hardcore, HJ gilded) are spelled out."""
+    """English (title, subtitle) for one LoadingWord export, or None.
+
+    Most packages hold one title picture; some hold several (Factory_50: one per boss, Seashore: Search &
+    Destroy and Free-for-all).  Those are listed under the map's "variants", keyed by the export's suffix.
+    Variant suffixes (_H hardcore) are spelled out; the HJ package holds the Gilded (流金) and Hardcore (硬核)
+    pictures of other maps, so there a plain picture is "(Gilded)" and an _H one "(Hardcore)"."""
     core = export_name.split("_", 1)[1] if "_" in export_name else map_name
+    entry = names.get(map_name) or {}
+    var = (entry.get("variants") or {}).get(core)
+    if var is not None:
+        return var["title"], var.get("subtitle", entry.get("subtitle", ""))
     hard = core.endswith("_H")
     core = core[:-2] if hard else core
     base = names.get(core) or names.get(map_name)
     if base is None:
         return None
-    t = base["title"] + (" (Hardcore)" if hard else "") + (" (Gilded)" if map_name == "HJ" else "")
-    return t, base["subtitle"]
+    if map_name == "HJ":
+        tag = " (Hardcore)" if hard else " (Gilded)"
+    else:
+        tag = " (Hardcore)" if hard else ""
+    return base["title"] + tag, base["subtitle"]
 
 
 def is_approved(names, map_name):
@@ -222,22 +234,51 @@ def is_approved(names, map_name):
     return bool(n) and not n.get("needs_review")
 
 
+# Title pictures the renderer draws whole: 512x128 (style 1) and 256x32 (style 2).  Wider or taller
+# LoadingWord pictures hold the same 512x128 title block in their top-left corner with extra art under it
+# (trap and score hints, event panels): see compose_large().
+STYLE1, STYLE2 = (512, 128), (256, 32)
+SMALL_REST = 32   # a strip under the title block lower than this is part of the title art, not a panel
+
+
+def is_large(size):
+    return size not in (STYLE1, STYLE2) and size[0] >= STYLE1[0] and size[1] >= STYLE1[1]
+
+
+def compose_large(title_rgba, old_rgba, size):
+    """RGBA bytes of a size[0] x size[1] picture: the 512x128 English title block at the top left, the
+    original art below it kept as it is.  When the strip below is too low to be a separate panel
+    (512x136), or the picture is wider than the block (1024x128, a longer subtitle line), everything
+    outside the block is cleared, since it is the rest of the Chinese title."""
+    w, h = size
+    keep_below = w == STYLE1[0] and h - STYLE1[1] >= SMALL_REST
+    out = bytearray(old_rgba) if keep_below else bytearray(w * h * 4)
+    if keep_below:
+        out[:w * STYLE1[1] * 4] = bytes(w * STYLE1[1] * 4)
+    bw = STYLE1[0] * 4
+    for y in range(STYLE1[1]):
+        out[y * w * 4:y * w * 4 + bw] = title_rgba[y * bw:(y + 1) * bw]
+    return bytes(out)
+
+
 def build_bytes(map_name, data, names=None, allow_review=False):
     """Patch every supported LoadingWord texture of the package bytes `data` (512x128 -> style 1,
-    256x32 -> style 2).  Returns (new_bytes, patched export names, [(export, reason)] skipped).  Every patched
-    texture is decoded back with our reader and compared to the source image (alpha error, structure,
-    other exports untouched); a package that fails any check raises ValueError."""
+    256x32 -> style 2, larger -> style 1 block at the top, see compose_large).  Returns (new_bytes, patched
+    export names, [(export, reason)] skipped).  Every patched texture is decoded back with our reader and
+    compared to the source image (alpha error, structure, other exports untouched); a package that fails any
+    check raises ValueError.  Exports are addressed by table position, because a name can repeat."""
     names = names or load_names()
     if not allow_review and not is_approved(names, map_name):
         raise ValueError("map is not approved (needs_review or unknown)")
     pkg = upk_protected.parse(data)
     cur, patched, skipped = data, [], []
-    for e in pkg.exports:
+    for pos, e in enumerate(pkg.exports):
         if not e["name"].lower().startswith("loadingword"):
             continue
         tt = title_for(names, map_name, e["name"])
         try:
-            tex = ue3_texture.read_texture(cur, upk_protected.parse(cur), e)
+            cp = upk_protected.parse(cur)
+            tex = ue3_texture.read_texture(cur, cp, cp.exports[pos])
         except Exception as ex:
             skipped.append((e["name"], "unreadable: %s" % ex))
             continue
@@ -245,30 +286,32 @@ def build_bytes(map_name, data, names=None, allow_review=False):
         if tt is None:
             skipped.append((e["name"], "no English name"))
             continue
-        if tex["format"] != "PF_DXT5" or size not in ((512, 128), (256, 32)):
+        if tex["format"] != "PF_DXT5" or not (size in (STYLE1, STYLE2) or is_large(size)):
             skipped.append((e["name"], "unsupported %s %dx%d" % (tex["format"], size[0], size[1])))
             continue
-        if size == (512, 128):
-            img, _ = render_image(tt[0], tt[1], params_for(map_name))
+        if size == STYLE2:
+            rgba = render_small_image(tt[0]).tobytes()
         else:
-            img = render_small_image(tt[0])
-        rgba = img.tobytes()
-        prev, cur = cur, ue3_texture_write.replace_texture(cur, e["name"], rgba, *size)
-        _check_written(cur, prev, e["name"], rgba, size)
+            img, _ = render_image(tt[0], tt[1], params_for(map_name))
+            rgba = img.tobytes()
+            if size != STYLE1:
+                rgba = compose_large(rgba, bytes(ue3_texture.decode(tex)[2]), size)
+        prev, cur = cur, ue3_texture_write.replace_texture(cur, e["name"], rgba, *size, position=pos)
+        _check_written(cur, prev, pos, rgba, size)
         patched.append(e["name"])
     if not patched:
         raise ValueError("nothing patched: %s" % skipped)
     return cur, patched, skipped
 
 
-def _check_written(new, old, export_name, rgba, size):
+def _check_written(new, old, position, rgba, size):
     """Read-back round trip: parse, header/footer, untouched exports, decoded alpha close to the source."""
     pkg, opkg = upk_protected.parse(new), upk_protected.parse(old)
     if new[:125] != old[:125] or new[-128:] != old[-128:]:
         raise ValueError("protected header/footer changed")
     if [e["name"] for e in pkg.exports] != [e["name"] for e in opkg.exports]:
         raise ValueError("export table changed")
-    e = next(x for x in pkg.exports if x["name"] == export_name)
+    e = pkg.exports[position]
     tex = ue3_texture.read_texture(new, pkg, e)
     if (tex["format"], tex["width"], tex["height"]) != ("PF_DXT5",) + size:
         raise ValueError("written texture has the wrong format/size")
@@ -277,8 +320,8 @@ def _check_written(new, old, export_name, rgba, size):
     alpha_err = sum(abs(rgba[4 * i + 3] - got[4 * i + 3]) for i in range(n)) / n
     if alpha_err > 3.5:
         raise ValueError("read-back alpha error %.2f too large" % alpha_err)
-    for x, o in zip(pkg.exports, opkg.exports):        # by table position: names can repeat
-        if x["name"] != export_name and new[x["offset"]:x["offset"] + x["size"]] != old[o["offset"]:o["offset"] + o["size"]]:
+    for k, (x, o) in enumerate(zip(pkg.exports, opkg.exports)):        # by table position: names can repeat
+        if k != position and new[x["offset"]:x["offset"] + x["size"]] != old[o["offset"]:o["offset"] + o["size"]]:
             raise ValueError("unrelated export %s changed" % x["name"])
 
 
