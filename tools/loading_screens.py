@@ -72,6 +72,8 @@ PARAMS = {
     'bullet_xy': (23, 64),
 }
 STYLE = os.path.join(HERE, "..", "translations", "v155", "loading-style.json")
+# Mode line under the title, per picture ("map/export" -> Chinese line -> English), read from the game's pictures
+SUBTITLES = os.path.join(HERE, "..", "translations", "v155", "loading-subtitles.json")
 TITLE_MAX_W = 480 - 16
 SUB_MAX_W = 458
 SUB_MAX_CHARS = 46
@@ -204,13 +206,31 @@ def render_small(title, out, sp=SMALL):
     render_small_image(title, sp).save(out)
 
 
-def title_for(names, map_name, export_name):
+def load_subtitles(path=SUBTITLES):
+    """{"map/export": English mode line} for every picture whose line was read from the game ("" = no line)."""
+    if not os.path.exists(path):
+        return {}
+    d = json.load(open(path, encoding="utf-8"))
+    return {k: d["lines"][zh] for k, zh in d["pictures"].items()}
+
+
+def title_for(names, map_name, export_name, subtitles=None):
     """English (title, subtitle) for one LoadingWord export, or None.
 
     Most packages hold one title picture; some hold several (Factory_50: one per boss, Seashore: Search &
     Destroy and Free-for-all).  Those are listed under the map's "variants", keyed by the export's suffix.
     Variant suffixes (_H hardcore) are spelled out; the HJ package holds the Gilded (流金) and Hardcore (硬核)
-    pictures of other maps, so there a plain picture is "(Gilded)" and an _H one "(Hardcore)"."""
+    pictures of other maps, so there a plain picture is "(Gilded)" and an _H one "(Hardcore)".
+    `subtitles` (load_subtitles()) gives the mode line read from that very picture; it wins over the map's
+    "subtitle", because one package can hold pictures of different modes."""
+    tt = _title_from_names(names, map_name, export_name)
+    key = "%s/%s" % (map_name, export_name)
+    if tt is not None and subtitles and key in subtitles:
+        return tt[0], subtitles[key]
+    return tt
+
+
+def _title_from_names(names, map_name, export_name):
     core = export_name.split("_", 1)[1] if "_" in export_name else map_name
     entry = names.get(map_name) or {}
     var = (entry.get("variants") or {}).get(core)
@@ -270,7 +290,7 @@ def compose_large(title_rgba, old_rgba, size):
     return bytes(out)
 
 
-def build_bytes(map_name, data, names=None, allow_review=False):
+def build_bytes(map_name, data, names=None, allow_review=False, subtitles=None):
     """Patch every supported LoadingWord texture of the package bytes `data` (512x128 -> style 1,
     256x32 -> style 2, larger -> style 1 block at the top, see compose_large).  Returns (new_bytes, patched
     export names, [(export, reason)] skipped).  Every patched texture is decoded back with our reader and
@@ -279,12 +299,13 @@ def build_bytes(map_name, data, names=None, allow_review=False):
     names = names or load_names()
     if not allow_review and not is_approved(names, map_name):
         raise ValueError("map is not approved (needs_review or unknown)")
+    subtitles = load_subtitles() if subtitles is None else subtitles
     pkg = upk_protected.parse(data)
     cur, patched, skipped = data, [], []
     for pos, e in enumerate(pkg.exports):
         if not e["name"].lower().startswith("loadingword"):
             continue
-        tt = title_for(names, map_name, e["name"])
+        tt = title_for(names, map_name, e["name"], subtitles)
         try:
             cp = upk_protected.parse(cur)
             tex = ue3_texture.read_texture(cur, cp, cp.exports[pos])

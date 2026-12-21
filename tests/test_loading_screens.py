@@ -264,5 +264,31 @@ class OodlePackageCase(unittest.TestCase):
         self.assertEqual(T.read_texture(new, pkg, e)["width"], 512)     # LZO now: readable without Oodle
 
 
+class SubtitleTableTests(unittest.TestCase):
+    def test_picture_line_wins(self):
+        names = {"Ship_4": {"title": "Aircraft Carrier", "subtitle": "TDM line"}}
+        subs = {"Ship_4/LoadingWord_Ship_4_Pistol": "Pistol line", "Ship_4/LoadingWord_Tutorial": ""}
+        self.assertEqual(LS.title_for(names, "Ship_4", "LoadingWord_Ship_4", subs), ("Aircraft Carrier", "TDM line"))
+        self.assertEqual(LS.title_for(names, "Ship_4", "LoadingWord_Ship_4_Pistol", subs), ("Aircraft Carrier", "Pistol line"))
+        self.assertEqual(LS.title_for(names, "Ship_4", "LoadingWord_Tutorial", subs), ("Aircraft Carrier", ""))
+
+    def test_committed_table(self):
+        d = json.load(open(LS.SUBTITLES, encoding="utf-8"))
+        names = LS.load_names()
+        self.assertGreater(len(d["pictures"]), 250)
+        for key, zh in d["pictures"].items():
+            m, export = key.split("/", 1)
+            self.assertIn(m, names, key)
+            self.assertTrue(export.lower().startswith("loadingword"), key)
+            self.assertIn(zh, d["lines"], key)
+        for zh, en in d["lines"].items():
+            self.assertEqual(bool(zh), bool(en), zh)
+            lines = LS.wrap_chars(en, LS.SUB_MAX_CHARS)
+            self.assertLessEqual(len(lines), 2, en)
+            self.assertTrue(all(len(t) <= 48 for t in lines), en)
+        self.assertEqual(LS.load_subtitles()["Abyss/LoadingWord_Abyss"],
+                         "Tower Defense - Deploy traps to prevent the base from being destroyed.")
+
+
 if __name__ == "__main__":
     unittest.main()
