@@ -86,7 +86,8 @@ class ScriptStringTests(unittest.TestCase):
         walk(captions)
         for source, english in ss.strings_for(REL, ROOT).items():
             with self.subTest(source=source):
-                self.assertEqual(english.split("_"), [words[s] for s in source.split("_")])
+                if "_" in source:
+                    self.assertEqual(english.split("_"), [words[s] for s in source.split("_")])
                 ss.encode(source, english)  # fits its slot
 
     def test_install_and_uninstall_restore_sha256(self):
@@ -117,8 +118,12 @@ class ScriptStringTests(unittest.TestCase):
         self.assertEqual(player_install.tr.digest(original),
                          player_install.tr.load(ROOT / "versions/v155/script-manifest.json")["files"][REL]["sha256"])
         new, counts = ss.patch(original, ss.strings_for(REL, ROOT))
-        self.assertEqual(set(counts.values()), {1})
+        # Sub-tab lists are set once; each weapon stat label twice (Depot and Store compare popups).
+        self.assertEqual(counts, {s: (1 if "_" in s else 2) for s in counts})
         self.assertEqual(len(new), len(original))
+        plain = ss.decompress(new)
+        for english in ("DMG", "RoF", "Acc", "Mob", "Stab", "Ammo"):
+            self.assertEqual(plain.count(b"\x1f" + english.encode() + b"\x00"), 2, english)
 
 
 def unicode_fstring(text):

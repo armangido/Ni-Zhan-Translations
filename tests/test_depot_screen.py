@@ -41,7 +41,7 @@ DEPOT_MENUS = (
 # In game the card buttons show "Ext." whole but cut "Remove" after "Rem" and "Equip" after "Equi",
 # so a short label may be no wider than "Ext.".
 BUTTON_BUDGET = label_width.width_units("Ext.")
-BUTTONS = ("卸下", "解除", "续费", "删除", "比较", "展示", "幻化", "装备", "待装备", "使用")
+BUTTONS = ("卸下", "解除", "续费", "删除", "比较", "展示", "幻化", "装备", "待装备", "使用", "换肤", "售出", "取消比较")
 
 
 class DepotTabTests(unittest.TestCase):
@@ -134,3 +134,24 @@ class DepotTextTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DepotOverflowTests(unittest.TestCase):
+    def test_card_runtime_buttons_fit(self):
+        # Repair and sell on item cards come from TGameGfxUI.cht [TGUI_ItemList], not the movie.
+        text = "[TGUI_ItemList]\r\nRepairBtnLabelText = \"修理\"\r\nDropBtnLabelText = \"售出\"\r\n"
+        glossary, bindings = tr.dictionary()
+        rows = {r.key: tr.lookup("Localization/CHT/TGameGfxUI.cht", r, glossary, bindings) for r in ini.records(text)}
+        self.assertEqual(rows["RepairBtnLabelText"].strip('"'), "Fix")
+        self.assertEqual(rows["DropBtnLabelText"].strip('"'), "Sell")
+        for word in ("Fix", "Sell"):
+            self.assertLessEqual(label_width.width_units(word), BUTTON_BUDGET)
+
+    def test_compare_popup_words(self):
+        translate = ui_install.make_translate()
+        for movie in ("NewLibrary", "Library_Panel"):
+            hint = translate.for_movie(movie)("请将鼠标移到需要比较的同类型武器上")
+            self.assertLessEqual(len(hint), 30, movie)
+            self.assertEqual(translate.for_movie(movie)("武器比较"), "Compare")
+        self.assertEqual(translate.for_movie("NewLibrary")("取消比较"), "Close")
+        self.assertEqual(translate.for_movie("AvatarRoom")("取消比较"), "End")

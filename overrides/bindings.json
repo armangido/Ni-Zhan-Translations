@@ -366,5 +366,21 @@
     "occurrence": 1,
     "section": "TGRoomTips",
     "source": "上局战绩"
+  },
+  {
+    "english": "Fix",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "RepairBtnLabelText",
+    "occurrence": 1,
+    "section": "TGUI_ItemList",
+    "source": "修理"
+  },
+  {
+    "english": "Sell",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "DropBtnLabelText",
+    "occurrence": 1,
+    "section": "TGUI_ItemList",
+    "source": "售出"
   }
 ]

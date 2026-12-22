@@ -43,6 +43,9 @@
       "比较": "Cmp",
       "展示": "View",
       "幻化": "Skin",
+      "换肤": "Skin",
+      "售出": "Sell",
+      "取消比较": "End",
       "期限:": "Time:",
       "用途:": "Use:",
       "不限": "Any",
@@ -228,6 +231,15 @@
       "热卖": "Hot",
       "极品": "Top",
       "限时": "Ltd."
+    },
+    "NewLibrary": {
+      "武器比较": "Compare",
+      "取消比较": "Close",
+      "请将鼠标移到需要比较的同类型武器上": "Point at a same-type weapon."
+    },
+    "Library_Panel": {
+      "武器比较": "Compare",
+      "请将鼠标移到需要比较的同类型武器上": "Point at a same-type weapon."
     }
   }
 }
