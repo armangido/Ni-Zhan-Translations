@@ -133,9 +133,10 @@ class ScriptStringTests(unittest.TestCase):
         self.assertEqual(counts, {s: (1 if "_" in s else 2) for s in counts})
         self.assertEqual(len(new), len(original))
         plain = ss.decompress(new)
-        for english in ("DMG", "RoF", "Acc", "Mob", "Stab", "Ammo"):
-            # function arguments: padded with spaces, never EX_Nothing (that hangs the game)
-            self.assertEqual(plain.count(b"\x1f" + english.ljust(5).encode() + b"\x00\x16"), 2, english)
+        # function arguments: padded with spaces, never EX_Nothing (that hangs the game);
+        # Spd stands for both fire rate and melee speed.
+        for english, times in (("Dmg", 2), ("Spd", 4), ("Acc", 2), ("Wt", 2), ("Sta", 2), ("Mag", 2)):
+            self.assertEqual(plain.count(b"\x1f" + english.ljust(5).encode() + b"\x00\x16"), times, english)
 
 
 def unicode_fstring(text):
