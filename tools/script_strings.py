@@ -16,7 +16,8 @@ Layout (verified on v155 TGameGfxUI.u, read only before writing):
 
 In bytecode a Unicode string constant is token 0x34 followed by zero-terminated UTF-16.  It is
 replaced *with the same number of bytes* so no code offset moves: token 0x1F (ANSI string constant),
-the English text, a zero byte, then 0x0B (EX_Nothing, an empty statement) as filler.  Only the
+the English text, a zero byte, then 0x0B (EX_Nothing, an empty statement) as filler when the constant
+ends a statement, or the English padded with spaces when it sits inside an expression.  Only the
 blocks that change are recompressed; every chunk keeps its place and span in the file (a smaller
 chunk is zero-padded), because the opaque header holds the chunk table.  A replacement that does
 not fit, or a chunk that would grow, is refused, never guessed.
@@ -98,7 +99,14 @@ def decompress(data, table=None):
     return bytes(out)
 
 
-def encode(source, english):
+# Tokens that can only start a new statement.  EX_Nothing filler is safe only in front of one of these
+# (the constant ended a statement, e.g. ``X = "..."``).  Inside an expression, such as a function
+# argument (``SetString("PowerLabel", "...")`` is followed by EX_EndFunctionParms 0x16), the VM would run
+# the filler as extra arguments and then loop forever on 0x16, so there the English is padded with spaces.
+STATEMENT_START = frozenset((0x0F, 0x04, 0x06, 0x07, 0x0B, 0x53))
+
+
+def encode(source, english, statement_follows=True):
     """Old and new byte runs of one string constant (same length)."""
     old = bytes([EX_UNICODE_STRING]) + source.encode("utf-16-le") + b"\0\0"
     if not english or not all(0x20 <= ord(ch) < 0x7F for ch in english):
@@ -106,7 +114,9 @@ def encode(source, english):
     new = bytes([EX_STRING]) + english.encode("ascii") + b"\0"
     if len(new) > len(old):
         raise Unsupported("%r is too long for %r (at most %d characters)" % (english, source, len(old) - 3))
-    return old, new + bytes([EX_NOTHING]) * (len(old) - len(new))
+    if statement_follows:
+        return old, new + bytes([EX_NOTHING]) * (len(old) - len(new))
+    return old, bytes([EX_STRING]) + english.ljust(len(old) - 2).encode("ascii") + b"\0"
 
 
 def encode_fstring(source, english):
@@ -160,10 +170,12 @@ def patch(data, table_):
     original = bytes(plain)
     counts = {}
     for source, english in table_.items():
-        old, new = encode(source, english)
+        old, _ = encode(source, english)
         n, at = 0, plain.find(old)
         while at >= 0:
-            plain[at:at + len(old)] = new
+            end = at + len(old)
+            _, new = encode(source, english, end < len(plain) and plain[end] in STATEMENT_START)
+            plain[at:end] = new
             n += 1
             at = plain.find(old, at + len(new))
         counts[source] = n

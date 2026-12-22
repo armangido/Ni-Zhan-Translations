@@ -51,6 +51,17 @@ class ScriptStringTests(unittest.TestCase):
         # everything else in the code is untouched
         self.assertEqual(plain.replace(b"\x1fInfo_PvE\x00\x0b\x0b\x0b", b"X" * 13)[:30], code[:30])
 
+    def test_function_argument_is_padded_with_spaces(self):
+        # WeaponProperity.SetString("PowerLabel", "威力") -> the constant is followed by EX_EndFunctionParms.
+        call = b"\x19\x00\x80\xc1\x00\x00\x1d\x00\x00\x00\x00\x00\x00\x1c\xb6\xf5\xff\xff\x1fPowerLabel\x00"
+        code = b"\x0b" * 8 + call + b"\x34" + "威力".encode("utf-16-le") + b"\x00\x00\x16\x04\x0b\x53"
+        new, counts = ss.patch(synthetic_package(code), {"威力": "DMG"})
+        self.assertEqual(counts, {"威力": 1})
+        plain = ss.decompress(new)
+        self.assertEqual(len(plain), len(code))
+        self.assertIn(b"\x1fPowerLabel\x00\x1fDMG  \x00\x16\x04", plain)
+        self.assertNotIn(b"DMG\x00\x0b", plain)
+
     def test_nothing_to_replace_returns_the_same_bytes(self):
         raw = synthetic_package(let_unicode(1, "全部") * 3)
         new, counts = ss.patch(raw, {"说明_闯关": "Info_PvE"})
@@ -123,7 +134,8 @@ class ScriptStringTests(unittest.TestCase):
         self.assertEqual(len(new), len(original))
         plain = ss.decompress(new)
         for english in ("DMG", "RoF", "Acc", "Mob", "Stab", "Ammo"):
-            self.assertEqual(plain.count(b"\x1f" + english.encode() + b"\x00"), 2, english)
+            # function arguments: padded with spaces, never EX_Nothing (that hangs the game)
+            self.assertEqual(plain.count(b"\x1f" + english.ljust(5).encode() + b"\x00\x16"), 2, english)
 
 
 def unicode_fstring(text):
