@@ -14,6 +14,10 @@ No game files are included here and **nothing is uploaded anywhere**.
 
 ## Install
 
+If you got the game with the `Install.bat` from armangido/cookedpc, run that file again and choose
+"Only install the English translation". It needs no Python and makes a "Ni Zhan English" shortcut
+that gets new translations at every start. Otherwise:
+
 1. Download this repo (green "Code" button, "Download ZIP") and unzip it, or `git clone` it.
 2. Double-click **install.bat**.
 3. It looks for the game in `D:\WeGameApps\逆战\TGame` and `C:\WeGameApps\逆战\TGame`.
@@ -25,8 +29,8 @@ No game files are included here and **nothing is uploaded anywhere**.
    (When the output goes to a file instead of the window, or you set `NZQQ_NO_PROGRESS=1`,
    you get a plain line every 10% instead of the bar.)
 
-If the game is not exactly the supported version (or was already changed by
-something else), it stops and tells you. Nothing is changed in that case.
+Files that a game patch changed are left as they are and listed; everything else is translated.
+If most text files are different (another game version), it stops and changes nothing.
 
 ## Undo
 
