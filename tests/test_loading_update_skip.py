@@ -138,9 +138,10 @@ class UpdateSkipTests(tpi.ClientRepoCase):
         self.new_translation()
         rc, out = self.run_args("update")
         self.assertNotIn(KEPT, out)
-        # the existing safety rule: a file changed since the install is left alone and update stops
-        self.assertEqual(rc, 1, out)
+        # a file changed since the install is left alone, everything else is translated again
+        self.assertEqual(rc, 0, out)
         self.assertIn("left alone", out)
+        self.assertIn(b"ENGLISH_", self.map_bytes("B"))
 
     def test_missing_package_is_not_kept(self):
         self._changed_package_not_kept(lambda p: p.unlink())
