@@ -1,12 +1,30 @@
 {
   "AdditionDescr": {
+    "100%经验加成！ （装备与否均可享经验加成效果。）": "100% bonus EXP! Applies whether equipped or not.",
+    "享有100%经验加成。": "Grants a 100% EXP bonus.",
+    "击中敌人头部可以增加子弹。": "Headshots replenish ammunition.",
+    "增加雷达预警功能，使变异体无处藏身。（无论装备与否，均可享200%经验加成效果）": "Adds radar warning to reveal hidden mutants. Grants 200% bonus EXP whether equipped or not.",
+    "大幅提升穿透伤害，切枪换弹速度也被全面改良，点击鼠标右键可拆装消音器。": "Greatly improves penetration damage and weapon-switching and reload speeds. Right-click to attach or detach the suppressor.",
+    "所有队员享受回血、换弹切枪增速及血量上限增加效果。多个光环效果可叠加。装备与否均可享100%经验加成。": "All teammates gain health regeneration, faster reloading and weapon switching, and higher maximum health. Multiple auras stack. Grants +100% EXP whether equipped or not.",
+    "按V键更可发射大范围杀伤的“死神之光”，并有200%经验值加成。": "Press V to unleash the area-damaging Death Ray. Also grants a 200% EXP bonus.",
+    "无论装备与否，均增加200%经验值。": "Grants 200% bonus EXP whether equipped or not.",
+    "永久特效机枪，装备与否均可享100%经验加成": "Permanent special-effect machine gun. Grants 100% bonus EXP whether equipped or not.",
+    "永久特效机枪，装备与否均可享100%经验加成。": "A permanent machine gun with special effects. Grants 100% bonus EXP even when unequipped.",
+    "经验值增加200%（无论装备与否），天赋进化点增加5%。同房间玩家经验值增加30%，天赋进化点增加5%（可叠加）。": "Grants +200% EXP whether equipped or not and +5% evolution-point gain. Teammates in the same room receive +30% EXP and +5% evolution points; these bonuses stack.",
     "装备与否均可享100%经验加成。": "Grants a 100% EXP bonus whether equipped or not.",
+    "装备与否均可享100%经验加成，在闯关模式、变异战及英雄对决模式中可获得伤害加成。": "Grants +100% EXP whether equipped or not, plus bonus damage in stage-clearing, Mutation and Hero Duel modes.",
+    "装备与否均可享150%经验加成。": "Grants 150% bonus EXP whether equipped or not.",
     "装备与否均可享200%经验加成。": "Grants a 200% EXP bonus whether equipped or not.",
-    "装备与否均可获得200%经验加成。": "Grants a 200% EXP bonus whether equipped or not."
+    "装备与否均可获得200%经验加成。": "Grants a 200% EXP bonus whether equipped or not.",
+    "装备可享200%经验加成。": "Grants a 200% EXP bonus when equipped.",
+    "装备虎王匕首时，可右键使用刺刀。装备与否均可享200%经验加成。": "Right-click to use the bayonet while the Tiger King Dagger is equipped. Grants 200% bonus EXP whether equipped or not.",
+    "闯关模式中V键可召唤纪元火卫助战。": "In Challenge Mode, press V to summon a Guardian of the Era to fight alongside you.",
+    "闯关模式中V键可召唤纪元火卫助战。（装备与否均可享200%经验加成)": "In Challenge Mode, press V to summon a Guardian of the Era to fight alongside you. Grants a 200% EXP bonus even when not equipped."
   },
   "RecModeDescr": {
     "PVP模式": "PvP Mode",
     "僵尸猎场": "Zombie Hunt",
+    "变异模式、僵尸猎场": "Mutation Mode, Zombie Hunt",
     "塔防模式": "Tower Defense Mode",
     "新PVP模式": "New PvP Mode"
   }
