@@ -41,7 +41,7 @@ def fetch(url, accept=None, timeout=60):
         curl = Path(os.environ.get("SystemRoot", "")) / "System32" / "curl.exe"
         if os.name != "nt" or not curl.is_file():
             raise UpdateError(str(e)) from e
-        args = [str(curl), "-f", "-s", "-S", "-L", "--max-time", "600"]
+        args = [str(curl), "-f", "-s", "-S", "-L", "--max-time", str(timeout if timeout < 60 else 600)]
         for k, v in headers.items():
             args += ["-H", "%s: %s" % (k, v)]
         out = subprocess.run(args + [url], capture_output=True)

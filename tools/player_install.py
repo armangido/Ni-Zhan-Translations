@@ -47,7 +47,18 @@ class Stop(Exception):
     """A plain-English reason to stop; nothing was changed."""
 
 
+def own_folder():
+    """<game>/_english when the game's Install.bat put this repo there with its own Python, else None."""
+    base = tr.ROOT.parent
+    return base if (base / "python" / "python.exe").is_file() else None
+
+
 def data_root():
+    """Backups and work files.  A copy inside a game folder keeps its own, so two games never mix."""
+    return own_folder() or shared_root()
+
+
+def shared_root():
     base = os.environ.get("LOCALAPPDATA") or os.path.join(os.path.expanduser("~"), ".local", "share")
     return Path(base) / "NiZhanTranslation"
 
@@ -169,12 +180,14 @@ def went_back(game, backup_root):
     """True when files we translated hold the game's original again (a game patch or a repair put them back)."""
     dirs = part_dirs(game)
     for part in PARTS:
-        logs = [log for _, _, log in transactions._logs(backup_root / part, tr) if log.get("state") == "installed"]
-        for rel, e in logs[-1]["files"].items() if logs else ():
-            p = tr.safe_path(dirs[part], rel)
-            # the loading screens are many files, but always change size, so reading them is not needed
-            if p.is_file() and (part != "Loading" or p.stat().st_size != e["size"]) and tr.filehash(p) == e["original_sha256"]:
-                return True
+        logs = [(stamp, log) for stamp, _, log in transactions._logs(backup_root / part, tr) if log.get("state") == "installed"]
+        for stamp, log in logs[-1:]:
+            for rel, e in log["files"].items():
+                p, saved = tr.safe_path(dirs[part], rel), tr.safe_path(backup_root / part / stamp / "original", rel)
+                # same size first: that makes this quick enough to run at every start of the game
+                if (p.is_file() and saved.is_file() and p.stat().st_size == saved.stat().st_size
+                        and tr.filehash(p) == e["original_sha256"]):
+                    return True
     return False
 
 
@@ -473,6 +486,17 @@ def restore_release_text(game, backup_root):
                        "Check your internet connection and try again." % e)
 
 
+def take_over(game, backup_root, shared, verbose):
+    """The player already installed English with a separate copy of this repo: undo that one first, because only
+    its backups can.  From then on the copy in the game folder does everything."""
+    if shared == backup_root or any((backup_root / part).is_dir() for part in PARTS) or not shared.is_dir():
+        return
+    info = detect_for_update(game, shared)
+    if info and info["status"] == "installed":
+        say("English was installed here before with a separate download. Replacing it...")
+        do_uninstall(game, shared, verbose)
+
+
 def needs_update(game, backup_root):
     """English is installed but older than this repo or partly gone, so install must do what update does."""
     state = read_state(backup_root)
@@ -511,6 +535,8 @@ def main(argv=None):
             return 1
     try:
         if a.command != "uninstall":
+            if a.backup_root is None:
+                take_over(game, backup, (shared_root() / "backups").resolve(), a.verbose)
             restore_release_text(game, backup)
         if a.command == "install" and needs_update(game, backup):
             a.command = "update"
