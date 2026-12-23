@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "version": "v155",
+  "batch": "room-guide-tip-20261222",
+  "entries": [
+    {
+      "file": "Config/DefaultUI.ini",
+      "section": "TGameGfxUI.GfxMovie_BeginnerGuide",
+      "key": ".CombatBattleMissonDymTipsInfors",
+      "occurrence": 16,
+      "field": "TGameSys_GuTipContent",
+      "source": "点击闯关类型即可切换不同的玩法，点击右侧难度设置即可切换难度，需先通关普通难度后才可选择更高难度",
+      "english": "Pick a PvE mode and a Difficulty. Clear Normal first to unlock higher difficulties.",
+      "note": "New Room (PvE) help tip beside the PvE and Difficulty boxes (owner screenshot 2026-12-22). The tip box is about 290 px wide and the Chinese fills 3 lines, so the English is kept to 3 lines of about 32 characters."
+    }
+  ]
+}

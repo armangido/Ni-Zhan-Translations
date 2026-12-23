@@ -1,0 +1,147 @@
+{
+  "about": "Text painted into textures inside the UI packages, repainted by tools/ui_texture_captions.py during the UI install. Per package and texture export name: source = the Chinese in the picture (read from the owner's screenshot), english = the label drawn instead, size/format = the texture, mip_sha256 = SHA-256 of the original base mip (any other texture is left alone), box = [left, top, right, bottom) painted out and centred in, texture pixels, glyphs = where the Chinese glyphs are (their colour is reused), font_size = largest font size tried, align \"left\" starts the label at the box's left edge (plus margin) instead of centring it. A texture with several labels lists them under captions.",
+  "CookedPC/UI/TGUI_Movies_NewUI.upk": {
+    "MultiPlayerRoom_I530": {
+      "source": "玩家列表",
+      "english": "Player List",
+      "size": [
+        1024,
+        128
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "a429697ce5b6c4915a58d97ec2bbff71fc20afbdc795d719dd1a202aeb2c7276",
+      "box": [
+        384,
+        28,
+        644,
+        102
+      ],
+      "glyphs": [
+        398,
+        41,
+        629,
+        88
+      ],
+      "font_size": 46
+    },
+    "MultiPlayerRoom_I533": {
+      "size": [
+        1024,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "885ba38b9f8e5b736e1c3d3d4864a665f27ec0157b02610966d97fdf78c5b5c3",
+      "captions": [
+        {
+          "source": "单挑模式 SIGNLE MODE",
+          "english": "Duel Mode",
+          "box": [
+            392,
+            24,
+            634,
+            106
+          ],
+          "glyphs": [
+            402,
+            31,
+            622,
+            75
+          ],
+          "font_size": 40
+        }
+      ]
+    },
+    "MultiPlayerRoom_I536": {
+      "size": [
+        1024,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "7c37186f04ea9cdf2ace6a9c713629decf1da8245c3e04f102c5c6072b1d7b47",
+      "captions": [
+        {
+          "source": "机甲-突击者",
+          "english": "Mech Attackers",
+          "box": [
+            158,
+            40,
+            410,
+            94
+          ],
+          "glyphs": [
+            165,
+            47,
+            397,
+            83
+          ],
+          "font_size": 34
+        },
+        {
+          "source": "守卫者",
+          "english": "Defenders",
+          "box": [
+            598,
+            40,
+            760,
+            94
+          ],
+          "glyphs": [
+            610,
+            47,
+            740,
+            83
+          ],
+          "font_size": 34
+        }
+      ]
+    },
+    "MultiPlayerRoom_I539": {
+      "size": [
+        1024,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "aa25c5cc2a23f04448435cadcb105331cda39bc8b22bc2c84e1f0355c79f800b",
+      "captions": [
+        {
+          "source": "队",
+          "english": "Team",
+          "box": [
+            262,
+            42,
+            440,
+            123
+          ],
+          "glyphs": [
+            266,
+            48,
+            350,
+            121
+          ],
+          "font_size": 44,
+          "align": "left",
+          "margin": 6
+        },
+        {
+          "source": "队",
+          "english": "Team",
+          "box": [
+            772,
+            42,
+            960,
+            123
+          ],
+          "glyphs": [
+            776,
+            48,
+            862,
+            121
+          ],
+          "font_size": 44,
+          "align": "left",
+          "margin": 6
+        }
+      ]
+    }
+  }
+}

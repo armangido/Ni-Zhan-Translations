@@ -29,6 +29,15 @@ UE3 package) holds its Chinese text as serialized string defaults instead, e.g. 
 *same byte size*: positive length, the English padded with trailing spaces, a zero byte. The
 property and array sizes around it therefore stay valid. Only text between the header and the
 mirrored footer is touched, and only exact FString runs are matched.
+
+An uncompressed package can also hold string constants in its bytecode, e.g. UTGame.u's
+TGOnlineClient.GetPVESubNameByIndex, which names the in-room difficulty with
+
+    return "冒险";   (or "活动" on event maps and World Boss)
+
+Those are listed apart, under "code" in overrides/script-strings.json, and replaced exactly like the
+compressed case: token 0x34 + UTF-16 becomes 0x1F + ASCII + zero, padded with 0x0B (EX_Nothing), so
+the bytecode keeps its size and every jump offset.
 """
 import struct
 
@@ -141,15 +150,19 @@ def compressed(data):
     return struct.unpack_from("<I", data, at)[0] == CHUNK_TAG
 
 
-def patch_plain(data, table_):
-    """String defaults in an uncompressed protected package. -> (new bytes, {source: count})."""
+def patch_plain(data, table_, code=None):
+    """String defaults (table_) and bytecode string constants (code) in an uncompressed protected
+    package. -> (new bytes, {source: count})."""
     at = struct.unpack_from("<I", data, 4)[0]
     foot = len(data) - (at - 8 + 11)
     if foot <= at or bytes(data[8:at]) != bytes(data[foot:foot + at - 8]):
         raise Unsupported("footer does not mirror the header; unknown layout")
     out, counts = bytearray(data), {}
-    for source, english in table_.items():
-        old, new = encode_fstring(source, english)
+    runs = [(source, *encode_fstring(source, english)) for source, english in table_.items()]
+    runs += [(source, *encode(source, english)) for source, english in (code or {}).items()]
+    if len({source for source, _, _ in runs}) != len(runs):
+        raise Unsupported("a source is listed both as a string default and as a code constant")
+    for source, old, new in runs:
         n, pos = 0, out.find(old, at, foot)
         while pos >= 0:
             out[pos:pos + len(old)] = new
@@ -161,10 +174,14 @@ def patch_plain(data, table_):
     return bytes(out), counts
 
 
-def patch(data, table_):
-    """table_: {Chinese source: English}.  -> (new bytes, {source: count replaced})."""
+def patch(data, table_, code=None):
+    """table_: {Chinese source: English}.  -> (new bytes, {source: count replaced}).
+
+    code: bytecode constants of an uncompressed package (in a compressed one table_ already holds them)."""
     if not compressed(data):
-        return patch_plain(data, table_)
+        return patch_plain(data, table_, code)
+    if code:
+        raise Unsupported("code constants are listed only for uncompressed packages")
     table = chunks(data)
     plain = bytearray(decompress(data, table))
     original = bytes(plain)
@@ -209,11 +226,16 @@ def patch(data, table_):
     return new, counts
 
 
-def strings_for(rel, root=None):
+def strings_for(rel, root=None, section="files"):
     import nzqq_tr as tr
 
     data = tr.load((root or tr.ROOT) / "overrides" / "script-strings.json")
-    return data.get("files", {}).get(rel, {})
+    return data.get(section, {}).get(rel, {})
+
+
+def code_for(rel, root=None):
+    """Bytecode string constants of an uncompressed package ("code" in script-strings.json)."""
+    return strings_for(rel, root, "code")
 
 
 def install(game, version, backup_root, apply=True):
@@ -224,12 +246,12 @@ def install(game, version, backup_root, apply=True):
     manifest = tr.ROOT / "versions" / version / "script-manifest.json"
 
     def build(rel, raw):
-        table = strings_for(rel)
-        new, counts = patch(raw, table)
+        table, code = strings_for(rel), code_for(rel)
+        new, counts = patch(raw, table, code)
         missing = [s for s, n in counts.items() if n == 0]
         if missing:
             raise Unsupported("not found in %s: %s" % (rel, ", ".join(missing)))
-        return new, sorted(table)
+        return new, sorted({**table, **code})
 
     return loading_install.install(game, version, backup_root, apply=apply, builder=build,
                                    check_fonts=False, manifest_file=manifest)

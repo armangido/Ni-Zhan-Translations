@@ -60,6 +60,23 @@ def encode_dxt5(w, h, rgba):
     return bytes(out)
 
 
+def encode_dxt1(w, h, rgb):
+    """RGBA bytes (alpha ignored) -> opaque DXT1 blocks: the colour half of each DXT5 block. encode_dxt5 orders
+    the endpoints c0 >= c1, so a block is always in DXT1's four-colour mode (c0 == c1 only with every index 0)."""
+    opaque = bytearray(rgb)
+    opaque[3::4] = b"\xff" * (len(opaque) // 4)
+    dxt5 = encode_dxt5(w, h, bytes(opaque))
+    return b"".join(dxt5[i + 8:i + 16] for i in range(0, len(dxt5), 16))
+
+
+def encode(fmt, w, h, rgba):
+    if fmt == "PF_DXT5":
+        return encode_dxt5(w, h, rgba)
+    if fmt == "PF_DXT1":
+        return encode_dxt1(w, h, rgba)
+    raise ValueError("cannot encode %r" % (fmt,))
+
+
 def make_chunk(raw):
     """UE3 compressed bulk block (tag, block size, totals, per-block sizes, LZO1X data)."""
     blocks = [lzo1x.compress(raw[i:i + BLOCK]) for i in range(0, len(raw), BLOCK)]
@@ -75,8 +92,8 @@ def downscale(rgba, w, h, nw, nh):
     return img.tobytes()
 
 
-def build_export(old, pkg, export, rgba, w, h, target_offset, *, base_dxt5=None):
-    """New export payload for a DXT5 texture of any mip count: keep everything before the mip array, rewrite
+def build_export(old, pkg, export, rgba, w, h, target_offset, *, base_dxt5=None, fmt="PF_DXT5"):
+    """New export payload for a DXT5 (or, with fmt, DXT1) texture of any mip count: keep everything before the mip array, rewrite
     each mip's bulk header (size on disk, absolute offset) and payload (chunk-compressed iff the original was),
     keep each mip's trailing SizeX/SizeY.  Lower mips are box-downscaled from the base image."""
     b = old[export["offset"]:export["offset"] + export["size"]]
@@ -91,9 +108,9 @@ def build_export(old, pkg, export, rgba, w, h, target_offset, *, base_dxt5=None)
         mw, mh = struct.unpack_from("<ii", b, pos + 16 + ondisk)
         pos += 16 + ondisk + 8
         if (mw, mh) == (w, h):
-            raw = base_dxt5 if base_dxt5 is not None else encode_dxt5(w, h, rgba)
+            raw = base_dxt5 if base_dxt5 is not None else encode(fmt, w, h, rgba)
         else:
-            raw = encode_dxt5(mw, mh, downscale(rgba, w, h, mw, mh))
+            raw = encode(fmt, mw, mh, downscale(rgba, w, h, mw, mh))
         if len(raw) != count:
             raise ValueError("mip %d: encoded %d bytes, expected %d" % (k, len(raw), count))
         data = make_chunk(raw) if payload[:4] == struct.pack("<I", CHUNK_TAG) else raw

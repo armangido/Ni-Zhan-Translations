@@ -1,0 +1,30 @@
+{
+  "about": "Whole-value English for localization lines the simple INI reader refuses (broken quotes in the game's own file, or values that start with ( or [). Applied by tools/formats/raw_lines.py only when file, section, key and the exact raw value match. source is the raw value after =, english the full raw value written instead (printable ASCII).",
+  "files": {
+    "Localization/CHT/TGAD30Game.cht": [
+      {
+        "section": "TGAD30HUD_StoryTextTips",
+        "key": "StoryTipsTextArray_AD30[54]",
+        "source": "\"作为观测者，早在上古时代我就被赋予了特殊力量，一种能进化生命的力量，这股力量本应该用于匡扶人类，可人类的丑陋使我沮丧。”",
+        "english": "\"As an Observer, I was granted a special power in ancient times: the ability to evolve living things. That power was meant to help humanity, but humanity's ugliness disillusioned me.\""
+      }
+    ],
+    "Localization/CHT/TGAD32Game.cht": [
+      {
+        "section": "TGAD32HUD_StoryTextTips",
+        "key": "StoryTipsTextArray_AD32[35]",
+        "source": "\"下方的轨道通往地下城的一座大型车站，或许可以从那儿安全离开。",
+        "english": "\"The tracks below lead to a major underground station. We might be able to get out safely from there.\""
+      }
+    ],
+    "Localization/CHT/StoryGame.cht": [
+      {"section": "TGStoryHUD_TaskInfo", "key": "TaskStatus_Doing", "source": "( 进行中 ... )", "english": "( In Progress ... )"},
+      {"section": "TGStoryHUD_TaskInfo", "key": "TaskStatus_Completed", "source": "( 已完成 ！)", "english": "( Completed! )"},
+      {"section": "TGStoryHUD_TaskInfo", "key": "TaskStatus_Failed", "source": "( 失败！)", "english": "( Failed! )"}
+    ],
+    "Localization/CHT/UTGameUI.cht": [
+      {"section": "TGMessageBox", "key": "BigSpeakerString", "source": "[大喇叭]", "english": "[Megaphone]"},
+      {"section": "TGMessageBox", "key": "SmallSpeakerString", "source": "[小喇叭]", "english": "[Small Horn]"}
+    ]
+  }
+}
