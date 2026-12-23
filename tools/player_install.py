@@ -121,9 +121,10 @@ def classify(manifest, root, ours):
 
 
 def detect(game, backup_root):
-    """Pick the version matching the client. Returns dict(version, status, ...).
+    """Pick the version matching the client. Returns dict(version, status, patched, ...).
 
-    status: clean | installed.  Raises Stop for unknown / modified clients.
+    status: clean | installed.  patched: files changed by something else (a game patch); they are left alone.
+    Raises Stop when most files are unknown, which means another game version.
     """
     dirs = part_dirs(game)
     if not game.is_dir():
@@ -145,18 +146,36 @@ def detect(game, backup_root):
             best = (score, total, version, orig, mine, other)
         if not other:
             return {"version": version, "status": "installed" if mine else "clean",
-                    "original": orig, "ours": mine, "manifests": (mt, me)}
+                    "original": orig, "ours": mine, "manifests": (mt, me), "patched": []}
     if best is None:
         raise Stop("This repo has no supported game version.")
     score, total, version, orig, mine, other = best
     if score * 2 < total:
         raise Stop(UNSUPPORTED)
-    names = ", ".join("%s/%s" % x for x in other[:8]) + (" ..." if len(other) > 8 else "")
-    raise Stop("%d client files do not match game version %s. The game may have been updated "
-               "or the files were changed by something else, so nothing was installed.\n"
-               "Files: %s\nIf you installed English earlier, run uninstall.bat first (files the "
-               "game changed since are left alone), then install again after this repo supports "
-               "your game version." % (len(other), version, names))
+    mt, me = next((t, e) for v, t, e in supported_versions() if v == version)
+    return {"version": version, "status": "installed" if mine else "clean",
+            "original": orig, "ours": mine, "manifests": (mt, me), "patched": ["%s/%s" % x for x in other]}
+
+
+def say_patched(info):
+    if info["patched"]:
+        say("%d text file(s) are different from game version %s (usually because of a game patch). They are left as "
+            "they are; everything else is translated:" % (len(info["patched"]), info["version"]))
+        for x in info["patched"][:20]:
+            say("  " + x)
+
+
+def went_back(game, backup_root):
+    """True when files we translated hold the game's original again (a game patch or a repair put them back)."""
+    dirs = part_dirs(game)
+    for part in PARTS:
+        logs = [log for _, _, log in transactions._logs(backup_root / part, tr) if log.get("state") == "installed"]
+        for rel, e in logs[-1]["files"].items() if logs else ():
+            p = tr.safe_path(dirs[part], rel)
+            # the loading screens are many files, but always change size, so reading them is not needed
+            if p.is_file() and (part != "Loading" or p.stat().st_size != e["size"]) and tr.filehash(p) == e["original_sha256"]:
+                return True
+    return False
 
 
 # ---------- build id ----------
@@ -190,7 +209,7 @@ def read_state(backup_root):
 
 # ---------- build ----------
 
-def build(game, version, work_root, verbose):
+def build(game, version, work_root, verbose, patched=()):
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     work = work_root / stamp
     if work.exists():
@@ -204,7 +223,16 @@ def build(game, version, work_root, verbose):
             export = work / "export" / part
             staged = work / "staged" / part
             bar.update(3 * i, part + ": reading game files")
-            quiet(verbose, exporter.export, root, export, ref)
+            # work on a copy with only the files we know: a game patch may have changed or added others
+            known = [rel for rel, f in tr.load(ref)["files"].items()
+                     if f["format"] == "f4_container" and part + "/" + rel not in patched]
+            if not known:
+                continue
+            source = work / "source" / part
+            for rel in known:
+                (source / rel).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(tr.safe_path(root, rel), source / rel)
+            quiet(verbose, exporter.export, source, export, ref)
             mf = work / "export" / (part + "-manifest.json")
             tr.save(mf, tr.scan(export, version))
             bar.update(3 * i + 1, part + ": adding English")
@@ -212,7 +240,7 @@ def build(game, version, work_root, verbose):
                 "--output", staged, "--all")
             bar.update(3 * i + 2, part + ": packing")
             try:
-                quiet(verbose, packer.pack, root, export, staged, ref, package / part, verify_all=True)
+                quiet(verbose, packer.pack, source, export, staged, ref, package / part, verify_all=True)
             except ValueError as e:
                 if "no changed files" in str(e):
                     continue
@@ -237,13 +265,15 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, l
     digest = content_digest(version)
     state = read_state(backup_root)
     if info["status"] == "installed":
-        if state and state.get("content_sha256") == digest and state.get("state") == "installed":
+        if (state and state.get("content_sha256") == digest and state.get("state") == "installed"
+                and not went_back(game, backup_root)):
             say("English is already installed and up to date. Nothing to do.")
             return 0
         raise Stop("English is already installed, but this repo has newer translations. "
                    "Run update.bat to get them.")
     say("Game version %s detected. Building English files on this PC (this takes a few minutes)..." % version)
-    package, counts, work = build(game, version, work_root, verbose)
+    say_patched(info)
+    package, counts, work = build(game, version, work_root, verbose, info["patched"])
     out = io.StringIO()
     with contextlib.redirect_stdout(out):
         rc = _install_package(game, version, package, backup_root)
@@ -415,24 +445,19 @@ def do_uninstall(game, backup_root, verbose, keep=()):
 
 
 def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scoreboard=True, script=True):
-    info = detect_for_update(game, backup_root)
+    info = detect(game, backup_root)  # an unknown game version stops here, before anything is removed
     state = read_state(backup_root)
-    if info is not None:
-        digest = content_digest(info["version"])
-        if (info["status"] == "installed" and state and state.get("state") == "installed"
-                and state.get("content_sha256") == digest):
-            say("English is already up to date (translations from commit %s). Nothing to do." % str(state.get("commit"))[:10])
-            return 0
+    if (info["status"] == "installed" and state and state.get("state") == "installed"
+            and state.get("content_sha256") == content_digest(info["version"]) and not went_back(game, backup_root)):
+        say_patched(info)
+        say("English is already up to date (translations from commit %s). Nothing to do." % str(state.get("commit"))[:10])
+        return 0
     kept = None
-    if loading and info is not None and loading_unchanged(game, info["version"], backup_root, state):
+    if loading and loading_unchanged(game, info["version"], backup_root, state):
         kept = (state["loading"], state["loading_cache"])
         say("The map loading screens have not changed since the last install, so they are kept (no redraw).")
     say("Removing the previous install...")
-    _, left = do_uninstall(game, backup_root, verbose, keep=("Loading",) if kept else ())
-    if left:
-        raise Stop("The game changed some files after the last install (listed above). They were left "
-                   "alone. The game was probably updated: wait until this repo supports the new game "
-                   "version, then run install.bat.")
+    do_uninstall(game, backup_root, verbose, keep=("Loading",) if kept else ())
     return do_install(game, backup_root, work_root, verbose, ui=ui, loading=loading, scoreboard=scoreboard,
                       kept_loading=kept, script=script)
 
@@ -448,11 +473,12 @@ def restore_release_text(game, backup_root):
                        "Check your internet connection and try again." % e)
 
 
-def has_older_english(game, backup_root):
-    """English from an earlier version of this repo is installed, so install must do what update does."""
+def needs_update(game, backup_root):
+    """English is installed but older than this repo or partly gone, so install must do what update does."""
     state = read_state(backup_root)
     info = detect_for_update(game, backup_root) if state and state.get("state") == "installed" else None
-    return bool(info and info["status"] == "installed" and state.get("content_sha256") != content_digest(info["version"]))
+    return bool(info and info["status"] == "installed" and (
+        state.get("content_sha256") != content_digest(info["version"]) or went_back(game, backup_root)))
 
 
 def detect_for_update(game, backup_root):
@@ -486,7 +512,7 @@ def main(argv=None):
     try:
         if a.command != "uninstall":
             restore_release_text(game, backup)
-        if a.command == "install" and has_older_english(game, backup):
+        if a.command == "install" and needs_update(game, backup):
             a.command = "update"
         if a.command == "install":
             return do_install(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard,

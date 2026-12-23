@@ -97,12 +97,22 @@ class PlayerInstallTests(ClientRepoCase):
         self.assertIn("not supported yet", out)
         self.assertFalse((self.d / "bk").exists())
 
-    def test_partly_changed_client_stops_with_file_list(self):
-        (self.en / EN_REL).write_bytes(codec.encode(ini_bytes(("Z", "不同"))))
+    def test_patched_file_is_skipped_and_the_rest_installed(self):
+        patched = codec.encode(ini_bytes(("Z", "不同")))
+        (self.en / EN_REL).write_bytes(patched)
+        extra = self.tg / "Config" / "DefaultNewInPatch.ini"
+        extra.write_bytes(codec.encode(ini_bytes(("N", "新"))))
         rc, out = self.run_cmd("install")
-        self.assertEqual(rc, 1)
+        self.assertEqual(rc, 0, out)
         self.assertIn("Engine/" + EN_REL, out)
+        self.assertIn("English installed: 1 files", out)
+        self.assertIn("A=Hello", self.text(self.tg, TG_REL))
+        self.assertEqual((self.en / EN_REL).read_bytes(), patched)
+        rc, out = self.run_cmd("update")
+        self.assertIn("up to date", out)
+        self.assertEqual(self.run_cmd("uninstall")[0], 0)
         self.assertEqual((self.tg / TG_REL).read_bytes(), self.tg_orig)
+        self.assertEqual((self.en / EN_REL).read_bytes(), patched)
 
     def test_install_update_with_new_batch_and_uninstall(self):
         rc, out = self.run_cmd("install")
@@ -140,16 +150,51 @@ class PlayerInstallTests(ClientRepoCase):
         rc, out = self.run_cmd("uninstall")
         self.assertIn("Nothing to undo", out)
 
-    def test_game_patched_file_is_left_alone_on_update(self):
+    def test_patch_after_install_keeps_the_other_files_english(self):
         self.assertEqual(self.run_cmd("install")[0], 0)
         patched = codec.encode(ini_bytes(("A", "游戏更新")))
         (self.tg / TG_REL).write_bytes(patched)
+        english = (self.en / EN_REL).read_bytes()
+        self.assertNotEqual(english, self.en_orig)
+        # same translations: nothing to do; newer translations: installed around the patched file
+        rc, out = self.run_cmd("update")
+        self.assertEqual(rc, 0, out)
+        self.assertIn("up to date", out)
         write_incoming(self.root, "two", [("B", "再见", "Goodbye")])
         rc, out = self.run_cmd("update")
-        self.assertEqual(rc, 1)
-        self.assertIn("left alone", out)
+        self.assertEqual(rc, 0, out)
         self.assertIn(TG_REL, out)
         self.assertEqual((self.tg / TG_REL).read_bytes(), patched)
+        self.assertEqual((self.en / EN_REL).read_bytes(), english)
+        # once the repo supports the patched file it is translated too
+        self._manifests(patched, self.en_orig)
+        write_incoming(self.root, "three", [("A", "游戏更新", "Game update")])
+        rc, out = self.run_cmd("update")
+        self.assertEqual(rc, 0, out)
+        self.assertIn("A=Game update", self.text(self.tg, TG_REL))
+        self.assertEqual(self.run_cmd("uninstall")[0], 0)
+        self.assertEqual((self.tg / TG_REL).read_bytes(), patched)
+        self.assertEqual((self.en / EN_REL).read_bytes(), self.en_orig)
+
+    def test_files_put_back_to_the_original_are_translated_again(self):
+        for cmd in ("update", "install"):
+            with self.subTest(cmd):
+                self.assertEqual(self.run_cmd(cmd)[0], 0)
+                (self.tg / TG_REL).write_bytes(self.tg_orig)
+                rc, out = self.run_cmd(cmd)
+                self.assertEqual(rc, 0, out)
+                self.assertIn("A=Hello", self.text(self.tg, TG_REL))
+                self.assertIn("Nothing to do", self.run_cmd(cmd)[1])
+
+    def test_other_game_version_keeps_the_installed_files(self):
+        self.assertEqual(self.run_cmd("install")[0], 0)
+        new = [codec.encode(ini_bytes(("A", x))) for x in ("甲", "乙")]
+        (self.tg / TG_REL).write_bytes(new[0])
+        (self.en / EN_REL).write_bytes(new[1])
+        rc, out = self.run_cmd("update")
+        self.assertEqual(rc, 1)
+        self.assertIn("not supported yet", out)
+        self.assertEqual((self.tg / TG_REL).read_bytes(), new[0])
 
 
 if __name__ == "__main__":
