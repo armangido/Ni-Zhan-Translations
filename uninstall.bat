@@ -6,7 +6,10 @@ echo ==============================================
 echo   Ni Zhan English translation - uninstall
 echo ==============================================
 echo.
-py -3.12 -c "import sys" >nul 2>&1
+rem Install.bat of the game puts this folder in <game>\_english\translation with its own Python next to it
+set "PY=py -3.12"
+if exist "%~dp0..\python\python.exe" set PY="%~dp0..\python\python.exe"
+%PY% -c "import sys" >nul 2>&1
 if errorlevel 1 (
   echo Python 3.12 was not found.
   echo Download it from https://www.python.org/downloads/release/python-3120/
@@ -16,7 +19,8 @@ if errorlevel 1 (
   exit /b 1
 )
 set "GAMEDIR="
-if exist "D:\WeGameApps\逆战\TGame\Config" set "GAMEDIR=D:\WeGameApps\逆战\TGame"
+if exist "%~dp0..\python\python.exe" if exist "%~dp0..\..\TGame\Config" set "GAMEDIR=%~dp0..\..\TGame"
+if not defined GAMEDIR if exist "D:\WeGameApps\逆战\TGame\Config" set "GAMEDIR=D:\WeGameApps\逆战\TGame"
 if not defined GAMEDIR if exist "C:\WeGameApps\逆战\TGame\Config" set "GAMEDIR=C:\WeGameApps\逆战\TGame"
 if not defined GAMEDIR if exist "E:\WeGameApps\逆战\TGame\Config" set "GAMEDIR=E:\WeGameApps\逆战\TGame"
 if not defined GAMEDIR if exist "%~dp0game-dir.txt" set /p GAMEDIR=<"%~dp0game-dir.txt"
@@ -37,7 +41,7 @@ if not exist "%GAMEDIR%\Config" (
 :run
 echo Game folder: %GAMEDIR%
 echo.
-py -3.12 -X utf8 "%~dp0tools\player_install.py" uninstall --game-dir "%GAMEDIR%"
+%PY% -X utf8 "%~dp0tools\player_install.py" uninstall --game-dir "%GAMEDIR%"
 set RC=%ERRORLEVEL%
 echo.
 pause

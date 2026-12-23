@@ -1,5 +1,6 @@
 import io
 import json
+import os
 import shutil
 import sys
 import tempfile
@@ -185,6 +186,30 @@ class PlayerInstallTests(ClientRepoCase):
                 self.assertEqual(rc, 0, out)
                 self.assertIn("A=Hello", self.text(self.tg, TG_REL))
                 self.assertIn("Nothing to do", self.run_cmd(cmd)[1])
+
+    def test_copy_in_the_game_folder_has_its_own_backups_and_takes_over(self):
+        old_env = os.environ.get("LOCALAPPDATA")
+        os.environ["LOCALAPPDATA"] = str(self.d / "appdata")
+        self.addCleanup(lambda: os.environ.update(LOCALAPPDATA=old_env) if old_env is not None else os.environ.pop("LOCALAPPDATA"))
+        self.args = ["--game-dir", str(self.tg)]
+        shared = self.d / "appdata" / "NiZhanTranslation" / "backups"
+        self.assertEqual(self.run_cmd("install")[0], 0)      # a separate download of this repo
+        self.assertTrue((shared / pi.STATE_NAME).is_file())
+        english = self.client / "_english"
+        shutil.copytree(self.root, english / "translation", symlinks=True)
+        (english / "python").mkdir()
+        (english / "python" / "python.exe").write_bytes(b"")
+        tr.ROOT = english / "translation"
+        rc, out = self.run_cmd("install")
+        self.assertEqual(rc, 0, out)
+        self.assertIn("Replacing it", out)
+        self.assertIn("English installed: 2 files", out)
+        self.assertEqual(json.loads((shared / pi.STATE_NAME).read_text())["state"], "uninstalled")
+        self.assertTrue((english / "backups" / pi.STATE_NAME).is_file())
+        self.assertIn("Nothing to do", self.run_cmd("install")[1])
+        self.assertEqual(self.run_cmd("uninstall")[0], 0)
+        self.assertEqual((self.tg / TG_REL).read_bytes(), self.tg_orig)
+        self.assertEqual((self.en / EN_REL).read_bytes(), self.en_orig)
 
     def test_other_game_version_keeps_the_installed_files(self):
         self.assertEqual(self.run_cmd("install")[0], 0)
