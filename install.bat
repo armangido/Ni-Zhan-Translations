@@ -15,6 +15,13 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
+rem Get the newest translations first, then start this file again, because the update may have replaced it.
+rem The brackets matter: Windows reads everything inside them before the file is replaced.
+if not defined NZTR_UPDATED (
+  set "NZTR_UPDATED=1"
+  py -3.12 -X utf8 "%~dp0tools\self_update.py"
+  "%~f0" %*
+)
 set "GAMEDIR="
 if exist "D:\WeGameApps\逆战\TGame\Config" set "GAMEDIR=D:\WeGameApps\逆战\TGame"
 if not defined GAMEDIR if exist "C:\WeGameApps\逆战\TGame\Config" set "GAMEDIR=C:\WeGameApps\逆战\TGame"

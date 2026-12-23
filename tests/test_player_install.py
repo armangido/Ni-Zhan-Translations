@@ -124,12 +124,9 @@ class PlayerInstallTests(ClientRepoCase):
         self.assertIn("up to date", out)
         rc, out = self.run_cmd("install")
         self.assertIn("already installed", out)
-        # owner adds an incoming batch; plain install says run update
+        # owner adds an incoming batch; install (which downloads new translations itself) updates too
         write_incoming(self.root, "two", [("B", "再见", "Goodbye")])
         rc, out = self.run_cmd("install")
-        self.assertEqual(rc, 1)
-        self.assertIn("update.bat", out)
-        rc, out = self.run_cmd("update")
         self.assertEqual(rc, 0, out)
         t = self.text(self.tg, TG_REL)
         self.assertIn("A=Hello", t)

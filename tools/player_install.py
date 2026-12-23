@@ -30,6 +30,8 @@ import export_f4_localizations as exporter  # noqa: E402
 import pack_private_f4 as packer  # noqa: E402
 import nzqq_f4_codec as codec  # noqa: E402
 import install_progress  # noqa: E402
+import release_text  # noqa: E402
+from self_update import UpdateError  # noqa: E402
 
 if os.name == "nt":  # the stock encoder needs OpenSSL, which Windows lacks
     import nzqq_f4_win
@@ -177,7 +179,8 @@ def repo_commit():
             return out.stdout.strip()
     except (OSError, subprocess.SubprocessError):
         pass
-    return "unknown"
+    stamp = tr.ROOT / ".update-commit"  # written by self_update.py in a ZIP copy
+    return stamp.read_text().strip() if stamp.is_file() else "unknown"
 
 
 def read_state(backup_root):
@@ -434,6 +437,24 @@ def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scor
                       kept_loading=kept, script=script)
 
 
+def restore_release_text(game, backup_root):
+    """The cookedpc client has an older English text built in; put the Chinese originals back first."""
+    ours = installed_hashes(backup_root)
+    for version, mt, me in supported_versions():
+        try:
+            release_text.restore(game, version, {"TGame": mt, "Engine": me}, ours, say)
+        except UpdateError as e:
+            raise Stop("Could not get the original text files: %s. Nothing was changed. "
+                       "Check your internet connection and try again." % e)
+
+
+def has_older_english(game, backup_root):
+    """English from an earlier version of this repo is installed, so install must do what update does."""
+    state = read_state(backup_root)
+    info = detect_for_update(game, backup_root) if state and state.get("state") == "installed" else None
+    return bool(info and info["status"] == "installed" and state.get("content_sha256") != content_digest(info["version"]))
+
+
 def detect_for_update(game, backup_root):
     try:
         return detect(game, backup_root)
@@ -463,6 +484,10 @@ def main(argv=None):
             say("ERROR: work/backup folders must be outside the game folder.")
             return 1
     try:
+        if a.command != "uninstall":
+            restore_release_text(game, backup)
+        if a.command == "install" and has_older_english(game, backup):
+            a.command = "update"
         if a.command == "install":
             return do_install(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard,
                               script=not a.no_script)

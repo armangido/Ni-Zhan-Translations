@@ -36,9 +36,9 @@ and listed on screen.
 
 ## When new translations come out
 
-Double-click **update.bat**. It downloads the newest translations (if you used
-`git clone`; otherwise download the repo again first), removes the old install
-and installs again with everything included. If nothing is new it says
+Double-click **update.bat**. It downloads the newest translations by itself (a ZIP download works
+too, you don't need git), removes the old install and installs again with everything included.
+Without internet it uses the translations you already have. If nothing is new it says
 "already up to date".
 
 ## After a game update

@@ -19,7 +19,7 @@ installed game, and nothing is uploaded anywhere.
 ### Install
 
 1. Download this repo (green "Code" button, then "Download ZIP") and unzip it, or `git clone` it.
-   Cloning lets `update.bat` fetch new translations for you.
+   Both ways, `install.bat` and `update.bat` get the newest translations by themselves.
 2. Double-click **install.bat**.
 3. It looks for the game in `C:`, `D:` or `E:\WeGameApps\逆战\TGame`. If it can't find it, paste the
    path of your `TGame` folder (or put that path in a file named `game-dir.txt` next to install.bat).
@@ -30,9 +30,9 @@ stops and changes nothing.
 
 ### Update
 
-Double-click **update.bat** when new translations come out. If you cloned the repo, it downloads the
-latest translations first (if you used the ZIP, download it again first). It then reinstalls with
-everything included, or says "already up to date".
+Double-click **update.bat** when new translations come out. It downloads the newest translations by
+itself, then reinstalls with everything included, or says "already up to date". You don't need git or
+a new ZIP. Without internet it uses the translations you already have.
 
 ### Uninstall
 
