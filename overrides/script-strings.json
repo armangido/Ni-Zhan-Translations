@@ -1,5 +1,5 @@
 {
-  "about": "Chinese string constants written straight into compiled UnrealScript, keyed by package. Each English text replaces the constant in place, so it must be plain ASCII and no longer than the slot (UTF-16 characters x 2 + 1). The Depot sub-tab lists are split on \"_\" in game, one label per tab; the labels match depot-captions.json. CookedPC/UTGame.u is not compressed: there the entries are serialized string defaults (the chat channel tags shown before chat and system lines), replaced by an ANSI string of the same byte size padded with spaces, so each English text may be at most UTF-16 characters x 2 + 1 long.",
+  "about": "Chinese string constants written straight into compiled UnrealScript, keyed by package. Each English text replaces the constant in place, so it must be plain ASCII and no longer than the slot (UTF-16 characters x 2 + 1). The Depot sub-tab lists are split on \"_\" in game, one label per tab; the labels match depot-captions.json. CookedPC/UTGame.u is not compressed: there the entries are serialized string defaults (the chat channel tags shown before chat and system lines), replaced by an ANSI string of the same byte size padded with spaces, so each English text may be at most UTF-16 characters x 2 + 1 long. \"code\" lists Chinese string constants in the bytecode of an uncompressed package, replaced like the compressed case (ASCII constant, same byte size, EX_Nothing filler), so each English text may be at most UTF-16 characters x 2 + 1 long: CookedPC/UTGame.u TGOnlineClient.GetPVESubNameByIndex returns 冒险 for the in-room Adventure difficulty (maps 311/385/210 and World Boss return 活动 instead), 5 characters at most.",
   "files": {
     "CookedPC/TGameGfxUI.u": {
       "说明_闯关": "Info_PvE",
@@ -23,6 +23,12 @@
       "[大喇叭]": "[Megaphone]",
       "[天梯小队]": "[Rank Squad]",
       "[战队赛小队]": "[Clan Squad]"
+    }
+  },
+  "code": {
+    "CookedPC/UTGame.u": {
+      "冒险": "Adv.",
+      "活动": "Event"
     }
   }
 }

@@ -174,5 +174,59 @@ class ChatTagTests(unittest.TestCase):
         self.assertEqual(len(new), len(original))
 
 
+def return_unicode(text):
+    # return "text";  (EX_Return, EX_UnicodeStringConst)
+    return b"\x04\x34" + text.encode("utf-16-le") + b"\0\0"
+
+
+class PlainCodeConstantTests(unittest.TestCase):
+    REL = "CookedPC/UTGame.u"
+
+    def test_code_constants_keep_their_byte_size(self):
+        body = (b"\x07\x10\x00" + return_unicode("活动") + b"\x06\x22\x00" + return_unicode("冒险")
+                + b"\x04\x00" + unicode_fstring("[系统]") + b"\x01" * 40)
+        raw = plain_package(body)
+        new, counts = ss.patch(raw, {"[系统]": "[System]"}, {"冒险": "Adv.", "活动": "Event"})
+        self.assertEqual(counts, {"[系统]": 1, "冒险": 1, "活动": 1})
+        self.assertEqual(len(new), len(raw))
+        self.assertIn(b"\x07\x10\x00\x04\x1fEvent\x00\x06\x22\x00\x04\x1fAdv.\x00\x0b\x04\x00", new)
+        self.assertIn(struct.pack("<i", 10) + b"[System] \0", new)
+        self.assertEqual(new[:48], raw[:48])
+        self.assertEqual(new[-43:], raw[-43:])
+
+    def test_code_constants_match_only_bytecode_runs(self):
+        # The same text as a serialized string default is not a code constant, and the other way round.
+        raw = plain_package(b"\x00" * 8 + unicode_fstring("冒险") + return_unicode("[系统]"))
+        self.assertEqual(ss.patch(raw, {}, {"冒险": "Adv."}), (raw, {"冒险": 0}))
+        self.assertEqual(ss.patch(raw, {"[系统]": "[System]"}), (raw, {"[系统]": 0}))
+
+    def test_code_constant_rules(self):
+        raw = plain_package(return_unicode("冒险"))
+        with self.assertRaises(ss.Unsupported):
+            ss.patch(raw, {}, {"冒险": "Adventure"})     # longer than the 7-byte slot
+        with self.assertRaises(ss.Unsupported):
+            ss.patch(raw, {"冒险": "Adv."}, {"冒险": "Adv."})
+        with self.assertRaises(ss.Unsupported):
+            ss.patch(synthetic_package(let_unicode(3, "说明_闯关")), {}, {"说明_闯关": "Info_PvE"})
+
+    def test_difficulty_labels_fit(self):
+        code = ss.code_for(self.REL, ROOT)
+        self.assertEqual(set(code), {"冒险", "活动"})
+        self.assertFalse(set(code) & set(ss.strings_for(self.REL, ROOT)))
+        for source, english in code.items():
+            old, new = ss.encode(source, english)
+            self.assertEqual(len(old), len(new), source)
+
+    @unittest.skipUnless((GAME / "CookedPC/UTGame.u").is_file(), "v155 game required")
+    def test_v155_difficulty_constants(self):
+        original = (GAME / self.REL).read_bytes()
+        new, counts = ss.patch(original, ss.strings_for(self.REL, ROOT), ss.code_for(self.REL, ROOT))
+        self.assertEqual(counts["冒险"], 1)
+        self.assertEqual(counts["活动"], 2)
+        self.assertEqual(len(new), len(original))
+        self.assertIn(b"\x04\x1fAdv.\x00\x0b", new)
+        self.assertEqual(new.count(b"\x04\x1fEvent\x00"), 2)
+
+
 if __name__ == "__main__":
     unittest.main()
