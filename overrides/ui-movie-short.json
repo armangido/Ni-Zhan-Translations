@@ -40,7 +40,8 @@
       "上局战绩": "Stats"
     },
     "Background": {
-      "全民排位": "Open"
+      "全民排位": "Open",
+      "活动": "Evts"
     },
     "CreateRoom": {
       "子类型": "Subtype",
@@ -313,7 +314,9 @@
       "加我为好友需要进行身份验证": "Require approval to add me",
       "密语": "DM",
       "跟随": "Join",
-      "(右键点击进行操作)": "(Right-click)"
+      "(右键点击进行操作)": "(Right-click)",
+      "按昵称查找": "By Nickname",
+      "按帐号查找": "By Account"
     },
     "SecondPassword": {
       "修改二级密码": "Change PIN",
@@ -338,6 +341,10 @@
       "开启碎片系统锁": "Shards",
       "开启深渊秘境锁": "Abyssal Realm",
       "开启战甲系统锁": "Armor"
+    },
+    "AddFriend": {
+      "按昵称查找": "By Nickname",
+      "按帐号查找": "By Account"
     },
     "TeamSystemNew": {
       "实习成员": "Trainee",

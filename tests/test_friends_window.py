@@ -42,6 +42,14 @@ class FriendsWindowTests(unittest.TestCase):
                     self.assertTrue(english.isascii())
                     self.assertLessEqual(label_width.width_units(english) * size / 100, box, english)
 
+    def test_find_popup_and_top_left_icon(self):
+        for movie in ("AddFriend", "FriendPanel_New"):
+            t = ui_install.make_translate().for_movie(movie)
+            self.assertEqual((t("按昵称查找"), t("按帐号查找")), ("By Nickname", "By Account"))
+        # "Event" was cut to "Even" in the 46 px field above the lobby's icon
+        self.assertEqual(ui_install.make_translate().for_movie("Background")("活动"), "Evts")
+        self.assertLessEqual(label_width.width_units("Evts") * 16 / 100, 42)
+
     def test_script_labels_are_replaced(self):
         for movie in MOVIES:
             t = ui_install.make_translate().for_movie(movie)

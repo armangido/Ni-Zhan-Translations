@@ -291,6 +291,106 @@
         28
       ],
       "font_size": 19
+    },
+    "Background_I2B5": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        256,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "4866daab341971b32c635957149571b42dfdd1ff728adb945d1df453a31453ba",
+      "box": [
+        110,
+        54,
+        246,
+        101
+      ],
+      "glyphs": [
+        116,
+        58,
+        238,
+        98
+      ],
+      "font_size": 46,
+      "dark": true,
+      "shadow": 0
+    },
+    "Background_I2B9": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        256,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "a86be4f788fee412263fa86bc282786640d7777a2eff821ef4efa85fa600a548",
+      "box": [
+        110,
+        54,
+        246,
+        101
+      ],
+      "glyphs": [
+        116,
+        58,
+        238,
+        98
+      ],
+      "font_size": 46,
+      "dark": true,
+      "shadow": 0
+    },
+    "Background_I2BB": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        256,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "770e848e509f053164f258a49f1f5a5c1231f9491099306c2ba85c540cff4f2d",
+      "box": [
+        110,
+        54,
+        246,
+        101
+      ],
+      "glyphs": [
+        116,
+        58,
+        238,
+        98
+      ],
+      "font_size": 46,
+      "dark": true,
+      "shadow": 0
+    },
+    "Background_I2BD": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        256,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "71ac3331b02166f98a20816e98376cd05330042ccd27591cb5ebc9372face450",
+      "box": [
+        110,
+        54,
+        246,
+        101
+      ],
+      "glyphs": [
+        116,
+        58,
+        238,
+        98
+      ],
+      "font_size": 46,
+      "dark": true,
+      "shadow": 0
     }
   }
 }
