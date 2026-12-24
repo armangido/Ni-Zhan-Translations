@@ -61,6 +61,8 @@ Only text with a reviewed English translation is changed. To leave a part out, a
 running install.bat or update.bat from a command prompt: `--no-ui`, `--no-loading`, `--no-scoreboard`
 or `--no-script`. You can also create an empty `no-ui.txt` or `no-loading.txt` next to install.bat.
 
+To compare the hint pictures (the trap hint and the AD14 map boxes), run **preview.bat**.
+
 To compare the loading screens before installing, run **preview-loading.bat**. It opens each map's
 Chinese and English screens side by side in your browser and only reads your game files.
 
