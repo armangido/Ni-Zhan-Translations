@@ -128,7 +128,10 @@ class ScriptStringTests(unittest.TestCase):
         original = (GAME / REL).read_bytes()
         self.assertEqual(player_install.tr.digest(original),
                          player_install.tr.load(ROOT / "versions/v155/script-manifest.json")["files"][REL]["sha256"])
-        new, counts = ss.patch(original, ss.strings_for(REL, ROOT))
+        wrapped = ss.wrapped_for(REL, ROOT)
+        new, counts = ss.patch(original, ss.strings_for(REL, ROOT), None, wrapped)
+        # The item cards' kit badge is built once.
+        self.assertEqual({s: counts.pop(s) for s in wrapped}, {"[背包": 1})
         # Sub-tab lists are set once; each weapon stat label twice (Depot and Store compare popups).
         self.assertEqual(counts, {s: (1 if "_" in s else 2) for s in counts})
         self.assertEqual(len(new), len(original))
@@ -137,6 +140,9 @@ class ScriptStringTests(unittest.TestCase):
         # Spd stands for both fire rate and melee speed.
         for english, times in (("Dmg", 2), ("Spd", 4), ("Acc", 2), ("Wt", 2), ("Sta", 2), ("Mag", 2)):
             self.assertEqual(plain.count(b"\x1f" + english.ljust(5).encode() + b"\x00\x16"), times, english)
+        # "[Kit " $ string(N) $ "] ": the number expression moved one byte, nothing else changed.
+        self.assertEqual(plain.count(b"\x70\x70\x1f [Kit \x00" + BADGE_NUMBER + b"\x1f] \x00\x16\x16"), 1)
+        self.assertNotIn(b"\x34[\x00" + "背包".encode("utf-16-le"), plain)
 
 
 def unicode_fstring(text):
@@ -248,3 +254,60 @@ class PlainCodeConstantTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# The Depot item cards' kit badge in v155 TGameGfxUI.u, as compiled:
+#     SetString("BagInfo_" $ string(i), "[背包" $ string(Bag.Index) $ "]");  then a jump to the next case.
+BADGE_NUMBER = b"\x38\x53\x35\x14\xee\xff\xff\xaa\xe2\xff\xff\x00\x00\x00\x45\x0b\x01\x00\x16"
+BADGE = (b"\x19\x48\x44\x0b\x01\x00\x4f\x00\x00\x00\x00\x00\x00\x1b\x82\x78\x00\x00\x00\x00\x00\x00"
+         b"\x70\x1fBagInfo_\x00\x38\x53\x00\x46\x0b\x01\x00\x16"
+         b"\x70\x70\x34" + "[背包".encode("utf-16-le") + b"\x00\x00" + BADGE_NUMBER + b"\x1f]\x00\x16\x16\x06\xf2\x02")
+KIT = {"[背包": {"english": " [Kit ", "close": "]", "close_english": "] "}}
+
+
+class WrappedJoinTests(unittest.TestCase):
+    def test_badge_join_keeps_its_length_and_the_number_expression(self):
+        code = b"\x0b" * 40 + BADGE + b"\x0b\x53" + bytes(range(256))
+        new, counts = ss.patch(synthetic_package(code), {}, None, KIT)
+        self.assertEqual(counts, {"[背包": 1})
+        plain = ss.decompress(new)
+        self.assertEqual(len(plain), len(code))
+        want = (b"\x70\x70\x1f [Kit \x00" + BADGE_NUMBER + b"\x1f] \x00\x16\x16\x06\xf2\x02")
+        self.assertIn(want, plain)
+        start = code.index(b"\x70\x70\x34")
+        self.assertEqual(plain[:start], code[:start])                          # the call header and key untouched
+        self.assertEqual(plain[start + len(want):], code[start + len(want):])  # the jump and what follows untouched
+
+    def test_works_beside_plain_constants(self):
+        code = b"\x0b" * 8 + let_unicode(3, "说明_闯关") + BADGE + b"\x0b\x53"
+        new, counts = ss.patch(synthetic_package(code), {"说明_闯关": "Info_PvE"}, None, KIT)
+        self.assertEqual(counts, {"说明_闯关": 1, "[背包": 1})
+        self.assertIn(b"\x1fInfo_PvE", ss.decompress(new))
+
+    def test_wrong_total_length_is_refused(self):
+        raw = synthetic_package(b"\x0b" * 8 + BADGE)
+        for row in ({"english": "[Kit ", "close": "]", "close_english": "]"},
+                    {"english": " [Kit  ", "close": "]", "close_english": "] "}):
+            with self.subTest(row=row), self.assertRaises(ss.Unsupported):
+                ss.patch(raw, {}, None, {"[背包": row})
+
+    def test_missing_or_distant_close_is_refused(self):
+        far = BADGE.replace(BADGE_NUMBER, BADGE_NUMBER[:-1] + b"\x0b" * 70 + b"\x16")
+        for code in (BADGE.replace(b"\x1f]\x00", b"\x1f)\x00"), far):
+            with self.subTest(), self.assertRaises(ss.Unsupported):
+                ss.patch(synthetic_package(b"\x0b" * 8 + code), {}, None, KIT)
+
+    def test_join_ending_a_statement_is_refused(self):
+        code = b"\x0b" * 8 + BADGE.replace(b"\x1f]\x00\x16\x16", b"\x1f]\x00\x0f\x16")
+        with self.assertRaises(ss.Unsupported):
+            ss.patch(synthetic_package(code), {}, None, KIT)
+
+    def test_only_compressed_packages_take_wrapped_constants(self):
+        with self.assertRaises(ss.Unsupported):
+            ss.patch(plain_package(b"\x00" * 64), {}, None, KIT)
+
+    def test_listed_badge_fits(self):
+        rows = ss.wrapped_for(REL, ROOT)
+        self.assertEqual(rows, KIT)
+        for source, row in rows.items():
+            ss.encode_wrapped(source, row["english"], row["close"], row["close_english"], BADGE_NUMBER)
