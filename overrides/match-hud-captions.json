@@ -1,0 +1,4696 @@
+{
+ "about": "Text painted into the in-match HUD textures, repainted by tools/match_hud.py with the scoreboard install. Per package and \"Group.Name\" texture: size, and captions (boxes to clear, coloured English spans, anchor x/y, largest font size, widest text). source is the Chinese in the picture.",
+ "CookedPC/PVE/AD43_HUD.upk": {
+  "Texture.TaskA_01": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：穿过下水道区域",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Cross the sewers",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskA_02": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：摧毁天花板",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Destroy the ceiling",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskA_03": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：调查病毒传播原因",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Trace the virus spread",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskA_04": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：重启电箱",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Restart the power box",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskA_05": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：继续向前探查",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Keep scouting ahead",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskA_06": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：击败八腕翡蛸",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Defeat the Jade Octopus",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskB_01": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：调查异常信号源",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Check the odd signal",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskB_02": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：搜集全部道具",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Collect all the items",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskB_03": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：进入楼内探索",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Explore the building",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskB_04": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：搜集研究数据",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Collect research data",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskB_05": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：迅速撤离",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Evacuate quickly",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskB_06": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：击败大壮、二壮",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Defeat Dazhuang, Erzhuang",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskB_07": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：找出并击败特感丧尸",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Kill the special zombie",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskC_01": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：摧毁The Company工厂",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Destroy The Company plant",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskC_02": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：向地下实验室前进",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Reach the underground lab",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskC_03": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：击败金牌打手",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Beat the elite enforcer",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskC_04": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：继续前进",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Keep moving",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskC_05": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：进入云顶博物馆",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Enter the Cloud Museum",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskC_06": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：寻找Z博士踪迹",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Track down Dr. Z",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.TaskC_07": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：击败Z博士",
+     "erase": [
+      [
+       14,
+       19,
+       249,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Task: Defeat Dr. Z",
+       "#ace6ff"
+      ]
+     ],
+     "x": 24,
+     "y": 32,
+     "size": 18,
+     "max": 218
+    }
+   ]
+  },
+  "Texture.Task_A01": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A01",
+     "erase": [
+      [
+       173,
+       14,
+       390,
+       48
+      ]
+     ],
+     "spans": [
+      [
+       "Cross the sewers",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 31,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      127,
+      13,
+      163,
+      49
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A02": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A02",
+     "erase": [
+      [
+       116,
+       11,
+       445,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Destroy the ceiling and kill the mutant",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      70,
+      10,
+      111,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A03": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A03",
+     "erase": [
+      [
+       90,
+       11,
+       476,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Scout ahead to find how the virus spread",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      40,
+      10,
+      80,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A04": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A04",
+     "erase": [
+      [
+       48,
+       11,
+       505,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Clear the boxes, restart them, open the exit",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      5,
+      10,
+      46,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A05": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A05",
+     "erase": [
+      [
+       106,
+       14,
+       459,
+       48
+      ]
+     ],
+     "spans": [
+      [
+       "Exit open. Keep scouting ahead",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 31,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      59,
+      13,
+      95,
+      49
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A06": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A06",
+     "erase": [
+      [
+       195,
+       11,
+       383,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Defeat the Eight-Armed Jade Octopus",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      148,
+      10,
+      188,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A07": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A07",
+     "erase": [
+      [
+       78,
+       11,
+       467,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Break through to the next area",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      30,
+      10,
+      71,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A09": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A09",
+     "erase": [
+      [
+       197,
+       11,
+       385,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Hit the tentacle weak points",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      149,
+      10,
+      190,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A10": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A10",
+     "erase": [
+      [
+       204,
+       11,
+       360,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "You have been disarmed",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      154,
+      10,
+      194,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A11": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A11",
+     "erase": [
+      [
+       148,
+       14,
+       416,
+       48
+      ]
+     ],
+     "spans": [
+      [
+       "Break the cage and free your teammate",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 31,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      101,
+      13,
+      137,
+      49
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_A12": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_A12",
+     "erase": [
+      [
+       135,
+       14,
+       433,
+       48
+      ]
+     ],
+     "spans": [
+      [
+       "Throw it at the boss to push it back",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 31,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      85,
+      13,
+      121,
+      49
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B01": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B01",
+     "erase": [
+      [
+       171,
+       11,
+       388,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Investigate the strange signal",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      126,
+      10,
+      167,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B02": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B02",
+     "erase": [
+      [
+       77,
+       11,
+       480,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Kill the special zombie to get through",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      30,
+      10,
+      71,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B03": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B03",
+     "erase": [
+      [
+       115,
+       11,
+       447,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Gather the items and enter the building",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      69,
+      10,
+      110,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B04": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B04",
+     "erase": [
+      [
+       148,
+       14,
+       416,
+       48
+      ]
+     ],
+     "spans": [
+      [
+       "Clear the roadblock to open the way",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 31,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      101,
+      13,
+      137,
+      49
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B05": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B05",
+     "erase": [
+      [
+       194,
+       11,
+       380,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Explore inside the building",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      146,
+      10,
+      187,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B06": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B06",
+     "erase": [
+      [
+       109,
+       11,
+       452,
+       51
+      ]
+     ],
+     "spans": [
+      [
+       "Collect and download the research data",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 31,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      62,
+      10,
+      104,
+      52
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B07": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B07",
+     "erase": [
+      [
+       79,
+       11,
+       487,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Protect the transmitter from zombies",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      30,
+      10,
+      71,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B08": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B08",
+     "erase": [
+      [
+       134,
+       11,
+       429,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "The gate is open. Evacuate now",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      86,
+      10,
+      126,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B09": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B09",
+     "erase": [
+      [
+       179,
+       11,
+       386,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Defeat Dazhuang and Erzhuang",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      130,
+      10,
+      170,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_B11": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_B11",
+     "erase": [
+      [
+       159,
+       12,
+       384,
+       52
+      ]
+     ],
+     "spans": [
+      [
+       "A device is under attack",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 32,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      116,
+      11,
+      158,
+      53
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_C01": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_C01",
+     "erase": [
+      [
+       117,
+       11,
+       445,
+       51
+      ]
+     ],
+     "spans": [
+      [
+       "Destroy The Company factory",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      70,
+      10,
+      110,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_C02": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_C02",
+     "erase": [
+      [
+       79,
+       11,
+       465,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Place beacons to guide the strike",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      30,
+      10,
+      71,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_C03": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_C03",
+     "erase": [
+      [
+       159,
+       11,
+       405,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Head to the underground lab",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      109,
+      10,
+      150,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_C04": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_C04",
+     "erase": [
+      [
+       195,
+       11,
+       383,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Defeat the elite enforcer",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      148,
+      10,
+      188,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_C05": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_C05",
+     "erase": [
+      [
+       219,
+       11,
+       345,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Keep moving forward",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      170,
+      10,
+      210,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_C06": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_C06",
+     "erase": [
+      [
+       102,
+       11,
+       461,
+       51
+      ]
+     ],
+     "spans": [
+      [
+       "Break through into the Cloud Museum",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 31,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      53,
+      10,
+      95,
+      52
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_C07": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_C07",
+     "erase": [
+      [
+       178,
+       11,
+       386,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Track down Dr. Z",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      130,
+      10,
+      170,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_C08": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "Task_C08",
+     "erase": [
+      [
+       208,
+       11,
+       354,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Defeat Dr. Z",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 30,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      161,
+      10,
+      202,
+      51
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_01#0": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "按 E 拾取",
+     "erase": [
+      [
+       217,
+       14,
+       351,
+       48
+      ]
+     ],
+     "spans": [
+      [
+       "Press E to pick up",
+       "#c4ebff"
+      ]
+     ],
+     "x": 256,
+     "y": 31,
+     "size": 26,
+     "max": 440,
+     "align": "center",
+     "icon": [
+      167,
+      13,
+      203,
+      49
+     ],
+     "shadow": 90
+    }
+   ]
+  },
+  "Texture.Task_01#1": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "长按 重启电箱",
+     "erase": [
+      [
+       152,
+       16,
+       211,
+       49
+      ]
+     ],
+     "spans": [
+      [
+       "Hold",
+       "#e8f4ff"
+      ]
+     ],
+     "x": 207,
+     "y": 32,
+     "size": 22,
+     "max": 150,
+     "align": "right",
+     "shadow": 190
+    },
+    {
+     "source": "长按 重启电箱",
+     "erase": [
+      [
+       256,
+       16,
+       360,
+       49
+      ]
+     ],
+     "spans": [
+      [
+       "to restart the box",
+       "#e8f4ff"
+      ]
+     ],
+     "x": 260,
+     "y": 32,
+     "size": 22,
+     "max": 244,
+     "shadow": 190
+    }
+   ]
+  },
+  "Texture.Task_02": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "按 拾取消毒剂",
+     "erase": [
+      [
+       153,
+       16,
+       188,
+       49
+      ]
+     ],
+     "spans": [
+      [
+       "Press",
+       "#e8f4ff"
+      ]
+     ],
+     "x": 184,
+     "y": 32,
+     "size": 22,
+     "max": 150,
+     "align": "right",
+     "shadow": 190
+    },
+    {
+     "source": "按 拾取消毒剂",
+     "erase": [
+      [
+       232,
+       16,
+       360,
+       49
+      ]
+     ],
+     "spans": [
+      [
+       "to take disinfectant",
+       "#e8f4ff"
+      ]
+     ],
+     "x": 236,
+     "y": 32,
+     "size": 22,
+     "max": 268,
+     "shadow": 190
+    }
+   ]
+  },
+  "Texture.Task_03": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "长按 开启数据传输",
+     "erase": [
+      [
+       128,
+       16,
+       187,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "Hold",
+       "#e8f4ff"
+      ]
+     ],
+     "x": 183,
+     "y": 32,
+     "size": 22,
+     "max": 150,
+     "align": "right",
+     "shadow": 190
+    },
+    {
+     "source": "长按 开启数据传输",
+     "erase": [
+      [
+       232,
+       16,
+       383,
+       50
+      ]
+     ],
+     "spans": [
+      [
+       "to send the data",
+       "#e8f4ff"
+      ]
+     ],
+     "x": 236,
+     "y": 32,
+     "size": 22,
+     "max": 268,
+     "shadow": 190
+    }
+   ]
+  },
+  "Texture.A2_Tip": {
+   "size": [
+    324,
+    56
+   ],
+   "captions": [
+    {
+     "source": "按顺序清理触手，并重启电箱",
+     "erase": [
+      [
+       22,
+       13,
+       302,
+       43
+      ]
+     ],
+     "spans": [
+      [
+       "Clear tentacles in order, restart boxes",
+       "#ffffff"
+      ]
+     ],
+     "x": 162,
+     "y": 28,
+     "size": 17,
+     "max": 296,
+     "align": "center",
+     "shadow": 110
+    }
+   ]
+  },
+  "Texture.A2_Tip_new": {
+   "size": [
+    324,
+    56
+   ],
+   "captions": [
+    {
+     "source": "清理触手，重启全部电箱",
+     "erase": [
+      [
+       22,
+       13,
+       302,
+       43
+      ]
+     ],
+     "spans": [
+      [
+       "Clear tentacles, restart all boxes",
+       "#ffffff"
+      ]
+     ],
+     "x": 162,
+     "y": 28,
+     "size": 17,
+     "max": 296,
+     "align": "center",
+     "shadow": 110
+    }
+   ]
+  },
+  "Texture.B1_Tip": {
+   "size": [
+    324,
+    56
+   ],
+   "captions": [
+    {
+     "source": "搜集全部权限卡，进入大楼",
+     "erase": [
+      [
+       22,
+       13,
+       302,
+       43
+      ]
+     ],
+     "spans": [
+      [
+       "Get all the keycards, enter the building",
+       "#ffffff"
+      ]
+     ],
+     "x": 162,
+     "y": 28,
+     "size": 17,
+     "max": 296,
+     "align": "center",
+     "shadow": 110
+    }
+   ]
+  },
+  "Texture.B2_Tip": {
+   "size": [
+    324,
+    56
+   ],
+   "captions": [
+    {
+     "source": "开启数据传输，直至上传成功",
+     "erase": [
+      [
+       22,
+       13,
+       302,
+       43
+      ]
+     ],
+     "spans": [
+      [
+       "Keep the upload going until it finishes",
+       "#ffffff"
+      ]
+     ],
+     "x": 162,
+     "y": 28,
+     "size": 17,
+     "max": 296,
+     "align": "center",
+     "shadow": 110
+    }
+   ]
+  },
+  "Texture.C1_Tip": {
+   "size": [
+    324,
+    56
+   ],
+   "captions": [
+    {
+     "source": "沿途安放信标，摧毁工厂",
+     "erase": [
+      [
+       22,
+       13,
+       302,
+       43
+      ]
+     ],
+     "spans": [
+      [
+       "Place beacons and destroy the factory",
+       "#ffffff"
+      ]
+     ],
+     "x": 162,
+     "y": 28,
+     "size": 17,
+     "max": 296,
+     "align": "center",
+     "shadow": 110
+    }
+   ]
+  },
+  "Textures.BuyAreaBG": {
+   "size": [
+    1024,
+    1024
+   ],
+   "captions": [
+    {
+     "source": "购买区",
+     "erase": [
+      [
+       125,
+       216,
+       205,
+       242
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Zone",
+       "#e6e6e6"
+      ]
+     ],
+     "x": 127,
+     "y": 229,
+     "size": 21,
+     "max": 200
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       124,
+       269,
+       186,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#39aac5"
+      ]
+     ],
+     "x": 184,
+     "y": 283,
+     "size": 21,
+     "max": 58,
+     "align": "right"
+    },
+    {
+     "source": "左键单击图标 或者 按数字键 购买相应的物品",
+     "erase": [
+      [
+       371,
+       268,
+       842,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "( ",
+       "#39aac5"
+      ],
+      [
+       "Left-click an icon",
+       "#cdc641"
+      ],
+      [
+       " or ",
+       "#39aac5"
+      ],
+      [
+       "press a number key",
+       "#cdc641"
+      ],
+      [
+       " to buy the item )",
+       "#39aac5"
+      ]
+     ],
+     "x": 606,
+     "y": 283,
+     "size": 20,
+     "max": 500,
+     "align": "center"
+    },
+    {
+     "source": "攻击力升级",
+     "erase": [
+      [
+       180,
+       325,
+       330,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Attack Upgrade",
+       "#39aac5"
+      ]
+     ],
+     "x": 183,
+     "y": 340,
+     "size": 21,
+     "max": 160
+    },
+    {
+     "source": "购买当前背包主武器",
+     "erase": [
+      [
+       414,
+       325,
+       640,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Your Main Weapon",
+       "#39aac5"
+      ]
+     ],
+     "x": 418,
+     "y": 340,
+     "size": 21,
+     "max": 240
+    },
+    {
+     "source": "抽取主动技能",
+     "erase": [
+      [
+       730,
+       325,
+       886,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Random Skill",
+       "#39aac5"
+      ]
+     ],
+     "x": 812,
+     "y": 340,
+     "size": 21,
+     "max": 156,
+     "align": "center"
+    },
+    {
+     "source": "帮助信息：",
+     "erase": [
+      [
+       131,
+       632,
+       222,
+       654
+      ]
+     ],
+     "spans": [
+      [
+       "Help:",
+       "#31a1b4"
+      ]
+     ],
+     "x": 134,
+     "y": 643,
+     "size": 18,
+     "max": 80
+    },
+    {
+     "source": "1.攻击力升级，能大幅增加武器伤害。长按按键1快速消耗所有金钱升级攻击力。",
+     "erase": [
+      [
+       132,
+       662,
+       880,
+       684
+      ]
+     ],
+     "spans": [
+      [
+       "1. Attack Upgrade greatly raises weapon damage. ",
+       "#31a1b4"
+      ],
+      [
+       "Hold key 1",
+       "#e6ba41"
+      ],
+      [
+       " to spend all your money on it.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 673,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "2.购买当前背包主武器，购买后提供给自己或扔给队友使用。",
+     "erase": [
+      [
+       132,
+       686,
+       880,
+       708
+      ]
+     ],
+     "spans": [
+      [
+       "2. Buy your backpack's main weapon, then use it or drop it for a teammate.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 697,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "3.抽取主动技能：按F键触发，使用一次后消失。",
+     "erase": [
+      [
+       132,
+       710,
+       880,
+       732
+      ]
+     ],
+     "spans": [
+      [
+       "3. Draw an active skill: press F to use it. It is gone after one use.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 721,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "4.每个区域存在攻击力上限，达到当前区域上限后无法再次升级。",
+     "erase": [
+      [
+       132,
+       734,
+       880,
+       756
+      ]
+     ],
+     "spans": [
+      [
+       "4. Each zone has an attack cap. Once you reach it, you can't upgrade further.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 745,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       704,
+       782,
+       874,
+       809
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#deeaee"
+      ]
+     ],
+     "x": 788,
+     "y": 795,
+     "size": 19,
+     "max": 188,
+     "align": "center"
+    }
+   ]
+  },
+  "Textures.BuyAreaBG_Gray": {
+   "size": [
+    1024,
+    1024
+   ],
+   "captions": [
+    {
+     "source": "购买区",
+     "erase": [
+      [
+       125,
+       216,
+       205,
+       242
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Zone",
+       "#e6e6e6"
+      ]
+     ],
+     "x": 127,
+     "y": 229,
+     "size": 21,
+     "max": 200
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       124,
+       269,
+       186,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#39aac5"
+      ]
+     ],
+     "x": 184,
+     "y": 283,
+     "size": 21,
+     "max": 58,
+     "align": "right"
+    },
+    {
+     "source": "左键单击图标 或者 按数字键 购买相应的物品",
+     "erase": [
+      [
+       371,
+       268,
+       842,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "( ",
+       "#39aac5"
+      ],
+      [
+       "Left-click an icon",
+       "#cdc641"
+      ],
+      [
+       " or ",
+       "#39aac5"
+      ],
+      [
+       "press a number key",
+       "#cdc641"
+      ],
+      [
+       " to buy the item )",
+       "#39aac5"
+      ]
+     ],
+     "x": 606,
+     "y": 283,
+     "size": 20,
+     "max": 500,
+     "align": "center"
+    },
+    {
+     "source": "已达区域上限",
+     "erase": [
+      [
+       180,
+       325,
+       330,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Zone Limit Reached",
+       "#9caaac"
+      ]
+     ],
+     "x": 183,
+     "y": 340,
+     "size": 21,
+     "max": 160
+    },
+    {
+     "source": "购买当前背包主武器",
+     "erase": [
+      [
+       414,
+       325,
+       640,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Your Main Weapon",
+       "#39aac5"
+      ]
+     ],
+     "x": 418,
+     "y": 340,
+     "size": 21,
+     "max": 240
+    },
+    {
+     "source": "抽取主动技能",
+     "erase": [
+      [
+       730,
+       325,
+       886,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Random Skill",
+       "#39aac5"
+      ]
+     ],
+     "x": 812,
+     "y": 340,
+     "size": 21,
+     "max": 156,
+     "align": "center"
+    },
+    {
+     "source": "帮助信息：",
+     "erase": [
+      [
+       131,
+       632,
+       222,
+       654
+      ]
+     ],
+     "spans": [
+      [
+       "Help:",
+       "#31a1b4"
+      ]
+     ],
+     "x": 134,
+     "y": 643,
+     "size": 18,
+     "max": 80
+    },
+    {
+     "source": "1.攻击力升级，能大幅增加武器伤害。长按按键1快速消耗所有金钱升级攻击力。",
+     "erase": [
+      [
+       132,
+       662,
+       880,
+       684
+      ]
+     ],
+     "spans": [
+      [
+       "1. Attack Upgrade greatly raises weapon damage. ",
+       "#31a1b4"
+      ],
+      [
+       "Hold key 1",
+       "#e6ba41"
+      ],
+      [
+       " to spend all your money on it.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 673,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "2.购买当前背包主武器，购买后提供给自己或扔给队友使用。",
+     "erase": [
+      [
+       132,
+       686,
+       880,
+       708
+      ]
+     ],
+     "spans": [
+      [
+       "2. Buy your backpack's main weapon, then use it or drop it for a teammate.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 697,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "3.抽取主动技能：按F键触发，使用一次后消失。",
+     "erase": [
+      [
+       132,
+       710,
+       880,
+       732
+      ]
+     ],
+     "spans": [
+      [
+       "3. Draw an active skill: press F to use it. It is gone after one use.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 721,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "4.每个区域存在攻击力上限，达到当前区域上限后无法再次升级。",
+     "erase": [
+      [
+       132,
+       734,
+       880,
+       756
+      ]
+     ],
+     "spans": [
+      [
+       "4. Each zone has an attack cap. Once you reach it, you can't upgrade further.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 745,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       704,
+       782,
+       874,
+       809
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#deeaee"
+      ]
+     ],
+     "x": 788,
+     "y": 795,
+     "size": 19,
+     "max": 188,
+     "align": "center"
+    }
+   ]
+  }
+ },
+ "CookedPC/PVE/AD42_HUD.upk": {
+  "Textures.BuyAreaBG": {
+   "size": [
+    1024,
+    1024
+   ],
+   "captions": [
+    {
+     "source": "购买区",
+     "erase": [
+      [
+       125,
+       216,
+       205,
+       242
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Zone",
+       "#e6e6e6"
+      ]
+     ],
+     "x": 127,
+     "y": 229,
+     "size": 21,
+     "max": 200
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       124,
+       269,
+       186,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#39aac5"
+      ]
+     ],
+     "x": 184,
+     "y": 283,
+     "size": 21,
+     "max": 58,
+     "align": "right"
+    },
+    {
+     "source": "左键单击图标 或者 按数字键 购买相应的物品",
+     "erase": [
+      [
+       371,
+       268,
+       842,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "( ",
+       "#39aac5"
+      ],
+      [
+       "Left-click an icon",
+       "#cdc641"
+      ],
+      [
+       " or ",
+       "#39aac5"
+      ],
+      [
+       "press a number key",
+       "#cdc641"
+      ],
+      [
+       " to buy the item )",
+       "#39aac5"
+      ]
+     ],
+     "x": 606,
+     "y": 283,
+     "size": 20,
+     "max": 500,
+     "align": "center"
+    },
+    {
+     "source": "攻击力升级",
+     "erase": [
+      [
+       180,
+       325,
+       330,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Attack Upgrade",
+       "#39aac5"
+      ]
+     ],
+     "x": 183,
+     "y": 340,
+     "size": 21,
+     "max": 160
+    },
+    {
+     "source": "购买当前背包主武器",
+     "erase": [
+      [
+       414,
+       325,
+       640,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Your Main Weapon",
+       "#39aac5"
+      ]
+     ],
+     "x": 418,
+     "y": 340,
+     "size": 21,
+     "max": 240
+    },
+    {
+     "source": "抽取主动技能",
+     "erase": [
+      [
+       730,
+       325,
+       886,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Random Skill",
+       "#39aac5"
+      ]
+     ],
+     "x": 812,
+     "y": 340,
+     "size": 21,
+     "max": 156,
+     "align": "center"
+    },
+    {
+     "source": "帮助信息：",
+     "erase": [
+      [
+       131,
+       632,
+       222,
+       654
+      ]
+     ],
+     "spans": [
+      [
+       "Help:",
+       "#31a1b4"
+      ]
+     ],
+     "x": 134,
+     "y": 643,
+     "size": 18,
+     "max": 80
+    },
+    {
+     "source": "1.攻击力升级，能大幅增加武器伤害。长按按键1快速消耗所有金钱升级攻击力。",
+     "erase": [
+      [
+       132,
+       662,
+       880,
+       684
+      ]
+     ],
+     "spans": [
+      [
+       "1. Attack Upgrade greatly raises weapon damage. ",
+       "#31a1b4"
+      ],
+      [
+       "Hold key 1",
+       "#e6ba41"
+      ],
+      [
+       " to spend all your money on it.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 673,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "2.购买当前背包主武器，购买后提供给自己或扔给队友使用。",
+     "erase": [
+      [
+       132,
+       686,
+       880,
+       708
+      ]
+     ],
+     "spans": [
+      [
+       "2. Buy your backpack's main weapon, then use it or drop it for a teammate.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 697,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "3.抽取主动技能：按F键触发，使用一次后消失。",
+     "erase": [
+      [
+       132,
+       710,
+       880,
+       732
+      ]
+     ],
+     "spans": [
+      [
+       "3. Draw an active skill: press F to use it. It is gone after one use.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 721,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "4.每个区域存在攻击力上限，达到当前区域上限后无法再次升级。",
+     "erase": [
+      [
+       132,
+       734,
+       880,
+       756
+      ]
+     ],
+     "spans": [
+      [
+       "4. Each zone has an attack cap. Once you reach it, you can't upgrade further.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 745,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       704,
+       782,
+       874,
+       809
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#deeaee"
+      ]
+     ],
+     "x": 788,
+     "y": 795,
+     "size": 19,
+     "max": 188,
+     "align": "center"
+    }
+   ]
+  },
+  "Textures.BuyAreaBG_Gray": {
+   "size": [
+    1024,
+    1024
+   ],
+   "captions": [
+    {
+     "source": "购买区",
+     "erase": [
+      [
+       125,
+       216,
+       205,
+       242
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Zone",
+       "#e6e6e6"
+      ]
+     ],
+     "x": 127,
+     "y": 229,
+     "size": 21,
+     "max": 200
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       124,
+       269,
+       186,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#39aac5"
+      ]
+     ],
+     "x": 184,
+     "y": 283,
+     "size": 21,
+     "max": 58,
+     "align": "right"
+    },
+    {
+     "source": "左键单击图标 或者 按数字键 购买相应的物品",
+     "erase": [
+      [
+       371,
+       268,
+       842,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "( ",
+       "#39aac5"
+      ],
+      [
+       "Left-click an icon",
+       "#cdc641"
+      ],
+      [
+       " or ",
+       "#39aac5"
+      ],
+      [
+       "press a number key",
+       "#cdc641"
+      ],
+      [
+       " to buy the item )",
+       "#39aac5"
+      ]
+     ],
+     "x": 606,
+     "y": 283,
+     "size": 20,
+     "max": 500,
+     "align": "center"
+    },
+    {
+     "source": "已达区域上限",
+     "erase": [
+      [
+       180,
+       325,
+       330,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Zone Limit Reached",
+       "#9caaac"
+      ]
+     ],
+     "x": 183,
+     "y": 340,
+     "size": 21,
+     "max": 160
+    },
+    {
+     "source": "购买当前背包主武器",
+     "erase": [
+      [
+       414,
+       325,
+       640,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Your Main Weapon",
+       "#39aac5"
+      ]
+     ],
+     "x": 418,
+     "y": 340,
+     "size": 21,
+     "max": 240
+    },
+    {
+     "source": "抽取主动技能",
+     "erase": [
+      [
+       730,
+       325,
+       886,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Random Skill",
+       "#39aac5"
+      ]
+     ],
+     "x": 812,
+     "y": 340,
+     "size": 21,
+     "max": 156,
+     "align": "center"
+    },
+    {
+     "source": "帮助信息：",
+     "erase": [
+      [
+       131,
+       632,
+       222,
+       654
+      ]
+     ],
+     "spans": [
+      [
+       "Help:",
+       "#31a1b4"
+      ]
+     ],
+     "x": 134,
+     "y": 643,
+     "size": 18,
+     "max": 80
+    },
+    {
+     "source": "1.攻击力升级，能大幅增加武器伤害。长按按键1快速消耗所有金钱升级攻击力。",
+     "erase": [
+      [
+       132,
+       662,
+       880,
+       684
+      ]
+     ],
+     "spans": [
+      [
+       "1. Attack Upgrade greatly raises weapon damage. ",
+       "#31a1b4"
+      ],
+      [
+       "Hold key 1",
+       "#e6ba41"
+      ],
+      [
+       " to spend all your money on it.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 673,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "2.购买当前背包主武器，购买后提供给自己或扔给队友使用。",
+     "erase": [
+      [
+       132,
+       686,
+       880,
+       708
+      ]
+     ],
+     "spans": [
+      [
+       "2. Buy your backpack's main weapon, then use it or drop it for a teammate.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 697,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "3.抽取主动技能：按F键触发，使用一次后消失。",
+     "erase": [
+      [
+       132,
+       710,
+       880,
+       732
+      ]
+     ],
+     "spans": [
+      [
+       "3. Draw an active skill: press F to use it. It is gone after one use.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 721,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "4.每个区域存在攻击力上限，达到当前区域上限后无法再次升级。",
+     "erase": [
+      [
+       132,
+       734,
+       880,
+       756
+      ]
+     ],
+     "spans": [
+      [
+       "4. Each zone has an attack cap. Once you reach it, you can't upgrade further.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 745,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       704,
+       782,
+       874,
+       809
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#deeaee"
+      ]
+     ],
+     "x": 788,
+     "y": 795,
+     "size": 19,
+     "max": 188,
+     "align": "center"
+    }
+   ]
+  }
+ },
+ "CookedPC/PVE/ADHUD.upk": {
+  "Textures.BuyAreaBG": {
+   "size": [
+    1024,
+    1024
+   ],
+   "captions": [
+    {
+     "source": "购买区",
+     "erase": [
+      [
+       125,
+       216,
+       205,
+       242
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Zone",
+       "#e6e6e6"
+      ]
+     ],
+     "x": 127,
+     "y": 229,
+     "size": 21,
+     "max": 200
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       124,
+       269,
+       186,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#39aac5"
+      ]
+     ],
+     "x": 184,
+     "y": 283,
+     "size": 21,
+     "max": 58,
+     "align": "right"
+    },
+    {
+     "source": "左键单击图标 或者 按数字键 购买相应的物品",
+     "erase": [
+      [
+       371,
+       268,
+       842,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "( ",
+       "#39aac5"
+      ],
+      [
+       "Left-click an icon",
+       "#cdc641"
+      ],
+      [
+       " or ",
+       "#39aac5"
+      ],
+      [
+       "press a number key",
+       "#cdc641"
+      ],
+      [
+       " to buy the item )",
+       "#39aac5"
+      ]
+     ],
+     "x": 606,
+     "y": 283,
+     "size": 20,
+     "max": 500,
+     "align": "center"
+    },
+    {
+     "source": "攻击力升级",
+     "erase": [
+      [
+       180,
+       325,
+       330,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Attack Upgrade",
+       "#39aac5"
+      ]
+     ],
+     "x": 183,
+     "y": 340,
+     "size": 21,
+     "max": 160
+    },
+    {
+     "source": "购买当前背包主武器",
+     "erase": [
+      [
+       414,
+       325,
+       640,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Your Main Weapon",
+       "#39aac5"
+      ]
+     ],
+     "x": 418,
+     "y": 340,
+     "size": 21,
+     "max": 240
+    },
+    {
+     "source": "抽取主动技能",
+     "erase": [
+      [
+       730,
+       325,
+       886,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Random Skill",
+       "#39aac5"
+      ]
+     ],
+     "x": 812,
+     "y": 340,
+     "size": 21,
+     "max": 156,
+     "align": "center"
+    },
+    {
+     "source": "帮助信息：",
+     "erase": [
+      [
+       131,
+       632,
+       222,
+       654
+      ]
+     ],
+     "spans": [
+      [
+       "Help:",
+       "#31a1b4"
+      ]
+     ],
+     "x": 134,
+     "y": 643,
+     "size": 18,
+     "max": 80
+    },
+    {
+     "source": "1.攻击力升级，能大幅增加武器伤害。长按按键1快速消耗所有金钱升级攻击力。",
+     "erase": [
+      [
+       132,
+       661,
+       880,
+       683
+      ]
+     ],
+     "spans": [
+      [
+       "1. Attack Upgrade greatly raises weapon damage. ",
+       "#31a1b4"
+      ],
+      [
+       "Hold key 1",
+       "#e6ba41"
+      ],
+      [
+       " to spend all your money on it.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 672,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "2.购买当前背包主武器，购买后提供给自己或扔给队友使用。",
+     "erase": [
+      [
+       132,
+       687,
+       880,
+       709
+      ]
+     ],
+     "spans": [
+      [
+       "2. Buy your backpack's main weapon, then use it or drop it for a teammate.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 698,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "3.抽取主动技能：按F键触发，使用一次后消失。",
+     "erase": [
+      [
+       132,
+       713,
+       880,
+       735
+      ]
+     ],
+     "spans": [
+      [
+       "3. Draw an active skill: press F to use it. It is gone after one use.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 136,
+     "y": 724,
+     "size": 17,
+     "max": 740
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       704,
+       768,
+       874,
+       795
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#deeaee"
+      ]
+     ],
+     "x": 788,
+     "y": 781,
+     "size": 19,
+     "max": 188,
+     "align": "center"
+    }
+   ]
+  },
+  "Textures.NewUIBuyAreaBG": {
+   "size": [
+    1024,
+    1024
+   ],
+   "captions": [
+    {
+     "source": "购买区",
+     "erase": [
+      [
+       122,
+       212,
+       212,
+       243
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Zone",
+       "#ffffff"
+      ]
+     ],
+     "x": 125,
+     "y": 228,
+     "size": 23,
+     "max": 200,
+     "bold": true
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       128,
+       271,
+       181,
+       295
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 180,
+     "y": 283,
+     "size": 19,
+     "max": 52,
+     "align": "right",
+     "bold": true
+    },
+    {
+     "source": "左键单击图标或者按数字键购买相应的物品",
+     "erase": [
+      [
+       495,
+       270,
+       901,
+       295
+      ]
+     ],
+     "spans": [
+      [
+       "(",
+       "#9cd6ff"
+      ],
+      [
+       "Left-click an icon",
+       "#ffd600"
+      ],
+      [
+       " or ",
+       "#9cd6ff"
+      ],
+      [
+       "press a number key",
+       "#ffd600"
+      ],
+      [
+       " to buy)",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 898,
+     "y": 283,
+     "size": 18,
+     "max": 520,
+     "align": "right",
+     "bold": true
+    },
+    {
+     "source": "攻击力提升",
+     "erase": [
+      [
+       187,
+       330,
+       348,
+       359
+      ]
+     ],
+     "spans": [
+      [
+       "Attack Upgrade",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 190,
+     "y": 345,
+     "size": 21,
+     "max": 155,
+     "bold": true
+    },
+    {
+     "source": "购买当前背包主武器",
+     "erase": [
+      [
+       419,
+       330,
+       664,
+       359
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Your Main Weapon",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 422,
+     "y": 345,
+     "size": 21,
+     "max": 244,
+     "bold": true
+    },
+    {
+     "source": "抽取主动技能",
+     "erase": [
+      [
+       736,
+       330,
+       889,
+       359
+      ]
+     ],
+     "spans": [
+      [
+       "Random Skill",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 812,
+     "y": 345,
+     "size": 21,
+     "max": 152,
+     "align": "center",
+     "bold": true
+    },
+    {
+     "source": "帮助信息：",
+     "erase": [
+      [
+       127,
+       635,
+       224,
+       657
+      ]
+     ],
+     "spans": [
+      [
+       "Help:",
+       "#a4daff"
+      ]
+     ],
+     "x": 129,
+     "y": 646,
+     "size": 18,
+     "max": 90,
+     "bold": true
+    },
+    {
+     "source": "1.攻击力升级……长按按键1快速消耗所有金钱升级攻击力。",
+     "erase": [
+      [
+       146,
+       662,
+       890,
+       686
+      ]
+     ],
+     "spans": [
+      [
+       "1. Attack Upgrade greatly raises weapon damage. ",
+       "#a4daff"
+      ],
+      [
+       "Hold key 1",
+       "#ffd600"
+      ],
+      [
+       " to spend all your money on it.",
+       "#a4daff"
+      ]
+     ],
+     "x": 150,
+     "y": 674,
+     "size": 18,
+     "max": 736
+    },
+    {
+     "source": "2.购买当前背包主武器，购买后提供给自己或扔给队友使用。",
+     "erase": [
+      [
+       146,
+       691,
+       890,
+       715
+      ]
+     ],
+     "spans": [
+      [
+       "2. Buy your backpack's main weapon, then use it or drop it for a teammate.",
+       "#a4daff"
+      ]
+     ],
+     "x": 150,
+     "y": 703,
+     "size": 18,
+     "max": 736
+    },
+    {
+     "source": "3.抽取主动技能：按F键触发，使用一次后消失。",
+     "erase": [
+      [
+       146,
+       721,
+       890,
+       745
+      ]
+     ],
+     "spans": [
+      [
+       "3. Draw an active skill: press F to use it. It is gone after one use.",
+       "#a4daff"
+      ]
+     ],
+     "x": 150,
+     "y": 733,
+     "size": 18,
+     "max": 736
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       428,
+       763,
+       616,
+       789
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#ffd600"
+      ]
+     ],
+     "x": 521,
+     "y": 776,
+     "size": 19,
+     "max": 230,
+     "align": "center",
+     "bold": true
+    }
+   ]
+  },
+  "Textures.NewUIBuyAreaBG_AD4": {
+   "size": [
+    1024,
+    1024
+   ],
+   "captions": [
+    {
+     "source": "购买区",
+     "erase": [
+      [
+       122,
+       212,
+       212,
+       243
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Zone",
+       "#ffffff"
+      ]
+     ],
+     "x": 125,
+     "y": 228,
+     "size": 23,
+     "max": 200,
+     "bold": true
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       128,
+       271,
+       181,
+       295
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 180,
+     "y": 283,
+     "size": 19,
+     "max": 52,
+     "align": "right",
+     "bold": true
+    },
+    {
+     "source": "左键单击图标或者按数字键购买相应的物品",
+     "erase": [
+      [
+       495,
+       270,
+       901,
+       295
+      ]
+     ],
+     "spans": [
+      [
+       "(",
+       "#9cd6ff"
+      ],
+      [
+       "Left-click an icon",
+       "#ffd600"
+      ],
+      [
+       " or ",
+       "#9cd6ff"
+      ],
+      [
+       "press a number key",
+       "#ffd600"
+      ],
+      [
+       " to buy)",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 898,
+     "y": 283,
+     "size": 18,
+     "max": 520,
+     "align": "right",
+     "bold": true
+    },
+    {
+     "source": "攻击力提升",
+     "erase": [
+      [
+       187,
+       330,
+       348,
+       359
+      ]
+     ],
+     "spans": [
+      [
+       "Attack Upgrade",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 190,
+     "y": 345,
+     "size": 21,
+     "max": 155,
+     "bold": true
+    },
+    {
+     "source": "购买当前背包主武器",
+     "erase": [
+      [
+       419,
+       330,
+       664,
+       359
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Your Main Weapon",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 422,
+     "y": 345,
+     "size": 21,
+     "max": 244,
+     "bold": true
+    },
+    {
+     "source": "抽取主动技能",
+     "erase": [
+      [
+       736,
+       330,
+       889,
+       359
+      ]
+     ],
+     "spans": [
+      [
+       "Random Skill",
+       "#9cd6ff"
+      ]
+     ],
+     "x": 812,
+     "y": 345,
+     "size": 21,
+     "max": 152,
+     "align": "center",
+     "bold": true
+    },
+    {
+     "source": "帮助信息：",
+     "erase": [
+      [
+       127,
+       635,
+       224,
+       657
+      ]
+     ],
+     "spans": [
+      [
+       "Help:",
+       "#a4daff"
+      ]
+     ],
+     "x": 129,
+     "y": 646,
+     "size": 18,
+     "max": 90,
+     "bold": true
+    },
+    {
+     "source": "1.攻击力升级……长按按键1快速消耗所有金钱升级攻击力。",
+     "erase": [
+      [
+       146,
+       662,
+       890,
+       686
+      ]
+     ],
+     "spans": [
+      [
+       "1. Attack Upgrade greatly raises weapon damage. ",
+       "#a4daff"
+      ],
+      [
+       "Hold key 1",
+       "#ffd600"
+      ],
+      [
+       " to spend all your money on it.",
+       "#a4daff"
+      ]
+     ],
+     "x": 150,
+     "y": 674,
+     "size": 18,
+     "max": 736
+    },
+    {
+     "source": "2.购买当前背包主武器，购买后提供给自己或扔给队友使用。",
+     "erase": [
+      [
+       146,
+       691,
+       890,
+       715
+      ]
+     ],
+     "spans": [
+      [
+       "2. Buy your backpack's main weapon, then use it or drop it for a teammate.",
+       "#a4daff"
+      ]
+     ],
+     "x": 150,
+     "y": 703,
+     "size": 18,
+     "max": 736
+    },
+    {
+     "source": "3.抽取主动技能：按F键触发，使用一次后消失。",
+     "erase": [
+      [
+       146,
+       721,
+       890,
+       745
+      ]
+     ],
+     "spans": [
+      [
+       "3. Draw an active skill: press F to use it. It is gone after one use.",
+       "#a4daff"
+      ]
+     ],
+     "x": 150,
+     "y": 733,
+     "size": 18,
+     "max": 736
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       428,
+       763,
+       616,
+       789
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#ffd600"
+      ]
+     ],
+     "x": 521,
+     "y": 776,
+     "size": 19,
+     "max": 230,
+     "align": "center",
+     "bold": true
+    }
+   ]
+  },
+  "Textures.Bubble": {
+   "size": [
+    280,
+    240
+   ],
+   "captions": [
+    {
+     "source": "提示第一行",
+     "erase": [
+      [
+       19,
+       88,
+       264,
+       136
+      ]
+     ],
+     "spans": [
+      [
+       "Hold key 1",
+       "#d6ad45"
+      ],
+      [
+       " to spend all your money at once",
+       "#c9e0e2"
+      ]
+     ],
+     "x": 22,
+     "y": 100,
+     "size": 13,
+     "max": 240,
+     "bold": false
+    },
+    {
+     "source": "提示第二行",
+     "erase": [],
+     "spans": [
+      [
+       "and quickly raise your attack %.",
+       "#c9e0e2"
+      ]
+     ],
+     "x": 22,
+     "y": 122,
+     "size": 13,
+     "max": 240,
+     "bold": false
+    }
+   ]
+  },
+  "Textures.NewUIBubble": {
+   "size": [
+    280,
+    240
+   ],
+   "captions": [
+    {
+     "source": "提示第一行",
+     "erase": [
+      [
+       16,
+       86,
+       268,
+       136
+      ]
+     ],
+     "spans": [
+      [
+       "Hold key 1",
+       "#ffd600"
+      ],
+      [
+       " to spend all your money",
+       "#ffffff"
+      ]
+     ],
+     "x": 140,
+     "y": 99,
+     "size": 14,
+     "max": 244,
+     "bold": true,
+     "align": "center"
+    },
+    {
+     "source": "提示第二行",
+     "erase": [],
+     "spans": [
+      [
+       "and quickly raise your attack %.",
+       "#ffffff"
+      ]
+     ],
+     "x": 140,
+     "y": 122,
+     "size": 14,
+     "max": 244,
+     "bold": true,
+     "align": "center"
+    }
+   ]
+  },
+  "Textures.NewUIBubble_AD4": {
+   "size": [
+    280,
+    240
+   ],
+   "captions": [
+    {
+     "source": "提示第一行",
+     "erase": [
+      [
+       20,
+       86,
+       262,
+       136
+      ]
+     ],
+     "spans": [
+      [
+       "Press key 1",
+       "#ffd600"
+      ],
+      [
+       " to spend all your money",
+       "#ffffff"
+      ]
+     ],
+     "x": 140,
+     "y": 99,
+     "size": 14,
+     "max": 240,
+     "bold": true,
+     "align": "center"
+    },
+    {
+     "source": "提示第二行",
+     "erase": [],
+     "spans": [
+      [
+       "and quickly raise your attack %.",
+       "#ffffff"
+      ]
+     ],
+     "x": 140,
+     "y": 122,
+     "size": 14,
+     "max": 240,
+     "bold": true,
+     "align": "center"
+    }
+   ]
+  },
+  "Textures.NewUIBubble3_AD4": {
+   "size": [
+    280,
+    240
+   ],
+   "captions": [
+    {
+     "source": "提示第一行",
+     "erase": [
+      [
+       18,
+       86,
+       264,
+       136
+      ]
+     ],
+     "spans": [
+      [
+       "Press key 3",
+       "#ffd600"
+      ],
+      [
+       " to draw an active skill,",
+       "#ffffff"
+      ]
+     ],
+     "x": 140,
+     "y": 99,
+     "size": 14,
+     "max": 240,
+     "bold": true,
+     "align": "center"
+    },
+    {
+     "source": "提示第二行",
+     "erase": [],
+     "spans": [
+      [
+       "then ",
+       "#ffffff"
+      ],
+      [
+       "F",
+       "#ffd600"
+      ],
+      [
+       " to use it.",
+       "#ffffff"
+      ]
+     ],
+     "x": 140,
+     "y": 122,
+     "size": 14,
+     "max": 240,
+     "bold": true,
+     "align": "center"
+    }
+   ]
+  },
+  "Textures.PVE_Avatar_Base_BG": {
+   "size": [
+    512,
+    128
+   ],
+   "captions": [
+    {
+     "source": "攻击力",
+     "erase": [
+      [
+       105,
+       47,
+       152,
+       66
+      ]
+     ],
+     "spans": [
+      [
+       "ATK",
+       "#d5d6d5"
+      ]
+     ],
+     "x": 150,
+     "y": 56,
+     "size": 16,
+     "max": 44,
+     "align": "right",
+     "bold": true
+    }
+   ]
+  },
+  "Textures.PVE_LevelBG": {
+   "size": [
+    512,
+    128
+   ],
+   "captions": [
+    {
+     "source": "经验",
+     "erase": [
+      [
+       103,
+       105,
+       135,
+       123
+      ]
+     ],
+     "spans": [
+      [
+       "EXP",
+       "#d5d6d5"
+      ]
+     ],
+     "x": 119,
+     "y": 114,
+     "size": 14,
+     "max": 30,
+     "align": "center"
+    }
+   ]
+  }
+ },
+ "CookedPC/PVE/AD21_HUD.upk": {
+  "UIScene.BuyAreaBG": {
+   "size": [
+    1024,
+    1024
+   ],
+   "captions": [
+    {
+     "source": "升级区",
+     "erase": [
+      [
+       125,
+       216,
+       205,
+       242
+      ]
+     ],
+     "spans": [
+      [
+       "Upgrade Zone",
+       "#e6e6e6"
+      ]
+     ],
+     "x": 127,
+     "y": 229,
+     "size": 21,
+     "max": 200
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       124,
+       269,
+       186,
+       297
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#39aac5"
+      ]
+     ],
+     "x": 184,
+     "y": 283,
+     "size": 21,
+     "max": 58,
+     "align": "right"
+    },
+    {
+     "source": "左键单击图标或者按数字键购买相应的升级",
+     "erase": [
+      [
+       371,
+       270,
+       780,
+       295
+      ]
+     ],
+     "spans": [
+      [
+       "(Left-click an icon or press a number key to buy an upgrade)",
+       "#39aac5"
+      ]
+     ],
+     "x": 574,
+     "y": 282,
+     "size": 19,
+     "max": 480,
+     "align": "center"
+    },
+    {
+     "source": "提升攻击力",
+     "erase": [
+      [
+       182,
+       326,
+       340,
+       353
+      ]
+     ],
+     "spans": [
+      [
+       "Raise Attack",
+       "#39aac5"
+      ]
+     ],
+     "x": 185,
+     "y": 340,
+     "size": 21,
+     "max": 158
+    },
+    {
+     "source": "提升生命值",
+     "erase": [
+      [
+       458,
+       328,
+       612,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Raise Health",
+       "#39aac5"
+      ]
+     ],
+     "x": 461,
+     "y": 342,
+     "size": 21,
+     "max": 155
+    },
+    {
+     "source": "提升移动力",
+     "erase": [
+      [
+       734,
+       328,
+       890,
+       355
+      ]
+     ],
+     "spans": [
+      [
+       "Raise Speed",
+       "#39aac5"
+      ]
+     ],
+     "x": 737,
+     "y": 342,
+     "size": 21,
+     "max": 150
+    },
+    {
+     "source": "帮助信息：",
+     "erase": [
+      [
+       131,
+       632,
+       222,
+       654
+      ]
+     ],
+     "spans": [
+      [
+       "Help:",
+       "#31a1b4"
+      ]
+     ],
+     "x": 134,
+     "y": 643,
+     "size": 18,
+     "max": 80
+    },
+    {
+     "source": "攻击力帮助",
+     "erase": [
+      [
+       134,
+       665,
+       880,
+       685
+      ]
+     ],
+     "spans": [
+      [
+       "1. Raising attack adds damage; at ",
+       "#31a1b4"
+      ],
+      [
+       "attack level 3",
+       "#e6ba41"
+      ],
+      [
+       " you get the 3rd heavy hit; at ",
+       "#31a1b4"
+      ],
+      [
+       "level 4",
+       "#e6ba41"
+      ],
+      [
+       ", stronger charged attacks.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 137,
+     "y": 675,
+     "size": 16,
+     "max": 740
+    },
+    {
+     "source": "生命值帮助",
+     "erase": [
+      [
+       134,
+       685,
+       880,
+       705
+      ]
+     ],
+     "spans": [
+      [
+       "2. Raising health increases your maximum HP.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 137,
+     "y": 695,
+     "size": 16,
+     "max": 740
+    },
+    {
+     "source": "移动力帮助",
+     "erase": [
+      [
+       134,
+       705,
+       880,
+       725
+      ]
+     ],
+     "spans": [
+      [
+       "3. Raising speed makes you move faster and ",
+       "#31a1b4"
+      ],
+      [
+       "lowers",
+       "#e6ba41"
+      ],
+      [
+       " the energy used by fast movement.",
+       "#31a1b4"
+      ]
+     ],
+     "x": 137,
+     "y": 715,
+     "size": 16,
+     "max": 740
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       704,
+       768,
+       874,
+       795
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#deeaee"
+      ]
+     ],
+     "x": 788,
+     "y": 781,
+     "size": 19,
+     "max": 188,
+     "align": "center"
+    }
+   ]
+  }
+ },
+ "CookedPC/PVE/ChallengeHUD.upk": {
+  ".BuyBG": {
+   "size": [
+    1016,
+    604
+   ],
+   "captions": [
+    {
+     "source": "购买区",
+     "erase": [
+      [
+       98,
+       13,
+       185,
+       40
+      ]
+     ],
+     "spans": [
+      [
+       "Buy Zone",
+       "#e6e6e6"
+      ]
+     ],
+     "x": 101,
+     "y": 26,
+     "size": 22,
+     "max": 110
+    },
+    {
+     "source": "现金：",
+     "erase": [
+      [
+       26,
+       54,
+       88,
+       82
+      ]
+     ],
+     "spans": [
+      [
+       "Cash:",
+       "#39aac5"
+      ]
+     ],
+     "x": 86,
+     "y": 68,
+     "size": 21,
+     "max": 60,
+     "align": "right"
+    },
+    {
+     "source": "左键单击图标或者按数字键购买相应的物品",
+     "erase": [
+      [
+       212,
+       56,
+       592,
+       81
+      ]
+     ],
+     "spans": [
+      [
+       "( ",
+       "#39aac5"
+      ],
+      [
+       "Left-click an icon",
+       "#cdc641"
+      ],
+      [
+       " or ",
+       "#39aac5"
+      ],
+      [
+       "press a number key",
+       "#cdc641"
+      ],
+      [
+       " to buy )",
+       "#39aac5"
+      ]
+     ],
+     "x": 216,
+     "y": 68,
+     "size": 18,
+     "max": 420
+    },
+    {
+     "source": "帮助信息",
+     "erase": [
+      [
+       37,
+       500,
+       120,
+       518
+      ]
+     ],
+     "spans": [
+      [
+       "Help",
+       "#31a1b4"
+      ]
+     ],
+     "x": 39,
+     "y": 509,
+     "size": 17,
+     "max": 90
+    },
+    {
+     "source": "1.鼠标悬浮在buff图标上可查看buff介绍",
+     "erase": [
+      [
+       36,
+       520,
+       345,
+       539
+      ]
+     ],
+     "spans": [
+      [
+       "1. Hover over a buff icon to read about it",
+       "#31a1b4"
+      ]
+     ],
+     "x": 39,
+     "y": 529,
+     "size": 17,
+     "max": 360
+    },
+    {
+     "source": "2.购买武器后，背包的武器将被扔到地下",
+     "erase": [
+      [
+       36,
+       540,
+       345,
+       559
+      ]
+     ],
+     "spans": [
+      [
+       "2. Buying a weapon drops your backpack weapon",
+       "#31a1b4"
+      ]
+     ],
+     "x": 39,
+     "y": 549,
+     "size": 17,
+     "max": 360
+    },
+    {
+     "source": "按 E 或者 Esc 关闭",
+     "erase": [
+      [
+       788,
+       561,
+       978,
+       589
+      ]
+     ],
+     "spans": [
+      [
+       "Press E or Esc to close",
+       "#ffffff"
+      ]
+     ],
+     "x": 884,
+     "y": 575,
+     "size": 19,
+     "max": 200,
+     "align": "center"
+    }
+   ]
+  }
+ }
+}
