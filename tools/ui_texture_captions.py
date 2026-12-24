@@ -15,6 +15,7 @@ Oodle texture needs the game's Oodle library; without them the texture is left a
 rest of the UI install goes on.
 """
 import hashlib
+import math
 from pathlib import Path
 
 import nzqq_tr as tr
@@ -59,22 +60,35 @@ def repaint(rgba, w, h, spec):
     except ImportError as e:
         raise Unavailable("Pillow is not installed") from e
     l, t, r, b = spec["box"]
-    if not (0 < l < r < w and 0 <= t < b <= h):
+    clear = spec.get("clear", False)
+    inside = 0 <= l < r <= w if clear else 0 < l < r < w
+    if not (inside and 0 <= t < b <= h):
         raise ValueError("caption box outside the texture")
     source = Image.frombytes("RGBA", (w, h), bytes(rgba))
     image = source.copy()
     pixels = source.load()
     draw = ImageDraw.Draw(image)
-    for y in range(t, b):
-        left, right = pixels[l - 1, y], pixels[r, y]
+    slant = spec.get("slant", 0)          # pixels the painted lettering rises per pixel to the right
+    rise = slant * (r - l)
+    if clear:
+        image.paste((0, 0, 0, 0), (l, t, r, b))
+    else:
         span = r - l + 1
         for x in range(l, r):
             k = x - l + 1
-            draw.point((x, y), tuple(round((p * (span - k) + q * k) / span) for p, q in zip(left, right)))
+            up = slant * (x - l)
+            # rows run along the slant: between the pixel left of the box and the one right of it
+            for y in range(max(t, round(t + rise - up)), min(b, round(b - up))):
+                left = pixels[l - 1, min(h - 1, round(y + up))]
+                right = pixels[r, max(0, round(y + up - rise))]
+                draw.point((x, y), tuple(round((p * (span - k) + q * k) / span) for p, q in zip(left, right)))
     crop = source.crop(tuple(spec.get("glyphs", spec["box"]))).tobytes()
     glyphs = sorted((tuple(crop[i:i + 4]) for i in range(0, len(crop), 4)), key=lambda p: sum(p[:3]) * p[3])
     colour = glyphs[len(glyphs) * 99 // 100]
     label = spec["english"]
+    if clear or slant or "squeeze" in spec:
+        _place(image, spec, label, colour)
+        return image.tobytes()
     room = r - l - 2 * spec.get("margin", 8)
     for size in range(spec["font_size"], 7, -1):
         font = _font(size)
@@ -96,6 +110,38 @@ def repaint(rgba, w, h, spec):
     ImageDraw.Draw(text).text((x, y), label, font=font, fill=colour)
     image.alpha_composite(text.crop((l, t, r, b)), (l, t))
     return image.tobytes()
+
+
+def _place(image, spec, label, colour):
+    """Draw a label that the game stretches or that sits on a slant.
+
+    "squeeze" is the width factor applied in texture pixels (the movie scales the texture unevenly, so
+    this keeps the letters' shape on screen), "slant" turns the label, "outline" adds a dark edge."""
+    from PIL import Image, ImageDraw
+
+    l, t, r, b = spec["box"]
+    slant, squeeze, edge = spec.get("slant", 0), spec.get("squeeze", 1), spec.get("outline", 0)
+    room_w = r - l - 2 * spec.get("margin", 2)
+    room_h = b - t - slant * (r - l)
+    probe = ImageDraw.Draw(image)
+    for size in range(spec["font_size"], 7, -1):
+        font = _font(size)
+        x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge)
+        if (x1 - x0) * squeeze <= room_w and y1 - y0 <= room_h:
+            break
+    else:
+        raise ValueError("caption does not fit: " + label)
+    ink = Image.new("RGBA", (x1 - x0, y1 - y0), colour[:3] + (0,))
+    ImageDraw.Draw(ink).text((-x0, -y0), label, font=font, fill=colour, stroke_width=edge,
+                             stroke_fill=(25, 22, 45, colour[3]))
+    ink = ink.resize((max(1, round(ink.width * squeeze)), ink.height), Image.LANCZOS)
+    if slant:
+        ink = ink.rotate(math.degrees(math.atan(slant)), Image.BICUBIC, expand=True)
+    x = l + (spec.get("margin", 2) if spec.get("align") == "left" else (r - l - ink.width) // 2)
+    y = t + (b - t - ink.height) // 2
+    layer = Image.new("RGBA", image.size, (0, 0, 0, 0))
+    layer.paste(ink, (x, y))
+    image.alpha_composite(layer.crop((l, t, r, b)), (l, t))
 
 
 def _blocks(raw, w, h, fmt, rgba, box):

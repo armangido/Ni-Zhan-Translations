@@ -2,6 +2,7 @@
 import json
 import struct
 import sys
+import textwrap
 import unittest
 from pathlib import Path
 
@@ -130,6 +131,26 @@ class StaticTextTests(unittest.TestCase):
                 # 20 px font: the English fits the new field with room to spare
                 self.assertLessEqual(label_width.width_units(row["english"]) * 20 / 100, row["width"] * 0.85)
                 self.assertTrue(60 <= row["width"] <= 200)
+
+
+class ParagraphTests(unittest.TestCase):
+    def test_mode_descriptions_wrap_from_the_drawn_left_edge(self):
+        rows = ui_install.static_text_overrides()["ModeGuide"]
+        self.assertEqual(len(rows), 3)
+        for key, row in rows.items():
+            with self.subTest(source=row["source"]):
+                glyphs = [int(g) for g in key.split()]
+                self.assertEqual(len(glyphs), len(row["source"]))
+                self.assertTrue(row["english"].isascii())
+                # 18 px bold SimHei is 9 px a letter: whole words still fit the four lines
+                self.assertLessEqual(len(textwrap.wrap(row["english"], row["width"] // 9)), row["lines"])
+                data = movie((11, static_text(358, glyphs)))
+                new, ed = gfx_writer.edit_movie(data, ui_install.make_translate({}).for_movie("ModeGuide"))
+                rect, text = fields(new)[358]
+                self.assertEqual(text, row["english"])
+                self.assertEqual(rect[1] - rect[0], row["width"] * 20 + 80)
+                self.assertGreaterEqual(rect[3] - rect[2], row["lines"] * 360)
+                self.assertEqual(len(ed.done), 1)
 
 
 class SettingsWordingTests(unittest.TestCase):
