@@ -135,7 +135,9 @@ class QuickMenuTests(unittest.TestCase):
 
     def test_installer_runs_it_for_the_new_lobby_package(self):
         self.assertEqual(quick.PATHS, ("CookedPC/UI/TGUI_Movies_NewUI.upk",))
-        self.assertIn("quick_game_gfx.patch_package", (ROOT / "tools/ui_install.py").read_text("utf-8"))
+        source = (ROOT / "tools/ui_install.py").read_text("utf-8")
+        self.assertIn("quick_game_gfx.shrink_package", source)
+        self.assertIn("quick_game_gfx.patch_package", source)
 
 
 if __name__ == "__main__":

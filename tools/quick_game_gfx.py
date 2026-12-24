@@ -138,10 +138,14 @@ def shrink_text(movie):
     return bytes(out), count
 
 
-def patch_movie(movie, length=BODY_LENGTH, hashes=None, fields=TEXT_FIELDS):
+def shrink_movie(movie, fields=TEXT_FIELDS):
     movie, count = shrink_text(movie)
     if count != fields:
         raise ValueError("expected %d Quick menu text fields, found %d" % (fields, count))
+    return movie
+
+
+def patch_movie(movie, length=BODY_LENGTH, hashes=None):
     path = cl.action_tag(movie, [FUNCTION])
     _code, _hdr, start, stop, _long = path[-1]
     return cl.replace_actions(movie, path, patch_actions(movie[start:stop], length, hashes))
@@ -151,12 +155,12 @@ def movies(raw):
     return cl.movies(raw, EXPORT)
 
 
-def patch_package(raw):
+def _rewrite(raw, change):
     candidates = list(movies(raw))
     if len(candidates) != 1:
         raise ValueError("expected one v155 Quick menu movie")
     export, payload, length, start, count = candidates[0]
-    updated = patch_movie(payload[start:start + count])
+    updated = change(payload[start:start + count])
     value = struct.pack("<iii", len(updated) + 4, 0, len(updated))
     data = payload[:length] + value + updated + payload[start + count:]
     output = upk_protected.rebuild(raw, {export: data})
@@ -164,3 +168,12 @@ def patch_package(raw):
     if len(recovered) != 1 or recovered[0][1] != data:
         raise ValueError("Quick menu movie failed package read-back")
     return output
+
+
+def shrink_package(raw):
+    """Run before the glossary pass, whose read-back expects its own English HTML unchanged."""
+    return _rewrite(raw, shrink_movie)
+
+
+def patch_package(raw):
+    return _rewrite(raw, patch_movie)

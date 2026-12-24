@@ -93,6 +93,7 @@ class CreateRoomTests(unittest.TestCase):
                 patch.object(ui_install.help_menu_gfx, "patch_package", lambda raw: (raw, [])), \
                 patch.object(ui_install.channel_list_gfx, "patch_package", lambda raw: raw), \
                 patch.object(ui_install.quick_game_gfx, "patch_package", lambda raw: raw), \
+                patch.object(ui_install.quick_game_gfx, "shrink_package", lambda raw: raw), \
                 patch.object(ui_install.room_settings_gfx, "patch_package", lambda raw: raw), \
                 patch.object(ui_install.ui_texture_captions, "patch_package", lambda raw, rel, report=None: raw):
             for rel in gfx.PATHS:

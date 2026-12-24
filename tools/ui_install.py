@@ -129,6 +129,8 @@ def patch_ui_package(raw, translate, version, rel):
     if version == "v155" and rel in help_menu_gfx.PATHS:
         # One-character Help lines first; the glossary pass then sees English and empty boxes only.
         raw, _lines = help_menu_gfx.patch_package(raw)
+    if version == "v155" and rel in quick_game_gfx.PATHS:
+        raw = quick_game_gfx.shrink_package(raw)
     new, report = ui_package.patch_package(raw, translate)
     if version == "v155" and rel in create_room_gfx.PATHS:
         new = create_room_gfx.patch_package(new)
