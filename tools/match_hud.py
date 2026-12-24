@@ -24,6 +24,14 @@ def table():
     return {k: v for k, v in tr.load(path).items() if k.startswith("CookedPC/")}
 
 
+def find(pkg, name):
+    """find_textures, plus ".Name" for a texture that sits directly in its package (ChallengeHUD's BuyBG)."""
+    if not name.startswith("."):
+        return find_textures(pkg, name)
+    return [e for e in pkg.exports if e["name"] == name[1:] and e["outer"] == 0 and e["class_index"] < 0
+            and pkg.imports[-e["class_index"] - 1]["name"] == "Texture2D"]
+
+
 def font(size, bold=False):
     from PIL import ImageFont
 
@@ -119,7 +127,7 @@ def build_textures(data, textures, report=None):
     """textures: {"Group.Name[#k]": {"size": [w, h], "captions": [...]}} of one package -> new package bytes."""
     for name, spec in sorted(textures.items()):
         pkg = upk_protected.parse(data)
-        found = find_textures(pkg, name)
+        found = find(pkg, name)
         if not found:
             raise ValueError("texture not found: " + name)
         export = found[0]
@@ -143,7 +151,7 @@ def build_textures(data, textures, report=None):
             blob = writer.build_export(data, pkg, export, lower, w, h, pkg.data_end, base_dxt5=changed)
         data = upk_protected.rebuild(data, {export["index"]: blob})
         parsed = upk_protected.parse(data)
-        written = find_textures(parsed, name)[0]
+        written = find(parsed, name)[0]
         mips = texture.read_texture(data, parsed, written)["mips"]
         if (written["size"] != len(blob) or mips[0] != (w, h, changed)
                 or [m[:2] for m in mips] != [m[:2] for m in original["mips"]]):

@@ -30,6 +30,14 @@ class MatchHudDataTests(unittest.TestCase):
         self.assertIn("Texture.TaskA_02", textures)
 
 
+    def test_a_top_level_texture_is_found(self):
+        class Package:
+            imports = [{"name": "Texture2D"}]
+            exports = [{"name": "BuyBG", "outer": 0, "class_index": -1}]
+
+        self.assertEqual(match_hud.find(Package(), ".BuyBG"), Package.exports)
+
+
 @unittest.skipUnless(Image, "Pillow and a font are required")
 class MatchHudPaintTests(unittest.TestCase):
     def test_every_caption_fits_on_a_blank_picture(self):
