@@ -2,7 +2,8 @@
 
 PvE: the ten captions of Textures.TabScoreBG in CookedPC/PVE/SVHUD.upk (overrides/scoreboard-captions.json).
 PvP: the column headings and side names of every Tab scoreboard background in CookedPC/UI/TG_InGameHud.upk
-(overrides/tab-scoreboard-captions.json, one entry per texture "Group.Name")."""
+(overrides/tab-scoreboard-captions.json, one entry per texture "Group.Name").
+The same install also repaints the buy panel, mission banners and HUD labels (tools/match_hud.py)."""
 import os
 from pathlib import Path
 
@@ -174,11 +175,21 @@ def install(game, version, backup_root, apply=True):
     manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
 
     def build(rel, raw):
-        if rel != REL:
-            textures = tr.load(tr.ROOT / "overrides" / TAB_CAPTIONS)[rel]
-            return build_textures(raw, textures), sorted(textures)
-        captions = tr.load(tr.ROOT / "overrides" / "scoreboard-captions.json")
-        return build_bytes(raw, captions), ["Textures.TabScoreBG"]
+        import match_hud
+
+        data, names = raw, []
+        if rel == REL:
+            captions = tr.load(tr.ROOT / "overrides" / "scoreboard-captions.json")
+            data, names = build_bytes(data, captions), ["Textures.TabScoreBG"]
+        else:
+            tabs = tr.load(tr.ROOT / "overrides" / TAB_CAPTIONS).get(rel)
+            if tabs:
+                data, names = build_textures(data, tabs), sorted(tabs)
+        hud = match_hud.table().get(rel)
+        if hud:
+            data = match_hud.build_textures(data, hud)
+            names += sorted(hud)
+        return data, names
 
     if texture.oodle is None:
         import oodle
