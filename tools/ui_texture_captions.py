@@ -84,7 +84,8 @@ def repaint(rgba, w, h, spec):
                 draw.point((x, y), tuple(round((p * (span - k) + q * k) / span) for p, q in zip(left, right)))
     crop = source.crop(tuple(spec.get("glyphs", spec["box"]))).tobytes()
     glyphs = sorted((tuple(crop[i:i + 4]) for i in range(0, len(crop), 4)), key=lambda p: sum(p[:3]) * p[3])
-    colour = glyphs[len(glyphs) * 99 // 100]
+    # "dark": dark lettering on a light plate, so take the darkest pixels instead of the brightest
+    colour = glyphs[len(glyphs) // 100 if spec.get("dark") else len(glyphs) * 99 // 100]
     label = spec["english"]
     if clear or slant or "squeeze" in spec:
         _place(image, spec, label, colour)

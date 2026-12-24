@@ -66,7 +66,8 @@ class TableTests(unittest.TestCase):
                         self.assertTrue(0 <= l and r <= spec["size"][0] and 0 <= t and b <= spec["size"][1])
                     else:
                         self.assertTrue(0 < l and r < spec["size"][0] and 0 <= t and b <= spec["size"][1])
-        self.assertEqual(sorted(captions.table(ROOT)[REL]), [*("ModeGuide_I" + n for n in
+        self.assertEqual(sorted(captions.table(ROOT)[REL]), [*("Background_I" + n for n in "2B5 2B9 2BB 2BD".split()),
+                                                             *("ModeGuide_I" + n for n in
                                                                "158 161 163 16C 170 171 174".split()),
                                                              "MultiPlayerRoom_I530", "MultiPlayerRoom_I533",
                                                              "MultiPlayerRoom_I536", "MultiPlayerRoom_I539"])
@@ -93,6 +94,14 @@ class RepaintTests(unittest.TestCase):
         whites = sum(1 for o in range(0, len(out), 4) if min(out[o:o + 3]) > 200)
         self.assertGreater(whites, 0)
         self.assertLess(whites, 16 * 6)
+
+    def test_dark_lettering_keeps_its_colour_on_a_light_plate(self):
+        rgba = bytearray((230, 210, 170, 255) * (64 * 16))
+        for y in range(5, 11):
+            for x in range(24, 40):
+                rgba[(y * 64 + x) * 4:(y * 64 + x) * 4 + 4] = bytes((60, 40, 10, 255))
+        out = captions.repaint(bytes(rgba), 64, 16, dict(self.SPEC, dark=True, shadow=0))
+        self.assertGreater(sum(1 for o in range(0, len(out), 4) if out[o] < 150), 0)
 
     def test_blocks_outside_the_box_are_kept(self):
         rgba = banner()
