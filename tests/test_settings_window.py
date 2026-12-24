@@ -173,5 +173,33 @@ class SettingsWordingTests(unittest.TestCase):
         self.assertNotEqual(ui_install.make_translate()("问题反馈"), "Report")
 
 
+class PinPageTests(unittest.TestCase):
+    """PIN page of Settings and the PIN dialogs it opens (SecondPassword), owner screenshot 2026-12-24."""
+
+    def test_pin_buttons_are_short(self):
+        t = ui_install.make_translate().for_movie("SystemSettings")
+        for source, english in (("取消二级密码", "Disable PIN"), ("修改二级密码", "Change PIN"),
+                                ("强行解除二级密码", "Force Remove PIN"), ("开启二级密码", "Enable PIN")):
+            with self.subTest(source=source):
+                self.assertEqual(t(source), english)
+                self.assertLessEqual(label_width.width_units(english), label_width.width_units("Forcibly remove the"))  # shown whole in the owner's screenshot
+
+    def test_pin_notes_fit_their_lines(self):
+        t = ui_install.make_translate().for_movie("SystemSettings")
+        one_line = {"以上敏感操作在该账号登录期间只需要成功认证1次，后则不需要再次认证。": 690,
+                    "温馨提示：强行解除二级密码会在 7天 后自动生效。": 535 / 22 * 20 * 0.85}
+        for source, width in one_line.items():
+            with self.subTest(source=source):
+                self.assertLessEqual(label_width.width_units(t(source)) * 20 / 100, width * 0.85)
+        self.assertEqual(t("强行解除二级密码剩余时间: <font color='#68e6d6'>"), "PIN removal in: <font color='#68e6d6'>")
+
+    def test_pin_dialog_titles_and_locks_use_the_movie_words(self):
+        t = ui_install.make_translate().for_movie("SecondPassword")
+        html = ('<p align="left"><font face="$simhei_bold" size="28" color="#9ad0ff" letterSpacing="0.000000" '
+                'kerning="1"><b>修改二级密码</b></font></p>')
+        self.assertEqual(t(html), html.replace("修改二级密码", "Change PIN"))
+        self.assertEqual(t(html.replace("修改二级密码", "开启神兵安全锁")), html.replace("修改二级密码", "Divine Arms"))
+
+
 if __name__ == "__main__":
     unittest.main()
