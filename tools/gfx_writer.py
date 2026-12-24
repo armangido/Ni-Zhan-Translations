@@ -242,7 +242,8 @@ def static_text(p, tag):
 def static_text_payload(p, tag, translate, ed):
     """Swap one static text (drawn glyphs, no characters) for a same-ID read-only text field with English.
 
-    The field keeps the font, size and colour, and its right edge stays where the drawn text ended.
+    The field keeps the font, size and colour, and its right edge stays where the drawn text ended. An entry
+    with "lines" is a paragraph instead: left-aligned, wrapping inside "width", tall enough for that many lines.
     Returns (tag code, payload)."""
     table = getattr(translate, "static", None)
     if not table:
@@ -259,10 +260,18 @@ def static_text_payload(p, tag, translate, ed):
     if b"\0" in english:
         raise Refused("translation contains NUL")
     x1, y0, y1 = st["rect"][1] + st["tx"], st["rect"][2] + st["ty"], st["rect"][3] + st["ty"]
-    x0 = x1 - int(round(hit["width"] * 20))
-    rect = rect_bytes([x0, x1 + 40, y0 - 20, y1 + 60])
     flags = 0x8D31  # HasText ReadOnly HasTextColor HasFont / HasLayout NoSelect UseOutlines
-    layout = bytes([1]) + bytes(6) + (40).to_bytes(2, "little")   # right-aligned, leading 2 px
+    if hit.get("lines"):
+        # a paragraph: left-aligned and wrapping, starting where the drawn text started
+        x0 = st["rect"][0] + st["tx"]
+        x1 = x0 + int(round(hit["width"] * 20))
+        rect = rect_bytes([x0 - 40, x1 + 40, y0 - 20, y0 + hit["lines"] * (st["height"] + 60) + 60])
+        flags |= 0x6000  # WordWrap Multiline
+        layout = bytes(7) + (40).to_bytes(2, "little")            # left-aligned, leading 2 px
+    else:
+        x0 = x1 - int(round(hit["width"] * 20))
+        rect = rect_bytes([x0, x1 + 40, y0 - 20, y1 + 60])
+        layout = bytes([1]) + bytes(6) + (40).to_bytes(2, "little")   # right-aligned, leading 2 px
     body = (st["id"].to_bytes(2, "little") + rect + flags.to_bytes(2, "big") + st["font"].to_bytes(2, "little")
             + st["height"].to_bytes(2, "little") + (st["color"] or b"\xff\xff\xff\xff") + layout + b"\0"
             + english + b"\0")

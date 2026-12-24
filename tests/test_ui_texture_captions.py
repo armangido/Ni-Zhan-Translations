@@ -60,10 +60,15 @@ class TableTests(unittest.TestCase):
             for c in spec.get("captions", [spec]):
                 with self.subTest(name=name, source=c["source"]):
                     l, t, r, b = c["box"]
-                    gl, gt, gr, gb = c["glyphs"]
+                    gl, gt, gr, gb = c.get("glyphs", c["box"])
                     self.assertTrue(l <= gl < gr <= r and t <= gt < gb <= b)
-                    self.assertTrue(0 < l and r < spec["size"][0] and 0 <= t and b <= spec["size"][1])
-        self.assertEqual(sorted(captions.table(ROOT)[REL]), ["MultiPlayerRoom_I530", "MultiPlayerRoom_I533",
+                    if c.get("clear"):  # a see-through picture that is nothing but lettering
+                        self.assertTrue(0 <= l and r <= spec["size"][0] and 0 <= t and b <= spec["size"][1])
+                    else:
+                        self.assertTrue(0 < l and r < spec["size"][0] and 0 <= t and b <= spec["size"][1])
+        self.assertEqual(sorted(captions.table(ROOT)[REL]), [*("ModeGuide_I" + n for n in
+                                                               "158 161 163 16C 170 171 174".split()),
+                                                             "MultiPlayerRoom_I530", "MultiPlayerRoom_I533",
                                                              "MultiPlayerRoom_I536", "MultiPlayerRoom_I539"])
 
     def test_ui_install_patches_the_banner_package(self):
@@ -103,6 +108,22 @@ class RepaintTests(unittest.TestCase):
                 if not inside:
                     self.assertEqual(new[o:o + 8], raw[o:o + 8], (bx, by))
 
+    def test_clear_squeezed_label_replaces_the_whole_picture(self):
+        spec = {"english": "Hi", "box": [0, 0, 64, 16], "font_size": 12, "clear": True, "squeeze": 0.5}
+        out = captions.repaint(banner(), 64, 16, spec)
+        self.assertEqual(out[3], 0)  # the old background is gone
+        self.assertGreater(sum(1 for a in out[3::4] if a > 128), 0)
+
+    def test_slanted_label_stays_inside_the_box(self):
+        spec = {"english": "Hi", "box": [8, 1, 56, 15], "font_size": 10, "slant": 0.1, "outline": 1}
+        rgba = banner()
+        out = captions.repaint(rgba, 64, 16, spec)
+        for y in range(16):
+            for x in range(64):
+                if not (8 <= x < 56 and 1 <= y < 15):
+                    o = (y * 64 + x) * 4
+                    self.assertEqual(out[o:o + 4], rgba[o:o + 4], (x, y))
+
     def test_too_long_label_is_refused(self):
         with self.assertRaises(ValueError):
             captions.repaint(banner(), 64, 16, dict(self.SPEC, english="A label far too long for the box"))
@@ -117,7 +138,7 @@ class GameTests(unittest.TestCase):
         raw = (GAME / REL).read_bytes()
         notes = []
         new = captions.patch_package(raw, REL, report=notes)
-        self.assertEqual(notes, ["MultiPlayerRoom_I530: 玩家列表 -> Player List",
+        self.assertEqual([n for n in notes if n.startswith("MultiPlayer")], ["MultiPlayerRoom_I530: 玩家列表 -> Player List",
                                  "MultiPlayerRoom_I533: 单挑模式 SIGNLE MODE -> Duel Mode",
                                  "MultiPlayerRoom_I536: 机甲-突击者 -> Mech Attackers, 守卫者 -> Defenders",
                                  "MultiPlayerRoom_I539: 队 -> Team, 队 -> Team"])

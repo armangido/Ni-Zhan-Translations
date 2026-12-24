@@ -142,6 +142,155 @@
           "margin": 6
         }
       ]
+    },
+    "ModeGuide_I170": {
+      "source": "基础教学",
+      "english": "Basic Training",
+      "size": [
+        256,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "15b92fc880bcf7365f1ad14ef5398e1ecc9e83d24f098fb591105842bae78cc1",
+      "box": [
+        0,
+        0,
+        256,
+        64
+      ],
+      "clear": true,
+      "squeeze": 0.98,
+      "font_size": 46
+    },
+    "ModeGuide_I161": {
+      "source": "僵尸猎场",
+      "english": "Zombie Hunt",
+      "size": [
+        256,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "87376754ceb6480b886257b7260c071937e583f1610d14d35becf5e7d8c89cc7",
+      "box": [
+        0,
+        0,
+        256,
+        64
+      ],
+      "clear": true,
+      "squeeze": 0.99,
+      "font_size": 46
+    },
+    "ModeGuide_I171": {
+      "source": "塔防战",
+      "english": "Tower Defense",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "356f66c30fbbb7385f72661a4e44c5457dc9e88ce7fac0bc54f0bd10dd75a65f",
+      "box": [
+        0,
+        0,
+        128,
+        64
+      ],
+      "clear": true,
+      "squeeze": 0.56,
+      "font_size": 46
+    },
+    "ModeGuide_I163": {
+      "source": "请选择一个模式开始您的逆战生涯！您也可以点击大厅教学按钮回顾其他教学，领取全部模式奖励",
+      "english": "Pick a mode to start your Assault Fire career! Replay other tutorials with the lobby's tutorial button to claim all mode rewards.",
+      "size": [
+        2048,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "3d9c4b2f02e6216fdbacadc228ec7672d71c044db888a07500cd73f989824e8f",
+      "box": [
+        0,
+        0,
+        2048,
+        32
+      ],
+      "clear": true,
+      "squeeze": 1.4,
+      "font_size": 28
+    },
+    "ModeGuide_I16C": {
+      "source": "塔防",
+      "english": "TD",
+      "size": [
+        512,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "0cdc953a53a63e203343238e88015bca6c75ee83f031cebcf9db8566a26492b3",
+      "box": [
+        326,
+        143,
+        426,
+        212
+      ],
+      "glyphs": [
+        330,
+        146,
+        422,
+        208
+      ],
+      "slant": 0.13,
+      "outline": 3,
+      "font_size": 46
+    },
+    "ModeGuide_I174": {
+      "source": "猎场",
+      "english": "HUNT",
+      "size": [
+        512,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "c61c4d5b42653ec83e8fda78005f54bd1532143f696bbfc46f622264bfcda04b",
+      "box": [
+        326,
+        143,
+        426,
+        212
+      ],
+      "glyphs": [
+        330,
+        146,
+        422,
+        208
+      ],
+      "slant": 0.13,
+      "outline": 3,
+      "font_size": 46
+    },
+    "ModeGuide_I158": {
+      "source": "已领取",
+      "english": "Claimed",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "4e8ef08962fb04afe6b34f53628f5c3322d16b9c6223c35a384a5d250d37ad74",
+      "box": [
+        20,
+        3,
+        108,
+        29
+      ],
+      "glyphs": [
+        32,
+        4,
+        96,
+        28
+      ],
+      "font_size": 19
     }
   }
 }
