@@ -1,0 +1,190 @@
+"""The mission lines and prompts of every map, painted into the HUD textures.
+
+There are about 1,300 of them, so unlike tools/match_hud.py no boxes are listed: overrides/match-hud-banners.json
+maps the SHA-1 (first 10 hex digits) of a picture's pixels to its English, and the layout is read from the
+picture. Three layouts: a "Task: ..." banner, text on a backdrop, and text on nothing (with or without a "!"
+mark in front). "|" in the English marks a gap where the game draws a key or a number."""
+import hashlib
+import re
+
+import match_hud
+import nzqq_tr as tr
+import ue3_texture as texture
+import ue3_texture_write as writer
+import upk_protected
+from ui_texture_captions import _blocks
+
+DATA = "match-hud-banners.json"
+NAMES = re.compile(r"(?i)task|mission|prompt|tip|goal|renwu|objective")
+
+
+def table():
+    path = tr.ROOT / "overrides" / DATA
+    return tr.load(path) if path.is_file() else {"packages": [], "banners": {}}
+
+
+def key(raw):
+    return hashlib.sha1(raw).hexdigest()[:10]
+
+
+def _colour(pixels):
+    """Median of the brightest tenth of the pixels."""
+    pixels = sorted(pixels, key=lambda p: sum(p[:3]) * p[3], reverse=True)
+    r, g, b = pixels[len(pixels) // 20][:3] if pixels else (255, 255, 255)
+    return "#%02x%02x%02x" % (r, g, b)
+
+
+def _runs(columns):
+    """[start, end) of each stretch of True."""
+    out, start = [], None
+    for x, on in enumerate(list(columns) + [False]):
+        if on and start is None:
+            start = x
+        elif not on and start is not None:
+            out.append((start, x))
+            start = None
+    return out
+
+
+def layout(image, english):
+    """-> captions for match_hud.paint (they also wipe the old text)."""
+    from PIL import Image, ImageChops
+
+    w, h = image.size
+    parts = english.split("|")
+    alpha = image.getchannel("A")
+    value = ImageChops.lighter(ImageChops.lighter(image.getchannel("R"), image.getchannel("G")), image.getchannel("B"))
+    lit = ImageChops.multiply(value, alpha)  # what shows: a pale but see-through backdrop counts as dark
+    px = image.load()
+    if english.startswith("Task: "):
+        kx, ky = w / 256, h / 64
+        box = [round(14 * kx), round(19 * ky), round(249 * kx), round(44 * ky)]
+        sample = [px[x, y] for y in range(box[1], box[3]) for x in range(box[0], box[2])]
+        return [{"erase": [box], "spans": [[english, _colour(sample)]], "x": round(24 * kx), "y": round(32 * ky),
+                 "size": round(18 * ky), "max": round(218 * kx)}]
+    solid = alpha.point(lambda a: 255 if a > 40 else 0)
+    bbox = solid.getbbox()
+    if not bbox:
+        raise ValueError("empty picture")
+    area = solid.crop(bbox)
+    backdrop = area.histogram()[255] > 0.8 * area.width * area.height
+    if backdrop:  # text is what is clearly brighter than the backdrop around it
+        inner = lit.crop(bbox)
+        counts = inner.histogram()
+        median, seen = 0, 0
+        for median, n in enumerate(counts):
+            seen += n
+            if seen * 2 >= inner.width * inner.height:
+                break
+        mask = ImageChops.multiply(lit.point(lambda v: 255 if v > min(median + 70, 235) else 0), solid)
+    else:
+        mask = ImageChops.multiply(value.point(lambda v: 255 if v > 90 else 0), solid)
+    text = mask.getbbox()
+    if not text:
+        raise ValueError("no text found")
+    m = mask.load()
+    runs = _runs(any(m[x, y] for y in range(h)) for x in range(w))
+    icon = None
+    if not backdrop and len(runs) > 1:
+        a, b = runs[0]
+        part = mask.crop((a, 0, b, h)).getbbox()
+        width, height = b - a, part[3] - part[1]
+        filled = solid.crop((a, part[1], b, part[3])).histogram()[255] / (width * height)
+        square = 0.4 * h <= width <= 0.8 * h and height >= 0.4 * h and filled > 0.75
+        mark = width <= 0.2 * h and height >= 0.4 * h
+        if mark or (square and len(parts) == 1):
+            icon = [max(a - 3, 1), max(part[1] - 3, 0), min(b + 3, w - 1), min(part[3] + 3, h)]
+            runs = runs[1:]
+    if len(runs) < len(parts):
+        raise ValueError("fewer pieces than the English has parts")
+    gaps = sorted(sorted(range(len(runs) - 1), key=lambda i: runs[i + 1][0] - runs[i][1], reverse=True)[:len(parts) - 1])
+    pieces, first = [], 0
+    for gap in gaps + [len(runs) - 1]:
+        pieces.append((runs[first][0], runs[gap][1]))
+        first = gap + 1
+    body = mask.crop((runs[0][0], 0, runs[-1][1], h)).getbbox()
+    top, bottom = body[1], body[3]
+    y = (top + bottom) // 2
+    size = max(12, min(round((bottom - top) * 1.0), 30))
+    sample = [px[x, yy] for a, b in pieces for yy in range(top, bottom) for x in range(a, b) if m[x, yy]]
+    colour = _colour(sample)
+    if backdrop:
+        erase = [[max(text[0] - 4, 1), max(text[1] - 3, 0), min(text[2] + 4, w - 1), min(text[3] + 3, h)]]
+        wipe = []
+    else:
+        erase = []
+        wipe = [[icon[2] if icon else 0, 0, w, h]]
+    captions = []
+    for i, (part, (a, b)) in enumerate(zip(parts, pieces)):
+        caption = {"erase": erase if i == 0 else [], "wipe": wipe if i == 0 else [], "spans": [[part, colour]],
+                   "y": y, "size": size}
+        if len(parts) == 1:
+            if icon:
+                caption.update(icon=icon, x=(icon[0] + b) // 2, align="center", max=w - 16 - (icon[2] - icon[0]))
+                caption["wipe"] = [[0, 0, w, h]]
+            else:
+                caption.update(x=(a + b) // 2, align="center", max=2 * min((a + b) // 2, w - (a + b) // 2) - 8)
+        elif i == 0 and icon:  # the mark moves left to make room for the longer English
+            caption.update(icon=icon, x=b, align="right", max=b - (icon[2] - icon[0]) - 12)
+            caption["wipe"] = [[0, 0, b + 2, h], [pieces[1][0] - 2, 0, w, h]]
+        elif i == 0:
+            caption.update(x=b, align="right", max=b - 4)
+        else:
+            right = pieces[i + 1][0] - 6 if i + 1 < len(parts) else w - 4
+            caption.update(x=a, align="left", max=right - a)
+        if not backdrop:
+            caption["shadow"] = 140
+        captions.append(caption)
+    return captions
+
+
+def paint(image, english):
+    """Repaint one picture in place."""
+    for caption in layout(image, english):
+        match_hud.paint(image, caption)
+
+
+def build_package(data, banners, skip=(), report=None):
+    """Repaint every listed picture of one package in one rebuild -> new package bytes."""
+    from PIL import Image, ImageChops
+
+    pkg = upk_protected.parse(data)
+    replaced, written, end = {}, {}, pkg.data_end
+    for e in sorted(pkg.exports, key=lambda e: e["index"]):
+        c = e["class_index"]
+        if not (c < 0 and pkg.imports[-c - 1]["name"] == "Texture2D" and e["size"]):
+            continue
+        outer = pkg.exports[e["outer"] - 1]["name"] if e["outer"] > 0 else ""
+        if not NAMES.search(e["name"] + " " + outer) or "%s.%s" % (outer, e["name"]) in skip:
+            continue
+        try:
+            original = texture.read_texture(data, pkg, e)
+            w, h, raw = original["mips"][0]
+            english = banners.get(key(raw))
+            if not english or original["format"] != "PF_DXT5":
+                continue
+            before = Image.frombytes("RGBA", (w, h), bytes(texture.decode_dxt(raw, w, h, "PF_DXT5")))
+            after = before.copy()
+            paint(after, english)
+            box = ImageChops.difference(before, after).getbbox(alpha_only=False)
+            rgba = after.tobytes()
+            changed = _blocks(raw, w, h, "PF_DXT5", rgba, box)
+            lower = texture.decode_dxt(changed, w, h, "PF_DXT5") if len(original["mips"]) > 1 else None
+            blob = writer.build_export(data, pkg, e, lower, w, h, e["offset"], base_dxt5=changed)
+            if len(blob) > e["size"]:
+                blob = writer.build_export(data, pkg, e, lower, w, h, end, base_dxt5=changed)
+                end += len(blob)
+        except Exception as error:  # noqa: BLE001 - one odd picture is reported, the others still install
+            if report is not None:
+                report.append("%s.%s: %s" % (outer, e["name"], str(error)[:60]))
+            continue
+        replaced[e["index"]] = blob
+        written[e["index"]] = (w, h, changed)
+    if not replaced:
+        return data
+    new = upk_protected.rebuild(data, replaced)
+    parsed = upk_protected.parse(new)
+    for e in parsed.exports:
+        if e["index"] in written and texture.read_texture(new, parsed, e)["mips"][0] != written[e["index"]]:
+            raise ValueError(e["name"] + ": texture read-back failed")
+    return new
