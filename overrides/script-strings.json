@@ -12,7 +12,8 @@
       "精准": "Acc",
       "便携": "Wt",
       "稳定": "Sta",
-      "载弹": "Mag"
+      "载弹": "Mag",
+      "角色不可拆卸": "Can't unequip"
     },
     "CookedPC/UTGame.u": {
       "[系统]": "[System]",

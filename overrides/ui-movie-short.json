@@ -47,6 +47,14 @@
       "录像功能": "Record",
       "己方战队房间": "Clan Only"
     },
+    "MultiPlayerRoom": {
+      "踢出玩家": "Kick",
+      "邀请玩家": "Invite",
+      "观看模式": "Spectate"
+    },
+    "Avatar": {
+      "闯关模式下默认使用PVE角色": "PvE defaults to PvE character"
+    },
     "AvatarRoom": {
       "卸下": "Off",
       "解除": "Off",
