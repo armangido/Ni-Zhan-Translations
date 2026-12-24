@@ -175,6 +175,7 @@ def install(game, version, backup_root, apply=True):
     manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
 
     def build(rel, raw):
+        import match_banners
         import match_hud
 
         data, names = raw, []
@@ -189,6 +190,11 @@ def install(game, version, backup_root, apply=True):
         if hud:
             data = match_hud.build_textures(data, hud)
             names += sorted(hud)
+        banners = match_banners.table()
+        if rel in banners["packages"]:
+            report = []
+            data = match_banners.build_package(data, banners["banners"], skip=hud or (), report=report)
+            names += ["mission lines"] + report
         return data, names
 
     if texture.oodle is None:
