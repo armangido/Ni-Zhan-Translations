@@ -38,6 +38,18 @@ TGOnlineClient.GetPVESubNameByIndex, which names the in-room difficulty with
 Those are listed apart, under "code" in overrides/script-strings.json, and replaced exactly like the
 compressed case: token 0x34 + UTF-16 becomes 0x1F + ASCII + zero, padded with 0x0B (EX_Nothing), so
 the bytecode keeps its size and every jump offset.
+
+A constant that opens a string join, such as the Depot item cards' kit badge in TGameGfxUI.u
+
+    "[背包" $ string(N) $ "]"      (shown as [背包1], centred on the badge)
+
+cannot simply be padded with spaces, because the padding would show between the label and the
+number. Those are listed under "wrapped" in overrides/script-strings.json together with the ASCII
+constant that closes the join: both are rewritten at once and the bytes between them (the number
+expression, kept byte for byte) move to make room, so the spare space can go after the closing text
+instead. The run from the opening constant to the end of the closing one keeps its length, so no jump
+offset or skip count outside it changes; the closing constant must follow within 64 bytes and sit
+inside an expression, and anything else is refused.
 """
 import struct
 
@@ -128,6 +140,24 @@ def encode(source, english, statement_follows=True):
     return old, bytes([EX_STRING]) + english.ljust(len(old) - 2).encode("ascii") + b"\0"
 
 
+def encode_wrapped(source, english, close, close_english, middle):
+    """Old and new byte runs of open constant + middle + close constant (same total length)."""
+    for text in (english, close_english):
+        if not text or not all(0x20 <= ord(ch) < 0x7F for ch in text):
+            raise Unsupported("replacement must be printable ASCII: %r" % text)
+    if not close or not all(0x20 <= ord(ch) < 0x7F for ch in close):
+        raise Unsupported("closing constant must be ASCII: %r" % close)
+    old = (bytes([EX_UNICODE_STRING]) + source.encode("utf-16-le") + b"\0\0" + middle
+           + bytes([EX_STRING]) + close.encode("ascii") + b"\0")
+    new = (bytes([EX_STRING]) + english.encode("ascii") + b"\0" + middle
+           + bytes([EX_STRING]) + close_english.encode("ascii") + b"\0")
+    if len(new) != len(old):
+        raise Unsupported("%r + %r must together be %d characters to replace %r ... %r (got %d)"
+                          % (english, close_english, len(source) * 2 + 1 + len(close),
+                             source, close, len(english) + len(close_english)))
+    return old, new
+
+
 def encode_fstring(source, english):
     """Old and new byte runs of one serialized string default (same length; English space-padded)."""
     old = struct.pack("<i", -(len(source) + 1)) + source.encode("utf-16-le") + b"\0\0"
@@ -174,14 +204,21 @@ def patch_plain(data, table_, code=None):
     return bytes(out), counts
 
 
-def patch(data, table_, code=None):
+def patch(data, table_, code=None, wrapped=None):
     """table_: {Chinese source: English}.  -> (new bytes, {source: count replaced}).
 
-    code: bytecode constants of an uncompressed package (in a compressed one table_ already holds them)."""
+    code: bytecode constants of an uncompressed package (in a compressed one table_ already holds them).
+    wrapped: {Chinese source: {"english", "close", "close_english"}}, constants that open a string join
+    in a compressed package (see the module notes)."""
     if not compressed(data):
+        if wrapped:
+            raise Unsupported("wrapped constants are listed only for compressed packages")
         return patch_plain(data, table_, code)
     if code:
         raise Unsupported("code constants are listed only for uncompressed packages")
+    wrapped = wrapped or {}
+    if set(wrapped) & set(table_):
+        raise Unsupported("a source is listed both as a plain and as a wrapped constant")
     table = chunks(data)
     plain = bytearray(decompress(data, table))
     original = bytes(plain)
@@ -195,6 +232,24 @@ def patch(data, table_, code=None):
             plain[at:end] = new
             n += 1
             at = plain.find(old, at + len(new))
+        counts[source] = n
+    for source, row in wrapped.items():
+        head = bytes([EX_UNICODE_STRING]) + source.encode("utf-16-le") + b"\0\0"
+        tail = bytes([EX_STRING]) + row["close"].encode("ascii") + b"\0"
+        n, at = 0, plain.find(head)
+        while at >= 0:
+            stop = plain.find(tail, at + len(head), at + len(head) + 64 + len(tail))
+            if stop < 0:
+                raise Unsupported("no %r closes the join after %r at %d" % (row["close"], source, at))
+            end = stop + len(tail)
+            if end >= len(plain) or plain[end] in STATEMENT_START:
+                raise Unsupported("the join opened by %r at %d is not inside an expression" % (source, at))
+            old, new = encode_wrapped(source, row["english"], row["close"], row["close_english"],
+                                      bytes(plain[at + len(head):stop]))
+            assert bytes(plain[at:end]) == old
+            plain[at:end] = new
+            n += 1
+            at = plain.find(head, at + len(new))
         counts[source] = n
     if plain == original:
         return bytes(data), counts
@@ -238,6 +293,11 @@ def code_for(rel, root=None):
     return strings_for(rel, root, "code")
 
 
+def wrapped_for(rel, root=None):
+    """Constants that open a string join, with the constant that closes it ("wrapped")."""
+    return strings_for(rel, root, "wrapped")
+
+
 def install(game, version, backup_root, apply=True):
     """Patch the script packages listed in versions/<v>/script-manifest.json (backed up, undone by uninstall)."""
     import loading_install
@@ -246,12 +306,12 @@ def install(game, version, backup_root, apply=True):
     manifest = tr.ROOT / "versions" / version / "script-manifest.json"
 
     def build(rel, raw):
-        table, code = strings_for(rel), code_for(rel)
-        new, counts = patch(raw, table, code)
+        table, code, wrapped = strings_for(rel), code_for(rel), wrapped_for(rel)
+        new, counts = patch(raw, table, code, wrapped)
         missing = [s for s, n in counts.items() if n == 0]
         if missing:
             raise Unsupported("not found in %s: %s" % (rel, ", ".join(missing)))
-        return new, sorted({**table, **code})
+        return new, sorted({**table, **code, **{s: r["english"] for s, r in wrapped.items()}})
 
     return loading_install.install(game, version, backup_root, apply=apply, builder=build,
                                    check_fonts=False, manifest_file=manifest)
