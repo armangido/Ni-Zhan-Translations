@@ -75,6 +75,8 @@ def paint(image, caption):
     if "icon" in caption:  # the "!" mark in front of a centred banner text moves with the text
         icon = image.crop(tuple(caption["icon"]))
         boxes.append(tuple(caption["icon"]))
+    for box in caption.get("wipe", []):  # nothing behind the text: just make it transparent
+        image.paste((0, 0, 0, 0), tuple(box))
     for l, t, r, b in boxes:
         if not (0 < l < r < w and 0 <= t < b <= h):
             raise ValueError("caption box outside the texture")
@@ -87,6 +89,8 @@ def paint(image, caption):
     align = caption.get("align", "left")
     x = caption["x"] - {"left": 0, "center": total / 2, "right": total}[align]
     y = caption["y"]
+    if align == "center":  # a longer line than the original may need to move off its centre to stay inside
+        x = min(max(x, 2), w - 2 - total)
     x = round(x)
     layer = Image.new("RGBA", image.size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)

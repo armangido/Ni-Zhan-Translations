@@ -1,5 +1,89 @@
 {
   "files": {
+    "CookedPC/ATD/UI/ATD10GameUIAsset.upk": {
+      "sha256": "3e52ac8248964bd7d1bf50d84822f4598d5846139213b823a5476cc1943f99fe",
+      "size": 93031
+    },
+    "CookedPC/ATD/UI/ATD14GameUIAsset.upk": {
+      "sha256": "9a4665f8aeb51ccd67cf0c5a1a5894c2f29542b925238e9182a088019262d95e",
+      "size": 49684
+    },
+    "CookedPC/ATD/UI/ATD18_HUD.upk": {
+      "sha256": "8f8ec8702c109eb03e6fad647a2be223bb547834e555a9c0f7480985b5b44c5a",
+      "size": 699148
+    },
+    "CookedPC/ATD/UI/ATD19_HUD.upk": {
+      "sha256": "aa9968ad2108003a70d370ec7866d7a94326da27b7c58320669bb88c095317ee",
+      "size": 314818
+    },
+    "CookedPC/ATD/UI/ATD20_HUD.upk": {
+      "sha256": "c47ed5158021fba94036e772f1cf134794b65562cae44844bd9999e20270e460",
+      "size": 1714294
+    },
+    "CookedPC/ATD/UI/ATD21_HUD.upk": {
+      "sha256": "bd84217c5296917e2e1ec77d97a4609ce790425d8a0d67443c31456f6e7caa14",
+      "size": 625300
+    },
+    "CookedPC/ATD/UI/ATD22_HUD.upk": {
+      "sha256": "09f786dceff1115c9209f0ba91131b31f6056c3eddc5bd572eda19ab3bbd876a",
+      "size": 356911
+    },
+    "CookedPC/ATD/UI/ATD23_HUD.upk": {
+      "sha256": "6b6aea8915da7d416428d8c7af0b59a18e05bb62e7793a3444f26e0ef1227b8d",
+      "size": 1137720
+    },
+    "CookedPC/ATD/UI/ATD24_HUD.upk": {
+      "sha256": "25ccd08717bacd6a323526279fe65ff5c0e5ca2977059c2fa169bd9060ff6810",
+      "size": 223460
+    },
+    "CookedPC/ATD/UI/ATD25_HUD.upk": {
+      "sha256": "bd931bee014cced665ba1e05ea484ca9800c4f5cdbf7a4a8a939b15e05dcf508",
+      "size": 488182
+    },
+    "CookedPC/ATD/UI/ATD27_HUD.upk": {
+      "sha256": "4be036a6a2b83920686a558448f8aa2a7a352526c1b893dc1ff668ff9671836d",
+      "size": 741030
+    },
+    "CookedPC/ATD/UI/ATD28_HUD.upk": {
+      "sha256": "acd0ad631aa0c8b01f48bf69e7633d11df6848031260005a45fbc392cec80ae0",
+      "size": 818333
+    },
+    "CookedPC/ATD/UI/ATD29_HUD.upk": {
+      "sha256": "96e3795eb8bb635bceb72da16c6a1ae9b2814d5fe0f41d8ad726f805ed18a818",
+      "size": 807434
+    },
+    "CookedPC/ATD/UI/ATD30_HUD.upk": {
+      "sha256": "093d97a25eb775df8ceb0312cad87bd75da2ad0954cd6938b918121c23dbf53c",
+      "size": 768542
+    },
+    "CookedPC/ATD/UI/ATD31_HUD.upk": {
+      "sha256": "507442601a3b41ed1fc4e813ec3503545073acfc0f8eac8f4923ea99fd353bc4",
+      "size": 1722791
+    },
+    "CookedPC/ATD/UI/ATD32_HUD.upk": {
+      "sha256": "d9453e605d74a14386a35c64abd0b477e92436156711235ddc809e016ea1554f",
+      "size": 1395663
+    },
+    "CookedPC/ATD/UI/ATD33_HUD.upk": {
+      "sha256": "b7fbed0ca0e28a121feddde5bfa80e5471984cbb95a5ca63bdb2a91ee2fc63a8",
+      "size": 2396671
+    },
+    "CookedPC/ATD/UI/ATD34_HUD.upk": {
+      "sha256": "762179e64118b560730bce155114c110cb82dc166b437929c934e4e822bd5d41",
+      "size": 927515
+    },
+    "CookedPC/ATD/UI/ATDE_HUD.upk": {
+      "sha256": "4ff8c9d9de83ee8de9821791cab05f64c03e0f3989f83a4c7a0ed79cc96d1bc8",
+      "size": 2416746
+    },
+    "CookedPC/ATD/UI/ATDGameHeroTrapUIAsset.upk": {
+      "sha256": "31128bf51fed0ec329578d509a1c3d50c3fde8a532d0fbe53bbd7e39e91899d2",
+      "size": 349529
+    },
+    "CookedPC/ATD/UI/ATDGameUIAssert.upk": {
+      "sha256": "5337c7dafad9b039424fefcfd316a206e54a88bcdbc0f4565608f1e7bc9082e7",
+      "size": 3362740
+    },
     "CookedPC/ATD/UI/ATDHUD.upk": {
       "sha256": "f88c0656972f708e7c1c0b71f441406262b3371ed0f2dd6a0dd1abf20a2073d9",
       "size": 5750543
@@ -12,21 +96,89 @@
       "sha256": "75e9253b9773abaa3ed68afbc7e4b15cde799773b508fba815fde64f57de2cc4",
       "size": 3194557
     },
+    "CookedPC/PVE/AD10HJ_Task.upk": {
+      "sha256": "b7a7e2bfbeba00eeb2a1eea96e761421ae9644cb05e38e1ae83d0e232e22794c",
+      "size": 4978743
+    },
+    "CookedPC/PVE/AD16_HUD.upk": {
+      "sha256": "d2746a1d816ee36e61701a66846d42061a6ef9ce3a7668ba755b034d38b1846e",
+      "size": 2972541
+    },
+    "CookedPC/PVE/AD17_HUD.upk": {
+      "sha256": "317b7b501ed79af7e989a1046aeefc3e211ff8af9eac9c21253c436040e06e26",
+      "size": 2497358
+    },
+    "CookedPC/PVE/AD18_HUD.upk": {
+      "sha256": "833ccea83ff629ebbd60efd8e296bc44de0d6d15c24b4a1510f3b2ac2a33c93d",
+      "size": 3471194
+    },
+    "CookedPC/PVE/AD19_HUD.upk": {
+      "sha256": "1f30622497b48723c04762ee96ad55a96ea5a9fd96fa120f6afbe21d31064a1f",
+      "size": 3535797
+    },
+    "CookedPC/PVE/AD20_HUD.upk": {
+      "sha256": "d98182fe5f357e8938f88773d8845f40e42c36c50dfb7c23af4a33ddb7f80ce6",
+      "size": 4040438
+    },
     "CookedPC/PVE/AD21_HUD.upk": {
       "sha256": "baec05345df7c85fa2f65d95441d79d8bca259fbfa139798b07be3b8abb691e7",
       "size": 3530217
+    },
+    "CookedPC/PVE/AD22_HUD.upk": {
+      "sha256": "81b2590a9ebf43cc8b207c4e843378efe7320dfc9dc98ad110ffe5db4d2d4045",
+      "size": 2320842
+    },
+    "CookedPC/PVE/AD23_HUD.upk": {
+      "sha256": "d70038e22119a48cbf51273be4c201a4d36ca245c758a4cea4e4bb54544c345a",
+      "size": 1720042
+    },
+    "CookedPC/PVE/AD24_HUD.upk": {
+      "sha256": "ecbabc0ac0b3b3085394e1905533b24a65cabf08333e81c4a71c648ea7d4ec56",
+      "size": 3571012
+    },
+    "CookedPC/PVE/AD25_HUD.upk": {
+      "sha256": "0b0c37c05c2f66462d5bc82256ad95aace83550afc48978353a2932c11a52665",
+      "size": 2609060
+    },
+    "CookedPC/PVE/AD26_HUD.upk": {
+      "sha256": "44d93c69bdde93c8ae366338383f8a544aa58c68d823acad6f92fd11030b4576",
+      "size": 2885707
+    },
+    "CookedPC/PVE/AD27_HUD.upk": {
+      "sha256": "47add34ad8bf710131fc1412246b7caf8316afa8adedf0266dd2dff34fd04422",
+      "size": 2665675
+    },
+    "CookedPC/PVE/AD2HJ_Task.upk": {
+      "sha256": "6448692a40a6af3da6350e2877c2cf87ac16a438135107af375cf2bf916d69fe",
+      "size": 3967418
     },
     "CookedPC/PVE/AD42_HUD.upk": {
       "sha256": "f41fd15cc7415da18741747129a2939b9b61325959e4b37c6c5b341746b08340",
       "size": 2593007
     },
+    "CookedPC/PVE/AD43_A_Task.upk": {
+      "sha256": "60e36567c6cacf94ac348cd6f7cf6a27202aeeeabc5b18a7698da038f075ca28",
+      "size": 34349072
+    },
     "CookedPC/PVE/AD43_HUD.upk": {
       "sha256": "04344799be5599d3d8ebbdb24482914b0a6bb1c380fdb1ade84c2789deb150e5",
       "size": 2338273
     },
+    "CookedPC/PVE/AD8HJ_HUD.upk": {
+      "sha256": "3e351bf78c829d5b3256d34ee67d19ae356e962236bfc87deaf14a9eff986e2d",
+      "size": 5960
+    },
+    "CookedPC/PVE/ADHJ_Task.upk": {
+      "sha256": "f62344393b7ce28943848e171565945dac4104cf94b923b1d33e3b5c65eb79ab",
+      "size": 3241117
+    },
     "CookedPC/PVE/ADHUD.upk": {
       "sha256": "cfdd0a6ce8ced70169c178cd98bf0f5ce1a41867d57dcff56eb9cf3e473fc249",
       "size": 36672902
+    },
+    "CookedPC/PVE/ATD4_Task_01.upk": {
+      "sha256": "e08668205ad81730b9a5c45de47658b7f57b05bc389d341e7aede95cd1b386c0",
+      "size": 25610730
     },
     "CookedPC/PVE/BPHUD.upk": {
       "sha256": "77380aa2242a9947a723ec9879b01211847938a89af6504f80480ae170222d25",
@@ -72,6 +224,10 @@
       "sha256": "837a3be173fe6c1b6201c38572d250165e98b1e9d5832e91d3a312224a018a9e",
       "size": 1050149
     },
+    "CookedPC/UI/AD14HUD.upk": {
+      "sha256": "ccf256f63ed36f92364950c00f5d957ba6cd2ec1d7b5358e123021c423da4bae",
+      "size": 4002404
+    },
     "CookedPC/UI/CATHUD.upk": {
       "sha256": "81ae932928ec76a0047503af0575956374c1765ebac3525df7362956d50ee667",
       "size": 6919369
@@ -83,6 +239,10 @@
     "CookedPC/UI/TGJokerHUD.upk": {
       "sha256": "5fd3dc463106fe214b098b59896bfb5f19ab1525117dda97f1b7c677ae9f8c27",
       "size": 5127160
+    },
+    "CookedPC/UI/TGSquidHUD.upk": {
+      "sha256": "e9e534ce306a69f770e2b3be95032c54f74697b308a4e3f31b373dc82f9a4bfc",
+      "size": 1211107
     },
     "CookedPC/UI/TG_InGameHud.upk": {
       "sha256": "6a43838c566ff8051a30787d8480ae9d88e8238cdf7cf94b2b306b4ea368591d",
