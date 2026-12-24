@@ -30,6 +30,11 @@ class MatchHudDataTests(unittest.TestCase):
         self.assertIn("Texture.TaskA_02", textures)
 
 
+    def test_the_portrait_names_are_covered(self):
+        textures = match_hud.table()["CookedPC/UI/TG_InGameHud.upk"]
+        self.assertEqual({n: s["captions"][0]["spans"][0][0] for n, s in textures.items()},
+                         {"Avatar.Avatar_Gov": "GSDU", "Avatar.Avatar_Reb": "Ranger"})
+
     def test_a_top_level_texture_is_found(self):
         class Package:
             imports = [{"name": "Texture2D"}]
