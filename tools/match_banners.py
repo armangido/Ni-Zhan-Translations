@@ -54,6 +54,7 @@ def layout(image, english):
     parts = english.split("|")
     alpha = image.getchannel("A")
     value = ImageChops.lighter(ImageChops.lighter(image.getchannel("R"), image.getchannel("G")), image.getchannel("B"))
+    lit = ImageChops.multiply(value, alpha)  # what shows: a pale but see-through backdrop counts as dark
     px = image.load()
     if english.startswith("Task: "):
         kx, ky = w / 256, h / 64
@@ -68,14 +69,14 @@ def layout(image, english):
     area = solid.crop(bbox)
     backdrop = area.histogram()[255] > 0.8 * area.width * area.height
     if backdrop:  # text is what is clearly brighter than the backdrop around it
-        inner = value.crop(bbox)
+        inner = lit.crop(bbox)
         counts = inner.histogram()
         median, seen = 0, 0
         for median, n in enumerate(counts):
             seen += n
             if seen * 2 >= inner.width * inner.height:
                 break
-        mask = ImageChops.multiply(value.point(lambda v: 255 if v > min(median + 70, 235) else 0), solid)
+        mask = ImageChops.multiply(lit.point(lambda v: 255 if v > min(median + 70, 235) else 0), solid)
     else:
         mask = ImageChops.multiply(value.point(lambda v: 255 if v > 90 else 0), solid)
     text = mask.getbbox()
@@ -91,7 +92,7 @@ def layout(image, english):
         filled = solid.crop((a, part[1], b, part[3])).histogram()[255] / (width * height)
         square = 0.4 * h <= width <= 0.8 * h and height >= 0.4 * h and filled > 0.75
         mark = width <= 0.2 * h and height >= 0.4 * h
-        if square or mark:
+        if mark or (square and len(parts) == 1):
             icon = [max(a - 3, 1), max(part[1] - 3, 0), min(b + 3, w - 1), min(part[3] + 3, h)]
             runs = runs[1:]
     if len(runs) < len(parts):
