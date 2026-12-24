@@ -241,6 +241,28 @@
     "Library_Panel": {
       "武器比较": "Compare",
       "请将鼠标移到需要比较的同类型武器上": "Point at a same-type weapon."
+    },
+    "CreateRole": {
+      "确认昵称": "Check",
+      "8个汉字或16个英文字母 不可使用特殊符号": "8 Chinese or 16 letters, no symbols",
+      "可以使用_-*[]": "Allowed: _-*[]",
+      "您输入的昵称不合法，请重新输入！": "Invalid nickname, try another",
+      "新手名称已存在": "Name taken",
+      "您可以从以下角色中的正反阵营内各选择一个作为您的默认角色": "Pick a default character for each side",
+      "赠送游戏币：": "Bonus GP:",
+      "选择角色": "Character",
+      "提示：完成新手任务会获得丰厚的奖励哦！": "Beginner missions give big rewards!"
+    },
+    "CreatRole": {
+      "确认昵称": "Check",
+      "8个汉字或16个英文字母 不可使用特殊符号": "8 Chinese or 16 letters, no symbols",
+      "可以使用_-*[]": "Allowed: _-*[]",
+      "您输入的昵称不合法，请重新输入！": "Invalid nickname, try another",
+      "新手名称已存在": "Name taken",
+      "您可以从以下角色中的正反阵营内各选择一个作为您的默认角色": "Pick a default character for each side",
+      "赠送游戏币：": "Bonus GP:",
+      "选择角色": "Character",
+      "提示：完成新手任务会获得丰厚的奖励哦！": "Beginner missions give big rewards!"
     }
   }
 }

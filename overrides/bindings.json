@@ -382,5 +382,45 @@
     "occurrence": 1,
     "section": "TGUI_ItemList",
     "source": "售出"
+  },
+  {
+    "english": "Nickname too long",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "NickNameLengthLong",
+    "occurrence": 1,
+    "section": "TGMessageBox",
+    "source": "您输入的昵称长度过长，请重新输入"
+  },
+  {
+    "english": "Nickname needs 4+ characters",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "NickNameLengthShort",
+    "occurrence": 1,
+    "section": "TGMessageBox",
+    "source": "您输入的昵称长度小于4，请重新输入"
+  },
+  {
+    "english": "No spaces allowed",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "SpaceInNickName",
+    "occurrence": 1,
+    "section": "TGMessageBox",
+    "source": "昵称有空格，请重新输入"
+  },
+  {
+    "english": "Nickname already taken",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "NickNameExist",
+    "occurrence": 1,
+    "section": "TGMessageBox",
+    "source": "您输入的昵称已经有人使用，请重新输入"
+  },
+  {
+    "english": "Nickname not allowed, try another",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "IllegalNickName",
+    "occurrence": 1,
+    "section": "TGMessageBox",
+    "source": "角色昵称内容不可用，请换一个试试"
   }
 ]
