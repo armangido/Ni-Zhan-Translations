@@ -15,6 +15,7 @@ import nzqq_tr as tr  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
 import channel_list_gfx  # noqa: E402
+import quick_game_gfx  # noqa: E402
 import gfx_writer  # noqa: E402
 import help_menu_gfx  # noqa: E402
 import room_settings_gfx  # noqa: E402
@@ -133,6 +134,8 @@ def patch_ui_package(raw, translate, version, rel):
         new = create_room_gfx.patch_package(new)
     if version == "v155" and rel in channel_list_gfx.PATHS:
         new = channel_list_gfx.patch_package(new)
+    if version == "v155" and rel in quick_game_gfx.PATHS:
+        new = quick_game_gfx.patch_package(new)
     if version == "v155" and rel in room_settings_gfx.PATHS:
         new = room_settings_gfx.patch_package(new)
     if version == "v155" and rel in ui_texture_captions.paths():
