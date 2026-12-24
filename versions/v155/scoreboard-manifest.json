@@ -12,6 +12,18 @@
       "sha256": "75e9253b9773abaa3ed68afbc7e4b15cde799773b508fba815fde64f57de2cc4",
       "size": 3194557
     },
+    "CookedPC/PVE/AD21_HUD.upk": {
+      "sha256": "baec05345df7c85fa2f65d95441d79d8bca259fbfa139798b07be3b8abb691e7",
+      "size": 3530217
+    },
+    "CookedPC/PVE/AD42_HUD.upk": {
+      "sha256": "f41fd15cc7415da18741747129a2939b9b61325959e4b37c6c5b341746b08340",
+      "size": 2593007
+    },
+    "CookedPC/PVE/AD43_HUD.upk": {
+      "sha256": "04344799be5599d3d8ebbdb24482914b0a6bb1c380fdb1ade84c2789deb150e5",
+      "size": 2338273
+    },
     "CookedPC/PVE/ADHUD.upk": {
       "sha256": "cfdd0a6ce8ced70169c178cd98bf0f5ce1a41867d57dcff56eb9cf3e473fc249",
       "size": 36672902
@@ -19,6 +31,10 @@
     "CookedPC/PVE/BPHUD.upk": {
       "sha256": "77380aa2242a9947a723ec9879b01211847938a89af6504f80480ae170222d25",
       "size": 503685
+    },
+    "CookedPC/PVE/ChallengeHUD.upk": {
+      "sha256": "a56476ebcaa88a8c48e549d84c82eef3e14509a547956c99a9beaee6b09ea213",
+      "size": 16644471
     },
     "CookedPC/PVE/IFHUD.upk": {
       "sha256": "68937e8069021e0caa6b2969642017fc7bb8e610f499c0c25d4dda3cb7512bff",
