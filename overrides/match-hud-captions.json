@@ -4692,5 +4692,259 @@
     }
    ]
   }
+ },
+ "CookedPC/ATD/UI/ATDGameUIAssert.upk": {
+  ".HUD_TransferTrapTipTex": {
+   "size": [
+    320,
+    64
+   ],
+   "captions": [
+    {
+     "source": "按",
+     "erase": [
+      [
+       7,
+       20,
+       30,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "Press",
+       "#f6dcdc"
+      ]
+     ],
+     "x": 38,
+     "y": 32,
+     "size": 14,
+     "max": 36,
+     "align": "right",
+     "shadow": 220
+    },
+    {
+     "source": "放置陷阱,按",
+     "erase": [
+      [
+       71,
+       20,
+       173,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "to place trap,",
+       "#f6dcdc"
+      ]
+     ],
+     "x": 120,
+     "y": 32,
+     "size": 15,
+     "max": 104,
+     "align": "center",
+     "shadow": 220
+    },
+    {
+     "source": "或",
+     "erase": [
+      [
+       204,
+       20,
+       224,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "or",
+       "#f6dcdc"
+      ]
+     ],
+     "x": 218,
+     "y": 32,
+     "size": 15,
+     "max": 32,
+     "align": "center",
+     "shadow": 220
+    },
+    {
+     "source": "取消",
+     "erase": [
+      [
+       272,
+       20,
+       313,
+       44
+      ]
+     ],
+     "spans": [
+      [
+       "to cancel",
+       "#f6dcdc"
+      ]
+     ],
+     "x": 265,
+     "y": 32,
+     "size": 14,
+     "max": 54,
+     "align": "left",
+     "shadow": 220
+    }
+   ]
+  }
+ },
+ "CookedPC/UI/AD14HUD.upk": {
+  "Final.CountDownTip": {
+   "size": [
+    172,
+    32
+   ],
+   "captions": [
+    {
+     "source": "“~键”开/关地图",
+     "erase": [
+      [
+       5,
+       6,
+       124,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "~ : show/hide map",
+       "#eef4f6"
+      ]
+     ],
+     "x": 9,
+     "y": 16,
+     "size": 14,
+     "max": 132,
+     "align": "left"
+    }
+   ]
+  },
+  "Help.OpenLocalMapTip": {
+   "size": [
+    240,
+    44
+   ],
+   "captions": [
+    {
+     "source": "左键可进入区域地图",
+     "erase": [
+      [
+       44,
+       13,
+       226,
+       31
+      ]
+     ],
+     "spans": [
+      [
+       "Left-click for the area map",
+       "#eef4f6"
+      ]
+     ],
+     "x": 135,
+     "y": 22,
+     "size": 14,
+     "max": 180,
+     "align": "center"
+    }
+   ]
+  },
+  "Help.OpenMapTip": {
+   "size": [
+    240,
+    44
+   ],
+   "captions": [
+    {
+     "source": "按“~”键开启地图",
+     "erase": [
+      [
+       44,
+       13,
+       226,
+       31
+      ]
+     ],
+     "spans": [
+      [
+       "Press ~ to open the map",
+       "#eef4f6"
+      ]
+     ],
+     "x": 135,
+     "y": 22,
+     "size": 14,
+     "max": 180,
+     "align": "center"
+    }
+   ]
+  },
+  "Help.ReturnGlobalMapTip": {
+   "size": [
+    240,
+    44
+   ],
+   "captions": [
+    {
+     "source": "鼠标右击可返回全局地图",
+     "erase": [
+      [
+       14,
+       13,
+       198,
+       31
+      ]
+     ],
+     "spans": [
+      [
+       "Right-click for the world map",
+       "#eef4f6"
+      ]
+     ],
+     "x": 106,
+     "y": 22,
+     "size": 14,
+     "max": 178,
+     "align": "center"
+    }
+   ]
+  },
+  "Help.TransferTip": {
+   "size": [
+    204,
+    60
+   ],
+   "captions": [
+    {
+     "source": "点击发起传送",
+     "erase": [
+      [
+       20,
+       8,
+       186,
+       27
+      ]
+     ],
+     "spans": [
+      [
+       "Click to teleport",
+       "#eef4f6"
+      ]
+     ],
+     "x": 102,
+     "y": 17,
+     "size": 14,
+     "max": 170,
+     "align": "center"
+    }
+   ]
+  }
  }
 }
