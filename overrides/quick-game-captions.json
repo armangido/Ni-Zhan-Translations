@@ -1,0 +1,14 @@
+{
+  "about": "Quick (F3) menu (QuickGame movie, tools/quick_game_gfx.py). Names come from translations/v155/maps-modes.json (New Room short labels); labels here override them for this menu only. lists: extra entries. suffixes: the tag the game adds after a map name, written here with its closing bracket; shortened so name and tag fit the column.",
+  "lists": {
+    "特殊战": "Special",
+    "Special Wpn": "Special"
+  },
+  "suffixes": {
+    "Normal)": "N)",
+    "普通)": "N)",
+    "困难)": "Hard)",
+    "简单)": "Easy)",
+    "全部)": "All)"
+  }
+}

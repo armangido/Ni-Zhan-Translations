@@ -15,6 +15,7 @@ import nzqq_tr as tr  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
 import channel_list_gfx  # noqa: E402
+import quick_game_gfx  # noqa: E402
 import gfx_writer  # noqa: E402
 import help_menu_gfx  # noqa: E402
 import room_settings_gfx  # noqa: E402
@@ -128,11 +129,15 @@ def patch_ui_package(raw, translate, version, rel):
     if version == "v155" and rel in help_menu_gfx.PATHS:
         # One-character Help lines first; the glossary pass then sees English and empty boxes only.
         raw, _lines = help_menu_gfx.patch_package(raw)
+    if version == "v155" and rel in quick_game_gfx.PATHS:
+        raw = quick_game_gfx.shrink_package(raw)
     new, report = ui_package.patch_package(raw, translate)
     if version == "v155" and rel in create_room_gfx.PATHS:
         new = create_room_gfx.patch_package(new)
     if version == "v155" and rel in channel_list_gfx.PATHS:
         new = channel_list_gfx.patch_package(new)
+    if version == "v155" and rel in quick_game_gfx.PATHS:
+        new = quick_game_gfx.patch_package(new)
     if version == "v155" and rel in room_settings_gfx.PATHS:
         new = room_settings_gfx.patch_package(new)
     if version == "v155" and rel in ui_texture_captions.paths():
