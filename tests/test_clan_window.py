@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 import label_width  # noqa: E402
+import script_strings  # noqa: E402
 import ui_install  # noqa: E402
 
 MOVIES = ("TeamSystemNew", "TeamRoom")
@@ -42,6 +43,14 @@ class ClanWindowTests(unittest.TestCase):
                 with self.subTest(movie=name, source=source):
                     self.assertTrue(english.isascii())
                     self.assertLessEqual(label_width.width_units(english) * size / 100, box, english)
+
+    def test_clan_roles_match_between_script_and_window(self):
+        roles = script_strings.strings_for("CookedPC/UTGame.u")
+        for source in ("队长", "荣誉队长", "副队长", "教官", "正式成员", "实习成员"):
+            with self.subTest(source=source):
+                script_strings.encode_fstring(source, roles[source])  # fits the string's slot
+                for name in MOVIES:
+                    self.assertEqual(self.movies[name][source], roles[source])
 
     def test_header_html_keeps_its_tags(self):
         translate = ui_install.make_translate().for_movie("TeamRoom")

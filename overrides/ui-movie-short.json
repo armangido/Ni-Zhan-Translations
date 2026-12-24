@@ -265,6 +265,11 @@
       "提示：完成新手任务会获得丰厚的奖励哦！": "Beginner missions give big rewards!"
     },
     "TeamSystemNew": {
+      "实习成员": "Trainee",
+      "正式成员": "Member",
+      "教官": "Coach",
+      "副队长": "Deputy",
+      "队长": "Chief",
       "您的好友": "Friend",
       "战队商城": "Store",
       "级": "Lv",
@@ -343,7 +348,7 @@
       "操作": "Edit",
       "分组积分": "Points",
       "成员数": "Members",
-      "荣誉队长": "Co-Leader",
+      "荣誉队长": "Co-Chief",
       "白银仓库": "Silver",
       "可用声望:": "Rep.:",
       "每日可领用次数：": "Daily uses:",
@@ -392,6 +397,11 @@
       "战队系统": "Clans"
     },
     "TeamRoom": {
+      "实习成员": "Trainee",
+      "正式成员": "Member",
+      "教官": "Coach",
+      "副队长": "Deputy",
+      "队长": "Chief",
       "您的好友": "Friend",
       "战队商城": "Store",
       "级": "Lv",
@@ -470,7 +480,7 @@
       "操作": "Edit",
       "分组积分": "Points",
       "成员数": "Members",
-      "荣誉队长": "Co-Leader",
+      "荣誉队长": "Co-Chief",
       "白银仓库": "Silver",
       "可用声望:": "Rep.:",
       "每日可领用次数：": "Daily uses:",
