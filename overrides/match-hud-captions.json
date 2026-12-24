@@ -4692,5 +4692,71 @@
     }
    ]
   }
+ },
+ "CookedPC/UI/TG_InGameHud.upk": {
+  "Avatar.Avatar_Gov": {
+   "size": [
+    256,
+    128
+   ],
+   "captions": [
+    {
+     "source": "守卫者",
+     "erase": [
+      [
+       20,
+       100,
+       110,
+       128
+      ]
+     ],
+     "spans": [
+      [
+       "GSDU",
+       "#ffffff"
+      ]
+     ],
+     "x": 61,
+     "y": 115,
+     "size": 20,
+     "max": 88,
+     "align": "center",
+     "bold": true,
+     "shadow": 200
+    }
+   ]
+  },
+  "Avatar.Avatar_Reb": {
+   "size": [
+    256,
+    128
+   ],
+   "captions": [
+    {
+     "source": "突击者",
+     "erase": [
+      [
+       20,
+       100,
+       110,
+       128
+      ]
+     ],
+     "spans": [
+      [
+       "Ranger",
+       "#ffffff"
+      ]
+     ],
+     "x": 61,
+     "y": 115,
+     "size": 20,
+     "max": 88,
+     "align": "center",
+     "bold": true,
+     "shadow": 200
+    }
+   ]
+  }
  }
 }
