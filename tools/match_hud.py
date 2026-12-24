@@ -89,6 +89,8 @@ def paint(image, caption):
     align = caption.get("align", "left")
     x = caption["x"] - {"left": 0, "center": total / 2, "right": total}[align]
     y = caption["y"]
+    if align == "center":  # a longer line than the original may need to move off its centre to stay inside
+        x = min(max(x, 2), w - 2 - total)
     x = round(x)
     layer = Image.new("RGBA", image.size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)

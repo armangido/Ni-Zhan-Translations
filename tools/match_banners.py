@@ -123,8 +123,11 @@ def layout(image, english):
                 caption["wipe"] = [[0, 0, w, h]]
             else:
                 caption.update(x=(a + b) // 2, align="center", max=2 * min((a + b) // 2, w - (a + b) // 2) - 8)
+        elif i == 0 and icon:  # the mark moves left to make room for the longer English
+            caption.update(icon=icon, x=b, align="right", max=b - (icon[2] - icon[0]) - 12)
+            caption["wipe"] = [[0, 0, b + 2, h], [pieces[1][0] - 2, 0, w, h]]
         elif i == 0:
-            caption.update(x=b, align="right", max=b - (icon[2] + 6 if icon else 4))
+            caption.update(x=b, align="right", max=b - 4)
         else:
             right = pieces[i + 1][0] - 6 if i + 1 < len(parts) else w - 4
             caption.update(x=a, align="left", max=right - a)
