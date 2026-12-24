@@ -100,7 +100,19 @@
       "技能始终显示": "Always Show",
       "技能冷却时显示": "On Cooldown",
       "鼠标前滚": "Whl Up",
-      "鼠标后滚": "Whl Dn"
+      "鼠标后滚": "Whl Dn",
+      "取消二级密码": "Disable PIN",
+      "开启二级密码": "Enable PIN",
+      "修改二级密码": "Change PIN",
+      "强行解除二级密码": "Force Remove PIN",
+      "强行解除二级密码剩余时间: <font color='#68e6d6'>": "PIN removal in: <font color='#68e6d6'>",
+      "天": "d",
+      "小时": "h",
+      "分钟": "m",
+      "可设置敏感操作包括：消耗NZ点卷操作，退出战队操作，战队仓库捐献操作，工程分解系统，仓库删除操作，芯片删除操作，交易行系统。": "Protects: NZ Point spending, leaving a Clan, Clan Depot donations, salvage, deleting Depot items or chips, and the Market.",
+      "可设置敏感操作包括：消耗NZ点券操作，退出战队操作，战队仓库捐献操作，工程分解系统，仓库删除操作，芯片删除操作，交易行系统，碎片系统，战甲系统，深渊秘境。": "Protects: NZ Point spending, leaving a Clan, Clan Depot donations, salvage, deleting Depot items or chips, Market, Shards, Armor, Abyssal Realm.",
+      "以上敏感操作在该账号登录期间只需要成功认证1次，后则不需要再次认证。": "Verify 1 time per login and these actions stay unlocked.",
+      "温馨提示：强行解除二级密码会在 7天 后自动生效。": "Forced PIN removal takes 7 days."
     },
     "roleInformation": {
       "ROLEINRORMATION": "ROLE INFORMATION",
@@ -263,6 +275,30 @@
       "赠送游戏币：": "Bonus GP:",
       "选择角色": "Character",
       "提示：完成新手任务会获得丰厚的奖励哦！": "Beginner missions give big rewards!"
+    },
+    "SecondPassword": {
+      "修改二级密码": "Change PIN",
+      "变更设置": "Settings",
+      "二级密码验证": "Verify PIN",
+      "设置二级密码": "Set PIN",
+      "旧密码:": "Old:",
+      "新密码:": "New:",
+      "再次输入:": "Repeat:",
+      "输入密码:": "PIN:",
+      "确认密码:": "Confirm:",
+      "请用鼠标点击输入6位数字二级密码": "Click to enter your 6-digit PIN",
+      "开启NZ点券锁": "NZ Points",
+      "开启退出战队锁": "Leave Clan",
+      "开启战队仓库捐赠锁": "Clan Donations",
+      "开启工程分解锁": "Salvage",
+      "工程分解锁": "Salvage",
+      "开启仓库删除锁": "Depot Delete",
+      "开启芯片删除锁": "Chip Delete",
+      "开启交易行锁": "Market",
+      "开启神兵安全锁": "Divine Arms",
+      "开启碎片系统锁": "Shards",
+      "开启深渊秘境锁": "Abyssal Realm",
+      "开启战甲系统锁": "Armor"
     }
   }
 }
