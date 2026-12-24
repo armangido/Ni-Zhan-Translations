@@ -78,8 +78,13 @@ class MovieShortLabelTests(unittest.TestCase):
                     if english == " ":  # drops a word English does not need
                         self.assertEqual(len(source), 1)
                         continue
+                    friends = movie in ("GeneralPlayerList", "FriendPanel_New")
+                    if friends and source == "状态":  # leading space nudges a centred header clear of "Tag"
+                        english = english.lstrip()
                     # Movie text is Flash text, not ini: "\r" stacks a label in a narrow vertical tab.
                     self.assertTrue(ini.valid(source, english.replace("\r", " ")))
+                    if friends and source == "禁止陌生人邀请":  # box measured in test_friends_window
+                        continue
                     self.assertLessEqual(len(english), len(source) * 2 + 1)
 
     def test_rank_counter_reads_as_a_number(self):

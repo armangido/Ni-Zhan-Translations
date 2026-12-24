@@ -3,7 +3,21 @@
   "movies": {
     "GeneralPlayerList": {
       "军衔": "Lvl",
-      "操作": "Menu"
+      "操作": "Menu",
+      "添加好友": "+ Friend",
+      "添加分组": "+ Group",
+      "状态": " State",
+      "信息接收": "Messages",
+      "身份验证": "Identity",
+      "好友系统设置": "Friend Setup",
+      "能通过QQ号码找到我": "Findable by QQ number",
+      "禁止陌生人邀请": "No stranger invites",
+      "不允许任何人加我为好友": "No one can add me",
+      "允许任何人加我为好友": "Anyone can add me",
+      "加我为好友需要进行身份验证": "Require approval to add me",
+      "密语": "DM",
+      "跟随": "Join",
+      "(右键点击进行操作)": "(Right-click)"
     },
     "Background_New": {
       "活动": "Evts",
@@ -100,7 +114,8 @@
       "技能始终显示": "Always Show",
       "技能冷却时显示": "On Cooldown",
       "鼠标前滚": "Whl Up",
-      "鼠标后滚": "Whl Dn"
+      "鼠标后滚": "Whl Dn",
+      "按键说话": "PTT"
     },
     "roleInformation": {
       "ROLEINRORMATION": "ROLE INFORMATION",
@@ -263,6 +278,22 @@
       "赠送游戏币：": "Bonus GP:",
       "选择角色": "Character",
       "提示：完成新手任务会获得丰厚的奖励哦！": "Beginner missions give big rewards!"
+    },
+    "FriendPanel_New": {
+      "添加好友": "+ Friend",
+      "添加分组": "+ Group",
+      "状态": " State",
+      "信息接收": "Messages",
+      "身份验证": "Identity",
+      "好友系统设置": "Friend Setup",
+      "能通过QQ号码找到我": "Findable by QQ number",
+      "禁止陌生人邀请": "No stranger invites",
+      "不允许任何人加我为好友": "No one can add me",
+      "允许任何人加我为好友": "Anyone can add me",
+      "加我为好友需要进行身份验证": "Require approval to add me",
+      "密语": "DM",
+      "跟随": "Join",
+      "(右键点击进行操作)": "(Right-click)"
     }
   }
 }
