@@ -1,5 +1,5 @@
 {
-  "about": "Smaller font, in movie pixels, for labels of one movie whose English does not fit the box at the game's size; keyed by the label's Chinese text. Room search window: the filter labels share one size so they match.",
+  "about": "Smaller font, in movie pixels, for labels of one movie whose English does not fit the box at the game's size; keyed by the label's Chinese text. Room search window: the filter labels share one size so they match. Room lobby: the header's channel and room name gets a slightly smaller font.",
   "movies": {
     "findRoomList": {
       "分类": 16,
@@ -9,6 +9,9 @@
       "地图": 16,
       "房间空位": 16,
       "胜利目标": 16
+    },
+    "Room_New": {
+      "移动和教育网专区-爆破团队频道3-(122）-一二三四五六七": 11
     }
   }
 }

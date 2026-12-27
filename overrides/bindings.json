@@ -422,5 +422,13 @@
     "occurrence": 1,
     "section": "TGMessageBox",
     "source": "角色昵称内容不可用，请换一个试试"
+  },
+  {
+    "english": "For Love",
+    "file": "Localization/CHT/UTGameUI.cht",
+    "key": "DefaultNameInAll_0",
+    "occurrence": 1,
+    "section": "TGMatchTypeIntructions",
+    "source": "为爱逆战，与世不同"
   }
 ]
