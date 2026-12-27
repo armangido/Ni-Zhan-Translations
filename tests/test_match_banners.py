@@ -46,6 +46,20 @@ class MatchBannerPaintTests(unittest.TestCase):
         self.assertEqual((left["align"], right["align"]), ("right", "left"))
         self.assertLess(left["x"], right["x"] - 50)
 
+    def test_button_art_is_kept_around_the_new_word(self):
+        image = self.picture((20, 8, 236, 56), background=(0, 0, 0, 0))
+        draw = ImageDraw.Draw(image)
+        draw.rectangle((20, 8, 236, 56), fill=(20, 90, 110, 255))
+        draw.rectangle((60, 24, 70, 40), fill=(255, 255, 255, 255))
+        match_banners.paint(image, "OK", box=[0.08, 0.12, 0.92, 0.88])
+        self.assertEqual(image.getpixel((65, 25)), (20, 90, 110, 255))
+        self.assertEqual(image.getpixel((22, 32)), (20, 90, 110, 255))
+
+    def test_words_only_does_not_keep_the_first_character_as_a_mark(self):
+        image = self.picture((100, 18, 128, 46), *[(150 + 30 * i, 18, 170 + 30 * i, 42) for i in range(5)])
+        caption = match_banners.layout(image, "Press F to use", words=True)[0]
+        self.assertNotIn("icon", caption)
+
     def test_see_through_pale_backdrop(self):
         image = self.picture((200, 20, 300, 44), background=(197, 199, 197, 58))
         caption = match_banners.layout(image, "Ready")[0]

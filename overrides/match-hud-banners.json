@@ -1,5 +1,5 @@
 {
- "about": "Mission lines and prompts painted into HUD textures, repainted by tools/match_banners.py with the scoreboard install. banners: first 10 hex digits of the SHA-1 of a picture's base pixels -> English ('|' marks a gap where the game draws a key or a number). named: per package, the pictures to repaint whose name does not say they are a mission line or prompt.",
+ "about": "Mission lines and prompts painted into HUD textures, repainted by tools/match_banners.py with the scoreboard install. banners: first 10 hex digits of the SHA-1 of a picture's base pixels -> English ('|' marks a gap where the game draws a key or a number). named: per package, the pictures to repaint whose name does not say they are a mission line or prompt. words: lettering-only pictures. buttons: lettering on drawn art, with the box (fractions of the art) that is filled over.",
  "packages": [
   "CookedPC/ATD/UI/ATD10GameUIAsset.upk",
   "CookedPC/ATD/UI/ATD10Hud.upk",
@@ -1600,7 +1600,7 @@
   "8ff72f365a": "Open the way out",
   "3a00efbcb9": "Evacuate safely",
   "a525c8bdad": "Coming soon",
-  "f0ae042749": "Permanent",
+  "f0ae042749": "Perm.",
   "ea3b91964b": "Timed",
   "752ad25475": "Target|m",
   "6a8c5e1784": "Core effect",
@@ -2434,9 +2434,9 @@
    0.88
   ],
   "1d7cfca438": [
-   0.1,
+   0.01,
    0.15,
-   0.9,
+   0.99,
    0.85
   ],
   "225e882739": [
@@ -2482,10 +2482,10 @@
    0.86
   ],
   "511d269644": [
-   0.27,
-   0.2,
-   0.92,
-   0.8
+   0.23,
+   0.18,
+   0.94,
+   0.82
   ],
   "5c3ef48efa": [
    0.12,
@@ -2548,10 +2548,10 @@
    0.88
   ],
   "aa5290adcb": [
+   0.02,
    0.08,
-   0.12,
-   0.92,
-   0.88
+   0.98,
+   0.92
   ],
   "b0545fdd7f": [
    0.08,
@@ -2572,10 +2572,10 @@
    0.86
   ],
   "d0e8747d9a": [
+   0.02,
    0.08,
-   0.12,
-   0.92,
-   0.88
+   0.98,
+   0.92
   ],
   "da83b156c0": [
    0.08,
