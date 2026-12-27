@@ -263,7 +263,12 @@ class TabCaptionDataTests(unittest.TestCase):
 
     def test_manifest_lists_every_package(self):
         manifest = score.tr.load(score.tr.ROOT / "versions/v155/scoreboard-manifest.json")
-        self.assertEqual(set(manifest["files"]), {score.REL} | set(self.packages()))
+        import match_hud
+
+        import match_banners
+
+        self.assertEqual(set(manifest["files"]),
+                         {score.REL} | set(self.packages()) | set(match_hud.table()) | set(match_banners.table()["packages"]))
 
     @unittest.skipUnless((GAME / score.TAB_REL).is_file(), "v155 game required")
     @patch.object(texture, "oodle", oodle.load(GAME))
