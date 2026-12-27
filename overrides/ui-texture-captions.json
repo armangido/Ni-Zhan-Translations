@@ -1453,46 +1453,6 @@
       "squeeze": 1,
       "margin": 2
     },
-    "ShopRoom_I13F": {
-      "source": "月券",
-      "english": "Voucher",
-      "size": [
-        64,
-        32
-      ],
-      "format": "PF_DXT5",
-      "mip_sha256": "fd626bf0ec15fcc10abbfcf5556a44b3bd4d7450de88c51a337aa78306131450",
-      "box": [
-        0,
-        0,
-        64,
-        32
-      ],
-      "font_size": 17,
-      "clear": true,
-      "outline": 1,
-      "margin": 1
-    },
-    "ShopRoom_I142": {
-      "source": "NZ点",
-      "english": "NZ Pts",
-      "size": [
-        64,
-        32
-      ],
-      "format": "PF_DXT5",
-      "mip_sha256": "ac6bd37af6c68cd08cf6f757bf522d09199827451385caa1c133bba5bfb30827",
-      "box": [
-        0,
-        0,
-        64,
-        32
-      ],
-      "font_size": 17,
-      "clear": true,
-      "outline": 1,
-      "margin": 1
-    },
     "ShopRoom_I231": {
       "source": "月券",
       "english": "Voucher",

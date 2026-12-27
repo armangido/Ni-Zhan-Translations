@@ -82,7 +82,7 @@ class TableTests(unittest.TestCase):
                                                              # currency headers and card badges
                                                              *("AvatarRoom_I" + n for n in "729 72E 8D 91C".split()),
                                                              "AvatarRoom_ICC",
-                                                             *("ShopRoom_I" + n for n in "13F 142 231 237".split())]))
+                                                             *("ShopRoom_I" + n for n in "231 237".split())]))
 
     def test_ui_install_patches_the_banner_package(self):
         self.assertIn(REL, captions.paths())
