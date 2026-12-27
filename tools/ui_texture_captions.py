@@ -131,6 +131,8 @@ def _place(image, spec, label, colour):
     for size in range(spec["font_size"], 7, -1):
         font = _font(size)
         x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge, align="center")
+        # several lines can measure to fractions of a pixel
+        x0, y0, x1, y1 = math.floor(x0), math.floor(y0), math.ceil(x1), math.ceil(y1)
         if (x1 - x0) * squeeze <= room_w and y1 - y0 <= room_h:
             break
     else:
