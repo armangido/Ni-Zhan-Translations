@@ -402,20 +402,21 @@
       "source": "新",
       "english": "NEW",
       "box": [
-        4,
-        4,
-        28,
-        28
+        2,
+        2,
+        30,
+        30
       ],
       "glyphs": [
-        4,
-        4,
-        28,
-        28
+        5,
+        5,
+        27,
+        27
       ],
       "font_size": 18,
-      "squeeze": 0.68,
-      "margin": 0
+      "squeeze": 0.7,
+      "margin": 0,
+      "solid": true
     },
     "NewLibrary_I2DC": {
       "size": [
@@ -427,20 +428,21 @@
       "source": "新",
       "english": "NEW",
       "box": [
-        4,
-        4,
-        28,
-        28
+        2,
+        2,
+        30,
+        30
       ],
       "glyphs": [
-        4,
-        4,
-        28,
-        28
+        5,
+        5,
+        27,
+        27
       ],
       "font_size": 18,
-      "squeeze": 0.68,
-      "margin": 0
+      "squeeze": 0.7,
+      "margin": 0,
+      "solid": true
     },
     "ChannelList_I509": {
       "size": [
@@ -452,20 +454,21 @@
       "source": "热",
       "english": "HOT",
       "box": [
-        4,
-        4,
-        28,
-        28
+        2,
+        2,
+        30,
+        30
       ],
       "glyphs": [
-        4,
-        4,
-        28,
-        28
+        5,
+        5,
+        27,
+        27
       ],
       "font_size": 18,
-      "squeeze": 0.68,
-      "margin": 0
+      "squeeze": 0.7,
+      "margin": 0,
+      "solid": true
     },
     "ChannelList_I21E": {
       "size": [
@@ -477,20 +480,21 @@
       "source": "爆",
       "english": "BUSY",
       "box": [
-        4,
-        4,
-        28,
-        28
+        2,
+        2,
+        30,
+        30
       ],
       "glyphs": [
-        4,
-        4,
-        28,
-        28
+        5,
+        5,
+        27,
+        27
       ],
       "font_size": 18,
-      "squeeze": 0.68,
-      "margin": 0
+      "squeeze": 0.7,
+      "margin": 0,
+      "solid": true
     },
     "ChannelList_I221": {
       "size": [
@@ -502,20 +506,21 @@
       "source": "满",
       "english": "FULL",
       "box": [
-        4,
-        4,
-        28,
-        28
+        2,
+        2,
+        30,
+        30
       ],
       "glyphs": [
-        4,
-        4,
-        28,
-        28
+        5,
+        5,
+        27,
+        27
       ],
       "font_size": 18,
-      "squeeze": 0.68,
-      "margin": 0
+      "squeeze": 0.7,
+      "margin": 0,
+      "solid": true
     },
     "ChannelList_I4BD": {
       "size": [
@@ -527,20 +532,21 @@
       "source": "限",
       "english": "LTD",
       "box": [
-        4,
-        4,
-        28,
-        28
+        2,
+        2,
+        30,
+        30
       ],
       "glyphs": [
-        4,
-        4,
-        28,
-        28
+        5,
+        5,
+        27,
+        27
       ],
       "font_size": 18,
-      "squeeze": 0.68,
-      "margin": 0
+      "squeeze": 0.7,
+      "margin": 0,
+      "solid": true
     },
     "Background_New_I19A": {
       "size": [

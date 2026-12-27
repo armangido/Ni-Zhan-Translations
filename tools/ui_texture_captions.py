@@ -72,6 +72,9 @@ def repaint(rgba, w, h, spec):
     rise = slant * (r - l)
     if clear:
         image.paste((0, 0, 0, 0), (l, t, r, b))
+    elif spec.get("solid"):     # a flat badge: paint its own most common colour over the whole box
+        common = max(source.crop((l, t, r, b)).getcolors(w * h))[1]
+        image.paste(common, (l, t, r, b))
     else:
         span = r - l + 1
         for x in range(l, r):
@@ -127,13 +130,13 @@ def _place(image, spec, label, colour):
     probe = ImageDraw.Draw(image)
     for size in range(spec["font_size"], 7, -1):
         font = _font(size)
-        x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge)
+        x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge, align="center")
         if (x1 - x0) * squeeze <= room_w and y1 - y0 <= room_h:
             break
     else:
         raise ValueError("caption does not fit: " + label)
     ink = Image.new("RGBA", (x1 - x0, y1 - y0), colour[:3] + (0,))
-    ImageDraw.Draw(ink).text((-x0, -y0), label, font=font, fill=colour, stroke_width=edge,
+    ImageDraw.Draw(ink).text((-x0, -y0), label, font=font, fill=colour, stroke_width=edge, align="center",
                              stroke_fill=(25, 22, 45, colour[3]))
     ink = ink.resize((max(1, round(ink.width * squeeze)), ink.height), Image.LANCZOS)
     if slant:
