@@ -6632,6 +6632,78 @@
      "bold": true
     }
    ]
+  },
+  "Textures.BaseHealthText_Green": {
+   "size": [
+    64,
+    32
+   ],
+   "captions": [
+    {
+     "source": "基地",
+     "title": "Base"
+    }
+   ]
+  },
+  "Textures.EnemyAircraftHealthText_Green": {
+   "size": [
+    64,
+    32
+   ],
+   "captions": [
+    {
+     "source": "航母",
+     "title": "Carrier"
+    }
+   ]
+  },
+  "Textures.BaseHealthText_Red": {
+   "size": [
+    64,
+    32
+   ],
+   "captions": [
+    {
+     "source": "基地",
+     "title": "Base"
+    }
+   ]
+  },
+  "Textures.EnemyAircraftHealthText_Red": {
+   "size": [
+    64,
+    32
+   ],
+   "captions": [
+    {
+     "source": "航母",
+     "title": "Carrier"
+    }
+   ]
+  },
+  "Textures.BaseHealthText_Yellow": {
+   "size": [
+    64,
+    32
+   ],
+   "captions": [
+    {
+     "source": "基地",
+     "title": "Base"
+    }
+   ]
+  },
+  "Textures.EnemyAircraftHealthText_Yellow": {
+   "size": [
+    64,
+    32
+   ],
+   "captions": [
+    {
+     "source": "航母",
+     "title": "Carrier"
+    }
+   ]
   }
  }
 }
