@@ -70,17 +70,19 @@ def patch_package(raw, report=None, only=None, progress=None):
             raise captions.Unavailable(str(e)) from e
         fmt = original["format"]
         spec = spec_for(card, (w, h), data)
-        if spec is None or len(original["mips"]) != 1 or fmt not in ("PF_DXT1", "PF_DXT5"):
+        if spec is None or fmt not in ("PF_DXT1", "PF_DXT5"):
             skipped.append(card)
             continue
         key = (card, mip)       # the two groups usually hold the same picture
         if key not in done:
             _, _, rgba = texture.decode(original)
-            done[key] = captions._blocks(mip, w, h, fmt, repaint(rgba, w, h, spec), spec["box"])
-        blob = writer.build_export(raw, pkg, export, None, w, h, export["offset"], base_dxt5=done[key], fmt=fmt)
+            rgba = repaint(rgba, w, h, spec)
+            done[key] = captions._blocks(mip, w, h, fmt, rgba, spec["box"]), rgba
+        blocks, rgba = done[key]    # rgba also makes the smaller mips, where a texture has them
+        blob = writer.build_export(raw, pkg, export, rgba, w, h, export["offset"], base_dxt5=blocks, fmt=fmt)
         if len(blob) > export["size"]:
             # appended after the last payload; rebuild() writes appended blobs in export-index order
-            blob = writer.build_export(raw, pkg, export, None, w, h, end, base_dxt5=done[key], fmt=fmt)
+            blob = writer.build_export(raw, pkg, export, rgba, w, h, end, base_dxt5=blocks, fmt=fmt)
             end += len(blob)
         blobs[export["index"]] = blob
     new = upk_protected.rebuild(raw, blobs)
