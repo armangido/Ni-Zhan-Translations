@@ -21,6 +21,7 @@ import gfx_writer  # noqa: E402
 import help_menu_gfx  # noqa: E402
 import room_settings_gfx  # noqa: E402
 import ui_package  # noqa: E402
+import name_plates  # noqa: E402
 import ui_texture_captions  # noqa: E402
 import upk_protected  # noqa: E402
 
@@ -166,6 +167,13 @@ def patch_ui_package(raw, translate, version, rel):
         notes = report.setdefault("textures", []) if isinstance(report, dict) else []
         try:
             new = ui_texture_captions.patch_package(new, rel, report=notes)
+        except ui_texture_captions.Unavailable as e:
+            notes.append("left alone: %s" % e)
+    if version == "v155" and rel == name_plates.table()["package"]:
+        # The titles under the player's portrait are pictures; same needs as the captions above.
+        notes = report.setdefault("textures", []) if isinstance(report, dict) else []
+        try:
+            new = name_plates.patch_package(new, report=notes)
         except ui_texture_captions.Unavailable as e:
             notes.append("left alone: %s" % e)
     return new, report
