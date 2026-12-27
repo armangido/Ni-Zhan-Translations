@@ -72,9 +72,10 @@ def repaint(rgba, w, h, spec):
     rise = slant * (r - l)
     if clear:
         image.paste((0, 0, 0, 0), (l, t, r, b))
-    elif spec.get("solid"):     # a flat badge: paint its own most common colour over the whole box
-        common = max(source.crop((l, t, r, b)).getcolors(w * h))[1]
-        image.paste(common, (l, t, r, b))
+    elif spec.get("solid"):     # a flat badge: paint the colour round the lettering over the whole box
+        ring = [pixels[x, y] for x in range(l, r) for y in (t, b - 1)]
+        ring += [pixels[x, y] for x in (l, r - 1) for y in range(t, b)]
+        image.paste(max(set(ring), key=ring.count), (l, t, r, b))
     else:
         span = r - l + 1
         for x in range(l, r):
