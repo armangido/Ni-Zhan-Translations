@@ -573,6 +573,965 @@
       "outline": 1,
       "squeeze": 0.95,
       "font_size": 18
+    },
+    "Background_I32B": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "7fcb4efe9e4ee6569a8bc6ce05fe2a3f295418d02a62fd738270c2f8e2cd3611",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I32D": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "f6e9fff739ac0b66960bfd01453bfcd7eeafce5005b23268967efba6d16d72ee",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I32F": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "1e4da06643f88f6693a3763903f8487558d1f1e6eba77b32ddee35e134f21a05",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I331": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "e3c0d899f3bffb383a84fbde3a7b58308f0dace658c32fb89daecab66f23068a",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I333": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "ebaa8f06955118e70bfb43fa604ed6886b8499b18174ec3c874eb0d278734e30",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I335": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "2345152ceb61d4f8cf4bd9a5580cf47f49be3657633902f8048a6d70b23cf932",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I337": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "8edccb1e6a23b9c77a88110eeeb59801731ed7c7193cc759e976cde277878af9",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I339": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "36ac5837aaa6d90339265a243387866c7d64d9a4d342e46467c6cbd1c52a9d92",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I33B": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "4c224ceb3fc22c28fcaa51dfd012d3c4d78552bd6a23e8fd3f20ac8370ae643c",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I33D": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "da58d90a6c460d30cf0badbf2c0f740d8fe916b5faad7117be238526d4141ddd",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I33F": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "926bc72704e7566f2b9fca494ca2df2219eb314e621711db498ef7b59f441ad5",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I341": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "ecadac7faf54e0c7662df9b09a55d6112415b5371a2214ca32cfabc962789c35",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I343": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "99a3e1b087317bfa1bc7aedf0b3df9b1b1887a957de0854348817ef8f7acdbda",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I345": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "9aa4b1362e3635bb09d0656bab3fa2c04a28a9ac990cc5723ef1021587a3365d",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I347": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "02a0bda1f33b47d164d4b9071272bc7e68f618d4dee8e80a8d480d46b00cff12",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I34D": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "7ec22de1824f605e8ae43b9acc570c6602566d8957826f468ac4ef41a3b86205",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I34F": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "778b242390317d49f2bec5a21187c1844e633a441d951821f74d4b191b9d58af",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I351": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "83eded07e0fb06f8762e1e6f5618f6e3f8e21f8e47c2d590b3380ebf7e08ea95",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I353": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "72bf057e57726cfea53b2aa02cc4261802b8ab767b6bec7c9037cd65aea8ef0a",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I355": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "fb1865f314834a55b867b0458ad80b266e51321623183bdfb0d8d7c91fa0e0ed",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I357": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "d13ae223cf2a9a473040a08cf2d93feb82668bc51f0a5a8f8a57a9b8ccbfa571",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I359": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "12e8003143fe8e98814d4406e831ef47836794e5af0ca58bb3c0b74575f8569a",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I35B": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "9ed94d0d8fffb920790895698746f544c25f43012ccf117fbf890fb6a4af7eb4",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I35D": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "97788b3c5427e83132cfa1ca69cdc2af7c4ae5cdbb94bbb7d3f374d6a2b59a12",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I35F": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "b622162848e0ac3f2777da0a486fbbcaaf3dd5b5370be2f8e294e664e7ba7925",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I361": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "659f7610f7a31f178ef4258f42317d8487dcbe04e79f82c686a3df4b3b0e4726",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "AvatarRoom_I729": {
+      "source": "月券",
+      "english": "Voucher",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "fd626bf0ec15fcc10abbfcf5556a44b3bd4d7450de88c51a337aa78306131450",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "AvatarRoom_I72E": {
+      "source": "NZ点",
+      "english": "NZ Pts",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "ac6bd37af6c68cd08cf6f757bf522d09199827451385caa1c133bba5bfb30827",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "AvatarRoom_I8D": {
+      "source": "已过期",
+      "english": "Expired",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "927436650938cca16ea89aceccacca7f5fc74af4979c37e335eb48e39be1aa2a",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "AvatarRoom_I91C": {
+      "source": "点击装备",
+      "english": "Click to Equip",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "5dd9202b07b70dd338337a3ced7434e973bc829fb8605cceba39308896082086",
+      "box": [
+        0,
+        0,
+        128,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "AvatarRoom_ICC": {
+      "source": "新品",
+      "english": "NEW",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "a7fb8b02b0b233b2873bd903deb58dce73800f8e789393ba7f5fdb9ed4b67489",
+      "box": [
+        12,
+        4,
+        100,
+        28
+      ],
+      "font_size": 18,
+      "squeeze": 1,
+      "margin": 2
+    },
+    "ShopRoom_I13F": {
+      "source": "月券",
+      "english": "Voucher",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "fd626bf0ec15fcc10abbfcf5556a44b3bd4d7450de88c51a337aa78306131450",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "ShopRoom_I142": {
+      "source": "NZ点",
+      "english": "NZ Pts",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "ac6bd37af6c68cd08cf6f757bf522d09199827451385caa1c133bba5bfb30827",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "ShopRoom_I231": {
+      "source": "月券",
+      "english": "Voucher",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "fd626bf0ec15fcc10abbfcf5556a44b3bd4d7450de88c51a337aa78306131450",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "ShopRoom_I237": {
+      "source": "NZ点",
+      "english": "NZ Pts",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "ac6bd37af6c68cd08cf6f757bf522d09199827451385caa1c133bba5bfb30827",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
     }
   },
   "CookedPC/UI/TGUI_Movies_NewUI_Two.upk": {
@@ -675,6 +1634,927 @@
       "font_size": 46,
       "dark": true,
       "shadow": 0
+    },
+    "Background_I3DC": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "7fcb4efe9e4ee6569a8bc6ce05fe2a3f295418d02a62fd738270c2f8e2cd3611",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3DE": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "f6e9fff739ac0b66960bfd01453bfcd7eeafce5005b23268967efba6d16d72ee",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3E0": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "1e4da06643f88f6693a3763903f8487558d1f1e6eba77b32ddee35e134f21a05",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3E2": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "e3c0d899f3bffb383a84fbde3a7b58308f0dace658c32fb89daecab66f23068a",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3E4": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "ebaa8f06955118e70bfb43fa604ed6886b8499b18174ec3c874eb0d278734e30",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3E6": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "2345152ceb61d4f8cf4bd9a5580cf47f49be3657633902f8048a6d70b23cf932",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3E8": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "8edccb1e6a23b9c77a88110eeeb59801731ed7c7193cc759e976cde277878af9",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3EA": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "36ac5837aaa6d90339265a243387866c7d64d9a4d342e46467c6cbd1c52a9d92",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3EC": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "4c224ceb3fc22c28fcaa51dfd012d3c4d78552bd6a23e8fd3f20ac8370ae643c",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3EE": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "da58d90a6c460d30cf0badbf2c0f740d8fe916b5faad7117be238526d4141ddd",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3F0": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "926bc72704e7566f2b9fca494ca2df2219eb314e621711db498ef7b59f441ad5",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3F2": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "ecadac7faf54e0c7662df9b09a55d6112415b5371a2214ca32cfabc962789c35",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3F4": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "99a3e1b087317bfa1bc7aedf0b3df9b1b1887a957de0854348817ef8f7acdbda",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3F6": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "9aa4b1362e3635bb09d0656bab3fa2c04a28a9ac990cc5723ef1021587a3365d",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3F8": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        256,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "02a0bda1f33b47d164d4b9071272bc7e68f618d4dee8e80a8d480d46b00cff12",
+      "box": [
+        54,
+        21,
+        202,
+        55
+      ],
+      "font_size": 22,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        74,
+        182
+      ]
+    },
+    "Background_I3FE": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "7ec22de1824f605e8ae43b9acc570c6602566d8957826f468ac4ef41a3b86205",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I400": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "778b242390317d49f2bec5a21187c1844e633a441d951821f74d4b191b9d58af",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I402": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "83eded07e0fb06f8762e1e6f5618f6e3f8e21f8e47c2d590b3380ebf7e08ea95",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I404": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "72bf057e57726cfea53b2aa02cc4261802b8ab767b6bec7c9037cd65aea8ef0a",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I406": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "fb1865f314834a55b867b0458ad80b266e51321623183bdfb0d8d7c91fa0e0ed",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I408": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "d13ae223cf2a9a473040a08cf2d93feb82668bc51f0a5a8f8a57a9b8ccbfa571",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I40A": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "12e8003143fe8e98814d4406e831ef47836794e5af0ca58bb3c0b74575f8569a",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I40C": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "9ed94d0d8fffb920790895698746f544c25f43012ccf117fbf890fb6a4af7eb4",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I40E": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "97788b3c5427e83132cfa1ca69cdc2af7c4ae5cdbb94bbb7d3f374d6a2b59a12",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I410": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "b622162848e0ac3f2777da0a486fbbcaaf3dd5b5370be2f8e294e664e7ba7925",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "Background_I412": {
+      "source": "逆战",
+      "english": "ASSAULT FIRE",
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "659f7610f7a31f178ef4258f42317d8487dcbe04e79f82c686a3df4b3b0e4726",
+      "box": [
+        27,
+        11,
+        101,
+        28
+      ],
+      "font_size": 12,
+      "clear": true,
+      "outline": 1,
+      "margin": 1,
+      "colour": [
+        240,
+        240,
+        255,
+        255
+      ],
+      "reveal": [
+        37,
+        91
+      ]
+    },
+    "AvatarRoom_I76D": {
+      "source": "月券",
+      "english": "Voucher",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "fd626bf0ec15fcc10abbfcf5556a44b3bd4d7450de88c51a337aa78306131450",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "AvatarRoom_I772": {
+      "source": "NZ点",
+      "english": "NZ Pts",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "ac6bd37af6c68cd08cf6f757bf522d09199827451385caa1c133bba5bfb30827",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "AvatarRoom_ICA": {
+      "source": "已过期",
+      "english": "Expired",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "927436650938cca16ea89aceccacca7f5fc74af4979c37e335eb48e39be1aa2a",
+      "box": [
+        0,
+        0,
+        64,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "AvatarRoom_I96B": {
+      "source": "点击装备",
+      "english": "Click to Equip",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "5dd9202b07b70dd338337a3ced7434e973bc829fb8605cceba39308896082086",
+      "box": [
+        0,
+        0,
+        128,
+        32
+      ],
+      "font_size": 17,
+      "clear": true,
+      "outline": 1,
+      "margin": 1
+    },
+    "AvatarRoom_I107": {
+      "source": "新品",
+      "english": "NEW",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "a7fb8b02b0b233b2873bd903deb58dce73800f8e789393ba7f5fdb9ed4b67489",
+      "box": [
+        12,
+        4,
+        100,
+        28
+      ],
+      "font_size": 18,
+      "squeeze": 1,
+      "margin": 2
+    },
+    "Background_I330": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "9ba29da1a8cca929a7e04e892c7e72a45759141b70ef51afcf77336b255d82d1",
+      "box": [
+        4,
+        3,
+        60,
+        19
+      ],
+      "font_size": 13,
+      "solid": true,
+      "dark": true,
+      "squeeze": 1,
+      "margin": 1
+    },
+    "Background_I338": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "8de8d8865b004fdb942238e587e9b983673a9ca1ca59f3ef0ee7587e54aedc28",
+      "box": [
+        4,
+        3,
+        60,
+        19
+      ],
+      "font_size": 13,
+      "solid": true,
+      "dark": true,
+      "squeeze": 1,
+      "margin": 1
     }
   },
   "CookedPC/UI/TG_LobbyHotUpdate.upk": {

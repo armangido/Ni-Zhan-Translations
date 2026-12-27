@@ -74,7 +74,15 @@ class TableTests(unittest.TestCase):
                                                              "MultiPlayerRoom_I536", "MultiPlayerRoom_I539",
                                                              "Background_New_I19A", "Background_New_I1CA",
                                                              "NewLibrary_I2DC", *("ChannelList_I" + n for n in
-                                                                                  "21E 221 4BD 509".split())]))
+                                                                                  "21E 221 4BD 509".split()),
+                                                             # the frames of the top-left logo animation
+                                                             *("Background_I" + n for n in
+                                                               ("32B 32D 32F 331 333 335 337 339 33B 33D 33F 341 343 345 347 "
+                                                                "34D 34F 351 353 355 357 359 35B 35D 35F 361").split()),
+                                                             # currency headers and card badges
+                                                             *("AvatarRoom_I" + n for n in "729 72E 8D 91C".split()),
+                                                             "AvatarRoom_ICC",
+                                                             *("ShopRoom_I" + n for n in "13F 142 231 237".split())]))
 
     def test_ui_install_patches_the_banner_package(self):
         self.assertIn(REL, captions.paths())

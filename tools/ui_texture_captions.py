@@ -90,9 +90,13 @@ def repaint(rgba, w, h, spec):
     glyphs = sorted((tuple(crop[i:i + 4]) for i in range(0, len(crop), 4)), key=lambda p: sum(p[:3]) * p[3])
     # "dark": dark lettering on a light plate, so take the darkest pixels instead of the brightest
     colour = glyphs[len(glyphs) // 100 if spec.get("dark") else len(glyphs) * 99 // 100]
+    if "colour" in spec:
+        colour = tuple(spec["colour"])
     label = spec["english"]
     if clear or slant or "squeeze" in spec:
         _place(image, spec, label, colour)
+        if "reveal" in spec:
+            _reveal(image, source, spec)
         return image.tobytes()
     room = r - l - 2 * spec.get("margin", 8)
     for size in range(spec["font_size"], 7, -1):
@@ -115,6 +119,22 @@ def repaint(rgba, w, h, spec):
     ImageDraw.Draw(text).text((x, y), label, font=font, fill=colour)
     image.alpha_composite(text.crop((l, t, r, b)), (l, t))
     return image.tobytes()
+
+
+def _reveal(image, source, spec):
+    """For the frames of an animation that wipes a logo in or out: show each column of the new lettering
+    only as strongly as the old lettering showed at the same place.  "reveal" is the old lettering's left
+    and right edge in a full frame."""
+    l, t, r, b = spec["box"]
+    first, last = spec["reveal"]
+    old = source.getchannel("A")
+    alpha = image.getchannel("A")
+    for x in range(l, r):
+        at = first + (x - l) * (last - first) // (r - l)
+        shown = old.crop((at, t, at + 1, b)).getextrema()[1]
+        column = alpha.crop((x, t, x + 1, b)).point(lambda v, shown=shown: v * shown // 255)
+        alpha.paste(column, (x, t))
+    image.putalpha(alpha)
 
 
 def _place(image, spec, label, colour):
