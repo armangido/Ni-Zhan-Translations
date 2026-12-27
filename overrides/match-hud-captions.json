@@ -5012,5 +5012,1626 @@
     }
    ]
   }
+ },
+ "CookedPC/PVE/IFHUD.upk": {
+  "Textures.T_VFX_HUD_IF_Tip_001": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "防线崩溃，任务失败。",
+     "title": "Defense line broken. Mission failed."
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_001_Light": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "防线崩溃，任务失败。",
+     "title": "Defense line broken. Mission failed.",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_002": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：全体人员进入升降梯区域",
+     "title": "Mission: Everyone to the elevator"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_002_Light": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：全体人员进入升降梯区域",
+     "title": "Mission: Everyone to the elevator",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_003": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：全歼剩余敌人",
+     "title": "Mission: Wipe out remaining enemies"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_003_Light": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：全歼剩余敌人",
+     "title": "Mission: Wipe out remaining enemies",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_004": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "基地防御设施已启动",
+     "title": "Base defenses are online"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_004_Light": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "基地防御设施已启动",
+     "title": "Base defenses are online",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_004_Down": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "基地防御设施已启动",
+     "title": "Base defenses are online"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_005": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：坚守入口10分钟，等待基地防御设施启动",
+     "title": "Mission: Hold the entrance 10 min until base defenses start"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_005_Light": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：坚守入口10分钟，等待基地防御设施启动",
+     "title": "Mission: Hold the entrance 10 min until base defenses start",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_006": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：坚守能源信号塔15分钟，等待求救信号被接收",
+     "title": "Mission: Hold the signal tower 15 min until our SOS is received"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_006_Light": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：坚守能源信号塔15分钟，等待求救信号被接收",
+     "title": "Mission: Hold the signal tower 15 min until our SOS is received",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_007": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "做好准备，迎接敌人下一轮疯狂进攻。",
+     "title": "Get ready for the next wave of attacks!"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_007_Light": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "做好准备，迎接敌人下一轮疯狂进攻。",
+     "title": "Get ready for the next wave of attacks!",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_008": {
+   "size": [
+    1024,
+    64
+   ],
+   "captions": [
+    {
+     "source": "求救信号已被接收，救援部队正在赶来。",
+     "title": "SOS received. Rescue is on the way."
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_008_Light": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "求救信号已被接收，救援部队正在赶来。",
+     "title": "SOS received. Rescue is on the way.",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_009": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：重创敌方‘毁灭者’，等待救援。",
+     "title": "Mission: Cripple the Destroyer and await rescue"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_009_Light": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：重创敌方‘毁灭者’，等待救援。",
+     "title": "Mission: Cripple the Destroyer and await rescue",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_010": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：2分钟内，彻底消灭‘毁灭者’",
+     "title": "Mission: Destroy the Destroyer within 2 minutes"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_010_Light": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "任务：2分钟内，彻底消灭‘毁灭者’",
+     "title": "Mission: Destroy the Destroyer within 2 minutes",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_011": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "做好准备，迎接敌人下一轮疯狂进攻。",
+     "title": "Get ready for the next wave of attacks!"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_011_Light": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "做好准备，迎接敌人下一轮疯狂进攻。",
+     "title": "Get ready for the next wave of attacks!",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_012": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "防线崩溃，任务失败。",
+     "title": "Defense line broken. Mission failed."
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_012_Light": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "防线崩溃，任务失败。",
+     "title": "Defense line broken. Mission failed.",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_013": {
+   "size": [
+    1024,
+    64
+   ],
+   "captions": [
+    {
+     "source": "下一波敌人将会在30秒后出现，做好准备！",
+     "title": "Next wave in 30 seconds. Get ready!"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_013_Light": {
+   "size": [
+    2048,
+    128
+   ],
+   "captions": [
+    {
+     "source": "下一波敌人将会在30秒后出现，做好准备！",
+     "title": "Next wave in 30 seconds. Get ready!",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_020": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "怪物已攻破二层大门！",
+     "title": "2F gate breached!"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF_Tip_020_Light": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "怪物已攻破二层大门！",
+     "title": "2F gate breached!",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_001": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "利用防御设施坚守基地大门10分钟",
+     "title": "Use defenses to hold the gate 10 min"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_002": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "迅速摧毁虫群，保护核心！",
+     "title": "Destroy the swarm, protect the core!"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_003": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "保卫能源核心，确保飞船顺利发射",
+     "title": "Guard the energy core until launch"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_004": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "二层有怪物入侵",
+     "title": "Intruders on 2F"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_005": {
+   "size": [
+    256,
+    256
+   ],
+   "captions": [
+    {
+     "source": "弱点摧毁",
+     "title": "WEAK POINT\nDESTROYED"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_005_Light": {
+   "size": [
+    256,
+    256
+   ],
+   "captions": [
+    {
+     "source": "弱点摧毁",
+     "title": "WEAK POINT\nDESTROYED",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_008": {
+   "size": [
+    512,
+    512
+   ],
+   "captions": [
+    {
+     "source": "重创",
+     "title": "CRIPPLED"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_008_Light": {
+   "size": [
+    512,
+    512
+   ],
+   "captions": [
+    {
+     "source": "重创",
+     "title": "CRIPPLED",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_011": {
+   "size": [
+    256,
+    256
+   ],
+   "captions": [
+    {
+     "source": "重创",
+     "title": "CRIPPLED"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_011_Light": {
+   "size": [
+    256,
+    256
+   ],
+   "captions": [
+    {
+     "source": "重创",
+     "title": "CRIPPLED",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_014": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "警报！BOSS进入狂怒状态，请尽快杀死它！",
+     "title": "Alert! Boss enraged, kill it fast!"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_015": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "注意！BOSS已经爬上平台，请尽快消灭它！",
+     "title": "Boss is on the platform, kill it!"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_016": {
+   "size": [
+    256,
+    256
+   ],
+   "captions": [
+    {
+     "source": "虚弱",
+     "title": "WEAKENED"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_016_Light": {
+   "size": [
+    256,
+    256
+   ],
+   "captions": [
+    {
+     "source": "虚弱",
+     "title": "WEAKENED",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_019": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：躲避陨石",
+     "title": "Mission: Dodge meteors"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_020": {
+   "size": [
+    256,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：保护航母",
+     "title": "Mission: Guard carrier"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_IF2_Tip_021": {
+   "size": [
+    512,
+    64
+   ],
+   "captions": [
+    {
+     "source": "任务：消灭“吞噬者”，保护空间站",
+     "title": "Mission: Kill the Devourer, save station"
+    }
+   ]
+  },
+  "Textures.T_VFX_AD13_Tip_02": {
+   "size": [
+    128,
+    64
+   ],
+   "captions": [
+    {
+     "source": "属性雷",
+     "title": "Elem. Nade"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_Ammunition": {
+   "size": [
+    128,
+    64
+   ],
+   "captions": [
+    {
+     "source": "加子弹",
+     "title": "Ammo"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_Health": {
+   "size": [
+    128,
+    64
+   ],
+   "captions": [
+    {
+     "source": "加血",
+     "title": "Health"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_Open": {
+   "size": [
+    128,
+    64
+   ],
+   "captions": [
+    {
+     "source": "开机关",
+     "title": "Switch"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_Store": {
+   "size": [
+    128,
+    64
+   ],
+   "captions": [
+    {
+     "source": "商店",
+     "title": "Shop"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_QTE_Failure_Down": {
+   "size": [
+    256,
+    128
+   ],
+   "captions": [
+    {
+     "source": "失败",
+     "title": "FAILED"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_QTE_Failure_UP": {
+   "size": [
+    256,
+    128
+   ],
+   "captions": [
+    {
+     "source": "失败",
+     "title": "FAILED",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_QTE_Success_Down": {
+   "size": [
+    256,
+    128
+   ],
+   "captions": [
+    {
+     "source": "成功！",
+     "title": "SUCCESS!"
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_QTE_Success_Up": {
+   "size": [
+    256,
+    128
+   ],
+   "captions": [
+    {
+     "source": "成功！",
+     "title": "SUCCESS!",
+     "glow": true
+    }
+   ]
+  },
+  "Textures.Notice02": {
+   "size": [
+    1024,
+    128
+   ],
+   "captions": [
+    {
+     "source": "钢铁森林第二期即将上线",
+     "title": "Iron Forest Part 2 is coming",
+     "box": [
+      0,
+      8,
+      1024,
+      75
+     ]
+    },
+    {
+     "source": "巨型BOSS震撼登场　敬请期待！",
+     "title": "A giant boss arrives. Stay tuned!",
+     "box": [
+      0,
+      76,
+      1024,
+      112
+     ]
+    }
+   ]
+  },
+  "Textures.Level1EndingNotice": {
+   "size": [
+    1024,
+    768
+   ],
+   "captions": [
+    {
+     "source": "前方的星辰大海,等待我们翱翔其中！",
+     "erase": [
+      [
+       120,
+       4,
+       660,
+       42
+      ]
+     ],
+     "spans": [
+      [
+       "A sea of stars awaits us ahead!",
+       "#e8eef8"
+      ]
+     ],
+     "x": 390,
+     "y": 23,
+     "align": "center",
+     "size": 30,
+     "max": 540,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.Level2EndingNotice": {
+   "size": [
+    1024,
+    768
+   ],
+   "captions": [
+    {
+     "source": "强力BOSS尽在英雄难度！",
+     "erase": [
+      [
+       195,
+       672,
+       835,
+       734
+      ]
+     ],
+     "spans": [
+      [
+       "Mighty bosses await on Hero!",
+       "#e8d8c0"
+      ]
+     ],
+     "x": 515,
+     "y": 703,
+     "align": "center",
+     "size": 40,
+     "max": 640,
+     "bold": true,
+     "shadow": 200
+    }
+   ]
+  },
+  "Textures.Notice": {
+   "size": [
+    1024,
+    512
+   ],
+   "captions": [
+    {
+     "source": "巨型Boss震撼登场，尽在英雄模式！",
+     "erase": [
+      [
+       255,
+       460,
+       735,
+       500
+      ]
+     ],
+     "spans": [
+      [
+       "A giant boss arrives, only in Hero mode!",
+       "#e0d4c4"
+      ]
+     ],
+     "x": 495,
+     "y": 480,
+     "align": "center",
+     "size": 24,
+     "max": 480,
+     "bold": true,
+     "shadow": 200
+    }
+   ]
+  },
+  "Textures.BDTitle": {
+   "size": [
+    256,
+    32
+   ],
+   "captions": [
+    {
+     "source": "BOSS战实时伤害统计",
+     "erase": [
+      [
+       80,
+       6,
+       232,
+       26
+      ]
+     ],
+     "spans": [
+      [
+       "Live Boss Damage",
+       "#e8e0d0"
+      ]
+     ],
+     "x": 156,
+     "y": 16,
+     "align": "center",
+     "size": 15,
+     "max": 152,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.SelectTrapUsing": {
+   "size": [
+    256,
+    128
+   ],
+   "captions": [
+    {
+     "source": "正在使用",
+     "erase": [
+      [
+       56,
+       13,
+       172,
+       39
+      ]
+     ],
+     "spans": [
+      [
+       "IN USE",
+       "#ffe8d0"
+      ]
+     ],
+     "x": 114,
+     "y": 26,
+     "align": "center",
+     "size": 20,
+     "max": 116,
+     "bold": true,
+     "fill": [
+      92,
+      24,
+      18,
+      255
+     ]
+    }
+   ]
+  },
+  "Textures.TabScore_BronzeReward": {
+   "size": [
+    256,
+    32
+   ],
+   "captions": [
+    {
+     "source": "青铜武器箱",
+     "erase": [
+      [
+       18,
+       7,
+       94,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Bronze Crate",
+       "#ffa826"
+      ]
+     ],
+     "x": 56,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 76,
+     "bold": true
+    },
+    {
+     "source": "需要得分",
+     "erase": [
+      [
+       110,
+       7,
+       184,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Score needed",
+       "#ffa826"
+      ]
+     ],
+     "x": 147,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 74,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.TabScore_SilverReward": {
+   "size": [
+    256,
+    32
+   ],
+   "captions": [
+    {
+     "source": "白银武器箱",
+     "erase": [
+      [
+       18,
+       7,
+       94,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Silver Crate",
+       "#ffa826"
+      ]
+     ],
+     "x": 56,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 76,
+     "bold": true
+    },
+    {
+     "source": "需要得分",
+     "erase": [
+      [
+       110,
+       7,
+       184,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Score needed",
+       "#ffa826"
+      ]
+     ],
+     "x": 147,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 74,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.TabScore_GoldReward": {
+   "size": [
+    256,
+    32
+   ],
+   "captions": [
+    {
+     "source": "黄金武器箱",
+     "erase": [
+      [
+       18,
+       7,
+       94,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Gold Crate",
+       "#ffa826"
+      ]
+     ],
+     "x": 56,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 76,
+     "bold": true
+    },
+    {
+     "source": "需要得分",
+     "erase": [
+      [
+       110,
+       7,
+       184,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Score needed",
+       "#ffa826"
+      ]
+     ],
+     "x": 147,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 74,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.TabScore_PlatinumReward": {
+   "size": [
+    256,
+    32
+   ],
+   "captions": [
+    {
+     "source": "白金武器箱",
+     "erase": [
+      [
+       18,
+       7,
+       94,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Platinum Crate",
+       "#ffa826"
+      ]
+     ],
+     "x": 56,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 76,
+     "bold": true
+    },
+    {
+     "source": "需要得分",
+     "erase": [
+      [
+       110,
+       7,
+       184,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Score needed",
+       "#ffa826"
+      ]
+     ],
+     "x": 147,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 74,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.TabScore_DiamondReward": {
+   "size": [
+    256,
+    32
+   ],
+   "captions": [
+    {
+     "source": "钻石武器箱",
+     "erase": [
+      [
+       18,
+       7,
+       94,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Diamond Crate",
+       "#ffa826"
+      ]
+     ],
+     "x": 56,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 76,
+     "bold": true
+    },
+    {
+     "source": "需要得分",
+     "erase": [
+      [
+       110,
+       7,
+       184,
+       25
+      ]
+     ],
+     "spans": [
+      [
+       "Score needed",
+       "#ffa826"
+      ]
+     ],
+     "x": 147,
+     "y": 16,
+     "align": "center",
+     "size": 13,
+     "max": 74,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.T_Ammunition_BG_01": {
+   "size": [
+    128,
+    128
+   ],
+   "captions": [
+    {
+     "source": "导弹",
+     "erase": [
+      [
+       38,
+       72,
+       92,
+       90
+      ]
+     ],
+     "spans": [
+      [
+       "Missile",
+       "#8fe8ff"
+      ]
+     ],
+     "x": 65,
+     "y": 81,
+     "align": "center",
+     "size": 13,
+     "max": 54,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.T_Ammunition_BG_02": {
+   "size": [
+    128,
+    128
+   ],
+   "captions": [
+    {
+     "source": "激光",
+     "erase": [
+      [
+       38,
+       72,
+       92,
+       90
+      ]
+     ],
+     "spans": [
+      [
+       "Laser",
+       "#8fe8ff"
+      ]
+     ],
+     "x": 65,
+     "y": 81,
+     "align": "center",
+     "size": 13,
+     "max": 54,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.T_ScoreTimes_3": {
+   "size": [
+    256,
+    256
+   ],
+   "captions": [
+    {
+     "source": "每秒得分",
+     "erase": [
+      [
+       70,
+       121,
+       142,
+       141
+      ]
+     ],
+     "spans": [
+      [
+       "Score/sec",
+       "#e8ffff"
+      ]
+     ],
+     "x": 106,
+     "y": 131,
+     "align": "center",
+     "size": 14,
+     "max": 72,
+     "bold": true
+    },
+    {
+     "source": "1倍",
+     "erase": [
+      [
+       114,
+       42,
+       142,
+       61
+      ]
+     ],
+     "spans": [
+      [
+       "x1",
+       "#8fe8ff"
+      ]
+     ],
+     "x": 128,
+     "y": 51,
+     "align": "center",
+     "size": 15,
+     "max": 28,
+     "bold": true
+    },
+    {
+     "source": "4倍",
+     "erase": [
+      [
+       62,
+       66,
+       98,
+       85
+      ]
+     ],
+     "spans": [
+      [
+       "x4",
+       "#8fe8ff"
+      ]
+     ],
+     "x": 80,
+     "y": 75,
+     "align": "center",
+     "size": 15,
+     "max": 36,
+     "bold": true
+    },
+    {
+     "source": "2倍",
+     "erase": [
+      [
+       156,
+       66,
+       192,
+       85
+      ]
+     ],
+     "spans": [
+      [
+       "x2",
+       "#8fe8ff"
+      ]
+     ],
+     "x": 174,
+     "y": 75,
+     "align": "center",
+     "size": 15,
+     "max": 36,
+     "bold": true
+    },
+    {
+     "source": "3倍",
+     "erase": [
+      [
+       155,
+       172,
+       191,
+       192
+      ]
+     ],
+     "spans": [
+      [
+       "x3",
+       "#8fe8ff"
+      ]
+     ],
+     "x": 173,
+     "y": 182,
+     "align": "center",
+     "size": 15,
+     "max": 36,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.IFReviveBG": {
+   "size": [
+    512,
+    256
+   ],
+   "captions": [
+    {
+     "source": "复活币使用",
+     "erase": [
+      [
+       96,
+       27,
+       190,
+       43
+      ]
+     ],
+     "spans": [
+      [
+       "Revive Coin",
+       "#40d8e0"
+      ]
+     ],
+     "x": 143,
+     "y": 35,
+     "align": "center",
+     "size": 13,
+     "max": 94,
+     "bold": true
+    },
+    {
+     "source": "任务失败！",
+     "erase": [
+      [
+       170,
+       54,
+       344,
+       80
+      ]
+     ],
+     "spans": [
+      [
+       "Mission failed!",
+       "#ffffff"
+      ]
+     ],
+     "x": 257,
+     "y": 67,
+     "align": "center",
+     "size": 20,
+     "max": 174,
+     "bold": true
+    },
+    {
+     "source": "复活币",
+     "erase": [
+      [
+       240,
+       132,
+       370,
+       158
+      ]
+     ],
+     "spans": [
+      [
+       "Revive Coin",
+       "#e8ffff"
+      ]
+     ],
+     "x": 305,
+     "y": 145,
+     "align": "center",
+     "size": 18,
+     "max": 130,
+     "bold": true
+    },
+    {
+     "source": "按M使用复活币可重新挑战本回合",
+     "erase": [
+      [
+       60,
+       176,
+       452,
+       199
+      ]
+     ],
+     "spans": [
+      [
+       "Press ",
+       "#ffcc00"
+      ],
+      [
+       "M",
+       "#30ff30"
+      ],
+      [
+       " to use a coin and retry the round",
+       "#ffcc00"
+      ]
+     ],
+     "x": 256,
+     "y": 187,
+     "align": "center",
+     "size": 17,
+     "max": 392,
+     "bold": true
+    },
+    {
+     "source": "使用复活币后游戏状态将回到上一存档点",
+     "erase": [
+      [
+       60,
+       200,
+       452,
+       221
+      ]
+     ],
+     "spans": [
+      [
+       "The game returns to the last checkpoint",
+       "#ff3040"
+      ]
+     ],
+     "x": 256,
+     "y": 210,
+     "align": "center",
+     "size": 16,
+     "max": 392,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.ReviveBG": {
+   "size": [
+    512,
+    256
+   ],
+   "captions": [
+    {
+     "source": "复活币使用（ESC关闭该页面）",
+     "erase": [
+      [
+       96,
+       27,
+       300,
+       43
+      ]
+     ],
+     "spans": [
+      [
+       "Revive Coin (ESC closes)",
+       "#40d8e0"
+      ]
+     ],
+     "x": 198,
+     "y": 35,
+     "align": "center",
+     "size": 13,
+     "max": 204,
+     "bold": true
+    },
+    {
+     "source": "您现在已经死亡！",
+     "erase": [
+      [
+       150,
+       58,
+       372,
+       85
+      ]
+     ],
+     "spans": [
+      [
+       "You are dead!",
+       "#ffffff"
+      ]
+     ],
+     "x": 261,
+     "y": 71,
+     "align": "center",
+     "size": 20,
+     "max": 222,
+     "bold": true
+    },
+    {
+     "source": "复活币",
+     "erase": [
+      [
+       240,
+       137,
+       370,
+       164
+      ]
+     ],
+     "spans": [
+      [
+       "Revive Coin",
+       "#e8ffff"
+      ]
+     ],
+     "x": 305,
+     "y": 150,
+     "align": "center",
+     "size": 18,
+     "max": 130,
+     "bold": true
+    },
+    {
+     "source": "死亡后按M键可以使用复活币",
+     "erase": [
+      [
+       92,
+       186,
+       420,
+       208
+      ]
+     ],
+     "spans": [
+      [
+       "After death press ",
+       "#ffcc00"
+      ],
+      [
+       "M",
+       "#30ff30"
+      ],
+      [
+       " to use a coin",
+       "#ffcc00"
+      ]
+     ],
+     "x": 256,
+     "y": 197,
+     "align": "center",
+     "size": 17,
+     "max": 328,
+     "bold": true
+    },
+    {
+     "source": "在本模式中使用复活币可以立即复活",
+     "erase": [
+      [
+       70,
+       209,
+       442,
+       230
+      ]
+     ],
+     "spans": [
+      [
+       "In this mode a coin revives you at once",
+       "#ff3040"
+      ]
+     ],
+     "x": 256,
+     "y": 219,
+     "align": "center",
+     "size": 16,
+     "max": 372,
+     "bold": true
+    }
+   ]
+  },
+  "Textures.T_VFX_HUD_Tip_Repair": {
+   "size": [
+    128,
+    128
+   ],
+   "captions": [
+    {
+     "source": "維修",
+     "erase": [
+      [
+       36,
+       19,
+       93,
+       48
+      ]
+     ],
+     "spans": [
+      [
+       "FIX",
+       "#ffffff"
+      ]
+     ],
+     "x": 64,
+     "y": 33,
+     "align": "center",
+     "size": 22,
+     "max": 57,
+     "bold": true
+    }
+   ]
+  }
  }
 }

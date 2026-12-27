@@ -65,10 +65,77 @@ def fit(spans, size, width, bold=False):
     raise ValueError("caption does not fit: " + "".join(t for t, _ in spans))
 
 
+def _title(image, caption):
+    """Big lettering on nothing (the map banners): the old picture's colours, a fill that darkens downwards
+    and a dark edge, centred where the old lettering was.  "box" limits the rows one line may use (else the
+    whole picture's lettering is replaced); "glow" makes the white streak copy the game flashes."""
+    from PIL import Image, ImageDraw
+
+    w, h = image.size
+    area = tuple(caption.get("box", (0, 0, w, h)))
+    old = image.crop(area)
+    seen = old.getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox() or (0, 0, old.width, old.height)
+    data = old.crop(seen).tobytes()
+    solid = [tuple(data[i:i + 3]) for i in range(0, len(data), 4) if data[i + 3] > 200]
+    bright = sorted(solid, key=sum)
+    fill = bright[len(bright) * 9 // 10] if bright else (255, 255, 255)
+    dark = [c for c in bright if sum(c) < 3 * 110]
+    edge = dark[len(dark) // 2] if dark else (20, 20, 20)
+    if caption.get("glow"):
+        fill, edge = (255, 255, 255), (255, 255, 255)
+    height, width = seen[3] - seen[1], seen[2] - seen[0]
+    lines = caption["title"].count("\n") + 1
+    room_w = w - 12 if w <= 512 else min(w - 12, int(width * 1.4))
+    room_h = min(area[3] - area[1], int(height * (1.6 if lines > 1 else 1.08)))
+    probe = ImageDraw.Draw(image)
+    for size in range(int(room_h * 1.15 / lines) + 1, 8, -1):
+        f = font(size, True)
+        stroke = max(1, size // 14)
+        l, t, r, b = probe.multiline_textbbox((0, 0), caption["title"], font=f, stroke_width=stroke,
+                                              align="center", spacing=1)
+        if r - l <= room_w and b - t <= room_h:
+            break
+    else:
+        raise ValueError("title does not fit: " + caption["title"])
+    l, t, r, b = int(l), int(t), int(r + 1), int(b + 1)
+    tw, th = r - l, b - t
+    cx = area[0] + (seen[0] + seen[2]) // 2
+    cy = area[1] + (seen[1] + seen[3]) // 2
+    x = min(max(cx - tw // 2, 2), w - 2 - tw)
+    y = min(max(cy - th // 2, 0), h - th)
+    body = Image.new("L", (tw, th), 0)
+    ImageDraw.Draw(body).multiline_text((-l, -t), caption["title"], font=f, fill=255, align="center", spacing=1)
+    rim = Image.new("L", (tw, th), 0)
+    ImageDraw.Draw(rim).multiline_text((-l, -t), caption["title"], font=f, fill=255, align="center", spacing=1,
+                                       stroke_width=stroke, stroke_fill=255)
+    ink = Image.new("RGBA", (tw, th), edge + (0,))
+    ink.putalpha(rim)
+    ramp = Image.new("RGBA", (tw, th))
+    draw = ImageDraw.Draw(ramp)
+    for row in range(th):
+        k = 1 - 0.3 * max(0, row / max(th - 1, 1) - 0.35) / 0.65
+        draw.line([(0, row), (tw, row)], fill=tuple(round(c * k) for c in fill) + (255,))
+    ink.paste(ramp, (0, 0), body)
+    image.paste((0, 0, 0, 0), area)
+    layer = Image.new("RGBA", image.size, (0, 0, 0, 0))
+    layer.paste(ink, (x, y))
+    if caption.get("glow"):  # smeared sideways, like the game's flash picture
+        strip = layer.crop((0, y, w, y + th))
+        smear = strip.resize((max(1, w // 24), th), Image.BOX).resize((w, th), Image.BICUBIC)
+        layer.paste(Image.blend(strip, smear, 0.75), (0, y))
+    image.alpha_composite(layer)
+    drawn = layer.getbbox()
+    if drawn is None:
+        raise ValueError("empty title")
+    return [area, drawn]
+
+
 def paint(image, caption):
     """Apply one caption to the RGBA image; returns the boxes that changed."""
     from PIL import Image, ImageDraw, ImageFilter
 
+    if "title" in caption:
+        return _title(image, caption)
     w, h = image.size
     boxes = [tuple(b) for b in caption.get("erase", [])]
     icon = None
@@ -80,7 +147,10 @@ def paint(image, caption):
     for l, t, r, b in boxes:
         if not (0 < l < r < w and 0 <= t < b <= h):
             raise ValueError("caption box outside the texture")
-        _clear(image, (l, t, r, b))
+        if "fill" in caption:  # a patterned backdrop: cover the old text with a plain plate
+            image.paste(tuple(caption["fill"]), (l, t, r, b))
+        else:
+            _clear(image, (l, t, r, b))
     spans = caption["spans"]
     f = fit(spans, caption["size"], caption["max"], caption.get("bold", False))
     length = sum(f.getlength(text) for text, _ in spans)
@@ -142,17 +212,18 @@ def build_textures(data, textures, report=None):
                 report.append("%s: Oodle library not available, left alone" % name)
             continue
         w, h, raw = original["mips"][0]
-        if original["format"] != "PF_DXT5" or [w, h] != list(spec["size"]):
+        fmt = original["format"]
+        if fmt not in ("PF_DXT5", "PF_DXT1") or [w, h] != list(spec["size"]):
             raise ValueError(name + ": unexpected size or format")
-        image, boxes = repaint(texture.decode_dxt(raw, w, h, "PF_DXT5"), w, h, spec["captions"])
+        image, boxes = repaint(texture.decode_dxt(raw, w, h, fmt), w, h, spec["captions"])
         rgba = image.tobytes()
         changed = raw
         for box in boxes:  # only the 4x4 blocks under a caption are encoded again
-            changed = _blocks(changed, w, h, "PF_DXT5", rgba, box)
-        lower = texture.decode_dxt(changed, w, h, "PF_DXT5") if len(original["mips"]) > 1 else None
-        blob = writer.build_export(data, pkg, export, lower, w, h, export["offset"], base_dxt5=changed)
+            changed = _blocks(changed, w, h, fmt, rgba, box)
+        lower = texture.decode_dxt(changed, w, h, fmt) if len(original["mips"]) > 1 else None
+        blob = writer.build_export(data, pkg, export, lower, w, h, export["offset"], base_dxt5=changed, fmt=fmt)
         if len(blob) > export["size"]:
-            blob = writer.build_export(data, pkg, export, lower, w, h, pkg.data_end, base_dxt5=changed)
+            blob = writer.build_export(data, pkg, export, lower, w, h, pkg.data_end, base_dxt5=changed, fmt=fmt)
         data = upk_protected.rebuild(data, {export["index"]: blob})
         parsed = upk_protected.parse(data)
         written = find(parsed, name)[0]

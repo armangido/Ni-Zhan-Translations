@@ -19,6 +19,9 @@ class MatchHudDataTests(unittest.TestCase):
             for name, spec in textures.items():
                 w, h = spec["size"]
                 for caption in spec["captions"]:
+                    if "title" in caption:
+                        self.assertTrue(caption["title"].isascii(), (rel, name, caption["title"]))
+                        continue
                     text = "".join(t for t, _ in caption["spans"])
                     self.assertTrue(text and text.isascii(), (rel, name, text))
                     for l, t, r, b in caption["erase"] + ([caption["icon"]] if "icon" in caption else []):
