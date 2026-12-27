@@ -144,7 +144,7 @@ def paint(image, english):
         match_hud.paint(image, caption)
 
 
-def build_package(data, banners, skip=(), report=None):
+def build_package(data, banners, skip=(), report=None, named=()):
     """Repaint every listed picture of one package in one rebuild -> new package bytes."""
     from PIL import Image, ImageChops
 
@@ -155,7 +155,8 @@ def build_package(data, banners, skip=(), report=None):
         if not (c < 0 and pkg.imports[-c - 1]["name"] == "Texture2D" and e["size"]):
             continue
         outer = pkg.exports[e["outer"] - 1]["name"] if e["outer"] > 0 else ""
-        if not NAMES.search(e["name"] + " " + outer) or "%s.%s" % (outer, e["name"]) in skip:
+        full = "%s.%s" % (outer, e["name"])
+        if not (full in named or NAMES.search(e["name"] + " " + outer)) or full in skip:
             continue
         try:
             original = texture.read_texture(data, pkg, e)
