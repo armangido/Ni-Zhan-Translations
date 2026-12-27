@@ -30,7 +30,7 @@ def spec_for(card, size, data):
     if size == (256, 64):
         left = 8 if card in data["plain"] else 31
         right = 154 if card in data["wide"] else 138
-        return {"box": [left, 4, right, 27], "font_size": 15, "english": english, "align": "left"}
+        return {"box": [left, 6, right, 30], "font_size": 15, "english": english, "align": "left"}
     return None
 
 
