@@ -194,7 +194,8 @@ def install(game, version, backup_root, apply=True):
         if rel in banners["packages"]:
             report = []
             data = match_banners.build_package(data, banners["banners"], skip=hud or (), report=report,
-                                               named=banners.get("named", {}).get(rel, ()))
+                                               named=banners.get("named", {}).get(rel, ()),
+                                               words=set(banners.get("words", ())), buttons=banners.get("buttons"))
             names += ["mission lines"] + report
         return data, names
 

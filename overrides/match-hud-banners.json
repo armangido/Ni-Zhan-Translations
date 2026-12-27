@@ -1323,7 +1323,7 @@
   "c10f80efbf": "Boss is about to bomb with missiles!",
   "1ec6817f97": "Boss is about to fire a nuclear beam!",
   "9fbd857023": "In the divine realm: jump and move speed up",
-  "343334b353": "Lava pool level",
+  "343334b353": "Lava",
   "5fbd15abbb": "Lava pool nearly full. Open the gate to delay",
   "64e86d3877": "Stop the slimes feeding the egg sac",
   "21fd0803fc": "Press T+X to sacrifice a trap",
@@ -1445,7 +1445,7 @@
   "f14b27d99c": "Press F to release mirror wall",
   "e03d22371e": "Press F to use Unyielding",
   "b5c1aee396": "Press F to swap places with your clone",
-  "9fc7e7d8ba": "Stomp: pound the ground to gather targets",
+  "9fc7e7d8ba": "Stomp: gathers targets",
   "caaa529ce2": "Press F to use stomp",
   "174bed4d8f": "Press F to use entangle",
   "947a7c5cf5": "Press F to use rampage",
@@ -1495,7 +1495,7 @@
   "1a6154d3a9": "Confirm",
   "43af0574c0": "Shield",
   "a6c089f21f": "Blizzard",
-  "8552692eaf": "Xuenuo",
+  "8552692eaf": "Snow",
   "de47576ad6": "Quake",
   "5f353d883e": "Arms Master",
   "cd8f5128e0": "Hellfire",
@@ -1525,7 +1525,7 @@
   "e5bb80e0bb": "Weak point broken",
   "7a19cf3399": "Press|to open loadout",
   "5e290551e1": "Entangle",
-  "206ee99e9d": "Nightowl shockwave in|s",
+  "206ee99e9d": "Owl blast in|s",
   "1396cf3e5f": "Time it and press E!",
   "511d269644": "Mission failed",
   "816452dd80": "Disperser",
@@ -1538,7 +1538,7 @@
   "25e50ae40f": "Task: Push forward",
   "e7fa7e5f6d": "Task: Explore tower base",
   "a4de92d4ab": "Task: Push upward",
-  "1385a53f1a": "Task: Kill Hong Kong",
+  "1385a53f1a": "Task: Kill the Red Hou",
   "a15587db17": "Task: Hold your ground",
   "b4773ad983": "Task: Find the exit",
   "1ab28ebdf8": "Task: Kill the Jingjue Raven",
@@ -1615,10 +1615,10 @@
   "3bfcf0b7c1": "Press M to use a coin and retry the round",
   "8fff21507e": "After death press M to use a revive coin",
   "81d0b27049": "Press M before next round to use a coin",
-  "38a7c7c7c8": "Revive",
+  "38a7c7c7c8": "Revive coin",
   "eb549a23da": "You are dead!",
-  "26912aacb4": "Meteor: Galaxy Remains",
-  "24c56a546c": "Meteor: Stargate Rift",
+  "26912aacb4": "Galaxy Remains",
+  "24c56a546c": "Stargate Rift",
   "fbf2e3f522": "Adrenaline",
   "b56c26be87": "Close Call",
   "b4e16da2ee": "All or Nothing",
@@ -1660,8 +1660,8 @@
   "eb26143d97": "Ruined Tower",
   "2bc7126434": "Thames Bank",
   "e8cfc4577b": "Thames Bank",
-  "8ccde64b58": "Imperial Museum",
-  "9eb36d3891": "Imperial Museum",
+  "8ccde64b58": "Museum",
+  "9eb36d3891": "Museum",
   "a3ccc06d75": "Teleport",
   "90562d272c": "Teleport",
   "b61b68e118": "Teleport",
@@ -1672,7 +1672,7 @@
   "225e882739": "Pick item",
   "9b7d4a97bd": "Pick item",
   "44eaf144e9": "Pick item",
-  "0fbd0f6c38": "Waiting for players...",
+  "0fbd0f6c38": "Waiting for players... (F1: help)",
   "f50b83010e": "Seekers win",
   "42d7d9bbd5": "Hunters win",
   "18ef35eb82": "Ghosts win",
@@ -2241,6 +2241,401 @@
    "Textures.T_Rwslliudong",
    "Textures.T_SXSD_01",
    "Textures.T_ZZSD_01"
+  ]
+ },
+ "words": [
+  "0531022967",
+  "0b8a0ae723",
+  "0b91de327c",
+  "0ba3c6c8b6",
+  "0fbd0f6c38",
+  "146186bf25",
+  "14f18c8f09",
+  "16051db6d1",
+  "174bed4d8f",
+  "17f25d98bd",
+  "18ef35eb82",
+  "1c3fa8e1ca",
+  "1ed89c464f",
+  "21b930e94b",
+  "21fd0803fc",
+  "23ebf347bc",
+  "24899962b6",
+  "25658a8d1f",
+  "2bc7126434",
+  "2bd4c009fb",
+  "2cb765da66",
+  "2cb9cb5c09",
+  "30baa5c610",
+  "30e7c35cff",
+  "3160e3245b",
+  "369e68e6ec",
+  "37b2a13835",
+  "38a7c7c7c8",
+  "394ae18187",
+  "39b02671e5",
+  "3bfcf0b7c1",
+  "3fd80bf98f",
+  "406d7b8dbc",
+  "42d7d9bbd5",
+  "43af0574c0",
+  "44dddc9ba0",
+  "4646705855",
+  "484323b68b",
+  "4850810102",
+  "485a07b856",
+  "4b8c7c03ae",
+  "4fea054c51",
+  "50301a8601",
+  "50a6c26f94",
+  "5348918ee5",
+  "54075438c9",
+  "544ffc9832",
+  "546f2813d0",
+  "5a70126af5",
+  "5e0d2a2209",
+  "5f353d883e",
+  "64a8fec843",
+  "68431317c1",
+  "6b6af684ac",
+  "6eed4727b2",
+  "71f50eb34b",
+  "73b62d4072",
+  "764041039b",
+  "7a2aa22594",
+  "7ac8a43a55",
+  "7e957de407",
+  "7f888dce94",
+  "81a932f6a3",
+  "81d0b27049",
+  "8552692eaf",
+  "8588129605",
+  "8a93269b37",
+  "8ccde64b58",
+  "8db5dd4d22",
+  "921a2431f4",
+  "93ce737a4b",
+  "947a7c5cf5",
+  "9536cf34f8",
+  "982ba76fef",
+  "9840ad0680",
+  "9e75c22085",
+  "9eb36d3891",
+  "9f55fb9866",
+  "a28f9c6beb",
+  "a2e53bbabb",
+  "a6c089f21f",
+  "ad1c5f1480",
+  "b0df8f6de3",
+  "b187021816",
+  "b3fc8af3ce",
+  "b5c1aee396",
+  "b8b547cba0",
+  "be3655f0ea",
+  "be88c759e1",
+  "c3429a06c4",
+  "c488a92631",
+  "c4e085ff8b",
+  "c5d77fe824",
+  "caaa529ce2",
+  "cd8f5128e0",
+  "d051d0b5cc",
+  "d2194fc28d",
+  "d299559abc",
+  "d54f4d1071",
+  "d6b3653f3e",
+  "d7f1c4882f",
+  "d8e27e5723",
+  "d943561478",
+  "dbf4d2fd06",
+  "dcb9ea90e9",
+  "dcc5265d3d",
+  "de47576ad6",
+  "decf8ab11e",
+  "e03d22371e",
+  "e09e367325",
+  "e146577998",
+  "e28fe3e928",
+  "e372ca9302",
+  "e3f28ea899",
+  "e5bb80e0bb",
+  "e6adea5685",
+  "e782bb6523",
+  "e8cfc4577b",
+  "e8e81365ce",
+  "e9cf787874",
+  "ea4e3f8535",
+  "eac82503c8",
+  "eb26143d97",
+  "eb549a23da",
+  "f14b27d99c",
+  "f50b83010e",
+  "f5b2c1fa3f",
+  "f8c9a637ef",
+  "f986556c2b",
+  "fb1825be1a",
+  "fb70488242",
+  "fbce585f72",
+  "fd8bfad9f7"
+ ],
+ "buttons": {
+  "03acc888dd": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "05a444dcd9": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "084384c974": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "0b1ce76441": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "0bf0868a0d": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "12b4eb8299": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "1395a42277": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "19b432ea04": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "1a6154d3a9": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "1d7cfca438": [
+   0.1,
+   0.15,
+   0.9,
+   0.85
+  ],
+  "225e882739": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "2d4723f557": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "2fd7111ebc": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "44eaf144e9": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "453f3b477e": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "47df8118a4": [
+   0.12,
+   0.1,
+   0.88,
+   0.9
+  ],
+  "4cd114b4f8": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "511d269644": [
+   0.27,
+   0.2,
+   0.92,
+   0.8
+  ],
+  "5c3ef48efa": [
+   0.12,
+   0.1,
+   0.88,
+   0.9
+  ],
+  "6405dabb56": [
+   0.36,
+   0.05,
+   1,
+   0.95
+  ],
+  "6da3a21881": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "6e46a8635b": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "7a17a99e5d": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "90562d272c": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "9b7d4a97bd": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "a3ccc06d75": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "a6db3467d7": [
+   0.36,
+   0.05,
+   1,
+   0.95
+  ],
+  "a8347c28b2": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "aa5290adcb": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "b0545fdd7f": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "b61b68e118": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "c2fc0c6fff": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "d0e8747d9a": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "da83b156c0": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "db22966a73": [
+   0.1,
+   0.15,
+   0.9,
+   0.85
+  ],
+  "dd3d2d961c": [
+   0.12,
+   0.1,
+   0.88,
+   0.9
+  ],
+  "e265129201": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "e37ea1298e": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "e4328867cc": [
+   0.08,
+   0.14,
+   0.92,
+   0.86
+  ],
+  "ea3b91964b": [
+   0.12,
+   0.1,
+   0.88,
+   0.9
+  ],
+  "efa2b6961a": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "f0ae042749": [
+   0.12,
+   0.1,
+   0.88,
+   0.9
+  ],
+  "f26a6d6c89": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
   ]
  }
 }
