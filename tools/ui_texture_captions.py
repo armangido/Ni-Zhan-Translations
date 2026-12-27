@@ -147,6 +147,8 @@ def _place(image, spec, label, colour):
 
 def _blocks(raw, w, h, fmt, rgba, box):
     """Encode only the 4x4 blocks that cover box into a copy of the mip."""
+    if fmt == "PF_A8R8G8B8":
+        return writer.encode(fmt, w, h, rgba)
     size = 16 if fmt == "PF_DXT5" else 8
     out = bytearray(raw)
     l, t, r, b = box

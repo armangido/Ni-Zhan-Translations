@@ -1,0 +1,6 @@
+{
+  "about": "Room search window (findRoomList movie). The game's script fills its dropdowns at run time with Chinese names, so they are swapped at display only (tools/find_room_gfx.py). Mode and map names come from translations/v155/maps-modes.json; lists holds the entries that are neither.",
+  "lists": {
+    "不限": "Any"
+  }
+}

@@ -74,6 +74,10 @@ def encode(fmt, w, h, rgba):
         return encode_dxt5(w, h, rgba)
     if fmt == "PF_DXT1":
         return encode_dxt1(w, h, rgba)
+    if fmt == "PF_A8R8G8B8":
+        out = bytearray(rgba)
+        out[0::4], out[2::4] = rgba[2::4], rgba[0::4]
+        return bytes(out)
     raise ValueError("cannot encode %r" % (fmt,))
 
 

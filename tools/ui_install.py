@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
+import find_room_gfx  # noqa: E402
 import channel_list_gfx  # noqa: E402
 import quick_game_gfx  # noqa: E402
 import gfx_writer  # noqa: E402
@@ -54,6 +55,18 @@ def field_width_overrides():
     return tr.load(p)["movies"] if p.is_file() else {}
 
 
+def field_font_overrides():
+    """Smaller font (pixels) for labels of one movie whose boxes are too narrow, keyed by the label's Chinese text."""
+    p = tr.ROOT / "overrides" / "ui-field-font.json"
+    return tr.load(p)["movies"] if p.is_file() else {}
+
+
+def field_wrap_overrides():
+    """Name fields of one movie that become two wrapped lines, keyed by the field's Chinese placeholder."""
+    p = tr.ROOT / "overrides" / "ui-field-wrap.json"
+    return tr.load(p)["movies"] if p.is_file() else {}
+
+
 def static_text_overrides():
     """Static texts (drawn glyphs) to replace by an English text field, per movie, keyed by glyph indices."""
     p = tr.ROOT / "overrides" / "ui-static-text.json"
@@ -75,6 +88,8 @@ def make_translate(glossary=None):
     movies = movie_overrides()
     widths = field_width_overrides()
     statics = static_text_overrides()
+    fonts = field_font_overrides()
+    wraps = field_wrap_overrides()
 
     def one(text, table=None, movie=None):
         core = text.strip()
@@ -86,7 +101,7 @@ def make_translate(glossary=None):
             return None
         return text[:len(text) - len(text.lstrip())] + eng + text[len(text.rstrip()):]
 
-    def build(movie=None, width=None, static=None):
+    def build(movie=None, width=None, static=None, font=None, wrap=None):
         def label(text):
             """PlaceObject component properties (Scaleform labelID): short button wording first."""
             return one(text, labels, movie)
@@ -113,8 +128,11 @@ def make_translate(glossary=None):
         translate.latin = tuple(k for k in (movie or {}) if not gfx_writer.gfx_has_han(k))
         translate.widths = width or {}
         translate.static = static or {}
-        translate.for_movie = lambda name: (build(movies.get(name), widths.get(name), statics.get(name))
-                                            if movies.get(name) or widths.get(name) or statics.get(name) else translate)
+        translate.fonts = font or {}
+        translate.wraps = wrap or {}
+        translate.for_movie = lambda name: (
+            build(*(table.get(name) for table in (movies, widths, statics, fonts, wraps)))
+            if any(table.get(name) for table in (movies, widths, statics, fonts, wraps)) else translate)
         return translate
 
     return build()
@@ -138,6 +156,8 @@ def patch_ui_package(raw, translate, version, rel):
         new = channel_list_gfx.patch_package(new)
     if version == "v155" and rel in quick_game_gfx.PATHS:
         new = quick_game_gfx.patch_package(new)
+    if version == "v155" and rel in find_room_gfx.PATHS:
+        new = find_room_gfx.patch_package(new)
     if version == "v155" and rel in room_settings_gfx.PATHS:
         new = room_settings_gfx.patch_package(new)
     if version == "v155" and rel in ui_texture_captions.paths():

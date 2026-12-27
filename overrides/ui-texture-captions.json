@@ -391,6 +391,598 @@
       "font_size": 46,
       "dark": true,
       "shadow": 0
+    },
+    "Background_New_I1CA": {
+      "size": [
+        32,
+        32
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "789062999d91bac64604db7602825dca0b6980fa0680702ead3d597a8c9ebc26",
+      "source": "新",
+      "english": "NEW",
+      "box": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "glyphs": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "font_size": 18,
+      "squeeze": 0.68,
+      "margin": 0
+    },
+    "NewLibrary_I2DC": {
+      "size": [
+        32,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "58d5806d2bb8b78644b8bcdcf8d0ae3edbe6eec7081b9284bc61540a131229ae",
+      "source": "新",
+      "english": "NEW",
+      "box": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "glyphs": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "font_size": 18,
+      "squeeze": 0.68,
+      "margin": 0
+    },
+    "ChannelList_I509": {
+      "size": [
+        32,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "12cf057c0b44ea42e3556e350c85f92cca42175fdbea79fca84588ea27842ad9",
+      "source": "热",
+      "english": "HOT",
+      "box": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "glyphs": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "font_size": 18,
+      "squeeze": 0.68,
+      "margin": 0
+    },
+    "ChannelList_I21E": {
+      "size": [
+        32,
+        32
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0b861823b4c2d04f99533fc2f955e3e0566284a94e89f369734f7a5581439ba0",
+      "source": "爆",
+      "english": "BUSY",
+      "box": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "glyphs": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "font_size": 18,
+      "squeeze": 0.68,
+      "margin": 0
+    },
+    "ChannelList_I221": {
+      "size": [
+        32,
+        32
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "84e2e2a2bf6a1d37740cac353e7b082b8beaa9694693732fe4e4be5a1de6829e",
+      "source": "满",
+      "english": "FULL",
+      "box": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "glyphs": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "font_size": 18,
+      "squeeze": 0.68,
+      "margin": 0
+    },
+    "ChannelList_I4BD": {
+      "size": [
+        32,
+        32
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "21493a48b4eebdbb9deef64503c1cba979f3b9e8adce92b14248d856ff36ee60",
+      "source": "限",
+      "english": "LTD",
+      "box": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "glyphs": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "font_size": 18,
+      "squeeze": 0.68,
+      "margin": 0
+    },
+    "Background_New_I19A": {
+      "size": [
+        128,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "2357cd627aec42656c2aa0cd15faac9b2d7bffa4ff493ce9ba6aeaf18ff50cf1",
+      "source": "逆战",
+      "english": "ASSAULT\nFIRE",
+      "box": [
+        27,
+        4,
+        101,
+        35
+      ],
+      "glyphs": [
+        29,
+        5,
+        99,
+        33
+      ],
+      "clear": true,
+      "outline": 1,
+      "squeeze": 0.95,
+      "font_size": 18
+    }
+  },
+  "CookedPC/UI/TGUI_Movies_NewUI_Two.upk": {
+    "Background_IA": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        256,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "4866daab341971b32c635957149571b42dfdd1ff728adb945d1df453a31453ba",
+      "box": [
+        110,
+        54,
+        246,
+        101
+      ],
+      "glyphs": [
+        116,
+        58,
+        238,
+        98
+      ],
+      "font_size": 46,
+      "dark": true,
+      "shadow": 0
+    },
+    "Background_I44": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        256,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "a86be4f788fee412263fa86bc282786640d7777a2eff821ef4efa85fa600a548",
+      "box": [
+        110,
+        54,
+        246,
+        101
+      ],
+      "glyphs": [
+        116,
+        58,
+        238,
+        98
+      ],
+      "font_size": 46,
+      "dark": true,
+      "shadow": 0
+    },
+    "Background_I46": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        256,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "770e848e509f053164f258a49f1f5a5c1231f9491099306c2ba85c540cff4f2d",
+      "box": [
+        110,
+        54,
+        246,
+        101
+      ],
+      "glyphs": [
+        116,
+        58,
+        238,
+        98
+      ],
+      "font_size": 46,
+      "dark": true,
+      "shadow": 0
+    },
+    "Background_I48": {
+      "source": "免费领",
+      "english": "FREE",
+      "size": [
+        256,
+        256
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "71ac3331b02166f98a20816e98376cd05330042ccd27591cb5ebc9372face450",
+      "box": [
+        110,
+        54,
+        246,
+        101
+      ],
+      "glyphs": [
+        116,
+        58,
+        238,
+        98
+      ],
+      "font_size": 46,
+      "dark": true,
+      "shadow": 0
+    }
+  },
+  "CookedPC/UI/TG_LobbyHotUpdate.upk": {
+    "HotUpdate_big1": {
+      "size": [
+        1128,
+        228
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "f40cd35a6129f863ea95d12cce7555b5ff5a0a6088279f29a65314420debf2b9",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        228,
+        134,
+        892,
+        200
+      ],
+      "glyphs": [
+        240,
+        145,
+        880,
+        192
+      ],
+      "font_size": 52,
+      "margin": 4
+    },
+    "HotUpdate_rolling2": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_A8R8G8B8",
+      "mip_sha256": "efd5afdf5fbde01508c1d6b748ff0c914f1995eaadb7c36149d54b57fba9d74e",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_fixed1": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_fixed2": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_NZShopActivity1": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_NZShopActivity2": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_NZShopActivity3": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_NZShopActivity4": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_NZShopActivity5": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_NZShopActivity6": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_rolling1": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_rolling3": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
+    },
+    "HotUpdate_rolling4": {
+      "size": [
+        396,
+        164
+      ],
+      "format": "PF_DXT1",
+      "mip_sha256": "0cefd592fb61ff848a7989a5391123972ac5cd51960d5f7a07a15dd42aab1658",
+      "source": "当前素材正在努力加载中~",
+      "english": "Loading, please wait~",
+      "box": [
+        20,
+        112,
+        380,
+        152
+      ],
+      "glyphs": [
+        28,
+        118,
+        370,
+        145
+      ],
+      "font_size": 32,
+      "margin": 4
     }
   }
 }

@@ -1,0 +1,14 @@
+{
+  "about": "Smaller font, in movie pixels, for labels of one movie whose English does not fit the box at the game's size; keyed by the label's Chinese text. Room search window: the filter labels share one size so they match.",
+  "movies": {
+    "findRoomList": {
+      "分类": 16,
+      "子模式": 15,
+      "模式": 16,
+      "状态": 15,
+      "地图": 16,
+      "房间空位": 16,
+      "胜利目标": 16
+    }
+  }
+}

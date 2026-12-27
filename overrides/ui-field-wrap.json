@@ -1,0 +1,13 @@
+{
+  "about": "Name fields too narrow for one English line, turned into two wrapped lines in a smaller font; per movie, keyed by the field's Chinese placeholder. measured is the original width; a field of any other width is left alone. width and height are the new box in movie pixels (the box keeps its left edge and grows evenly up and down). Talent cards of the Prep screen: room to the card's right edge, and above the point count.",
+  "movies": {
+    "AvatarRoom": {
+      "天赋名称": {
+        "measured": 69.6,
+        "width": 80,
+        "height": 34,
+        "font": 12
+      }
+    }
+  }
+}
