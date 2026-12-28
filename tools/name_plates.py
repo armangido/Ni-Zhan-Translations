@@ -29,7 +29,7 @@ def spec_for(card, size, data):
     "right" the columns of plain ribbon beside it that the fill is made from."""
     english = data["plates"][str(card)]
     if size == (512, 128):
-        return {"box": [70, 14, 242, 60], "left": (70, 73), "feather": 4, "gap": 24, "pad": 7,
+        return {"box": [65, 14, 242, 60], "left": (65, 68), "feather": 4, "gap": 24, "pad": 7,
                 "text": [76, 14, 232, 60], "font_size": 22, "english": english}
     if size == (256, 64):
         left = 4 if card in data["plain"] else 31
@@ -57,7 +57,7 @@ def lettering_end(rgba, w, spec):
     end = None
     for x in range(l + 2, r):
         if sharp(rgba, w, spec, x):
-            if end is not None and x - end > spec["gap"]:
+            if end is not None and x - end > spec["gap"] and end > l + 40:     # not the icon's own edge
                 break
             end = x
     return r if end is None else min(r, end + spec["pad"])
