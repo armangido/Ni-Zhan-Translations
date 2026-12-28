@@ -30,9 +30,9 @@ class NamePlates(unittest.TestCase):
         self.assertIn(self.data["package"], files)
 
     def test_layouts(self):
-        self.assertEqual(name_plates.spec_for(11030, (512, 128), self.data)["box"], [68, 14, 248, 60])
+        self.assertEqual(name_plates.spec_for(11030, (512, 128), self.data)["box"], [70, 14, 248, 60])
         self.assertEqual(name_plates.spec_for(10000, (256, 64), self.data)["box"], [31, 6, 140, 31])
-        self.assertEqual(name_plates.spec_for(10243, (256, 64), self.data)["box"][0], 8)
+        self.assertEqual(name_plates.spec_for(10243, (256, 64), self.data)["box"][0], 4)
         self.assertIsNone(name_plates.spec_for(10000, (128, 128), self.data))
 
 

@@ -29,10 +29,10 @@ def spec_for(card, size, data):
     "right" the columns of plain ribbon beside it that the fill is made from."""
     english = data["plates"][str(card)]
     if size == (512, 128):
-        return {"box": [68, 14, 248, 60], "left": (68, 71), "right": (248, 256), "feather": 10,
+        return {"box": [70, 14, 248, 60], "left": (70, 73), "right": (248, 256), "feather": 10,
                 "text": [76, 14, 244, 60], "font_size": 28, "english": english}
     if size == (256, 64):
-        left = 8 if card in data["plain"] else 31
+        left = 4 if card in data["plain"] else 31
         right = 156 if card in data["wide"] else 140
         return {"box": [left, 6, right, 31], "left": (left, left + 2), "right": (right, right + 4), "feather": 5,
                 "text": [left + 3, 6, right - 2, 31], "font_size": 15, "english": english}
