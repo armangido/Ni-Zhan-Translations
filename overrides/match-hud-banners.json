@@ -1,5 +1,5 @@
 {
- "about": "Mission lines and prompts painted into HUD textures, repainted by tools/match_banners.py with the scoreboard install. banners: first 10 hex digits of the SHA-1 of a picture's base pixels -> English ('|' marks a gap where the game draws a key or a number). named: per package, the pictures to repaint whose name does not say they are a mission line or prompt. words: lettering-only pictures. buttons: lettering on drawn art, with the box (fractions of the art) that is filled over. labels: per package, Chinese text stored in the package itself (not a picture), replaced in place with ASCII of at most the same byte size.",
+ "about": "Mission lines and prompts painted into HUD textures, repainted by tools/match_banners.py with the scoreboard install. banners: first 10 hex digits of the SHA-1 of a picture's base pixels -> English ('|' marks a gap where the game draws a key or a number). named: per package, the pictures to repaint whose name does not say they are a mission line or prompt. words: lettering-only pictures. buttons: lettering on drawn art, with the box (fractions of the art) that is filled over. labels: per package, Chinese text stored in the package itself (not a picture), replaced in place with ASCII of at most the same byte size. bare: heavily shadowed lettering with nothing behind it, wiped whole.",
  "packages": [
   "CookedPC/ATD/UI/ATD10GameUIAsset.upk",
   "CookedPC/ATD/UI/ATD10Hud.upk",
@@ -1781,7 +1781,7 @@
   "d051d0b5cc": "Final Kill",
   "dcb9ea90e9": "Mission failed",
   "9536cf34f8": "Mission success",
-  "113269dfbe": "Enemies are coming! Press|to pick traps.",
+  "113269dfbe": "Enemies near! Press|to pick traps",
   "628b96a2a4": "Press|to skip prep time",
   "3691c7564d": "Enemies arrive in|seconds",
   "2628646042": "Check the map! Enemies are about to attack!",
@@ -1796,7 +1796,6 @@
   "4438c97ed1": "Press C to board",
   "253d8f5b60": "Careful! Enemies will attack from the back door!",
   "74d0e9a380": "Check the map! Air enemies are coming from the back door!",
-  "e44c5e65de": "Money is shared by all players here. Spend it wisely!",
   "9b1be6c6f7": "You need a blue key to open this",
   "1baf966db2": "A strong enemy is coming. Add more traps!",
   "90552b245d": "The trap shop now refreshes faster",
@@ -1816,7 +1815,6 @@
   "d9535aff5e": "Press|to refill ammo",
   "b4aa096fb6": "Air and ground enemies will attack from the side!",
   "4f74364b1d": "Air and ground enemies will strike from above!",
-  "7302e859a5": "Money is shared by all players in this mode. Spend it wisely!",
   "ce103655ae": "Leave this train car now!",
   "2c4fbed4c3": "Leave this train car now!",
   "7a4833023e": "Press 4, 5, 6, 7 to select or deselect traps",
@@ -2738,5 +2736,30 @@
   "CookedPC/ATD/UI/ATDGameHeroTrapUIAsset.upk": {
    "按9使用": "Press [9]"
   }
- }
+ },
+ "bare": [
+  "2628646042",
+  "c434d6a69a",
+  "e26112113c",
+  "9d7054d89a",
+  "9ddb350500",
+  "113269dfbe",
+  "fa482c636f",
+  "7beb38b25a",
+  "253d8f5b60",
+  "74d0e9a380",
+  "da8f220c02",
+  "58e50db4be",
+  "4611cbba1d",
+  "a6cc911c99",
+  "230144b7a1",
+  "db577adace",
+  "9699bfe1a3",
+  "b4aa096fb6",
+  "4f74364b1d",
+  "c2b6dc95d7",
+  "f68984f9b6",
+  "0a111c6cd6",
+  "8a2b557ea5"
+ ]
 }

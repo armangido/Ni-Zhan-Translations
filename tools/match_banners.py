@@ -54,8 +54,9 @@ def _runs(columns):
     return out
 
 
-def layout(image, english, words=False):
-    """-> captions for match_hud.paint (they also wipe the old text)."""
+def layout(image, english, words=False, bare=False):
+    """-> captions for match_hud.paint (they also wipe the old text). bare: lettering with a heavy shadow and
+    nothing else, which would pass for a backdrop: all of it is wiped."""
     from PIL import Image, ImageChops
 
     w, h = image.size
@@ -75,7 +76,8 @@ def layout(image, english, words=False):
     if not bbox:
         raise ValueError("empty picture")
     area = solid.crop(bbox)
-    backdrop = area.histogram()[255] > 0.8 * area.width * area.height
+    backdrop = not bare and area.histogram()[255] > 0.8 * area.width * area.height
+    words = words or bare
     if backdrop:  # text is what is clearly brighter than the backdrop around it
         inner = lit.crop(bbox)
         counts = inner.histogram()
@@ -190,17 +192,17 @@ def button(image, english, box):
                             "max": right - left, "shadow": 140})
 
 
-def paint(image, english, words=False, box=None):
+def paint(image, english, words=False, box=None, bare=False):
     """Repaint one picture in place."""
     if box:
         button(image, english, box)
         return
-    for caption in layout(image, english, words):
+    for caption in layout(image, english, words, bare):
         match_hud.paint(image, caption)
 
 
 def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None, dialogs=None,
-                  labels=None):
+                  labels=None, bare=()):
     """Repaint every listed picture of one package in one rebuild, then replace its listed text labels
     -> new package bytes."""
     from PIL import Image, ImageChops
@@ -230,7 +232,8 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
             elif box:
                 dialogue_boxes.paint(after, *box)
             else:
-                paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)))
+                paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)),
+                      bare=key(raw) in bare)
             box = ImageChops.difference(before, after).getbbox(alpha_only=False)
             rgba = after.tobytes()
             changed = _blocks(raw, w, h, fmt, rgba, box)

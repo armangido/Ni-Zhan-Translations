@@ -10,6 +10,7 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   word     a big result word such as MISSION FAILED, or one animated frame's share of it
   stamp    a short word inside a tilted stamp
   caption  an in-match prompt in its own shape, with a gap where the game draws a key
+  notice   a two-line prompt behind a "!" mark, which is kept
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
 import match_hud
 import nzqq_tr as tr
@@ -107,6 +108,23 @@ def line(image, spec):
     y = (h - sum(row[3] for row in rows)) // 2
     for text, font, colour, step in rows:
         _draw(image, w // 2, y, text, font, colour, anchor="ma")
+        y += step
+
+
+def notice(image, spec):
+    w, h = image.size
+    solid = image.getchannel("A").point(lambda a: 255 if a > 40 else 0)
+    lit = [bool(solid.crop((x, 0, x + 1, h)).getbbox()) for x in range(w)]
+    if True not in lit or False not in lit[lit.index(True):]:
+        raise ValueError("no mark found")
+    left = lit.index(False, lit.index(True)) + 2
+    if left > w // 4:
+        raise ValueError("no mark found")
+    image.paste((0, 0, 0, 0), (left, 0, w, h))
+    rows = fit([(spec["body"], (255, 255, 255, 255), True, 0)], w - left - 16, h - 8, 26)
+    y = (h - sum(row[3] for row in rows)) // 2
+    for text, font, colour, step in rows:
+        _draw(image, (left + w) // 2, y, text, font, colour, anchor="ma")
         y += step
 
 
@@ -407,7 +425,8 @@ def stamp(image, spec):
 
 
 KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
-         "word": word, "stamp": stamp, "caption": caption}
+         "word": word, "stamp": stamp, "caption": caption,
+         "notice": notice}
 
 
 def paint(image, spec):
