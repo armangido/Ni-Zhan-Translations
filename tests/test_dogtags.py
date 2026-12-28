@@ -79,15 +79,15 @@ class Pictures(unittest.TestCase):
 
     def test_long_words_stay_inside_the_room(self):
         lines, size, left, middle, room = dogtags.layout(10000, {"mode": "text", "text": "One | Two"}, 512, 128)
-        self.assertEqual((lines, size, left, middle), (["One", "Two"], 28, 74, 36))
+        self.assertEqual((lines, size, left, middle), (["One", "Two"], 22, 74, 95))
 
     @unittest.skipUnless(DRAW, "needs Pillow and Times New Roman Bold")
-    def test_own_words_are_drawn_only_near_the_title(self):
+    def test_small_words_go_under_the_title_and_leave_it_alone(self):
         game = plate(90, title=250)
-        out = dogtags.render(10000, {"mode": "text", "text": "A very long title that must shrink"}, game, None)
-        self.assertNotEqual(out, game["rgba"])
-        box = dogtags.changed_box(game["rgba"], out, 256, 64)
-        self.assertTrue(box[0] >= 28 and box[2] <= 160 and box[3] <= 40, box)
+        for text in ("A very long title that must shrink", "Two | lines"):
+            out = dogtags.render(10000, {"mode": "text", "text": text}, game, None)
+            box = dogtags.changed_box(game["rgba"], out, 256, 64)
+            self.assertTrue(box[0] >= 30 and box[1] >= 34 and box[2] <= 176 and box[3] <= 62, (text, box))
 
 
 class EditorPage(unittest.TestCase):

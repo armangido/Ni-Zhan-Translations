@@ -77,7 +77,7 @@ put a shorter English text in `overrides/ui-short.json` as `{"中文": "Short"}`
 
 The dog tags stay as the game has them until you choose otherwise. Run **dogtag-editor.bat**: it opens a page on
 your PC with every plate. For each one you can use Assault Fire PH's English plate (if you have a copy of that
-game), write your own words on it, or leave it in Chinese. Press **Save**, close the game and run update.bat.
+game), add your own small English under the Chinese title, or leave it in Chinese. Press **Save**, close the game and run update.bat.
 Plates that have the same picture in Assault Fire PH use its English one unless you change them. If the editor
 does not find Assault Fire PH it asks for the folder. Both games are only read by the editor.
 

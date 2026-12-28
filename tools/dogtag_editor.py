@@ -171,7 +171,7 @@ function $(i){return document.getElementById(i)}
 function el(tag,attrs,kids){var e=document.createElement(tag);for(var k in attrs||{})e[k]=attrs[k];
   (kids||[]).forEach(function(c){e.appendChild(c)});return e}
 function src(p){var c=p.choice,q='/preview?id='+p.id+'&mode='+c.mode;
-  ['text','size','x','y','wipe'].forEach(function(k){if(c[k]!==undefined&&c[k]!=='')q+='&'+k+'='+encodeURIComponent(c[k])});
+  ['text','size','x','y'].forEach(function(k){if(c[k]!==undefined&&c[k]!=='')q+='&'+k+'='+encodeURIComponent(c[k])});
   return q}
 function shown(){var q=$('q').value.toLowerCase(),f=$('f').value;
   return plates.filter(function(p){
@@ -184,14 +184,14 @@ function draw(p){
   if(p.ph)pics.push(pic(p.same?'Assault Fire PH':'Assault Fire PH (different picture)','/ph?id='+p.id)[0]);
   pics.push(after[0]);
   var mode=el('select'),timer;
-  [['ph','Use the PH plate'],['text','Write my own words'],['off','Leave it in Chinese']].forEach(function(o){
+  [['ph','Use the PH plate'],['text','Add small English under it'],['off','Leave it in Chinese']].forEach(function(o){
     if(o[0]=='ph'&&!p.ph)return;mode.appendChild(el('option',{value:o[0],textContent:o[1]}))});
   mode.value=p.choice.mode;
   var words=el('input',{className:'words',placeholder:'Words ( | starts a second line)',
     value:p.choice.text||p.title});
   var row=el('div',{className:'row'},[el('b',{textContent:p.id}),mode,words]),extra=[words];
   var nums={};
-  [['size','Size'],['x','Left'],['y','Height'],['wipe','Wipe to']].forEach(function(n){
+  [['size','Size'],['x','Left'],['y','Height']].forEach(function(n){
     var i=el('input',{type:'number',className:'num',min:0,max:256,placeholder:'auto',
       value:p.choice[n[0]]===undefined?'':p.choice[n[0]]});
     var l=el('label',{textContent:n[1]+' '},[i]);nums[n[0]]=i;extra.push(l);row.appendChild(l)});
@@ -225,7 +225,7 @@ fetch('/state').then(function(r){return r.json()}).then(function(s){
   plates=s.plates;plates.forEach(function(p){p.def=p['default']});hasPh=!!s.ph;
   var n=plates.filter(function(p){return p.same}).length;
   $('about').textContent=plates.length+' plates. '+(hasPh?n+' have the same picture in Assault Fire PH and use its English plate unless you change them.'
-    :'Assault Fire PH was not found, so only your own words can be used.')+' Nothing reaches the game until you press Save and run update.bat.';
+    :'Assault Fire PH was not found, so only your own words can be used.')+' Your words go small under the Chinese title, which stays as it is.'+' Nothing reaches the game until you press Save and run update.bat.';
   if(!s.saved)$('status').textContent='Press Save to keep these choices';
   render()});
 </script></body></html>

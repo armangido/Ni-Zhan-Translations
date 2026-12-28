@@ -3,7 +3,7 @@
 Each plate is a picture, AchiCardIcon_<id> in CookedPC/UI/UI_TGAchievement.upk.  For each id the player picks:
 
   "ph"    Assault Fire PH's own English plate, read from the player's copy of that game
-  "text"  their own words, written on this game's plate in PH's lettering after the Chinese is wiped off
+  "text"  their own words, written small under the Chinese title, which stays as it is
   "off"   the game's picture, untouched
 
 dogtag-editor.bat saves the choices to dog-tags.json in the translation's data folder, and update.bat applies
@@ -29,9 +29,10 @@ TITLE_BAND = (176, 35)
 SAME_ART = 20          # mean colour difference outside the title band (same art: under 11, other art: over 25)
 FONTS = ("timesbd.ttf", "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
          "LiberationSerif-Bold.ttf")
-TEXT_COLOUR = (236, 232, 228, 255)
-SHADOW_COLOUR = (24, 6, 6, 255)
-NUMBERS = ("size", "x", "y", "wipe")
+TEXT_COLOUR = (242, 238, 232, 255)
+OUTLINE_COLOUR = (20, 8, 8, 255)
+SIZES = {(256, 64), (512, 128)}
+NUMBERS = ("size", "x", "y")
 
 
 # ---------- the saved choices ----------
@@ -206,65 +207,39 @@ def layout(card, choice, w, h):
     scale = h / 64
     text = choice.get("text") or name_plates.table()["plates"].get(str(card), "")
     lines = [line.strip() for line in text.split("|") if line.strip()][:2]
-    if len(lines) == 1 and "|" not in text and "size" not in choice:
-        lines = two_lines(card, choice, lines[0])
-    plain = card in name_plates.table()["plain"]      # no icon box on the left
-    left = choice.get("x", 6 if plain else 39 if len(lines) == 1 else 37)
-    size = choice.get("size", 17 if len(lines) == 1 else 14)
-    middle = choice.get("y", 18)
-    room = (150 if card in name_plates.table()["wide"] else 134) - left
-    return lines, size * scale, left * scale, middle * scale, max(8, room) * scale
-
-
-def two_lines(card, choice, line):
-    """A long title goes on two lines, as Assault Fire PH does, rather than shrinking."""
-    words = line.split()
-    left = choice.get("x", 6 if card in name_plates.table()["plain"] else 39)
-    room = (150 if card in name_plates.table()["wide"] else 134) - left
-    try:
-        if len(words) < 2 or font(64).getlength(line) * 15 / 64 <= room:      # fits, slightly smaller at most
-            return [line]
-    except captions.Unavailable:
-        return [line]
-    cut = min(range(1, len(words)), key=lambda n: max(len(" ".join(words[:n])), len(" ".join(words[n:]))))
-    return [" ".join(words[:cut]), " ".join(words[cut:])]
+    plain = card in name_plates.table()["plain"]      # the icon sits below the title
+    left = choice.get("x", 34 if plain else 37)
+    size = choice.get("size", 12.5 if len(lines) == 1 else 11)
+    middle = choice.get("y", 47.5)
+    room = max(8, 170 - left)
+    return lines, size * scale, left * scale, middle * scale, room * scale
 
 
 def draw_title(rgba, w, h, card, choice):
-    """The words written PH's way: white serif bold on a soft dark shadow, shrunk until they fit."""
-    from PIL import Image, ImageDraw, ImageFilter
+    """The words small and light with a dark outline, under the Chinese title; nothing is taken off the plate."""
+    from PIL import Image, ImageChops, ImageDraw
     lines, size, left, middle, room = layout(card, choice, w, h)
     if not lines:
         return bytes(rgba)
     over = 4                        # drawn large and scaled down, for smooth edges
+    outline = max(1, round(0.9 * h / 64 * over))
     face = font(max(1, round(size * over)))
     if "size" not in choice:        # a chosen size is kept as asked
-        smallest = size * 0.7
+        smallest = size * 0.75
         while size > smallest and max(face.getlength(line) for line in lines) > room * over:
             size -= 0.5
             face = font(round(size * over))
-    step = size * 0.93 * over
-    masks = []
+    step = size * 0.98 * over
+    ink = Image.new("RGBA", (w * over, h * over), OUTLINE_COLOUR[:3] + (0,))
+    draw = ImageDraw.Draw(ink)
     for n, line in enumerate(lines):
-        width = max(1, round(face.getlength(line)))
-        mask = Image.new("L", (width, round(size * over * 1.4)), 0)
-        ImageDraw.Draw(mask).text((0, mask.height / 2), line, font=face, fill=255, anchor="lm")
-        if "size" not in choice and width > room * over:        # still too long: narrow the letters
-            mask = mask.resize((round(room * over), mask.height), Image.LANCZOS)
-        y = middle * over + (n - (len(lines) - 1) / 2) * step - mask.height / 2
-        masks.append((mask, round(left * over), round(y)))
-    ink = Image.new("L", (w * over, h * over), 0)
-    for mask, x, y in masks:
-        ink.paste(mask, (x, y), mask)
+        y = middle * over + (n - (len(lines) - 1) / 2) * step
+        draw.text((left * over, y), line, font=face, fill=TEXT_COLOUR, anchor="lm", stroke_width=outline,
+                  stroke_fill=OUTLINE_COLOUR)
     ink = ink.resize((w, h), Image.LANCZOS)
-    scale = h / 64
-    shadow = Image.new("L", (w, h), 0)
-    shadow.paste(ink, (round(scale), round(scale)))
-    shadow = shadow.filter(ImageFilter.GaussianBlur(0.8 * scale)).point(lambda v: min(255, v * 2))
     image = Image.frombytes("RGBA", (w, h), bytes(rgba))
-    alpha = image.getchannel("A")
-    for colour, mask in ((SHADOW_COLOUR, shadow), (TEXT_COLOUR, ink)):
-        image.paste(Image.new("RGBA", (w, h), colour), (0, 0), mask)
+    alpha = ImageChops.lighter(image.getchannel("A"), ink.getchannel("A"))
+    image.paste(ink, (0, 0), ink)
     image.putalpha(alpha)
     return image.tobytes()
 
@@ -278,15 +253,9 @@ def render(card, choice, game, ph):
         out = bytearray(ph["rgba"])
         out[3::4] = game["rgba"][3::4]     # the game's own transparency
         return bytes(out)
-    if choice["mode"] != "text":
+    if choice["mode"] != "text" or (w, h) not in SIZES or not layout(card, choice, w, h)[0]:
         return None
-    spec = name_plates.spec_for(card, (w, h), name_plates.table())
-    if spec is None or not layout(card, choice, w, h)[0]:
-        return None
-    wipe = choice.get("wipe", name_plates.table()["wipe"].get(str(card)))
-    if wipe is not None:        # where the Chinese ends, when it cannot be told from the picture
-        spec = dict(spec, end=max(spec["box"][0] + 8, min(w - 1, round(wipe * h / 64))))
-    return draw_title(name_plates.erase(game["rgba"], w, h, spec), w, h, card, choice)
+    return draw_title(game["rgba"], w, h, card, choice)
 
 
 def patch_package(raw, settings, report=None, progress=None):

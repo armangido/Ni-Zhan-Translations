@@ -1,14 +1,12 @@
 {
- "about": "English titles painted onto the achievement name plates (AchiCardIcon_<card id>) in CookedPC/UI/UI_TGAchievement.upk. plain: plates with no icon box, whose title starts at the left edge. wide: small plates whose original title runs further right.",
+ "about": "Suggested English titles for the achievement name plates (AchiCardIcon_<card id>) in CookedPC/UI/UI_TGAchievement.upk. plain: plates whose icon is below the title, so small English starts right of it.",
  "package": "CookedPC/UI/UI_TGAchievement.upk",
- "early": [11150],
  "plain": [
   10242,
   10243,
   10244,
   10250
  ],
- "wipe": {"10257": 124, "10293": 130},
  "plates": {
   "10000": "Recruit",
   "10001": "War Hero IV",
