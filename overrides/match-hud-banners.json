@@ -1,5 +1,5 @@
 {
- "about": "Mission lines and prompts painted into HUD textures, repainted by tools/match_banners.py with the scoreboard install. banners: first 10 hex digits of the SHA-1 of a picture's base pixels -> English ('|' marks a gap where the game draws a key or a number). named: per package, the pictures to repaint whose name does not say they are a mission line or prompt. words: lettering-only pictures. buttons: lettering on drawn art, with the box (fractions of the art) that is filled over. labels: per package, Chinese text stored in the package itself (not a picture), replaced in place with ASCII of at most the same byte size. bare: heavily shadowed lettering with nothing behind it, wiped whole.",
+ "about": "Mission lines and prompts painted into HUD textures, repainted by tools/match_banners.py with the scoreboard install. banners: first 10 hex digits of the SHA-1 of a picture's base pixels -> English ('|' marks a gap where the game draws a key or a number). named: per package, the pictures to repaint whose name does not say they are a mission line or prompt. words: lettering-only pictures. buttons: lettering on drawn art, with the box (fractions of the art) that is filled over. labels: per package, Chinese text stored in the package itself (not a picture), replaced in place with ASCII of at most the same byte size. bare: heavily shadowed lettering with nothing behind it, wiped whole. gaps: where the text left and right of a drawn key ends and starts, when a glow hides it.",
  "packages": [
   "CookedPC/ATD/UI/ATD10GameUIAsset.upk",
   "CookedPC/ATD/UI/ATD10Hud.upk",
@@ -2761,5 +2761,15 @@
   "f68984f9b6",
   "0a111c6cd6",
   "8a2b557ea5"
- ]
+ ],
+ "gaps": {
+  "628b96a2a4": [
+   183,
+   228
+  ],
+  "3691c7564d": [
+   294,
+   349
+  ]
+ }
 }

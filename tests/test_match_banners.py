@@ -54,6 +54,11 @@ class MatchBannerPaintTests(unittest.TestCase):
             draw.rectangle(box, fill=(255, 255, 255, 255))
         return image
 
+    def test_a_listed_gap_places_the_two_parts(self):
+        image = self.picture((100, 18, 180, 42), (260, 18, 340, 42))
+        left, right = match_banners.layout(image, "Press|to use", gap=[150, 290])
+        self.assertEqual((left["x"], right["x"]), (150, 290))
+
     def test_old_text_is_wiped_and_the_mark_is_kept(self):
         # a thin "!" mark, then four "characters"
         image = self.picture((150, 16, 154, 45), *[(180 + 30 * i, 18, 200 + 30 * i, 42) for i in range(4)])

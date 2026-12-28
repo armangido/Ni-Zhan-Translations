@@ -54,12 +54,14 @@ def _runs(columns):
     return out
 
 
-def layout(image, english, words=False, bare=False):
+def layout(image, english, words=False, bare=False, gap=None):
     """-> captions for match_hud.paint (they also wipe the old text). bare: lettering with a heavy shadow and
-    nothing else, which would pass for a backdrop: all of it is wiped."""
+    nothing else, which would pass for a backdrop: all of it is wiped. gap: [where the left part ends, where the
+    right part starts] in pixels, for a picture whose glow hides how wide the drawn key's place is."""
     from PIL import Image, ImageChops
 
     w, h = image.size
+    key_gap = gap
     parts = english.split("|")
     alpha = image.getchannel("A")
     value = ImageChops.lighter(ImageChops.lighter(image.getchannel("R"), image.getchannel("G")), image.getchannel("B"))
@@ -112,6 +114,8 @@ def layout(image, english, words=False, bare=False):
     for gap in gaps + [len(runs) - 1]:
         pieces.append((runs[first][0], runs[gap][1]))
         first = gap + 1
+    if key_gap:
+        pieces = [(pieces[0][0], key_gap[0]), (key_gap[1], pieces[1][1])]
     body = mask.crop((runs[0][0], 0, runs[-1][1], h)).getbbox()
     top, bottom = body[1], body[3]
     y = (top + bottom) // 2
@@ -192,17 +196,17 @@ def button(image, english, box):
                             "max": right - left, "shadow": 140})
 
 
-def paint(image, english, words=False, box=None, bare=False):
+def paint(image, english, words=False, box=None, bare=False, gap=None):
     """Repaint one picture in place."""
     if box:
         button(image, english, box)
         return
-    for caption in layout(image, english, words, bare):
+    for caption in layout(image, english, words, bare, gap):
         match_hud.paint(image, caption)
 
 
 def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None, dialogs=None,
-                  labels=None, bare=()):
+                  labels=None, bare=(), gaps=None):
     """Repaint every listed picture of one package in one rebuild, then replace its listed text labels
     -> new package bytes."""
     from PIL import Image, ImageChops
@@ -233,7 +237,7 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
                 dialogue_boxes.paint(after, *box)
             else:
                 paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)),
-                      bare=key(raw) in bare)
+                      bare=key(raw) in bare, gap=(gaps or {}).get(key(raw)))
             box = ImageChops.difference(before, after).getbbox(alpha_only=False)
             rgba = after.tobytes()
             changed = _blocks(raw, w, h, fmt, rgba, box)
