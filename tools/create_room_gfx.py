@@ -171,7 +171,7 @@ def top_level_functions(code):
         raise ValueError("Create Room actions do not parse")
     return found
 
-# The default room name arrives whole, with the Chinese map name as its last word ("400k+ Hero+ 祭坛").  Script
+# The default room name arrives whole, with the Chinese map name as its last word (the last word of "400k+ Hero+ ...").  Script
 # compares MapName with Chinese literals, so the name is translated where the dialog shows it.
 NAME_UPDATE = b"\x9b\x21\x00UpdateModeTypeUI\x00\x01\x00_ItemObject\x00"
 NAME_BODY_LENGTH = 921
