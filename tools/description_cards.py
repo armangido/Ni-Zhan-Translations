@@ -9,6 +9,7 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   patches  lettering at fixed places, each filled over from the picture beside it
   word     a big result word such as MISSION FAILED, or one animated frame's share of it
   stamp    a short word inside a tilted stamp
+  caption  an in-match prompt in its own shape, with a gap where the game draws a key
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
 import match_hud
 import nzqq_tr as tr
@@ -308,9 +309,13 @@ def word(image, spec):
     """A big result word.  Some are animated as one picture per character, all on the same canvas, so each frame
     gets its share of the letters at the place they have in the whole word.  style: solid lettering, the white
     motion blur the game flashes over it, or the hollow outline it starts with."""
+    _finish(image, spec, _lettering(spec, image.size), spec.get("box"))
+
+
+def _finish(image, spec, mask, box):
+    """Turn a lettering mask into the picture: the style's colours over a cleared canvas."""
     from PIL import Image, ImageFilter
 
-    mask = _lettering(spec, image.size)
     clear = Image.new("RGBA", image.size, (0, 0, 0, 0))
 
     def layer(colour, alpha):
@@ -331,7 +336,7 @@ def word(image, spec):
         ring.paste(0, (0, 0), mask.filter(ImageFilter.MinFilter(3)))
         clear.alpha_composite(layer((255, 255, 255), ring))
     else:
-        l, t, r, b = spec["box"]
+        l, t, r, b = box
         upper, lower = spec["colours"]
         shade = Image.new("RGBA", image.size, tuple(upper) + (255,))
         for y in range(t, b):
@@ -342,6 +347,42 @@ def word(image, spec):
         clear.alpha_composite(layer(spec.get("edge", (12, 14, 16)), edge))
         clear.alpha_composite(shade)
     image.paste(clear, (0, 0))
+
+
+def _words(text, box, size):
+    """One piece of a prompt as a mask of its own size, made smaller and then narrower until it fits its box."""
+    from PIL import Image, ImageDraw
+
+    width, height = box[2] - box[0], box[3] - box[1]
+    probe = ImageDraw.Draw(Image.new("L", (1, 1)))
+    for points in range(size, max(round(size * 0.8), 8) - 1, -1):
+        font = match_hud.font(points, True)
+        l, t, r, b = probe.multiline_textbbox((0, 0), text, font=font, align="center", spacing=2)
+        if r - l <= width and b - t <= height:
+            break
+    part = Image.new("L", (round(r - l), round(b - t)))
+    ImageDraw.Draw(part).multiline_text((-l, -t), text, font=font, fill=255, align="center", spacing=2)
+    if part.width > width or part.height > height:
+        part = part.resize((min(part.width, width), min(part.height, height)), Image.LANCZOS)
+    return part
+
+
+def caption(image, spec):
+    """In-match prompts: each piece [text, box, align] keeps the letters' own shape.  Two pieces leave the gap
+    where the game draws a key."""
+    from PIL import Image
+
+    mask = Image.new("L", image.size)
+    for text, box, align in spec["pieces"]:
+        part = _words(text, box, spec["size"])
+        room = box[2] - box[0] - part.width
+        x = box[0] + {"left": 0, "center": room // 2, "right": room}[align]
+        mask.paste(part, (x, box[1] + (box[3] - box[1] - part.height) // 2))
+    _finish(image, spec, mask, mask.getbbox())
+    if spec.get("black"):     # a flash kept on a black backdrop, with no see-through
+        backdrop = Image.new("RGBA", image.size, (0, 0, 0, 255))
+        backdrop.alpha_composite(image)
+        image.paste(backdrop, (0, 0))
 
 
 def stamp(image, spec):
@@ -366,7 +407,7 @@ def stamp(image, spec):
 
 
 KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
-         "word": word, "stamp": stamp}
+         "word": word, "stamp": stamp, "caption": caption}
 
 
 def paint(image, spec):
