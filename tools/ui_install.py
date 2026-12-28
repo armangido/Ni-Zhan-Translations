@@ -23,6 +23,7 @@ import gfx_writer  # noqa: E402
 import help_menu_gfx  # noqa: E402
 import room_settings_gfx  # noqa: E402
 import ui_package  # noqa: E402
+import dogtags  # noqa: E402
 import ui_texture_captions  # noqa: E402
 import upk_protected  # noqa: E402
 
@@ -170,6 +171,13 @@ def patch_ui_package(raw, translate, version, rel):
         notes = report.setdefault("textures", []) if isinstance(report, dict) else []
         try:
             new = ui_texture_captions.patch_package(new, rel, report=notes)
+        except ui_texture_captions.Unavailable as e:
+            notes.append("left alone: %s" % e)
+    if version == "v155" and rel == dogtags.PACKAGE:
+        # The name plates the player chose in the dog tag editor; without a saved choice the file stays as it is.
+        notes = report.setdefault("textures", []) if isinstance(report, dict) else []
+        try:
+            new = dogtags.patch_package(new, dogtags.load_settings(), report=notes)
         except ui_texture_captions.Unavailable as e:
             notes.append("left alone: %s" % e)
     return new, report

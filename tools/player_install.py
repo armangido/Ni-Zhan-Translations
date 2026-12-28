@@ -24,6 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
+import dogtags  # noqa: E402
 import transactions  # noqa: E402
 import incoming as incoming_mod  # noqa: E402
 import export_f4_localizations as exporter  # noqa: E402
@@ -53,6 +54,7 @@ ONLY = {
         "ui-field-font", "ui-field-width", "ui-field-wrap", "ui-gfx", "ui-labelid", "ui-movie-short", "ui-short",
         "ui-static-text", "ui-texture-captions")} | {"tools/" + n + ".py" for n in (
         "channel_list_gfx", "create_room_gfx", "find_room_gfx", "gfx_writer", "help_menu_gfx", "name_plates",
+        "dogtags",
         "quick_game_gfx", "room_settings_gfx", "ui_install", "ui_package")},
     "pictures": {"overrides/" + n + ".json" for n in (
         "description-cards", "dialogue-boxes", "match-hud-banners", "match-hud-captions", "scoreboard-captions",
@@ -62,7 +64,7 @@ ONLY = {
 }
 VERSION_ONLY = {"ui": "ui-manifest.json", "pictures": "scoreboard-manifest.json", "script": "script-manifest.json"}
 # previews and checks that the installer never runs
-DEV_TOOLS = ("tools/audit_", "tools/hint_preview.py", "tools/loading_preview.py", "tools/label_width.py")
+DEV_TOOLS = ("tools/audit_", "tools/hint_preview.py", "tools/loading_preview.py", "tools/dogtag_editor.py", "tools/label_width.py")
 
 
 class Stop(Exception):
@@ -223,6 +225,7 @@ def content_digest(version):
         for p in sorted(base.rglob("*")) if base.is_dir() else []:
             if p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc":
                 h.update(p.relative_to(r).as_posix().encode() + b"\0" + p.read_bytes() + b"\0")
+    h.update(dogtags.fingerprint())      # the choices saved by the dog tag editor
     return h.hexdigest()
 
 
@@ -245,6 +248,8 @@ def piece_inputs(version, piece):
             if (p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc" and rel not in skip
                     and not rel.startswith(DEV_TOOLS)):
                 h.update(rel.encode() + b"\0" + p.read_bytes() + b"\0")
+    if piece == "ui":
+        h.update(dogtags.fingerprint())
     return h.hexdigest()
 
 
@@ -447,7 +452,9 @@ def install_ui(game, version, backup_root, verbose):
         if verbose or n == 0:
             for m in msgs:
                 say("  " + m)
-        return "UI labels: %d packages translated (disable with --no-ui, undo with uninstall.bat)." % n
+        note = "UI labels: %d packages translated (disable with --no-ui, undo with uninstall.bat)." % n
+        tags = dogtags.summary()
+        return note + "\n" + tags if tags else note
     except Exception as e:  # noqa: BLE001 - the F4 text is already installed and valid
         return "UI labels were NOT installed (%s). The rest of the translation is installed." % e
 
