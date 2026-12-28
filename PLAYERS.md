@@ -44,6 +44,8 @@ Double-click **update.bat**. It downloads the newest translations by itself (a Z
 too, you don't need git), removes the old install and installs again with everything included.
 Without internet it uses the translations you already have. If nothing is new it says
 "already up to date".
+It only redoes what changed since your last install. To redo everything, type `.\update.bat --force`
+in a command window opened in this folder.
 
 ## After a game update
 

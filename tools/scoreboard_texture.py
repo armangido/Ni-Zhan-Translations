@@ -171,7 +171,7 @@ def build_textures(data, textures):
     return data
 
 
-def install(game, version, backup_root, apply=True):
+def install(game, version, backup_root, apply=True, progress=None):
     manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
 
     def build(rel, raw):
@@ -210,4 +210,5 @@ def install(game, version, backup_root, apply=True):
         import oodle
         texture.oodle = oodle.load(game)  # the game's own Oodle library, for the few Oodle-compressed textures
     return loading_install.install(game, version, backup_root, apply=apply, builder=build,
-                                   check_fonts=False, manifest_file=manifest)
+                                   check_fonts=False, manifest_file=manifest,
+                                   progress=progress)
