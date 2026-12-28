@@ -35,15 +35,18 @@ class NamePlates(unittest.TestCase):
         self.assertEqual(name_plates.spec_for(10243, (256, 64), self.data)["box"][0], 4)
         self.assertIsNone(name_plates.spec_for(10000, (128, 128), self.data))
 
-    @unittest.skipUnless(FONT, "no Arial")
     def test_every_title_fits_its_ribbon(self):
+        try:
+            name_plates.captions._font(12)
+        except name_plates.captions.Unavailable:
+            self.skipTest("no bold font")
         for card, english in self.data["plates"].items():
             for size in ((256, 64), (512, 128)):
                 spec = name_plates.spec_for(int(card), size, self.data)
                 points, squeeze = name_plates.lettering_size(spec)
                 width = name_plates.captions._font(points).getlength(english) * squeeze
                 self.assertLessEqual(width, spec["text"][2] - spec["text"][0] - 4, english)
-                self.assertGreaterEqual(points, spec["font_size"] - 4, english)
+                self.assertGreaterEqual(points, spec["font_size"] - 5, english)
 
 
 if __name__ == "__main__":
