@@ -11,6 +11,7 @@ drawn art (hash -> [left, top, right, bottom] as fractions of the art), where on
 filled over from the art on either side of it."""
 import hashlib
 import re
+import struct
 
 import description_cards
 import dialogue_boxes
@@ -198,8 +199,10 @@ def paint(image, english, words=False, box=None):
         match_hud.paint(image, caption)
 
 
-def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None, dialogs=None):
-    """Repaint every listed picture of one package in one rebuild -> new package bytes."""
+def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None, dialogs=None,
+                  labels=None):
+    """Repaint every listed picture of one package in one rebuild, then replace its listed text labels
+    -> new package bytes."""
     from PIL import Image, ImageChops
 
     pkg = upk_protected.parse(data)
@@ -243,10 +246,31 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
         replaced[e["index"]] = blob
         written[e["index"]] = (w, h, changed)
     if not replaced:
-        return data
+        return relabel(data, labels, report)
     new = upk_protected.rebuild(data, replaced)
     parsed = upk_protected.parse(new)
     for e in parsed.exports:
         if e["index"] in written and texture.read_texture(new, parsed, e)["mips"][0] != written[e["index"]]:
             raise ValueError(e["name"] + ": texture read-back failed")
-    return new
+    return relabel(new, labels, report)
+
+
+def relabel(data, labels, report=None):
+    """Replace {Chinese: English} text stored in a package, in place: each is a serialized UTF-16 string, rewritten
+    as ASCII of the same byte size (padded with spaces). A label that is not there is reported."""
+    if not labels:
+        return data
+    out = bytearray(data)
+    for source, english in labels.items():
+        old = struct.pack("<i", -(len(source) + 1)) + source.encode("utf-16-le") + b"\0\0"
+        size = len(old) - 4
+        if not english.isascii() or len(english) >= size:
+            raise ValueError("label %r must be ASCII, at most %d characters" % (english, size - 1))
+        new = struct.pack("<i", size) + english.ljust(size - 1).encode("ascii") + b"\0"
+        at = out.find(old)
+        if at < 0 and report is not None:
+            report.append("%s: text not found" % source)
+        while at >= 0:
+            out[at:at + len(old)] = new
+            at = out.find(old, at + len(new))
+    return bytes(out)

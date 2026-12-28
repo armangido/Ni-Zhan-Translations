@@ -205,7 +205,8 @@ def make_builder(game):
             named = list(banners.get("named", {}).get(rel, ())) + dialogs["named"].get(rel, [])
             data = match_banners.build_package(data, banners["banners"], skip=hud or (), report=report, named=named,
                                                words=set(banners.get("words", ())), buttons=banners.get("buttons"),
-                                               dialogs=dialogs["boxes"])
+                                               dialogs=dialogs["boxes"],
+                                               labels=banners.get("labels", {}).get(rel))
             names += ["mission lines and dialogue"] + report
         return data, names
 
