@@ -72,7 +72,7 @@ class TableTests(unittest.TestCase):
                                                                "158 161 163 16C 170 171 174".split()),
                                                              "MultiPlayerRoom_I530", "MultiPlayerRoom_I533",
                                                              "MultiPlayerRoom_I536", "MultiPlayerRoom_I539",
-                                                             "Background_New_I19A", "Background_New_I1CA",
+                                                             "Background_New_I1CA",
                                                              "NewLibrary_I2DC", *("ChannelList_I" + n for n in
                                                                                   "21E 221 4BD 509".split()),
                                                              # card badges; the currency headers and the
