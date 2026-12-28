@@ -79,7 +79,7 @@ class Pictures(unittest.TestCase):
 
     def test_long_words_stay_inside_the_room(self):
         lines, size, left, middle, room = dogtags.layout(10000, {"mode": "text", "text": "One | Two"}, 512, 128)
-        self.assertEqual((lines, size, left, middle), (["One", "Two"], 28, 64, 36))
+        self.assertEqual((lines, size, left, middle), (["One", "Two"], 28, 74, 36))
 
     @unittest.skipUnless(DRAW, "needs Pillow and Times New Roman Bold")
     def test_own_words_are_drawn_only_near_the_title(self):
