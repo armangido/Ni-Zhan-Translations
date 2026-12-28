@@ -77,7 +77,34 @@ def caption_lists(rel, text):
             yield index, key, field, start, start + len(source), source, target
 
 
+# Score requirements for the Hero+ and Purgatory rooms, matched by their whole Chinese text.  The general check
+# wants the same digits on both sides, and 40万 becomes 400,000, so these are admitted here.
+SCORE_FILE = OVERRIDES / "room-score-tips.json"
+SCORE_LINE = re.compile(r"([ \t]*[\w.\[\]]+[ \t]*=[ \t]*)(.*?)([ \t]*)")
+
+
+def score_tips(rel, text):
+    """-> (text, count): the Localization lines listed in room-score-tips.json, translated."""
+    if not rel.startswith("Localization/CHT/"):
+        return text, 0
+    table = json.loads(SCORE_FILE.read_text(encoding="utf-8"))
+    lines, count = text.splitlines(keepends=True), 0
+    for i, line in enumerate(lines):
+        body = line.rstrip("\r\n")
+        found = SCORE_LINE.fullmatch(body)
+        if found and found[2] in table:
+            lines[i] = found[1] + table[found[2]] + found[3] + line[len(body):]
+            count += 1
+    return "".join(lines), count
+
+
 def replace(rel, text):
+    text, scored = score_tips(rel, text)
+    text, count = captions(rel, text)
+    return text, scored + count
+
+
+def captions(rel, text):
     if rel == HELP_FILE:
         table = help_translations()
         edits = [(i, start, end, table[key]["english"])
