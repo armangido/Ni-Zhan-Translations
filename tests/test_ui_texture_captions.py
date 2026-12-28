@@ -47,7 +47,8 @@ class TableTests(unittest.TestCase):
     def test_banner_entry(self):
         table = captions.table(ROOT)
         self.assertEqual(set(captions.paths(ROOT)), {REL, "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
-                                                     "CookedPC/UI/TG_LobbyHotUpdate.upk"})
+                                                     "CookedPC/UI/TG_LobbyHotUpdate.upk",
+                                                     "CookedPC/UI/TGUI_Movies.upk"})
         spec = table[REL]["MultiPlayerRoom_I530"]
         self.assertEqual((spec["source"], spec["english"]), ("玩家列表", "Player List"))
         l, t, r, b = spec["box"]
@@ -78,7 +79,9 @@ class TableTests(unittest.TestCase):
                                                              # card badges; the currency headers and the
                                                              # top-left logo stay as the original (keep-original.json)
                                                              *("AvatarRoom_I" + n for n in "8D 91C".split()),
-                                                             "AvatarRoom_ICC"]))
+                                                             "AvatarRoom_ICC",
+                                                             # the kit tags on Depot item cards
+                                                             *("Equip_Package%d" % n for n in range(1, 11))]))
 
     def test_ui_install_patches_the_banner_package(self):
         self.assertIn(REL, captions.paths())
