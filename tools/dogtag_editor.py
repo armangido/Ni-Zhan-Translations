@@ -225,7 +225,7 @@ fetch('/state').then(function(r){return r.json()}).then(function(s){
   plates=s.plates;plates.forEach(function(p){p.def=p['default']});hasPh=!!s.ph;
   var n=plates.filter(function(p){return p.same}).length;
   $('about').textContent=plates.length+' plates. '+(hasPh?n+' have the same picture in Assault Fire PH and use its English plate unless you change them.'
-    :'Assault Fire PH was not found, so only your own words can be used.')+' Your words go small under the Chinese title, which stays as it is.'+' Nothing reaches the game until you press Save and run update.bat.';
+    :'Assault Fire PH was not found, so only your own words can be used.')+' Every other plate gets its English name small under the Chinese title, which stays as it is.'+' Nothing reaches the game until you press Save and run update.bat.';
   if(!s.saved)$('status').textContent='Press Save to keep these choices';
   render()});
 </script></body></html>

@@ -182,7 +182,10 @@ def same_art(game, ph):
 def default_choice(card, matched):
     if card in PH_NOT_ENGLISH:
         return {"mode": "text", "text": PH_NOT_ENGLISH[card]}
-    return {"mode": "ph" if matched and card not in PH_STILL_CHINESE else "off"}
+    if matched and card not in PH_STILL_CHINESE:
+        return {"mode": "ph"}
+    # every other plate with an English name gets it small under the Chinese
+    return {"mode": "text" if str(card) in name_plates.table()["plates"] else "off"}
 
 
 def choice_for(card, settings, matched):
@@ -202,15 +205,24 @@ def font(size):
     raise captions.Unavailable("Times New Roman Bold was not found")
 
 
+def two_lines(line):
+    words = line.split()
+    cut = min(range(1, len(words)), key=lambda n: max(len(" ".join(words[:n])), len(" ".join(words[n:]))))
+    return [" ".join(words[:cut]), " ".join(words[cut:])]
+
+
 def layout(card, choice, w, h):
     """-> (lines, font size, left, middle, room) in pixels of this plate.  "|" starts a second line."""
     scale = h / 64
     text = choice.get("text") or name_plates.table()["plates"].get(str(card), "")
     lines = [line.strip() for line in text.split("|") if line.strip()][:2]
     plain = card in name_plates.table()["plain"]      # the icon sits below the title
-    left = choice.get("x", 34 if plain else 37)
+    beside = name_plates.table()["beside"].get(str(card))     # the Chinese takes both lines
+    if beside and len(lines) == 1 and "|" not in text and " " in lines[0]:
+        lines = two_lines(lines[0])
+    left = choice.get("x", beside or (34 if plain else 37))
     size = choice.get("size", 12.5 if len(lines) == 1 else 11)
-    middle = choice.get("y", 47.5)
+    middle = choice.get("y", 24 if beside else 47.5)
     room = max(8, 170 - left)
     return lines, size * scale, left * scale, middle * scale, room * scale
 
@@ -278,7 +290,7 @@ def patch_package(raw, settings, report=None, progress=None):
         card = int(name_plates.NAME.match(export["name"])[1])
         english = ph.plate(card) if ph is not None else None
         chosen = settings["tags"].get(str(card))
-        if chosen is None and (english is None or card in PH_STILL_CHINESE) and card not in PH_NOT_ENGLISH:
+        if chosen is None and english is None and default_choice(card, False)["mode"] == "off":
             continue        # nothing to do, and no need to decode the game's picture
         picture = game.texture(export)
         matched = english is not None and same_art(picture, english)

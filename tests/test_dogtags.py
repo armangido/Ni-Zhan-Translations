@@ -39,8 +39,9 @@ class Choices(unittest.TestCase):
 
     def test_defaults(self):
         self.assertEqual(dogtags.default_choice(10000, True), {"mode": "ph"})
-        self.assertEqual(dogtags.default_choice(11030, False), {"mode": "off"})
-        self.assertEqual(dogtags.default_choice(10237, True), {"mode": "off"})      # still Chinese in PH
+        self.assertEqual(dogtags.default_choice(11030, False), {"mode": "text"})
+        self.assertEqual(dogtags.default_choice(99999, False), {"mode": "off"})     # no English name
+        self.assertEqual(dogtags.default_choice(10237, True), {"mode": "text"})     # still Chinese in PH
         self.assertEqual(dogtags.default_choice(10019, True)["mode"], "text")       # Tagalog in PH
 
     def test_nothing_saved_changes_nothing(self):
@@ -50,6 +51,10 @@ class Choices(unittest.TestCase):
             with mock.patch.object(dogtags, "settings_path", lambda: Path(d) / "dog-tags.json"):
                 self.assertEqual(dogtags.fingerprint(), b"")
                 self.assertIsNone(dogtags.summary())
+
+    def test_english_goes_beside_a_two_line_title(self):
+        lines, _size, left, middle, _room = dogtags.layout(10354, {"mode": "text"}, 256, 64)
+        self.assertEqual((lines, left, middle), (["Taurus", "2016"], 106, 24))
 
     def test_saving_makes_update_redo_the_ui_packages(self):
         with tempfile.TemporaryDirectory() as d:
