@@ -10,8 +10,6 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
 import match_hud
 import nzqq_tr as tr
-from collections import Counter
-
 from dialogue_boxes import _wrap
 
 DATA = "description-cards.json"
@@ -34,13 +32,13 @@ def _panel(image):
 
 
 def _flatten(image, box):
-    """Take the lettering off a flat panel: each row of the box becomes the row's commonest colour, which is the
-    background (lettering never covers most of a row), so scanlines stay."""
+    """Take the lettering off a flat panel.  The lettering is always lighter than the panel, so each row of the
+    box becomes one of the row's darkest pixels (scanlines stay, and a row mostly full of lettering still works)."""
     l, t, r, b = box
     for y in range(t, b):
         row = image.crop((l, y, r, y + 1)).convert("RGBA")
-        colour = Counter(row.getpixel((x, 0)) for x in range(r - l)).most_common(1)[0][0]
-        image.paste(colour, (l, y, r, y + 1))
+        pixels = sorted((row.getpixel((x, 0)) for x in range(r - l)), key=lambda p: sum(p[:3]))
+        image.paste(pixels[len(pixels) // 12], (l, y, r, y + 1))
 
 
 def _draw(image, x, y, text, font, colour, anchor="la"):
