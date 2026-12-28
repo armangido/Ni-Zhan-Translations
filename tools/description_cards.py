@@ -7,6 +7,8 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   tip      the red box of a job or skill, with an optional heading
   columns  names spread along one strip, each written where the old one starts
   patches  lettering at fixed places, each filled over from the picture beside it
+  word     a big result word such as MISSION FAILED, or one animated frame's share of it
+  stamp    a short word inside a tilted stamp
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
 import match_hud
 import nzqq_tr as tr
@@ -235,6 +237,9 @@ def _fill(image, box, patch):
         _inpaint(image, box)
     elif how == "splash":
         _splash(image, box)
+    elif how == "plate":  # a plate in the art's own colours, under the English
+        ImageDraw.Draw(image).rounded_rectangle(box, 16, fill=tuple(patch["plate"]) + (255,),
+                                                outline=tuple(patch["rim"]) + (255,), width=2)
     elif how == "label":  # busy art behind: a dark plate for the English
         ImageDraw.Draw(image).rounded_rectangle(box, 9, fill=(22, 44, 58, 255), outline=(235, 222, 190, 255), width=2)
     else:
@@ -278,7 +283,90 @@ def patches(image, spec):
             y += step
 
 
-KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches}
+def _lettering(spec, size):
+    """The whole word as a mask filling the box, cut down to the letters of this frame."""
+    from PIL import Image, ImageDraw
+
+    text = spec["text"]
+    l, t, r, b = spec["box"]
+    font = match_hud.font(96, True)
+    left, top, right, bottom = font.getbbox(text)
+    whole = Image.new("L", (right - left, bottom - top))
+    ImageDraw.Draw(whole).text((-left, -top), text, font=font, fill=255)
+    whole = whole.resize((r - l, b - t), Image.LANCZOS)
+    if "part" in spec:
+        first, last = (round((font.getlength(text[:i]) - left) * (r - l) / (right - left)) for i in spec["part"])
+        cut = Image.new("L", whole.size)
+        cut.paste(whole.crop((first, 0, last, b - t)), (first, 0))
+        whole = cut
+    mask = Image.new("L", size)
+    mask.paste(whole, (l, t))
+    return mask
+
+
+def word(image, spec):
+    """A big result word.  Some are animated as one picture per character, all on the same canvas, so each frame
+    gets its share of the letters at the place they have in the whole word.  style: solid lettering, the white
+    motion blur the game flashes over it, or the hollow outline it starts with."""
+    from PIL import Image, ImageFilter
+
+    mask = _lettering(spec, image.size)
+    clear = Image.new("RGBA", image.size, (0, 0, 0, 0))
+
+    def layer(colour, alpha):
+        out = Image.new("RGBA", image.size, tuple(colour) + (255,))
+        out.putalpha(alpha)
+        return out
+
+    style = spec.get("style", "solid")
+    if style == "blur":
+        w, h = image.size
+        smear = mask.resize((max(w // 10, 1), h), Image.BOX).resize((w, h), Image.BILINEAR)
+        soft = Image.blend(mask, smear, 0.6).filter(ImageFilter.GaussianBlur(1.5))
+        clear.alpha_composite(layer((255, 255, 255), soft.point(lambda a: min(255, a * 3 // 2))))
+    elif style == "outline":
+        glow = mask.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(3))
+        clear.alpha_composite(layer((120, 55, 30), glow))
+        ring = mask.filter(ImageFilter.MaxFilter(5))
+        ring.paste(0, (0, 0), mask.filter(ImageFilter.MinFilter(3)))
+        clear.alpha_composite(layer((255, 255, 255), ring))
+    else:
+        l, t, r, b = spec["box"]
+        upper, lower = spec["colours"]
+        shade = Image.new("RGBA", image.size, tuple(upper) + (255,))
+        for y in range(t, b):
+            k = (y - t) / max(b - t - 1, 1)
+            shade.paste(tuple(round(p + (q - p) * k) for p, q in zip(upper, lower)) + (255,), (0, y, image.width, y + 1))
+        shade.putalpha(mask)
+        edge = mask.filter(ImageFilter.MaxFilter(spec.get("thick", 5)))
+        clear.alpha_composite(layer(spec.get("edge", (12, 14, 16)), edge))
+        clear.alpha_composite(shade)
+    image.paste(clear, (0, 0))
+
+
+def stamp(image, spec):
+    """Lettering inside a tilted stamp: cover the old word with the stamp's own dark ink and write at its angle."""
+    from PIL import Image, ImageDraw
+
+    cx, cy = spec["centre"]
+    w, h = spec["area"]
+    pixels = sorted(image.crop((cx - 12, cy - 6, cx + 12, cy + 6)).convert("RGBA").getdata(),
+                    key=lambda p: sum(p[:3]))
+    ink = pixels[len(pixels) // 5][:3] + (255,)
+    part = Image.new("RGBA", (w * 4, h * 4), ink)
+    for size in range(spec.get("size", 13) * 4, 27, -1):
+        font = match_hud.font(size, True)
+        if font.getlength(spec["text"]) <= part.width - 8:
+            break
+    ImageDraw.Draw(part).text((part.width // 2, part.height // 2), spec["text"], font=font,
+                              fill=tuple(spec["colour"]), anchor="mm")
+    part = part.rotate(spec["angle"], Image.BICUBIC, expand=True)
+    part = part.resize((round(part.width / 4), round(part.height / 4)), Image.LANCZOS)
+    image.alpha_composite(part, (cx - part.width // 2, cy - part.height // 2))
+
+
+KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
+         "word": word, "stamp": stamp}
 
 
 def paint(image, spec):
