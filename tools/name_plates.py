@@ -29,32 +29,38 @@ def spec_for(card, size, data):
     "right" the columns of plain ribbon beside it that the fill is made from."""
     english = data["plates"][str(card)]
     if size == (512, 128):
-        return {"box": [70, 14, 242, 60], "left": (70, 73), "feather": 4, "gap": 24,
+        return {"box": [70, 14, 242, 60], "left": (70, 73), "feather": 4, "gap": 24, "pad": 7,
                 "text": [76, 14, 232, 60], "font_size": 22, "english": english}
     if size == (256, 64):
         left = 4 if card in data["plain"] else 31
         right = 154 if card in data["wide"] else 132
-        return {"box": [left, 6, right, 31], "left": (left, left + 2), "feather": 3, "gap": 12,
+        return {"box": [left, 6, right, 31], "left": (left, left + 2), "feather": 3, "gap": 6, "pad": 4,
                 "text": [left + 3, 6, right - 4 if card in data["wide"] else 128, 31], "font_size": 12, "english": english}
     return None
 
 
-def lettering_end(rgba, w, spec):
-    """The column where the old title stops: the last one with several sharp left-to-right steps, before the
-    first wide gap.  The ribbon itself runs sideways, and its slanted end has only a step or two per column."""
-    l, t, r, b = spec["box"]
+def sharp(rgba, w, spec, x):
+    """Whether column x has the sharp left-to-right steps that lettering has."""
+    _, t, _, b = spec["box"]
 
     def light(x, y):
         at = (y * w + x) * 4
         return rgba[at] * 3 + rgba[at + 1] * 6 + rgba[at + 2]
 
+    return sum(abs(light(x, y) - light(x - 1, y)) > 350 for y in range(t + 2, b - 2)) >= 3
+
+
+def lettering_end(rgba, w, spec):
+    """The column just past the old title: after the last one with sharp steps, before the first wide gap.  The
+    ribbon itself runs sideways, and its slanted end has only a step or two per column."""
+    l, _, r, _ = spec["box"]
     end = None
     for x in range(l + 2, r):
-        if sum(abs(light(x, y) - light(x - 1, y)) > 350 for y in range(t + 2, b - 2)) >= 3:
+        if sharp(rgba, w, spec, x):
             if end is not None and x - end > spec["gap"]:
                 break
             end = x
-    return r if end is None else min(r, end + 3)
+    return r if end is None else min(r, end + spec["pad"])
 
 
 def erase(rgba, w, h, spec):
@@ -76,7 +82,9 @@ def erase(rgba, w, h, spec):
             smooth.append(near[len(near) // 2])
         return smooth
 
-    left, right = side(spec["left"]), side((r, min(w, r + 4)))
+    right = side((r, min(w, r + 4)))
+    begun = any(sharp(rgba, w, spec, x) for x in range(spec["left"][0] + 1, spec["left"][1]))
+    left = right if begun else side(spec["left"])     # a title that starts early would smear
     out = bytearray(rgba)
     feather = spec["feather"]
     for y in range(t, b):
