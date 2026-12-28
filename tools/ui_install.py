@@ -12,6 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
+import parallel  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
 import depot_fit_gfx  # noqa: E402
@@ -273,6 +274,37 @@ def use_oodle(game):
             pass
 
 
+_WORK = None     # (translate, version) of this process (see _setup)
+
+
+def _setup(root, game, version, translate=None):
+    global _WORK
+    if translate is None:
+        tr.ROOT = Path(root)
+        translate = make_translate()
+    use_oodle(game)
+    _WORK = (translate, version)
+
+
+def _patch_one(job):
+    """(rel, path, original sha256) -> what to do with that package.  Reads only."""
+    rel, path, sha = job
+    translate, version = _WORK
+    path = Path(path)
+    if not path.is_file():
+        return ("missing",)
+    raw = path.read_bytes()
+    cur = tr.digest(raw)
+    if cur != sha:
+        return ("other", cur)
+    try:
+        new, report = patch_ui_package(raw, translate, version, rel)
+        verify(raw, new, report)
+    except (ValueError, upk_protected.Unsupported) as e:
+        return ("failed", str(e))
+    return ("same",) if new == raw else ("new", new)
+
+
 def plan(game, version, backup_root, translate=None, log=print, progress=None):
     """-> (plan items for transactions.apply_plan, messages).  Never raises for one bad file.
 
@@ -281,8 +313,6 @@ def plan(game, version, backup_root, translate=None, log=print, progress=None):
     if not mp.is_file():
         return [], ["no UI manifest for this version"]
     manifest = tr.load(mp)
-    translate = translate or make_translate()
-    use_oodle(game)
     prev = {}
     for _stamp, d, lg in transactions._logs(backup_root, tr):
         if lg.get("state") in ("installed", "partial-uninstall"):
@@ -290,27 +320,29 @@ def plan(game, version, backup_root, translate=None, log=print, progress=None):
                 prev.setdefault(rel, []).append((d, e))
     items, msgs = [], []
     todo = sorted(manifest["files"].items())
+    jobs = [(rel, str(tr.safe_path(game, rel)), ref["sha256"]) for rel, ref in todo]
+    if translate is None:
+        results = parallel.ordered(_patch_one, jobs, _setup, (str(tr.ROOT), str(game), version))
+    else:      # a translator handed in cannot be sent to another process
+        _setup(None, str(game), version, translate)
+        results = map(_patch_one, jobs)
+    results = iter(results)
     for n, (rel, ref) in enumerate(todo):
         if progress is not None:
             progress(n, len(todo), Path(rel).name)
-        path = tr.safe_path(game, rel)
-        if not path.is_file():
-            msgs.append("skipped %s: file not found" % rel); continue
-        raw = path.read_bytes()
-        cur = tr.digest(raw)
-        if cur != ref["sha256"]:
-            mine = any(e["installed_sha256"] == cur for _d, e in prev.get(rel, []))
+        result = next(results)
+        kind = result[0]
+        if kind == "missing":
+            msgs.append("skipped %s: file not found" % rel)
+        elif kind == "other":
+            mine = any(e["installed_sha256"] == result[1] for _d, e in prev.get(rel, []))
             msgs.append("%s %s" % ("already patched:" if mine else "skipped (game file differs from the supported version):", rel))
-            continue
-        try:
-            new, report = patch_ui_package(raw, translate, version, rel)
-            verify(raw, new, report)
-        except (ValueError, upk_protected.Unsupported) as e:
-            msgs.append("skipped %s: %s" % (rel, e)); continue
-        if new == raw:
-            continue
-        items.append({"rel": rel, "state": "original", "data": new, "original_sha256": ref["sha256"],
-                      "installed_sha256": tr.digest(new), "size": len(new), "backup": None})
+        elif kind == "failed":
+            msgs.append("skipped %s: %s" % (rel, result[1]))
+        elif kind == "new":
+            new = result[1]
+            items.append({"rel": rel, "state": "original", "data": new, "original_sha256": ref["sha256"],
+                          "installed_sha256": tr.digest(new), "size": len(new), "backup": None})
     if progress is not None:
         progress(len(todo), len(todo), "saving" if items else "")
     return items, msgs

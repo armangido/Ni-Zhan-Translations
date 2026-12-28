@@ -9,12 +9,14 @@ Needs Pillow and the Windows fonts (Times New Roman Bold, Arial Narrow); without
 import argparse
 import ast
 import hashlib
+import importlib
 import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
+import parallel  # noqa: E402
 import transactions  # noqa: E402
 
 PART = "Loading"
@@ -171,7 +173,45 @@ def make_manifest(game, version, log=print):
     return {"schema": 1, "version": version, "names_sha256": names_digest(ls), "files": files}, rejected
 
 
-def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, *, manifest_file=None, progress=None):
+_BUILD = None     # the builder of this process (see _setup)
+
+
+def _setup(root, factory, builder=None):
+    """factory: (module, function, arguments) that makes the builder, so that every worker process can make its own."""
+    global _BUILD
+    if builder is None:
+        tr.ROOT = Path(root)
+        module, name, args = factory
+        builder = getattr(importlib.import_module(module), name)(*args)
+    _BUILD = builder
+
+
+def _draw_one(job):
+    """(rel, path, original sha256) -> what to do with that package.  Reads only."""
+    rel, path, sha = job
+    path = Path(path)
+    if not path.is_file():
+        return ("missing",)
+    raw = path.read_bytes()
+    cur = tr.digest(raw)
+    if cur != sha:
+        return ("other", cur)
+    try:
+        new, _patched = _BUILD(rel, raw)
+    except Exception as e:  # noqa: BLE001 - a failed build or read-back check skips just this package
+        return ("failed", str(e)[:80])
+    return ("same",) if new == raw else ("new", new, len(raw))
+
+
+def loading_builder(game):
+    """The builder of the loading screens, for a worker process."""
+    build, _ls = _builder()
+    use_oodle(game)
+    return build
+
+
+def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, *, manifest_file=None, progress=None,
+         factory=None):
     """-> (items for transactions.apply_plan, messages, summary).  Never raises for one bad package.
 
     progress, if given, is called as progress(done, total, note) instead of logging every 25 maps."""
@@ -180,9 +220,10 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
     if not mp.is_file():
         return [], ["no %s for this version" % mp.name], summary
     manifest = tr.load(mp)
-    if builder is None:
+    if builder is None and factory is None:
+        factory = ("loading_install", "loading_builder", (str(game),))
         try:
-            builder, ls = _builder()
+            _unused, ls = _builder()
         except ImportError as e:
             return [], ["Pillow is not installed (%s); loading screens skipped. Run: py -3.12 -m pip install pillow" % e], summary
         use_oodle(game)
@@ -198,33 +239,34 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
                 prev.setdefault(rel, []).append(e)
     items, msgs = [], list(summary["warnings"])
     todo = sorted(manifest["files"].items())
+    jobs = [(rel, str(tr.safe_path(game, rel)), ref["sha256"]) for rel, ref in todo]
+    if builder is None:
+        results = parallel.ordered(_draw_one, jobs, _setup, (str(tr.ROOT), factory))
+    else:      # a builder handed in cannot be sent to another process
+        _setup(None, None, builder)
+        results = map(_draw_one, jobs)
+    results = iter(results)
     for n, (rel, ref) in enumerate(todo, 1):
         if progress is not None:
             progress(n - 1, len(todo), ref.get("map") or Path(rel).stem)
         elif n % 25 == 0:
             log("  loading screens: %d / %d" % (n, len(todo)))
-        path = tr.safe_path(game, rel)
-        if not path.is_file():
+        result = next(results)
+        kind = result[0]
+        if kind == "missing":
             summary["skipped"].append((rel, "file not found"))
-            continue
-        raw = path.read_bytes()
-        cur = tr.digest(raw)
-        if cur != ref["sha256"]:
-            mine = any(e["installed_sha256"] == cur for e in prev.get(rel, []))
+        elif kind == "other":
+            mine = any(e["installed_sha256"] == result[1] for e in prev.get(rel, []))
             summary["skipped"].append((rel, "already patched" if mine else "game file differs from the supported version"))
-            continue
-        try:
-            new, _patched = builder(rel, raw)
-        except Exception as e:  # noqa: BLE001 - a failed build or read-back check skips just this map
-            summary["skipped"].append((rel, "build/read-back failed: %s" % str(e)[:80]))
-            continue
-        if new == raw:
-            continue
-        items.append({"rel": rel, "state": "original", "data": new, "original_sha256": ref["sha256"],
-                      "installed_sha256": tr.digest(new), "size": len(new), "backup": None})
-        summary["installed"].append(rel)
-        if len(new) != len(raw):
-            summary["grown"].append("%s (%d -> %d bytes)" % (rel, len(raw), len(new)))
+        elif kind == "failed":
+            summary["skipped"].append((rel, "build/read-back failed: %s" % result[1]))
+        elif kind == "new":
+            new, size = result[1], result[2]
+            items.append({"rel": rel, "state": "original", "data": new, "original_sha256": ref["sha256"],
+                          "installed_sha256": tr.digest(new), "size": len(new), "backup": None})
+            summary["installed"].append(rel)
+            if len(new) != size:
+                summary["grown"].append("%s (%d -> %d bytes)" % (rel, size, len(new)))
     if progress is not None:
         progress(len(todo), len(todo), "saving" if items else "")
     for rel, why in summary["skipped"]:
@@ -233,9 +275,9 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
 
 
 def install(game, version, backup_root, apply=True, builder=None, check_fonts=True, log=print, *, manifest_file=None,
-            progress=None):
+            progress=None, factory=None):
     items, msgs, summary = plan(game, version, backup_root, builder, check_fonts, log, manifest_file=manifest_file,
-                                progress=progress)
+                                progress=progress, factory=factory)
     if items:
         res = transactions.apply_plan(game, version, items, backup_root, tr, apply=apply)
         if not res["applied"]:

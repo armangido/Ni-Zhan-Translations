@@ -10,6 +10,7 @@ not understood raises ``Refused`` so the caller can skip the movie.
 
 ``translate(text) -> str | None`` decides what is replaced (exact match only).
 """
+import re
 import struct
 import zlib
 
@@ -87,8 +88,11 @@ def _tr(translate, raw, kind, ed, utf8_ok=True):
     return new.encode("utf-8")
 
 
+HAN = re.compile("[\u3400-\u9fff\uf900-\ufaff]")
+
+
 def gfx_has_han(text):
-    return any("㐀" <= c <= "鿿" or "豈" <= c <= "﫿" for c in text)
+    return HAN.search(text) is not None
 
 
 # --------------------------------------------------------------- DefineEditText

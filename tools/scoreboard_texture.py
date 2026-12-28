@@ -171,8 +171,11 @@ def build_textures(data, textures):
     return data
 
 
-def install(game, version, backup_root, apply=True, progress=None):
-    manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
+def make_builder(game):
+    """The builder of the in-game pictures; every worker process makes its own."""
+    if texture.oodle is None:
+        import oodle
+        texture.oodle = oodle.load(game)  # the game's own Oodle library, for the few Oodle-compressed textures
 
     def build(rel, raw):
         import description_cards
@@ -206,9 +209,12 @@ def install(game, version, backup_root, apply=True, progress=None):
             names += ["mission lines and dialogue"] + report
         return data, names
 
-    if texture.oodle is None:
-        import oodle
-        texture.oodle = oodle.load(game)  # the game's own Oodle library, for the few Oodle-compressed textures
-    return loading_install.install(game, version, backup_root, apply=apply, builder=build,
+    return build
+
+
+def install(game, version, backup_root, apply=True, progress=None):
+    manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
+    return loading_install.install(game, version, backup_root, apply=apply,
+                                   factory=("scoreboard_texture", "make_builder", (str(game),)),
                                    check_fonts=False, manifest_file=manifest,
                                    progress=progress)
