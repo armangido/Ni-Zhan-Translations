@@ -86,9 +86,9 @@ def paint(image, speaker, english):
         line = english if speaker == "-" else '%s: "%s"' % (speaker, english)
         _write(image, (19, 111, 350, 229), line, 17)
     elif image.size == STORY:
-        # the box's art: a name plate, a panel whose rows from 320 to 400 are always empty, a hint at the bottom
-        _write(image, (172, 76, 420, 122), speaker, 28, clear=_from_column(460))
-        _write(image, (20, 146, 496, 320), '"%s"' % english, 24, clear=_from_rows(320, 400))
+        # the box's art: a name plate, a panel whose rows from 348 to 402 are always empty, a hint at the bottom
+        _write(image, (163, 76, 420, 122), speaker, 28, clear=_from_column(460))
+        _write(image, (20, 146, 496, 348), '"%s"' % english, 24, clear=_from_rows(348, 402))
         _write(image, (290, 416, 496, 448), "Press E or Esc to close", 18, right=True, clear=_from_column(200))
     else:
         raise ValueError("unknown dialogue box size %dx%d" % image.size)
