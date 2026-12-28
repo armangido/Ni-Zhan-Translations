@@ -171,6 +171,37 @@ def top_level_functions(code):
         raise ValueError("Create Room actions do not parse")
     return found
 
+# The default room name arrives whole, with the Chinese map name as its last word (the last word of "400k+ Hero+ ...").  Script
+# compares MapName with Chinese literals, so the name is translated where the dialog shows it.
+NAME_UPDATE = b"\x9b\x21\x00UpdateModeTypeUI\x00\x01\x00_ItemObject\x00"
+NAME_BODY_LENGTH = 921
+NAME_BODY_SHA256S = {"b31c55c75996901a94b93ef4a1792481d1538dd591f856f1d92d55e6d32b8d6b",
+                     "877fb760322e2d80dc4f6ec07beffeba3f6a7b88b51c7f37418317236f965452"}
+DECREMENT = b"\x51"
+
+
+def name_prefix(labels=None):
+    """var p = _ItemObject.RoomName.split(" "); if the last word is a map name, put its English back in."""
+    labels = MAP_LABELS if labels is None else labels
+    name = push("_ItemObject") + GET_VARIABLE + push("RoomName") + GET_MEMBER
+    words = push("nzWords")
+    start = push("nzName") + name + DEFINE_LOCAL
+    start += push("nzWords", " ", 1, "nzName") + GET_VARIABLE + push("split") + CALL_METHOD + DEFINE_LOCAL
+    pairs = [value for item in labels.items() for value in item]
+    table = push(TABLE)
+    for i in range(0, len(pairs), PAIRS_PER_PUSH * 2):
+        table += push(*pairs[i:i + PAIRS_PER_PUSH * 2])
+    start += table + push(len(labels)) + INIT_OBJECT + DEFINE_LOCAL
+    start += push(INDEX) + words + GET_VARIABLE + push("length") + GET_MEMBER + DECREMENT + DEFINE_LOCAL
+    index = push(INDEX) + GET_VARIABLE
+    start += (push(VALUE, TABLE) + GET_VARIABLE + words + GET_VARIABLE + index + GET_MEMBER + GET_MEMBER
+              + DEFINE_LOCAL)
+    value = push(VALUE) + GET_VARIABLE
+    put = words + GET_VARIABLE + index + value + SET_MEMBER
+    put += (push("_ItemObject") + GET_VARIABLE + push("RoomName", " ", 1, "nzWords") + GET_VARIABLE + push("join")
+            + CALL_METHOD + SET_MEMBER)
+    return start + value + TYPE_OF + push("string") + STRICT_EQUALS + NOT + branch(0x9D, len(put)) + put
+
 
 SETTERS = ((SETTER, ARRAY, LABELS, BODY_SHA256S, BODY_LENGTH),
            (MAP_SETTER, MAP_ARRAY, MAP_LABELS, MAP_BODY_SHA256S, BODY_LENGTH),
@@ -191,6 +222,10 @@ def patch_package(raw):
             raise ValueError("expected one top-level v155 Create Room setter")
         replaced = extend_setter(replaced, setter_prefix(array, labels), setter, hashes, size)
         tops = top_level_functions(replaced)
+    if replaced.count(NAME_UPDATE) != 1 or replaced.index(NAME_UPDATE) not in tops:
+        raise ValueError("expected one top-level v155 Create Room name update")
+    replaced = extend_setter(replaced, name_prefix(), NAME_UPDATE, NAME_BODY_SHA256S, NAME_BODY_LENGTH)
+    top_level_functions(replaced)
     updated = movie[:tag] + gfx.tag_bytes(12, replaced, long_form) + movie[end:]
     updated = updated[:4] + struct.pack("<I", len(updated)) + updated[8:]
     value = struct.pack("<iii", len(updated) + 4, 0, len(updated))

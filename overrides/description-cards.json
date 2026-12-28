@@ -11,9 +11,15 @@
   "CookedPC/ATD/UI/ATDHUD.upk",
   "CookedPC/Bio/BioHUD.upk",
   "CookedPC/Bio/BioZombieHUD.upk",
+  "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+  "CookedPC/Effects/HudEffect/HUD_Effects_3.upk",
+  "CookedPC/Effects/HudEffect/HUD_Effects_4.upk",
+  "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk",
+  "CookedPC/Effects/HudEffect/HUD_Effects_CCM.upk",
   "CookedPC/PEP/KZHud.upk",
   "CookedPC/PVE/AD21_HUD.upk",
   "CookedPC/PVE/AD22_HUD.upk",
+  "CookedPC/PVE/ADHUD.upk",
   "CookedPC/PVE/LDHUD.upk",
   "CookedPC/PVE/PVEHUD.upk",
   "CookedPC/PVE/SVHUD.upk",
@@ -44,7 +50,16 @@
    ".STM_SentryGun_Des",
    ".STM_ShockwaveGenerator_Des",
    ".STM_Spike_Des",
-   ".STM_StaticField_Des"
+   ".STM_StaticField_Des",
+   "Textures.T_GameOver1_Win_001",
+   "Textures.T_GameOver1_Win_006",
+   "Textures.T_GameOver1_Win_007",
+   "Textures.T_GameOver1_Win_010",
+   "Textures.T_GameOver1_Win_011",
+   "Textures.T_GameOver1_Win_008",
+   "Textures.T_GameOver1_Win_009",
+   "Textures.T_GameOver1_Win_004",
+   "Textures.T_GameOver1_Win_005"
   ],
   "CookedPC/ATD/UI/ATDHUD.upk": [
    "Textures.TabScore_BronzeReward",
@@ -106,7 +121,10 @@
   ],
   "CookedPC/UI/TGJokerHUD.upk": [
    "Textrue.PlayerInfo_Defender",
-   "Textrue.PlayerInfo_Joker"
+   "Textrue.PlayerInfo_Joker",
+   "Textrue.T_Fail",
+   "Textrue.T_Human_Victory",
+   "Textrue.T_Beast_Victory"
   ],
   "CookedPC/ATD/UI/ATD31_HUD.upk": [
    "Texture.CatchPokemonTip",
@@ -147,6 +165,126 @@
    "Texture.draw_cards_01",
    "Texture.draw_cards_02",
    "Texture.draw_cards_03"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effects.upk": [
+   "Textures.T_GameOver_Failure_001",
+   "Textures.T_GameOver_Failure_006",
+   "Textures.T_GameOver_Failure_007",
+   "Textures.T_GameOver_Failure_010",
+   "Textures.T_GameOver_Failure_011",
+   "Textures.T_GameOver_Failure_008",
+   "Textures.T_GameOver_Failure_009",
+   "Textures.T_GameOver_Failure_004",
+   "Textures.T_GameOver_Failure_005",
+   "Textures.T_GameOver_Win_001",
+   "Textures.T_GameOver_Win_006",
+   "Textures.T_GameOver_Win_007",
+   "Textures.T_GameOver_Win_010",
+   "Textures.T_GameOver_Win_011",
+   "Textures.T_GameOver_Win_008",
+   "Textures.T_GameOver_Win_009",
+   "Textures.T_GameOver_Win_004",
+   "Textures.T_GameOver_Win_005",
+   "Textures.T_GameOver_Draw_001",
+   "Textures.T_GameOver_Draw_002",
+   "Textures.T_GameOver_Draw_009"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effects_3.upk": [
+   "Textures.T_GameOver_Victory_TaskVictory"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effects_4.upk": [
+   "Tex.T_HUD_AD14_TaskFail",
+   "Tex.T_HUD_AD14_TaskSuccess"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effects_CCM.upk": [
+   "Tex.T_HUD_CCM_Fail_02",
+   "Tex.T_HUD_CCM_Fail_02-A",
+   "Tex.T_HUD_CCM_Victory_02",
+   "Tex.T_HUD_CCM_Victory_02-A"
+  ],
+  "CookedPC/PVE/ADHUD.upk": [
+   "HellMode.HellModeTask_Failed",
+   "HellMode.HellModeTask_Success"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk": [
+   "Textures.T_HUD_Biochemical_ICON_005",
+   "Textures.T_HUD_Biochemical_ICON_006",
+   "Textures.T_HUD_Biochemical_ICON_009",
+   "Textures.T_HUD_Biochemical_ICON_010",
+   "Textures.T_HUD_Biochemical_Writing_001",
+   "Textures.T_HUD_Biochemical_Writing_002",
+   "Textures.T_HUD_Biochemical_Writing_003",
+   "Textures.T_HUD_Biochemical_Writing_004",
+   "Textures.T_HUD_Biochemical_Writing_005",
+   "Textures.T_HUD_Biochemical_Writing_006",
+   "Textures.T_HUD_Biochemical_Writing_007",
+   "Textures.T_HUD_Biochemical_Writing_008",
+   "Textures.T_HUD_Biochemical_Writing_009",
+   "Textures.T_HUD_Biochemical_Writing_010",
+   "Textures.T_HUD_Biochemical_Writing_011",
+   "Textures.T_HUD_Biochemical_Writing_012",
+   "Textures.T_HUD_Biochemical_Writing_013",
+   "Textures.T_HUD_Biochemical_Writing_014",
+   "Textures.T_HUD_Biochemical_Writing_015",
+   "Textures.T_HUD_Biochemical_Writing_016",
+   "Textures.T_HUD_Biochemical_Writing_017",
+   "Textures.T_HUD_Biochemical_Writing_018",
+   "Textures.T_HUD_Biochemical_Writing_019",
+   "Textures.T_HUD_Biochemical_Writing_020",
+   "Textures.T_HUD_Biochemical_Writing_021",
+   "Textures.T_HUD_Biochemical_Writing_022",
+   "Textures.T_HUD_Biochemical_Writing_033",
+   "Textures.T_HUD_Biochemical_Writing_034",
+   "Textures.T_HUD_Biochemical_Writing_035",
+   "Textures.T_HUD_Biochemical_Writing_036",
+   "Textures.T_HUD_Biochemical_Writing_037",
+   "Textures.T_HUD_Biochemical_Writing_038",
+   "Textures.T_HUD_Biochemical_Writing_039",
+   "Textures.T_HUD_Biochemical_Writing_040",
+   "Textures.T_HUD_Biochemical_Writing_041",
+   "Textures.T_HUD_Biochemical_Writing_042",
+   "Textures.T_HUD_Biochemical_Writing_043",
+   "Textures.T_HUD_Biochemical_Writing_044",
+   "Textures.T_HUD_Biochemical_Writing_045",
+   "Textures.T_HUD_Biochemical_Writing_046",
+   "Textures.T_HUD_Biochemical_Writing_047",
+   "Textures.T_HUD_Biochemical_Writing_048",
+   "Textures.T_HUD_Biochemical_Writing_049",
+   "Textures.T_HUD_Biochemical_Writing_050",
+   "Textures.T_HUD_Biochemical_Writing_053",
+   "Textures.T_HUD_Biochemical_Writing_054",
+   "Textures.T_HUD_Biochemical_Writing_055",
+   "Textures.T_HUD_Biochemical_Writing_056",
+   "Textures.T_HUD_Biochemical_Writing_057",
+   "Textures.T_HUD_Biochemical_Writing_058",
+   "Textures.T_HUD_Biochemical_Writing_059",
+   "Textures.T_HUD_Biochemical_Writing_060",
+   "Textures.T_HUD_Biochemical_Writing_061",
+   "Textures.T_HUD_Biochemical_Writing_062",
+   "Textures.T_HUD_Biochemical_Writing_024",
+   "Textures.T_HUD_Biochemical_Writing_028",
+   "Textures.T_HUD_Biochemical_Writing_029",
+   "Textures.T_HUD_Biochemical_Writing_030",
+   "Textures.T_HUD_Biochemical_Writing_051",
+   "Textures.T_HUD_Biochemical_Writing_052",
+   "Textures.P_HUD_Biochemical_KillHeroPeople_002",
+   "Textures.P_HUD_Biochemical_KillHeroPeople_004",
+   "Textures.T_HUD_Biochemical_BecomeHero_003",
+   "Textures.T_HUD_Biochemical_BecomeHero_006",
+   "Textures.T_HUD_Biochemical_Infected_003",
+   "Textures.T_HUD_Biochemical_Infected_004",
+   "Textures.T_HUD_Biochemical_OneKill_006",
+   "Textures.T_HUD_Biochemical_OneKill_008",
+   "Textures.T_HUD_Biochemical_TheHit_003",
+   "Textures.T_HUD_Biochemical_TheHit_004",
+   "Textures.T_VFX_HitHero_003",
+   "Textures.T_VFX_HitHero_004",
+   "Textures.zcyx",
+   "Textures.zcyx2",
+   "Textures.jingying",
+   "Textures.jingyingbaibian",
+   "Textures.zhugongjisha",
+   "Textures.zhugongjishabaibian"
   ]
  },
  "boxes": {
@@ -5375,6 +5513,2923 @@
      "size": 13
     }
    ]
+  },
+  "d7641f5508": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "outline"
+  },
+  "7039cc31b8": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    0,
+    3
+   ]
+  },
+  "3aef738bce": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "blur",
+   "part": [
+    0,
+    3
+   ]
+  },
+  "9127abb0e6": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    3,
+    8
+   ]
+  },
+  "5508811952": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "blur",
+   "part": [
+    3,
+    8
+   ]
+  },
+  "e234cfaa5b": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    8,
+    11
+   ]
+  },
+  "51dc7c7317": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "blur",
+   "part": [
+    8,
+    11
+   ]
+  },
+  "4cea2f61b5": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    11,
+    14
+   ]
+  },
+  "c5a8f9cf3c": {
+   "type": "word",
+   "text": "MISSION FAILED",
+   "box": [
+    312,
+    90,
+    714,
+    150
+   ],
+   "style": "blur",
+   "part": [
+    11,
+    14
+   ]
+  },
+  "e8d77a30ff": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "outline"
+  },
+  "a3a8d2d57e": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    0,
+    3
+   ]
+  },
+  "d9166872b1": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "blur",
+   "part": [
+    0,
+    3
+   ]
+  },
+  "db32467d8a": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    3,
+    8
+   ]
+  },
+  "107a1f55d2": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "blur",
+   "part": [
+    3,
+    8
+   ]
+  },
+  "e32d4c65a9": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    8,
+    11
+   ]
+  },
+  "d08c2449a3": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "blur",
+   "part": [
+    8,
+    11
+   ]
+  },
+  "b5dafec08a": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    11,
+    15
+   ]
+  },
+  "8b58bb8798": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    312,
+    137,
+    714,
+    197
+   ],
+   "style": "blur",
+   "part": [
+    11,
+    15
+   ]
+  },
+  "35e75a9909": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "outline"
+  },
+  "bc36d446e7": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    0,
+    3
+   ]
+  },
+  "0789fc7dc4": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "blur",
+   "part": [
+    0,
+    3
+   ]
+  },
+  "a7862c4045": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    3,
+    6
+   ]
+  },
+  "5fd08bac1e": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "blur",
+   "part": [
+    3,
+    6
+   ]
+  },
+  "1b6ec68028": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    6,
+    9
+   ]
+  },
+  "995b3093b6": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "blur",
+   "part": [
+    6,
+    9
+   ]
+  },
+  "f13dc1cac4": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ],
+   "part": [
+    9,
+    11
+   ]
+  },
+  "c3a0d4a73f": {
+   "type": "word",
+   "text": "STAGE CLEAR",
+   "box": [
+    333,
+    137,
+    693,
+    197
+   ],
+   "style": "blur",
+   "part": [
+    9,
+    11
+   ]
+  },
+  "55d73f9008": {
+   "type": "word",
+   "text": "MISSION SUCCESS",
+   "box": [
+    6,
+    44,
+    250,
+    84
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ]
+  },
+  "a8ff72f8dc": {
+   "type": "word",
+   "text": "MISSION FAILED!",
+   "box": [
+    8,
+    15,
+    248,
+    49
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     235,
+     205,
+     200
+    ],
+    [
+     150,
+     45,
+     40
+    ]
+   ],
+   "edge": [
+    32,
+    10,
+    0
+   ]
+  },
+  "5e83695595": {
+   "type": "word",
+   "text": "MISSION SUCCESS!",
+   "box": [
+    8,
+    15,
+    248,
+    49
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     240,
+     140
+    ],
+    [
+     228,
+     150,
+     12
+    ]
+   ],
+   "edge": [
+    30,
+    15,
+    0
+   ]
+  },
+  "1f12844bda": {
+   "type": "word",
+   "text": "FAILED",
+   "box": [
+    160,
+    236,
+    380,
+    296
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     214,
+     228,
+     238
+    ],
+    [
+     96,
+     112,
+     128
+    ]
+   ],
+   "edge": [
+    40,
+    52,
+    62
+   ],
+   "thick": 7
+  },
+  "cb2f7a3c1a": {
+   "type": "word",
+   "text": "FAILED",
+   "box": [
+    160,
+    236,
+    380,
+    296
+   ],
+   "style": "blur"
+  },
+  "8918c3ff9b": {
+   "type": "word",
+   "text": "VICTORY",
+   "box": [
+    160,
+    236,
+    380,
+    296
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     246,
+     220,
+     150
+    ],
+    [
+     160,
+     100,
+     30
+    ]
+   ],
+   "edge": [
+    75,
+    35,
+    6
+   ],
+   "thick": 7
+  },
+  "f0ad7f9019": {
+   "type": "word",
+   "text": "VICTORY",
+   "box": [
+    160,
+    236,
+    380,
+    296
+   ],
+   "style": "blur"
+  },
+  "0032325761": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      108,
+      92,
+      404,
+      170
+     ],
+     "text": "MISSION FAILED",
+     "fill": "plate",
+     "plate": [
+      96,
+      58,
+      56
+     ],
+     "rim": [
+      170,
+      150,
+      146
+     ],
+     "colour": [
+      240,
+      236,
+      232,
+      255
+     ],
+     "stroke": [
+      92,
+      30,
+      30,
+      255
+     ],
+     "thick": 3,
+     "bold": true,
+     "size": 34,
+     "align": "center"
+    }
+   ]
+  },
+  "8eec3a7850": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      108,
+      92,
+      404,
+      170
+     ],
+     "text": "HUMANS WIN",
+     "fill": "plate",
+     "plate": [
+      196,
+      36,
+      22
+     ],
+     "rim": [
+      240,
+      190,
+      70
+     ],
+     "colour": [
+      255,
+      224,
+      120,
+      255
+     ],
+     "stroke": [
+      120,
+      30,
+      8,
+      255
+     ],
+     "thick": 3,
+     "bold": true,
+     "size": 34,
+     "align": "center"
+    }
+   ]
+  },
+  "03467deb1a": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      108,
+      92,
+      404,
+      170
+     ],
+     "text": "NIAN BEAST WINS",
+     "fill": "plate",
+     "plate": [
+      196,
+      36,
+      22
+     ],
+     "rim": [
+      240,
+      190,
+      70
+     ],
+     "colour": [
+      255,
+      224,
+      120,
+      255
+     ],
+     "stroke": [
+      120,
+      30,
+      8,
+      255
+     ],
+     "thick": 3,
+     "bold": true,
+     "size": 34,
+     "align": "center"
+    }
+   ]
+  },
+  "41e0220aba": {
+   "type": "stamp",
+   "text": "FAILED",
+   "centre": [
+    67,
+    23
+   ],
+   "area": [
+    46,
+    18
+   ],
+   "angle": 16,
+   "colour": [
+    245,
+    70,
+    60,
+    255
+   ]
+  },
+  "88f8ae5cb6": {
+   "type": "stamp",
+   "text": "DONE",
+   "centre": [
+    67,
+    23
+   ],
+   "area": [
+    46,
+    18
+   ],
+   "angle": 16,
+   "colour": [
+    170,
+    240,
+    60,
+    255
+   ]
+  },
+  "157d4506d7": {
+   "type": "word",
+   "text": "DRAW",
+   "box": [
+    172,
+    122,
+    336,
+    176
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ]
+  },
+  "328f2874a3": {
+   "type": "word",
+   "text": "DRAW",
+   "box": [
+    172,
+    122,
+    336,
+    176
+   ],
+   "style": "blur"
+  },
+  "aad869fc70": {
+   "type": "word",
+   "text": "DRAW",
+   "box": [
+    172,
+    122,
+    336,
+    176
+   ],
+   "style": "outline"
+  },
+  "245275546d": {
+   "type": "word",
+   "text": "HUMANS WIN",
+   "box": [
+    125,
+    106,
+    393,
+    160
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     168,
+     176,
+     180
+    ]
+   ]
+  },
+  "cd044785d5": {
+   "type": "word",
+   "text": "HUMANS WIN",
+   "box": [
+    125,
+    106,
+    393,
+    160
+   ],
+   "style": "blur"
+  },
+  "6564595985": {
+   "type": "word",
+   "text": "MUTANTS WIN",
+   "box": [
+    95,
+    106,
+    419,
+    160
+   ],
+   "style": "solid",
+   "colours": [
+    [
+     232,
+     245,
+     215
+    ],
+    [
+     128,
+     176,
+     98
+    ]
+   ],
+   "edge": [
+    30,
+    55,
+    20
+   ]
+  },
+  "1d717b75d1": {
+   "type": "word",
+   "text": "MUTANTS WIN",
+   "box": [
+    95,
+    106,
+    419,
+    160
+   ],
+   "style": "blur"
+  },
+  "fc5d7d0df5": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You are a Human Hero",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "19e320c8b2": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You are a Human Hero",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "890af9e2a1": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Revived!",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "1e816aa469": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Revived!",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "fff288905d": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Press F to use your skill",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "6a6590921b": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Press F to use your skill",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "8a81d94742": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You can be a Human Hero",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "a396280501": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You can be a Human Hero",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "406159e790": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You've become a Human Hero",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "d450de68ee": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You've become a Human Hero",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "f75e2533e4": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Supply crate arrived",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "633fc486b4": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Supply crate arrived",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "ddb8fb4d07": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Mutation mode: use any weapon",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "df2502a322": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Mutation mode: use any weapon",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "c1d3ecd596": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Melee kill: no more respawns, now spectating",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 20,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "6a98fa7968": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Melee kill: no more respawns, now spectating",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 20,
+   "style": "blur"
+  },
+  "42f5b19154": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You got 1 armor layer",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "032dde012f": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You got 1 armor layer",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "d253ac2830": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You died as a Human Hero, now spectating",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "27fa59640e": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You died as a Human Hero, now spectating",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "a4629ee8e3": {
+   "type": "caption",
+   "pieces": [
+    [
+     "One random player will turn mutant first",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "c0435b2d1e": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Entangled by a mutant:\nweapon disabled for now",
+     [
+      4,
+      20,
+      252,
+      112
+     ],
+     "center"
+    ]
+   ],
+   "size": 21,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "0468072b9a": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Hit by a Trample skill",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "df2b3895dc": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Killed by a Human Hero: no respawns, spectating",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 21,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "eec2174226": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Gene booster active: HP up",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "aa8e39f1a5": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Mutation serum blocked 1 infection",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "b4b405cdaa": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Infect failed",
+     [
+      4,
+      4,
+      124,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 18,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "2aa5877540": {
+   "type": "caption",
+   "pieces": [
+    [
+     "The Mutant Queen's Black Hole is on you. Kill her!",
+     [
+      4,
+      4,
+      764,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 25,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     235,
+     235
+    ],
+    [
+     255,
+     170,
+     170
+    ]
+   ],
+   "edge": [
+    120,
+    20,
+    30
+   ]
+  },
+  "2d7845d35d": {
+   "type": "caption",
+   "pieces": [
+    [
+     "The Mutant Queen's Black Hole is on you. Kill her!",
+     [
+      4,
+      4,
+      764,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 25,
+   "style": "blur"
+  },
+  "2189d2b2ff": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Channeling Black Hole: psi blocks 50% damage",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "56256e0149": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Channeling Black Hole: psi blocks 50% damage",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "9a86ea8860": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Mutant vs Hero duel: special virus weapon crates will drop",
+     [
+      4,
+      4,
+      764,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "a396d5df8e": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Infect humans and grab virus crates to evolve faster",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 21,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "91ed4f4562": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Virus weapon crate is here: keep it from mutants",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "4cd482daa5": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Virus weapon crate is here: grab it to evolve",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "978440d137": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Mutant Queen appears",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "35ca79cdf6": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Black Hole wore off",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "40b8a291ae": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Black Hole interrupted",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "a1a75f758e": {
+   "type": "caption",
+   "pieces": [
+    [
+     "You're the Mutant Queen",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "627c94a5cb": {
+   "type": "caption",
+   "pieces": [
+    [
+     "All Mutant Queens are out: no more evolving",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "d5ef253611": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Virus weapon crate: grab it for a short boost",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "3500579dce": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Virus weapon crate: grab it for a short boost",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "c5f70cd5b2": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Virus weapon crate: grab it to evolve faster",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "ecdc97fdd7": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Virus weapon crate: grab it to evolve faster",
+     [
+      4,
+      4,
+      508,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "89fed23383": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Serum blocked infection",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "019aa48898": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Serum blocked infection",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "da3451ab2e": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Target's shield broken",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "689d4f7d2e": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Target's shield broken",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "59c019ab5f": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Your shield was broken",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "152b07bbcb": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Your shield was broken",
+     [
+      4,
+      4,
+      252,
+      60
+     ],
+     "center"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "ed6c318a19": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Press",
+     [
+      60,
+      2,
+      290,
+      62
+     ],
+     "right"
+    ],
+    [
+     "to become a Human Hero",
+     [
+      396,
+      2,
+      1020,
+      62
+     ],
+     "left"
+    ]
+   ],
+   "size": 40,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "e49b0ff869": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Press",
+     [
+      2,
+      1,
+      52,
+      31
+     ],
+     "right"
+    ],
+    [
+     "to use your Charge skill",
+     [
+      80,
+      1,
+      254,
+      31
+     ],
+     "left"
+    ]
+   ],
+   "size": 16,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "8a008ed710": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Press",
+     [
+      2,
+      1,
+      52,
+      31
+     ],
+     "right"
+    ],
+    [
+     "to use your Shield skill",
+     [
+      80,
+      1,
+      254,
+      31
+     ],
+     "left"
+    ]
+   ],
+   "size": 16,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "eb76dcaa7b": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Press",
+     [
+      2,
+      1,
+      52,
+      31
+     ],
+     "right"
+    ],
+    [
+     "to use your Throw skill",
+     [
+      80,
+      1,
+      254,
+      31
+     ],
+     "left"
+    ]
+   ],
+   "size": 16,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "e01db94925": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Press",
+     [
+      120,
+      4,
+      278,
+      60
+     ],
+     "right"
+    ],
+    [
+     "to channel; when done, your target is pulled to you",
+     [
+      328,
+      4,
+      1020,
+      60
+     ],
+     "left"
+    ]
+   ],
+   "size": 23,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     176,
+     182,
+     188
+    ]
+   ]
+  },
+  "ec5f3636e5": {
+   "type": "caption",
+   "pieces": [
+    [
+     "Press",
+     [
+      120,
+      4,
+      278,
+      60
+     ],
+     "right"
+    ],
+    [
+     "to channel; when done, your target is pulled to you",
+     [
+      328,
+      4,
+      1020,
+      60
+     ],
+     "left"
+    ]
+   ],
+   "size": 23,
+   "style": "blur"
+  },
+  "f1494597f8": {
+   "type": "caption",
+   "pieces": [
+    [
+     "HERO KILLED",
+     [
+      4,
+      162,
+      252,
+      212
+     ],
+     "center"
+    ]
+   ],
+   "size": 36,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     252,
+     235
+    ],
+    [
+     236,
+     205,
+     140
+    ]
+   ],
+   "edge": [
+    90,
+    30,
+    20
+   ],
+   "thick": 7
+  },
+  "fa1733407e": {
+   "type": "caption",
+   "pieces": [
+    [
+     "HERO KILLED",
+     [
+      4,
+      162,
+      252,
+      212
+     ],
+     "center"
+    ]
+   ],
+   "size": 36,
+   "style": "blur"
+  },
+  "ce58567f5a": {
+   "type": "caption",
+   "pieces": [
+    [
+     "YOU ARE NOW\nA HUMAN HERO",
+     [
+      4,
+      136,
+      252,
+      236
+     ],
+     "center"
+    ]
+   ],
+   "size": 30,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     252,
+     235
+    ],
+    [
+     236,
+     205,
+     140
+    ]
+   ],
+   "edge": [
+    20,
+    55,
+    60
+   ],
+   "thick": 7
+  },
+  "84bee47480": {
+   "type": "caption",
+   "pieces": [
+    [
+     "YOU ARE NOW\nA HUMAN HERO",
+     [
+      4,
+      136,
+      252,
+      236
+     ],
+     "center"
+    ]
+   ],
+   "size": 30,
+   "style": "blur"
+  },
+  "baf714822f": {
+   "type": "caption",
+   "pieces": [
+    [
+     "INFECTED!",
+     [
+      4,
+      108,
+      252,
+      178
+     ],
+     "center"
+    ]
+   ],
+   "size": 38,
+   "style": "solid",
+   "colours": [
+    [
+     250,
+     255,
+     240
+    ],
+    [
+     185,
+     225,
+     190
+    ]
+   ],
+   "edge": [
+    20,
+    80,
+    55
+   ],
+   "thick": 7
+  },
+  "e7d48f6c77": {
+   "type": "caption",
+   "pieces": [
+    [
+     "INFECTED!",
+     [
+      4,
+      108,
+      252,
+      178
+     ],
+     "center"
+    ]
+   ],
+   "size": 38,
+   "style": "blur"
+  },
+  "f6141f2042": {
+   "type": "caption",
+   "pieces": [
+    [
+     "MUTANT\nBIG HIT",
+     [
+      20,
+      52,
+      236,
+      208
+     ],
+     "center"
+    ]
+   ],
+   "size": 48,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     252,
+     235
+    ],
+    [
+     236,
+     205,
+     140
+    ]
+   ],
+   "edge": [
+    85,
+    20,
+    20
+   ],
+   "thick": 7
+  },
+  "9038a34845": {
+   "type": "caption",
+   "pieces": [
+    [
+     "MUTANT\nBIG HIT",
+     [
+      20,
+      52,
+      236,
+      208
+     ],
+     "center"
+    ]
+   ],
+   "size": 48,
+   "style": "blur"
+  },
+  "64b131d8ea": {
+   "type": "caption",
+   "pieces": [
+    [
+     "HIT!",
+     [
+      40,
+      150,
+      216,
+      220
+     ],
+     "center"
+    ]
+   ],
+   "size": 50,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     252,
+     235
+    ],
+    [
+     236,
+     205,
+     140
+    ]
+   ],
+   "edge": [
+    30,
+    80,
+    90
+   ],
+   "thick": 7
+  },
+  "8352d4044c": {
+   "type": "caption",
+   "pieces": [
+    [
+     "HIT!",
+     [
+      40,
+      150,
+      216,
+      220
+     ],
+     "center"
+    ]
+   ],
+   "size": 50,
+   "style": "blur"
+  },
+  "8afed79c8f": {
+   "type": "caption",
+   "pieces": [
+    [
+     "BIG HIT ON HERO",
+     [
+      4,
+      134,
+      252,
+      196
+     ],
+     "center"
+    ]
+   ],
+   "size": 28,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     252,
+     235
+    ],
+    [
+     236,
+     205,
+     140
+    ]
+   ],
+   "edge": [
+    30,
+    80,
+    90
+   ],
+   "thick": 7
+  },
+  "a0112d7eb0": {
+   "type": "caption",
+   "pieces": [
+    [
+     "BIG HIT ON HERO",
+     [
+      4,
+      134,
+      252,
+      196
+     ],
+     "center"
+    ]
+   ],
+   "size": 28,
+   "style": "blur",
+   "black": true
+  },
+  "f01dbb6c0c": {
+   "type": "caption",
+   "pieces": [
+    [
+     "HERO HIT",
+     [
+      2,
+      8,
+      126,
+      54
+     ],
+     "center"
+    ]
+   ],
+   "size": 24,
+   "style": "solid",
+   "colours": [
+    [
+     255,
+     252,
+     235
+    ],
+    [
+     236,
+     205,
+     140
+    ]
+   ],
+   "edge": [
+    120,
+    45,
+    20
+   ],
+   "thick": 7
+  },
+  "7872caccdb": {
+   "type": "caption",
+   "pieces": [
+    [
+     "HERO HIT",
+     [
+      2,
+      8,
+      126,
+      54
+     ],
+     "center"
+    ]
+   ],
+   "size": 24,
+   "style": "blur"
+  },
+  "3ed7b70e5e": {
+   "type": "caption",
+   "pieces": [
+    [
+     "ELITE",
+     [
+      50,
+      56,
+      190,
+      122
+     ],
+     "center"
+    ]
+   ],
+   "size": 38,
+   "style": "solid",
+   "colours": [
+    [
+     250,
+     255,
+     240
+    ],
+    [
+     185,
+     225,
+     190
+    ]
+   ],
+   "edge": [
+    30,
+    90,
+    65
+   ],
+   "thick": 7
+  },
+  "0ca046b4cf": {
+   "type": "caption",
+   "pieces": [
+    [
+     "ELITE",
+     [
+      50,
+      56,
+      190,
+      122
+     ],
+     "center"
+    ]
+   ],
+   "size": 38,
+   "style": "blur"
+  },
+  "5229cffa9b": {
+   "type": "caption",
+   "pieces": [
+    [
+     "ASSIST KILL",
+     [
+      4,
+      108,
+      252,
+      176
+     ],
+     "center"
+    ]
+   ],
+   "size": 38,
+   "style": "solid",
+   "colours": [
+    [
+     250,
+     255,
+     240
+    ],
+    [
+     185,
+     225,
+     190
+    ]
+   ],
+   "edge": [
+    30,
+    85,
+    65
+   ],
+   "thick": 7
+  },
+  "bc26621f4f": {
+   "type": "caption",
+   "pieces": [
+    [
+     "ASSIST KILL",
+     [
+      4,
+      108,
+      252,
+      176
+     ],
+     "center"
+    ]
+   ],
+   "size": 38,
+   "style": "blur"
   }
  }
 }

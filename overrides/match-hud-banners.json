@@ -1767,7 +1767,7 @@
   "f5b2c1fa3f": "Sides swapped",
   "64a8fec843": "Sides swapped",
   "93ce737a4b": "Mission failed",
-  "0531022967": "Mission won",
+  "0531022967": "Mission success",
   "e9cf787874": "First Blood",
   "68d5476eea": "Escape point closed, stop enemies reopening it",
   "5d3bf938ec": "Escape point closed, restart its switch",
@@ -1780,7 +1780,7 @@
   "bf3fd8d50d": "Sides swap next round",
   "d051d0b5cc": "Final Kill",
   "dcb9ea90e9": "Mission failed",
-  "9536cf34f8": "Mission won"
+  "9536cf34f8": "Mission success"
  },
  "named": {
   "CookedPC/ATD/UI/ATD10Hud.upk": [

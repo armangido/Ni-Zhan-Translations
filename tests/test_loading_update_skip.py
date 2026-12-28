@@ -51,7 +51,9 @@ class UpdateSkipTests(tpi.ClientRepoCase):
             return raw.replace(b"original", b"ENGLISH_"), ["x"]
         p1 = mock.patch.object(li, "_builder", lambda: (builder, FakeLs))
         p2 = mock.patch.object(li, "input_digest", lambda version, ls=None: self.inputs)
-        for p in (p1, p2):
+        # the fake builder exists only in this process, so draw on one core
+        p3 = mock.patch.dict("os.environ", {"NZQQ_JOBS": "1"})
+        for p in (p1, p2, p3):
             p.start()
             self.addCleanup(p.stop)
 

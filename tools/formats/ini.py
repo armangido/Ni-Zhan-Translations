@@ -9,6 +9,8 @@ SECTION = re.compile(r"^\s*\[([^\]]+)\]\s*(?:[;#].*)?$")
 ENTRY = re.compile(r"^([ \t]*[A-Za-z_][\w.\[\]()+-]*[ \t]*=[ \t]*)(.*?)([ \t]*)$")
 TOKEN = re.compile(r"""<[^<>]*>|\{[^{}\r\n]+\}|%[A-Za-z_][A-Za-z0-9_]+%|%%|(?<!\d)%(?:\d+\$)?[-+#0-9.*]*(?:hh|ll|[hlLzjt])?[diuoxXfFeEgGaAcspn]|%|％|\$[^$\r\n]+\$|\\(?:u[0-9A-Fa-f]{4}|[A-Za-z\\"\x27])|@@|(?<![A-Za-z0-9_])(?:RePlaceName\d*|NickName|TeamName|KickReason|KickCount|KickPlayerCount|TaskName)(?![A-Za-z0-9_])""")
 NUMBER = re.compile(r"(?<![A-Za-z0-9])\d+(?:\.\d+)?(?!\d)")
+# control characters other than tab, CR and LF: such a file is not plain text
+CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 STRUCTURAL = re.compile(r'[\r\n\x00]')
 @dataclass(frozen=True)
 class Record:
@@ -38,7 +40,7 @@ def decode(data):
                 pass
         else:
             raise ValueError("unknown encoding")
-    if "\x00" in text or any(ord(c)<32 and c not in "\r\n\t" for c in text):
+    if CONTROL.search(text):
         raise ValueError("not plain text")
     if bom+text.encode(enc)!=data:
         raise ValueError("encoding round-trip mismatch")

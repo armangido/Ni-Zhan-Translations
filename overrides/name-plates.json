@@ -1,6 +1,7 @@
 {
  "about": "English titles painted onto the achievement name plates (AchiCardIcon_<card id>) in CookedPC/UI/UI_TGAchievement.upk. plain: plates with no icon box, whose title starts at the left edge. wide: small plates whose original title runs further right.",
  "package": "CookedPC/UI/UI_TGAchievement.upk",
+ "early": [11150],
  "plain": [
   10242,
   10243,

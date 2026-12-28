@@ -216,9 +216,11 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
             original = texture.read_texture(data, pkg, e)
             w, h, raw = original["mips"][0]
             english, box = banners.get(key(raw)), (dialogs or {}).get(key(raw))
-            if not (english or box) or original["format"] != "PF_DXT5":
+            fmt = original["format"]
+            opaque = isinstance(box, dict) and box.get("black") and fmt == "PF_DXT1"
+            if not (english or box) or not (fmt == "PF_DXT5" or opaque):
                 continue
-            before = Image.frombytes("RGBA", (w, h), bytes(texture.decode_dxt(raw, w, h, "PF_DXT5")))
+            before = Image.frombytes("RGBA", (w, h), bytes(texture.decode_dxt(raw, w, h, fmt)))
             after = before.copy()
             if isinstance(box, dict):
                 description_cards.paint(after, box)
@@ -228,11 +230,11 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
                 paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)))
             box = ImageChops.difference(before, after).getbbox(alpha_only=False)
             rgba = after.tobytes()
-            changed = _blocks(raw, w, h, "PF_DXT5", rgba, box)
-            lower = texture.decode_dxt(changed, w, h, "PF_DXT5") if len(original["mips"]) > 1 else None
-            blob = writer.build_export(data, pkg, e, lower, w, h, e["offset"], base_dxt5=changed)
+            changed = _blocks(raw, w, h, fmt, rgba, box)
+            lower = texture.decode_dxt(changed, w, h, fmt) if len(original["mips"]) > 1 else None
+            blob = writer.build_export(data, pkg, e, lower, w, h, e["offset"], base_dxt5=changed, fmt=fmt)
             if len(blob) > e["size"]:
-                blob = writer.build_export(data, pkg, e, lower, w, h, end, base_dxt5=changed)
+                blob = writer.build_export(data, pkg, e, lower, w, h, end, base_dxt5=changed, fmt=fmt)
                 end += len(blob)
         except Exception as error:  # noqa: BLE001 - one odd picture is reported, the others still install
             if report is not None:

@@ -29,21 +29,47 @@ def spec_for(card, size, data):
     "right" the columns of plain ribbon beside it that the fill is made from."""
     english = data["plates"][str(card)]
     if size == (512, 128):
-        return {"box": [70, 14, 248, 60], "left": (70, 73), "right": (248, 256), "feather": 10,
-                "text": [76, 14, 244, 60], "font_size": 28, "english": english}
+        left = 64 if card in data["early"] else 70     # 70 keeps the icon's frame whole
+        return {"box": [left, 14, 242, 60], "left": (left, left + 3), "feather": 4, "gap": 24, "pad": 7,
+                "text": [76, 14, 232, 60], "font_size": 22, "english": english}
     if size == (256, 64):
         left = 4 if card in data["plain"] else 31
-        right = 156 if card in data["wide"] else 140
-        return {"box": [left, 6, right, 31], "left": (left, left + 2), "right": (right, right + 4), "feather": 5,
-                "text": [left + 3, 6, right - 2, 31], "font_size": 15, "english": english}
+        right = 154 if card in data["wide"] else 132
+        return {"box": [left, 6, right, 31], "left": (left, left + 2), "feather": 3, "gap": 6, "pad": 4,
+                "text": [left + 3, 6, right - 4 if card in data["wide"] else 128, 31], "font_size": 12, "english": english}
     return None
+
+
+def sharp(rgba, w, spec, x):
+    """Whether column x has the sharp left-to-right steps that lettering has."""
+    _, t, _, b = spec["box"]
+
+    def light(x, y):
+        at = (y * w + x) * 4
+        return rgba[at] * 3 + rgba[at + 1] * 6 + rgba[at + 2]
+
+    return sum(abs(light(x, y) - light(x - 1, y)) > 350 for y in range(t + 2, b - 2)) >= 3
+
+
+def lettering_end(rgba, w, spec):
+    """The column just past the old title: after the last one with sharp steps, before the first wide gap.  The
+    ribbon itself runs sideways, and its slanted end has only a step or two per column."""
+    l, _, r, _ = spec["box"]
+    end = None
+    for x in range(l + 2, r):
+        if sharp(rgba, w, spec, x):
+            if end is not None and x - end > spec["gap"] and end > l + 40:     # not the icon's own edge
+                break
+            end = x
+    return r if end is None else min(r, end + spec["pad"])
 
 
 def erase(rgba, w, h, spec):
     """Take the old title off: each row of the box becomes the ribbon's own colour, running from the plain
     pixels at its left to those at its right.  The row colours are medians over a few rows, so a stray pixel
     of lettering in a sample cannot leave a streak, and the right end fades into the old picture."""
-    l, t, r, b = spec["box"]
+    l, t, _, b = spec["box"]
+    r = lettering_end(rgba, w, spec)     # nothing past the old title is touched
 
     def side(columns):
         rows = []
@@ -57,7 +83,9 @@ def erase(rgba, w, h, spec):
             smooth.append(near[len(near) // 2])
         return smooth
 
-    left, right = side(spec["left"]), side(spec["right"])
+    right = side((r, min(w, r + 4)))
+    begun = any(sharp(rgba, w, spec, x) for x in range(spec["left"][0] + 1, spec["left"][1]))
+    left = right if begun else side(spec["left"])     # a title that starts early would smear
     out = bytearray(rgba)
     feather = spec["feather"]
     for y in range(t, b):
@@ -79,13 +107,20 @@ def repaint(rgba, w, h, spec):
     clean = erase(rgba, w, h, spec)
     draw = {"english": spec["english"], "box": spec["text"], "font_size": spec["font_size"], "painted": True,
             "colour": colour, "align": "left", "outline": 1, "margin": 1}
-    last = None
-    for squeeze in (1.0, 0.85, 0.7, 0.6):
-        try:
-            return captions.repaint(clean, w, h, dict(draw, squeeze=squeeze))
-        except ValueError as e:
-            last = e
-    raise last
+    size, squeeze = lettering_size(spec)
+    return captions.repaint(clean, w, h, dict(draw, font_size=size, squeeze=squeeze))
+
+
+def lettering_size(spec):
+    """The plates' one size, narrowed a little before it is made smaller, so a long title stays on its ribbon."""
+    l, _, r, _ = spec["text"]
+    room = r - l - 4     # the margin and the outline
+    for size in range(spec["font_size"], 7, -1):
+        width = captions._font(size).getlength(spec["english"])
+        for squeeze in (1.0, 0.9, 0.8):
+            if width * squeeze <= room:
+                return size, squeeze
+    return 8, 0.7
 
 
 def patch_package(raw, report=None, only=None, progress=None):
