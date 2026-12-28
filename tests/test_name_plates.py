@@ -30,8 +30,8 @@ class NamePlates(unittest.TestCase):
         self.assertIn(self.data["package"], files)
 
     def test_layouts(self):
-        self.assertEqual(name_plates.spec_for(11030, (512, 128), self.data)["box"], [70, 14, 228, 60])
-        self.assertEqual(name_plates.spec_for(10000, (256, 64), self.data)["box"], [31, 6, 124, 31])
+        self.assertEqual(name_plates.spec_for(11030, (512, 128), self.data)["box"], [70, 14, 242, 60])
+        self.assertEqual(name_plates.spec_for(10000, (256, 64), self.data)["box"], [31, 6, 132, 31])
         self.assertEqual(name_plates.spec_for(10243, (256, 64), self.data)["box"][0], 4)
         self.assertIsNone(name_plates.spec_for(10000, (128, 128), self.data))
 
@@ -46,7 +46,7 @@ class NamePlates(unittest.TestCase):
                 points, squeeze = name_plates.lettering_size(spec)
                 width = name_plates.captions._font(points).getlength(english) * squeeze
                 self.assertLessEqual(width, spec["text"][2] - spec["text"][0] - 4, english)
-                self.assertGreaterEqual(points, spec["font_size"] - 5, english)
+                self.assertGreaterEqual(points, spec["font_size"] - 6, english)
 
 
 if __name__ == "__main__":

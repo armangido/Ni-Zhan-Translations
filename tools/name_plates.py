@@ -29,21 +29,40 @@ def spec_for(card, size, data):
     "right" the columns of plain ribbon beside it that the fill is made from."""
     english = data["plates"][str(card)]
     if size == (512, 128):
-        return {"box": [70, 14, 228, 60], "left": (70, 73), "right": (228, 232), "feather": 6,
+        return {"box": [70, 14, 242, 60], "left": (70, 73), "feather": 4, "gap": 24,
                 "text": [76, 14, 232, 60], "font_size": 22, "english": english}
     if size == (256, 64):
         left = 4 if card in data["plain"] else 31
-        right = 148 if card in data["wide"] else 124
-        return {"box": [left, 6, right, 31], "left": (left, left + 2), "right": (right, right + 4), "feather": 4,
-                "text": [left + 3, 6, right + 4, 31], "font_size": 12, "english": english}
+        right = 154 if card in data["wide"] else 132
+        return {"box": [left, 6, right, 31], "left": (left, left + 2), "feather": 3, "gap": 12,
+                "text": [left + 3, 6, right - 4 if card in data["wide"] else 128, 31], "font_size": 12, "english": english}
     return None
+
+
+def lettering_end(rgba, w, spec):
+    """The column where the old title stops: the last one with several sharp left-to-right steps, before the
+    first wide gap.  The ribbon itself runs sideways, and its slanted end has only a step or two per column."""
+    l, t, r, b = spec["box"]
+
+    def light(x, y):
+        at = (y * w + x) * 4
+        return rgba[at] * 3 + rgba[at + 1] * 6 + rgba[at + 2]
+
+    end = None
+    for x in range(l + 2, r):
+        if sum(abs(light(x, y) - light(x - 1, y)) > 350 for y in range(t + 2, b - 2)) >= 3:
+            if end is not None and x - end > spec["gap"]:
+                break
+            end = x
+    return r if end is None else min(r, end + 3)
 
 
 def erase(rgba, w, h, spec):
     """Take the old title off: each row of the box becomes the ribbon's own colour, running from the plain
     pixels at its left to those at its right.  The row colours are medians over a few rows, so a stray pixel
     of lettering in a sample cannot leave a streak, and the right end fades into the old picture."""
-    l, t, r, b = spec["box"]
+    l, t, _, b = spec["box"]
+    r = lettering_end(rgba, w, spec)     # nothing past the old title is touched
 
     def side(columns):
         rows = []
@@ -57,7 +76,7 @@ def erase(rgba, w, h, spec):
             smooth.append(near[len(near) // 2])
         return smooth
 
-    left, right = side(spec["left"]), side(spec["right"])
+    left, right = side(spec["left"]), side((r, min(w, r + 4)))
     out = bytearray(rgba)
     feather = spec["feather"]
     for y in range(t, b):
