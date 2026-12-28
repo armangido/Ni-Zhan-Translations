@@ -29,13 +29,13 @@ def spec_for(card, size, data):
     "right" the columns of plain ribbon beside it that the fill is made from."""
     english = data["plates"][str(card)]
     if size == (512, 128):
-        return {"box": [70, 14, 248, 60], "left": (70, 73), "right": (248, 256), "feather": 10,
-                "text": [76, 14, 244, 60], "font_size": 28, "english": english}
+        return {"box": [70, 14, 228, 60], "left": (70, 73), "right": (228, 232), "feather": 6,
+                "text": [76, 14, 232, 60], "font_size": 22, "english": english}
     if size == (256, 64):
         left = 4 if card in data["plain"] else 31
-        right = 156 if card in data["wide"] else 140
-        return {"box": [left, 6, right, 31], "left": (left, left + 2), "right": (right, right + 4), "feather": 5,
-                "text": [left + 3, 6, right - 2, 31], "font_size": 15, "english": english}
+        right = 148 if card in data["wide"] else 124
+        return {"box": [left, 6, right, 31], "left": (left, left + 2), "right": (right, right + 4), "feather": 4,
+                "text": [left + 3, 6, right + 4, 31], "font_size": 12, "english": english}
     return None
 
 
@@ -79,13 +79,20 @@ def repaint(rgba, w, h, spec):
     clean = erase(rgba, w, h, spec)
     draw = {"english": spec["english"], "box": spec["text"], "font_size": spec["font_size"], "painted": True,
             "colour": colour, "align": "left", "outline": 1, "margin": 1}
-    last = None
-    for squeeze in (1.0, 0.85, 0.7, 0.6):
-        try:
-            return captions.repaint(clean, w, h, dict(draw, squeeze=squeeze))
-        except ValueError as e:
-            last = e
-    raise last
+    size, squeeze = lettering_size(spec)
+    return captions.repaint(clean, w, h, dict(draw, font_size=size, squeeze=squeeze))
+
+
+def lettering_size(spec):
+    """The plates' one size, narrowed a little before it is made smaller, so a long title stays on its ribbon."""
+    l, _, r, _ = spec["text"]
+    room = r - l - 4     # the margin and the outline
+    for size in range(spec["font_size"], 7, -1):
+        width = captions._font(size).getlength(spec["english"])
+        for squeeze in (1.0, 0.9, 0.8):
+            if width * squeeze <= room:
+                return size, squeeze
+    return 8, 0.7
 
 
 def patch_package(raw, report=None, only=None, progress=None):
