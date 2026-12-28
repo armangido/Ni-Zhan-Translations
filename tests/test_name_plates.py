@@ -25,9 +25,10 @@ class NamePlates(unittest.TestCase):
         self.assertEqual(self.data["plates"]["11030"], "Brass Emblem")
         self.assertEqual(self.data["plates"]["11038"], "Eternal Legend")
 
-    def test_package_is_installed(self):
+    def test_game_keeps_its_own_plates(self):
+        # The painted titles were taken out: the installer leaves the name plate package alone.
         files = ui_install.tr.load(ui_install.manifest_path("v155"))["files"]
-        self.assertIn(self.data["package"], files)
+        self.assertNotIn(self.data["package"], files)
 
     def test_layouts(self):
         self.assertEqual(name_plates.spec_for(11030, (512, 128), self.data)["box"], [70, 14, 242, 60])
