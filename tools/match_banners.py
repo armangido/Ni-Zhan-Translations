@@ -3,10 +3,17 @@
 There are about 1,300 of them, so unlike tools/match_hud.py no boxes are listed: overrides/match-hud-banners.json
 maps the SHA-1 (first 10 hex digits) of a picture's pixels to its English, and the layout is read from the
 picture. Three layouts: a "Task: ..." banner, text on a backdrop, and text on nothing (with or without a "!"
-mark in front). "|" in the English marks a gap where the game draws a key or a number."""
+mark in front). "|" in the English marks a gap where the game draws a key or a number.
+
+Two kinds of picture are listed apart. "words": lettering only (key prompts, skill names, big results), so no
+square first character is kept as a mark, and the English may use the whole picture. "buttons": lettering on
+drawn art (hash -> [left, top, right, bottom] as fractions of the art), where only the inside of that box is
+filled over from the art on either side of it."""
 import hashlib
 import re
 
+import description_cards
+import dialogue_boxes
 import match_hud
 import nzqq_tr as tr
 import ue3_texture as texture
@@ -46,7 +53,7 @@ def _runs(columns):
     return out
 
 
-def layout(image, english):
+def layout(image, english, words=False):
     """-> captions for match_hud.paint (they also wipe the old text)."""
     from PIL import Image, ImageChops
 
@@ -92,7 +99,7 @@ def layout(image, english):
         filled = solid.crop((a, part[1], b, part[3])).histogram()[255] / (width * height)
         square = 0.4 * h <= width <= 0.8 * h and height >= 0.4 * h and filled > 0.75
         mark = width <= 0.2 * h and height >= 0.4 * h
-        if mark or (square and len(parts) == 1):
+        if not words and (mark or (square and len(parts) == 1)):
             icon = [max(a - 3, 1), max(part[1] - 3, 0), min(b + 3, w - 1), min(part[3] + 3, h)]
             runs = runs[1:]
     if len(runs) < len(parts):
@@ -105,7 +112,7 @@ def layout(image, english):
     body = mask.crop((runs[0][0], 0, runs[-1][1], h)).getbbox()
     top, bottom = body[1], body[3]
     y = (top + bottom) // 2
-    size = max(12, min(round((bottom - top) * 1.0), 30))
+    size = max(12, min(round((bottom - top) * 1.0), 64 if words else 30))
     sample = [px[x, yy] for a, b in pieces for yy in range(top, bottom) for x in range(a, b) if m[x, yy]]
     colour = _colour(sample)
     if backdrop:
@@ -114,6 +121,17 @@ def layout(image, english):
     else:
         erase = []
         wipe = [[icon[2] if icon else 0, 0, w, h]]
+    if words and len(parts) == 1:
+        left, right = runs[0][0], runs[-1][1]
+        caption = {"erase": erase, "wipe": [] if backdrop else [[0, 0, w, h]], "spans": [[english, colour]],
+                   "y": y, "size": size}
+        if left < 0.2 * w and (left + right) < 0.8 * w:  # written from the left edge
+            caption.update(x=max(left, 2), align="left", max=w - max(left, 2) - 2)
+        else:
+            caption.update(x=w // 2, align="center", max=w - 6)
+        if not backdrop:
+            caption["shadow"] = 140
+        return [caption]
     captions = []
     for i, (part, (a, b)) in enumerate(zip(parts, pieces)):
         caption = {"erase": erase if i == 0 else [], "wipe": wipe if i == 0 else [], "spans": [[part, colour]],
@@ -138,13 +156,49 @@ def layout(image, english):
     return captions
 
 
-def paint(image, english):
+def button(image, english, box):
+    """Fill over the lettering inside `box` from the art left and right of it, then write the English there."""
+    bbox = image.getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox()
+    if not bbox:
+        raise ValueError("empty picture")
+    width, height = bbox[2] - bbox[0], bbox[3] - bbox[1]
+    left = max(bbox[0] + round(box[0] * width), bbox[0] + 1)
+    right = min(bbox[0] + round(box[2] * width), bbox[2] - 1)
+    top, bottom = bbox[1] + round(box[1] * height), bbox[1] + round(box[3] * height)
+    px = image.load()
+    changed = []
+    for y in range(top, bottom):
+        a, b = px[left - 1, y], px[right, y]
+        for x in range(left, right):
+            t = (x - left + 1) / (right - left + 1)
+            new = tuple(round(a[i] + (b[i] - a[i]) * t) for i in range(4))
+            old = px[x, y]
+            difference = sum(abs(old[i] - new[i]) for i in range(3))
+            if difference > 90:
+                changed.append((difference, y, old))
+            px[x, y] = new
+    if not changed:
+        raise ValueError("no text found")
+    changed.sort(reverse=True)
+    rows = sorted(y for _, y, _ in changed)
+    first, last = rows[len(rows) // 50], rows[-1 - len(rows) // 50]
+    size = max(9, min(last - first + 1, 40))
+    colour = _colour([p for _, _, p in changed[:max(len(changed) // 4, 1)]])
+    match_hud.paint(image, {"erase": [], "spans": [[english, colour]], "x": (left + right) // 2,
+                            "y": (top + bottom) // 2, "align": "center", "size": size,
+                            "max": right - left, "shadow": 140})
+
+
+def paint(image, english, words=False, box=None):
     """Repaint one picture in place."""
-    for caption in layout(image, english):
+    if box:
+        button(image, english, box)
+        return
+    for caption in layout(image, english, words):
         match_hud.paint(image, caption)
 
 
-def build_package(data, banners, skip=(), report=None):
+def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None, dialogs=None):
     """Repaint every listed picture of one package in one rebuild -> new package bytes."""
     from PIL import Image, ImageChops
 
@@ -155,17 +209,23 @@ def build_package(data, banners, skip=(), report=None):
         if not (c < 0 and pkg.imports[-c - 1]["name"] == "Texture2D" and e["size"]):
             continue
         outer = pkg.exports[e["outer"] - 1]["name"] if e["outer"] > 0 else ""
-        if not NAMES.search(e["name"] + " " + outer) or "%s.%s" % (outer, e["name"]) in skip:
+        full = "%s.%s" % (outer, e["name"])
+        if not (full in named or NAMES.search(e["name"] + " " + outer)) or full in skip:
             continue
         try:
             original = texture.read_texture(data, pkg, e)
             w, h, raw = original["mips"][0]
-            english = banners.get(key(raw))
-            if not english or original["format"] != "PF_DXT5":
+            english, box = banners.get(key(raw)), (dialogs or {}).get(key(raw))
+            if not (english or box) or original["format"] != "PF_DXT5":
                 continue
             before = Image.frombytes("RGBA", (w, h), bytes(texture.decode_dxt(raw, w, h, "PF_DXT5")))
             after = before.copy()
-            paint(after, english)
+            if isinstance(box, dict):
+                description_cards.paint(after, box)
+            elif box:
+                dialogue_boxes.paint(after, *box)
+            else:
+                paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)))
             box = ImageChops.difference(before, after).getbbox(alpha_only=False)
             rgba = after.tobytes()
             changed = _blocks(raw, w, h, "PF_DXT5", rgba, box)

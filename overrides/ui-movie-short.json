@@ -37,7 +37,8 @@
     },
     "ChannelList": {
       "活动": "Evts",
-      "上局战绩": "Stats"
+      "上局战绩": "Stats",
+      "您可以关闭随机地图中不希望遇到的地图": "Turn off maps you don't want"
     },
     "Background": {
       "全民排位": "Open",
@@ -73,7 +74,9 @@
       "用途:": "Use:",
       "不限": "Any",
       "隐藏已装备": "Hide Equip",
-      "显示已装备": "Show Equip"
+      "显示已装备": "Show Equip",
+      "剩余点数": "Points",
+      "天赋技能仅限于僵尸猎场模式使用；在僵尸猎场可以获取进化点来提升天赋等级": "Zombie Hunt only. Earn Evolution Points there to level up talents."
     },
     "AvatarEquipDetail": {
       "隐藏全部详情": "Hide",
@@ -609,6 +612,16 @@
       "战队名会在排行榜中显示，方便其他人更好地了解并加入您的战队。": "Your clan name shows on leaderboards so others can find you",
       "名片预览": "Preview",
       "战队系统": "Clans"
+    },
+    "findRoomList": {
+      "全区找房": "Rooms",
+      "SEARCH THE ROOM": "SEARCH",
+      "高级设置": "Advanced",
+      "连接速度": "Ping",
+      "子模式": "Submode",
+      "模式": "Mode",
+      "分类": "Type",
+      "状态": "State"
     }
   }
 }

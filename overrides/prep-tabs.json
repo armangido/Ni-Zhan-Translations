@@ -1,0 +1,31 @@
+{
+  "about": "Names on the other Prep tabs that Config/DefaultUI.ini keeps in struct fields. section -> field -> source -> English.",
+  "file": "Config/DefaultUI.ini",
+  "fields": {
+    "UTGame.TGATDGrowSystemData": {
+      "ToolName": {"履带陷阱": "Track Trap", "收割者": "Reaper", "毒煞": "Venom Fiend", "天极": "Zenith", "湮灭之核": "Annihilation Core", "黑沼": "Black Marsh"},
+      "GainPath": {"塔防宝箱获得": "From Defense chests", "商城购买获得": "Buy in the Store", "参与活动获得": "From events", "网页购买获得": "Buy on the website"}
+    },
+    "UTGame.TGNaturalSkillData": {
+      "nTalentDescription": {
+        "进入生存状态，体力上限会幅度达到5.5%": "In survival state, max stamina up 5.5%",
+        "进入生存状态，体力上限会幅度达到6%": "In survival state, max stamina up 6%",
+        "进入生存状态，体力上限会幅度达到6.5%": "In survival state, max stamina up 6.5%",
+        "进入生存状态，体力上限会幅度达到7%": "In survival state, max stamina up 7%",
+        "进入生存状态，体力上限会幅度达到7.5%": "In survival state, max stamina up 7.5%"
+      }
+    },
+    "TGameGfxUI_New.TGUI_MenuHelp": {
+      "Name": {"塔防": "Defense", "技能": "Skills", "变异": "Mutant", "杀戮": "Slaughter"}
+    },
+    "TGameGfxUI.GfxMovie_PlayerDetailInfo": {
+      "MechaNameArray": {"无": "None", "锋凌": "Fengling", "苍幕": "Cangmu", "珀晓": "Poxiao"}
+    },
+    "TGameGfxUI.GfxMovie_Avatar": {
+      "ArmorNameInAvatar": {"凌空-撼地": "Sky: Quake", "凌空-飞羽": "Sky: Feather", "腾风-逐电": "Gale: Lightning", "腾风-御雷": "Gale: Thunder", "腾风-赤胆龙威": "Gale: Dragon Heart"}
+    },
+    "UTGame.TGAvatarRoomController": {
+      "SkillName": {"订制技能-玄断": "Custom: Xuanduan", "订制技能-节律": "Custom: Rhythm", "订制技能-神佑": "Custom: Blessing"}
+    }
+  }
+}

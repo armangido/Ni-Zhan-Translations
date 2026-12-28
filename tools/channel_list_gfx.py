@@ -111,6 +111,62 @@ def body_hash(code, name):
     return hashlib.sha256(code[start:start + length]).hexdigest()
 
 
+def prefix_function(code, name, opcode, length, hashes, prefix):
+    """code with prefix put in front of the body of the one top-level function called name."""
+    size_at, start = function_header(code, name, opcode)
+    if struct.unpack_from("<H", code, size_at)[0] != length or \
+            hashlib.sha256(code[start:start + length]).hexdigest() not in hashes:
+        raise ValueError("unexpected v155 %s bytecode" % name)
+    if length + len(prefix) > 0xFFFF:
+        raise ValueError("%s prefix too large" % name)
+    return code[:size_at] + struct.pack("<H", length + len(prefix)) + prefix + code[start:]
+
+
+# The Random Map picker of the Queue tab: SetRandomMapData(data) hands data.ModeName (the line over
+# the cards) and data.MapData[i].MapName (the card names) to the picker panel. data is register 1.
+PICKER = "SetRandomMapData"
+PICKER_LENGTH = 22
+PICKER_SHA256S = {"32ec582889311997d764e080499687613aba3e020dc4bb2ff91aae785d0e591f"}
+PICKER_MAX = 24  # a longer map name takes its short label on the cards
+DATA = "nzTranslationData"
+
+
+def picker_labels():
+    table = json.loads(cr.MODE_TABLE.read_text("utf-8"))
+    labels = dict(cr.mode_labels())
+    for source, english in table["maps"].items():
+        label = english if len(english) <= PICKER_MAX else table["short_labels"]["maps"].get(source, english)
+        labels[source] = label
+    labels.update(captions()["picker"])
+    return labels
+
+
+def picker_prefix(labels):
+    """var d = r1; var T = {...}; swap d.ModeName; then every d.MapData[i].MapName."""
+    reg = b"\x96\x02\x00\x04\x01"
+    data = push(DATA) + reg + DEFINE_LOCAL
+    pairs = [value for item in labels.items() for value in item]
+    table = push(cr.TABLE)
+    for i in range(0, len(pairs), cr.PAIRS_PER_PUSH * 2):
+        table += push(*pairs[i:i + cr.PAIRS_PER_PUSH * 2])
+    table += push(len(labels)) + INIT_OBJECT + DEFINE_LOCAL
+
+    def swap(target, field):
+        lookup = push(cr.VALUE, cr.TABLE) + GET_VARIABLE + target + push(field) + GET_MEMBER + GET_MEMBER + DEFINE_LOCAL
+        value = push(cr.VALUE) + GET_VARIABLE
+        replace = target + push(field) + value + SET_MEMBER
+        return lookup + value + TYPE_OF + push("string") + STRICT_EQUALS + NOT + branch(0x9D, len(replace)) + replace
+
+    base = push(DATA) + GET_VARIABLE
+    items = base + push("MapData") + GET_MEMBER
+    index = push(cr.INDEX) + GET_VARIABLE
+    start = push(cr.INDEX, 0) + DEFINE_LOCAL
+    check = index + items + push("length") + GET_MEMBER + LESS + NOT
+    body = swap(items + index + GET_MEMBER, "MapName") + push(cr.INDEX) + index + INCREMENT + SET_VARIABLE
+    loop = check + branch(0x9D, len(body) + 5) + body
+    return data + table + swap(base, "ModeName") + start + loop + branch(0x99, -len(loop) - 5)
+
+
 def patch_actions(code, setters=None):
     setters = SETTERS if setters is None else setters
     lists, categories = list_labels(), category_labels()
@@ -178,16 +234,30 @@ def movies(raw, name=EXPORT):
             yield export["index"], payload, length, start, count
 
 
+def patch_picker(movie):
+    path = action_tag(movie, (PICKER,))
+    code = movie[path[-1][2]:path[-1][3]]
+    code = prefix_function(code, PICKER, 0x8E, PICKER_LENGTH, PICKER_SHA256S, picker_prefix(picker_labels()))
+    return replace_actions(movie, path, code)
+
+
 def patch_package(raw, setters=None):
-    candidates = list(movies(raw))
+    if setters is None:
+        return rewrite_movie(raw, EXPORT, lambda movie: patch_picker(patch_movie(movie)))
+    return rewrite_movie(raw, EXPORT, lambda movie: patch_movie(movie, setters))
+
+
+def rewrite_movie(raw, name, change):
+    """Package with the one movie of export name replaced by change(movie)."""
+    candidates = list(movies(raw, name))
     if len(candidates) != 1:
-        raise ValueError("expected one v155 Queue tab movie")
+        raise ValueError("expected one v155 %s movie" % name)
     export, payload, length, start, count = candidates[0]
-    updated = patch_movie(payload[start:start + count], setters)
+    updated = change(payload[start:start + count])
     value = struct.pack("<iii", len(updated) + 4, 0, len(updated))
     data = payload[:length] + value + updated + payload[start + count:]
     output = upk_protected.rebuild(raw, {export: data})
-    recovered = list(movies(output))
+    recovered = list(movies(output, name))
     if len(recovered) != 1 or recovered[0][1] != data:
-        raise ValueError("Queue tab movie failed package read-back")
+        raise ValueError("%s movie failed package read-back" % name)
     return output

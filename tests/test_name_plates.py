@@ -1,0 +1,40 @@
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import name_plates  # noqa: E402
+import ui_install  # noqa: E402
+
+try:
+    from PIL import ImageFont
+    ImageFont.truetype("arialbd.ttf", 12)
+    FONT = True
+except Exception:  # noqa: BLE001
+    FONT = False
+
+
+class NamePlates(unittest.TestCase):
+    def setUp(self):
+        self.data = name_plates.table()
+
+    def test_titles_are_short_ascii(self):
+        for card, english in self.data["plates"].items():
+            self.assertTrue(card.isdigit() and english.isascii() and 0 < len(english) <= 24, (card, english))
+        self.assertEqual(self.data["plates"]["11030"], "Brass Emblem")
+        self.assertEqual(self.data["plates"]["11038"], "Eternal Legend")
+
+    def test_package_is_installed(self):
+        files = ui_install.tr.load(ui_install.manifest_path("v155"))["files"]
+        self.assertIn(self.data["package"], files)
+
+    def test_layouts(self):
+        self.assertEqual(name_plates.spec_for(11030, (512, 128), self.data)["box"], [70, 14, 248, 60])
+        self.assertEqual(name_plates.spec_for(10000, (256, 64), self.data)["box"], [31, 6, 140, 31])
+        self.assertEqual(name_plates.spec_for(10243, (256, 64), self.data)["box"][0], 4)
+        self.assertIsNone(name_plates.spec_for(10000, (128, 128), self.data))
+
+
+if __name__ == "__main__":
+    unittest.main()

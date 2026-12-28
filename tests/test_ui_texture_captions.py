@@ -46,7 +46,9 @@ class Dxt1Tests(unittest.TestCase):
 class TableTests(unittest.TestCase):
     def test_banner_entry(self):
         table = captions.table(ROOT)
-        self.assertEqual(captions.paths(ROOT), (REL,))
+        self.assertEqual(set(captions.paths(ROOT)), {REL, "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
+                                                     "CookedPC/UI/TG_LobbyHotUpdate.upk",
+                                                     "CookedPC/UI/TGUI_Movies.upk"})
         spec = table[REL]["MultiPlayerRoom_I530"]
         self.assertEqual((spec["source"], spec["english"]), ("玩家列表", "Player List"))
         l, t, r, b = spec["box"]
@@ -66,11 +68,20 @@ class TableTests(unittest.TestCase):
                         self.assertTrue(0 <= l and r <= spec["size"][0] and 0 <= t and b <= spec["size"][1])
                     else:
                         self.assertTrue(0 < l and r < spec["size"][0] and 0 <= t and b <= spec["size"][1])
-        self.assertEqual(sorted(captions.table(ROOT)[REL]), [*("Background_I" + n for n in "2B5 2B9 2BB 2BD".split()),
+        self.assertEqual(sorted(captions.table(ROOT)[REL]), sorted([*("Background_I" + n for n in "2B5 2B9 2BB 2BD".split()),
                                                              *("ModeGuide_I" + n for n in
                                                                "158 161 163 16C 170 171 174".split()),
                                                              "MultiPlayerRoom_I530", "MultiPlayerRoom_I533",
-                                                             "MultiPlayerRoom_I536", "MultiPlayerRoom_I539"])
+                                                             "MultiPlayerRoom_I536", "MultiPlayerRoom_I539",
+                                                             "Background_New_I1CA",
+                                                             "NewLibrary_I2DC", *("ChannelList_I" + n for n in
+                                                                                  "21E 221 4BD 509".split()),
+                                                             # card badges; the currency headers and the
+                                                             # top-left logo stay as the original (keep-original.json)
+                                                             *("AvatarRoom_I" + n for n in "8D 91C".split()),
+                                                             "AvatarRoom_ICC",
+                                                             # the kit tags on Depot item cards
+                                                             *("Equip_Package%d" % n for n in range(1, 11))]))
 
     def test_ui_install_patches_the_banner_package(self):
         self.assertIn(REL, captions.paths())

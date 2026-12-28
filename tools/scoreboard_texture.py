@@ -171,10 +171,12 @@ def build_textures(data, textures):
     return data
 
 
-def install(game, version, backup_root, apply=True):
+def install(game, version, backup_root, apply=True, progress=None):
     manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
 
     def build(rel, raw):
+        import description_cards
+        import dialogue_boxes
         import match_banners
         import match_hud
 
@@ -190,15 +192,23 @@ def install(game, version, backup_root, apply=True):
         if hud:
             data = match_hud.build_textures(data, hud)
             names += sorted(hud)
-        banners = match_banners.table()
-        if rel in banners["packages"]:
+        banners, dialogs, cards = match_banners.table(), dialogue_boxes.table(), description_cards.table()
+        dialogs = {"packages": set(dialogs["packages"]) | set(cards["packages"]),
+                   "named": {r: dialogs["named"].get(r, []) + cards["named"].get(r, [])
+                             for r in set(dialogs["named"]) | set(cards["named"])},
+                   "boxes": {**dialogs["boxes"], **cards["boxes"]}}
+        if rel in banners["packages"] or rel in dialogs["packages"]:
             report = []
-            data = match_banners.build_package(data, banners["banners"], skip=hud or (), report=report)
-            names += ["mission lines"] + report
+            named = list(banners.get("named", {}).get(rel, ())) + dialogs["named"].get(rel, [])
+            data = match_banners.build_package(data, banners["banners"], skip=hud or (), report=report, named=named,
+                                               words=set(banners.get("words", ())), buttons=banners.get("buttons"),
+                                               dialogs=dialogs["boxes"])
+            names += ["mission lines and dialogue"] + report
         return data, names
 
     if texture.oodle is None:
         import oodle
         texture.oodle = oodle.load(game)  # the game's own Oodle library, for the few Oodle-compressed textures
     return loading_install.install(game, version, backup_root, apply=apply, builder=build,
-                                   check_fonts=False, manifest_file=manifest)
+                                   check_fonts=False, manifest_file=manifest,
+                                   progress=progress)

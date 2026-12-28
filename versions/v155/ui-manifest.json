@@ -195,6 +195,11 @@
       "sha256": "0cfe00e08792d3becb121b9acec22c14f47becb2909244a81072756e1e878a6d",
       "size": 4241574
     },
+    "CookedPC/UI/TG_LobbyHotUpdate.upk": {
+      "edits": 0,
+      "sha256": "3709b389e7b5e08deb396d99fcddd0dfc9464428b51974725839f0fdfb764c19",
+      "size": 931384
+    },
     "CookedPC/UI/TaskSystem.upk": {
       "edits": 255,
       "sha256": "73682af8dbe0af33fd40077d6bdbf90b33c71775fed440cefad092facbe5d243",
@@ -214,6 +219,11 @@
       "edits": 339,
       "sha256": "eca9975908ecae5cd7ea90c4100eec1effbe0134ef080da299a1a32a50ec026a",
       "size": 1560464
+    },
+    "CookedPC/UI/UI_TGAchievement.upk": {
+      "edits": 0,
+      "sha256": "3bd3217d9b5927b138c6d1144c1ad5900111b6b6323e5729f1fabc516b7106db",
+      "size": 52040176
     },
     "CookedPC/UI/WeaponPackSystem.upk": {
       "edits": 10,

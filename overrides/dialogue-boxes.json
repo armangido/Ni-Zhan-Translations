@@ -1,0 +1,3184 @@
+{
+ "about": "Dialogue boxes painted into HUD textures by tools/dialogue_boxes.py with the scoreboard install. boxes: picture hash -> [speaker (\"-\" for none), English].",
+ "packages": [
+  "CookedPC/ATD/UI/ATD33_HUD.upk",
+  "CookedPC/PEP/KZHud.upk",
+  "CookedPC/PVE/AD16_HUD.upk",
+  "CookedPC/PVE/AD17_HUD.upk",
+  "CookedPC/PVE/AD18_HUD.upk",
+  "CookedPC/PVE/AD19_HUD.upk",
+  "CookedPC/PVE/AD21_HUD.upk",
+  "CookedPC/PVE/ADHUD.upk",
+  "CookedPC/PVE/ChallengeHUD.upk"
+ ],
+ "named": {
+  "CookedPC/ATD/UI/ATD33_HUD.upk": [
+   ".ATD33-story1",
+   ".ATD33-story2",
+   ".ATD33-story3",
+   ".ATD33-story4",
+   ".ATD33-story5",
+   ".ATD33-story6",
+   ".ATD33-story7-1",
+   ".ATD33-story7-2"
+  ],
+  "CookedPC/PEP/KZHud.upk": [
+   "Texture.1",
+   "Texture.10",
+   "Texture.11",
+   "Texture.12",
+   "Texture.13",
+   "Texture.14",
+   "Texture.15",
+   "Texture.16",
+   "Texture.17",
+   "Texture.18",
+   "Texture.19",
+   "Texture.2",
+   "Texture.20",
+   "Texture.21",
+   "Texture.22",
+   "Texture.23",
+   "Texture.24",
+   "Texture.25",
+   "Texture.26",
+   "Texture.27",
+   "Texture.28",
+   "Texture.29",
+   "Texture.3",
+   "Texture.30",
+   "Texture.31",
+   "Texture.32",
+   "Texture.33",
+   "Texture.34",
+   "Texture.35",
+   "Texture.36",
+   "Texture.37",
+   "Texture.4",
+   "Texture.5",
+   "Texture.6",
+   "Texture.7",
+   "Texture.8",
+   "Texture.9"
+  ],
+  "CookedPC/PVE/ADHUD.upk": [
+   "AD11.1",
+   "AD11.2",
+   "AD11.3",
+   "AD11.4",
+   "AD11.5",
+   "AD11.6",
+   "AD11.7",
+   "AD11.8",
+   "A.1",
+   "A.10",
+   "A.11",
+   "A.12",
+   "A.13",
+   "A.14",
+   "A.15",
+   "A.16",
+   "A.17",
+   "A.18",
+   "A.19",
+   "A.2",
+   "A.20",
+   "A.3",
+   "A.4",
+   "A.5",
+   "A.6",
+   "A.7",
+   "A.8",
+   "A.9",
+   "B.1",
+   "B.10",
+   "B.11",
+   "B.12",
+   "B.13",
+   "B.14",
+   "B.15",
+   "B.16",
+   "B.17",
+   "B.18",
+   "B.19",
+   "B.2",
+   "B.20",
+   "B.21",
+   "B.22",
+   "B.3",
+   "B.4",
+   "B.5",
+   "B.6",
+   "B.7",
+   "B.8",
+   "B.9",
+   "C.1",
+   "C.10",
+   "C.11",
+   "C.12",
+   "C.13",
+   "C.14",
+   "C.2",
+   "C.3",
+   "C.4",
+   "C.5",
+   "C.6",
+   "C.7",
+   "C.8",
+   "C.9",
+   "D.1",
+   "D.2",
+   "D.3",
+   "D.4",
+   "D.5",
+   "D.6",
+   "D.7",
+   "D.8",
+   "D.9",
+   "AD13.Hell_F_01",
+   "hell.1",
+   "AD13.Hell_F_02",
+   "hell.2",
+   "AD13.Hell_F_03",
+   "hell.3",
+   "AD13.Hell_F_04",
+   "hell.4",
+   "AD13.Hell_F_05",
+   "hell.5",
+   "All.1",
+   "All.10",
+   "All.11",
+   "All.12",
+   "All.13",
+   "All.14",
+   "All.15",
+   "All.16",
+   "All.17",
+   "All.18",
+   "All.19",
+   "All.2",
+   "All.20",
+   "All.21",
+   "All.22",
+   "All.23",
+   "All.24",
+   "All.25",
+   "All.26",
+   "All.27",
+   "All.28",
+   "All.29",
+   "All.3",
+   "All.30",
+   "All.31",
+   "All.32",
+   "All.33",
+   "All.34",
+   "All.35",
+   "All.36",
+   "All.37",
+   "All.38",
+   "All.39",
+   "All.4",
+   "All.40",
+   "All.41",
+   "All.42",
+   "All.43",
+   "All.5",
+   "All.6",
+   "All.7",
+   "All.8",
+   "All.9",
+   "E.1",
+   "Hero.1",
+   "Hero.2",
+   "Hero.3",
+   "Novice.ADNovice_1",
+   "Novice.ADNovice_2",
+   "Novice.ADNovice_3",
+   "Novice.ADNovice_4",
+   "Novice.ADNovice_5",
+   "Novice.ADNovice_6",
+   "Novice.ADNovice_7",
+   "Novice.ADNovice_8",
+   "Novice.ADNovice_9"
+  ]
+ },
+ "boxes": {
+  "88aa5d0314": [
+   "Xinyu",
+   "Scans show the base entrance is inside the building ahead. Stay alert."
+  ],
+  "448b1b5bb8": [
+   "Xinyu",
+   "We're deep inside the base now. Stay alert."
+  ],
+  "5ed139182e": [
+   "Xinyu",
+   "The maps show we're about to pass the base's underground transport tunnel. A company convoy is here. Take them out."
+  ],
+  "2ed2826f54": [
+   "Xinyu",
+   "The lift at the end of the tunnel is the closest way into the control center. Everyone move now, don't keep me waiting."
+  ],
+  "952ef19aae": [
+   "Q",
+   "Wow, look at these drones. I keep saying we should build stuff like this too."
+  ],
+  "652bfd7b6b": [
+   "Xinyu",
+   "Shut up, Q. No chatter on the combat channel."
+  ],
+  "cabe378018": [
+   "Q",
+   "Oh. Y... yes, ma'am."
+  ],
+  "15a4fde395": [
+   "Xinyu",
+   "Backlight Squad, this is the base's control center. Watch those drones. If one moves, blow it apart."
+  ],
+  "12d6c0bc78": [
+   "Xinyu",
+   "Backlight Squad, get into the control center system now. Q, download the data as soon as it connects."
+  ],
+  "84d0e106be": [
+   "Xinyu",
+   "Backlight Squad, destroy those drones and be sure to protect the data."
+  ],
+  "1fc84c4201": [
+   "Xinyu",
+   "That scrap metal has finally gone quiet. Let's get out before their friends arrive."
+  ],
+  "4c2b23af80": [
+   "Xinyu",
+   "Ahead is the lift into the base. Kill these guards, we must get inside fast. Q, access the lift controls."
+  ],
+  "e1213db370": [
+   "Q",
+   "Hey, can you bring me back some drone parts? I'd be really grateful, bye."
+  ],
+  "ed8cec1012": [
+   "Xinyu",
+   "Quick, into the lift. Scans show more drones on the way."
+  ],
+  "cdfef8a7b0": [
+   "Xinyu",
+   "Backlight Squad, urgent orders from HQ: we can't pull out yet, there's a new mission."
+  ],
+  "5c93dfd351": [
+   "Xinyu",
+   "HQ intel says a huge weapons production line is hidden deep in the base. We must destroy it before we leave."
+  ],
+  "3c36cee5a8": [
+   "Xinyu",
+   "This looks like the place. None of these things can get out. Backlight Squad, hook up to the console. Q will rewrite their system and start self-destruct."
+  ],
+  "e8e3b67208": [
+   "Xinyu",
+   "Yes, this is it."
+  ],
+  "b40bae4fd5": [
+   "Xinyu",
+   "We're in the system. Q, upload the self-destruct program."
+  ],
+  "288b8ce2af": [
+   "Q",
+   "Uploading..."
+  ],
+  "b5446e227e": [
+   "Xinyu",
+   "How much longer?"
+  ],
+  "118cd54022": [
+   "Q",
+   "Er, the upload should finish within 3 minutes."
+  ],
+  "abe75c538d": [
+   "Q",
+   "Yes, Xin... oh, no, ma'am."
+  ],
+  "11c64798d7": [
+   "Xinyu",
+   "Good. Backlight Squad, make sure the upload isn't interrupted. Watch those mech guards."
+  ],
+  "ac85208167": [
+   "Q",
+   "1 more minute until the upload is done."
+  ],
+  "b9fd08f14b": [
+   "Xinyu",
+   "10 seconds left, hold on."
+  ],
+  "6a2b8d9a45": [
+   "Xinyu",
+   "Well done, self-destruct has started. Backlight Squad, pull out now."
+  ],
+  "ad151b9ff9": [
+   "Xinyu",
+   "The gun by the console can kill these guards. Damn it, either run or take them down. Move!"
+  ],
+  "18bdbdeea5": [
+   "Xinyu",
+   "Not bad. HQ has a truck waiting at the rally point. See you at base, out."
+  ],
+  "7cc579f410": [
+   "Xinyu",
+   "Backlight Squad, respond. We just got your image by satellite. We have no data on that damned \"thing\". Be extra careful and come back alive."
+  ],
+  "572c25fd70": [
+   "Xinyu",
+   "God doesn't seem to like you. Scans and cracked files show this monster is the company's latest experiment, and their research goes much further..."
+  ],
+  "e3af90f53c": [
+   "Xinyu",
+   "Q, scan this area now."
+  ],
+  "b091ee4ad5": [
+   "Q",
+   "Scans show this is one of their data centers. Getting ready to connect."
+  ],
+  "fe4a701623": [
+   "Q",
+   "Wait, my link's been cut, that's impossible... ah, let me try again. Commander, there's an ambush below."
+  ],
+  "6c99a3fc42": [
+   "Xinyu",
+   "Backlight Squad, get ready for the enemy. Don't let me down."
+  ],
+  "8a3171e0ec": [
+   "Xinyu",
+   "Finish off the rest of them."
+  ],
+  "0e7edb75c3": [
+   "Xinyu",
+   "Files show the company has been running cyborg experiments here, and those guards are the result. Backlight Squad, get to the control center for more data."
+  ],
+  "9e36d307b4": [
+   "Xinyu",
+   "Beta Flight lost contact while patrolling here. Ordinary zombies can't threaten them. Search the area and find out why they vanished."
+  ],
+  "98c04036d8": [
+   "Xinyu",
+   "So Compny has a research base here too. Besides the Jade serum, they've got other plots."
+  ],
+  "528634953e": [
+   "Xinyu",
+   "This is a database. Follow it this way and we may find their research center."
+  ],
+  "9545d2402b": [
+   "Xinyu",
+   "Did you notice? Besides good gear, these soldiers are frighteningly strong. It may be tied to their research."
+  ],
+  "ff95ccf5f0": [
+   "Xinyu",
+   "Damn! Cracking this gate takes 3 minutes. Keep the area safe!"
+  ],
+  "e03ac95851": [
+   "Xinyu",
+   "The plants in these pods are terrifyingly big. Compny's research may involve plants!"
+  ],
+  "49d37688ad": [
+   "Xinyu",
+   "The research center is ahead. Beat the mech and take control."
+  ],
+  "9b8bd5f374": [
+   "Shirley Yang",
+   "We've reached the ancient city of Xiye. Let's rest here."
+  ],
+  "94974aea4b": [
+   "Captain Hu",
+   "Fatty, take a few people and scout ahead."
+  ],
+  "7ff975a42b": [
+   "Fatty Wang",
+   "Me again! Fine, you, and you too, follow me!"
+  ],
+  "698b5fc2dc": [
+   "Fatty Wang",
+   "Great, there's water. Everyone fill up your water bags."
+  ],
+  "dedeb73962": [
+   "Fatty Wang",
+   "Ah... why are there so many giant ants?"
+  ],
+  "1f652e8cae": [
+   "Shirley Yang",
+   "These are desert army ants. Walk a bit slow and they'll strip you to the bones."
+  ],
+  "02b22bd877": [
+   "Shirley Yang",
+   "That ant queen is huge! Get the leader first, shoot it down."
+  ],
+  "cd791f51c1": [
+   "Shirley Yang",
+   "The white camel is the desert's most magical spirit. Follow it and we'll get out of this black sandstorm."
+  ],
+  "a007b15ae5": [
+   "Fatty Wang",
+   "Phew, we got our lives back."
+  ],
+  "2d86338dad": [
+   "Shirley Yang",
+   "God, is this Mount Zaklaman?"
+  ],
+  "6a405b50de": [
+   "Captain Hu",
+   "This valley is very strange, no place to linger. We must get out fast!"
+  ],
+  "5086205d76": [
+   "Captain Hu",
+   "That snake looks deadly. One bite and the venom will run through your blood in moments. Certain death!"
+  ],
+  "02ba39fe58": [
+   "Captain Hu",
+   "Focus fire on the black growth on the snake's head!"
+  ],
+  "c8204de1e0": [
+   "Shirley Yang",
+   "The black water in that growth is poison. Everyone up the slope!"
+  ],
+  "5136eeddf0": [
+   "Fatty Wang",
+   "Ah! These imperialist black snakes are out to get me. The more we kill, the more there are. Run!"
+  ],
+  "13628b58a5": [
+   "Captain Hu",
+   "Everyone split up and meet outside the valley!"
+  ],
+  "e75f18294c": [
+   "Captain Hu",
+   "This must be the ancient city of Jingjue. From my feng shui lore, I'd say the palace is underground."
+  ],
+  "6322af22df": [
+   "Captain Hu",
+   "Strange. From their clothes, these look like Jingjue sacrifices."
+  ],
+  "4b052879be": [
+   "Fatty Wang",
+   "What the hell! Still alive after a thousand years? Then let Grandpa Fatty send you to hell!"
+  ],
+  "50975517c5": [
+   "Fatty Wang",
+   "Huh? Look, this thing fits my jade pendant! The big eyeball is mine. Fight me for it and you'll be sorry. This is real treasure, Hu. We're rich!"
+  ],
+  "8759ed3814": [
+   "Shirley Yang",
+   "What's the rush, Fatty? Let me look. I'll give it back when I'm done!"
+  ],
+  "139efd78ba": [
+   "Captain Hu",
+   "Hey, you two stop fighting over it!"
+  ],
+  "7d364d9154": [
+   "Shirley Yang",
+   "Ah, damn you, Fatty, you cut my finger!"
+  ],
+  "a42db8e4c7": [
+   "Fatty Wang",
+   "There's nothing at all in this hellhole, just that leaning black tower."
+  ],
+  "e7758f6b11": [
+   "Shirley Yang",
+   "Too much sand in the city. Let's climb the black tower and look for the palace entrance from up high."
+  ],
+  "adbdf6473a": [
+   "Fatty Wang",
+   "Then quit talking and move. I'll lead the way!"
+  ],
+  "96020f9292": [
+   "Fatty Wang",
+   "Hey, Hu, quick! Over here, I've found a great treasure!"
+  ],
+  "028ad37c85": [
+   "Shirley Yang",
+   "Don't touch things... something's not right here!"
+  ],
+  "ab922f5d16": [
+   "Captain Hu",
+   "Oh no! The ghost blew out the light! Watch out, everyone!"
+  ],
+  "0947f16fdc": [
+   "Fatty Wang",
+   "This... this is the black tower? It's damn tall!"
+  ],
+  "9a94b78922": [
+   "Shirley Yang",
+   "Look over there, I think there's a figure in the sand!"
+  ],
+  "0145fbf31e": [
+   "Fatty Wang",
+   "There you are! Good thing Grandpa Fatty had this flare!"
+  ],
+  "dc8beffe55": [
+   "Captain Hu",
+   "I'll try the Sixteen Yin-Yang secret chants, but I need you all to guard me. Winding serpent, sudden south and north, seek the dragon a thousand miles, left and right, five steps with the sun, one with the shade..."
+  ],
+  "42f3568321": [
+   "Fatty Wang",
+   "Nice one, Hu! You've got my respect!"
+  ],
+  "17b04ac1c3": [
+   "Shirley Yang",
+   "Close one, we're finally out! But from our bearing we've drifted far from the center of Jingjue."
+  ],
+  "59d56c0e42": [
+   "Captain Hu",
+   "With the black tower as a landmark we won't get lost. Keep moving."
+  ],
+  "0e6234dec2": [
+   "Fatty Wang",
+   "Building the motherland can't wait. I'll go down first!"
+  ],
+  "8452fead12": [
+   "Fatty Wang",
+   "Ah, this wind cuts my face like little knives. My handsome face!"
+  ],
+  "63290ef38f": [
+   "Captain Hu",
+   "Don't underrate this gale. It can knock down even someone your weight. Take cover!"
+  ],
+  "d1a2706426": [
+   "Captain Hu",
+   "This should be the entrance to the sky-brick passage the book records."
+  ],
+  "a35c4f81ec": [
+   "Fatty Wang",
+   "Sky-brick passage? They say it's full of treasure! You take a break, I'll knock a hole in the door!"
+  ],
+  "8f616658b3": [
+   "Shirley Yang",
+   "No! These are remains of an ancient civilization. Breaking even one brick is a crime. Hu, can you open this door?"
+  ],
+  "09bbb986be": [
+   "Shirley Yang",
+   "Listen, is that running water?"
+  ],
+  "875ae3e86c": [
+   "Fatty Wang",
+   "Hu! You and your jinxing mouth! Aaah!"
+  ],
+  "b063e8900f": [
+   "Shirley Yang",
+   "The palace's stone door was blasted, so someone's been here. This gate is so heavy and so deep, it's likely where the Queen of Jingjue rests."
+  ],
+  "b386a96b8c": [
+   "Captain Hu",
+   "Then we blow the door first. Demolition girl, set the detonators. Everyone back to safety on the bridge!"
+  ],
+  "365d2241b4": [
+   "Shirley Yang",
+   "So this is the Ghost Cave! The Queen's coffin may be below. After her burial they destroyed the way in so no one could disturb her."
+  ],
+  "30541991c8": [
+   "Fatty Wang",
+   "Wow! So much treasure, we're rich..."
+  ],
+  "a80b5e2335": [
+   "Captain Hu",
+   "You talk rubbish! Didn't we agree not to touch anything here?"
+  ],
+  "15163d02e4": [
+   "Fatty Wang",
+   "So weird. My hand wouldn't obey me. I kept telling it not to move, but I couldn't control it."
+  ],
+  "3a29188401": [
+   "Shirley Yang",
+   "This wood... it's the sacred tree of Kunlun! A body kept in it never decays. Look, there's a strange flower on the coffin."
+  ],
+  "37d6ac86c8": [
+   "Captain Hu",
+   "Follow the sound of water. Maybe we'll find a way out."
+  ],
+  "db814fc1ca": [
+   "Fatty Wang",
+   "Water at last, I was dying of thirst."
+  ],
+  "06dd09ad75": [
+   "Captain Hu",
+   "There are fish in this lake, so the water's live. Let's rest. Huh, something moved? Watch out!"
+  ],
+  "eb1428d9d5": [
+   "Fatty Wang",
+   "Damn it, can't I get one decent drink of water!"
+  ],
+  "b57f57a5af": [
+   "Captain Hu",
+   "This must be where Jingjue held prisoners. Now it's a rats' nest."
+  ],
+  "fcc20b0cf4": [
+   "Fatty Wang",
+   "What is this place, Hu? Let's look for treasure we can take home, hehe."
+  ],
+  "0b07f818eb": [
+   "Captain Hu",
+   "Is this the legendary Red Hou? Is this tomb its lair? No choice, grab your weapons! Huh, where's our black donkey hoof?"
+  ],
+  "132657389a": [
+   "Captain Hu",
+   "Damn, this thing is tough. Fatty, hit it hard again, aim for the head this time."
+  ],
+  "9a70289493": [
+   "Yixuan",
+   "Wow, there's a whole world inside the black tower, how grand! I wonder if the Ghost Cave tribe's secrets are hidden here."
+  ],
+  "22c12aa245": [
+   "Yixuan",
+   "Oh no, this array seems to have trapped us. Stay on guard!"
+  ],
+  "5b8ce0d003": [
+   "Yixuan",
+   "Look at those bats, their faces are like pigs."
+  ],
+  "511f6baef6": [
+   "Yixuan",
+   "Watch out, they're flying this way!"
+  ],
+  "4acf7b3e5b": [
+   "Yixuan",
+   "What a fine statue! But it looks unfinished, as if the maker left in a hurry. What happened?"
+  ],
+  "9b7d58d56f": [
+   "Yixuan",
+   "That was close. Resupply fast, another hard fight is coming."
+  ],
+  "697449e20a": [
+   "Yixuan",
+   "This is the tower's sixth floor. Our arrival has drawn many Ghost Cave people. Watch out!"
+  ],
+  "044a2f9754": [
+   "Yixuan",
+   "That sound... from the top of the tower?! The Ghost Cave people are attacking again!"
+  ],
+  "868d634c94": [
+   "Fatty Wang",
+   "Hu, Hu, Hu..."
+  ],
+  "7c27482557": [
+   "Captain Hu",
+   "Fatty, come look outside with me. Yingzi, you stay here."
+  ],
+  "9c3f954bfe": [
+   "Fatty Wang",
+   "Damn, finally killed all those monsters."
+  ],
+  "5397bc1b41": [
+   "Captain Hu",
+   "The notes say a Japanese squad once lived here. They got lost in the mountains and all died here."
+  ],
+  "7b537a3495": [
+   "Yingzi",
+   "This lake is odd, something seems to be swimming in it."
+  ],
+  "ac7f48cc02": [
+   "Captain Hu",
+   "Trouble. These salamanders are lurking underwater. Be careful."
+  ],
+  "e5e444c275": [
+   "Fatty Wang",
+   "Ashore at last, Grandpa Fatty's worn out."
+  ],
+  "79c66d2660": [
+   "Captain Hu",
+   "Past these caves should be Wild Man Gully. One more push."
+  ],
+  "5ccf7c99c9": [
+   "Captain Hu",
+   "This is it. Fatty, work fast."
+  ],
+  "7789eb80b5": [
+   "Fatty Wang",
+   "Watch Grandpa Fatty."
+  ],
+  "02be01f11b": [
+   "Fatty Wang",
+   "Hu, I've dug up a damn monster, run!"
+  ],
+  "5089d6e09d": [
+   "Yingzi",
+   "Brother Hu, are you OK? You were in a cold sweat."
+  ],
+  "ceab951ab8": [
+   "Captain Hu",
+   "Monster my foot. It looks like the giant salamander from Kunlun, but how is it so big? Weapons out."
+  ],
+  "10ee2a7406": [
+   "Fatty Wang",
+   "Right, Hu, you nearly wet yourself. Dreaming of a big zombie?"
+  ],
+  "cc43245fe0": [
+   "Captain Hu",
+   "Cut the talk. We must reach Wild Man Gully before dark."
+  ],
+  "625b21e64f": [
+   "Yingzi",
+   "Brother Hu, there's a house ahead."
+  ],
+  "b2e42723a3": [
+   "Captain Hu",
+   "A house this deep in the old forest? From the traces, someone once lived here..."
+  ],
+  "fbc2e17331": [
+   "Fatty Wang",
+   "Who cares, let's go in and look, hehe. Might be gold and silver inside!"
+  ],
+  "f7deb09447": [
+   "Captain Hu",
+   "Wait, Fatty..."
+  ],
+  "1e563175e0": [
+   "Yingzi",
+   "Brother Hu, trouble, there are lots of monsters outside."
+  ],
+  "9d118c2197": [
+   "Captain Hu",
+   "My first tomb raid and this happens... This looks like an abandoned military base. A generator would power the lights."
+  ],
+  "3789383c4b": [
+   "Fatty Wang",
+   "Ha, I'm rich!"
+  ],
+  "a9909f5d3c": [
+   "Yingzi",
+   "A child! Like the white shape just now... how can that be?"
+  ],
+  "cd42b6b09d": [
+   "Captain Hu",
+   "These two children must have been buried alive with the tomb's owner."
+  ],
+  "594302ac30": [
+   "Yingzi",
+   "Poor things. Brother Hu, let's take them out and bury them."
+  ],
+  "1138c6e762": [
+   "Fatty Wang",
+   "Agreed. They've stood guard a thousand years, time to rest."
+  ],
+  "83d953feca": [
+   "Captain Hu",
+   "Oh no!"
+  ],
+  "5ca1d49b9d": [
+   "Captain Hu",
+   "The corpse air is too thick. We must get out before the oxygen runs out. Start the lift beside us!"
+  ],
+  "d1cf9cba6f": [
+   "Captain Hu",
+   "The exit should be ahead. Keep up."
+  ],
+  "245571c52a": [
+   "Yingzi",
+   "All the paths are sealed. Can't we get out?"
+  ],
+  "ba797d439b": [
+   "Captain Hu",
+   "There should be a heavy armory nearby. Maybe we can get a cannon and blast a way out."
+  ],
+  "46f0b875c3": [
+   "Captain Hu",
+   "This place is a maze. The nearest exit... we'll need that mine cart to get through the tunnel."
+  ],
+  "2f8a3e3a22": [
+   "Yingzi",
+   "There is a way out behind here!"
+  ],
+  "26697be73e": [
+   "Fatty Wang",
+   "Follow Grandpa Fatty!"
+  ],
+  "39a4c99820": [
+   "Fatty Wang",
+   "Ouch!"
+  ],
+  "af5f162767": [
+   "Captain Hu",
+   "Keep up, everyone, don't get separated."
+  ],
+  "f0983e4f12": [
+   "Yingzi",
+   "Brother Hu, I think... I saw a white shape go past over there!"
+  ],
+  "9aaa92b62d": [
+   "Yingzi",
+   "We go down from here."
+  ],
+  "54afc0fe01": [
+   "Fatty Wang",
+   "Mama, look up!"
+  ],
+  "c2c1f5977b": [
+   "Fatty Wang",
+   "Sis, this time I saw it too, the white shape... went that way!"
+  ],
+  "1cd57d642b": [
+   "Yingzi",
+   "That thing looks like a child, and it's creepy. Following it could be good or bad."
+  ],
+  "946dcaa9b2": [
+   "Captain Hu",
+   "This airtight door looks like the only way out, but there's likely poison gas. Put on gas masks first."
+  ],
+  "aa1ac802de": [
+   "Fatty Wang",
+   "Oof, Grandpa landed right on his backside."
+  ],
+  "27da4d6e12": [
+   "Yingzi",
+   "I hear something around us. Ah! Zombies!"
+  ],
+  "235715cc5c": [
+   "Captain Hu",
+   "Careful, everyone. That blast woke a lot of zombies and they're closing in."
+  ],
+  "0b2ce40516": [
+   "Yingzi",
+   "I never thought there was such a big space behind this wall."
+  ],
+  "259de544f0": [
+   "Captain Hu",
+   "This must be a burial chamber for the owner's companions. A fierce warrior in life, buried with his realm in death."
+  ],
+  "05f7aecf10": [
+   "Fatty Wang",
+   "All of this is the sweat of working people. Rotten feudal thinking, right, Hu?"
+  ],
+  "a6cdb561b3": [
+   "Yingzi",
+   "Is everyone OK?"
+  ],
+  "61eae4e83f": [
+   "Captain Hu",
+   "Come here, there's a path."
+  ],
+  "0a45fd9123": [
+   "Yingzi",
+   "Brother Hu, quick, we... seem to be back where we started."
+  ],
+  "e367406955": [
+   "Captain Hu",
+   "Hm, looks like we've gone in a circle."
+  ],
+  "aaff38a458": [
+   "Fatty Wang",
+   "What rotten luck. We've barely done anything and the owner's telling us to leave."
+  ],
+  "054db69b7e": [
+   "Yingzi",
+   "Listen, it's hollow behind here. It may be a way out."
+  ],
+  "37b738266b": [
+   "Captain Hu",
+   "The bolt is jammed. Only explosives will get us through."
+  ],
+  "0a5b0a75d5": [
+   "Fatty Wang",
+   "That's Grandpa Fatty's specialty. Captain Hu, just watch."
+  ],
+  "6bd7f6c2d6": [
+   "Fatty Wang",
+   "Out at last. I hope this tomb passage leads to the exit."
+  ],
+  "ddd7f80c6e": [
+   "Yingzi",
+   "Look, the chamber walls are covered in splendid colored murals."
+  ],
+  "a8a93e77a9": [
+   "Captain Hu",
+   "No exit here, just another chamber, or a shared grave. The murals tell the owner's life."
+  ],
+  "f8e7804c76": [
+   "Fatty Wang",
+   "The candle! Oh no, the ghost blew out the light."
+  ],
+  "a358832eef": [
+   "Prince",
+   "Nearly a thousand years I've waited for rebirth. Seize them at once."
+  ],
+  "641c852792": [
+   "Captain Hu",
+   "We've fallen into the painting's illusion. Take the leader: capture this prince and we may get out."
+  ],
+  "e4dc566093": [
+   "Consort",
+   "Ah, fresh lives, my rebirth! Bring me these foreigners."
+  ],
+  "19971f5dc6": [
+   "Fatty Wang",
+   "Now it's the princess consort. Don't blame me for bullying a woman."
+  ],
+  "dd14c8252d": [
+   "Yingzi",
+   "It feels even stranger here. Careful, we must get out of this illusion."
+  ],
+  "9508289b39": [
+   "Olivia",
+   "So there's a secret room here. Who knows where it leads. All squads stay alert."
+  ],
+  "8c2be93c22": [
+   "Olivia",
+   "It's a demon altar. Be very careful, what it summons is no joke!"
+  ],
+  "4abfeeb3e3": [
+   "Olivia",
+   "This place is huge... Someone so eminent working with Compny... how sad!"
+  ],
+  "4873e3d197": [
+   "Olivia",
+   "Watch the bats overhead!"
+  ],
+  "c026607626": [
+   "Olivia",
+   "These monsters don't mean to let us pass easily..."
+  ],
+  "ac69bbd2ad": [
+   "Black Knight",
+   "Warning! Intruders!"
+  ],
+  "a945333ab6": [
+   "Olivia",
+   "This must be the castle entrance. The fog is thick, advance with care."
+  ],
+  "cd028ffa7c": [
+   "Olivia",
+   "There's more and more fire on the ground!"
+  ],
+  "b8f13747ae": [
+   "Olivia",
+   "The castle is close. Enemy defenses should be tighter."
+  ],
+  "4ccb6079c8": [
+   "Olivia",
+   "There are laser guards on the bridge. Cross with care."
+  ],
+  "5793f49675": [
+   "Olivia",
+   "The fire on the bridge is too heavy. It looks hard to cross..."
+  ],
+  "5ae5301ac0": [
+   "Olivia",
+   "If we destroy a few statue guards it'll be much easier!"
+  ],
+  "f267aaf4e9": [
+   "Olivia",
+   "The castle gate looks solid. We'll have to blow it open."
+  ],
+  "9e3cd55eae": [
+   "Olivia",
+   "We're about to enter the castle. Be careful!"
+  ],
+  "4ab51bc190": [
+   "Olivia",
+   "They say Count D's ancestors built this castle."
+  ],
+  "e06e49f759": [
+   "Olivia",
+   "A secret society keen on summoning demons once held cruel rites here."
+  ],
+  "d8db94a4d0": [
+   "Olivia",
+   "From the report we got in Paris, Compny has deep ties with this society."
+  ],
+  "f9c9fec42d": [
+   "Olivia",
+   "Take these, they may be useful."
+  ],
+  "10fe7090a9": [
+   "Olivia",
+   "Mutants? Advance carefully!"
+  ],
+  "5721144701": [
+   "Olivia",
+   "These conveyors and saw blades... what are they for?"
+  ],
+  "a32d87fa8c": [
+   "Olivia",
+   "Saw blades block the road. Blow them up with C4."
+  ],
+  "af36c9e6ba": [
+   "Olivia",
+   "Is this... a werewolf? Why so many stitches on its body?"
+  ],
+  "cf6a4aaad2": [
+   "Olivia",
+   "They're really tough..."
+  ],
+  "be21024975": [
+   "Olivia",
+   "Our voice channel's been hacked again... Let's try what she says."
+  ],
+  "ec3c643caf": [
+   "Olivia",
+   "So many test drugs and sickbeds here. It must be linked to the werewolves."
+  ],
+  "79b9d86cb4": [
+   "Olivia",
+   "The drugs left on the floor look dangerous. Try burning them away."
+  ],
+  "917e4f9f5a": [
+   "Olivia",
+   "Is this... a werewolf? Tough to fight..."
+  ],
+  "953018c7d8": [
+   "Olivia",
+   "Our voice channel's been hacked again... Let's try what she says."
+  ],
+  "aad62a55db": [
+   "Olivia",
+   "Oh no! This garden maze won't be so easy to get through."
+  ],
+  "3622295146": [
+   "Olivia",
+   "This hidden passage is very different from outside. Stay alert."
+  ],
+  "b0d02acb3c": [
+   "Olivia",
+   "Watch the ice traps on the floor. Try clearing them with fire."
+  ],
+  "161c91ac5e": [
+   "Olivia",
+   "So many cryo pods in the castle. The missing locals must be linked to this. We came too late, they're already gone."
+  ],
+  "9bb0245c87": [
+   "Olivia",
+   "Blow open the gate ahead and keep digging."
+  ],
+  "753a040afb": [
+   "Olivia",
+   "Another hidden passage. This place has plenty of secrets..."
+  ],
+  "99150fa0b7": [
+   "Olivia",
+   "We've reached the last area of the castle. Count D can't be far."
+  ],
+  "5132daf2c5": [
+   "Olivia",
+   "It's so hot here. Does Count D want to roast visitors?"
+  ],
+  "edbd2b9935": [
+   "Olivia",
+   "These black knights cover their cores with shields. Freeze them between attacks!"
+  ],
+  "7aebcbe595": [
+   "Olivia",
+   "The man beside Count D... is that a young Dr. Z?"
+  ],
+  "a2b1b5c9ea": [
+   "Olivia",
+   "They say Count D was vital to Dr. Z creating the Jade serum, but later they became bitter enemies..."
+  ],
+  "96749d3d48": [
+   "Olivia",
+   "The central device still seems to be running... Destroying it may get us through!"
+  ],
+  "b287df20c0": [
+   "Olivia",
+   "Black knights guard the devices in the corners. They must be the key, destroy them!"
+  ],
+  "da664345f1": [
+   "Olivia",
+   "If the lava from both sides spreads here we're dead. I wish we could plug its outlets!"
+  ],
+  "0c8631b123": [
+   "Olivia",
+   "Close one!"
+  ],
+  "5c87ac8b5e": [
+   "Olivia",
+   "Red moon... the report from Sakura Valley... a coincidence?"
+  ],
+  "7ea5bb2cf1": [
+   "Olivia",
+   "This black knight doesn't look easy to beat..."
+  ],
+  "5897bf2755": [
+   "Olivia",
+   "Who is it? Someone hacked our comms!"
+  ],
+  "ac42a244cf": [
+   "Olivia",
+   "At this point all we can do is try what she says."
+  ],
+  "75809d3e1e": [
+   "Olivia",
+   "These thorns are tough. If only we could burn them."
+  ],
+  "ee57874b8b": [
+   "Olivia",
+   "The exit at last. If the garden is this big, how big is the castle?"
+  ],
+  "ec7ccf642d": [
+   "Count D",
+   "Rats in my castle, this is where you die!"
+  ],
+  "28ddeb5139": [
+   "Mystery Heroine",
+   "Once the hot cores in their chests cool down, they turn sluggish. Use that!"
+  ],
+  "a3871ba84d": [
+   "Mystery Heroine",
+   "Werewolves fear fire. Set them alight with fire weapons and they die more easily."
+  ],
+  "4f88fee12f": [
+   "Mystery Heroine",
+   "I've done what I came for. Good luck on this red moon night!"
+  ],
+  "f6e6b50266": [
+   "Winnie",
+   "Soldier, you have only thirty minutes for this mission. Watch the clock!"
+  ],
+  "7c10cab23a": [
+   "Winnie",
+   "You were hurt. Heal at the health point beside you."
+  ],
+  "806661c0c8": [
+   "Winnie",
+   "There's an ammo point ahead. You're low, restock."
+  ],
+  "6ce8d10066": [
+   "Winnie",
+   "Move out and kill those zombies!"
+  ],
+  "4f1d525a06": [
+   "Winnie",
+   "What luck, the gun on the floor suits this mission better than yours. Grab it."
+  ],
+  "96a8cce60e": [
+   "Winnie",
+   "You've earned enough money. Upgrade attack at the shop beside you. It's very important!"
+  ],
+  "f45d3d8227": [
+   "Winnie",
+   "With more attack, don't you feel far more effective?"
+  ],
+  "4df0d6608a": [
+   "Winnie",
+   "You're about to fight the enemy leader. Get ready and give it everything!"
+  ],
+  "35ff164aa0": [
+   "Winnie",
+   "Watch the red zones. Get clear before the Ghost Warrior casts!"
+  ],
+  "4e4007ef39": [
+   "Demonized Anna",
+   "This wall... will one day be rebuilt... with your bones and blood!"
+  ],
+  "08601c4369": [
+   "Anna, in life",
+   "I'm so afraid... (sobbing) Let me out of here...!"
+  ],
+  "01f84d7934": [
+   "Demonized Anna",
+   "Look at you... your tears can't even harden into a decent weapon."
+  ],
+  "753b6c4781": [
+   "Anna, in life",
+   "No... I'm just so scared. I want to leave. Why are they doing this to me...?"
+  ],
+  "5af6f35004": [
+   "Demonized Anna",
+   "It was your weakness that walled you in! Now give me your pain... Only hatred can forge our rebirth!"
+  ],
+  "92f48defb0": [
+   "Anna, in life",
+   "Then... take it all... along with my despair..."
+  ],
+  "8439f05781": [
+   "Demonized Anna",
+   "Ugh... these fragments... are... what I had long forgotten... I thought this body held nothing but hatred... yet once there was a pure 'me'..."
+  ],
+  "58cdc77e82": [
+   "Demonized Anna",
+   "Are their sins worth my eternal grudge? What binds me, that wall... or what I refuse to let go...? Enough... this endless feast of revenge... ends here today. But I... still cannot forgive."
+  ],
+  "c1de2a528c": [
+   "Clem",
+   "We're near the target. There seem to be many infected. Search the area carefully."
+  ],
+  "51455594a2": [
+   "Clem",
+   "He must be infected. Watch the device on his hand!"
+  ],
+  "d9c9e0736f": [
+   "Clem",
+   "A grand festival seems to have been held here. What were they celebrating?"
+  ],
+  "db4ad9a4a3": [
+   "Clem",
+   "The scattered talismans seem linked to some shrine."
+  ],
+  "6277fdecfa": [
+   "Clem",
+   "Lanterns are vital to festivals. Lighting them may recreate the scene and reveal more."
+  ],
+  "37f9aa5d5e": [
+   "Clem",
+   "Oh no, enemies! Protect the lanterns!"
+  ],
+  "8c4bcbcc72": [
+   "Clem",
+   "Your fighting power is amazing. Keep going!"
+  ],
+  "b356caa04a": [
+   "Clem",
+   "The dark aura is heavy. Don't spread out too far."
+  ],
+  "b997acadd1": [
+   "Clem",
+   "What an eerie, seductive woman!"
+  ],
+  "847e4628db": [
+   "Clem",
+   "You found it. This is likely the source of the mutant Jade serum. Stay alert!"
+  ],
+  "d1f170bdfb": [
+   "Clem",
+   "The enemies keep getting stronger!"
+  ],
+  "81a65d67bc": [
+   "Clem",
+   "Not good, we're trapped here. Kill them and find the exit!"
+  ],
+  "2b574dc0ff": [
+   "Clem",
+   "The vengeful spirits won't fade. They've formed spirit gates here: those blue flames."
+  ],
+  "b88c5e819c": [
+   "Clem",
+   "HQ made some talismans to calm these spirits so they can't harm the world later."
+  ],
+  "2e497615e3": [
+   "Clem",
+   "Well done!"
+  ],
+  "bc2fadc396": [
+   "Clem",
+   "Mutants' souls wander after death and harm people's health."
+  ],
+  "b9545b8a25": [
+   "Clem",
+   "Gather the monsters' souls and offer them at the altar."
+  ],
+  "611427ba85": [
+   "Clem",
+   "May these innocent souls rest in peace!"
+  ],
+  "667e1d58fe": [
+   "Clem",
+   "What a strange place. There seems to be a huge array ahead. Go check it!"
+  ],
+  "4cfb980e91": [
+   "Clem",
+   "Not good, there are many ambushers nearby. Be careful!"
+  ],
+  "bbad38b7c7": [
+   "Clem",
+   "Where exactly is their boss's stronghold?"
+  ],
+  "ba59c651b5": [
+   "Clem",
+   "These woods look odd, infected everywhere. Search carefully for anything suspicious."
+  ],
+  "7ad7742257": [
+   "Clem",
+   "Made it through. What other trouble awaits us?"
+  ],
+  "1cba7dc28c": [
+   "Clem",
+   "Oh no, we're surrounded. Work together and break out!"
+  ],
+  "11fce25e02": [
+   "Clem",
+   "This mask is so eerie. Who would wear such a thing?"
+  ],
+  "b667d49b8e": [
+   "Clem",
+   "Huh, such a fine palace hidden ahead. Let's take a look."
+  ],
+  "5a52c2014a": [
+   "Clem",
+   "His body seems to hold endless power. We don't know what he can do. Protect yourselves!"
+  ],
+  "7ac278ae57": [
+   "Clem",
+   "HQ says a bar nearby is where mysterious people gather. Let's find out!"
+  ],
+  "c6380aa6d8": [
+   "Clem",
+   "This man looks vicious. Be careful!"
+  ],
+  "7c52b51dfd": [
+   "Clem",
+   "Follow that little minion. He may lead us to the source."
+  ],
+  "2b53fc4040": [
+   "Clem",
+   "We're surrounded. Hold on and break through to the other end of the bridge!"
+  ],
+  "69e7f5a821": [
+   "Clem",
+   "These zombies are smart, they even use tactics."
+  ],
+  "71fec27978": [
+   "Clem",
+   "Is everyone OK? Keep moving!"
+  ],
+  "1dca13ed11": [
+   "Zhenzhen",
+   "Careful, there's an energy surge. Focus fire and break the shield!"
+  ],
+  "fec2e2b191": [
+   "Mystery Girl",
+   "Hello, I supplied the intel for this mission, so I'll be your guide. Advance carefully, I'll wait for you ahead."
+  ],
+  "c7d4506109": [
+   "Zhenzhen",
+   "Please light the furnace and cremate my people's bodies... maybe that will ease their pain."
+  ],
+  "8a1c138512": [
+   "Zhenzhen",
+   "I hope they never suffer like that again."
+  ],
+  "487169c4a7": [
+   "Zhenzhen",
+   "She's the one who persecutes my people. You must help me avenge them."
+  ],
+  "878f409414": [
+   "Zhenzhen",
+   "Damn! She got away."
+  ],
+  "1295459e60": [
+   "Zhenzhen",
+   "Let's catch up, we can't let her carry out more plots."
+  ],
+  "762a513d2b": [
+   "Zhenzhen",
+   "They set barriers in advance to stop us. We'll have to clear them to go on!"
+  ],
+  "bfd1a4f763": [
+   "Zhenzhen",
+   "Is everyone OK? Let's keep going!"
+  ],
+  "7013417789": [
+   "Zhenzhen",
+   "Compny built this lift. It may get us to the summit faster."
+  ],
+  "da92b2be1f": [
+   "Zhenzhen",
+   "Oh no, there are test subjects here too! Careful!"
+  ],
+  "4cfcb3ceae": [
+   "Zhenzhen",
+   "The cave exit is just ahead!"
+  ],
+  "8f27d467de": [
+   "Mystery Girl",
+   "Boulders block the road ahead. Blow them up with C4 to get through."
+  ],
+  "28ee4d8c58": [
+   "Zhenzhen",
+   "So he guards the exit. He's no easy foe, stay safe."
+  ],
+  "8cbc3c5937": [
+   "Zhenzhen",
+   "They must be at my tribe's ruined altar! We must hurry!"
+  ],
+  "d43d3ce95d": [
+   "Zhenzhen",
+   "My people once lived here... and now look at it."
+  ],
+  "58188099cf": [
+   "Zhenzhen",
+   "What are they plotting?"
+  ],
+  "aa14d6f9bb": [
+   "Zhenzhen",
+   "These test subjects keep getting stronger. Be careful."
+  ],
+  "f96db4b739": [
+   "Zhenzhen",
+   "Well done! With you here, I'll surely avenge my people!"
+  ],
+  "3503beb5e2": [
+   "Zhenzhen",
+   "We were still too late... Whatever happens, we must defeat him!"
+  ],
+  "245023a3c7": [
+   "Zhenzhen",
+   "He's actually gained this power. Protect yourselves!"
+  ],
+  "3b30a9190b": [
+   "Zhenzhen",
+   "Niluo Manderson... why is he here? Didn't he die in that tragedy?"
+  ],
+  "fdf3bb6c2b": [
+   "Zhenzhen",
+   "A base buried this deep in the mountain must hide dark secrets. They mustn't succeed again."
+  ],
+  "4a40281238": [
+   "Mystery Girl",
+   "Let's keep moving!"
+  ],
+  "76a7a1466d": [
+   "Zhenzhen",
+   "Careful, the lava here is very unstable."
+  ],
+  "4cdcde01cb": [
+   "Zhenzhen",
+   "Blast through the side door! Storm the lab base!"
+  ],
+  "fdbb54ee2a": [
+   "Zhenzhen",
+   "Careful, too many monsters here. Hold on, the door control will be cracked soon."
+  ],
+  "f982a32959": [
+   "Zhenzhen",
+   "Come in, quick!"
+  ],
+  "44de48453b": [
+   "Niluo Manderson",
+   "At last... I finally have it... wahaha"
+  ],
+  "2fc59cd354": [
+   "Niluo Manderson",
+   "You ants!! Wahaha"
+  ],
+  "503ac14e05": [
+   "Niluo Manderson",
+   "Is this the power of the saint's skull? Hahaha..."
+  ],
+  "bbfe1c175f": [
+   "Niluo Manderson",
+   "Give up, ants. I already have everything."
+  ],
+  "32754ac84c": [
+   "Niluo Manderson",
+   "Oh? Zhenzhen? Is this power the secret your tribe guarded? Hahahaha"
+  ],
+  "0a09ff9e4a": [
+   "Mystery Girl",
+   "He's one of the modified samples Compny selected. Don't take him lightly."
+  ],
+  "079bd41651": [
+   "Zhenzhen",
+   "Careful, a strange power protects Niluo Manderson. The blue shield reflects damage. Focus fire to break the gold shield!"
+  ],
+  "22e04a35ab": [
+   "Zhenzhen",
+   "I'm the guide who spoke to you. Thank you for coming. Let's stop Compny's plot together."
+  ],
+  "5f365a16b4": [
+   "Zhenzhen",
+   "You're now in Compny's test base. Here they revive and secretly modify my people."
+  ],
+  "b3d29bf611": [
+   "Zhenzhen",
+   "Oh no, we're surrounded. We must hold on, we can't fall here."
+  ],
+  "4db5cab66b": [
+   "Zhenzhen",
+   "They turned my people into this."
+  ],
+  "1c0e4e1fe0": [
+   "Zhenzhen",
+   "I'll avenge my people!"
+  ],
+  "0e0a2c10bd": [
+   "Zhenzhen",
+   "Is everyone OK? Let's get out through this passage!"
+  ],
+  "24285f97a9": [
+   "Zhenzhen",
+   "These murals... the Four Spirits of legend!"
+  ],
+  "db9dd1513f": [
+   "Zhenzhen",
+   "Isn't this a tree? Still, better be careful!"
+  ],
+  "b95c724d08": [
+   "Zhenzhen",
+   "This tiger means trouble. Handle it carefully!"
+  ],
+  "2e0e1126ba": [
+   "Zhenzhen",
+   "What a huge dragonfly. Careful not to breathe in its dust!"
+  ],
+  "94d48df01a": [
+   "Zhenzhen",
+   "That's a gyrfalcon. Careful, legend says it can raise a hurricane!"
+  ],
+  "9aad07c3f1": [
+   "Zhenzhen",
+   "It's the mountain god guarding the saint's skull. There must be a mistake. Protect yourselves!"
+  ],
+  "6f874ee958": [
+   "Zhenzhen",
+   "There must be some mistake here. Stay safe and keep going!"
+  ],
+  "82f832f1f2": [
+   "Zhenzhen",
+   "Out at last. Let's go up the mountain and track Niluo Manderson!"
+  ],
+  "cec6d6efc8": [
+   "Zhenzhen",
+   "There's a rest stop ahead. Let's regroup, and maybe we'll find a clue!"
+  ],
+  "e49f49ccf9": [
+   "Zhenzhen",
+   "They set an ambush to stop us! Seal all the doors and hold here!"
+  ],
+  "03db9c9265": [
+   "Zhenzhen",
+   "Damn, the road is broken. Let's find a way across!"
+  ],
+  "3f14b36014": [
+   "Zhenzhen",
+   "Is everyone OK? Let's leave this awful place!"
+  ],
+  "8c8b92be87": [
+   "Zhenzhen",
+   "That's the saint's right hand! He has gained new power again. Careful!"
+  ],
+  "912960eff2": [
+   "Zhenzhen",
+   "He got away again. After him, he mustn't escape this time!"
+  ],
+  "bcca00c293": [
+   "Zhenzhen",
+   "They want to block us with new test subjects. Come on!"
+  ],
+  "e2120fb1ce": [
+   "Zhenzhen",
+   "The helipad is ahead. He must be there. Don't let him escape!"
+  ],
+  "76dbeaed1a": [
+   "Zhenzhen",
+   "He's unhurt, and fused with the saint's skull! We end this now. Lend me your strength!"
+  ],
+  "e97935f21a": [
+   "Zhenzhen",
+   "So badly hurt and he still ran. After him!"
+  ],
+  "261ba8d817": [
+   "Zhenzhen",
+   "The plants in this garden are badly polluted and block the way!"
+  ],
+  "34f5676cb9": [
+   "Zhenzhen",
+   "Let's water these plants from the Heaven Lake to restore them!"
+  ],
+  "2cfe6e77cc": [
+   "Zhenzhen",
+   "There, we can keep going!"
+  ],
+  "dafb097e16": [
+   "Zhenzhen",
+   "Another broken road. Cross it the same way!"
+  ],
+  "16b5b420b2": [
+   "Zhenzhen",
+   "She doesn't look easy to beat. Careful!"
+  ],
+  "6d0b036ede": [
+   "Zhenzhen",
+   "Quick! Go open that door!"
+  ],
+  "a424904579": [
+   "Zhenzhen",
+   "Look! Signs of building over there! Break the ice wall!"
+  ],
+  "7a93d496e6": [
+   "Zhenzhen",
+   "A site this hidden is full of zombies. We've found the right place!"
+  ],
+  "1e604816f6": [
+   "Zhenzhen",
+   "Destroy these pillars and we're nearly there!"
+  ],
+  "dc37e948ed": [
+   "Zhenzhen",
+   "Whatever you do, don't fall in the water!"
+  ],
+  "e651d51b3a": [
+   "Zhenzhen",
+   "Watch the rolling logs and find the switch for the gate!"
+  ],
+  "c26ded7db6": [
+   "Zhenzhen",
+   "Great, the door's open. Let's go through!"
+  ],
+  "312a7ffed4": [
+   "Zhenzhen",
+   "There's an ancient altar hidden in this mountain?"
+  ],
+  "cae57c6350": [
+   "Zhenzhen",
+   "The riddle on this mountain gate... give me time and I may open it."
+  ],
+  "b03869fe18": [
+   "Zhenzhen",
+   "I was right. Let's go in and take a look!"
+  ],
+  "233f7a14e1": [
+   "Zhenzhen",
+   "These are the shamans' spirit masks. Collect them to open the way to the great hall!"
+  ],
+  "f3c1b887eb": [
+   "-",
+   "Compny is still very active here, and we've tracked the D family's moves. This time we get them all!"
+  ],
+  "56be82f7d7": [
+   "-",
+   "Oh no, such a powerful test subject here. Careful!"
+  ],
+  "d9c84f63e7": [
+   "-",
+   "You really are good. Keep going."
+  ],
+  "9bd42f0ad6": [
+   "-",
+   "There's a tank here. Let's check it out..."
+  ],
+  "373aae0f5b": [
+   "-",
+   "The gate's been blown open. Follow this road!"
+  ],
+  "8bccfebb0f": [
+   "-",
+   "The wall's been blown open. Go this way!"
+  ],
+  "8d7efd322e": [
+   "-",
+   "Who's there?... It's a robot! Careful!"
+  ],
+  "a95ba5deb8": [
+   "-",
+   "Oh no! He's devouring souls! Careful!"
+  ],
+  "94bc34f7ed": [
+   "-",
+   "(Static)... So this is the secret underground the researcher described?... Where's that guitar coming from? Advance carefully!"
+  ],
+  "f5996b63ec": [
+   "-",
+   "These infected differ from before. We need their blood samples for study."
+  ],
+  "2bccdc7594": [
+   "-",
+   "A researcher will collect the samples later. Let's keep investigating."
+  ],
+  "0ad68563d4": [
+   "-",
+   "These soldiers? Maybe there really is an arms factory underground..."
+  ],
+  "dea2c98b6c": [
+   "-",
+   "There are stairs here. We need to flip the switch to go up!"
+  ],
+  "04e80d73c9": [
+   "-",
+   "The guitar is getting closer. Move!"
+  ],
+  "8b0684f43f": [
+   "-",
+   "The electric guitar is coming from here! Watch out for his sound wave attack!"
+  ],
+  "59c1337f18": [
+   "-",
+   "A coffin. Is this a tomb?"
+  ],
+  "dacbb24350": [
+   "-",
+   "Careful! Flames surround us... what's with these candle flames? Put them out!"
+  ],
+  "0f47caf4b9": [
+   "-",
+   "Strange flames... the werewolves are stronger and no longer fear fire."
+  ],
+  "a41544bdce": [
+   "-",
+   "Look, the stele seems to be absorbing souls!"
+  ],
+  "a36729f689": [
+   "-",
+   "Where do the collected souls go?"
+  ],
+  "a4f3764abf": [
+   "-",
+   "Grand Duke!! You really are here! Stop him!"
+  ],
+  "0dda450c89": [
+   "-",
+   "What are these stones? No time to wonder, there's a path through the canyon ahead. Watch the poison spouts on the ground!"
+  ],
+  "4a24c2c535": [
+   "-",
+   "The console was sabotaged... the backup still works. Find the key and restart it!"
+  ],
+  "9c84170ea5": [
+   "-",
+   "Is this the mother of those infected? It blocks the only passage. Clear it!"
+  ],
+  "535bf3e6bc": [
+   "-",
+   "Interesting! Its fluid has a special formula that can make an antidote for the poison fog! Collect more!"
+  ],
+  "8eb0558845": [
+   "-",
+   "There's a cave here. We might find something special!"
+  ],
+  "052bee3e0e": [
+   "-",
+   "Careful, who knows what's inside!"
+  ],
+  "f21bffa0c3": [
+   "-",
+   "This dead tree blocks the road. Find a way past!"
+  ],
+  "d6a19848a9": [
+   "-",
+   "Careful! These enemies seem to live with the infected. Kill all the infected!"
+  ],
+  "428404e9da": [
+   "-",
+   "These antidotes will be useful. Keep moving!"
+  ],
+  "76acf17151": [
+   "-",
+   "So this is Grand Duke D's true face?"
+  ],
+  "257a90bdad": [
+   "-",
+   "Power's back. Keep moving."
+  ],
+  "9725518454": [
+   "-",
+   "The gate is sealed. Blow it with C4!"
+  ],
+  "7168f8418c": [
+   "-",
+   "The door's open. Move!"
+  ],
+  "38ef3ec5a4": [
+   "-",
+   "He's an officer of this base! Careful!"
+  ],
+  "e8a9288c22": [
+   "-",
+   "Is everyone OK? We can leave here soon."
+  ],
+  "a24c832408": [
+   "-",
+   "The military museum is ahead."
+  ],
+  "55aba4cfab": [
+   "Clem",
+   "Readings show the Jade serum's energy hasn't peaked. We need to keep upgrading!"
+  ],
+  "2618070bd6": [
+   "Clem",
+   "Elite dancing blade girls and a pack of warriors?! Crush them!"
+  ],
+  "c2e953890a": [
+   "Clem",
+   "We still need more upgrades!"
+  ],
+  "0af4a72cb8": [
+   "Clem",
+   "Time's short! Don't let that woman escape!"
+  ],
+  "8abe3af53b": [
+   "Clem",
+   "This one's faking being vicious... show him what vicious really is!"
+  ],
+  "5a2e378693": [
+   "Clem",
+   "Follow that little minion. He may lead us to the source."
+  ],
+  "a3c162d224": [
+   "Clem",
+   "We're surrounded. Hold on and break through to the other end of the bridge!"
+  ],
+  "4d356432cc": [
+   "Clem",
+   "These zombies are smart, they even use tactics."
+  ],
+  "a25b1c54f6": [
+   "Clem",
+   "Is everyone OK? Keep moving!"
+  ],
+  "0539c87614": [
+   "Clem",
+   "He must be infected. Watch the device on his hand!"
+  ],
+  "ea4c12cd96": [
+   "Clem",
+   "These woods look odd, infected everywhere. Search carefully for anything suspicious."
+  ],
+  "7cc9ba7d4d": [
+   "Clem",
+   "The monitor shows only one of these man-eating hibiscus is real, the rest are fake?"
+  ],
+  "d1ab94fe5b": [
+   "Clem",
+   "This mask is so eerie. Who would wear such a thing?"
+  ],
+  "f9d419a99a": [
+   "Clem",
+   "Huh, such a fine palace hidden ahead. Let's take a look."
+  ],
+  "cafc806bbe": [
+   "Clem",
+   "His body seems to hold endless power. We don't know what he can do. Protect yourselves!"
+  ],
+  "31302a831d": [
+   "Kasey",
+   "Welcome to Owl Dragon Squad. We've reached the city. Break through fast and cross the river."
+  ],
+  "59be6d80c8": [
+   "X",
+   "Don't worry, just smash it."
+  ],
+  "c86ec207a3": [
+   "Kasey",
+   "Hm? Whose voice is that?"
+  ],
+  "16efecfbe9": [
+   "Kasey",
+   "What was that monster?"
+  ],
+  "dbeef0e4c5": [
+   "Kasey",
+   "The road is blocked. Blow it up to go on. Plant C4 at the spot ahead and don't let zombies wreck it."
+  ],
+  "46d75eacb8": [
+   "Kasey",
+   "Zombies wrecked the C4. Plant it again!"
+  ],
+  "27bd5eb421": [
+   "Kasey",
+   "Great work!"
+  ],
+  "62dd6370f3": [
+   "X",
+   "There's a giant zombie here. His right hand is very hard!"
+  ],
+  "0f9f4243a9": [
+   "Kasey",
+   "Still not going to tell me who you are?"
+  ],
+  "29c5d8792b": [
+   "Kasey",
+   "We must kill that monster on the roof. Hold on, the lift is encrypted and I need time to crack it!"
+  ],
+  "f0a01aca2a": [
+   "Kasey",
+   "Cracked. Everyone into the lift!"
+  ],
+  "3e0ba62cbb": [
+   "Kasey",
+   "What a big one. Good luck!"
+  ],
+  "ed81b5bdbd": [
+   "Kasey",
+   "All squad members, pull out!"
+  ],
+  "80914e279e": [
+   "Kasey",
+   "Trouble in Zone 18, we must go help! The train arrives in 2 minutes. Clear the track!"
+  ],
+  "2088360cbb": [
+   "Kasey",
+   "Quick! 1 minute left."
+  ],
+  "21a6ea5ba7": [
+   "Kasey",
+   "Close, just made it. Get on!"
+  ],
+  "b5b8f35967": [
+   "Kasey",
+   "Damn, the train made an emergency stop. We can't stay. Go to the camp across the river and await orders!"
+  ],
+  "2deb19b43e": [
+   "Kasey",
+   "There's a gate here. Go through and up to reach the temporary camp."
+  ],
+  "470380d184": [
+   "Kasey",
+   "Strange, not a single person. All on guard!"
+  ],
+  "ae7b07c28d": [
+   "X",
+   "Turn right at the junction ahead, there's a path..."
+  ],
+  "9de681ac8c": [
+   "Kasey",
+   "You seem to know this place well?"
+  ],
+  "f2236b0eab": [
+   "Kasey",
+   "There's a broken tank ahead. Its cannon looks fixable."
+  ],
+  "1367c553ba": [
+   "Kasey",
+   "Careful, lots of exploding spiders in the street!"
+  ],
+  "99f29172c9": [
+   "X",
+   "Best blast a path with grenades!"
+  ],
+  "173540a33e": [
+   "Kasey",
+   "Looks like a monster's lair ahead. Resupply and get ready to fight."
+  ],
+  "98ab174514": [
+   "Kasey",
+   "Emergency: aftershock in Zone 7, zombies are pouring out of the ground!"
+  ],
+  "6f6b612ada": [
+   "Kasey",
+   "All ready, push into Zone 7."
+  ],
+  "b82546fe74": [
+   "Kasey",
+   "This mutant seems to be guarding something. Blow it apart!"
+  ],
+  "74e0d83f05": [
+   "Kasey",
+   "So it's a lift. Everyone in position. Going down!"
+  ],
+  "eafe7f9800": [
+   "X",
+   "Laser range: 2 minutes to the bottom!"
+  ],
+  "3ee27d82da": [
+   "Kasey",
+   "Careful, hatching zombies all around. Crush them!"
+  ],
+  "a41f21c934": [
+   "Kasey",
+   "We aren't...?"
+  ],
+  "5dbd5b7234": [
+   "X",
+   "Looks like we are..."
+  ],
+  "49636e24b2": [
+   "Kasey",
+   "It's very hot ahead. Watch your step."
+  ],
+  "710d4f990c": [
+   "Kasey",
+   "No way back. Rescue will arrive soon. Resupply, and good luck with whatever waits for you!"
+  ],
+  "71c3b12c70": [
+   "Clem",
+   "The Alliance has secret intel: The Company's advanced lab is near here. We suspect they're developing a stronger gene virus."
+  ],
+  "9cb030c4de": [
+   "Clem",
+   "Alpha squad, go to the lab and destroy the virus prototype. Tina commands this op, our senior officer for South America."
+  ],
+  "d0f6d10088": [
+   "Tina",
+   "Your work in Europe was sloppy, but this is the death jungle. I have no time to babysit you."
+  ],
+  "431256b6f8": [
+   "Tina",
+   "The creatures nearby don't look normal. Keep up, let's look deeper into the jungle."
+  ],
+  "d9e1b4301d": [
+   "Clem",
+   "Look out! Trap ahead!"
+  ],
+  "c5164770a6": [
+   "Clem",
+   "The torch right of the stone door looks off. Check it."
+  ],
+  "0883ad066a": [
+   "Clem",
+   "It's too quiet ahead... All on guard!"
+  ],
+  "d6dafdf231": [
+   "Clem",
+   "There's a strange entrance ahead. The answers we want should be inside."
+  ],
+  "406ac9b33b": [
+   "X",
+   "The defense system is on. Cross carefully."
+  ],
+  "b89d1a768a": [
+   "System",
+   "Warning! Warning! Enemy intrusion!"
+  ],
+  "9ce5d46aa3": [
+   "Clem",
+   "The gate is locked and the truth must be behind it. I need time to break the lock. Hold on!"
+  ],
+  "b050fc57a8": [
+   "Clem",
+   "This must be the factory's data center."
+  ],
+  "aff782a9d4": [
+   "X",
+   "Rumor says The Company built a research center called \"Eden\" in South America over ten years ago."
+  ],
+  "74ec460aae": [
+   "Tina",
+   "Found it at last. I'll be going. Look after yourselves."
+  ],
+  "55ae2c8c56": [
+   "Clem",
+   "All on guard. Gamma squad was wiped out! These vines... what happened here?"
+  ],
+  "493d501be3": [
+   "Clem",
+   "Resupply and get ready to fight."
+  ],
+  "6683e41f14": [
+   "Tina",
+   "The virus is this strong on plants. Imagine it on soldiers... heh heh..."
+  ],
+  "152bab58d4": [
+   "X",
+   "There's a transport boat in the river ahead. It should take you to the lab."
+  ],
+  "4e1b650087": [
+   "Clem",
+   "Emergency: Beta squad is under fierce attack by giant creatures. We must rescue them fast."
+  ],
+  "35b4f40db5": [
+   "Tina",
+   "You should manage a little thing like this yourselves. I'll wait ahead."
+  ],
+  "ecb3ab9e28": [
+   "Clem",
+   "Yes!"
+  ],
+  "e56af1b2bc": [
+   "Clem",
+   "Alpha squad, break through fast. The monster should be just ahead."
+  ],
+  "c931f05837": [
+   "Clem",
+   "Wait... something's moving here... All on guard!"
+  ],
+  "5238623a97": [
+   "Clem",
+   "Our retreat is blocked! Hold on!"
+  ],
+  "3284e50c05": [
+   "Clem",
+   "Keep up, don't give it a chance to breathe!"
+  ],
+  "9771f6f094": [
+   "Clem",
+   "This is it. Resupply and get ready to fight!"
+  ],
+  "e0e49de8b0": [
+   "Clem",
+   "There's a transport boat in the river ahead. It should take you to the lab."
+  ],
+  "42dfdfb5d4": [
+   "Clem",
+   "Tina has gone ahead to the lab. Watch yourselves..."
+  ],
+  "163e871266": [
+   "X",
+   "Sigh... Tina is always like this..."
+  ],
+  "bdb0eb0355": [
+   "X",
+   "In a great battle with The Company, Tina's legion was wiped out. She saw the cyborg legion's cold cruelty, and her closest brothers died there."
+  ],
+  "0f9093d0f7": [
+   "X",
+   "After the cruelty, pain and shame she endured, she swore to destroy The Company by sheer force, whatever the cost."
+  ],
+  "90dead949a": [
+   "Clem",
+   "All on guard, something's moving ahead."
+  ],
+  "00ed9ce9dc": [
+   "Clem",
+   "Look out! Enemies on the bridge!"
+  ],
+  "c5741cdcfa": [
+   "Clem",
+   "The river is blocked. Destroy the obstacle ahead!"
+  ],
+  "122c6b696e": [
+   "Clem",
+   "Well done, I knew you could!"
+  ],
+  "e52c8b648e": [
+   "X",
+   "Don't celebrate yet, you've been spotted... a stronger defense line surely lies ahead."
+  ],
+  "a14006e84a": [
+   "Clem",
+   "Something's wrong ahead. Look out!"
+  ],
+  "b549d676b4": [
+   "Clem",
+   "Tina, the squad has reached the lab. Do we start the infiltration?"
+  ],
+  "887980c335": [
+   "Clem",
+   "Tina... Tina..."
+  ],
+  "baed589d63": [
+   "Clem",
+   "Tina!... Get in and see what happened!"
+  ],
+  "7837f82ba0": [
+   "Clem",
+   "They're dead... was it Tina... all by herself... such power."
+  ],
+  "d22a947bc6": [
+   "X",
+   "Someone set off a trap!"
+  ],
+  "8be7b6fcff": [
+   "Clem",
+   "Hold on, I need time to crack it!"
+  ],
+  "891d81b679": [
+   "X",
+   "Strange, who flipped the switch? Could it be...?"
+  ],
+  "90d9e19962": [
+   "Tina",
+   "Heh heh... your job is done. Thanks for holding off the enemy. With the virus prototype I'll build an unbeatable army. The Company must die."
+  ],
+  "39c2ffd449": [
+   "Clem",
+   "Cracking the security door. You must stop Tina."
+  ],
+  "40aebbe15f": [
+   "Tina",
+   "Heh heh, I thought you'd understand. Honor, loyalty, justice are for Hollywood. Here there's only cruelty, killing and revenge. Let me wake you up."
+  ],
+  "8b51c45c58": [
+   "Clem",
+   "After her! Don't let her take the virus."
+  ],
+  "db930f4de1": [
+   "Tina",
+   "Cough... you really are good, but do you think this can wreck my plan?"
+  ],
+  "59975702ad": [
+   "Clem",
+   "We're near the target island. Get ready to land."
+  ],
+  "b8042bb0f9": [
+   "Clem",
+   "Our task is to find the virus research center and clear the island's zombies."
+  ],
+  "5508e959b8": [
+   "Clem",
+   "Someone has lived here. Stay alert."
+  ],
+  "8ed5984d7c": [
+   "Clem",
+   "Huh, look at these zombies' clothes... are they making new zombies from corpses?"
+  ],
+  "88f57cab48": [
+   "Clem",
+   "There's a passage behind the stone door. Focus fire and blow it open!"
+  ],
+  "e3f4b9e190": [
+   "Clem",
+   "The door is locked. Hold your ground and blow the iron door!"
+  ],
+  "88c2c46c86": [
+   "Clem",
+   "Listen, what's that sound? All on guard!"
+  ],
+  "f46aaf60bd": [
+   "X",
+   "I'll wait for you ahead."
+  ],
+  "d3b26ff2a8": [
+   "Clem",
+   "That voice is so familiar. I've heard it somewhere."
+  ],
+  "3de1bf5164": [
+   "X",
+   "Still don't remember who I am?"
+  ],
+  "2711ef3d74": [
+   "Clem",
+   "You're that mysterious trickster, aren't you!"
+  ],
+  "566c434637": [
+   "Raizo",
+   "BINGO! Call me Raizo. This island is the samurai's last refuge. The Company means to use their corpses to build a vast zombie legion."
+  ],
+  "71087932ac": [
+   "Clem",
+   "I see. What's our next step?"
+  ],
+  "639785f382": [
+   "Raizo",
+   "Let's meet at the pass ahead first!"
+  ],
+  "9d7dd617f4": [
+   "Raizo",
+   "Good timing. Hold the pass, I need to send the intel I've gathered."
+  ],
+  "9e8871a37e": [
+   "Clem",
+   "OK, everyone hold this spot first."
+  ],
+  "0409fb9c13": [
+   "Raizo",
+   "So the Tree of Life can make zombies with awareness, a whole new complete virus!"
+  ],
+  "c36a426764": [
+   "Clem",
+   "Lone wolf, the Alliance knew that long ago. Did we need you to say it?"
+  ],
+  "01dd8492c6": [
+   "Raizo",
+   "Calm down. There are two roads ahead. We split up and meet inside the castle."
+  ],
+  "6730dacff2": [
+   "Clem",
+   "Hmph, that annoying guy just takes off."
+  ],
+  "4775b819c2": [
+   "Clem",
+   "Keep up, we take the road through town."
+  ],
+  "08947f40f8": [
+   "Clem",
+   "This little town seems to hide many secrets. The map point is the keep across the river."
+  ],
+  "70f0a5cf5a": [
+   "Clem",
+   "Looks like a den of luxury. Clean it out and kill the filthy enemy."
+  ],
+  "90b02f2125": [
+   "Clem",
+   "Archers lie in wait along the street. Advance carefully."
+  ],
+  "45edd234fd": [
+   "Clem",
+   "This hot spring house is too quiet. It may be a trap."
+  ],
+  "afa2a96869": [
+   "Clem",
+   "Ahead is a mountain road to the old keep. The final battle is coming."
+  ],
+  "dbc6ea324f": [
+   "Clem",
+   "Keep up, we take the tunnel."
+  ],
+  "edc57e27a7": [
+   "Clem",
+   "Looks like we must go through here. Watch for zombies in the dungeon!"
+  ],
+  "b7b5c46f5f": [
+   "Clem",
+   "Dangerous ground. Watch for rolling rocks!"
+  ],
+  "ae8a45e08d": [
+   "Clem",
+   "This looks like where the company breeds giant monsters. Get ready to fight!"
+  ],
+  "447f968079": [
+   "Clem",
+   "Ahead is a mountain road to the old keep. Rest, then get ready to climb."
+  ],
+  "54e39c6bf7": [
+   "Clem",
+   "Such tricky terrain. Stay alert for hidden arrows."
+  ],
+  "414b1896b2": [
+   "Raizo",
+   "Here at last. I need gene samples to study the Tree of Life. I hope you can cover me."
+  ],
+  "8c79f09287": [
+   "Clem",
+   "OK, we'll try to keep the zombies off you."
+  ],
+  "35c87992f5": [
+   "Raizo",
+   "Please."
+  ],
+  "0a23cf578d": [
+   "Raizo",
+   "There's one more behind the great hall."
+  ],
+  "326cdfcebc": [
+   "Raizo",
+   "Last one. Hold on, everyone."
+  ],
+  "09f7c3219d": [
+   "Clem",
+   "Raizo! Don't be careless! Don't go!"
+  ],
+  "c9458ef719": [
+   "Clem",
+   "Raizo is in danger. Go help him!"
+  ],
+  "5b3e1a245e": [
+   "Clem",
+   "It's over, what a hard fight! Regroup, and take Raizo back to base to heal."
+  ],
+  "b6f13893fa": [
+   "Raizo",
+   "Hold them, don't let zombies near me."
+  ],
+  "d77de3e9c4": [
+   "Raizo",
+   "Come help me."
+  ],
+  "375636164f": [
+   "Raizo",
+   "Too many zombies, I can't keep collecting."
+  ],
+  "4d2c1502f1": [
+   "Kasey",
+   "Reports say survivors are trapped here. Let's rescue them."
+  ],
+  "c3454538ad": [
+   "Kasey",
+   "The city is full of zombies. Advance carefully."
+  ],
+  "db2146b828": [
+   "Kasey",
+   "Alliance HQ says Leopard squad members were brought here for human tests. Are any alive?"
+  ],
+  "008d2a22a0": [
+   "Kasey",
+   "The survivor is here. We must escort him to the pickup. The chopper needs time, so hold on."
+  ],
+  "5c97d65797": [
+   "Kasey",
+   "You're still alive! Owl Dragon Squad, this is Rock of Leopard squad."
+  ],
+  "2037fdbcad": [
+   "Rock",
+   "Hello, thank you. Compny (The Company) built the world's largest virus store here. They experimented on me, tortured me and ruined everything. I want revenge!"
+  ],
+  "c16082a873": [
+   "Kasey",
+   "What? The world's largest virus store?"
+  ],
+  "df98971375": [
+   "Rock",
+   "Yes, let's destroy it."
+  ],
+  "97771deebe": [
+   "Rock",
+   "Why is this blocked? Smash these rocks!"
+  ],
+  "190cc1b13d": [
+   "Rock",
+   "The virus vault entrance is across the bridge. It's so heavily guarded no one has crossed alive. Can you?"
+  ],
+  "da23cb4946": [
+   "Kasey",
+   "Keep up, let's find out."
+  ],
+  "d8ec7d03e3": [
+   "Rock",
+   "They're madmen who dream of making a \"new human\" with virus genes and ruling the world."
+  ],
+  "432f25f756": [
+   "Rock",
+   "This is the base entrance. Lots of devices and traps inside, stay alert."
+  ],
+  "ddf8a94567": [
+   "Rock",
+   "This is where they destroy failed experiments. I escaped from here."
+  ],
+  "a205987ac1": [
+   "Rock",
+   "I didn't expect another path here."
+  ],
+  "d55f3f581e": [
+   "Rock",
+   "What is this place? I think I heard them mention some Z-ray tests."
+  ],
+  "78bf1f556c": [
+   "Kasey",
+   "I think I heard a familiar voice..."
+  ],
+  "c0a1c67a71": [
+   "Kasey",
+   "The equipment looks advanced. We must be near the core. Keep pushing."
+  ],
+  "b11bf409f7": [
+   "Kasey",
+   "Why is our newest gear here, and so many Alliance soldiers turned into test subjects? Damn traitors!"
+  ],
+  "45bee07b0a": [
+   "Kasey",
+   "How awful! Let Rock rest. There's a lift outside the window, let's go down."
+  ],
+  "deeba05ef0": [
+   "Rock",
+   "Sweet Mary, I'll avenge you! I'll kill them all, every one..."
+  ],
+  "a7dad4a17c": [
+   "Rock",
+   "I hear they're training a science freak here. Be careful."
+  ],
+  "bbdcfe70e7": [
+   "Kasey",
+   "The blizzard is worse. In this cold you'd freeze to death within a minute outside. Find places to warm up on the way."
+  ],
+  "dc9b552014": [
+   "Rock",
+   "This is the only way to the base's restricted zone."
+  ],
+  "ccd4b59135": [
+   "Rock",
+   "Why are all the doors shut? A trap! If you all die, who'll help me get revenge!"
+  ],
+  "2a83b3e093": [
+   "Rock",
+   "Hahaha, Mary, our revenge is nearly done. Wait for me!"
+  ],
+  "dd932c9f79": [
+   "Kasey",
+   "There's a snow run ahead. We'll need gear. Watch the ice obstacles and ranged zombies."
+  ],
+  "2fb4d19b67": [
+   "Kasey",
+   "What a huge thing, what is it?"
+  ],
+  "17dbce3d52": [
+   "Rock",
+   "For this ugly monster we were seized for that damn experiment. Kill it!"
+  ],
+  "0128fbbdb2": [
+   "Kasey",
+   "Rock! Rock!"
+  ],
+  "6c06b9eb44": [
+   "Rock",
+   "Mary, I'm coming!"
+  ],
+  "2d8203f138": [
+   "Kasey",
+   "Wait, the life detector shows another signal down the mountain. It may be Rock!"
+  ],
+  "423f6cd33b": [
+   "Kasey",
+   "Man-made structures everywhere. This is no simple place."
+  ],
+  "dbc5c7e950": [
+   "Kasey",
+   "Mary isn't dead... but she clearly isn't here to catch up."
+  ],
+  "46fa9e24ad": [
+   "Kasey",
+   "There's a noise over there. Go check it."
+  ],
+  "1a578c286b": [
+   "Kasey",
+   "Mary ran. She must be somewhere in the base."
+  ],
+  "ce0541954d": [
+   "Winnie",
+   "Watch out, missile!!"
+  ],
+  "f76090f9a8": [
+   "Winnie",
+   "Take cover!!"
+  ],
+  "530b70b43a": [
+   "Winnie",
+   "Close. The island's air defense is too thick, so to be safe we land here."
+  ],
+  "779359bd2d": [
+   "Winnie",
+   "Ahead is the notorious Demon Island, holding the world's worst thugs and prisoners."
+  ],
+  "47251eb1a5": [
+   "Winnie",
+   "The endless zombies all come from there. Who knows what Compny did on the island."
+  ],
+  "d83a00c6ed": [
+   "Winnie",
+   "Go find out. Remember, stay safe..."
+  ],
+  "784c2beaea": [
+   "Winnie",
+   "The road is blocked. Try destroying the tanker."
+  ],
+  "74edf9961b": [
+   "Winnie",
+   "The quarantine gate is shut. We need a way in... hmm."
+  ],
+  "a1de11cf51": [
+   "Winnie",
+   "There's an overturned car by the road. See what tools it has?"
+  ],
+  "751299d2ab": [
+   "Winnie",
+   "There's a gas torch. Try cutting the gate posts."
+  ],
+  "0a8455a70e": [
+   "Winnie",
+   "What happened over at the prison?"
+  ],
+  "d60cd36ffd": [
+   "Winnie",
+   "Too many zombies, pull out fast!"
+  ],
+  "162c52b66c": [
+   "Winnie",
+   "Careful, the world's most vicious criminals were held here."
+  ],
+  "044b6cbacd": [
+   "Winnie",
+   "There's a special cell on the top floor under very heavy guard. Find out who's in it."
+  ],
+  "26f470485d": [
+   "Winnie",
+   "The door system is locked. I'll try to crack it remotely."
+  ],
+  "1cbab2576d": [
+   "Winnie",
+   "Guards are running at you. Kill them before they sound the alarm."
+  ],
+  "3fe78c1372": [
+   "Winnie",
+   "Well done, the guards are down. The crack is nearly done... three, two, one, Bingo!"
+  ],
+  "469b30c970": [
+   "Winnie",
+   "Damn, the guards set off the alarm. Zombies are rushing you and the crack must restart."
+  ],
+  "5b7b57582c": [
+   "Winnie",
+   "Good thing I planted a back door. It shouldn't take long, hold on!"
+  ],
+  "12c7fb138c": [
+   "Winnie",
+   "The top floor control room is locked tight. Force it: plant C4."
+  ],
+  "c02f25e8eb": [
+   "Winnie",
+   "This was the prison hospital. Everyone became Compny's lab rats. Go deeper and clear out the zombies."
+  ],
+  "53bdb3cae7": [
+   "Winnie",
+   "Past the area ahead is the lab center. Break through this window!"
+  ],
+  "535ad7d8ec": [
+   "Winnie",
+   "The lab gate is too strong for normal explosives. We need time to crack the code, hold on!"
+  ],
+  "7d4499c2bd": [
+   "Winnie",
+   "The laser defense has its own power line. Blow it with C4 to reach the lab's core."
+  ],
+  "ba8330eace": [
+   "Winnie",
+   "Oh no! The lab's self-destruct has started. We're trying to open an escape route..."
+  ],
+  "a93661bdf7": [
+   "Winnie",
+   "Into the lift, quick!"
+  ],
+  "d95b3a5b70": [
+   "Winnie",
+   "Compny turned this into a huge zombie factory. HQ sent mechs to back you up. Use them well."
+  ],
+  "22a52bab24": [
+   "Winnie",
+   "Spore sacs block the road. Clear them with the mech's firepower."
+  ],
+  "f5bb9cd527": [
+   "Winnie",
+   "An ambush! Zombies are swarming you. Hold on!"
+  ],
+  "aa5eaa4e2e": [
+   "Winnie",
+   "These glass tanks are full of poison. If they leak you'll all die here."
+  ],
+  "5aeaf5ca13": [
+   "Winnie",
+   "It's Jace, the warden of Demon Island..."
+  ],
+  "c4353963e0": [
+   "Winnie",
+   "Look out! Get clear!!"
+  ],
+  "b8e1a4275e": [
+   "Winnie",
+   "Are you OK? A hidden military base below too! Signals show Jace just ahead. Stop him!"
+  ],
+  "7b0a61dac1": [
+   "Winnie",
+   "My god, such vast underground works. Compny's ambition is huge."
+  ],
+  "054003f36a": [
+   "Winnie",
+   "These are the newest mech bodies. Gaidios sold the tech to Compny behind our backs?!"
+  ],
+  "421ac9489c": [
+   "Winnie",
+   "I've cracked their mech controls. You can pilot these mechs and fight."
+  ],
+  "a1cbae3881": [
+   "Winnie",
+   "The lift gate ahead is locked. Destroy it with mech fire!"
+  ],
+  "e37f971ac8": [
+   "Winnie",
+   "Careful, poison-burst plague zombie ahead, Compny's new product, full of toxin. Stay away from it!"
+  ],
+  "d52c1a528b": [
+   "Winnie",
+   "Zombies wrecked the C4. Plant it again!"
+  ],
+  "f77af38ae1": [
+   "Winnie",
+   "Endless zombies are coming and time is short. Search the plant now!"
+  ],
+  "a1cd950bb4": [
+   "Winnie",
+   "Quick, cut the gate posts with the gas torch!"
+  ],
+  "ceaa47b093": [
+   "Qianren",
+   "Since we destroyed Compny's virus base in the snow, many tourists have vanished near the pyramids. After Demon Island, Compny has likely reached for the pyramid civilization!"
+  ],
+  "1d980e1569": [
+   "Qianren",
+   "Finally killed it... the pyramid must be full of danger..."
+  ],
+  "698b3ea1ca": [
+   "Qianren",
+   "Black powder! The barrels of black powder can badly hurt mummies!"
+  ],
+  "16d1bc2bdb": [
+   "Qianren",
+   "Wow! Traps left by the pyramid builders. Breaking them may do something unexpected. Use them well."
+  ],
+  "2cd16bbafe": [
+   "Qianren",
+   "My god, Compny has revived masses of mummies. They control the whole pyramid. Kill them or there will be more!"
+  ],
+  "a608787987": [
+   "Qianren",
+   "Look! An altar in the hall. It may be the key to stopping the mummies reviving!"
+  ],
+  "3fd3ecdc8d": [
+   "Qianren",
+   "The mechanism is running!"
+  ],
+  "a46804b11b": [
+   "Qianren",
+   "Mummy dogs and scarabs! So many! Stop them reaching the torches!"
+  ],
+  "cf83be0ea8": [
+   "Qianren",
+   "Aha, those damned mummy dogs and scarabs are gone!"
+  ],
+  "6132dee64e": [
+   "Qianren",
+   "Look! The stone doors are open! Maybe there's pharaohs' treasure like in films. Watch those statues, they feel dangerous."
+  ],
+  "91af7778db": [
+   "Aisset",
+   "Foolish mortals, darkness rules all!"
+  ],
+  "d7dfaee865": [
+   "Qianren",
+   "Careful, these zombies are the missing tourists. Compny's doing! Kill them and search the pyramid area!"
+  ],
+  "28a0234e48": [
+   "Habi",
+   "True power comes from the strength of the body!"
+  ],
+  "28303f7fbd": [
+   "Dumitrov",
+   "I come without shadow and leave without trace!"
+  ],
+  "cfe9979463": [
+   "Khnum",
+   "Burn, and all returns to ash!"
+  ],
+  "217dd567d8": [
+   "Qianren",
+   "The door ahead has opened!"
+  ],
+  "f932e0dea4": [
+   "Qianren",
+   "Out at last, those two big mummies were scary! Hm? We seem to be back in the hall."
+  ],
+  "adbbc88374": [
+   "Qianren",
+   "Huh, did these two statues change? There are two more opposite. Let's check the chamber over there."
+  ],
+  "d142b92aa1": [
+   "Qianren",
+   "Victory! All beaten! I sense they're linked to the hall statues. Back to the hall!"
+  ],
+  "0c197b5b80": [
+   "Qianren",
+   "Look at that light, the pyramid door is open!! Run!"
+  ],
+  "4a52de8ee8": [
+   "Qianren",
+   "Finally out. Fighting underground is scary."
+  ],
+  "85616c7f3a": [
+   "Qianren",
+   "The mummies control this place too. Nothing was spared."
+  ],
+  "490fb84e49": [
+   "Qianren",
+   "Zombies surround us, call air support!"
+  ],
+  "1fd20354dd": [
+   "Qianren",
+   "The Sphinx, how grand! The pyramid builders were brilliant."
+  ],
+  "dfb18f7514": [
+   "Qianren",
+   "The pharaoh's resting place must be near. These are his legendary royal guards, obeying only him and guarding his treasure. We have to kill them!"
+  ],
+  "3517f4a2dd": [
+   "Qianren",
+   "Hmph, not so tough after all. They looked scary, but I wiped them out easily!"
+  ],
+  "a2fd776a57": [
+   "Qianren",
+   "This is Pharaoh Mountain. Records say great pharaohs lie here: the alluring Cleopatra, the cruel Scorpion King, and the mightiest, Horus."
+  ],
+  "855b4a1733": [
+   "Qianren",
+   "We can only hope Compny hasn't made use of them..."
+  ],
+  "7b0ba7ca09": [
+   "Qianren",
+   "Look, how grand! Those tall chambers must be where the pharaohs sleep. There's surely treasure inside!"
+  ],
+  "c6c1e27424": [
+   "Qianren",
+   "Still a step late: Compny revived Horus with the Jade serum. Kill him before he upsets the outside world! Careful, he has powers we don't know."
+  ],
+  "878e4f2aba": [
+   "Qianren",
+   "Compny's mummy plan is ruined, but the pyramid civilization suffered badly. They'll pay for that! What a hard fight. I'm taking a long vacation!"
+  ],
+  "1db9432591": [
+   "Horus",
+   "All who disturb my sleep will pay!!!"
+  ],
+  "7f1a668368": [
+   "Horus",
+   "Hahaha, looks like I must get serious!"
+  ],
+  "4dadac8181": [
+   "Qianren",
+   "Aha! Those filthy ugly zombies are blocked. Keep going, we must uncover Compny's plot."
+  ],
+  "390447ae35": [
+   "Horus",
+   "Look into my eyes and face your sins."
+  ],
+  "4baafe7d24": [
+   "Horus",
+   "Death is the true beginning."
+  ],
+  "4052e2f7e7": [
+   "Cleopatra",
+   "Scorpion, now is the time to aid me!"
+  ],
+  "46f0310fc6": [
+   "Qianren",
+   "Ah! She's draining the statue's power. Shut the statue to stop her!"
+  ],
+  "dd87f42c6b": [
+   "Cleopatra",
+   "Pharaoh, grant me power!"
+  ],
+  "afbfee7fc0": [
+   "Qianren",
+   "There's another one. Shut it!"
+  ],
+  "f44a2e82a7": [
+   "Qianren",
+   "That door is glowing!"
+  ],
+  "e2d95b47f1": [
+   "Qianren",
+   "Damn, dead end. Let's leave this room!"
+  ],
+  "400d331d8f": [
+   "Qianren",
+   "The door opposite is open. Let's look over there!"
+  ],
+  "ea21c1001f": [
+   "Qianren",
+   "Ah! Mummies! Are we in a film? Just like the Hollywood blockbusters! Compny really revived them!"
+  ],
+  "5c83e89571": [
+   "Qianren",
+   "We must stop them reviving something even stronger!"
+  ],
+  "f5c8bd2586": [
+   "Qianren",
+   "Ugh... these snakes and scorpions are huge. The Jade serum mutated them. Compny stops at nothing! The pyramid entrance is ahead. Kill them and go in."
+  ],
+  "d98255f44c": [
+   "Qianren",
+   "Lure the scorpion over when it's closest, so we face only one!"
+  ],
+  "fc6f3bf27a": [
+   "Qianren",
+   "Ah! What's that! A giant mummy, Compny pulled it off! Careful, it's very strong!!"
+  ],
+  "8d109c52b0": [
+   "Clem",
+   "Under Sakura Castle it's like hell. Get out fast."
+  ],
+  "3703b9fa6b": [
+   "Clem",
+   "A strange energy surge ahead. Investigate quickly."
+  ],
+  "a2f9b08334": [
+   "Clem",
+   "A cable car goes to the summit. Lower it with the winch in the courtyard."
+  ],
+  "e628aabb67": [
+   "Clem",
+   "Someone triggered a barrier. All our firearms have stopped working!"
+  ],
+  "3cc0423ddb": [
+   "Clem",
+   "There are melee weapons nearby. Get ready to fight with them!"
+  ],
+  "9100fca81f": [
+   "Clem",
+   "Great, firearms are working again!"
+  ],
+  "9a8f3e2ea2": [
+   "Clem",
+   "Huh? The path ends here."
+  ],
+  "2f61dc5de8": [
+   "Clem",
+   "Something's stirring at the seal stone on the lake altar. All on guard!"
+  ],
+  "fbd07850f3": [
+   "Clem",
+   "Thick fog. A strange energy surge in the valley. Investigate fast."
+  ],
+  "4a62e96ed4": [
+   "Clem",
+   "The eternal lamps seem to draw the zombies. Destroy the ghost fire lamps!"
+  ],
+  "3c47e1b056": [
+   "Clem",
+   "These vines are tangled. Cut them and we should find the exit."
+  ],
+  "00beeb65aa": [
+   "Clem",
+   "Such killing intent. All on guard!"
+  ],
+  "5ddccbdf0a": [
+   "Clem",
+   "The strange energy came from the tallest castle in town. Go check it."
+  ],
+  "94ce4b5f70": [
+   "Clem",
+   "Why is it so quiet here?"
+  ],
+  "ffeb766ff7": [
+   "Clem",
+   "Oh no! A trap!"
+  ],
+  "910491d542": [
+   "Clem",
+   "A barrier guards the castle entrance too. That cherry tree's eerie glow must be its core."
+  ],
+  "a21a712d5a": [
+   "Clem",
+   "Can venom corrode it?"
+  ],
+  "7345dc83fb": [
+   "Clem",
+   "The way is open, great work!"
+  ],
+  "c47f4e3541": [
+   "Clem",
+   "Enter the castle and probe the energy core!"
+  ],
+  "5810b032de": [
+   "Clem",
+   "My god! There's a city here!"
+  ],
+  "4c0356729d": [
+   "Clem",
+   "Use C4 to blow the obstacle ahead. Don't let it stop us!"
+  ],
+  "a81e500831": [
+   "Clem",
+   "Great work! Get ready to storm the gate."
+  ],
+  "1f3e966fe5": [
+   "Clem",
+   "That samurai fires arrows from the wall, how sneaky. The ground is all against us. We need a plan."
+  ],
+  "bee9cd3e89": [
+   "Clem",
+   "Hm... a sniper rifle would be good. Or try these catapults? They may still work."
+  ],
+  "aa29778ed5": [
+   "Clem",
+   "The gate is sealed. We'll find a way in by water."
+  ],
+  "650a1dbd33": [
+   "Clem",
+   "The bamboo here is pink..."
+  ],
+  "9392440660": [
+   "Nico",
+   "I'm Nico, commander of this operation."
+  ],
+  "1afb54fdaa": [
+   "Nico",
+   "Many mutation signals have appeared here. Compny has made its move."
+  ],
+  "d1a5718ce5": [
+   "Nico",
+   "There's a half-hidden passage here. Find a way to blow it open."
+  ],
+  "2fc8a99f80": [
+   "Nico",
+   "The tomb entrance is over there. Wait... something's up!"
+  ],
+  "27e9ae6000": [
+   "Nico",
+   "This tomb passage has many traps. Careful, everyone take a torch."
+  ],
+  "094bd7cb3a": [
+   "Nico",
+   "I see, lighting the incense burner shuts off the passage traps."
+  ],
+  "3948599799": [
+   "Nico",
+   "We've set off the tomb's guard traps. Get ready to fight."
+  ],
+  "b0834fb475": [
+   "Nico",
+   "What are you standing there for? Want to stay and feed the bugs?"
+  ],
+  "a8610b5795": [
+   "Nico",
+   "Phew, out at last."
+  ],
+  "44d5fd96ba": [
+   "Nico",
+   "Wow, this hidden paradise is as lovely as the books say!"
+  ],
+  "afe6f1ff1c": [
+   "Nico",
+   "The tomb keepers are said to live here for generations, cut off from the world. And we found it!"
+  ],
+  "5a5a773ff4": [
+   "Nico",
+   "This Bagua array looks wrong. Stay on guard!"
+  ],
+  "5560e19f78": [
+   "Nico",
+   "The ancients' skill and traps were amazing! But they can't stop us."
+  ],
+  "81be1f9b76": [
+   "Nico",
+   "Emperors all sought an elixir of life. Ha, one shot of Jade serum and they'd live ten thousand years!"
+  ],
+  "704c9ef092": [
+   "Nico",
+   "What is this place? Is everyone OK? I see firelight ahead, let's look!"
+  ],
+  "2617e6a411": [
+   "Nico",
+   "This cavern is huge. Stick close!"
+  ],
+  "086b271f4f": [
+   "Nico",
+   "Oh no! Ghost fire blocks the way, but it burns out fast. Hold on!"
+  ],
+  "25259b5f99": [
+   "Nico",
+   "Is that the ancient beast Taotie? It doesn't look friendly. Get ready to fight!"
+  ],
+  "001d05ac20": [
+   "Nico",
+   "A Jade serum syringe here. No wonder the Taotie is so savage! Compny got here first. What are they after?"
+  ],
+  "401994e018": [
+   "Nico",
+   "Wow, a thousand-year underworld palace. Who knows how much treasure is inside!"
+  ],
+  "90b0dc056d": [
+   "Nico",
+   "The lamp flames turned blue! Not good!"
+  ],
+  "3e085e9cea": [
+   "Nico",
+   "Destroy these trap dragons fast. Once they're all active it'll be hard!"
+  ],
+  "6cd0ef8eab": [
+   "Nico",
+   "Quick and clean, just my style. Go!"
+  ],
+  "25819d0f44": [
+   "Tomb General",
+   "Trespassers die!"
+  ],
+  "8cebb77331": [
+   "Nico",
+   "These tomb generals must have been great warriors, but as zombies they're no match for us."
+  ],
+  "fa3f93105d": [
+   "Nico",
+   "Beating them should open the way to the central chamber."
+  ],
+  "dae74aa338": [
+   "Nico",
+   "The central chamber at last. It's laid out like the Big Dipper!"
+  ],
+  "28c4a32d5a": [
+   "Nico",
+   "The ancients believed seven-star lamps extend life and revive the dead. I hope no giant zombie wakes."
+  ],
+  "13585b0f33": [
+   "Nico",
+   "Something here bends the gravity field. Clem's report mentioned it too, maybe it's the same matter."
+  ],
+  "1e32b29cb6": [
+   "Mary",
+   "Welcome to Leopard squad. Warm up in the sewer first; these are the weakest zombies."
+  ],
+  "1772286f9b": [
+   "Mary",
+   "Warmed up? Just smash the rocks blocking the exit and you can leave."
+  ],
+  "0945e5dc78": [
+   "Mary",
+   "Great work, gather at the exit! Your mission: destroy the Jade virus sources The Company set up worldwide."
+  ],
+  "8242075087": [
+   "Mary",
+   "Get to the exit, we're about to drop disinfectant. You'll die!"
+  ],
+  "8860453cdd": [
+   "Mary",
+   "Hm... this looks like a gun vending chain store. Buy the gear you need."
+  ],
+  "09e6915334": [
+   "Mary",
+   "There are signs of the poison woman here. Kill her before she opens her mouth."
+  ],
+  "60c8394ce7": [
+   "Mary",
+   "A virus source here. Destroy it."
+  ],
+  "857f7dd2ec": [
+   "Mary",
+   "A door there leads to the only exit. I opened it for you, go."
+  ],
+  "b8974fec13": [
+   "Mary",
+   "There's a switch here. It seems to open the iron gate at the exit. Try it."
+  ],
+  "3538a2a6ae": [
+   "Mary",
+   "The signal was bad just now, are you OK? There are huge zombies here. Kill them first."
+  ],
+  "46dcc89787": [
+   "Mary",
+   "A truck blocks the road. Blow it up to go on. Plant C4 in front of it and don't let zombies wreck it."
+  ],
+  "e1d64eac17": [
+   "Mary",
+   "Zombies wrecked the C4. Plant it again!"
+  ],
+  "87bdd4b862": [
+   "Mary",
+   "The virus source is just ahead. Go!"
+  ],
+  "072db2aaf5": [
+   "Mary",
+   "Wait, this looks like a dog training ground. Careful."
+  ],
+  "75e6f210d5": [
+   "Mary",
+   "This is the last stop of the mission. One more push!"
+  ],
+  "7309756888": [
+   "Mary",
+   "A door ahead is shut. I need minutes to crack it, and you must first close the door you just passed. Hold on!"
+  ],
+  "e7d0fa00d5": [
+   "Mary",
+   "One last virus source just ahead. I'm getting tired of this, hurry!"
+  ],
+  "1567ebc381": [
+   "Mary",
+   "Before you come back, clean out this underground lab too. I opened the door, it should be easy, hehe!"
+  ],
+  "9c2f90ca36": [
+   "Mary",
+   "Urgent: The Company's key man Dr. Z was seen at the Summit Museum, his secret base. Go catch him. He holds the Jade serum formula!"
+  ],
+  "38376d14b8": [
+   "Mary",
+   "A stone door on the left. After him!"
+  ],
+  "060ae7e202": [
+   "Mary",
+   "Intel says many nurses here became zombies with special powers. Kill them first!"
+  ],
+  "835945d419": [
+   "Mary",
+   "There's a virus source in the square before the big building. Take it out!"
+  ],
+  "6faf5f76bc": [
+   "Mary",
+   "You'll find a virus source just ahead. Destroy it. These zombies are ordinary, finish fast."
+  ],
+  "92fa73b4c9": [
+   "Mary",
+   "Triumph Square is ahead, you can leave from there. It's too quiet, be careful!"
+  ],
+  "d5f84434c4": [
+   "Mary",
+   "Sigh... the food here was great, I came often, but now... It looks quiet and safe. Destroy the source and leave quickly."
+  ],
+  "294ce9d47a": [
+   "Mary",
+   "The mission's last virus source is ahead. Hurry, and we'll celebrate on floor 13 when you're back."
+  ],
+  "e4b13fec24": [
+   "Mary",
+   "Wait, signals show something unusual underground. Watch your step. I think old K said this used to be..."
+  ],
+  "560924e6cc": [
+   "X",
+   "You're here at last."
+  ],
+  "74d64281dc": [
+   "X",
+   "The experiment has created a strong particle field in the portal."
+  ],
+  "35da48ebc2": [
+   "X",
+   "The research subject is reassembling..."
+  ],
+  "d3ff62a766": [
+   "X",
+   "We must crush their plot fast."
+  ]
+ }
+}

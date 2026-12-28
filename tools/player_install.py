@@ -42,6 +42,28 @@ UNSUPPORTED = ("This game version is not supported yet. Please wait for an updat
                "translation repo (run update.bat later). Nothing was changed.")
 PARTS = ("TGame", "Engine", "UI", "Loading", "Scoreboard", "Script")
 
+# update.bat redoes only the pieces whose inputs or files changed.  Piece -> (name shown, backup parts).
+# The map loading screens have their own check (loading_unchanged).
+PIECES = {"text": ("game text", ("TGame", "Engine")), "ui": ("UI packages", ("UI",)),
+          "pictures": ("in-game pictures", ("Scoreboard",)), "script": ("script labels", ("Script",))}
+# Repo files that only one piece reads.  Every other file counts for all pieces, so a new file is never missed.
+ONLY = {
+    "ui": {"overrides/" + n + ".json" for n in (
+        "channel-list-captions", "find-room-captions", "help-menu-lines", "name-plates", "quick-game-captions",
+        "ui-field-font", "ui-field-width", "ui-field-wrap", "ui-gfx", "ui-labelid", "ui-movie-short", "ui-short",
+        "ui-static-text", "ui-texture-captions")} | {"tools/" + n + ".py" for n in (
+        "channel_list_gfx", "create_room_gfx", "find_room_gfx", "gfx_writer", "help_menu_gfx", "name_plates",
+        "quick_game_gfx", "room_settings_gfx", "ui_install", "ui_package")},
+    "pictures": {"overrides/" + n + ".json" for n in (
+        "description-cards", "dialogue-boxes", "match-hud-banners", "match-hud-captions", "scoreboard-captions",
+        "tab-scoreboard-captions")} | {"tools/" + n + ".py" for n in (
+        "description_cards", "dialogue_boxes", "match_banners", "match_hud")},
+    "script": {"overrides/script-strings.json", "tools/script_strings.py"},
+}
+VERSION_ONLY = {"ui": "ui-manifest.json", "pictures": "scoreboard-manifest.json", "script": "script-manifest.json"}
+# previews and checks that the installer never runs
+DEV_TOOLS = ("tools/audit_", "tools/hint_preview.py", "tools/loading_preview.py", "tools/label_width.py")
+
 
 class Stop(Exception):
     """A plain-English reason to stop; nothing was changed."""
@@ -204,6 +226,74 @@ def content_digest(version):
     return h.hexdigest()
 
 
+# ---------- what can be kept ----------
+
+def piece_inputs(version, piece):
+    """sha256 of every repo file that can change what this piece writes."""
+    r = tr.ROOT
+    skip = set()
+    for other in PIECES:
+        if other != piece:
+            skip |= ONLY.get(other, set())
+            if other in VERSION_ONLY:
+                skip.add("versions/%s/%s" % (version, VERSION_ONLY[other]))
+    h = hashlib.sha256()
+    for sub in ("translations/" + version, "overrides", "glossary", "tools", "versions/" + version):
+        base = r / sub
+        for p in sorted(base.rglob("*")) if base.is_dir() else []:
+            rel = p.relative_to(r).as_posix()
+            if (p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc" and rel not in skip
+                    and not rel.startswith(DEV_TOOLS)):
+                h.update(rel.encode() + b"\0" + p.read_bytes() + b"\0")
+    return h.hexdigest()
+
+
+def piece_files(game, version, piece):
+    """sha256 of every game file this piece may write, as it is on disk now."""
+    folder = tr.ROOT / "versions" / version
+    dirs = part_dirs(game)
+    if piece == "text":
+        lists = [(dirs["TGame"], "manifest.json"), (dirs["Engine"], "engine-f4-source-manifest.json")]
+    else:
+        lists = [(game, VERSION_ONLY[piece])]
+    h = hashlib.sha256()
+    for root, name in lists:
+        if not (folder / name).is_file():
+            continue
+        for rel, info in sorted(tr.load(folder / name)["files"].items()):
+            if info.get("format", "f4_container") != "f4_container" and piece == "text":
+                continue
+            p = tr.safe_path(root, rel)
+            h.update(("%s/%s %s\n" % (name, rel, tr.filehash(p) if p.is_file() else "-")).encode())
+    return h.hexdigest()
+
+
+def drawing_library():
+    """Installing or updating Pillow changes what the drawn pictures look like."""
+    try:
+        import PIL
+        return PIL.__version__
+    except ImportError:
+        return None
+
+
+def piece_key(game, version, piece):
+    """What an installed piece was made from + what is on disk now; None if unknown (then it is redone)."""
+    try:
+        return {"inputs": piece_inputs(version, piece), "files": piece_files(game, version, piece),
+                "pillow": None if piece in ("text", "script") else drawing_library()}
+    except (OSError, ValueError, KeyError):
+        return None
+
+
+def unchanged_pieces(game, version, state, wanted):
+    """The pieces that redoing would leave byte for byte as they are."""
+    if not state or state.get("state") != "installed" or state.get("version") != version:
+        return set()
+    saved = state.get("pieces") or {}
+    return {piece for piece in wanted if saved.get(piece) and piece_key(game, version, piece) == saved[piece]}
+
+
 def repo_commit():
     try:
         out = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(tr.ROOT), capture_output=True, text=True, timeout=20)
@@ -270,32 +360,41 @@ def installed_count(res):
 
 
 def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, loading=True, scoreboard=True,
-               kept_loading=None, script=True):
-    """kept_loading: (loading info, loading cache key) from the previous install when update decided the
+               kept_loading=None, script=True, kept=()):
+    """kept: pieces (see PIECES) that update left installed because redoing them would change nothing.
+    kept_loading: (loading info, loading cache key) from the previous install when update decided the
     loading screens installed now are still up to date; they were not uninstalled and are not drawn again."""
     info = detect(game, backup_root)
     version = info["version"]
     digest = content_digest(version)
     state = read_state(backup_root)
-    if info["status"] == "installed":
+    if info["status"] == "installed" and "text" not in kept:
         if (state and state.get("content_sha256") == digest and state.get("state") == "installed"
                 and not went_back(game, backup_root)):
             say("English is already installed and up to date. Nothing to do.")
             return 0
         raise Stop("English is already installed, but this repo has newer translations. "
                    "Run update.bat to get them.")
-    say("Game version %s detected. Building English files on this PC (this takes a few minutes)..." % version)
     say_patched(info)
-    package, counts, work = build(game, version, work_root, verbose, info["patched"])
-    out = io.StringIO()
-    with contextlib.redirect_stdout(out):
-        rc = _install_package(game, version, package, backup_root)
-    if verbose:
-        say(out.getvalue())
-    if rc:
-        raise Stop("Install failed; nothing was changed.")
-    n = sum(counts.values())
-    ui_note = install_ui(game, version, backup_root, verbose) if ui else None
+    failed, work = set(), None
+    if "text" in kept:
+        n = (state or {}).get("files", 0)
+    else:
+        say("Game version %s detected. Building English files on this PC (this takes a few minutes)..." % version)
+        package, counts, work = build(game, version, work_root, verbose, info["patched"])
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            rc = _install_package(game, version, package, backup_root)
+        if verbose:
+            say(out.getvalue())
+        if rc:
+            raise Stop("Install failed; nothing was changed.")
+        n = sum(counts.values())
+    ui_note = None
+    if ui and "ui" not in kept:
+        ui_note = install_ui(game, version, backup_root, verbose)
+        if ui_note.startswith("UI labels were NOT"):
+            failed.add("ui")
     load_cache = None
     if kept_loading is not None:
         load_info, load_cache = kept_loading
@@ -307,22 +406,29 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, l
             load_cache = loading_cache_key(game, version)
     else:
         load_note, load_info = None, None
-    if scoreboard:
+    if scoreboard and "pictures" not in kept:
         import scoreboard_texture
 
-        count, messages, _summary = scoreboard_texture.install(game, version, backup_root / "Scoreboard")
+        say("Translating the in-game pictures (scoreboards, mission lines, cards)...")
+        with new_bar("In-game pictures", 0, verbose) as bar:
+            count, messages, _summary = scoreboard_texture.install(game, version, backup_root / "Scoreboard",
+                                                                   progress=bar)
         for message in messages:
-            say("Scoreboard: " + message)
+            say("In-game pictures: " + message)
         if count:
-            say("Scoreboard: translated the scoreboard captions.")
-    if script:
-        install_script(game, version, backup_root)
+            say("In-game pictures: translated %d packages." % count)
+    if script and "script" not in kept and not install_script(game, version, backup_root):
+        failed.add("script")
+    wanted = {"text": True, "ui": ui, "pictures": scoreboard, "script": script}
+    pieces = {piece: piece_key(game, version, piece) for piece in PIECES if wanted[piece] and piece not in failed}
     inc = incoming_mod.summary(incoming_mod.load_all(tr, version))
     tr.save(backup_root / STATE_NAME, {
         "schema": 1, "state": "installed", "version": version, "commit": repo_commit(),
         "content_sha256": digest, "incoming": inc, "files": n, "loading": load_info, "loading_cache": load_cache,
+        "pieces": pieces,
         "time": datetime.datetime.now(datetime.timezone.utc).isoformat()})
-    shutil.rmtree(work, ignore_errors=True)
+    if work is not None:
+        shutil.rmtree(work, ignore_errors=True)
     say("English installed: %d files. To undo run uninstall.bat" % n)
     if ui_note is not None:
         say(ui_note)
@@ -400,8 +506,10 @@ def install_script(game, version, backup_root):
             say("Script labels: " + message)
         if count:
             say("Script labels: translated the Depot sub-tabs, chat tags and room difficulty names.")
+        return True
     except Exception as e:  # noqa: BLE001 - the F4 text is already installed and valid
         say("Script labels were NOT installed (%s). The rest of the translation is installed." % e)
+        return False
 
 
 def _install_package(game, version, package, backup_root):
@@ -457,22 +565,31 @@ def do_uninstall(game, backup_root, verbose, keep=()):
     return restored, left
 
 
-def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scoreboard=True, script=True):
+def do_update(game, backup_root, work_root, verbose, ui=True, loading=True, scoreboard=True, script=True,
+              force=False):
     info = detect(game, backup_root)  # an unknown game version stops here, before anything is removed
     state = read_state(backup_root)
-    if (info["status"] == "installed" and state and state.get("state") == "installed"
+    if (not force and info["status"] == "installed" and state and state.get("state") == "installed"
             and state.get("content_sha256") == content_digest(info["version"]) and not went_back(game, backup_root)):
         say_patched(info)
         say("English is already up to date (translations from commit %s). Nothing to do." % str(state.get("commit"))[:10])
         return 0
-    kept = None
-    if loading and loading_unchanged(game, info["version"], backup_root, state):
-        kept = (state["loading"], state["loading_cache"])
+    wanted = [piece for piece, on in (("text", True), ("ui", ui), ("pictures", scoreboard), ("script", script)) if on]
+    kept = set() if force else unchanged_pieces(game, info["version"], state, wanted)
+    kept_loading = None
+    if not force and loading and loading_unchanged(game, info["version"], backup_root, state):
+        kept_loading = (state["loading"], state["loading_cache"])
         say("The map loading screens have not changed since the last install, so they are kept (no redraw).")
-    say("Removing the previous install...")
-    do_uninstall(game, backup_root, verbose, keep=("Loading",) if kept else ())
+    if kept:
+        say("Also unchanged, so kept: %s." % ", ".join(PIECES[x][0] for x in wanted if x in kept))
+        redo = [PIECES[x][0] for x in wanted if x not in kept]
+        say("Redoing: %s." % ", ".join(redo) if redo else "Nothing in the game files needs to be redone.")
+    keep = [part for piece in kept for part in PIECES[piece][1]] + (["Loading"] if kept_loading else [])
+    if any((backup_root / part).is_dir() for part in PARTS if part not in keep):
+        say("Removing the previous install..." if not kept else "Removing the parts to be redone...")
+        do_uninstall(game, backup_root, verbose, keep=keep)
     return do_install(game, backup_root, work_root, verbose, ui=ui, loading=loading, scoreboard=scoreboard,
-                      kept_loading=kept, script=script)
+                      kept_loading=kept_loading, script=script, kept=kept)
 
 
 def restore_release_text(game, backup_root):
@@ -519,6 +636,7 @@ def main(argv=None):
     p.add_argument("--backup-root", type=Path)
     p.add_argument("--work-root", type=Path)
     p.add_argument("--verbose", action="store_true")
+    p.add_argument("--force", action="store_true", help="update: redo everything, even what has not changed")
     p.add_argument("--no-ui", action="store_true", help="do not translate the gfx UI packages (button/tab labels)")
     p.add_argument("--no-loading", action="store_true", help="do not translate the map loading screens")
     p.add_argument("--no-scoreboard", action="store_true", help="do not translate the scoreboard textures (the Tab scoreboards of PvE, PvP and other modes)")
@@ -545,7 +663,7 @@ def main(argv=None):
                               script=not a.no_script)
         if a.command == "update":
             return do_update(game, backup, work, a.verbose, ui=not no_ui, loading=not no_loading, scoreboard=not a.no_scoreboard,
-                              script=not a.no_script)
+                              script=not a.no_script, force=a.force)
         _, left = do_uninstall(game, backup, a.verbose)
         return 1 if left else 0
     except Stop as e:

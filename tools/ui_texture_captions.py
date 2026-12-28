@@ -70,8 +70,14 @@ def repaint(rgba, w, h, spec):
     draw = ImageDraw.Draw(image)
     slant = spec.get("slant", 0)          # pixels the painted lettering rises per pixel to the right
     rise = slant * (r - l)
-    if clear:
+    if spec.get("painted"):     # the caller has already taken the old lettering off
+        pass
+    elif clear:
         image.paste((0, 0, 0, 0), (l, t, r, b))
+    elif spec.get("solid"):     # a flat badge: paint the colour round the lettering over the whole box
+        ring = [pixels[x, y] for x in range(l, r) for y in (t, b - 1)]
+        ring += [pixels[x, y] for x in (l, r - 1) for y in range(t, b)]
+        image.paste(max(set(ring), key=ring.count), (l, t, r, b))
     else:
         span = r - l + 1
         for x in range(l, r):
@@ -85,10 +91,14 @@ def repaint(rgba, w, h, spec):
     crop = source.crop(tuple(spec.get("glyphs", spec["box"]))).tobytes()
     glyphs = sorted((tuple(crop[i:i + 4]) for i in range(0, len(crop), 4)), key=lambda p: sum(p[:3]) * p[3])
     # "dark": dark lettering on a light plate, so take the darkest pixels instead of the brightest
-    colour = glyphs[len(glyphs) // 100 if spec.get("dark") else len(glyphs) * 99 // 100]
+    colour = glyphs[len(glyphs) // 100 if spec.get("dark") else len(glyphs) * 99 // 100] if glyphs else (255,) * 4
+    if "colour" in spec:
+        colour = tuple(spec["colour"])
     label = spec["english"]
     if clear or slant or "squeeze" in spec:
         _place(image, spec, label, colour)
+        if "reveal" in spec:
+            _reveal(image, source, spec)
         return image.tobytes()
     room = r - l - 2 * spec.get("margin", 8)
     for size in range(spec["font_size"], 7, -1):
@@ -113,6 +123,22 @@ def repaint(rgba, w, h, spec):
     return image.tobytes()
 
 
+def _reveal(image, source, spec):
+    """For the frames of an animation that wipes a logo in or out: show each column of the new lettering
+    only as strongly as the old lettering showed at the same place.  "reveal" is the old lettering's left
+    and right edge in a full frame."""
+    l, t, r, b = spec["box"]
+    first, last = spec["reveal"]
+    old = source.getchannel("A")
+    alpha = image.getchannel("A")
+    for x in range(l, r):
+        at = first + (x - l) * (last - first) // (r - l)
+        shown = old.crop((at, t, at + 1, b)).getextrema()[1]
+        column = alpha.crop((x, t, x + 1, b)).point(lambda v, shown=shown: v * shown // 255)
+        alpha.paste(column, (x, t))
+    image.putalpha(alpha)
+
+
 def _place(image, spec, label, colour):
     """Draw a label that the game stretches or that sits on a slant.
 
@@ -127,13 +153,15 @@ def _place(image, spec, label, colour):
     probe = ImageDraw.Draw(image)
     for size in range(spec["font_size"], 7, -1):
         font = _font(size)
-        x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge)
+        x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge, align="center")
+        # several lines can measure to fractions of a pixel
+        x0, y0, x1, y1 = math.floor(x0), math.floor(y0), math.ceil(x1), math.ceil(y1)
         if (x1 - x0) * squeeze <= room_w and y1 - y0 <= room_h:
             break
     else:
         raise ValueError("caption does not fit: " + label)
     ink = Image.new("RGBA", (x1 - x0, y1 - y0), colour[:3] + (0,))
-    ImageDraw.Draw(ink).text((-x0, -y0), label, font=font, fill=colour, stroke_width=edge,
+    ImageDraw.Draw(ink).text((-x0, -y0), label, font=font, fill=colour, stroke_width=edge, align="center",
                              stroke_fill=(25, 22, 45, colour[3]))
     ink = ink.resize((max(1, round(ink.width * squeeze)), ink.height), Image.LANCZOS)
     if slant:
@@ -147,6 +175,8 @@ def _place(image, spec, label, colour):
 
 def _blocks(raw, w, h, fmt, rgba, box):
     """Encode only the 4x4 blocks that cover box into a copy of the mip."""
+    if fmt == "PF_A8R8G8B8":
+        return writer.encode(fmt, w, h, rgba)
     size = 16 if fmt == "PF_DXT5" else 8
     out = bytearray(raw)
     l, t, r, b = box

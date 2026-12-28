@@ -33,6 +33,8 @@ stops and changes nothing.
 Double-click **update.bat** when new translations come out. It downloads the newest translations by
 itself, then reinstalls with everything included, or says "already up to date". You don't need git or
 a new ZIP. Without internet it uses the translations you already have.
+It only redoes what changed since your last install (game text, UI packages, in-game pictures, script labels,
+loading screens). To redo everything, run `.\update.bat --force` in the translation folder.
 
 ### Uninstall
 

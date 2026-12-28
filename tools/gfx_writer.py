@@ -131,6 +131,26 @@ def _widen(p, at_rect, rect_end, flags, layout_at, text, translate, ed):
     return p[:at_rect] + rect_bytes(vals) + p[rect_end:]
 
 
+def _wrap(p, rect_end, flags, height_at, source, translate, ed):
+    """Turn a one-line name field into a taller, wrapped one with a smaller font (ui-field-wrap.json)."""
+    row = (getattr(translate, "wraps", None) or {}).get(source.strip())
+    if not row or height_at is None:
+        return p
+    vals, _ = read_rect(p, 2)
+    old = vals[1] - vals[0]
+    if abs(old - row["measured"] * 20) > 2:     # another field with the same placeholder
+        return p
+    grow = int(round(row["height"] * 20)) - (vals[3] - vals[2])
+    vals[1] = vals[0] + int(round(row["width"] * 20))
+    vals[2] -= grow // 2
+    vals[3] += grow - grow // 2
+    out = bytearray(p)
+    struct.pack_into(">H", out, rect_end, flags | 0x6000)      # WordWrap, Multiline
+    struct.pack_into("<H", out, height_at, row["font"] * 20)
+    ed.resized.append((source.strip(), old / 20, row["width"]))
+    return bytes(out[:2]) + rect_bytes(vals) + bytes(out[rect_end:])
+
+
 def edit_text_payload(p, translate, ed, utf8_ok):
     end = len(p)
     rect_end = at = _rect_end(p, 2)
@@ -147,7 +167,9 @@ def edit_text_payload(p, translate, ed, utf8_ok):
         at += 2
     if flags & 0x0080:
         at = cstr(at) + 1
+    height_at = None
     if flags & 0x0180:
+        height_at = at
         at += 2
     if flags & 0x0400:
         at += 4
@@ -167,7 +189,11 @@ def edit_text_payload(p, translate, ed, utf8_ok):
     new = _tr(translate, source, "DefineEditText", ed, utf8_ok)
     out = p if new is None else p[:at] + new + b"\0"
     if new is not None:
+        px = (getattr(translate, "fonts", None) or {}).get(source.decode("utf-8").strip())
+        if px and height_at is not None and struct.unpack_from("<H", out, height_at)[0] > px * 20:
+            out = out[:height_at] + struct.pack("<H", px * 20) + out[height_at + 2:]
         out = _widen(out, 2, rect_end, flags, layout_at, source.decode("utf-8"), translate, ed)
+        out = _wrap(out, rect_end, flags, height_at, source.decode("utf-8"), translate, ed)
     return out
 
 

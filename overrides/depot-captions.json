@@ -98,5 +98,12 @@
     "labels": {
       "全部": "All"
     }
+  },
+  {
+    "file": "Config/DefaultCommonDataLibrary.ini",
+    "section": "UTGame.TGOnlineLocalPlayerData",
+    "key": "TGResearchMenuArray",
+    "field": "MenuNameArray",
+    "labels": {"猎场": "Hunt", "塔防": "Defense", "钢铁战士": "Mecha", "技能": "Skills", "变异": "Mutant", "宠物觉醒": "Pets"}
   }
 ]
