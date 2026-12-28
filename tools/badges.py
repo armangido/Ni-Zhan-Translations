@@ -8,6 +8,7 @@ Used by the "badge" kind of tools/description_cards.py. spec:
   plain   the lettering sits on a flat plate: the box is painted as the plate and no ribbon is drawn
   face    optional [top, bottom] colours of the English; white fading into the accent without it
   flash   one of the game's blurred white animation frames of a badge
+  size    optional tallest the English may be, in pixels
   black   an opaque frame on black (needed to repaint a DXT1 picture)"""
 import match_hud
 
@@ -144,7 +145,7 @@ def paint(image, spec):
     ends = [tuple(c) for c in spec["face"]] if spec.get("face") else None
     if spec.get("bare") or spec.get("plain"):
         (_clear if spec.get("bare") else _flat)(image, box)
-        _lettering(image, box, spec["text"], colour, b - t - 8, ends)
+        _lettering(image, box, spec["text"], colour, spec.get("size", b - t - 8), ends)
         return
     _fill_from_around(image, box)
     strip = [l, t + 3, r, b - 3]

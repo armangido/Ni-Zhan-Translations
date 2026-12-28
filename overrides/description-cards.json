@@ -10257,10 +10257,10 @@
    "type": "badge",
    "text": "WAKE-UP POINT",
    "box": [
-    60,
-    14,
-    452,
-    122
+    -12,
+    -12,
+    524,
+    140
    ],
    "colour": [
     150,
@@ -10279,16 +10279,17 @@
      0
     ]
    ],
-   "bare": true
+   "bare": true,
+   "size": 56
   },
   "c84558ca28": {
    "type": "badge",
    "text": "WAKE",
    "box": [
-    2,
-    4,
-    126,
-    124
+    -12,
+    -12,
+    140,
+    140
    ],
    "colour": [
     150,
@@ -10307,16 +10308,17 @@
      0
     ]
    ],
-   "bare": true
+   "bare": true,
+   "size": 34
   },
   "ca18ff59d5": {
    "type": "badge",
    "text": "UP",
    "box": [
-    2,
-    4,
-    126,
-    124
+    -12,
+    -12,
+    140,
+    140
    ],
    "colour": [
     150,
@@ -10335,16 +10337,17 @@
      0
     ]
    ],
-   "bare": true
+   "bare": true,
+   "size": 34
   },
   "49073e3f6d": {
    "type": "badge",
    "text": "POINT",
    "box": [
-    2,
-    4,
-    126,
-    124
+    -12,
+    -12,
+    140,
+    140
    ],
    "colour": [
     150,
@@ -10363,7 +10366,8 @@
      0
     ]
    ],
-   "bare": true
+   "bare": true,
+   "size": 34
   }
  }
 }

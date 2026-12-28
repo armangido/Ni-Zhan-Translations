@@ -40,7 +40,7 @@ class CardPaintTests(unittest.TestCase):
         self.assertGreater(len(specs), 100)
         for spec in specs:
             left, top, right, bottom = spec["box"]
-            size = (512, 128) if right > 256 else (256, 256) if bottom > 128 else (256, 128)
+            size = (512, 128) if right > 256 else (128, 128) if right == 140 else (256, 256) if bottom > 140 else (256, 128)
             image = Image.new("RGBA", size, (90, 40, 20, 255))
             cards.paint(image, spec)
 
