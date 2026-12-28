@@ -190,27 +190,37 @@ def _grow(part, todo):
 
 
 def _splash(image, box):
-    """Take the lettering off the red splash: inside the splash it is filled from the red around it, outside
-    the splash everything goes."""
-    from PIL import Image, ImageFilter
+    """Take the lettering off the red splash.  The splash reaches above and below the line of text, so only the
+    columns that have red just outside the box belong to it: they are filled from the red in and around them,
+    everything else in the box goes."""
+    from PIL import Image
 
     l, t, r, b = box
-    part = image.crop(box).convert("RGBA")
-    red = Image.new("L", part.size)
-    red.putdata([255 if p[3] > 60 and p[0] > 80 and p[1] < 45 and p[2] < 45 else 0 for p in part.getdata()])
-    shape = red.filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.MinFilter(13))
-    is_red, inside = red.load(), shape.load()
+    top, bottom = max(t - 10, 0), min(b + 10, image.height)
+    part = image.crop((l, top, r, bottom)).convert("RGBA")
     w, h = part.size
     px = part.load()
+
+    def red(p):
+        return p[3] > 60 and p[0] > 80 and p[1] < 45 and p[2] < 45
+
+    rows = [y for y in range(h) if not t - top <= y < b - top]
+    inside = [any(red(px[x, y]) for y in rows) for x in range(w)]
+    last = None
+    for x in range(w):  # close the narrow gaps between drops
+        if inside[x]:
+            if last is not None and x - last <= 8:
+                inside[last:x] = [True] * (x - last)
+            last = x
     todo = set()
-    for y in range(h):
+    for y in range(t - top, b - top):
         for x in range(w):
-            if not inside[x, y]:
+            if not inside[x]:
                 px[x, y] = (0, 0, 0, 0)
-            elif not is_red[x, y]:
+            elif not red(px[x, y]):
                 todo.add((x, y))
     _grow(part, todo)
-    image.paste(part, (l, t))
+    image.paste(part, (l, top))
 
 
 def _fill(image, box, patch):
