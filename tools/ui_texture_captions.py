@@ -70,7 +70,9 @@ def repaint(rgba, w, h, spec):
     draw = ImageDraw.Draw(image)
     slant = spec.get("slant", 0)          # pixels the painted lettering rises per pixel to the right
     rise = slant * (r - l)
-    if clear:
+    if spec.get("painted"):     # the caller has already taken the old lettering off
+        pass
+    elif clear:
         image.paste((0, 0, 0, 0), (l, t, r, b))
     elif spec.get("solid"):     # a flat badge: paint the colour round the lettering over the whole box
         ring = [pixels[x, y] for x in range(l, r) for y in (t, b - 1)]
@@ -89,7 +91,7 @@ def repaint(rgba, w, h, spec):
     crop = source.crop(tuple(spec.get("glyphs", spec["box"]))).tobytes()
     glyphs = sorted((tuple(crop[i:i + 4]) for i in range(0, len(crop), 4)), key=lambda p: sum(p[:3]) * p[3])
     # "dark": dark lettering on a light plate, so take the darkest pixels instead of the brightest
-    colour = glyphs[len(glyphs) // 100 if spec.get("dark") else len(glyphs) * 99 // 100]
+    colour = glyphs[len(glyphs) // 100 if spec.get("dark") else len(glyphs) * 99 // 100] if glyphs else (255,) * 4
     if "colour" in spec:
         colour = tuple(spec["colour"])
     label = spec["english"]

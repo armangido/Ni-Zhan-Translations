@@ -23,23 +23,66 @@ def table():
 
 
 def spec_for(card, size, data):
-    """-> how to repaint one plate, or None for an unknown layout."""
+    """-> how to repaint one plate, or None for an unknown layout.
+
+    "box" is where the old title is taken off (from the icon's edge to past the longest title), "left" and
+    "right" the columns of plain ribbon beside it that the fill is made from."""
     english = data["plates"][str(card)]
     if size == (512, 128):
-        return {"box": [74, 13, 242, 61], "font_size": 30, "english": english}
+        return {"box": [68, 14, 248, 60], "left": (68, 71), "right": (248, 256), "feather": 10,
+                "text": [76, 14, 244, 60], "font_size": 28, "english": english}
     if size == (256, 64):
         left = 8 if card in data["plain"] else 31
-        right = 154 if card in data["wide"] else 138
-        return {"box": [left, 6, right, 30], "font_size": 15, "english": english, "align": "left"}
+        right = 156 if card in data["wide"] else 140
+        return {"box": [left, 6, right, 31], "left": (left, left + 2), "right": (right, right + 4), "feather": 5,
+                "text": [left + 3, 6, right - 2, 31], "font_size": 15, "english": english}
     return None
 
 
+def erase(rgba, w, h, spec):
+    """Take the old title off: each row of the box becomes the ribbon's own colour, running from the plain
+    pixels at its left to those at its right.  The row colours are medians over a few rows, so a stray pixel
+    of lettering in a sample cannot leave a streak, and the right end fades into the old picture."""
+    l, t, r, b = spec["box"]
+
+    def side(columns):
+        rows = []
+        for y in range(t, b):
+            pixels = sorted((tuple(rgba[(y * w + x) * 4:(y * w + x) * 4 + 4]) for x in range(*columns)),
+                            key=lambda p: p[0] + p[1] + p[2])
+            rows.append(pixels[len(pixels) // 2])
+        smooth = []
+        for i in range(len(rows)):
+            near = sorted(rows[max(0, i - 2):i + 3], key=lambda p: p[0] + p[1] + p[2])
+            smooth.append(near[len(near) // 2])
+        return smooth
+
+    left, right = side(spec["left"]), side(spec["right"])
+    out = bytearray(rgba)
+    feather = spec["feather"]
+    for y in range(t, b):
+        for x in range(l, r + feather):
+            k = min(1, (x - l + 1) / (r - l + 1))
+            new = [p + (q - p) * k for p, q in zip(left[y - t], right[y - t])]
+            at = (y * w + x) * 4
+            keep = max(0, (x - r + 1) / (feather + 1))     # past the box the old picture comes back
+            out[at:at + 4] = bytes(round(n * (1 - keep) + o * keep) for n, o in zip(new, rgba[at:at + 4]))
+    return bytes(out)
+
+
 def repaint(rgba, w, h, spec):
-    """The title box filled from the pixels at its sides, then the English title."""
+    """The old title taken off, then the English one written from the left, next to the icon."""
+    l, t, r, b = spec["text"]
+    pixels = sorted((tuple(rgba[(y * w + x) * 4:(y * w + x) * 4 + 4]) for y in range(t, b) for x in range(l, r)),
+                    key=lambda p: sum(p[:3]) * p[3])
+    colour = pixels[len(pixels) * 99 // 100]
+    clean = erase(rgba, w, h, spec)
+    draw = {"english": spec["english"], "box": spec["text"], "font_size": spec["font_size"], "painted": True,
+            "colour": colour, "align": "left", "outline": 1, "margin": 1}
     last = None
     for squeeze in (1.0, 0.85, 0.7, 0.6):
         try:
-            return captions.repaint(rgba, w, h, dict(spec, squeeze=squeeze, outline=1, margin=2))
+            return captions.repaint(clean, w, h, dict(draw, squeeze=squeeze))
         except ValueError as e:
             last = e
     raise last
@@ -77,7 +120,8 @@ def patch_package(raw, report=None, only=None, progress=None):
         if key not in done:
             _, _, rgba = texture.decode(original)
             rgba = repaint(rgba, w, h, spec)
-            done[key] = captions._blocks(mip, w, h, fmt, rgba, spec["box"]), rgba
+            done[key] = captions._blocks(mip, w, h, fmt, rgba, [spec["box"][0], spec["box"][1],
+                                                          spec["box"][2] + spec["feather"], spec["box"][3]]), rgba
         blocks, rgba = done[key]    # rgba also makes the smaller mips, where a texture has them
         blob = writer.build_export(raw, pkg, export, rgba, w, h, export["offset"], base_dxt5=blocks, fmt=fmt)
         if len(blob) > export["size"]:
