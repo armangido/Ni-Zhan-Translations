@@ -157,18 +157,24 @@ def _vertical(image, box):
 
 
 def _inpaint(image, box):
-    """Take pale lettering off art that must stay (the red splash): the pale pixels and their outline are
+    """Take pale lettering off art that must stay (the dark ink blot): the pale pixels and their outline are
     filled ring by ring from the pixels around them."""
     from PIL import Image, ImageFilter
 
     l, t, r, b = box
     part = image.crop(box).convert("RGBA")
     pale = Image.new("L", part.size)
-    pale.putdata([255 if p[3] > 30 and p[1] > 70 and p[2] > 60 else 0 for p in part.getdata()])
+    pale.putdata([255 if p[3] > 30 and p[1] > 55 and p[2] > 45 else 0 for p in part.getdata()])
     pale = pale.filter(ImageFilter.MaxFilter(7))
+    mask = pale.load()
     w, h = part.size
-    px, mask = part.load(), pale.load()
-    todo = {(x, y) for y in range(h) for x in range(w) if mask[x, y]}
+    _grow(part, {(x, y) for y in range(h) for x in range(w) if mask[x, y]})
+    image.paste(part, (l, t))
+
+
+def _grow(part, todo):
+    w, h = part.size
+    px = part.load()
     while todo:
         ring = {}
         for x, y in todo:
@@ -181,6 +187,29 @@ def _inpaint(image, box):
         for at, colour in ring.items():
             px[at] = colour
         todo -= set(ring)
+
+
+def _splash(image, box):
+    """Take the lettering off the red splash: inside the splash it is filled from the red around it, outside
+    the splash everything goes."""
+    from PIL import Image, ImageFilter
+
+    l, t, r, b = box
+    part = image.crop(box).convert("RGBA")
+    red = Image.new("L", part.size)
+    red.putdata([255 if p[3] > 60 and p[0] > 80 and p[1] < 45 and p[2] < 45 else 0 for p in part.getdata()])
+    shape = red.filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.MinFilter(13))
+    is_red, inside = red.load(), shape.load()
+    w, h = part.size
+    px = part.load()
+    todo = set()
+    for y in range(h):
+        for x in range(w):
+            if not inside[x, y]:
+                px[x, y] = (0, 0, 0, 0)
+            elif not is_red[x, y]:
+                todo.add((x, y))
+    _grow(part, todo)
     image.paste(part, (l, t))
 
 
@@ -194,6 +223,8 @@ def _fill(image, box, patch):
         _vertical(image, box)
     elif how == "inpaint":
         _inpaint(image, box)
+    elif how == "splash":
+        _splash(image, box)
     elif how == "label":  # busy art behind: a dark plate for the English
         ImageDraw.Draw(image).rounded_rectangle(box, 9, fill=(22, 44, 58, 255), outline=(235, 222, 190, 255), width=2)
     else:

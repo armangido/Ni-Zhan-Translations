@@ -2633,6 +2633,16 @@
    "patches": [
     {
      "box": [
+      0,
+      0,
+      256,
+      128
+     ],
+     "text": "",
+     "fill": "clear"
+    },
+    {
+     "box": [
       5,
       10,
       96,
@@ -2761,6 +2771,16 @@
   "394586ea89": {
    "type": "patches",
    "patches": [
+    {
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ],
+     "text": "",
+     "fill": "clear"
+    },
     {
      "box": [
       2,
@@ -3006,7 +3026,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3023,7 +3044,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3040,7 +3062,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3057,7 +3080,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3074,7 +3098,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3091,7 +3116,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3108,7 +3134,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3125,7 +3152,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3142,7 +3170,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3159,7 +3188,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -3176,7 +3206,8 @@
       200,
       255
      ],
-     "size": 12
+     "size": 12,
+     "fill": "vertical"
     }
    ]
   },
@@ -3581,7 +3612,7 @@
       78
      ],
      "text": "Right-click for more accurate shots",
-     "fill": "inpaint",
+     "fill": "splash",
      "colour": [
       255,
       240,
@@ -3611,7 +3642,7 @@
       82
      ],
      "text": "Fire only reaches close to mid range: get close, then left-click to spray",
-     "fill": "inpaint",
+     "fill": "splash",
      "colour": [
       255,
       240,
@@ -3641,7 +3672,7 @@
       78
      ],
      "text": "Hold left-click to charge: longer hits harder",
-     "fill": "inpaint",
+     "fill": "splash",
      "colour": [
       255,
       240,
@@ -3671,7 +3702,7 @@
       76
      ],
      "text": "Hold left-click near the mech and the bomb sticks on",
-     "fill": "inpaint",
+     "fill": "splash",
      "colour": [
       255,
       240,
@@ -5054,7 +5085,8 @@
       255
      ],
      "bold": true,
-     "size": 18
+     "size": 18,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -5162,7 +5194,8 @@
       255
      ],
      "bold": true,
-     "size": 18
+     "size": 18,
+     "fill": "vertical"
     },
     {
      "box": [
@@ -5269,7 +5302,8 @@
       255
      ],
      "bold": true,
-     "size": 18
+     "size": 18,
+     "fill": "vertical"
     },
     {
      "box": [
