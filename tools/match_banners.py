@@ -12,6 +12,7 @@ filled over from the art on either side of it."""
 import hashlib
 import re
 
+import dialogue_boxes
 import match_hud
 import nzqq_tr as tr
 import ue3_texture as texture
@@ -196,7 +197,7 @@ def paint(image, english, words=False, box=None):
         match_hud.paint(image, caption)
 
 
-def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None):
+def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None, dialogs=None):
     """Repaint every listed picture of one package in one rebuild -> new package bytes."""
     from PIL import Image, ImageChops
 
@@ -213,12 +214,15 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
         try:
             original = texture.read_texture(data, pkg, e)
             w, h, raw = original["mips"][0]
-            english = banners.get(key(raw))
-            if not english or original["format"] != "PF_DXT5":
+            english, box = banners.get(key(raw)), (dialogs or {}).get(key(raw))
+            if not (english or box) or original["format"] != "PF_DXT5":
                 continue
             before = Image.frombytes("RGBA", (w, h), bytes(texture.decode_dxt(raw, w, h, "PF_DXT5")))
             after = before.copy()
-            paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)))
+            if box:
+                dialogue_boxes.paint(after, *box)
+            else:
+                paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)))
             box = ImageChops.difference(before, after).getbbox(alpha_only=False)
             rgba = after.tobytes()
             changed = _blocks(raw, w, h, "PF_DXT5", rgba, box)

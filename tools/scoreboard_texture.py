@@ -175,6 +175,7 @@ def install(game, version, backup_root, apply=True):
     manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
 
     def build(rel, raw):
+        import dialogue_boxes
         import match_banners
         import match_hud
 
@@ -190,13 +191,14 @@ def install(game, version, backup_root, apply=True):
         if hud:
             data = match_hud.build_textures(data, hud)
             names += sorted(hud)
-        banners = match_banners.table()
-        if rel in banners["packages"]:
+        banners, dialogs = match_banners.table(), dialogue_boxes.table()
+        if rel in banners["packages"] or rel in dialogs["packages"]:
             report = []
-            data = match_banners.build_package(data, banners["banners"], skip=hud or (), report=report,
-                                               named=banners.get("named", {}).get(rel, ()),
-                                               words=set(banners.get("words", ())), buttons=banners.get("buttons"))
-            names += ["mission lines"] + report
+            named = list(banners.get("named", {}).get(rel, ())) + dialogs["named"].get(rel, [])
+            data = match_banners.build_package(data, banners["banners"], skip=hud or (), report=report, named=named,
+                                               words=set(banners.get("words", ())), buttons=banners.get("buttons"),
+                                               dialogs=dialogs["boxes"])
+            names += ["mission lines and dialogue"] + report
         return data, names
 
     if texture.oodle is None:
