@@ -283,8 +283,9 @@ def render(card, choice, game, ph):
     spec = name_plates.spec_for(card, (w, h), name_plates.table())
     if spec is None or not layout(card, choice, w, h)[0]:
         return None
-    if "wipe" in choice:        # the player says where the Chinese ends
-        spec = dict(spec, end=max(spec["box"][0] + 8, min(w - 1, round(choice["wipe"] * h / 64))))
+    wipe = choice.get("wipe", name_plates.table()["wipe"].get(str(card)))
+    if wipe is not None:        # where the Chinese ends, when it cannot be told from the picture
+        spec = dict(spec, end=max(spec["box"][0] + 8, min(w - 1, round(wipe * h / 64))))
     return draw_title(name_plates.erase(game["rgba"], w, h, spec), w, h, card, choice)
 
 

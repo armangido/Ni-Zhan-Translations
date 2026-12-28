@@ -2,7 +2,7 @@
 
 Each title is a picture: AchiCardIcon_<card id> in CookedPC/UI/UI_TGAchievement.upk, once in the group
 AchiCardIcons and once in AchiCardIconsInGame.  overrides/name-plates.json holds a suggested English title per
-card id; the player picks what to use in the dog tag editor (tools/dogtags.py)."""
+card id and, under "wipe", where a Chinese title ends when that cannot be told; the player picks what to use in the dog tag editor (tools/dogtags.py)."""
 import json
 import re
 from pathlib import Path
@@ -32,12 +32,43 @@ STROKES = ((50, 8), (28, 6))     # (colour step, steps in a column) that count a
 SLOPES = (-2, -1.5, -1, -0.7, -0.4, 0, 0.4, 0.7, 1, 1.5, 2)     # pixels right per pixel up
 
 
+def title_end(colour, l, t, b):
+    """-> the column just past the old title, or None when its letters cannot be picked out.
+
+    Letters are thin bright strokes of one colour that start next to the icon.  Broad shapes are not strokes,
+    and ornaments further along the ribbon have another colour or stand apart, so the wipe stops before them."""
+    xs, ys = range(l - 4, 144), range(t - 2, b + 2)
+    light = {(x, y): sum(v * k for v, k in zip(colour(x, y), (3, 6, 1))) / 10 for x in xs for y in ys}
+
+    def around(values, pick):       # pick (min or max) over 5 x 5, one direction at a time
+        for dx, dy in ((1, 0), (0, 1)):
+            values = {(x, y): pick(values.get((x + i * dx, y + i * dy), values[x, y]) for i in range(-2, 3))
+                      for x, y in values}
+        return values
+
+    base = around(around(light, min), max)
+    rows = range(t + 2, b - 2)
+    first = [(x, y) for x in range(l + 6, l + 45) for y in rows
+             if light[x, y] - base[x, y] > 40 and light[x, y] > 120]
+    if len(first) <= 10:
+        return None
+    ink = [sorted(colour(x, y)[k] for x, y in first)[len(first) // 2] for k in range(3)]
+    end = None
+    for x in range(l + 4, 140):
+        if sum(light[x, y] - base[x, y] > 30 and max(abs(p - q) for p, q in zip(colour(x, y), ink)) < 55
+               for y in rows) >= 2:
+            if end is not None and x - end > 10 and end > l + 40:     # not the icon's own edge
+                break
+            end = x + 1
+    return end
+
+
 def lettering(rgba, w, h, spec):
     """-> (left, top, right, bottom) of the old title, or None.
 
-    Worked out on a 256x64 copy, so the same numbers mean the same on every plate.  A column of lettering has
-    many sharp steps, in either direction; the slanted end of the ribbon has only a few.  The title ends before
-    the first wide run of quiet columns.  spec["end"] overrides where it ends."""
+    Worked out on a 256x64 copy, so the same numbers mean the same on every plate.  title_end() says where it
+    ends; when it cannot, a column of lettering is one with many sharp steps, and the title ends before the
+    first wide run of quiet columns.  spec["end"] overrides where it ends."""
     n = max(1, h // 64)
     l, t, _, b = spec["box"]
     l, t, b = l // n, t // n, b // n
@@ -56,9 +87,10 @@ def lettering(rgba, w, h, spec):
     def step(x, y, dx, dy, sharpness):
         return max(abs(p - q) for p, q in zip(colour(x, y), colour(x - dx, y - dy))) > sharpness
 
+    known = spec["end"] // n if spec.get("end") else title_end(colour, l, t, b)
     for sharpness, tall in STROKES:       # the second pass is for thin or faint lettering
-        end = spec["end"] // n if spec.get("end") else None
-        if end is None:
+        end = known
+        if end is None:       # dark lettering: go by sharp steps instead
             for x in range(l + 1, min(w // n - 4, LONGEST)):
                 if sum(step(x, y, 1, 0, sharpness) or step(x, y, 0, 1, sharpness) for y in range(t + 2, b - 2)) >= tall:
                     if end is not None and x - end > 20 and end > l + 40:     # not the icon
