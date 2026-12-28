@@ -22,6 +22,9 @@ class HeroRoomTests(unittest.TestCase):
         self.assertEqual(count, 1)
         self.assertEqual(changed, text.replace("$ScoreValue$万以上高级英雄", "$ScoreValue$0k+ Hero+"))
         self.assertEqual(room.replace("Config/DefaultUI.ini", text), (text, 0))
+        # The glossary may have translated the name word for word first.
+        literal = text.replace("$ScoreValue$万以上高级英雄", "$ScoreValue$ ten thousand and above advanced heroes")
+        self.assertEqual(room.replace("Localization/CHT/UTGameUI.cht", literal), (changed, 1))
 
     def test_default_room_name_fits_the_box(self):
         # The field holds 30 characters.

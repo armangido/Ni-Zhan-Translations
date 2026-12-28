@@ -8,5 +8,6 @@
  "创建或加入该地图的炼狱难度房间，<font color='#E84906'> 须英雄通关$PassTimes$次且英雄最高分数达到$ScoreValue$万，并且最快通关时长小于$MinDuration$分钟</font>，请继续努力！": "To create or join this map's Purgatory rooms,<br><font color='#E84906'>clear Hero $PassTimes$ times, score $ScoreValue$0k+, under $MinDuration$ min</font>.",
  "匹配该地图的炼狱难度，<font color='#E84906'> 须英雄通关$PassTimes$次且英雄最高分数达到$ScoreValue$万，并且最快通关时长小于$MinDuration$分钟</font>，请继续努力！": "To match on this map's Purgatory,<br><font color='#E84906'>clear Hero $PassTimes$ times, score $ScoreValue$0k+, under $MinDuration$ min</font>.",
  "当前地图为炼狱难度，<font color='#E84906'> 须英雄难度通关$PassTimes$次且最高分数达到$ScoreValue$万，并且最快通关时长小于$MinDuration$分钟</font>，才可切换到战斗位，请继续努力！": "To take a player slot on Purgatory,<br><font color='#E84906'>clear Hero $PassTimes$ times, score $ScoreValue$0k+, under $MinDuration$ min</font>.",
- "$ScoreValue$万以上高级英雄 $MapName$": "$ScoreValue$0k+ Hero+ $MapName$"
+ "$ScoreValue$万以上高级英雄 $MapName$": "$ScoreValue$0k+ Hero+ $MapName$",
+ "$ScoreValue$ ten thousand and above advanced heroes $MapName$": "$ScoreValue$0k+ Hero+ $MapName$"
 }
