@@ -10,7 +10,9 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
 import match_hud
 import nzqq_tr as tr
-from dialogue_boxes import _from_column, _wrap
+from collections import Counter
+
+from dialogue_boxes import _wrap
 
 DATA = "description-cards.json"
 TITLE = (90, 205, 225, 255)
@@ -29,6 +31,16 @@ def _panel(image):
     if not box:
         raise ValueError("empty picture")
     return box
+
+
+def _flatten(image, box):
+    """Take the lettering off a flat panel: each row of the box becomes the row's commonest colour, which is the
+    background (lettering never covers most of a row), so scanlines stay."""
+    l, t, r, b = box
+    for y in range(t, b):
+        row = image.crop((l, y, r, y + 1)).convert("RGBA")
+        colour = Counter(row.getpixel((x, 0)) for x in range(r - l)).most_common(1)[0][0]
+        image.paste(colour, (l, y, r, y + 1))
 
 
 def _draw(image, x, y, text, font, colour, anchor="la"):
@@ -59,7 +71,7 @@ def _rows(image, x, y, rows):
 
 def trap(image, spec):
     l, t, r, b = _panel(image)
-    _from_column(l + 4)(image, (l + 5, t + 5, r - 4, b - 4))
+    _flatten(image, (l + 5, t + 5, r - 4, b - 4))
     width, height = r - l - 13, b - t - 9
     title = spec["title"]
     tag = spec.get("tag", "")
@@ -82,7 +94,7 @@ def trap(image, spec):
 
 def monster(image, spec):
     l, t, r, b = _panel(image)
-    _from_column(l + 91)(image, (l + 92, t + 5, r - 4, b - 4))
+    _flatten(image, (l + 92, t + 5, r - 4, b - 4))
     rows = fit([("Monster Trait", TITLE, True, 2), (spec["body"], BODY, False, 0)], r - l - 100, b - t - 12, 13)
     _rows(image, l + 94, t + 8, rows)
 
@@ -99,7 +111,7 @@ def line(image, spec):
 
 def tip(image, spec):
     l, t, r, b = _panel(image)
-    _from_column(l + 6)(image, (l + 7, t + 6, r - 6, b - 6))
+    _flatten(image, (l + 7, t + 6, r - 6, b - 6))
     blocks = [(spec["body"], PINK, False, 0)]
     if spec.get("title"):
         blocks.insert(0, (spec["title"], (255, 255, 255, 255), True, 1))
@@ -142,7 +154,7 @@ def patches(image, spec):
         if patch.get("clear"):  # lettering on nothing
             image.paste((0, 0, 0, 0), (l, t, r, b))
         else:
-            _from_column(patch["column"] + dx if "column" in patch else l - 1)(image, (l, t, r, b))
+            _flatten(image, (l, t, r, b))
         colour = tuple(patch.get("colour", BODY))
         rows = fit([(patch["text"], colour, patch.get("bold", False), 0)], r - l - 2, b - t,
                    patch.get("size", 14))

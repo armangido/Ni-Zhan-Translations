@@ -828,7 +828,6 @@
       86,
       29
      ],
-     "column": 2,
      "text": "Bronze Crate",
      "size": 13,
      "colour": [
@@ -840,12 +839,11 @@
     },
     {
      "box": [
-      108,
+      106,
       3,
-      172,
+      175,
       29
      ],
-     "column": 106,
      "text": "Score",
      "size": 13,
      "align": "right",
@@ -856,7 +854,8 @@
       255
      ]
     }
-   ]
+   ],
+   "relative": true
   },
   "8431f497c4": {
    "type": "patches",
@@ -868,7 +867,6 @@
       86,
       29
      ],
-     "column": 2,
      "text": "Alloy Crate",
      "size": 13,
      "colour": [
@@ -880,12 +878,11 @@
     },
     {
      "box": [
-      108,
+      106,
       3,
-      172,
+      175,
       29
      ],
-     "column": 106,
      "text": "Score",
      "size": 13,
      "align": "right",
@@ -896,7 +893,8 @@
       255
      ]
     }
-   ]
+   ],
+   "relative": true
   },
   "1a1a11a9ff": {
    "type": "patches",
@@ -908,7 +906,6 @@
       86,
       29
      ],
-     "column": 2,
      "text": "Diamond Crate",
      "size": 13,
      "colour": [
@@ -920,12 +917,11 @@
     },
     {
      "box": [
-      108,
+      106,
       3,
-      172,
+      175,
       29
      ],
-     "column": 106,
      "text": "Score",
      "size": 13,
      "align": "right",
@@ -936,7 +932,8 @@
       255
      ]
     }
-   ]
+   ],
+   "relative": true
   },
   "f1efcf9879": {
    "type": "patches",
@@ -948,7 +945,6 @@
       86,
       29
      ],
-     "column": 2,
      "text": "Gold Crate",
      "size": 13,
      "colour": [
@@ -960,12 +956,11 @@
     },
     {
      "box": [
-      108,
+      106,
       3,
-      172,
+      175,
       29
      ],
-     "column": 106,
      "text": "Score",
      "size": 13,
      "align": "right",
@@ -976,7 +971,8 @@
       255
      ]
     }
-   ]
+   ],
+   "relative": true
   },
   "283d493ddc": {
    "type": "patches",
@@ -988,7 +984,6 @@
       86,
       29
      ],
-     "column": 2,
      "text": "Platinum Crate",
      "size": 13,
      "colour": [
@@ -1000,12 +995,11 @@
     },
     {
      "box": [
-      108,
+      106,
       3,
-      172,
+      175,
       29
      ],
-     "column": 106,
      "text": "Score",
      "size": 13,
      "align": "right",
@@ -1016,7 +1010,8 @@
       255
      ]
     }
-   ]
+   ],
+   "relative": true
   },
   "29b28c6578": {
    "type": "patches",
@@ -1028,7 +1023,6 @@
       86,
       29
      ],
-     "column": 2,
      "text": "Violet Gold Crate",
      "size": 13,
      "colour": [
@@ -1040,12 +1034,11 @@
     },
     {
      "box": [
-      108,
+      106,
       3,
-      172,
+      175,
       29
      ],
-     "column": 106,
      "text": "Score",
      "size": 13,
      "align": "right",
@@ -1056,7 +1049,8 @@
       255
      ]
     }
-   ]
+   ],
+   "relative": true
   },
   "e239b73cb0": {
    "type": "patches",
@@ -1068,7 +1062,6 @@
       86,
       29
      ],
-     "column": 2,
      "text": "Silver Crate",
      "size": 13,
      "colour": [
@@ -1080,12 +1073,11 @@
     },
     {
      "box": [
-      108,
+      106,
       3,
-      172,
+      175,
       29
      ],
-     "column": 106,
      "text": "Score",
      "size": 13,
      "align": "right",
@@ -1096,7 +1088,8 @@
       255
      ]
     }
-   ]
+   ],
+   "relative": true
   },
   "43ac08dce3": {
    "type": "columns",
@@ -1164,7 +1157,6 @@
       42
      ],
      "text": "Choose a trap to upgrade",
-     "column": 8,
      "align": "center",
      "colour": [
       90,
@@ -1181,7 +1173,6 @@
       145
      ],
      "text": "Upgrading this trap costs",
-     "column": 8,
      "colour": [
       90,
       205,
@@ -1198,7 +1189,6 @@
       145
      ],
      "text": "Continue?",
-     "column": 205,
      "colour": [
       90,
       205,
@@ -1221,7 +1211,6 @@
       66
      ],
      "text": "Upgrading this trap type costs",
-     "column": 8,
      "align": "center",
      "colour": [
       90,
@@ -1238,7 +1227,6 @@
       126
      ],
      "text": "Continue?",
-     "column": 8,
      "align": "center",
      "colour": [
       90,
@@ -1261,7 +1249,6 @@
       126
      ],
      "text": "Swap the Spike Trap for AA Missiles and upgrade Slow Traps to level 3",
-     "column": 8,
      "align": "center",
      "colour": [
       90,
@@ -1279,13 +1266,12 @@
    "patches": [
     {
      "box": [
-      8,
-      58,
-      317,
-      122
+      5,
+      56,
+      322,
+      126
      ],
      "text": "Change traps as asked and upgrade all your traps to the top level",
-     "column": 8,
      "align": "center",
      "colour": [
       90,
@@ -1329,13 +1315,12 @@
    "patches": [
     {
      "box": [
-      8,
-      8,
-      156,
-      86
+      6,
+      6,
+      160,
+      88
      ],
      "text": "Take a task at a task point. Earn reward stars to activate the BOSS.",
-     "column": 5,
      "size": 12
     }
    ]
@@ -1352,7 +1337,6 @@
       58
      ],
      "text": "Total ammo below 200",
-     "column": 8,
      "align": "center",
      "colour": [
       255,
@@ -1371,7 +1355,6 @@
       108
      ],
      "text": "Resupply needed",
-     "column": 8,
      "align": "center",
      "colour": [
       255,
@@ -1396,7 +1379,6 @@
       58
      ],
      "text": "Total HP below 60",
-     "column": 8,
      "align": "center",
      "colour": [
       255,
@@ -1415,7 +1397,6 @@
       108
      ],
      "text": "Resupply needed",
-     "column": 8,
      "align": "center",
      "colour": [
       255,
@@ -1440,7 +1421,6 @@
       58
      ],
      "text": "Enough coins to buy",
-     "column": 8,
      "align": "center",
      "colour": [
       140,
@@ -1459,7 +1439,6 @@
       108
      ],
      "text": "a random weapon",
-     "column": 8,
      "align": "center",
      "colour": [
       140,
