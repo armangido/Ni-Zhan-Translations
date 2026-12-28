@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
+import depot_fit_gfx  # noqa: E402
 import find_room_gfx  # noqa: E402
 import channel_list_gfx  # noqa: E402
 import quick_game_gfx  # noqa: E402
@@ -161,6 +162,8 @@ def patch_ui_package(raw, translate, version, rel):
         new = find_room_gfx.patch_package(new)
     if version == "v155" and rel in room_settings_gfx.PATHS:
         new = room_settings_gfx.patch_package(new)
+    if version == "v155" and rel in depot_fit_gfx.PATHS:
+        new = depot_fit_gfx.patch_package(new)
     if version == "v155" and rel in ui_texture_captions.paths():
         # Text painted into textures (the room's player list banner). Needs Pillow and the game's Oodle
         # library; without them the texture stays as it is and the labels above still install.

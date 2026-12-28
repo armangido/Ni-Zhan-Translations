@@ -149,6 +149,7 @@ class HelpMenuInstallTests(unittest.TestCase):
                 patch.object(ui_install.quick_game_gfx, "shrink_package", lambda raw: raw), \
                 patch.object(ui_install.room_settings_gfx, "patch_package", lambda raw: raw), \
                 patch.object(ui_install.find_room_gfx, "patch_package", lambda raw: raw), \
+                patch.object(ui_install.depot_fit_gfx, "patch_package", lambda raw, report=None: raw), \
                 patch.object(ui_install.ui_texture_captions, "patch_package", lambda raw, rel, report=None: raw):
             for rel in h.PATHS:
                 self.assertEqual(ui_install.patch_ui_package(b"x", None, "v155", rel)[0], b"xh")
