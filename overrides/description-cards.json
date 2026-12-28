@@ -14,6 +14,7 @@
   "CookedPC/Effects/HudEffect/HUD_Effects.upk",
   "CookedPC/Effects/HudEffect/HUD_Effects_3.upk",
   "CookedPC/Effects/HudEffect/HUD_Effects_4.upk",
+  "CookedPC/Effects/HudEffect/HUD_Effects_ATD.upk",
   "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk",
   "CookedPC/Effects/HudEffect/HUD_Effects_CCM.upk",
   "CookedPC/PEP/KZHud.upk",
@@ -285,6 +286,118 @@
    "Textures.jingyingbaibian",
    "Textures.zhugongjisha",
    "Textures.zhugongjishabaibian"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effects_ATD.upk": [
+   "Textures.T_ATD_HUD_JXD_01J",
+   "Textures.T_ATD_HUD_JXD_02X",
+   "Textures.T_ATD_HUD_JXD_03D",
+   "Textures.T_AYJY",
+   "Textures.T_AYJY_Mh",
+   "Textures.T_BHWW_01",
+   "Textures.T_BHWW_02",
+   "Textures.T_BNZT_01",
+   "Textures.T_BNZT_02",
+   "Textures.T_BYWZ_01",
+   "Textures.T_BYWZ_02",
+   "Textures.T_CGWX_01",
+   "Textures.T_CGWX_02",
+   "Textures.T_CHZX_01",
+   "Textures.T_CHZX_02",
+   "Textures.T_CXLD_01",
+   "Textures.T_CXLD_02",
+   "Textures.T_DZHY_01",
+   "Textures.T_DZHY_02",
+   "Textures.T_GYJZ_01",
+   "Textures.T_GYJZ_02",
+   "Textures.T_HUD_ATD_JXD",
+   "Textures.T_HUD_HuntingTheKing",
+   "Textures.T_HYZZ_01",
+   "Textures.T_HYZZ_02",
+   "Textures.T_JXZ_01",
+   "Textures.T_JXZ_02",
+   "Textures.T_KJYH_01",
+   "Textures.T_KJYH_02",
+   "Textures.T_KWTJ_01",
+   "Textures.T_KWTJ_02",
+   "Textures.T_KYTZ_01",
+   "Textures.T_KYTZ_02",
+   "Textures.T_LCPW_01",
+   "Textures.T_LCPW_02",
+   "Textures.T_LMZ_GJ01",
+   "Textures.T_LMZ_GJ02",
+   "Textures.T_LMZ_WH01",
+   "Textures.T_LMZ_WH02",
+   "Textures.T_LMZ_ZJ01",
+   "Textures.T_LMZ_ZJ02",
+   "Textures.T_LNSJ_01",
+   "Textures.T_LNSJ_02",
+   "Textures.T_LNXC_01",
+   "Textures.T_LNXC_02",
+   "Textures.T_MDXG_01",
+   "Textures.T_MDXG_02",
+   "Textures.T_MSMY_01",
+   "Textures.T_MSMY_02",
+   "Textures.T_PXGH_01",
+   "Textures.T_PXGH_02",
+   "Textures.T_QJLL_01",
+   "Textures.T_QJLL_02",
+   "Textures.T_QJTY_01",
+   "Textures.T_QJTY_02",
+   "Textures.T_QMQH_01",
+   "Textures.T_QMQH_02",
+   "Textures.T_SJKC",
+   "Textures.T_SJKC_Mh",
+   "Textures.T_SYZ_01",
+   "Textures.T_SYZ_02",
+   "Textures.T_TJZ_01",
+   "Textures.T_TJZ_02",
+   "Textures.T_TQSM_01",
+   "Textures.T_TQSM_02",
+   "Textures.T_TQYW_01",
+   "Textures.T_TQYW_02",
+   "Textures.T_TXTL_01",
+   "Textures.T_TXTL_02",
+   "Textures.T_TYYY_01",
+   "Textures.T_TYYY_02",
+   "Textures.T_TZCH_01",
+   "Textures.T_TZCH_02",
+   "Textures.T_VFX_GodKiller",
+   "Textures.T_VFX_GodKiller_A",
+   "Textures.T_VFX_HuntingTheKing_A1",
+   "Textures.T_VFX_ShiKunZhe",
+   "Textures.T_VFX_ShiKunZhe_A",
+   "Textures.T_VFX_TG_Effect_Creator_01",
+   "Textures.T_VFX_TG_Effect_Creator_02",
+   "Textures.T_VFX_TG_Effects_Apprentice",
+   "Textures.T_VFX_TG_Effects_Apprentice_A",
+   "Textures.T_VFX_TG_Effects_SpectrumGod",
+   "Textures.T_VFX_TG_Effects_SpectrumGod_A",
+   "Textures.T_VFX_TG_Effects_Teacher",
+   "Textures.T_VFX_TG_Effects_Teacher_A",
+   "Textures.T_WDJZ_01",
+   "Textures.T_WDJZ_02",
+   "Textures.T_WJGX_01",
+   "Textures.T_WJGX_02",
+   "Textures.T_WJGY_01",
+   "Textures.T_WJGY_02",
+   "Textures.T_WLHZ_01",
+   "Textures.T_WLHZ_02",
+   "Textures.T_WXKY_01",
+   "Textures.T_WXKY_02",
+   "Textures.T_WXSH_01",
+   "Textures.T_WXSH_02",
+   "Textures.T_WYTY_01",
+   "Textures.T_WYTY_02",
+   "Textures.T_XLHT_01",
+   "Textures.T_XLHT_02",
+   "Textures.T_XQSS_01",
+   "Textures.T_XQSS_02",
+   "Textures.T_YSZ_01",
+   "Textures.T_YSZ_02",
+   "Textures.T_ZYCZ_01",
+   "Textures.T_ZYCZ_02",
+   "Textures.T_ZZSN_01",
+   "Textures.T_ZZSN_02"
   ]
  },
  "boxes": {
@@ -8438,6 +8551,1819 @@
   "7302e859a5": {
    "type": "notice",
    "body": "Money is shared by all players in this mode. Spend it wisely!"
+  },
+  "a3b2153202": {
+   "type": "badge",
+   "text": "Abyss Cleanser",
+   "box": [
+    28,
+    48,
+    228,
+    98
+   ],
+   "colour": [
+    70,
+    190,
+    90
+   ]
+  },
+  "28dffe96de": {
+   "type": "badge",
+   "text": "Abyss Cleanser",
+   "box": [
+    28,
+    48,
+    228,
+    98
+   ],
+   "colour": [
+    70,
+    190,
+    90
+   ],
+   "flash": true,
+   "black": true
+  },
+  "9abfa51534": {
+   "type": "badge",
+   "text": "Lord of All",
+   "box": [
+    30,
+    40,
+    226,
+    90
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ]
+  },
+  "95be6817ad": {
+   "type": "badge",
+   "text": "Lord of All",
+   "box": [
+    30,
+    40,
+    226,
+    90
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ],
+   "flash": true
+  },
+  "3d278839a2": {
+   "type": "badge",
+   "text": "Above Heaven",
+   "box": [
+    34,
+    48,
+    222,
+    96
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ]
+  },
+  "f5e42d548b": {
+   "type": "badge",
+   "text": "Above Heaven",
+   "box": [
+    34,
+    48,
+    222,
+    96
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ],
+   "flash": true
+  },
+  "f27861bd72": {
+   "type": "badge",
+   "text": "The Forgotten",
+   "box": [
+    32,
+    48,
+    224,
+    96
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ]
+  },
+  "1811a9156f": {
+   "type": "badge",
+   "text": "The Forgotten",
+   "box": [
+    32,
+    48,
+    224,
+    96
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ],
+   "flash": true
+  },
+  "acf1893983": {
+   "type": "badge",
+   "text": "Astral Orbit",
+   "box": [
+    28,
+    52,
+    228,
+    102
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ]
+  },
+  "49e00965c3": {
+   "type": "badge",
+   "text": "Astral Orbit",
+   "box": [
+    28,
+    52,
+    228,
+    102
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ],
+   "flash": true
+  },
+  "c20b78e7e7": {
+   "type": "badge",
+   "text": "Star Seeker",
+   "box": [
+    40,
+    56,
+    216,
+    102
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ]
+  },
+  "0aefbafe8b": {
+   "type": "badge",
+   "text": "Star Seeker",
+   "box": [
+    40,
+    56,
+    216,
+    102
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ],
+   "flash": true
+  },
+  "082972e1aa": {
+   "type": "badge",
+   "text": "Sage of the Way",
+   "box": [
+    28,
+    40,
+    224,
+    92
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ]
+  },
+  "ef1b445f0e": {
+   "type": "badge",
+   "text": "Sage of the Way",
+   "box": [
+    28,
+    40,
+    224,
+    92
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ],
+   "flash": true,
+   "black": true
+  },
+  "5727287444": {
+   "type": "badge",
+   "text": "Cosmic Emperor",
+   "box": [
+    36,
+    50,
+    220,
+    94
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ]
+  },
+  "9a16cad9f4": {
+   "type": "badge",
+   "text": "Cosmic Emperor",
+   "box": [
+    36,
+    50,
+    220,
+    94
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ],
+   "flash": true
+  },
+  "484b61ad6f": {
+   "type": "badge",
+   "text": "Ghost Captain",
+   "box": [
+    38,
+    54,
+    218,
+    100
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "060b464d42": {
+   "type": "badge",
+   "text": "Ghost Captain",
+   "box": [
+    38,
+    54,
+    218,
+    100
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true
+  },
+  "1b337d35fc": {
+   "type": "badge",
+   "text": "Mirage Lord",
+   "box": [
+    38,
+    44,
+    218,
+    92
+   ],
+   "colour": [
+    210,
+    50,
+    40
+   ]
+  },
+  "fda95b2c76": {
+   "type": "badge",
+   "text": "Mirage Lord",
+   "box": [
+    38,
+    44,
+    218,
+    92
+   ],
+   "colour": [
+    210,
+    50,
+    40
+   ],
+   "flash": true
+  },
+  "aa61368272": {
+   "type": "badge",
+   "text": "Star Slayer",
+   "box": [
+    24,
+    36,
+    236,
+    106
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ],
+   "bare": true
+  },
+  "19e4acb129": {
+   "type": "badge",
+   "text": "Star Slayer",
+   "box": [
+    24,
+    36,
+    236,
+    106
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ],
+   "bare": true,
+   "flash": true,
+   "black": true
+  },
+  "5d8564dced": {
+   "type": "badge",
+   "text": "Armored Hero",
+   "box": [
+    36,
+    44,
+    220,
+    92
+   ],
+   "colour": [
+    210,
+    50,
+    40
+   ]
+  },
+  "d8732a1128": {
+   "type": "badge",
+   "text": "Armored Hero",
+   "box": [
+    36,
+    44,
+    220,
+    92
+   ],
+   "colour": [
+    210,
+    50,
+    40
+   ],
+   "flash": true,
+   "black": true
+  },
+  "7e863e8489": {
+   "type": "badge",
+   "text": "Fate Seer",
+   "box": [
+    28,
+    40,
+    224,
+    88
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ]
+  },
+  "7b0737481b": {
+   "type": "badge",
+   "text": "Fate Seer",
+   "box": [
+    28,
+    40,
+    224,
+    88
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "flash": true,
+   "black": true
+  },
+  "8f40635278": {
+   "type": "badge",
+   "text": "Frenzy Lord",
+   "box": [
+    30,
+    44,
+    224,
+    94
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "24a63d2601": {
+   "type": "badge",
+   "text": "Frenzy Lord",
+   "box": [
+    30,
+    44,
+    224,
+    94
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true,
+   "black": true
+  },
+  "d71b42679c": {
+   "type": "badge",
+   "text": "Truth Breaker",
+   "box": [
+    30,
+    44,
+    226,
+    92
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ]
+  },
+  "27a7791282": {
+   "type": "badge",
+   "text": "Truth Breaker",
+   "box": [
+    30,
+    44,
+    226,
+    92
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ],
+   "flash": true
+  },
+  "e2a121d79b": {
+   "type": "badge",
+   "text": "Winged Order",
+   "box": [
+    46,
+    46,
+    208,
+    88
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "70ea2ed60b": {
+   "type": "badge",
+   "text": "Winged Order",
+   "box": [
+    46,
+    46,
+    208,
+    88
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true,
+   "black": true
+  },
+  "988d8a5f94": {
+   "type": "badge",
+   "text": "Radiant Crown",
+   "box": [
+    46,
+    44,
+    212,
+    86
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ]
+  },
+  "ac4d8e2974": {
+   "type": "badge",
+   "text": "Radiant Crown",
+   "box": [
+    46,
+    44,
+    212,
+    86
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "flash": true,
+   "black": true
+  },
+  "4a08203e84": {
+   "type": "badge",
+   "text": "Golden Halo",
+   "box": [
+    52,
+    44,
+    204,
+    86
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ]
+  },
+  "8e2575b87a": {
+   "type": "badge",
+   "text": "Golden Halo",
+   "box": [
+    52,
+    44,
+    204,
+    86
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "flash": true,
+   "black": true
+  },
+  "bdf5839389": {
+   "type": "badge",
+   "text": "Doom Arbiter",
+   "box": [
+    48,
+    42,
+    208,
+    86
+   ],
+   "colour": [
+    130,
+    105,
+    80
+   ]
+  },
+  "d6574855f6": {
+   "type": "badge",
+   "text": "Doom Arbiter",
+   "box": [
+    48,
+    42,
+    208,
+    86
+   ],
+   "colour": [
+    130,
+    105,
+    80
+   ],
+   "flash": true
+  },
+  "cd9e048232": {
+   "type": "badge",
+   "text": "Mystic Arbiter",
+   "box": [
+    48,
+    42,
+    208,
+    86
+   ],
+   "colour": [
+    130,
+    105,
+    80
+   ]
+  },
+  "0ab531f87b": {
+   "type": "badge",
+   "text": "Mystic Arbiter",
+   "box": [
+    48,
+    42,
+    208,
+    86
+   ],
+   "colour": [
+    130,
+    105,
+    80
+   ],
+   "flash": true
+  },
+  "888e4a450f": {
+   "type": "badge",
+   "text": "Destined Star",
+   "box": [
+    30,
+    42,
+    226,
+    96
+   ],
+   "colour": [
+    130,
+    105,
+    80
+   ]
+  },
+  "de9dc3cdfe": {
+   "type": "badge",
+   "text": "Destined Star",
+   "box": [
+    30,
+    42,
+    226,
+    96
+   ],
+   "colour": [
+    130,
+    105,
+    80
+   ],
+   "flash": true,
+   "black": true
+  },
+  "4194757bc0": {
+   "type": "badge",
+   "text": "Doomsday Demon",
+   "box": [
+    34,
+    42,
+    222,
+    92
+   ],
+   "colour": [
+    210,
+    50,
+    40
+   ]
+  },
+  "ccb5cbe8e4": {
+   "type": "badge",
+   "text": "Doomsday Demon",
+   "box": [
+    34,
+    42,
+    222,
+    92
+   ],
+   "colour": [
+    210,
+    50,
+    40
+   ],
+   "flash": true
+  },
+  "abebd78399": {
+   "type": "badge",
+   "text": "Return at Dawn",
+   "box": [
+    34,
+    42,
+    222,
+    90
+   ],
+   "colour": [
+    210,
+    50,
+    40
+   ]
+  },
+  "61a0daa1d9": {
+   "type": "badge",
+   "text": "Return at Dawn",
+   "box": [
+    34,
+    42,
+    222,
+    90
+   ],
+   "colour": [
+    210,
+    50,
+    40
+   ],
+   "flash": true
+  },
+  "2c399f118c": {
+   "type": "badge",
+   "text": "Sky Edict",
+   "box": [
+    32,
+    50,
+    224,
+    98
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ]
+  },
+  "e642b6955e": {
+   "type": "badge",
+   "text": "Sky Edict",
+   "box": [
+    32,
+    50,
+    224,
+    98
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ],
+   "flash": true
+  },
+  "9b676d28b6": {
+   "type": "badge",
+   "text": "Ashen Abyss",
+   "box": [
+    46,
+    50,
+    210,
+    94
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ]
+  },
+  "1dc837dff0": {
+   "type": "badge",
+   "text": "Ashen Abyss",
+   "box": [
+    46,
+    50,
+    210,
+    94
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "flash": true
+  },
+  "57ab394849": {
+   "type": "badge",
+   "text": "Set Sail",
+   "box": [
+    40,
+    38,
+    216,
+    86
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "8599d33f44": {
+   "type": "badge",
+   "text": "Set Sail",
+   "box": [
+    40,
+    38,
+    216,
+    86
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true
+  },
+  "b14e78c269": {
+   "type": "badge",
+   "text": "Forbidden Tide",
+   "box": [
+    28,
+    40,
+    228,
+    94
+   ],
+   "colour": [
+    120,
+    140,
+    170
+   ]
+  },
+  "7dd8a7bde6": {
+   "type": "badge",
+   "text": "Forbidden Tide",
+   "box": [
+    28,
+    40,
+    228,
+    94
+   ],
+   "colour": [
+    120,
+    140,
+    170
+   ],
+   "flash": true,
+   "black": true
+  },
+  "13643d74e0": {
+   "type": "badge",
+   "text": "The Blessed",
+   "box": [
+    36,
+    36,
+    220,
+    84
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ],
+   "bare": true
+  },
+  "8b39f21bbb": {
+   "type": "badge",
+   "text": "The Blessed",
+   "box": [
+    36,
+    36,
+    220,
+    84
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ],
+   "bare": true,
+   "flash": true
+  },
+  "bbf1e35c9c": {
+   "type": "badge",
+   "text": "Sky Wrath",
+   "box": [
+    46,
+    42,
+    210,
+    94
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ],
+   "bare": true
+  },
+  "1e73a13b72": {
+   "type": "badge",
+   "text": "Sky Wrath",
+   "box": [
+    46,
+    42,
+    210,
+    94
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ],
+   "bare": true,
+   "flash": true
+  },
+  "0534bb831e": {
+   "type": "badge",
+   "text": "Divine Matriarch",
+   "box": [
+    30,
+    48,
+    226,
+    94
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ]
+  },
+  "4c9650993d": {
+   "type": "badge",
+   "text": "Divine Matriarch",
+   "box": [
+    30,
+    48,
+    226,
+    94
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ],
+   "flash": true
+  },
+  "6a313449d7": {
+   "type": "badge",
+   "text": "Shadow Guard",
+   "box": [
+    30,
+    42,
+    226,
+    96
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ]
+  },
+  "da5245f3a6": {
+   "type": "badge",
+   "text": "Shadow Guard",
+   "box": [
+    30,
+    42,
+    226,
+    96
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ],
+   "flash": true,
+   "black": true
+  },
+  "0e570df43b": {
+   "type": "badge",
+   "text": "Void Harmony",
+   "box": [
+    28,
+    40,
+    228,
+    92
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ]
+  },
+  "f288a0a00e": {
+   "type": "badge",
+   "text": "Void Harmony",
+   "box": [
+    28,
+    40,
+    228,
+    92
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ],
+   "flash": true
+  },
+  "bd1ee0e18a": {
+   "type": "badge",
+   "text": "Eternal Glory",
+   "box": [
+    34,
+    44,
+    222,
+    96
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ]
+  },
+  "5a6442d7a4": {
+   "type": "badge",
+   "text": "Eternal Glory",
+   "box": [
+    34,
+    44,
+    222,
+    96
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "flash": true
+  },
+  "7b4fea05a0": {
+   "type": "badge",
+   "text": "Heaven's Judge",
+   "box": [
+    50,
+    40,
+    206,
+    86
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "bcb3e0a975": {
+   "type": "badge",
+   "text": "Heaven's Judge",
+   "box": [
+    50,
+    40,
+    206,
+    86
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true
+  },
+  "e15cca6408": {
+   "type": "badge",
+   "text": "God Killer",
+   "box": [
+    50,
+    30,
+    206,
+    92
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ],
+   "bare": true
+  },
+  "475589810c": {
+   "type": "badge",
+   "text": "God Killer",
+   "box": [
+    50,
+    30,
+    206,
+    92
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ],
+   "bare": true,
+   "flash": true,
+   "black": true
+  },
+  "dd8893debd": {
+   "type": "badge",
+   "text": "Kun Eater",
+   "box": [
+    20,
+    28,
+    238,
+    100
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ],
+   "bare": true
+  },
+  "6f3afa400b": {
+   "type": "badge",
+   "text": "Kun Eater",
+   "box": [
+    20,
+    28,
+    238,
+    100
+   ],
+   "colour": [
+    60,
+    170,
+    230
+   ],
+   "bare": true,
+   "flash": true
+  },
+  "d195875bc6": {
+   "type": "badge",
+   "text": "Apprentice",
+   "box": [
+    58,
+    34,
+    200,
+    96
+   ],
+   "colour": [
+    70,
+    190,
+    90
+   ],
+   "bare": true
+  },
+  "003d1908b1": {
+   "type": "badge",
+   "text": "Apprentice",
+   "box": [
+    58,
+    34,
+    200,
+    96
+   ],
+   "colour": [
+    70,
+    190,
+    90
+   ],
+   "bare": true,
+   "flash": true
+  },
+  "c1db9f5b3d": {
+   "type": "badge",
+   "text": "Codex Master",
+   "box": [
+    38,
+    34,
+    218,
+    98
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ],
+   "bare": true
+  },
+  "2f829874d8": {
+   "type": "badge",
+   "text": "Codex Master",
+   "box": [
+    38,
+    34,
+    218,
+    98
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ],
+   "bare": true,
+   "flash": true
+  },
+  "44cdba3987": {
+   "type": "badge",
+   "text": "Mentor",
+   "box": [
+    58,
+    34,
+    200,
+    96
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "bare": true
+  },
+  "2f90b31c01": {
+   "type": "badge",
+   "text": "Mentor",
+   "box": [
+    58,
+    34,
+    200,
+    96
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "bare": true,
+   "flash": true
+  },
+  "741244e0e6": {
+   "type": "badge",
+   "text": "Realm Conqueror",
+   "box": [
+    38,
+    48,
+    218,
+    96
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ]
+  },
+  "d25b9bcd4b": {
+   "type": "badge",
+   "text": "Realm Conqueror",
+   "box": [
+    38,
+    48,
+    218,
+    96
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ],
+   "flash": true
+  },
+  "5c7722e296": {
+   "type": "badge",
+   "text": "Void's End",
+   "box": [
+    26,
+    40,
+    230,
+    92
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ]
+  },
+  "1b76723034": {
+   "type": "badge",
+   "text": "Void's End",
+   "box": [
+    26,
+    40,
+    230,
+    92
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ],
+   "flash": true
+  },
+  "9bfb52f25f": {
+   "type": "badge",
+   "text": "Flawless Unity",
+   "box": [
+    36,
+    44,
+    220,
+    94
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "92442bc9e6": {
+   "type": "badge",
+   "text": "Flawless Unity",
+   "box": [
+    36,
+    44,
+    220,
+    94
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true
+  },
+  "5aae047d1b": {
+   "type": "badge",
+   "text": "Eternal Lord",
+   "box": [
+    32,
+    44,
+    224,
+    96
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "efd41c5288": {
+   "type": "badge",
+   "text": "Eternal Lord",
+   "box": [
+    32,
+    44,
+    224,
+    96
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true,
+   "black": true
+  },
+  "250cce8615": {
+   "type": "badge",
+   "text": "Earth Majesty",
+   "box": [
+    38,
+    48,
+    218,
+    96
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ]
+  },
+  "969cb0f4cf": {
+   "type": "badge",
+   "text": "Earth Majesty",
+   "box": [
+    38,
+    48,
+    218,
+    96
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "flash": true
+  },
+  "03ac41f9a2": {
+   "type": "badge",
+   "text": "Mountain & Sea",
+   "box": [
+    30,
+    52,
+    226,
+    104
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ]
+  },
+  "2e110c7fdc": {
+   "type": "badge",
+   "text": "Mountain & Sea",
+   "box": [
+    30,
+    52,
+    226,
+    104
+   ],
+   "colour": [
+    230,
+    130,
+    30
+   ],
+   "flash": true
+  },
+  "1724b49b27": {
+   "type": "badge",
+   "text": "Sky Guardian",
+   "box": [
+    44,
+    46,
+    212,
+    92
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "775f3b2b8f": {
+   "type": "badge",
+   "text": "Sky Guardian",
+   "box": [
+    44,
+    46,
+    212,
+    92
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true
+  },
+  "5b27248def": {
+   "type": "badge",
+   "text": "Wheel of Fate",
+   "box": [
+    48,
+    48,
+    208,
+    94
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ]
+  },
+  "f6fdebdae8": {
+   "type": "badge",
+   "text": "Wheel of Fate",
+   "box": [
+    48,
+    48,
+    208,
+    94
+   ],
+   "colour": [
+    215,
+    165,
+    40
+   ],
+   "flash": true
+  },
+  "53419c6d91": {
+   "type": "badge",
+   "text": "Star Envoy",
+   "box": [
+    46,
+    36,
+    212,
+    90
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ]
+  },
+  "319af8d9e1": {
+   "type": "badge",
+   "text": "Star Envoy",
+   "box": [
+    46,
+    36,
+    212,
+    90
+   ],
+   "colour": [
+    40,
+    170,
+    180
+   ],
+   "flash": true,
+   "black": true
+  },
+  "a8c9c95018": {
+   "type": "badge",
+   "text": "Godfall",
+   "box": [
+    44,
+    38,
+    214,
+    108
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ]
+  },
+  "66964f040f": {
+   "type": "badge",
+   "text": "Godfall",
+   "box": [
+    44,
+    38,
+    214,
+    108
+   ],
+   "colour": [
+    140,
+    90,
+    220
+   ],
+   "flash": true
+  },
+  "4ea9c4f531": {
+   "type": "badge",
+   "text": "Blazing Light",
+   "box": [
+    52,
+    46,
+    206,
+    90
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ]
+  },
+  "825769cac3": {
+   "type": "badge",
+   "text": "Blazing Light",
+   "box": [
+    52,
+    46,
+    206,
+    90
+   ],
+   "colour": [
+    50,
+    110,
+    220
+   ],
+   "flash": true
+  },
+  "835ff45ec5": {
+   "type": "badge",
+   "text": "Ten Years On",
+   "box": [
+    56,
+    56,
+    200,
+    94
+   ],
+   "colour": [
+    120,
+    140,
+    170
+   ]
+  },
+  "46a12dce65": {
+   "type": "badge",
+   "text": "Ten Years On",
+   "box": [
+    56,
+    56,
+    200,
+    94
+   ],
+   "colour": [
+    120,
+    140,
+    170
+   ],
+   "flash": true
+  },
+  "960c521eec": {
+   "type": "badge",
+   "text": "Creator",
+   "box": [
+    44,
+    92,
+    212,
+    162
+   ],
+   "colour": [
+    230,
+    160,
+    40
+   ],
+   "bare": true
+  },
+  "52db38ef6f": {
+   "type": "badge",
+   "text": "Creator",
+   "box": [
+    44,
+    92,
+    212,
+    162
+   ],
+   "colour": [
+    230,
+    160,
+    40
+   ],
+   "bare": true,
+   "flash": true
+  },
+  "3990abf369": {
+   "type": "badge",
+   "text": "KING OF THE HUNT",
+   "box": [
+    50,
+    22,
+    486,
+    116
+   ],
+   "colour": [
+    110,
+    55,
+    10
+   ],
+   "face": [
+    [
+     255,
+     246,
+     190
+    ],
+    [
+     245,
+     190,
+     60
+    ]
+   ],
+   "plain": true
+  },
+  "068fef94a5": {
+   "type": "badge",
+   "text": "KING OF THE HUNT",
+   "box": [
+    50,
+    22,
+    486,
+    116
+   ],
+   "colour": [
+    190,
+    190,
+    190
+   ],
+   "face": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     215,
+     215,
+     215
+    ]
+   ],
+   "plain": true
+  },
+  "b0a9e45964": {
+   "type": "badge",
+   "text": "WAKE-UP POINT",
+   "box": [
+    60,
+    14,
+    452,
+    122
+   ],
+   "colour": [
+    150,
+    80,
+    10
+   ],
+   "face": [
+    [
+     255,
+     236,
+     90
+    ],
+    [
+     236,
+     172,
+     0
+    ]
+   ],
+   "bare": true
+  },
+  "c84558ca28": {
+   "type": "badge",
+   "text": "WAKE",
+   "box": [
+    2,
+    4,
+    126,
+    124
+   ],
+   "colour": [
+    150,
+    80,
+    10
+   ],
+   "face": [
+    [
+     255,
+     236,
+     90
+    ],
+    [
+     236,
+     172,
+     0
+    ]
+   ],
+   "bare": true
+  },
+  "ca18ff59d5": {
+   "type": "badge",
+   "text": "UP",
+   "box": [
+    2,
+    4,
+    126,
+    124
+   ],
+   "colour": [
+    150,
+    80,
+    10
+   ],
+   "face": [
+    [
+     255,
+     236,
+     90
+    ],
+    [
+     236,
+     172,
+     0
+    ]
+   ],
+   "bare": true
+  },
+  "49073e3f6d": {
+   "type": "badge",
+   "text": "POINT",
+   "box": [
+    2,
+    4,
+    126,
+    124
+   ],
+   "colour": [
+    150,
+    80,
+    10
+   ],
+   "face": [
+    [
+     255,
+     236,
+     90
+    ],
+    [
+     236,
+     172,
+     0
+    ]
+   ],
+   "bare": true
   }
  }
 }

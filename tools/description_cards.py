@@ -11,7 +11,9 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   stamp    a short word inside a tilted stamp
   caption  an in-match prompt in its own shape, with a gap where the game draws a key
   notice   a two-line prompt behind a "!" mark, which is kept
+  badge    a player title or other lettering on an emblem (tools/badges.py)
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
+import badges
 import match_hud
 import nzqq_tr as tr
 from dialogue_boxes import _wrap
@@ -426,7 +428,7 @@ def stamp(image, spec):
 
 KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
          "word": word, "stamp": stamp, "caption": caption,
-         "notice": notice}
+         "notice": notice, "badge": badges.paint}
 
 
 def paint(image, spec):

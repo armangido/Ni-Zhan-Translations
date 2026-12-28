@@ -35,6 +35,15 @@ class CardPaintTests(unittest.TestCase):
             if spec["type"] in ("trap", "monster"):
                 cards.paint(self.panel((256, 128), (2, 2, 252, 124)), spec)
 
+    def test_every_badge_text_fits_its_box(self):
+        specs = [s for s in cards.table()["boxes"].values() if s["type"] == "badge"]
+        self.assertGreater(len(specs), 100)
+        for spec in specs:
+            left, top, right, bottom = spec["box"]
+            size = (512, 128) if right > 256 else (256, 256) if bottom > 128 else (256, 128)
+            image = Image.new("RGBA", size, (90, 40, 20, 255))
+            cards.paint(image, spec)
+
     def test_old_lettering_goes_and_the_border_stays(self):
         image = self.panel((256, 128), (2, 2, 252, 124))
         ImageDraw.Draw(image).rectangle((200, 100, 240, 110), fill=(255, 255, 255, 255))

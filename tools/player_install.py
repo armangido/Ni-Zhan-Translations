@@ -59,7 +59,7 @@ ONLY = {
     "pictures": {"overrides/" + n + ".json" for n in (
         "description-cards", "dialogue-boxes", "match-hud-banners", "match-hud-captions", "scoreboard-captions",
         "tab-scoreboard-captions")} | {"tools/" + n + ".py" for n in (
-        "description_cards", "dialogue_boxes", "match_banners", "match_hud")},
+        "badges", "description_cards", "dialogue_boxes", "match_banners", "match_hud")},
     "script": {"overrides/script-strings.json", "tools/script_strings.py"},
 }
 VERSION_ONLY = {"ui": "ui-manifest.json", "pictures": "scoreboard-manifest.json", "script": "script-manifest.json"}
