@@ -265,10 +265,13 @@ class TabCaptionDataTests(unittest.TestCase):
         manifest = score.tr.load(score.tr.ROOT / "versions/v155/scoreboard-manifest.json")
         import match_hud
 
+        import description_cards
+
         import match_banners
 
         self.assertEqual(set(manifest["files"]),
-                         {score.REL} | set(self.packages()) | set(match_hud.table()) | set(match_banners.table()["packages"]))
+                         {score.REL} | set(self.packages()) | set(match_hud.table()) | set(match_banners.table()["packages"])
+                         | set(description_cards.table()["packages"]))
 
     @unittest.skipUnless((GAME / score.TAB_REL).is_file(), "v155 game required")
     @patch.object(texture, "oodle", oodle.load(GAME))
