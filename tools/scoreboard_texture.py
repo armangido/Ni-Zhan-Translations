@@ -175,6 +175,7 @@ def install(game, version, backup_root, apply=True):
     manifest = tr.ROOT / "versions" / version / "scoreboard-manifest.json"
 
     def build(rel, raw):
+        import description_cards
         import dialogue_boxes
         import match_banners
         import match_hud
@@ -191,7 +192,11 @@ def install(game, version, backup_root, apply=True):
         if hud:
             data = match_hud.build_textures(data, hud)
             names += sorted(hud)
-        banners, dialogs = match_banners.table(), dialogue_boxes.table()
+        banners, dialogs, cards = match_banners.table(), dialogue_boxes.table(), description_cards.table()
+        dialogs = {"packages": set(dialogs["packages"]) | set(cards["packages"]),
+                   "named": {r: dialogs["named"].get(r, []) + cards["named"].get(r, [])
+                             for r in set(dialogs["named"]) | set(cards["named"])},
+                   "boxes": {**dialogs["boxes"], **cards["boxes"]}}
         if rel in banners["packages"] or rel in dialogs["packages"]:
             report = []
             named = list(banners.get("named", {}).get(rel, ())) + dialogs["named"].get(rel, [])

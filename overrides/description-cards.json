@@ -1,0 +1,1492 @@
+{
+ "about": "Descriptions, reward lines and card-pick lines painted into HUD textures by tools/description_cards.py with the scoreboard install. boxes: picture hash -> what to write.",
+ "packages": [
+  "CookedPC/ATD/UI/ATD10GameUIAsset.upk",
+  "CookedPC/ATD/UI/ATD15GameUIAsset.upk",
+  "CookedPC/ATD/UI/ATD32_HUD.upk",
+  "CookedPC/ATD/UI/ATD33_HUD.upk",
+  "CookedPC/ATD/UI/ATD34_HUD.upk",
+  "CookedPC/ATD/UI/ATDGameUIAssert.upk",
+  "CookedPC/ATD/UI/ATDHUD.upk",
+  "CookedPC/Bio/BioZombieHUD.upk",
+  "CookedPC/PEP/KZHud.upk",
+  "CookedPC/PVE/LDHUD.upk",
+  "CookedPC/PVE/PVEHUD.upk",
+  "CookedPC/PVE/SVHUD.upk",
+  "CookedPC/UI/AD14HUD.upk"
+ ],
+ "named": {
+  "CookedPC/ATD/UI/ATDGameUIAssert.upk": [
+   ".Enemy_Armor_Des",
+   ".Enemy_Fly_Des",
+   ".Enemy_Hunter_Des",
+   ".Enemy_Melee_Des",
+   ".Enemy_Range_Des",
+   ".STM_Anti-air_missile_Des",
+   ".STM_DecoyDroid_Des",
+   ".STM_FlameThrower_Des",
+   ".STM_FlameTower_Des",
+   ".STM_LaserStorm_Des",
+   ".STM_Laser_on_rails_Des",
+   ".STM_MedicStation_Des",
+   ".STM_MineDispenser_Des",
+   ".STM_PlasmaCannon_Des",
+   ".STM_RepairStation_Des",
+   ".STM_SentryGun_Des",
+   ".STM_ShockwaveGenerator_Des",
+   ".STM_Spike_Des",
+   ".STM_StaticField_Des"
+  ],
+  "CookedPC/ATD/UI/ATDHUD.upk": [
+   "Textures.TabScore_BronzeReward",
+   "Textures.TabScore_CompoundMetal",
+   "Textures.TabScore_DiamondReward",
+   "Textures.TabScore_GoldReward",
+   "Textures.TabScore_PlatinumReward",
+   "Textures.TabScore_PurpleMetal",
+   "Textures.TabScore_SilverReward"
+  ],
+  "CookedPC/Bio/BioZombieHUD.upk": [
+   "Textures.Desc_RotateSpear",
+   "Zombie.ZombieHUD_SkillInfo_Lv1_DarkStar",
+   "Zombie.ZombieHUD_SkillInfo_Lv3_DarkStar",
+   "Zombie.ZombieHUD_SkillInfo_Lv3_MirrorShadow"
+  ],
+  "CookedPC/PVE/LDHUD.upk": [
+   "Textures.TabScore_BronzeReward",
+   "Textures.TabScore_DiamondReward",
+   "Textures.TabScore_GoldReward",
+   "Textures.TabScore_PlatinumReward",
+   "Textures.TabScore_SilverReward"
+  ],
+  "CookedPC/PVE/PVEHUD.upk": [
+   "TKTHUDTexture.22",
+   "TKTHUDTexture.23",
+   "TKTHUDTexture.24",
+   "TKTHUDTexture.27",
+   "TKTHUDTexture.28",
+   "TKTHUDTexture.29"
+  ]
+ },
+ "boxes": {
+  "02bc932aca": {
+   "type": "trap",
+   "title": "Tread Trap",
+   "place": "Slope",
+   "body": "Keeps slowing and damaging monsters that cross the tread."
+  },
+  "6fd7b5badf": {
+   "type": "trap",
+   "title": "Quantum Tower",
+   "place": "Flat",
+   "body": "Repairs damaged traps inside its shield with a repair beam, then recharges when out of energy."
+  },
+  "e78fed40cc": {
+   "type": "trap",
+   "title": "Annihilation Core",
+   "place": "Wall",
+   "body": "Its nebula ray damages enemies passing through. Place 4 or 6 facing each other for a heavy linked effect."
+  },
+  "7c93f49e1e": {
+   "type": "trap",
+   "title": "Aqua Ice Lotus",
+   "place": "Wall",
+   "body": "Collapse Orb branch. The ice lotus bursts, freezing targets so they cannot move."
+  },
+  "ca42246dc4": {
+   "type": "trap",
+   "title": "Collapse Orb",
+   "place": "Wall",
+   "body": "The bomb implodes, then blasts everything around it with devastating force."
+  },
+  "01eb2166d1": {
+   "type": "trap",
+   "title": "Black Crystal Twin",
+   "place": "Ground",
+   "body": "Flak branch. Its missiles keep tracking air targets and deal area damage."
+  },
+  "a407e4325f": {
+   "type": "trap",
+   "title": "Sky Wing Sentry",
+   "place": "Ground",
+   "body": "Fires anti-air shells for area damage and slows the enemies hit."
+  },
+  "3597224727": {
+   "type": "trap",
+   "title": "Focus Cannon",
+   "place": "Ceiling",
+   "body": "Attacks enemies automatically. Deadly against armored monsters.",
+   "awaken": "Hero unlock"
+  },
+  "198d458c84": {
+   "type": "trap",
+   "title": "Nuclear Engine",
+   "place": "Ground",
+   "body": "No slow, but more attack power. Allies who share the kill earn extra money."
+  },
+  "daf9b3e494": {
+   "type": "trap",
+   "title": "Treasure Platform",
+   "place": "Ground",
+   "body": "Keeps collecting coins. Placed well, it raises your income a lot."
+  },
+  "0eb5463f74": {
+   "type": "trap",
+   "title": "Reaper",
+   "place": "Ground",
+   "body": "Damages and tears enemies. The farther they move, the more they bleed.",
+   "awaken": "Awakening: slices the body. Damage grows the longer it cuts."
+  },
+  "f581bb19ab": {
+   "type": "trap",
+   "title": "Reaper",
+   "place": "Ground",
+   "body": "Damages and tears enemies, so they keep bleeding."
+  },
+  "acfb5d45ba": {
+   "type": "trap",
+   "title": "Reaper",
+   "place": "Ground",
+   "body": "Damages and tears enemies, so they bleed for a long time."
+  },
+  "8f8ba6a25a": {
+   "type": "trap",
+   "title": "Cutter",
+   "place": "Ground",
+   "body": "Deals constant damage. The longer enemies stay, the more they take.",
+   "awaken": "Awakening: slices the body. Damage grows the longer it cuts."
+  },
+  "f563063b03": {
+   "type": "trap",
+   "title": "Cutter",
+   "place": "Ground",
+   "body": "Deals constant damage. The longer enemies stay, the more they take."
+  },
+  "da5f293f81": {
+   "type": "trap",
+   "title": "Prophet Dragon Egg",
+   "place": "Ground",
+   "body": "Gives a random reward after some rounds. Only one can be placed."
+  },
+  "d061ae27c3": {
+   "type": "trap",
+   "title": "X Pulse Cannon",
+   "place": "Ground",
+   "body": "Its strong EM pulse disrupts enemies. Each shot also damages the trap."
+  },
+  "2aa72c50d4": {
+   "type": "trap",
+   "title": "Focus Flak",
+   "place": "Ground",
+   "body": "Fires charged electrons at enemy air units."
+  },
+  "27f855f218": {
+   "type": "trap",
+   "title": "Sentry Gun",
+   "place": "Ground",
+   "body": "Wide, steady, accurate fire. Very good against fast enemies."
+  },
+  "30d0994483": {
+   "type": "trap",
+   "title": "Frost Gun Launcher",
+   "place": "Wall",
+   "body": "Enemies that take enough frost damage from it are frozen."
+  },
+  "b871d675d7": {
+   "type": "trap",
+   "title": "Venom Gale",
+   "place": "Wall",
+   "body": "Poison wind with longer reach and lasting poison damage."
+  },
+  "eb9c14bef0": {
+   "type": "trap",
+   "title": "Gale Trap",
+   "place": "Wall",
+   "body": "Blows away enemies caught in the wind."
+  },
+  "cc91bea4cb": {
+   "type": "trap",
+   "title": "Ion Emitter: Shark",
+   "place": "Ground",
+   "body": "Shark-gill muzzle on a sturdy base. The ace of ground battles."
+  },
+  "0ad3424833": {
+   "type": "trap",
+   "title": "Ion Emitter",
+   "place": "Ground",
+   "body": "Fires a powerful ion beam that damages enemies."
+  },
+  "d03004b6a4": {
+   "type": "trap",
+   "title": "Pulse Shield Tower",
+   "place": "Ceiling",
+   "body": "Gives nearby friendly traps some resistance to EMP."
+  },
+  "eb1e197800": {
+   "type": "trap",
+   "title": "High-Energy Laser",
+   "place": "Ceiling",
+   "body": "A laser blade with huge damage. It even cuts Boss heavy armor.",
+   "awaken": "Hero unlock"
+  },
+  "e168faf205": {
+   "type": "trap",
+   "title": "Thermal Laser",
+   "place": "Wall",
+   "body": "A super-hot laser that may paralyze enemies."
+  },
+  "317fe2c321": {
+   "type": "trap",
+   "title": "Resonance Electrode",
+   "place": "Wall",
+   "body": "Shocks enemies. Nearby electrodes link into a stronger grid."
+  },
+  "ddcd57d70a": {
+   "type": "trap",
+   "title": "Apocalypse Trap",
+   "place": "Ground",
+   "body": "Hits 4 targets with damage that keeps rising over time."
+  },
+  "f602f6d552": {
+   "type": "trap",
+   "title": "Medical Station",
+   "place": "Wall",
+   "body": "Restores health once every so often."
+  },
+  "7818a8def1": {
+   "type": "trap",
+   "title": "Drifting Mine",
+   "place": "Ground",
+   "body": "Explodes over an area when triggered. Great against crowds.",
+   "awaken": "Hero unlock"
+  },
+  "e836e6d908": {
+   "type": "trap",
+   "title": "Frost Hail",
+   "place": "Ground",
+   "body": "Explodes 3 times outward when enemies enter, and slows them."
+  },
+  "a8029318f3": {
+   "type": "trap",
+   "title": "Mech Pioneer",
+   "place": "Ground",
+   "body": "Launches robots that chase their target and explode."
+  },
+  "f04c655bc9": {
+   "type": "trap",
+   "title": "AA Missile",
+   "place": "Ground",
+   "body": "Tracking missiles that counter air enemies. Cannot hit the ground.",
+   "awaken": "Hero unlock"
+  },
+  "10a3b4035b": {
+   "type": "trap",
+   "title": "Molten Core Laser",
+   "place": "Ceiling",
+   "body": "A stronger laser blade that may stun its target."
+  },
+  "c8879ebc6e": {
+   "type": "trap",
+   "title": "Destroyer",
+   "place": "Ground",
+   "body": "Heavy long-range cannon. Huge damage in a fixed range, none up close.",
+   "awaken": "Awakening: the next charged shell makes a sea of fire.",
+   "tag": "Buy to unlock"
+  },
+  "db5a7bf722": {
+   "type": "trap",
+   "title": "Destroyer",
+   "place": "Ground",
+   "body": "Heavy long-range cannon. Huge damage in a fixed range, none up close.",
+   "awaken": "Buy to unlock"
+  },
+  "6ab6e5eac9": {
+   "type": "trap",
+   "title": "Annihilator",
+   "place": "Ground",
+   "body": "Very long range. Fires three shells that hit the area repeatedly.",
+   "awaken": "Awakening: the next charged shell makes a sea of fire."
+  },
+  "4b1bc75397": {
+   "type": "trap",
+   "title": "Annihilator",
+   "place": "Ground",
+   "body": "Very long range. Fires three shells that hit the area repeatedly."
+  },
+  "824c6093a0": {
+   "type": "trap",
+   "title": "AA Turret",
+   "place": "Ground",
+   "body": "Rapid missiles hit air targets. Can be aimed by hand for precision."
+  },
+  "4f9f2f35a0": {
+   "type": "trap",
+   "title": "Death Ray",
+   "place": "Ceiling",
+   "body": "Fires a nonstop beam at enemies."
+  },
+  "bde30098b3": {
+   "type": "trap",
+   "title": "Eye of the Storm",
+   "place": "Ceiling",
+   "body": "Chain lightning. Nearby towers link up to strengthen it."
+  },
+  "4d4df18f98": {
+   "type": "trap",
+   "title": "Alien Corridor",
+   "place": "Ground",
+   "body": "Hits one monster in range with area damage, knockback and stun."
+  },
+  "1a1c8c87b8": {
+   "type": "trap",
+   "title": "Thorn Tower",
+   "place": "Ground",
+   "body": "A spiked fort. Enemies that touch its thorns keep bleeding."
+  },
+  "dc95e374e1": {
+   "type": "trap",
+   "title": "Repair Array",
+   "place": "Ground",
+   "body": "Adds healing rays for damaged traps nearby, healing up to four."
+  },
+  "053b79c89d": {
+   "type": "trap",
+   "title": "Repair Array",
+   "place": "Ground",
+   "body": "Changes healing mode to suit damaged traps, healing up to four."
+  },
+  "660f8899a8": {
+   "type": "trap",
+   "title": "Quantum Tower: Bog",
+   "place": "Ground",
+   "body": "Bigger shield and healing range, and slows enemy moves and attacks."
+  },
+  "6b5e8e50e3": {
+   "type": "trap",
+   "title": "Maintenance Shop",
+   "place": "Ground",
+   "body": "Repairs some friendly traps. Its repairable armor blocks damage and EMP."
+  },
+  "5b09666480": {
+   "type": "trap",
+   "title": "Repair Station",
+   "place": "Ground",
+   "body": "Repairs all traps in range. Enemies can attack it.",
+   "awaken": "Hero unlock"
+  },
+  "bc6d29bfd8": {
+   "type": "trap",
+   "title": "Self-Repair Tesla",
+   "place": "Ground",
+   "body": "A sturdy self-repairing fort with area damage.",
+   "awaken": "Awakening: raises max HP of this and nearby Tesla towers.",
+   "tag": "Buy to unlock"
+  },
+  "1a31c9aec4": {
+   "type": "trap",
+   "title": "Self-Repair Tesla",
+   "place": "Ground",
+   "body": "A sturdy self-repairing fort with area damage.",
+   "awaken": "Buy to unlock"
+  },
+  "768854a09f": {
+   "type": "trap",
+   "title": "Tesla Array",
+   "place": "Ground",
+   "body": "A strong ground line. 4 Tesla branches link to get stronger.",
+   "awaken": "Awakening: raises max HP of this and nearby Tesla towers."
+  },
+  "664e653312": {
+   "type": "trap",
+   "title": "Tesla Array",
+   "place": "Ground",
+   "body": "A strong ground line. 4 Tesla branches link to get stronger."
+  },
+  "dbcde44068": {
+   "type": "trap",
+   "title": "MG Sentry",
+   "place": "Ground",
+   "body": "Wide attack range. Hits air and ground enemies."
+  },
+  "0d372c33d7": {
+   "type": "trap",
+   "title": "Ground Cannon",
+   "place": "Ground",
+   "body": "Strong ground firepower. Fires missiles at ground enemies."
+  },
+  "8c5cdad572": {
+   "type": "trap",
+   "title": "Sky Net",
+   "place": "Wall",
+   "body": "Slices passing enemies. 2 or 4 facing each other send shockwaves."
+  },
+  "bb38d06dbe": {
+   "type": "trap",
+   "title": "Slow Trap",
+   "place": "Ground",
+   "body": "Slows enemies. Those your team kills give you extra money.",
+   "awaken": "Awakening: a void vortex swallows targets in range."
+  },
+  "eeb41bb15c": {
+   "type": "trap",
+   "title": "Laser Sword",
+   "place": "Ground",
+   "body": "Strong lasers damage all enemies in the area."
+  },
+  "270c6123ef": {
+   "type": "trap",
+   "title": "Poison Spike Trap",
+   "place": "Ground",
+   "body": "Poisoned spikes. Enemies hit keep losing health."
+  },
+  "1f44c2636c": {
+   "type": "trap",
+   "title": "Spike Trap",
+   "place": "Ground",
+   "body": "Spikes strike often. A nightmare for cyborg hordes."
+  },
+  "c1412db750": {
+   "type": "trap",
+   "title": "Shock Trap",
+   "place": "Ground",
+   "body": "Current numbs enemies. Slowed enemies also take damage.",
+   "awaken": "Awakening: a void vortex swallows targets in range."
+  },
+  "61020e30c5": {
+   "type": "trap",
+   "title": "Weaken Trap",
+   "place": "Ground",
+   "body": "Shrinks most enemies, cutting their speed and health.",
+   "awaken": "Awakening: a void vortex swallows targets in range."
+  },
+  "6ee6504abe": {
+   "type": "trap",
+   "title": "Shockwave Trap",
+   "place": "Ground",
+   "body": "Stuns enemies. Those your team kills give you extra money.",
+   "awaken": "Hero unlock"
+  },
+  "f98ecdcfd8": {
+   "type": "trap",
+   "title": "EM Spectrum Tower",
+   "place": "Wall",
+   "body": "Fires ultra-high EM energy for lasting damage."
+  },
+  "eaac22bdc9": {
+   "type": "trap",
+   "title": "Blaze Burst Trap",
+   "place": "Ground",
+   "body": "Scatters fireballs that damage in flight, then explode."
+  },
+  "b012f6c73d": {
+   "type": "trap",
+   "title": "Frost Trap",
+   "place": "Ground",
+   "body": "Ice bombs freeze enemies. Break the ice to blast and slow them."
+  },
+  "e6f9def5ad": {
+   "type": "trap",
+   "title": "Disintegrator",
+   "place": "Ground",
+   "body": "Enemies it damages take extra damage for a short time."
+  },
+  "45c6b39aa0": {
+   "type": "trap",
+   "title": "Razor Wheel",
+   "place": "Ground",
+   "body": "Becomes a tough defense. Its spinning saw damages enemies and heals itself."
+  },
+  "9428ff9ef7": {
+   "type": "trap",
+   "title": "Slaughter Spire",
+   "place": "Ground",
+   "body": "Hits many targets and heals itself. Merges when placed in rows."
+  },
+  "7f37229c7f": {
+   "type": "trap",
+   "title": "Awaken Collector",
+   "place": "Ground",
+   "body": "Collects awakening points for traps. Limited number per player."
+  },
+  "c73aba3754": {
+   "type": "trap",
+   "title": "Lure Trap",
+   "place": "Ground",
+   "body": "A decoy that draws the enemy's attention."
+  },
+  "6fa9389e63": {
+   "type": "monster",
+   "body": "After enough damage it turns ethereal and cannot be hurt."
+  },
+  "403617270b": {
+   "type": "monster",
+   "body": "Teleports low-health allies to its side and heals them."
+  },
+  "6c90f5c1a1": {
+   "type": "monster",
+   "body": "Keeps spraying ice that EMPs traps."
+  },
+  "52ebd148c5": {
+   "type": "monster",
+   "body": "Raises a shield that cuts damage to itself and nearby monsters."
+  },
+  "8cf28ffd8b": {
+   "type": "monster",
+   "body": "Fires an electric orb that damages the area hit."
+  },
+  "e341ef99b4": {
+   "type": "monster",
+   "body": "Charges with its gun, damaging traps on the way."
+  },
+  "5dcbc36c1b": {
+   "type": "monster",
+   "body": "Makes a field that EMPs traps in range."
+  },
+  "74cb782d06": {
+   "type": "monster",
+   "body": "A force shield protects it and nearby monsters until broken."
+  },
+  "157b08b28e": {
+   "type": "monster",
+   "body": "Sprays medical fluid that heals monsters in range."
+  },
+  "ce15cd0632": {
+   "type": "monster",
+   "body": "Cuts damage for nearby monsters and keeps healing them."
+  },
+  "366a400e68": {
+   "type": "monster",
+   "body": "Goes invisible to slip past traps."
+  },
+  "aae9a74b92": {
+   "type": "monster",
+   "body": "Fires a pulse bolt that pushes forward."
+  },
+  "2b8b842913": {
+   "type": "monster",
+   "body": "Uses chaos power to fire lasers or missiles."
+  },
+  "df274fb9b0": {
+   "type": "monster",
+   "body": "Bursts on death, damaging nearby targets."
+  },
+  "7755a6615e": {
+   "type": "monster",
+   "body": "Summons a fire snake totem that destroys traps and keeps attacking."
+  },
+  "ed24aebfd0": {
+   "type": "monster",
+   "body": "Fires a piercing thunder arrow."
+  },
+  "8ab508ea7a": {
+   "type": "monster",
+   "body": "Opens a portal at a set point. Later monsters pass through it."
+  },
+  "0c22acc2ab": {
+   "type": "monster",
+   "body": "Bursts on death, damaging nearby targets."
+  },
+  "6c3294d604": {
+   "type": "monster",
+   "body": "Opens a shield that cuts damage to nearby minions."
+  },
+  "797cb65afe": {
+   "type": "monster",
+   "body": "On death leaves a healing zone for a while."
+  },
+  "33565fdc0c": {
+   "type": "monster",
+   "body": "Speeds up nearby monsters. Dies after a set number of hits."
+  },
+  "91490160f0": {
+   "type": "monster",
+   "body": "Its clones hit many targets, including raised traps."
+  },
+  "bb88ffd0d1": {
+   "type": "line",
+   "body": "Full-body armor makes it easy to mistake for a giant machine."
+  },
+  "701ab6b601": {
+   "type": "line",
+   "body": "An air threat that heads straight for the core, hitting hard on the way."
+  },
+  "13ffb59226": {
+   "type": "line",
+   "body": "They exist to wipe out all threats. One word sums them up: strong!"
+  },
+  "a14b399d77": {
+   "type": "line",
+   "body": "They swarm the core, attacking anything in their way!"
+  },
+  "0d7d874fd0": {
+   "type": "line",
+   "body": "Sturdy bodies let them carry and use energy cannons."
+  },
+  "439d295b15": {
+   "type": "line",
+   "body": "Hits air enemies hard, but useless against ground enemies."
+  },
+  "1dcd73c7d6": {
+   "type": "line",
+   "body": "A tricky decoy that draws the enemy's attention."
+  },
+  "6981c31a5a": {
+   "type": "line",
+   "body": "Blasts enemies in a straight line with fierce flames."
+  },
+  "7f1ec63724": {
+   "type": "line",
+   "body": "Heavy fire damage in range. Switches on by itself. Enemies can attack it."
+  },
+  "efb39a3c56": {
+   "type": "line",
+   "body": "Laser area damage that pierces even heavy armor."
+  },
+  "34dc28c8a3": {
+   "type": "line",
+   "body": "A high-energy laser runs along the rail, damaging enemies."
+  },
+  "762ac4edb1": {
+   "type": "line",
+   "body": "The only way to heal. Serves teammates for a fee."
+  },
+  "cf4f9d4d5c": {
+   "type": "line",
+   "body": "Holds three drifting mines that pop out at nearby enemies."
+  },
+  "9b9f18155a": {
+   "type": "line",
+   "body": "A smart plasma cannon that locks on, charges and blasts enemies."
+  },
+  "faf6d7d638": {
+   "type": "line",
+   "body": "Repairs all traps in range. Enemies can attack it."
+  },
+  "1cd1c1608f": {
+   "type": "line",
+   "body": "Fierce wide firepower, but fragile and weak against heavy armor."
+  },
+  "9407253f0c": {
+   "type": "line",
+   "body": "High-frequency shockwaves stun. Stunned enemies your team kills pay you extra."
+  },
+  "3255cf0513": {
+   "type": "line",
+   "body": "Ready spikes pierce even heavy armor for big damage per hit."
+  },
+  "d1bee45637": {
+   "type": "line",
+   "body": "Slows enemies. Those any teammate kills give you extra money."
+  },
+  "10518caba5": {
+   "type": "tip",
+   "body": "Stronger grenades. They refill after enough enemy hits"
+  },
+  "cc5000e91a": {
+   "type": "tip",
+   "body": "Spend your own health for a wide blast"
+  },
+  "0a271aedf6": {
+   "type": "tip",
+   "body": "Some protection against ranged damage"
+  },
+  "d7fba7eafd": {
+   "type": "tip",
+   "body": "Every 3rd shot deals extra damage"
+  },
+  "3a4f63e79d": {
+   "type": "tip",
+   "body": "Allies near the MG tower deal more damage"
+  },
+  "0d29d4d1f5": {
+   "type": "tip",
+   "body": "Allies near the MG tower take less damage and heal"
+  },
+  "82214d4ca4": {
+   "type": "tip",
+   "body": "Throw an MG tower"
+  },
+  "5370938aef": {
+   "type": "tip",
+   "body": "Raise a barrier that blocks bullets from one side"
+  },
+  "80d1cda279": {
+   "type": "tip",
+   "body": "Bullets arc lightning to all enemies in an area"
+  },
+  "721808505d": {
+   "type": "tip",
+   "body": "More health"
+  },
+  "0b09b3a169": {
+   "type": "tip",
+   "body": "Send a drone to attack nearby enemies"
+  },
+  "e1868c0b31": {
+   "type": "tip",
+   "body": "The closer the enemy, the more damage"
+  },
+  "e08cfc25dd": {
+   "type": "tip",
+   "body": "The lower your health, the more damage"
+  },
+  "8ee53b414e": {
+   "type": "tip",
+   "body": "Faster movement"
+  },
+  "8322a171a9": {
+   "type": "tip",
+   "body": "The farther the enemy, the more damage"
+  },
+  "42eac7bb93": {
+   "type": "tip",
+   "body": "Weapons: SMG, shotgun",
+   "title": "Assault Class"
+  },
+  "ab61edbc60": {
+   "type": "tip",
+   "body": "Weapons: shotgun, SMG, MG",
+   "title": "Berserker Class"
+  },
+  "a62ca0fd89": {
+   "type": "tip",
+   "body": "Weapons: rifle, MG, sniper",
+   "title": "Engineer Class"
+  },
+  "a581f83a62": {
+   "type": "tip",
+   "body": "Weapons: rifle, MG",
+   "title": "Striker Class"
+  },
+  "0df8e7dac3": {
+   "type": "tip",
+   "body": "Weapons: sniper",
+   "title": "Ranger Class"
+  },
+  "1633240860": {
+   "type": "tip",
+   "body": "Get an energy pistol. Each shot hits harder than the last",
+   "title": "Blast Pistol"
+  },
+  "972cb09a6c": {
+   "type": "tip",
+   "body": "Bullets explode on hit, damaging nearby enemies",
+   "title": "Blast Rounds"
+  },
+  "b505c70d67": {
+   "type": "tip",
+   "body": "More healing and attack, and hits no longer stagger you",
+   "title": "Super Armor"
+  },
+  "45426e338b": {
+   "type": "tip",
+   "body": "Charged bullets leave a brief field that stops enemies shooting or moving",
+   "title": "Electric Field"
+  },
+  "3dd10abc8a": {
+   "type": "tip",
+   "body": "An unbreakable front shield absorbs damage, then reflects it nearby",
+   "title": "Shield"
+  },
+  "6407708304": {
+   "type": "tip",
+   "body": "Greatly raises gun damage for a while",
+   "title": "Fury"
+  },
+  "df563035c4": {
+   "type": "tip",
+   "body": "Marks enemy weak points and crits them",
+   "title": "Weak Point Scan"
+  },
+  "f34fe175a8": {
+   "type": "tip",
+   "body": "Marks enemies for unlimited piercing. No ammo used and more attack",
+   "title": "Hunt"
+  },
+  "712ae51cb5": {
+   "type": "tip",
+   "body": "Take a laser blade, turn invisible and boost its damage",
+   "title": "Peerless"
+  },
+  "50f68c11fc": {
+   "type": "tip",
+   "body": "Take far less damage and knock back normal enemies",
+   "title": "Fearless"
+  },
+  "8efa45cf0a": {
+   "type": "tip",
+   "body": "A dome that quickly heals and protects those inside",
+   "title": "Healing Field"
+  },
+  "e394544d46": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      3,
+      3,
+      86,
+      29
+     ],
+     "column": 2,
+     "text": "Bronze Crate",
+     "size": 13,
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    },
+    {
+     "box": [
+      108,
+      3,
+      172,
+      29
+     ],
+     "column": 106,
+     "text": "Score",
+     "size": 13,
+     "align": "right",
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    }
+   ]
+  },
+  "8431f497c4": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      3,
+      3,
+      86,
+      29
+     ],
+     "column": 2,
+     "text": "Alloy Crate",
+     "size": 13,
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    },
+    {
+     "box": [
+      108,
+      3,
+      172,
+      29
+     ],
+     "column": 106,
+     "text": "Score",
+     "size": 13,
+     "align": "right",
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    }
+   ]
+  },
+  "1a1a11a9ff": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      3,
+      3,
+      86,
+      29
+     ],
+     "column": 2,
+     "text": "Diamond Crate",
+     "size": 13,
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    },
+    {
+     "box": [
+      108,
+      3,
+      172,
+      29
+     ],
+     "column": 106,
+     "text": "Score",
+     "size": 13,
+     "align": "right",
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    }
+   ]
+  },
+  "f1efcf9879": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      3,
+      3,
+      86,
+      29
+     ],
+     "column": 2,
+     "text": "Gold Crate",
+     "size": 13,
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    },
+    {
+     "box": [
+      108,
+      3,
+      172,
+      29
+     ],
+     "column": 106,
+     "text": "Score",
+     "size": 13,
+     "align": "right",
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    }
+   ]
+  },
+  "283d493ddc": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      3,
+      3,
+      86,
+      29
+     ],
+     "column": 2,
+     "text": "Platinum Crate",
+     "size": 13,
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    },
+    {
+     "box": [
+      108,
+      3,
+      172,
+      29
+     ],
+     "column": 106,
+     "text": "Score",
+     "size": 13,
+     "align": "right",
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    }
+   ]
+  },
+  "29b28c6578": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      3,
+      3,
+      86,
+      29
+     ],
+     "column": 2,
+     "text": "Violet Gold Crate",
+     "size": 13,
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    },
+    {
+     "box": [
+      108,
+      3,
+      172,
+      29
+     ],
+     "column": 106,
+     "text": "Score",
+     "size": 13,
+     "align": "right",
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    }
+   ]
+  },
+  "e239b73cb0": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      3,
+      3,
+      86,
+      29
+     ],
+     "column": 2,
+     "text": "Silver Crate",
+     "size": 13,
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    },
+    {
+     "box": [
+      108,
+      3,
+      172,
+      29
+     ],
+     "column": 106,
+     "text": "Score",
+     "size": 13,
+     "align": "right",
+     "colour": [
+      255,
+      190,
+      40,
+      255
+     ]
+    }
+   ]
+  },
+  "43ac08dce3": {
+   "type": "columns",
+   "texts": [
+    "Naglfar",
+    "Ragnarok",
+    "Einherjar",
+    "Pick 1 of 3"
+   ]
+  },
+  "cda1fc95d2": {
+   "type": "columns",
+   "texts": [
+    "Midgard Tower",
+    "Nine Realms",
+    "Gungnir",
+    "Pick 1 of 3"
+   ]
+  },
+  "f7cac2f1bc": {
+   "type": "columns",
+   "texts": [
+    "Eternal Embers",
+    "Fimbulwinter",
+    "Silent Storm",
+    "Pick 1 of 3"
+   ]
+  },
+  "f6044731be": {
+   "type": "columns",
+   "texts": [
+    "Overdrive",
+    "Flare Heat",
+    "Absolute Zero",
+    "Pick 1 of 3"
+   ]
+  },
+  "f20851637f": {
+   "type": "columns",
+   "texts": [
+    "Star Drone",
+    "Warp Light",
+    "Astral Cycle",
+    "Pick 1 of 3"
+   ]
+  },
+  "b2ec1e641a": {
+   "type": "columns",
+   "texts": [
+    "Elven Glory",
+    "Supernova Relic",
+    "Quantum Foam",
+    "Pick 1 of 3"
+   ]
+  },
+  "67f7238821": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      30,
+      18,
+      295,
+      42
+     ],
+     "text": "Choose a trap to upgrade",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      90,
+      205,
+      240,
+      255
+     ]
+    },
+    {
+     "box": [
+      14,
+      123,
+      190,
+      145
+     ],
+     "text": "Upgrading this trap costs",
+     "column": 8,
+     "colour": [
+      90,
+      205,
+      240,
+      255
+     ],
+     "size": 13
+    },
+    {
+     "box": [
+      220,
+      123,
+      310,
+      145
+     ],
+     "text": "Continue?",
+     "column": 205,
+     "colour": [
+      90,
+      205,
+      240,
+      255
+     ],
+     "align": "right"
+    }
+   ]
+  },
+  "3c398ae5e5": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      30,
+      44,
+      295,
+      66
+     ],
+     "text": "Upgrading this trap type costs",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      90,
+      205,
+      240,
+      255
+     ]
+    },
+    {
+     "box": [
+      90,
+      104,
+      235,
+      126
+     ],
+     "text": "Continue?",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      90,
+      205,
+      240,
+      255
+     ]
+    }
+   ]
+  },
+  "dabbdac1c7": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      14,
+      62,
+      311,
+      126
+     ],
+     "text": "Swap the Spike Trap for AA Missiles and upgrade Slow Traps to level 3",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      90,
+      205,
+      240,
+      255
+     ],
+     "size": 15
+    }
+   ]
+  },
+  "01c81fc587": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      8,
+      58,
+      317,
+      122
+     ],
+     "text": "Change traps as asked and upgrade all your traps to the top level",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      90,
+      205,
+      240,
+      255
+     ],
+     "size": 15
+    }
+   ]
+  },
+  "562f1eae7b": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      146,
+      2,
+      240,
+      19
+     ],
+     "text": "Press 5 to use",
+     "size": 12
+    },
+    {
+     "box": [
+      4,
+      22,
+      243,
+      40
+     ],
+     "text": "Gene boost: far stronger human weapons",
+     "size": 11
+    }
+   ]
+  },
+  "e8fb4f35d5": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      8,
+      8,
+      156,
+      86
+     ],
+     "text": "Take a task at a task point. Earn reward stars to activate the BOSS.",
+     "column": 5,
+     "size": 12
+    }
+   ]
+  },
+  "0817073231": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      10,
+      10,
+      442,
+      58
+     ],
+     "text": "Total ammo below 200",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      255,
+      220,
+      80,
+      255
+     ],
+     "size": 36,
+     "bold": true
+    },
+    {
+     "box": [
+      10,
+      58,
+      442,
+      108
+     ],
+     "text": "Resupply needed",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      255,
+      220,
+      80,
+      255
+     ],
+     "size": 36,
+     "bold": true
+    }
+   ]
+  },
+  "4c509a0088": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      10,
+      10,
+      442,
+      58
+     ],
+     "text": "Total HP below 60",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      255,
+      120,
+      110,
+      255
+     ],
+     "size": 36,
+     "bold": true
+    },
+    {
+     "box": [
+      10,
+      58,
+      442,
+      108
+     ],
+     "text": "Resupply needed",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      255,
+      120,
+      110,
+      255
+     ],
+     "size": 36,
+     "bold": true
+    }
+   ]
+  },
+  "d8952dfce2": {
+   "type": "patches",
+   "relative": true,
+   "patches": [
+    {
+     "box": [
+      10,
+      10,
+      442,
+      58
+     ],
+     "text": "Enough coins to buy",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      140,
+      255,
+      130,
+      255
+     ],
+     "size": 36,
+     "bold": true
+    },
+    {
+     "box": [
+      10,
+      58,
+      442,
+      108
+     ],
+     "text": "a random weapon",
+     "column": 8,
+     "align": "center",
+     "colour": [
+      140,
+      255,
+      130,
+      255
+     ],
+     "size": 36,
+     "bold": true
+    }
+   ]
+  },
+  "edb0ef1ef2": {
+   "type": "line",
+   "body": "Spin Spear: throws a spinning spear forward, damaging targets in its path"
+  },
+  "f3de504b22": {
+   "type": "line",
+   "body": "Black Hole: absorbs damage and turns it into a shield"
+  },
+  "60c6380f89": {
+   "type": "line",
+   "body": "Collapse: units in range are pulled in and damaged"
+  },
+  "119a05313c": {
+   "type": "line",
+   "body": "Mirror Wall: makes a mirror clone that slows units in range"
+  }
+ }
+}

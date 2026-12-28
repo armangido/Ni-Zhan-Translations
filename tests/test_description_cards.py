@@ -1,0 +1,47 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+
+import description_cards as cards  # noqa: E402
+import match_hud  # noqa: E402
+
+try:
+    from PIL import Image, ImageDraw
+    match_hud.font(12)
+except (ImportError, ValueError):
+    Image = None
+
+
+class CardDataTests(unittest.TestCase):
+    def test_keys_are_picture_hashes_and_kinds_are_known(self):
+        boxes = cards.table()["boxes"]
+        self.assertGreater(len(boxes), 150)
+        for key, spec in boxes.items():
+            self.assertRegex(key, r"^[0-9a-f]{10}$")
+            self.assertIn(spec["type"], cards.KINDS)
+
+
+@unittest.skipIf(Image is None, "Pillow and a TrueType font required")
+class CardPaintTests(unittest.TestCase):
+    def panel(self, size, box):
+        image = Image.new("RGBA", size, (0, 0, 0, 0))
+        ImageDraw.Draw(image).rectangle(box, fill=(10, 30, 40, 230), outline=(0, 140, 170, 255))
+        return image
+
+    def test_every_trap_and_monster_text_fits_its_panel(self):
+        for spec in cards.table()["boxes"].values():
+            if spec["type"] in ("trap", "monster"):
+                cards.paint(self.panel((256, 128), (2, 2, 252, 124)), spec)
+
+    def test_old_lettering_goes_and_the_border_stays(self):
+        image = self.panel((256, 128), (2, 2, 252, 124))
+        ImageDraw.Draw(image).rectangle((200, 100, 240, 110), fill=(255, 255, 255, 255))
+        cards.paint(image, {"type": "monster", "body": "Bursts."})
+        self.assertEqual(image.getpixel((220, 105)), (10, 30, 40, 230))
+        self.assertEqual(image.getpixel((2, 60)), (0, 140, 170, 255))
+
+
+if __name__ == "__main__":
+    unittest.main()

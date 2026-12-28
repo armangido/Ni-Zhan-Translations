@@ -12,6 +12,7 @@ filled over from the art on either side of it."""
 import hashlib
 import re
 
+import description_cards
 import dialogue_boxes
 import match_hud
 import nzqq_tr as tr
@@ -219,7 +220,9 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
                 continue
             before = Image.frombytes("RGBA", (w, h), bytes(texture.decode_dxt(raw, w, h, "PF_DXT5")))
             after = before.copy()
-            if box:
+            if isinstance(box, dict):
+                description_cards.paint(after, box)
+            elif box:
                 dialogue_boxes.paint(after, *box)
             else:
                 paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)))
