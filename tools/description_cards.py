@@ -144,23 +144,96 @@ def columns(image, spec):
         _draw(image, x, h // 2, text, font, colour, anchor="lm")
 
 
+def _vertical(image, box):
+    """Fill the box by running each column from the pixel above it to the pixel below it: a ribbon whose colour
+    changes along its length stays as it was."""
+    l, t, r, b = box
+    px = image.load()
+    for x in range(l, r):
+        top, bottom = px[x, t - 1], px[x, b]
+        for y in range(t, b):
+            k = (y - t + 1) / (b - t + 1)
+            px[x, y] = tuple(round(p + (q - p) * k) for p, q in zip(top, bottom))
+
+
+def _inpaint(image, box):
+    """Take pale lettering off art that must stay (the red splash): the pale pixels and their outline are
+    filled ring by ring from the pixels around them."""
+    from PIL import Image, ImageFilter
+
+    l, t, r, b = box
+    part = image.crop(box).convert("RGBA")
+    pale = Image.new("L", part.size)
+    pale.putdata([255 if p[3] > 30 and p[1] > 70 and p[2] > 60 else 0 for p in part.getdata()])
+    pale = pale.filter(ImageFilter.MaxFilter(7))
+    w, h = part.size
+    px, mask = part.load(), pale.load()
+    todo = {(x, y) for y in range(h) for x in range(w) if mask[x, y]}
+    while todo:
+        ring = {}
+        for x, y in todo:
+            near = [px[i, j] for i, j in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1))
+                    if 0 <= i < w and 0 <= j < h and (i, j) not in todo]
+            if near:
+                ring[x, y] = tuple(sum(c) // len(near) for c in zip(*near))
+        if not ring:
+            break
+        for at, colour in ring.items():
+            px[at] = colour
+        todo -= set(ring)
+    image.paste(part, (l, t))
+
+
+def _fill(image, box, patch):
+    from PIL import ImageDraw
+
+    how = patch.get("fill", "clear" if patch.get("clear") else "flat")
+    if how == "clear":  # lettering on nothing
+        image.paste((0, 0, 0, 0), box)
+    elif how == "vertical":
+        _vertical(image, box)
+    elif how == "inpaint":
+        _inpaint(image, box)
+    elif how == "label":  # busy art behind: a dark plate for the English
+        ImageDraw.Draw(image).rounded_rectangle(box, 9, fill=(22, 44, 58, 255), outline=(235, 222, 190, 255), width=2)
+    else:
+        _flatten(image, box)
+
+
+def _brightest(image, box):
+    pixels = sorted(image.crop(box).convert("RGBA").getdata(), key=lambda p: sum(p[:3]) * p[3])
+    return pixels[len(pixels) * 97 // 100][:3] + (255,)
+
+
 def patches(image, spec):
+    """Every old label is taken off first, then the English is written, so boxes may overlap."""
+    from PIL import ImageDraw
+
     dx, dy = _panel(image)[:2] if spec.get("relative") else (0, 0)
+    todo = []
     for patch in spec["patches"]:
         l, t, r, b = patch["box"]
-        l, t, r, b = l + dx, t + dy, r + dx, b + dy
-        if patch.get("clear"):  # lettering on nothing
-            image.paste((0, 0, 0, 0), (l, t, r, b))
-        else:
-            _flatten(image, (l, t, r, b))
-        colour = tuple(patch.get("colour", BODY))
+        box = (l + dx, t + dy, r + dx, b + dy)
+        colour = patch.get("colour", BODY)
+        colour = _brightest(image, box) if colour == "auto" else tuple(colour)
+        todo.append((patch, box, colour))
+    for patch, box, _ in todo:
+        _fill(image, box, patch)
+    draw = ImageDraw.Draw(image)
+    for patch, (l, t, r, b), colour in todo:
+        if not patch["text"]:
+            continue
         rows = fit([(patch["text"], colour, patch.get("bold", False), 0)], r - l - 2, b - t,
                    patch.get("size", 14))
-        y = t + (b - t - sum(row[3] for row in rows)) // 2
+        y = t if patch.get("top") else t + (b - t - sum(row[3] for row in rows)) // 2
         align = patch.get("align", "left")
         x, anchor = {"left": (l + 1, "la"), "center": ((l + r) // 2, "ma"), "right": (r - 1, "ra")}[align]
         for text, font, fill, step in rows:
-            _draw(image, x, y, text, font, fill, anchor=anchor)
+            if patch.get("stroke"):
+                draw.text((x, y), text, font=font, fill=fill, anchor=anchor,
+                          stroke_width=patch.get("thick", 2), stroke_fill=tuple(patch["stroke"]))
+            else:
+                _draw(image, x, y, text, font, fill, anchor=anchor)
             y += step
 
 

@@ -3,17 +3,26 @@
  "packages": [
   "CookedPC/ATD/UI/ATD10GameUIAsset.upk",
   "CookedPC/ATD/UI/ATD15GameUIAsset.upk",
+  "CookedPC/ATD/UI/ATD31_HUD.upk",
   "CookedPC/ATD/UI/ATD32_HUD.upk",
   "CookedPC/ATD/UI/ATD33_HUD.upk",
   "CookedPC/ATD/UI/ATD34_HUD.upk",
   "CookedPC/ATD/UI/ATDGameUIAssert.upk",
   "CookedPC/ATD/UI/ATDHUD.upk",
+  "CookedPC/Bio/BioHUD.upk",
   "CookedPC/Bio/BioZombieHUD.upk",
   "CookedPC/PEP/KZHud.upk",
+  "CookedPC/PVE/AD21_HUD.upk",
+  "CookedPC/PVE/AD22_HUD.upk",
   "CookedPC/PVE/LDHUD.upk",
   "CookedPC/PVE/PVEHUD.upk",
   "CookedPC/PVE/SVHUD.upk",
-  "CookedPC/UI/AD14HUD.upk"
+  "CookedPC/ROT/ROTHUD.upk",
+  "CookedPC/UI/AD14HUD.upk",
+  "CookedPC/UI/CATHUD.upk",
+  "CookedPC/UI/TGJokerHUD.upk",
+  "CookedPC/UI/TGSquidHUD.upk",
+  "CookedPC/UI/TG_InGameHud.upk"
  ],
  "named": {
   "CookedPC/ATD/UI/ATDGameUIAssert.upk": [
@@ -50,7 +59,20 @@
    "Textures.Desc_RotateSpear",
    "Zombie.ZombieHUD_SkillInfo_Lv1_DarkStar",
    "Zombie.ZombieHUD_SkillInfo_Lv3_DarkStar",
-   "Zombie.ZombieHUD_SkillInfo_Lv3_MirrorShadow"
+   "Zombie.ZombieHUD_SkillInfo_Lv3_MirrorShadow",
+   ".ZombieHUD_BaseInfo_5",
+   "Zombie.ZombieHUD_BaseInfo_1",
+   "Zombie.ZombieHUD_BaseInfo_2",
+   "Zombie.ZombieHUD_BaseInfo_3",
+   "Zombie.ZombieHUD_BaseInfo_4",
+   "Zombie.ZombieHUD_BaseInfo_40",
+   "Zombie.ZombieHUD_BaseInfo_5",
+   "Zombie.ZombieHUD_BaseInfo_6",
+   "Zombie.ZombieHUD_BaseInfo_7",
+   "Zombie.ZombieHUD_BaseInfo_8",
+   "Zombie.ZombieHUD_BaseInfo_DarkStar",
+   "Zombie.ZombieHUD_BaseInfo_MirrorShadow",
+   "Zombie.ZombieHUD_BaseInfo_Queen"
   ],
   "CookedPC/PVE/LDHUD.upk": [
    "Textures.TabScore_BronzeReward",
@@ -65,7 +87,65 @@
    "TKTHUDTexture.24",
    "TKTHUDTexture.27",
    "TKTHUDTexture.28",
-   "TKTHUDTexture.29"
+   "TKTHUDTexture.29",
+   "ReviveCoin.ReviveCoinTipBG"
+  ],
+  "CookedPC/Bio/BioHUD.upk": [
+   ".SpearManBaseInfo_Head",
+   "Textures.FemaleHeroInfo",
+   "Textures.HumanHeroInfo",
+   "Textures.SickleGirlBaseInfo_Head",
+   "Textures.SickleGirlLowBaseInfo_Head"
+  ],
+  "CookedPC/PVE/AD21_HUD.upk": [
+   "UIScene.GengkiskhanHUD_BaseInfo_1",
+   "UIScene.ZHUD_BaseInfo_1",
+   "UIScene.knightHUD_BaseInfo_1",
+   "UIScene.OperationTip"
+  ],
+  "CookedPC/UI/TGJokerHUD.upk": [
+   "Textrue.PlayerInfo_Defender",
+   "Textrue.PlayerInfo_Joker"
+  ],
+  "CookedPC/ATD/UI/ATD31_HUD.upk": [
+   "Texture.CatchPokemonTip",
+   "Texture.PlacePokemonTip",
+   "Texture.ReplaceEnemyTipBg"
+  ],
+  "CookedPC/PVE/AD22_HUD.upk": [
+   "Textures.MotoTips"
+  ],
+  "CookedPC/ROT/ROTHUD.upk": [
+   "Textures.TeamPointDesc"
+  ],
+  "CookedPC/UI/TGSquidHUD.upk": [
+   "Texture.TeamPointDesc"
+  ],
+  "CookedPC/PVE/SVHUD.upk": [
+   "Textures.TabScoreBG"
+  ],
+  "CookedPC/UI/TG_InGameHud.upk": [
+   "MDM.GameInfoImage",
+   "Mecha.NewbieTip_ATSL",
+   "Mecha.NewbieTip_FlameThrower",
+   "Mecha.NewbieTip_LaserGenerator",
+   "Mecha.NewbieTip_MAGrenade",
+   "Mecha.NewbieTip_Shift",
+   "PM.PM_MatchPointTipLose",
+   "PM.PM_MatchPointTipWin",
+   "PZ.RespawnInfo",
+   "PZ.ZombieSkillInfo",
+   "Textures.T_VFX_HUD_TP_Tip_009",
+   "Textures.T_VFX_HUD_TP_Tip_A",
+   "Textures.T_VFX_HUD_TP_Tip_B",
+   "PZ.SkillGuideHunter",
+   "PZ.SkillGuideJocky",
+   "PZ.SkillGuideSmoker"
+  ],
+  "CookedPC/UI/CATHUD.upk": [
+   "Texture.draw_cards_01",
+   "Texture.draw_cards_02",
+   "Texture.draw_cards_03"
   ]
  },
  "boxes": {
@@ -1466,6 +1546,3800 @@
   "119a05313c": {
    "type": "line",
    "body": "Mirror Wall: makes a mirror clone that slows units in range"
+  },
+  "2aab4dc877": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      73,
+      244,
+      95
+     ],
+     "text": "Pale Shade",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "8371607890": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      102,
+      73,
+      244,
+      95
+     ],
+     "text": "Human Hero",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "26706e7641": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      102,
+      73,
+      244,
+      95
+     ],
+     "text": "Human Hero",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "0cfdd2e0ac": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      73,
+      244,
+      95
+     ],
+     "text": "Scarlet Scythe: Apex",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "97da94eda7": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      73,
+      244,
+      95
+     ],
+     "text": "Scarlet Scythe: Origin",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "13520a297c": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      62,
+      244,
+      84
+     ],
+     "text": "Dark Ooze",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "c23f5b08af": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      111,
+      60,
+      244,
+      82
+     ],
+     "text": "Berserker",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "0ecc618c5c": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      60,
+      244,
+      82
+     ],
+     "text": "Hunter",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "d865f4d2b4": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      60,
+      244,
+      82
+     ],
+     "text": "Zealot",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "d555818d4c": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      105,
+      60,
+      244,
+      82
+     ],
+     "text": "Host",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "1775cd4dfa": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      61,
+      244,
+      83
+     ],
+     "text": "Incubator",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "af19d40e8a": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      114,
+      61,
+      244,
+      83
+     ],
+     "text": "Blood Rose",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "041b441870": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      114,
+      61,
+      244,
+      83
+     ],
+     "text": "Undertaker",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "3c8ae6b01a": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      61,
+      244,
+      83
+     ],
+     "text": "Ghost Envoy",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "b7a43ef56f": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      61,
+      244,
+      83
+     ],
+     "text": "Vile Butcher",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "0fa2a733b7": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      115,
+      61,
+      244,
+      83
+     ],
+     "text": "Dark Star",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "9a7acb7d21": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      116,
+      61,
+      244,
+      83
+     ],
+     "text": "Mirror Shade",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "1d9a94910c": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      114,
+      61,
+      244,
+      83
+     ],
+     "text": "Mutant Queen",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "79247c68d4": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      126,
+      60,
+      244,
+      82
+     ],
+     "text": "Fire Demon",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "c81bbfd8a2": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      108,
+      60,
+      244,
+      82
+     ],
+     "text": "Dr. Z",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "574f86b638": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      119,
+      60,
+      244,
+      82
+     ],
+     "text": "Dark Knight",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "467c0f3fc6": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      105,
+      61,
+      244,
+      83
+     ],
+     "text": "Human",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "ab704d0f91": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      104,
+      61,
+      244,
+      83
+     ],
+     "text": "Nian Beast",
+     "fill": "vertical",
+     "colour": "auto",
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      10,
+      20,
+      20,
+      230
+     ]
+    }
+   ]
+  },
+  "ad14ea2edf": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      18,
+      8,
+      140,
+      27
+     ],
+     "text": "Catch",
+     "bold": true,
+     "size": 13
+    },
+    {
+     "box": [
+      4,
+      42,
+      92,
+      59
+     ],
+     "text": "Catch:",
+     "colour": [
+      110,
+      135,
+      175,
+      255
+     ],
+     "align": "right",
+     "size": 12
+    },
+    {
+     "box": [
+      4,
+      71,
+      92,
+      88
+     ],
+     "text": "View:",
+     "colour": [
+      110,
+      135,
+      175,
+      255
+     ],
+     "align": "right",
+     "size": 12
+    },
+    {
+     "box": [
+      20,
+      99,
+      80,
+      116
+     ],
+     "text": "Exit:",
+     "colour": [
+      110,
+      135,
+      175,
+      255
+     ],
+     "align": "right",
+     "size": 12
+    }
+   ]
+  },
+  "6c9e755867": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      18,
+      8,
+      140,
+      27
+     ],
+     "text": "Place pet",
+     "bold": true,
+     "size": 13
+    },
+    {
+     "box": [
+      4,
+      42,
+      92,
+      59
+     ],
+     "text": "Hold:",
+     "colour": [
+      110,
+      135,
+      175,
+      255
+     ],
+     "align": "right",
+     "size": 12
+    },
+    {
+     "box": [
+      4,
+      71,
+      92,
+      88
+     ],
+     "text": "View:",
+     "colour": [
+      110,
+      135,
+      175,
+      255
+     ],
+     "align": "right",
+     "size": 12
+    },
+    {
+     "box": [
+      20,
+      99,
+      80,
+      116
+     ],
+     "text": "Exit:",
+     "colour": [
+      110,
+      135,
+      175,
+      255
+     ],
+     "align": "right",
+     "size": 12
+    }
+   ]
+  },
+  "56ea91657c": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      26,
+      19,
+      205,
+      46
+     ],
+     "text": "New pet caught",
+     "bold": true,
+     "size": 18
+    },
+    {
+     "box": [
+      37,
+      332,
+      190,
+      349
+     ],
+     "text": "Auto-release in 10s",
+     "colour": [
+      110,
+      135,
+      175,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      18,
+      369,
+      205,
+      386
+     ],
+     "text": "Press ~+1 for the pet screen",
+     "colour": [
+      110,
+      135,
+      175,
+      255
+     ],
+     "size": 12
+    }
+   ]
+  },
+  "8e37fc6b61": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      166,
+      42,
+      320,
+      63
+     ],
+     "text": "Controls",
+     "bold": true,
+     "size": 16
+    },
+    {
+     "box": [
+      352,
+      83,
+      488,
+      103
+     ],
+     "text": "Normal attack",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      352,
+      115,
+      488,
+      135
+     ],
+     "text": "Heavy attack",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      352,
+      149,
+      488,
+      169
+     ],
+     "text": "Special skill",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      352,
+      186,
+      488,
+      206
+     ],
+     "text": "Charged attack",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      352,
+      223,
+      488,
+      243
+     ],
+     "text": "Quick move",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      188,
+      224,
+      223,
+      243
+     ],
+     "text": "2x",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "right",
+     "size": 12
+    },
+    {
+     "box": [
+      243,
+      224,
+      261,
+      243
+     ],
+     "text": "or",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "center",
+     "size": 12
+    },
+    {
+     "box": [
+      196,
+      261,
+      330,
+      280
+     ],
+     "text": "[Basic combos]",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      196,
+      345,
+      330,
+      364
+     ],
+     "text": "[Mixed combos]",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      242,
+      403,
+      274,
+      421
+     ],
+     "text": "2x",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "right",
+     "size": 12
+    },
+    {
+     "box": [
+      198,
+      436,
+      432,
+      456
+     ],
+     "text": "Try your own mixes too",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "center",
+     "size": 12
+    }
+   ]
+  },
+  "1ae59b9119": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      118,
+      59,
+      214,
+      77
+     ],
+     "text": "Forward",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "center",
+     "bold": true,
+     "size": 13
+    },
+    {
+     "box": [
+      118,
+      77,
+      214,
+      95
+     ],
+     "text": "(faster)",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "center",
+     "size": 12
+    },
+    {
+     "box": [
+      298,
+      59,
+      378,
+      78
+     ],
+     "text": "Fire",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "center",
+     "bold": true,
+     "size": 13
+    },
+    {
+     "box": [
+      96,
+      117,
+      146,
+      136
+     ],
+     "text": "Left",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "center",
+     "bold": true,
+     "size": 13
+    },
+    {
+     "box": [
+      182,
+      117,
+      232,
+      136
+     ],
+     "text": "Right",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "center",
+     "bold": true,
+     "size": 13
+    },
+    {
+     "box": [
+      118,
+      188,
+      206,
+      206
+     ],
+     "text": "Slow down",
+     "colour": [
+      75,
+      170,
+      190,
+      255
+     ],
+     "align": "center",
+     "bold": true,
+     "size": 13
+    }
+   ]
+  },
+  "ca5f78cea9": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      95,
+      27,
+      240,
+      44
+     ],
+     "text": "Revival coin",
+     "colour": [
+      60,
+      210,
+      220,
+      255
+     ],
+     "bold": true,
+     "size": 12
+    },
+    {
+     "box": [
+      228,
+      135,
+      360,
+      159
+     ],
+     "text": "Revive coin",
+     "bold": true,
+     "size": 16,
+     "align": "center"
+    }
+   ]
+  },
+  "b24a327106": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      5,
+      10,
+      96,
+      34
+     ],
+     "text": "Human kills",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      100,
+      10,
+      192,
+      34
+     ],
+     "text": "Mech kills",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      198,
+      10,
+      252,
+      34
+     ],
+     "text": "Assists",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      5,
+      42,
+      112,
+      66
+     ],
+     "text": "Towers down",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      122,
+      42,
+      200,
+      66
+     ],
+     "text": "Cooldown",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    }
+   ]
+  },
+  "394586ea89": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      2,
+      8,
+      60,
+      30
+     ],
+     "text": "Damage",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      60,
+      8,
+      159,
+      30
+     ],
+     "text": "Skill hits",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      159,
+      8,
+      255,
+      30
+     ],
+     "text": "Revives",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      2,
+      47,
+      60,
+      69
+     ],
+     "text": "Kills",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      60,
+      47,
+      159,
+      69
+     ],
+     "text": "Pickups",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      159,
+      47,
+      255,
+      69
+     ],
+     "text": "Assists",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      2,
+      83,
+      60,
+      105
+     ],
+     "text": "Money",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      60,
+      83,
+      159,
+      105
+     ],
+     "text": "Health",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    },
+    {
+     "box": [
+      159,
+      83,
+      255,
+      105
+     ],
+     "text": "Score",
+     "fill": "clear",
+     "colour": [
+      228,
+      232,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "align": "center",
+     "stroke": [
+      25,
+      28,
+      34,
+      255
+     ]
+    }
+   ]
+  },
+  "bbfea204a9": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      22,
+      119,
+      58,
+      136
+     ],
+     "text": "Rank",
+     "align": "left",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      105,
+      119,
+      180,
+      136
+     ],
+     "text": "Name",
+     "align": "left",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      245,
+      120,
+      320,
+      137
+     ],
+     "text": "Clan",
+     "align": "left",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      345,
+      119,
+      425,
+      136
+     ],
+     "text": "Score",
+     "align": "center",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      59,
+      268,
+      190,
+      285
+     ],
+     "text": "Time",
+     "align": "left",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      59,
+      294,
+      200,
+      311
+     ],
+     "text": "My score",
+     "align": "left",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      290,
+      268,
+      440,
+      285
+     ],
+     "text": "Best score",
+     "align": "left",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      290,
+      294,
+      440,
+      311
+     ],
+     "text": "Best kills",
+     "align": "left",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      180,
+      327,
+      340,
+      344
+     ],
+     "text": "Stage rewards",
+     "align": "center",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      30,
+      344,
+      150,
+      361
+     ],
+     "text": "Drop list",
+     "align": "left",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      222,
+      491,
+      292,
+      506
+     ],
+     "text": "Spectators",
+     "align": "center",
+     "colour": [
+      185,
+      190,
+      200,
+      255
+     ],
+     "size": 12
+    }
+   ]
+  },
+  "ffc3152160": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      0,
+      0,
+      512,
+      1024
+     ],
+     "text": "",
+     "fill": "clear"
+    },
+    {
+     "box": [
+      8,
+      12,
+      420,
+      42
+     ],
+     "text": "Attackers are in the core room",
+     "size": 17,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "left"
+    },
+    {
+     "box": [
+      10,
+      70,
+      414,
+      102
+     ],
+     "text": "Capturing: doors open faster, Burst builds fast",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      10,
+      138,
+      414,
+      170
+     ],
+     "text": "Capturing: doors open slower, Burst builds fast",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      208,
+      410,
+      240
+     ],
+     "text": "Core room doors open: destroy the core",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      276,
+      394,
+      304
+     ],
+     "text": "Destroy the core once the doors open",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      304,
+      394,
+      332
+     ],
+     "text": "(capture to open them faster and build Burst)",
+     "size": 13,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      364,
+      394,
+      393
+     ],
+     "text": "Stop the attackers destroying the core",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      393,
+      394,
+      422
+     ],
+     "text": "(capture to slow the doors and build Burst)",
+     "size": 13,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      450,
+      410,
+      482
+     ],
+     "text": "Core room doors open: defend the core",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      510,
+      390,
+      540
+     ],
+     "text": "Core doors open in 30 seconds",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      566,
+      398,
+      596
+     ],
+     "text": "Core doors open in 1 minute",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      620,
+      398,
+      652
+     ],
+     "text": "Core doors open in 2 minutes",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      6,
+      676,
+      398,
+      708
+     ],
+     "text": "Core doors open in 3 minutes",
+     "size": 16,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      8,
+      736,
+      180,
+      772
+     ],
+     "text": "Core destroyed",
+     "size": 18,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    },
+    {
+     "box": [
+      188,
+      736,
+      356,
+      772
+     ],
+     "text": "Core held",
+     "size": 18,
+     "fill": "clear",
+     "colour": [
+      232,
+      236,
+      242,
+      255
+     ],
+     "bold": true,
+     "stroke": [
+      25,
+      80,
+      140,
+      235
+     ],
+     "align": "center"
+    }
+   ]
+  },
+  "b5458f6e38": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      34,
+      40,
+      480,
+      78
+     ],
+     "text": "Right-click for more accurate shots",
+     "fill": "inpaint",
+     "colour": [
+      255,
+      240,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 19,
+     "align": "center",
+     "stroke": [
+      90,
+      0,
+      0,
+      255
+     ]
+    }
+   ]
+  },
+  "c3f7631086": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      128,
+      44,
+      902,
+      82
+     ],
+     "text": "Fire only reaches close to mid range: get close, then left-click to spray",
+     "fill": "inpaint",
+     "colour": [
+      255,
+      240,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 19,
+     "align": "center",
+     "stroke": [
+      90,
+      0,
+      0,
+      255
+     ]
+    }
+   ]
+  },
+  "661f324b66": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      2,
+      42,
+      511,
+      78
+     ],
+     "text": "Hold left-click to charge: longer hits harder",
+     "fill": "inpaint",
+     "colour": [
+      255,
+      240,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 19,
+     "align": "center",
+     "stroke": [
+      90,
+      0,
+      0,
+      255
+     ]
+    }
+   ]
+  },
+  "6a4125ced7": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      230,
+      40,
+      800,
+      76
+     ],
+     "text": "Hold left-click near the mech and the bomb sticks on",
+     "fill": "inpaint",
+     "colour": [
+      255,
+      240,
+      238,
+      255
+     ],
+     "bold": true,
+     "size": 19,
+     "align": "center",
+     "stroke": [
+      90,
+      0,
+      0,
+      255
+     ]
+    }
+   ]
+  },
+  "81fc715996": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      103,
+      11,
+      255,
+      32
+     ],
+     "text": "Hold Shift to",
+     "fill": "clear",
+     "colour": [
+      235,
+      240,
+      245,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "stroke": [
+      20,
+      30,
+      50,
+      255
+     ]
+    },
+    {
+     "box": [
+      103,
+      32,
+      255,
+      54
+     ],
+     "text": "jet at high speed",
+     "fill": "clear",
+     "colour": [
+      235,
+      240,
+      245,
+      255
+     ],
+     "bold": true,
+     "size": 13,
+     "stroke": [
+      20,
+      30,
+      50,
+      255
+     ]
+    }
+   ]
+  },
+  "3b9d9c6076": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      62,
+      112,
+      194,
+      150
+     ],
+     "text": "Standard",
+     "fill": "label",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "bold": true,
+     "size": 24,
+     "align": "center"
+    }
+   ]
+  },
+  "0a86b62b77": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      62,
+      112,
+      194,
+      150
+     ],
+     "text": "Sport",
+     "fill": "label",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "bold": true,
+     "size": 24,
+     "align": "center"
+    }
+   ]
+  },
+  "bfbbea3872": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      62,
+      112,
+      194,
+      150
+     ],
+     "text": "Custom",
+     "fill": "label",
+     "colour": [
+      255,
+      222,
+      120,
+      255
+     ],
+     "bold": true,
+     "size": 24,
+     "align": "center"
+    }
+   ]
+  },
+  "e0e3511146": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      150,
+      18,
+      362,
+      40
+     ],
+     "text": "Early match end",
+     "bold": true,
+     "size": 16,
+     "align": "center",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "box": [
+      99,
+      66,
+      413,
+      89
+     ],
+     "text": "If the enemy wins this round, the match ends early",
+     "size": 13,
+     "align": "center",
+     "colour": [
+      80,
+      210,
+      230,
+      255
+     ]
+    }
+   ]
+  },
+  "b7fbd7600d": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      150,
+      18,
+      362,
+      40
+     ],
+     "text": "Early match end",
+     "bold": true,
+     "size": 16,
+     "align": "center",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "box": [
+      99,
+      66,
+      413,
+      89
+     ],
+     "text": "If your team wins this round, the match ends early",
+     "size": 13,
+     "align": "center",
+     "colour": [
+      80,
+      210,
+      230,
+      255
+     ]
+    }
+   ]
+  },
+  "165f5a263d": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      422,
+      10,
+      506,
+      37
+     ],
+     "text": "Spitter",
+     "fill": "clear",
+     "colour": [
+      60,
+      200,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 17,
+     "stroke": [
+      0,
+      35,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      422,
+      45,
+      506,
+      72
+     ],
+     "text": "Plague",
+     "fill": "clear",
+     "colour": [
+      60,
+      200,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 17,
+     "stroke": [
+      0,
+      35,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      422,
+      80,
+      506,
+      107
+     ],
+     "text": "Smoker",
+     "fill": "clear",
+     "colour": [
+      60,
+      200,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 17,
+     "stroke": [
+      0,
+      35,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      422,
+      116,
+      506,
+      143
+     ],
+     "text": "Charger",
+     "fill": "clear",
+     "colour": [
+      60,
+      200,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 17,
+     "stroke": [
+      0,
+      35,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      422,
+      151,
+      506,
+      178
+     ],
+     "text": "Jockey",
+     "fill": "clear",
+     "colour": [
+      60,
+      200,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 17,
+     "stroke": [
+      0,
+      35,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      422,
+      186,
+      506,
+      213
+     ],
+     "text": "Claw",
+     "fill": "clear",
+     "colour": [
+      60,
+      200,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 17,
+     "stroke": [
+      0,
+      35,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      8,
+      271,
+      262,
+      294
+     ],
+     "text": "Press E to respawn and play",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      60,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "box": [
+      8,
+      300,
+      290,
+      323
+     ],
+     "text": "Waiting for humans to leave the safe zone",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      60,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "box": [
+      8,
+      329,
+      268,
+      352
+     ],
+     "text": "Can't respawn here: humans see you",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      60,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "box": [
+      8,
+      358,
+      268,
+      381
+     ],
+     "text": "Can't respawn here: humans too close",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      60,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "box": [
+      271,
+      276,
+      381,
+      300
+     ],
+     "text": "Left-click",
+     "align": "right",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      60,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "box": [
+      409,
+      276,
+      505,
+      300
+     ],
+     "text": "to respawn",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14,
+     "stroke": [
+      60,
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "box": [
+      272,
+      328,
+      430,
+      351
+     ],
+     "text": "Stay out of human sight",
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 12
+    },
+    {
+     "box": [
+      86,
+      424,
+      430,
+      449
+     ],
+     "text": "Choose a respawn spot:",
+     "fill": "inpaint",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "bold": true,
+     "size": 17
+    },
+    {
+     "box": [
+      86,
+      453,
+      440,
+      473
+     ],
+     "text": "Get out of human sight, hide, then respawn.",
+     "fill": "inpaint",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13
+    }
+   ]
+  },
+  "e3a25bc8e2": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      44,
+      32,
+      282,
+      55
+     ],
+     "text": "You died. Respawning soon",
+     "fill": "vertical",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 14,
+     "align": "center"
+    },
+    {
+     "box": [
+      44,
+      93,
+      282,
+      116
+     ],
+     "text": "You died. Entering respawn mode",
+     "fill": "vertical",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 14,
+     "align": "center"
+    },
+    {
+     "box": [
+      44,
+      154,
+      282,
+      177
+     ],
+     "text": "You died. Respawning soon",
+     "fill": "vertical",
+     "colour": [
+      170,
+      215,
+      255,
+      255
+     ],
+     "size": 14,
+     "align": "center"
+    },
+    {
+     "box": [
+      44,
+      215,
+      282,
+      238
+     ],
+     "text": "You died. Entering respawn mode",
+     "fill": "vertical",
+     "colour": [
+      170,
+      215,
+      255,
+      255
+     ],
+     "size": 14,
+     "align": "center"
+    },
+    {
+     "box": [
+      342,
+      3,
+      391,
+      24
+     ],
+     "text": "Skill:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      392,
+      3,
+      612,
+      24
+     ],
+     "text": "Pounce",
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      342,
+      29,
+      391,
+      51
+     ],
+     "text": "Effect:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      392,
+      29,
+      612,
+      76
+     ],
+     "text": "Hold right-click, then left-click to pounce",
+     "top": true,
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      342,
+      86,
+      391,
+      107
+     ],
+     "text": "Skill:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      392,
+      86,
+      612,
+      107
+     ],
+     "text": "Venom",
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      342,
+      112,
+      391,
+      134
+     ],
+     "text": "Effect:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      392,
+      112,
+      612,
+      159
+     ],
+     "text": "Right-click to spit venom that keeps hurting",
+     "top": true,
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      342,
+      170,
+      391,
+      191
+     ],
+     "text": "Skill:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      392,
+      170,
+      612,
+      191
+     ],
+     "text": "Vomit",
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      342,
+      196,
+      391,
+      218
+     ],
+     "text": "Effect:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      392,
+      196,
+      612,
+      243
+     ],
+     "text": "Aim at a human and right-click to spray",
+     "top": true,
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      620,
+      3,
+      669,
+      24
+     ],
+     "text": "Skill:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      670,
+      3,
+      900,
+      24
+     ],
+     "text": "Drag",
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      620,
+      29,
+      669,
+      51
+     ],
+     "text": "Effect:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      670,
+      29,
+      900,
+      76
+     ],
+     "text": "When the crosshair changes on a human, right-click to drag",
+     "top": true,
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      620,
+      86,
+      669,
+      107
+     ],
+     "text": "Skill:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      670,
+      86,
+      900,
+      107
+     ],
+     "text": "Ride",
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      620,
+      112,
+      669,
+      134
+     ],
+     "text": "Effect:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      670,
+      112,
+      900,
+      159
+     ],
+     "text": "Get close to a human and right-click to ride",
+     "top": true,
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      620,
+      170,
+      669,
+      191
+     ],
+     "text": "Skill:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      670,
+      170,
+      900,
+      191
+     ],
+     "text": "Charge",
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      620,
+      196,
+      669,
+      218
+     ],
+     "text": "Effect:",
+     "fill": "clear",
+     "colour": [
+      225,
+      30,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 14
+    },
+    {
+     "box": [
+      670,
+      196,
+      900,
+      243
+     ],
+     "text": "Right-click to charge and knock humans flying",
+     "top": true,
+     "fill": "clear",
+     "colour": [
+      210,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "stroke": [
+      0,
+      30,
+      20,
+      255
+     ]
+    },
+    {
+     "box": [
+      903,
+      3,
+      995,
+      23
+     ],
+     "text": "How to use",
+     "fill": "vertical",
+     "colour": [
+      190,
+      255,
+      170,
+      255
+     ],
+     "bold": true,
+     "size": 12,
+     "align": "center"
+    }
+   ]
+  },
+  "4c4b487781": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      0,
+      160,
+      256,
+      256
+     ],
+     "text": "",
+     "fill": "clear"
+    },
+    {
+     "box": [
+      8,
+      168,
+      248,
+      206
+     ],
+     "text": "Escape switch",
+     "fill": "clear",
+     "colour": [
+      255,
+      236,
+      200,
+      255
+     ],
+     "bold": true,
+     "size": 23,
+     "align": "center",
+     "stroke": [
+      105,
+      20,
+      15,
+      255
+     ],
+     "thick": 3
+    },
+    {
+     "box": [
+      8,
+      206,
+      248,
+      246
+     ],
+     "text": "activated",
+     "fill": "clear",
+     "colour": [
+      255,
+      236,
+      200,
+      255
+     ],
+     "bold": true,
+     "size": 23,
+     "align": "center",
+     "stroke": [
+      105,
+      20,
+      15,
+      255
+     ],
+     "thick": 3
+    }
+   ]
+  },
+  "dc8bf014d1": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      0,
+      155,
+      256,
+      246
+     ],
+     "text": "",
+     "fill": "clear"
+    },
+    {
+     "box": [
+      2,
+      161,
+      254,
+      199
+     ],
+     "text": "Enemy A escape",
+     "fill": "clear",
+     "colour": [
+      255,
+      236,
+      200,
+      255
+     ],
+     "bold": true,
+     "size": 23,
+     "align": "center",
+     "stroke": [
+      105,
+      20,
+      15,
+      255
+     ],
+     "thick": 3
+    },
+    {
+     "box": [
+      2,
+      199,
+      254,
+      237
+     ],
+     "text": "switch activated",
+     "fill": "clear",
+     "colour": [
+      255,
+      236,
+      200,
+      255
+     ],
+     "bold": true,
+     "size": 23,
+     "align": "center",
+     "stroke": [
+      105,
+      20,
+      15,
+      255
+     ],
+     "thick": 3
+    }
+   ]
+  },
+  "efab0afe4d": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      0,
+      155,
+      256,
+      246
+     ],
+     "text": "",
+     "fill": "clear"
+    },
+    {
+     "box": [
+      2,
+      161,
+      254,
+      199
+     ],
+     "text": "Enemy B escape",
+     "fill": "clear",
+     "colour": [
+      255,
+      236,
+      200,
+      255
+     ],
+     "bold": true,
+     "size": 23,
+     "align": "center",
+     "stroke": [
+      105,
+      20,
+      15,
+      255
+     ],
+     "thick": 3
+    },
+    {
+     "box": [
+      2,
+      199,
+      254,
+      237
+     ],
+     "text": "switch activated",
+     "fill": "clear",
+     "colour": [
+      255,
+      236,
+      200,
+      255
+     ],
+     "bold": true,
+     "size": 23,
+     "align": "center",
+     "stroke": [
+      105,
+      20,
+      15,
+      255
+     ],
+     "thick": 3
+    }
+   ]
+  },
+  "80c9c4ef30": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      80,
+      105,
+      190,
+      131
+     ],
+     "text": "Hunter",
+     "colour": [
+      40,
+      210,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 18
+    },
+    {
+     "box": [
+      45,
+      155,
+      248,
+      175
+     ],
+     "text": "Skill attack: Pounce",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      262,
+      155,
+      466,
+      175
+     ],
+     "text": "Basic attack: Light hit",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      268,
+      338,
+      390,
+      358
+     ],
+     "text": "Close attack",
+     "align": "right",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13
+    },
+    {
+     "box": [
+      20,
+      338,
+      130,
+      358
+     ],
+     "text": "Keep holding",
+     "align": "right",
+     "colour": [
+      255,
+      165,
+      40,
+      255
+     ],
+     "bold": true,
+     "size": 13
+    },
+    {
+     "box": [
+      160,
+      338,
+      202,
+      358
+     ],
+     "text": "then",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    }
+   ]
+  },
+  "8cb8678d23": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      80,
+      105,
+      190,
+      131
+     ],
+     "text": "Jockey",
+     "colour": [
+      40,
+      210,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 18
+    },
+    {
+     "box": [
+      45,
+      155,
+      248,
+      175
+     ],
+     "text": "Skill attack: Ride",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      262,
+      155,
+      466,
+      175
+     ],
+     "text": "Basic attack: Light hit",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      268,
+      338,
+      390,
+      358
+     ],
+     "text": "Close attack",
+     "align": "right",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13
+    },
+    {
+     "box": [
+      40,
+      338,
+      162,
+      358
+     ],
+     "text": "Skill attack",
+     "align": "right",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13
+    },
+    {
+     "box": [
+      30,
+      373,
+      340,
+      394
+     ],
+     "text": "Jump onto a human to steer where they walk",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    }
+   ]
+  },
+  "9977db39de": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      80,
+      105,
+      190,
+      131
+     ],
+     "text": "Smoker",
+     "colour": [
+      40,
+      210,
+      130,
+      255
+     ],
+     "bold": true,
+     "size": 18
+    },
+    {
+     "box": [
+      45,
+      155,
+      248,
+      175
+     ],
+     "text": "Skill attack: Tongue grab",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      262,
+      155,
+      466,
+      175
+     ],
+     "text": "Basic attack: Light hit",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    },
+    {
+     "box": [
+      268,
+      338,
+      390,
+      358
+     ],
+     "text": "Close attack",
+     "align": "right",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13
+    },
+    {
+     "box": [
+      40,
+      338,
+      162,
+      358
+     ],
+     "text": "Skill attack",
+     "align": "right",
+     "colour": [
+      200,
+      245,
+      225,
+      255
+     ],
+     "size": 13
+    }
+   ]
   }
  }
 }
