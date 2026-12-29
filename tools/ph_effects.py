@@ -187,18 +187,77 @@ def translate(ph, nz, i, ref_of):
     return out
 
 
-def _plan(ph, nz, system_name, materials):
-    """-> ({nz export: ph export} for every object PH's animation uses, [nz emitters in PH's order])."""
-    theirs, ours = ph.system(system_name), nz.system(system_name)
-    wanted = [e for e in emitters(ph, theirs) if switched_on(ph, e)]
-    objects, todo = [], list(wanted)
-    while todo:                                  # everything inside PH's system that those emitters reach
+def material_of(source, emitter):
+    """The name of the material an emitter draws with ("" when it has none)."""
+    lod = struct.unpack_from("<i", source.payload(emitter), properties(source, emitter)["LODLevels"][1] + 4)[0]
+    for key in ("RequiredModule",):
+        module = struct.unpack_from("<i", source.payload(lod), properties(source, lod)[key][1])[0]
+        found = properties(source, module).get("Material")
+        if found:
+            ref = struct.unpack_from("<i", source.payload(module), found[1])[0]
+            return source.path(ref)[0] if ref else ""
+    return ""
+
+
+def _reach(source, starts, system):
+    """Everything inside `system` that these objects point at, the objects themselves included, in order."""
+    objects, todo = [], list(starts)
+    while todo:
         i = todo.pop(0)
         if i in objects:
             continue
         objects.append(i)
-        todo += [r for r in references(ph, i) if r > 0 and ph.inside(r, theirs)]
-    mine = [e["index"] for e in nz.pkg.exports if e["size"] and nz.inside(e["index"], ours)]
+        todo += [r for r in references(source, i) if r > 0 and source.inside(r, system)]
+    return objects
+
+
+def _find(nz, name, kind):
+    """This package's object of that name and class: its own, or one it uses from another package."""
+    for e in nz.pkg.exports:
+        if e["name"] == name and e["size"] and nz.class_of(e["index"]) == kind:
+            return e["index"]
+    for n, item in enumerate(nz.pkg.imports):
+        if item["name"] == name and item["class_name"] == kind:
+            return -n - 1
+    return None
+
+
+def brought(ph, nz, system_name, spec):
+    """PH's emitters that this package can take: switched on, one of spec["bring"] if that is given, and drawing
+    with something the package already has (PH's sparks are not in every package)."""
+    materials, out = spec["materials"], []
+    for e in emitters(ph, ph.system(spec.get("from", system_name))):
+        name = material_of(ph, e)
+        if not switched_on(ph, e) or ("bring" in spec and name not in spec["bring"]):
+            continue
+        wanted = materials.get(name, name)
+        if name and not any(x["name"] == wanted for x in nz.pkg.imports + nz.pkg.exports):
+            continue
+        out.append(e)
+    return out
+
+
+def _plan(ph, nz, system_name, spec):
+    """-> ({nz export: ph export} for every object brought over, the retyped ones, the system, its new emitters).
+
+    With spec["drop"] only the emitters drawing those materials go, and PH's take their place among the others;
+    without it the system's emitters all become PH's."""
+    materials = spec["materials"]
+    theirs, ours = ph.system(spec.get("from", system_name)), nz.system(system_name)
+    wanted = brought(ph, nz, system_name, spec)
+    if not wanted:
+        raise ValueError("nothing of Assault Fire PH's animation fits here")
+    present = emitters(nz, ours)
+    dropped = [e for e in present if material_of(nz, e) in spec["drop"]] if "drop" in spec else present
+    kept = [e for e in present if e not in dropped]
+    if not dropped:
+        raise ValueError("the lettering to replace is not there")
+    objects = _reach(ph, wanted, theirs)
+    if "drop" in spec:                           # only what the emitters that go were using
+        held = set(_reach(nz, kept, ours))
+        mine = [j for j in _reach(nz, dropped, ours) if j not in held]
+    else:
+        mine = [e["index"] for e in nz.pkg.exports if e["size"] and nz.inside(e["index"], ours)]
     mapping, used = {}, set()                    # ph -> nz
 
     def claim(i, j):
@@ -217,12 +276,13 @@ def _plan(ph, nz, system_name, materials):
                     claim(i, j)
                     break
     retyped = {}
-    for i in objects:                            # else a spare module, turned into that kind
+    for i in objects:                            # else a spare module or curve, turned into that kind
         if i not in mapping:
             kind = ph.class_of(i)
+            family = next((f for f in ("ParticleModule", "Distribution") if kind.startswith(f)), None)
             model = next((e for e in nz.pkg.exports if e["size"] and nz.class_of(e["index"]) == kind), None)
-            spare = next((j for j in mine if j not in used and nz.class_of(j).startswith("ParticleModule")
-                          and kind.startswith("ParticleModule")), None)
+            spare = next((j for j in mine if family and j not in used and nz.class_of(j).startswith(family)
+                          and nz.class_of(j) != "ParticleModuleRequired"), None)
             if model is None or spare is None:
                 raise ValueError("no spare object for a %s" % kind)
             claim(i, spare)
@@ -238,15 +298,20 @@ def _plan(ph, nz, system_name, materials):
             for n, item in enumerate(nz.pkg.imports):
                 if item["name"] == path[0] and nz.path(-n - 1) == path:
                     return -n - 1
-            raise ValueError("this package does not use %s" % path[0])
+        kind = ph.class_of(ref) if ref > 0 else ph.pkg.imports[-ref - 1]["class_name"]
         name = materials.get(path[0], path[0])
-        for e in nz.pkg.exports:
-            if e["name"] == name and e["size"] and nz.class_of(e["index"]) == ph.class_of(ref):
-                return e["index"]
-        raise ValueError("%s is not in this package" % name)
+        found = _find(nz, name, kind)
+        if found is None:
+            raise ValueError("%s is not in this package" % name)
+        return found
 
     changes = {mapping[i]: (translate(ph, nz, i, ref_of), i) for i in objects}
-    return changes, retyped, ours, [mapping[e] for e in wanted]
+    order = [mapping[e] for e in wanted]
+    if "drop" in spec:
+        at = present.index(dropped[0])
+        before = [e for e in present[:at] if e in kept]
+        order = before + order + [e for e in kept if e not in before]
+    return changes, retyped, ours, order
 
 
 def _with_emitters(nz, system, order):
@@ -259,11 +324,12 @@ def _with_emitters(nz, system, order):
 
 
 def copy_systems(data, ph_data, systems):
-    """-> the package with each listed system animated as PH's.  systems: {name: {PH material: ours}}."""
+    """-> the package with each listed system animated as PH's.  systems: {name: spec}; a spec has "materials"
+    (PH material -> ours), and optionally "from" (PH's system, when its name differs), "bring" and "drop"."""
     ph = Source(ph_data)
-    for name, materials in sorted(systems.items()):
+    for name, spec in sorted(systems.items()):
         nz = Source(data)
-        changes, retyped, system, order = _plan(ph, nz, name, materials)
+        changes, retyped, system, order = _plan(ph, nz, name, spec)
         replaced = {}
         for j, (blob, _i) in changes.items():
             net = start(ph, _i)[1]
@@ -279,8 +345,8 @@ def copy_systems(data, ph_data, systems):
     return data
 
 
-def describe(data, system_name, materials=None):
-    """What a system plays, free of object numbers, so two packages can be compared."""
+def describe(data, system_name, materials=None, only=None):
+    """What a system plays, free of object numbers, so two packages can be compared.  only: a set of emitters."""
     source = Source(data)
     system = source.system(system_name)
 
@@ -308,4 +374,16 @@ def describe(data, system_name, materials=None):
             buf[at:at + 4] = bytes(4)
         return (bytes(buf), tuple(word for _at, word in words))
 
-    return [value(e, (e,)) for e in emitters(source, system) if switched_on(source, e)]
+    return [value(e, (e,)) for e in emitters(source, system)
+            if switched_on(source, e) and (only is None or e in only)]
+
+
+def plays_as_ph(data, ph_data, system_name, spec):
+    """Whether what was brought over reads back as PH's."""
+    ph, new = Source(ph_data), Source(data)
+    wanted = brought(ph, new, system_name, spec)
+    theirs = describe(ph_data, spec.get("from", system_name), spec["materials"], set(wanted))
+    drawn = {spec["materials"].get(m, m) for m in (material_of(ph, e) for e in wanted)}
+    ours = describe(data, system_name, only={e for e in emitters(new, new.system(system_name))
+                                             if "drop" not in spec or material_of(new, e) in drawn})
+    return ours == theirs

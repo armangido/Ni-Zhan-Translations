@@ -42,7 +42,7 @@ class PhBannerTests(unittest.TestCase):
         table = ph_banners.table()
         for systems in table["animations"].values():
             for spec in systems.values():
-                for name, key in spec["pictures"].items():
+                for name, key in spec.get("pictures", {}).items():
                     self.assertIn(key, table["sources"], name)
 
     def test_without_ph_nothing_changes(self):

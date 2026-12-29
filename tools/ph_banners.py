@@ -47,7 +47,8 @@ def fingerprint():
     if base is None:
         return b""
     h = hashlib.sha256(b"ph-banners\0")
-    for rel in sorted({s["package"] for s in table()["sources"].values()} | set(table().get("animations", {}))):
+    for rel in sorted({s["package"] for s in table()["sources"].values()} | {spec.get("package", rel) for rel, systems in table().get("animations", {}).items()
+                                                                 for spec in systems.values()}):
         if (base / rel).is_file():
             stat = (base / rel).stat()
             h.update(("%s %d %d\n" % (rel, stat.st_size, stat.st_mtime_ns)).encode())
@@ -284,13 +285,15 @@ def _draw(data, wanted, base, report=None):
 
 def animate(data, ph_data, system, spec, base):
     """-> the package with `system` playing as PH's does: PH's art in the named textures, PH's emitters."""
-    pictures = {name: {"source": key, "stretch": True} for name, key in spec["pictures"].items()}
-    problems = []
-    new, done = _draw(data, pictures, base, problems)
-    if problems or done != len(pictures):
-        raise ValueError(problems[0] if problems else "a picture of it is missing")
-    new = ph_effects.copy_systems(new, ph_data, {system: spec["materials"]})
-    if ph_effects.describe(new, system) != ph_effects.describe(ph_data, system, spec["materials"]):
+    pictures = {name: {"source": key, "stretch": True} for name, key in spec.get("pictures", {}).items()}
+    new = data
+    if pictures:
+        problems = []
+        new, done = _draw(data, pictures, base, problems)
+        if problems or done != len(pictures):
+            raise ValueError(problems[0] if problems else "a picture of it is missing")
+    new = ph_effects.copy_systems(new, ph_data, {system: spec})
+    if not ph_effects.plays_as_ph(new, ph_data, system, spec):
         raise ValueError("it did not read back as Assault Fire PH's")
     return new
 
@@ -306,7 +309,8 @@ def apply(data, rel, report=None, base=None):
         data, _done = _draw(data, wanted, base, report)
     for system, spec in sorted(animations.items()):
         try:
-            data = animate(data, (base / rel).read_bytes(), system, spec, base)
+            ph_data = (base / spec.get("package", rel)).read_bytes()
+            data = animate(data, ph_data, system, spec, base)
         except Exception as error:  # noqa: BLE001 - this result keeps the drawn English, the rest still installs
             if report is not None:
                 report.append("%s: %s" % (system, str(error)[:80]))

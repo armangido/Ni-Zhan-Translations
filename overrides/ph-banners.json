@@ -1,5 +1,5 @@
 {
- "about": "Success and fail banners and mutant mode pictures made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it. animations: particle systems that are played as PH plays them; materials: PH material -> ours with the same blend mode; pictures: our texture -> the PH picture put in it.",
+ "about": "Success and fail banners and mutant mode pictures made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it. animations: particle systems that are played as PH plays them; materials: PH material -> ours with the same blend mode; pictures: our texture -> the PH picture put in it. An animation in another package names PH's package and system (from); bring/drop: the PH materials whose emitters come and ours whose emitters go.",
  "sources": {
   "failed": {
    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
@@ -316,6 +316,124 @@
      "Textures.T_GameOver_Failure_001": "failed",
      "Textures.T_GameOver_Failure_004": "failed-glow",
      "Textures.T_GameOver_Failure_005": "failed-blur"
+    }
+   }
+  },
+  "CookedPC/Effects/HudEffect/HUD_Effects_3.upk": {
+   "P_GameOver_Victory_A": {
+    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+    "from": "P_GameOver_Win_001",
+    "materials": {
+     "MI_GameOver_Win_019": "MI_GameOver_Win_002",
+     "MI_GameOver_Win_002": "MI_GameOver_Win_004",
+     "MI_GameOver_Win_003": "MI_GameOver_Win_007"
+    },
+    "bring": [
+     "MI_GameOver_Win_001",
+     "MI_GameOver_Win_018",
+     "MI_GameOver_Win_002",
+     "MI_GameOver_Win_003"
+    ],
+    "drop": [
+     "MI_GameOver_Win_004",
+     "MI_GameOver_Win_005",
+     "MI_GameOver_Win_006",
+     "MI_GameOver_Win_007",
+     "MI_GameOver_Win_008",
+     "MI_GameOver_Win_009",
+     "MI_GameOver_Win_010",
+     "MI_GameOver_Win_011",
+     "MI_GameOver_Win_018"
+    ]
+   },
+   "P_GameOver_Victory_S": {
+    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+    "from": "P_GameOver_Win_001",
+    "materials": {
+     "MI_GameOver_Win_019": "MI_GameOver_Win_002",
+     "MI_GameOver_Win_002": "MI_GameOver_Win_004",
+     "MI_GameOver_Win_003": "MI_GameOver_Win_007"
+    },
+    "bring": [
+     "MI_GameOver_Win_001",
+     "MI_GameOver_Win_018",
+     "MI_GameOver_Win_002",
+     "MI_GameOver_Win_003"
+    ],
+    "drop": [
+     "MI_GameOver_Win_004",
+     "MI_GameOver_Win_005",
+     "MI_GameOver_Win_006",
+     "MI_GameOver_Win_007",
+     "MI_GameOver_Win_008",
+     "MI_GameOver_Win_009",
+     "MI_GameOver_Win_010",
+     "MI_GameOver_Win_011",
+     "MI_GameOver_Win_018"
+    ]
+   },
+   "P_GameOver_Victory_SS": {
+    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+    "from": "P_GameOver_Win_001",
+    "materials": {
+     "MI_GameOver_Win_019": "MI_GameOver_Win_002",
+     "MI_GameOver_Win_002": "MI_GameOver_Win_004",
+     "MI_GameOver_Win_003": "MI_GameOver_Win_007"
+    },
+    "bring": [
+     "MI_GameOver_Win_001",
+     "MI_GameOver_Win_018",
+     "MI_GameOver_Win_002",
+     "MI_GameOver_Win_003"
+    ],
+    "drop": [
+     "MI_GameOver_Win_004",
+     "MI_GameOver_Win_005",
+     "MI_GameOver_Win_006",
+     "MI_GameOver_Win_007",
+     "MI_GameOver_Win_008",
+     "MI_GameOver_Win_009",
+     "MI_GameOver_Win_010",
+     "MI_GameOver_Win_011",
+     "MI_GameOver_Win_018"
+    ]
+   },
+   "P_GameOver_Victory_SSS": {
+    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+    "from": "P_GameOver_Win_001",
+    "materials": {
+     "MI_GameOver_Win_019": "MI_GameOver_Win_002",
+     "MI_GameOver_Win_002": "MI_GameOver_Win_004",
+     "MI_GameOver_Win_003": "MI_GameOver_Win_007"
+    },
+    "bring": [
+     "MI_GameOver_Win_001",
+     "MI_GameOver_Win_018",
+     "MI_GameOver_Win_002",
+     "MI_GameOver_Win_003"
+    ],
+    "drop": [
+     "MI_GameOver_Win_004",
+     "MI_GameOver_Win_005",
+     "MI_GameOver_Win_006",
+     "MI_GameOver_Win_007",
+     "MI_GameOver_Win_008",
+     "MI_GameOver_Win_009",
+     "MI_GameOver_Win_010",
+     "MI_GameOver_Win_011",
+     "MI_GameOver_Win_018"
+    ]
+   }
+  },
+  "CookedPC/Effects/HudEffect/HUD_Effects_4.upk": {
+   "P_AD04_GameOver_Failure_01": {
+    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+    "from": "P_GameOver_Failure_001",
+    "materials": {
+     "MI_GameOver_Failure_019": "MI_GameOver_Failure_003",
+     "MI_GameOver_Failure_018": "MI_GameOver_Failure_002",
+     "MI_GameOver_Failure_002": "MI_GameOver_Failure_004",
+     "MI_GameOver_Failure_003": "MI_GameOver_Failure_005"
     }
    }
   }
