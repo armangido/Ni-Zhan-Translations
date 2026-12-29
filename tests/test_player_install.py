@@ -187,6 +187,28 @@ class PlayerInstallTests(ClientRepoCase):
                 self.assertIn("A=Hello", self.text(self.tg, TG_REL))
                 self.assertIn("Nothing to do", self.run_cmd(cmd)[1])
 
+    def test_records_of_another_game_folder_are_left_alone(self):
+        """A second game whose release text equals one of our files is not the game those records are about."""
+        bk = self.d / "bk"
+        same = codec.encode(ini_bytes(("Z", "OK")))
+        other = codec.encode(ini_bytes(("A", "Hello")))
+        for part, files in (("Engine", {EN_REL: same}), ("TGame", {TG_REL: other})):
+            d = bk / part / "20260101T000000Z"
+            d.mkdir(parents=True)
+            (d / "install-log.json").write_text(json.dumps({"schema": 1, "version": V, "state": "installed", "files": {
+                rel: {"installed_sha256": tr.digest(data), "original_sha256": "0" * 64} for rel, data in files.items()}}))
+        (self.root / "versions" / V / "cookedpc-release.json").write_text(json.dumps(
+            {"schema": 1, "version": V, "files": {"Engine": {EN_REL: tr.digest(same)}}}))
+        (self.en / EN_REL).write_bytes(same)
+        before = {p: p.read_bytes() for p in bk.rglob("*") if p.is_file()}
+        out = io.StringIO()
+        with redirect_stdout(out):
+            pi.take_over(self.tg, self.d / "own", bk, False)
+        self.assertEqual(out.getvalue(), "")
+        self.assertEqual({p: p.read_bytes() for p in bk.rglob("*") if p.is_file()}, before)
+        (self.tg / TG_REL).write_bytes(other)
+        self.assertTrue(pi.is_for_game(self.tg, bk))
+
     def test_copy_in_the_game_folder_has_its_own_backups_and_takes_over(self):
         old_env = os.environ.get("LOCALAPPDATA")
         os.environ["LOCALAPPDATA"] = str(self.d / "appdata")

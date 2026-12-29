@@ -608,10 +608,30 @@ def take_over(game, backup_root, shared, verbose):
     its backups can.  From then on the copy in the game folder does everything."""
     if shared == backup_root or any((backup_root / part).is_dir() for part in PARTS) or not shared.is_dir():
         return
-    info = detect_for_update(game, shared)
-    if info and info["status"] == "installed":
+    if is_for_game(game, shared):
         say("English was installed here before with a separate download. Replacing it...")
         do_uninstall(game, shared, verbose)
+
+
+def is_for_game(game, backup_root):
+    """True when these records belong to this game folder.  The PC can have a second game whose records must stay.
+
+    A few of our files are identical to the text the cookedpc client came with, so those prove nothing."""
+    shipped = {}
+    for p in sorted((tr.ROOT / "versions").glob("*/" + release_text.LIST)):
+        for part, files in tr.load(p)["files"].items():
+            shipped.setdefault(part, set()).update(files.values())
+    same = total = 0
+    for part in ("TGame", "Engine"):
+        logs = [log for _, _, log in transactions._logs(backup_root / part, tr)
+                if log.get("state") in ("installed", "partial-uninstall")]
+        for rel, e in (logs[-1]["files"] if logs else {}).items():
+            if e["installed_sha256"] in shipped.get(part, ()):
+                continue
+            total += 1
+            path = tr.safe_path(part_dirs(game)[part], rel)
+            same += path.is_file() and tr.filehash(path) == e["installed_sha256"]
+    return same * 2 > total
 
 
 def needs_update(game, backup_root):
