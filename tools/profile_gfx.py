@@ -24,7 +24,7 @@ EXPORT = "roleInformation"
 OLD_UI = "CookedPC/UI/TGUI_Movies.upk"
 PATHS = (OLD_UI, "CookedPC/UI/TGUI_Movies_NewUI.upk", "CookedPC/UI/TGUI_Movies_roleInformation.upk")
 TAB_MAX = 15  # a longer mode name takes its short label on a tab (190 px)
-MAP_MAX = 22  # and a longer map name in the map name box (200 px)
+MAP_MAX = 19  # and a longer map name in the map name box (200 px at a 20 px font)
 FIELD = "nzTranslationName"
 
 # name -> (DefineFunction opcode, body length, accepted body sha256s)
