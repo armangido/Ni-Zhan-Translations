@@ -10715,13 +10715,13 @@
    "patches": [
     {
      "box": [
+      72,
       76,
-      78,
-      182,
-      107
+      186,
+      110
      ],
      "text": "Selected",
-     "fill": "flat",
+     "fill": "sides",
      "colour": [
       255,
       255,
@@ -10864,7 +10864,7 @@
       49
      ],
      "text": "",
-     "fill": "flat"
+     "fill": "sides"
     },
     {
      "box": [

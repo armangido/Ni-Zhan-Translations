@@ -461,6 +461,9 @@ def _fill(image, box, patch):
     how = patch.get("fill", "clear" if patch.get("clear") else "flat")
     if how == "none":  # an earlier patch already cleared the place
         return
+    if how == "sides":  # each row runs from the pixel left of the box to the one right of it
+        match_hud._clear(image, box)
+        return
     if how == "clear":  # lettering on nothing
         image.paste((0, 0, 0, 0), box)
     elif how == "vertical":
