@@ -125,16 +125,25 @@ def _is_tagged(buf, at, size, names, count):
         return False
 
 
+def start(source, i):
+    """(where an export's properties begin, where its NetIndex is).  Distributions are components: the class that
+    owns the template comes first (an object reference), then the NetIndex."""
+    return (8, 4) if source.class_of(i).startswith("Distribution") else (4, 0)
+
+
 def properties(source, i):
     """-> {key: (type, value offset, size)} of an export."""
-    end, found = tags(source.payload(i), 4, source.pkg.names, lambda offset: None)
+    end, found = tags(source.payload(i), start(source, i)[0], source.pkg.names, lambda offset: None)
     return {key: (kind, at, size) for key, kind, at, size in found}
 
 
 def references(source, i):
     """The objects an export points at, in the order they appear."""
     buf, refs = source.payload(i), []
-    tags(buf, 4, source.pkg.names, lambda offset: None,
+    at, net = start(source, i)
+    if net:
+        refs.append(struct.unpack_from("<i", buf, 0)[0])
+    tags(buf, at, source.pkg.names, lambda offset: None,
          lambda at: refs.append(struct.unpack_from("<i", buf, at)[0]))
     return refs
 
@@ -158,7 +167,8 @@ def translate(ph, nz, i, ref_of):
     """PH export i's payload with this package's names and object numbers (same length; NetIndex left 0)."""
     buf = ph.payload(i)
     out = bytearray(buf)
-    out[0:4] = bytes(4)
+    at, net = start(ph, i)
+    out[net:net + 4] = bytes(4)
 
     def on_name(at):
         name = ph.pkg.names[struct.unpack_from("<i", buf, at)[0]]
@@ -169,7 +179,9 @@ def translate(ph, nz, i, ref_of):
     def on_ref(at):
         struct.pack_into("<i", out, at, ref_of(struct.unpack_from("<i", buf, at)[0]))
 
-    end, _found = tags(buf, 4, ph.pkg.names, on_name, on_ref)
+    if net:
+        on_ref(0)
+    end, _found = tags(buf, at, ph.pkg.names, on_name, on_ref)
     if end != len(buf):
         raise ValueError("%s has data this cannot translate" % ph.name(i))
     return out
@@ -254,7 +266,8 @@ def copy_systems(data, ph_data, systems):
         changes, retyped, system, order = _plan(ph, nz, name, materials)
         replaced = {}
         for j, (blob, _i) in changes.items():
-            blob[0:4] = nz.payload(j)[0:4]       # this object's own NetIndex stays
+            net = start(ph, _i)[1]
+            blob[net:net + 4] = nz.payload(j)[start(nz, j)[1]:][:4]       # this object's own NetIndex stays
             replaced[j] = bytes(blob)
         replaced[system] = _with_emitters(nz, system, order)
         out = bytearray(data)
@@ -273,7 +286,8 @@ def describe(data, system_name, materials=None):
 
     def value(i, seen):
         buf = bytearray(source.payload(i))
-        buf[0:4] = bytes(4)
+        at, net = start(source, i)
+        buf[net:net + 4] = bytes(4)
         words = []
 
         def on_name(at):
@@ -287,7 +301,9 @@ def describe(data, system_name, materials=None):
                 name = source.path(ref)[0] if ref else ""
                 words.append((at, (materials or {}).get(name, name)))
 
-        tags(source.payload(i), 4, source.pkg.names, on_name, on_ref)
+        if net:
+            on_ref(0)
+        tags(source.payload(i), at, source.pkg.names, on_name, on_ref)
         for at, word in words:
             buf[at:at + 4] = bytes(4)
         return (bytes(buf), tuple(word for _at, word in words))
