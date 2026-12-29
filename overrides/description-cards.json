@@ -10715,10 +10715,10 @@
    "patches": [
     {
      "box": [
-      72,
-      76,
-      186,
-      110
+      86,
+      82,
+      174,
+      104
      ],
      "text": "Selected",
      "fill": "sides",
@@ -10864,7 +10864,7 @@
       49
      ],
      "text": "",
-     "fill": "sides"
+     "fill": "vertical"
     },
     {
      "box": [
