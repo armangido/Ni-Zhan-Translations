@@ -14,7 +14,12 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   badge    a player title or other lettering on an emblem (tools/badges.py)
   bubble   a mutant or hero skill description on its speech bubble, which is widened to make room for the English
   pickcard the strip under a mutant's picture on the choose-a-mutant screen: its name and its skill
+  tag      a small name tag beside a player: heavy letters with a dark edge, in the old tag's footprint
+  seal     the big tilted word over a choose-a-hero card (heavy slanted serif with a glow, like the Chinese)
+  sign     a short word on a small plate, which may be widened to hold the English
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
+import re
+
 import badges
 import match_hud
 import nzqq_tr as tr
@@ -149,8 +154,135 @@ def bubble(image, spec):
         image.paste(wide, (0, 0))
         right += extra
     x = words[0]
-    rows = fit([(spec["body"], (244, 248, 250, 255), False, 0)], right - x - 9, bottom - top, 13, smallest=10)
+    size = 14 if match_hud.in_game_face() else 13
+    rows = fit([(spec["body"], (244, 248, 250, 255), False, 0)], right - x - 9, bottom - top, size, smallest=10)
     _rows(image, x, top + (bottom - top - sum(row[3] for row in rows)) // 2, rows)
+
+
+def tag(image, spec):
+    """Heavy square letters with a thick edge and a light-to-deep fill, drawn large and then brought to the
+    old tag's height; a long word is narrowed rather than made small, so it stays as tall as the Chinese."""
+    from PIL import Image, ImageDraw
+
+    l, t, r, b = _panel(image)
+    font, edge = match_hud.face("heavy", 68), 9
+    x0, y0, x1, y1 = font.getbbox(spec["text"], stroke_width=edge)
+    size = (x1 - x0, y1 - y0)
+    letters, rim = Image.new("L", size), Image.new("L", size)
+    ImageDraw.Draw(letters).text((-x0, -y0), spec["text"], font=font, fill=255)
+    ImageDraw.Draw(rim).text((-x0, -y0), spec["text"], font=font, fill=255, stroke_width=edge, stroke_fill=255)
+    out = Image.new("RGBA", size, tuple(spec["edge"]) + (0,))
+    out.putalpha(rim)
+    top, bottom = spec["colours"]
+    box = letters.getbbox()
+    ramp = Image.new("RGBA", size)
+    draw = ImageDraw.Draw(ramp)
+    for y in range(size[1]):
+        k = min(max((y - box[1]) / max(box[3] - box[1] - 1, 1), 0), 1)
+        draw.line([(0, y), (size[0], y)], fill=tuple(round(p + (q - p) * k) for p, q in zip(top, bottom)) + (255,))
+    out.paste(ramp, (0, 0), letters)
+    height = b - t
+    width = min(round(size[0] * height / size[1]), spec.get("width", 44), image.width - l)
+    image.paste((0, 0, 0, 0), (0, 0) + image.size)
+    image.alpha_composite(out.resize((width, height), Image.LANCZOS), (l, t))
+
+
+def seal(image, spec):
+    """Take the old word off the dark card inside its corner marks, stripe the middle again, and write the
+    English across it, tilted, in a heavy slanted serif with a glow."""
+    from PIL import Image, ImageDraw, ImageFilter
+
+    l, t, r, b = _panel(image)
+    w, h = r - l, b - t
+    dark = image.getpixel((l + 9, (t + b) // 2))
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((l + 8, t + 8, r - 9, b - 9), fill=dark)
+    stripes = Image.new("RGBA", (w - 36, h - 18), (0, 0, 0, 0))
+    lines = ImageDraw.Draw(stripes)
+    for x in range(-stripes.height, stripes.width, 9):
+        lines.line([(x, stripes.height), (x + stripes.height, 0)], fill=(70, 76, 90, 170), width=4)
+    image.alpha_composite(stripes, (l + 18, t + 9))
+    for size in range(44, 12, -1):
+        font = match_hud.serif(size)
+        x0, y0, x1, y1 = font.getbbox(spec["text"], stroke_width=3)
+        if x1 - x0 <= w - 12:
+            break
+    part = Image.new("L", (x1 - x0 + 16, y1 - y0 + 16))
+    ImageDraw.Draw(part).text((8 - x0, 8 - y0), spec["text"], font=font, fill=255)
+    wide = part.filter(ImageFilter.MaxFilter(5))
+    word = Image.new("RGBA", part.size, tuple(spec["glow"]) + (0,))
+    word.putalpha(wide.filter(ImageFilter.GaussianBlur(2.5)))
+    for colour, mask in ((spec["glow"], wide), (spec["colour"], part)):
+        layer = Image.new("RGBA", part.size, tuple(colour) + (0,))
+        layer.putalpha(mask)
+        word.alpha_composite(layer)
+    word = word.rotate(spec.get("angle", 13), Image.BICUBIC, expand=True)
+    image.alpha_composite(word, ((l + r - word.width) // 2, (t + b - word.height) // 2))
+
+
+def sign(image, spec):
+    """Repaint a small plate in its own colour (spec "box" may be wider than the old one) and write on it."""
+    from PIL import ImageDraw
+
+    l, t, r, b = spec["box"]
+    colour = image.getpixel(tuple(spec["sample"]))
+    ImageDraw.Draw(image).rectangle((l, t, r - 1, b - 1), fill=colour)
+    for size in range(spec.get("size", 17), 8, -1):
+        font = match_hud.face("text", size)
+        if font.getlength(spec["text"]) <= r - l - 4:
+            break
+    else:
+        raise ValueError("does not fit: " + spec["text"])
+    ImageDraw.Draw(image).text(((l + r) // 2, (t + b) // 2), spec["text"], font=font,
+                               fill=tuple(spec["colour"]) + (255,), anchor="mm")
+
+
+KEY = re.compile(r"^(Press|Hold) (F|E|V|right-click|Space)(?= |$)")
+
+
+def _teal(image):
+    """True when the old lettering has the game's blue-green glow."""
+    pixels = [p for p in image.convert("RGBA").getdata() if p[3] > 80]
+    return sum(1 for p in pixels if p[2] > 140 and p[1] > 110 and p[0] < 110) > len(pixels) // 8
+
+
+def keyprompt(image, english):
+    """A "press F" line as the game letters it: heavy white, the key (or the whole "Hold ...") edged in red,
+    the rest edged dark, or glowing blue-green where the Chinese did."""
+    from PIL import Image, ImageDraw, ImageFilter
+
+    found = KEY.match(english)
+    if found.group(1) == "Hold" and len(found.group(2)) > 1:
+        parts = [(found.group(0), True), (english[found.end():], False)]
+    else:
+        parts = [(found.group(1) + " ", False), (found.group(2), True), (english[found.end():], False)]
+    w, h = image.size
+    box = image.getchannel("A").point(lambda a: 255 if a > 120 else 0).getbbox() or (0, 0, w, h)
+    teal = _teal(image)
+    for size in range(21, 9, -1):
+        plain = match_hud.face("heavy", size)
+        big = match_hud.face("heavy", size + 4)
+        fonts = [big if red and len(text) == 1 else plain for text, red in parts]
+        total = sum(f.getlength(text) for f, (text, _) in zip(fonts, parts)) + 2
+        if total <= w - 8:
+            break
+    else:
+        raise ValueError("prompt does not fit: " + english)
+    image.paste((0, 0, 0, 0), (0, 0, w, h))
+    x = (w - total) / 2
+    baseline = (box[1] + box[3]) // 2 + round(size * 0.36)
+    for font, (text, red) in zip(fonts, parts):
+        edge = ((200, 62, 30) if teal else (190, 24, 58)) if red else ((24, 130, 168) if teal else (20, 22, 30))
+        stroke = 2 if red or teal else 1
+        mask = Image.new("L", (w, h))
+        ImageDraw.Draw(mask).text((x, baseline), text, font=font, fill=255, anchor="ls", stroke_width=stroke,
+                                  stroke_fill=255)
+        under = Image.new("RGBA", (w, h), edge + (0,))
+        under.putalpha(mask.filter(ImageFilter.GaussianBlur(2)))
+        image.alpha_composite(under)
+        ImageDraw.Draw(image).text((x, baseline), text, font=font, fill=(255, 252, 250, 255), anchor="ls",
+                                   stroke_width=stroke, stroke_fill=edge + (255,))
+        x += font.getlength(text) + (1 if red else 0)
 
 
 def pickcard(image, spec):
@@ -318,6 +450,8 @@ def _fill(image, box, patch):
     from PIL import ImageDraw
 
     how = patch.get("fill", "clear" if patch.get("clear") else "flat")
+    if how == "none":  # an earlier patch already cleared the place
+        return
     if how == "clear":  # lettering on nothing
         image.paste((0, 0, 0, 0), box)
     elif how == "vertical":
@@ -496,7 +630,8 @@ def stamp(image, spec):
 
 KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
          "word": word, "stamp": stamp, "caption": caption,
-         "notice": notice, "badge": badges.paint, "bubble": bubble, "pickcard": pickcard}
+         "notice": notice, "badge": badges.paint, "bubble": bubble, "pickcard": pickcard, "tag": tag,
+         "seal": seal, "sign": sign}
 
 
 def paint(image, spec):

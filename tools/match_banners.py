@@ -235,6 +235,8 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
                 description_cards.paint(after, box)
             elif box:
                 dialogue_boxes.paint(after, *box)
+            elif match_hud.in_game_face() and "|" not in english and description_cards.KEY.match(english):
+                description_cards.keyprompt(after, english)
             else:
                 paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)),
                       bare=key(raw) in bare, gap=(gaps or {}).get(key(raw)))

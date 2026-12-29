@@ -124,7 +124,15 @@
    "Zombie.ZombieIcon_Invisible",
    "Zombie.ZombieIcon_MirrorShadow",
    "Zombie.ZombieIcon_NarutoNinja",
-   "Zombie.ZombieIcon_TombProtecter"
+   "Zombie.ZombieIcon_TombProtecter",
+   "Zombie.InvisibleZombieOwner",
+   "Zombie.ZombieSelected",
+   "Zombie_New.ZombieSelected",
+   "Zombie.ZombieQueenIcon",
+   ".baozouSkill",
+   "Zombie.baozouSkill",
+   "Zombie.BlackHole",
+   "Zombie.BToSelect"
   ],
   "CookedPC/PVE/LDHUD.upk": [
    "Textures.TabScore_BronzeReward",
@@ -151,7 +159,18 @@
    "Textures.SpearManBaseInfo_Head",
    "Textures.SickleGirl_GunFSkill_Cooldown",
    "Textures.SickleGirl_SickleFSkill_Cooldown",
-   "Textures.SickleGirlLow_GunFSkill_Cooldown"
+   "Textures.SickleGirlLow_GunFSkill_Cooldown",
+   "Textures.Terminator",
+   "Textures.ZombieQueen",
+   "Textures.infection",
+   "Textures.HumanHero",
+   "Textures.InvisibleHeroOwner",
+   "Textures.FallTide",
+   "Textures.RiseTide",
+   "Textures.RankInfo_OutofList",
+   "Textures.T_T_UI_03",
+   "Textures.BioHeroCardUI",
+   "Textures.MultiJumpIcon_2"
   ],
   "CookedPC/PVE/AD21_HUD.upk": [
    "UIScene.GengkiskhanHUD_BaseInfo_1",
@@ -10574,6 +10593,408 @@
   "d0097330d5": {
    "type": "bubble",
    "body": "Combo Snipe: open the scope and enter rapid sniping."
+  },
+  "069eaf154f": {
+   "type": "tag",
+   "text": "Overload",
+   "colours": [
+    [
+     240,
+     255,
+     170
+    ],
+    [
+     128,
+     200,
+     40
+    ]
+   ],
+   "edge": [
+    12,
+    10,
+    14
+   ],
+   "width": 44
+  },
+  "9200bdbc53": {
+   "type": "tag",
+   "text": "Queen",
+   "colours": [
+    [
+     255,
+     240,
+     255
+    ],
+    [
+     196,
+     120,
+     235
+    ]
+   ],
+   "edge": [
+    40,
+    8,
+    52
+   ],
+   "width": 44
+  },
+  "51a62ed4f9": {
+   "type": "tag",
+   "text": "Infected",
+   "colours": [
+    [
+     240,
+     252,
+     255
+    ],
+    [
+     70,
+     190,
+     235
+    ]
+   ],
+   "edge": [
+    12,
+    10,
+    14
+   ],
+   "width": 44
+  },
+  "64f1ace6f8": {
+   "type": "tag",
+   "text": "Hero",
+   "colours": [
+    [
+     255,
+     232,
+     180
+    ],
+    [
+     235,
+     135,
+     40
+    ]
+   ],
+   "edge": [
+    12,
+    10,
+    14
+   ],
+   "width": 44
+  },
+  "283b1ae73e": {
+   "type": "seal",
+   "text": "Unpurchased",
+   "colour": [
+    245,
+    253,
+    255
+   ],
+   "glow": [
+    30,
+    160,
+    225
+   ]
+  },
+  "4cd114b4f8": {
+   "type": "seal",
+   "text": "Selected",
+   "colour": [
+    222,
+    232,
+    226
+   ],
+   "glow": [
+    150,
+    45,
+    35
+   ]
+  },
+  "507ebb5d37": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      80,
+      79,
+      178,
+      100
+     ],
+     "text": "Selected",
+     "fill": "flat",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "bold": true,
+     "size": 15,
+     "align": "center"
+    }
+   ]
+  },
+  "6566ab815f": {
+   "type": "sign",
+   "text": "Low Tide",
+   "box": [
+    28,
+    31,
+    100,
+    57
+   ],
+   "sample": [
+    39,
+    33
+   ],
+   "colour": [
+    178,
+    216,
+    240
+   ]
+  },
+  "dcbdb2d49f": {
+   "type": "sign",
+   "text": "High Tide",
+   "box": [
+    28,
+    6,
+    100,
+    32
+   ],
+   "sample": [
+    41,
+    8
+   ],
+   "colour": [
+    178,
+    216,
+    240
+   ]
+  },
+  "fe58740012": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      3,
+      4,
+      48,
+      29
+     ],
+     "text": "Unranked",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "size": 13,
+     "align": "center"
+    }
+   ]
+  },
+  "c9a61c6746": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      404,
+      78,
+      488,
+      101
+     ],
+     "text": "[Vote pool:",
+     "fill": "flat",
+     "colour": [
+      240,
+      140,
+      40,
+      255
+     ],
+     "size": 15,
+     "align": "left"
+    },
+    {
+     "box": [
+      86,
+      122,
+      196,
+      154
+     ],
+     "text": "Yes [F11]",
+     "fill": "flat",
+     "colour": [
+      55,
+      135,
+      140,
+      255
+     ],
+     "size": 24,
+     "align": "center"
+    },
+    {
+     "box": [
+      258,
+      122,
+      372,
+      154
+     ],
+     "text": "No [F12]",
+     "fill": "flat",
+     "colour": [
+      175,
+      50,
+      40,
+      255
+     ],
+     "size": 24,
+     "align": "center"
+    }
+   ]
+  },
+  "ac7790b0be": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      10,
+      15,
+      55,
+      49
+     ],
+     "text": "",
+     "fill": "inpaint"
+    },
+    {
+     "box": [
+      9,
+      15,
+      56,
+      30
+     ],
+     "text": "Mutant",
+     "fill": "none",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "bold": true,
+     "size": 11,
+     "align": "center",
+     "stroke": [
+      70,
+      10,
+      0,
+      255
+     ],
+     "thick": 1
+    },
+    {
+     "box": [
+      8,
+      31,
+      57,
+      47
+     ],
+     "text": "Hero Card",
+     "fill": "none",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "size": 12,
+     "align": "center",
+     "stroke": [
+      70,
+      10,
+      0,
+      255
+     ],
+     "thick": 1
+    }
+   ]
+  },
+  "b09a156263": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      11,
+      35,
+      55,
+      51
+     ],
+     "text": "Double Jump",
+     "fill": "vertical",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "size": 10,
+     "align": "center",
+     "stroke": [
+      40,
+      140,
+      125,
+      255
+     ],
+     "thick": 1
+    }
+   ]
+  },
+  "2f59d694dd": {
+   "type": "patches",
+   "patches": [
+    {
+     "box": [
+      8,
+      19,
+      57,
+      36
+     ],
+     "text": "Queen",
+     "fill": "flat",
+     "colour": [
+      246,
+      230,
+      255,
+      255
+     ],
+     "bold": true,
+     "size": 14,
+     "align": "center",
+     "stroke": [
+      95,
+      30,
+      130,
+      255
+     ],
+     "thick": 1
+    }
+   ]
+  },
+  "e3f28ea899": {
+   "type": "bubble",
+   "body": "Rampage: increase movement speed"
+  },
+  "92d8bd4176": {
+   "type": "bubble",
+   "body": "Rampage: increase movement speed"
+  },
+  "d76cf3071a": {
+   "type": "bubble",
+   "body": "Blackhole: teleport the enemy to your front"
+  },
+  "5ccd6cf65a": {
+   "type": "bubble",
+   "body": "Press B to choose mutation races"
   }
  }
 }

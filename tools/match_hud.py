@@ -4,6 +4,7 @@ The buy panel, its tooltip, the mission banners and the "attack" / "EXP" HUD lab
 so English is drawn onto them. overrides/match-hud-captions.json lists, per package and "Group.Name" texture,
 the captions: the boxes to clear and the coloured text to draw. Run by scoreboard_texture.install, so the
 packages share its manifest, backups and uninstall."""
+import contextlib
 import os
 from pathlib import Path
 
@@ -32,9 +33,37 @@ def find(pkg, name):
             and pkg.imports[-e["class_index"] - 1]["name"] == "Texture2D"]
 
 
+# Faces close to the game's own heavy, square Chinese ones (SIL Open Font License, texts beside the files)
+FACES = {"title": "RussoOne-Regular.ttf", "text": "SairaSemiCondensed-Bold.ttf",
+         "heavy": "SairaSemiCondensed-Black.ttf"}
+_GAME_FACE = [False]
+
+
+@contextlib.contextmanager
+def game_face():
+    """Inside, font() gives the game-like faces instead of Arial (used for the mutant mode pictures)."""
+    before, _GAME_FACE[0] = _GAME_FACE[0], True
+    try:
+        yield
+    finally:
+        _GAME_FACE[0] = before
+
+
+def in_game_face():
+    return _GAME_FACE[0]
+
+
+def face(name, size):
+    from PIL import ImageFont
+
+    return ImageFont.truetype(str(Path(__file__).resolve().parent / "fonts" / FACES[name]), size)
+
+
 def font(size, bold=False):
     from PIL import ImageFont
 
+    if _GAME_FACE[0]:
+        return face("title" if bold else "text", size)
     win = Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts"
     lib = Path("/usr/share/fonts/truetype")
     name = "LiberationSans-%s.ttf" % ("Bold" if bold else "Regular")
@@ -42,6 +71,19 @@ def font(size, bold=False):
         if path.is_file():
             return ImageFont.truetype(str(path), size)
     raise ValueError("no TrueType font for the HUD captions")
+
+
+def serif(size):
+    """Heavy slanted serif, for the words the game writes in a slanted song face."""
+    from PIL import ImageFont
+
+    win = Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts"
+    lib = Path("/usr/share/fonts/truetype")
+    name = "LiberationSerif-BoldItalic.ttf"
+    for path in (win / "timesbi.ttf", lib / "liberation2" / name, lib / "liberation" / name):
+        if path.is_file():
+            return ImageFont.truetype(str(path), size)
+    return font(size, True)
 
 
 def _clear(image, box):

@@ -126,60 +126,15 @@
    "name": "Textures.HeroWeapSelected",
    "key": "2aaeb23361"
   },
-  "tag-hero": {
-   "package": "CookedPC/Bio/BioHUD.upk",
-   "name": "Textures.HumanHero",
-   "key": "125006451f"
-  },
   "mark-hero": {
    "package": "CookedPC/Bio/BioHUD.upk",
    "name": "Textures.HumanHeroBB",
    "key": "8a4e47dfc7"
   },
-  "tag-infected": {
-   "package": "CookedPC/Bio/BioHUD.upk",
-   "name": "Textures.infection",
-   "key": "cbb6c750af"
-  },
-  "tag-overload": {
-   "package": "CookedPC/Bio/BioHUD.upk",
-   "name": "Textures.Terminator",
-   "key": "0c1d806603"
-  },
-  "tag-queen": {
-   "package": "CookedPC/Bio/BioHUD.upk",
-   "name": "Textures.ZombieQueen",
-   "key": "c90f3ed417"
-  },
-  "tip-rampage": {
-   "package": "CookedPC/Bio/BioZombieHUD.upk",
-   "name": "Zombie.baozouSkill",
-   "key": "5216902371"
-  },
-  "tip-blackhole": {
-   "package": "CookedPC/Bio/BioZombieHUD.upk",
-   "name": "Zombie.BlackHole",
-   "key": "6d39d3515c"
-  },
-  "tip-choose": {
-   "package": "CookedPC/Bio/BioZombieHUD.upk",
-   "name": "Zombie.BToSelect",
-   "key": "26d9bad6b3"
-  },
-  "not-bought": {
-   "package": "CookedPC/Bio/BioZombieHUD.upk",
-   "name": "Zombie.InvisibleZombieOwner",
-   "key": "20828336c3"
-  },
   "mark-overload": {
    "package": "CookedPC/Bio/BioZombieHUD.upk",
    "name": "Zombie.ZombieMatrixIcon",
    "key": "30167d1087"
-  },
-  "mark-queen": {
-   "package": "CookedPC/Bio/BioZombieHUD.upk",
-   "name": "Zombie.ZombieQueenIcon",
-   "key": "431ddea019"
   }
  },
  "packages": {
@@ -324,54 +279,14 @@
     "source": "hero-selected",
     "copy": true
    },
-   "Textures.HumanHero": {
-    "source": "tag-hero",
-    "copy": true
-   },
    "Textures.HumanHeroBB": {
     "source": "mark-hero",
-    "copy": true
-   },
-   "Textures.infection": {
-    "source": "tag-infected",
-    "copy": true
-   },
-   "Textures.Terminator": {
-    "source": "tag-overload",
-    "copy": true
-   },
-   "Textures.ZombieQueen": {
-    "source": "tag-queen",
     "copy": true
    }
   },
   "CookedPC/Bio/BioZombieHUD.upk": {
-   "Zombie.baozouSkill": {
-    "source": "tip-rampage",
-    "copy": true
-   },
-   "Zombie.BlackHole": {
-    "source": "tip-blackhole",
-    "copy": true
-   },
-   "Zombie.BToSelect": {
-    "source": "tip-choose",
-    "copy": true
-   },
-   "Zombie.InvisibleZombieOwner": {
-    "source": "not-bought",
-    "copy": true
-   },
    "Zombie.ZombieMatrixIcon": {
     "source": "mark-overload",
-    "copy": true
-   },
-   "Zombie.ZombieQueenIcon": {
-    "source": "mark-queen",
-    "copy": true
-   },
-   ".baozouSkill": {
-    "source": "tip-rampage",
     "copy": true
    }
   }
