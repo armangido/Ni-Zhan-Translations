@@ -208,8 +208,9 @@ class CompressedDefaultTests(unittest.TestCase):
 
     def test_a_string_default_of_a_compressed_package_keeps_its_byte_size(self):
         default = struct.pack("<i", -(len(self.NOTICE) + 1)) + self.NOTICE.encode("utf-16-le") + b"\0\0"
-        body = b"\x0b" * 70 + default + bytes(range(256))
         english = ss.defaults_for("CookedPC/Engine.u")[self.NOTICE]
+        # the English also stands earlier in the body, so the test chunk has no trouble holding it again
+        body = english.encode() + b"\x0b" * 70 + default + bytes(range(256))
         new, counts = ss.patch(synthetic_package(body), {}, defaults={self.NOTICE: english})
         self.assertEqual(counts, {self.NOTICE: 1})
         plain = ss.decompress(new)
