@@ -147,7 +147,7 @@ def lettering(art, spec, ref, size, current):
     scale = min(room_w / (line.width - 2 * MARGIN), room_h / (line.height - 2 * MARGIN))
     if style != "solid":
         # the letters alone, their specks closed at full size (closing them after scaling would shut the letters)
-        letters = face(line).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3))
+        letters = face(line, ref.get("threshold", 150)).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3))
         line = Image.new("RGBA", line.size, (255, 255, 255, 0))
         line.putalpha(letters)
     scaled = line.resize((max(round(line.width * scale), 1), max(round(line.height * scale), 1)), Image.LANCZOS)
