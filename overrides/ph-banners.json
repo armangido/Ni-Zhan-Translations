@@ -1,5 +1,5 @@
 {
- "about": "Success and fail banners made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, threshold how light a letter face is (orange is darker than white), cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it.",
+ "about": "Success and fail banners made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it.",
  "sources": {
   "failed": {
    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
@@ -15,7 +15,6 @@
    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
    "name": "Textures.T_GameOver_Win_019",
    "key": "aeb0186563",
-   "threshold": 115,
    "split": 130,
    "cuts": [
     241,

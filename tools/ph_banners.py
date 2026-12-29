@@ -107,6 +107,31 @@ def face(image, threshold=150):
                                image.getchannel("A").point(lambda v: 255 if v > 128 else 0))
 
 
+def fill_specks(mask, largest=60):
+    """Fill the holes of up to `largest` pixels in the letters (PH's art is speckled); the holes of an O stay."""
+    w, h = mask.size
+    pixels = bytearray(mask.tobytes())
+    seen = bytearray(w * h)
+    for start in range(w * h):
+        if pixels[start] or seen[start]:
+            continue
+        seen[start] = 1
+        hole, todo = [start], [start]
+        while todo:
+            at = todo.pop()
+            x = at % w
+            for near in (at - w, at + w, at - 1 if x else -1, at + 1 if x < w - 1 else -1):
+                if 0 <= near < w * h and not pixels[near] and not seen[near]:
+                    seen[near] = 1
+                    hole.append(near)
+                    todo.append(near)
+        if len(hole) <= largest:
+            for at in hole:
+                pixels[at] = 255
+    from PIL import Image
+    return Image.frombytes("L", (w, h), bytes(pixels))
+
+
 def one_line(art, split, cuts):
     """PH's two lines side by side on one baseline -> (picture, where the four animated pieces start and end)."""
     from PIL import Image
@@ -147,7 +172,7 @@ def lettering(art, spec, ref, size, current):
     scale = min(room_w / (line.width - 2 * MARGIN), room_h / (line.height - 2 * MARGIN))
     if style != "solid":
         # the letters alone, their specks closed at full size (closing them after scaling would shut the letters)
-        letters = face(line, ref.get("threshold", 150)).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3))
+        letters = fill_specks(face(line).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3)))
         line = Image.new("RGBA", line.size, (255, 255, 255, 0))
         line.putalpha(letters)
     scaled = line.resize((max(round(line.width * scale), 1), max(round(line.height * scale), 1)), Image.LANCZOS)

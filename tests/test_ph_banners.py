@@ -65,6 +65,18 @@ class PhBannerTests(unittest.TestCase):
         self.assertAlmostEqual((left + right) / 2, 513, delta=2)
 
     @unittest.skipIf(Image is None, "Pillow is not installed")
+    def test_specks_are_filled_and_counters_kept(self):
+        mask = Image.new("L", (60, 40), 0)
+        draw = ImageDraw.Draw(mask)
+        draw.rectangle([5, 5, 50, 35], fill=255)
+        draw.rectangle([10, 10, 12, 12], fill=0)      # a speck
+        draw.rectangle([25, 12, 40, 28], fill=0)      # the inside of an O
+        filled = ph_banners.fill_specks(mask)
+        self.assertEqual(filled.getpixel((11, 11)), 255)
+        self.assertEqual(filled.getpixel((30, 20)), 0)
+        self.assertEqual(filled.getpixel((1, 1)), 0)
+
+    @unittest.skipIf(Image is None, "Pillow is not installed")
     def test_every_style_draws_something(self):
         for style in ("solid", "outline", "blur", "white"):
             spec = {"style": style, "centre": [513, 120], "size": [480, 70]}
