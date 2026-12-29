@@ -189,7 +189,8 @@ def lettering(art, spec, ref, size, current):
         letters = letters_only(line)
         line = Image.new("RGBA", line.size, (255, 255, 255, 0))
         line.putalpha(letters)
-    scaled = line.resize((max(round(line.width * scale), 1), max(round(line.height * scale), 1)), Image.LANCZOS)
+    tall = spec.get("tall", 1)     # for a quad the game draws wider than its picture
+    scaled = line.resize((max(round(line.width * scale), 1), max(round(line.height * scale * tall), 1)), Image.LANCZOS)
     x, y = round(cx - scaled.width / 2), round(cy - scaled.height / 2)
     whole = Image.new("RGBA", size, (0, 0, 0, 0))
     whole.paste(scaled, (x, y))
