@@ -320,7 +320,9 @@ def plan(game, version, backup_root, translate=None, log=print, progress=None):
                 prev.setdefault(rel, []).append((d, e))
     items, msgs = [], []
     todo = sorted(manifest["files"].items())
-    jobs = [(rel, str(tr.safe_path(game, rel)), ref["sha256"]) for rel, ref in todo]
+    ours = transactions.our_files(game, [(rel, ref["sha256"]) for rel, ref in todo], backup_root, tr)
+    # a file that still holds an older install of ours is built again from its backed up original
+    jobs = [(rel, str(ours[rel][1] if rel in ours else tr.safe_path(game, rel)), ref["sha256"]) for rel, ref in todo]
     if translate is None:
         results = parallel.ordered(_patch_one, jobs, _setup, (str(tr.ROOT), str(game), version))
     else:      # a translator handed in cannot be sent to another process
@@ -332,6 +334,15 @@ def plan(game, version, backup_root, translate=None, log=print, progress=None):
             progress(n, len(todo), Path(rel).name)
         result = next(results)
         kind = result[0]
+        current, saved, remembered = ours.get(rel, (None, None, False))
+        if saved is not None and kind in ("new", "same"):
+            new = result[1] if kind == "new" else saved.read_bytes()
+            if tr.digest(new) == current and remembered:       # else list it again, so uninstall restores it
+                msgs.append("already patched: %s" % rel)
+            else:
+                items.append({"rel": rel, "state": "ours-previous", "data": new, "original_sha256": ref["sha256"],
+                              "installed_sha256": tr.digest(new), "size": len(new), "backup": saved})
+            continue
         if kind == "missing":
             msgs.append("skipped %s: file not found" % rel)
         elif kind == "other":
