@@ -160,6 +160,14 @@ class RoomSettingsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             rooms.patch_movie(new, setters)
 
+    def test_talent_tab_label_is_swapped_on_the_argument(self):
+        prefix = rooms.prefix_for("SetSkillModeData")
+        self.assertIn("天赋".encode(), prefix)
+        self.assertIn(b"\0BtnLabel\0\0Talent\0", prefix)
+        # the branch skips exactly the assignment, so other labels reach the original body unchanged
+        jump = prefix.index(b"\x9d\x02\x00")
+        self.assertEqual(struct.unpack_from("<h", prefix, jump + 3)[0], len(prefix) - jump - 5)
+
     def test_argument_prefix_rewrites_register_one(self):
         prefix = rooms.argument_prefix({"躲猫猫": "Hide and Seek"})
         self.assertIn("躲猫猫".encode() + b"\0\0Hide and Seek\0", prefix)

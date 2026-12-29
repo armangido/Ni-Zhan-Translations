@@ -13,6 +13,10 @@ sends the choice back by selectedIndex only, so the lists get the same display-s
 New Room dialog (create_room_gfx.py): an array setter shows a translated copy of its array, and a
 one-name setter swaps its argument for the English label before the original body runs.
 Labels: translations/v155/maps-modes.json short labels, the same names the New Room lists show.
+
+The tab left of the 1/2 pages is labelled the same way: SetSkillModeData(_Obj) puts _Obj.BtnLabel on
+it, and TGameGfxUI.u sends 天赋 there for Zombie Hunt rooms. "Talent" is one letter longer than that
+script constant holds (the 技能 one is replaced in the script itself), so the movie swaps it.
 """
 import hashlib
 import struct
@@ -45,6 +49,21 @@ def argument_prefix(labels, reg=1):
     return table + lookup + test + replace
 
 
+def member_prefix(labels, obj="_Obj", field="BtnLabel"):
+    """if (obj.field === source) obj.field = english; for each label."""
+    push = cr.push
+    target = push(obj) + cr.GET_VARIABLE
+    out = b""
+    for source, english in labels.items():
+        replace = target + push(field, english) + cr.SET_MEMBER
+        out += (target + push(field) + cr.GET_MEMBER + push(source) + cr.STRICT_EQUALS + cr.NOT
+                + cr.branch(0x9D, len(replace)) + replace)
+    return out
+
+
+TALENT_TAB = {"天赋": "Talent"}
+
+
 def labels(kind):
     out = cr.mode_labels() if kind == "modes" else dict(cr.map_labels())
     if kind == "maps":
@@ -52,7 +71,7 @@ def labels(kind):
     return out
 
 
-# name -> (DefineFunction opcode, array name or None for the r1 argument, label kind, length, sha256s)
+# name -> (DefineFunction opcode, array name or None for the argument, label kind, length, sha256s)
 SETTERS = {
     "SetMatchTypeData": (0x9B, "MatchTypeArray", "modes", 61,
                         {"a44ec9bf30904f92757661ceaf926e94c39d138bff8ca086c38ff90bb4df267e"}),
@@ -72,11 +91,15 @@ SETTERS = {
                        {"4448c882370701ae3cc781093d25e898fea20ebd5c38820cbd592263dc89959f"}),
     "AddMap": (0x8E, None, "maps", 41,
               {"36bf79c048740c228794f2134169b2d033d301051e3b4fc67013e1b76ea00bd1"}),
+    "SetSkillModeData": (0x9B, None, "talent", 2320,
+                        {"1d290f0286fe6e19e3c25fee82c0e4bcabceff16f830c1c6f557e2e7dcf912c8"}),
 }
 
 
 def prefix_for(name):
     _opcode, array, kind, _length, _hashes = SETTERS[name]
+    if kind == "talent":
+        return member_prefix(TALENT_TAB)
     return cr.setter_prefix(array, labels(kind)) if array else argument_prefix(labels(kind))
 
 
