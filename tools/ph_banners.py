@@ -107,6 +107,15 @@ def face(image, threshold=150):
                                image.getchannel("A").point(lambda v: 255 if v > 128 else 0))
 
 
+def letters_only(image):
+    """Solid letter shapes: the light faces, their darker patches (orange rust) where the faces surround them,
+    and the small holes left filled."""
+    from PIL import ImageChops, ImageFilter
+    light = face(image)
+    near = light.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
+    return fill_specks(ImageChops.lighter(light, ImageChops.multiply(near, face(image, 110))))
+
+
 def fill_specks(mask, largest=60):
     """Fill the holes of up to `largest` pixels in the letters (PH's art is speckled); the holes of an O stay."""
     w, h = mask.size
@@ -157,7 +166,7 @@ def one_line(art, split, cuts):
 
 def lettering(art, spec, ref, size, current):
     """-> the RGBA picture of a "style" entry."""
-    from PIL import Image, ImageFilter
+    from PIL import Image
 
     line, edges = one_line(art, ref["split"], ref["cuts"])
     style = spec["style"]
@@ -172,7 +181,7 @@ def lettering(art, spec, ref, size, current):
     scale = min(room_w / (line.width - 2 * MARGIN), room_h / (line.height - 2 * MARGIN))
     if style != "solid":
         # the letters alone, their specks closed at full size (closing them after scaling would shut the letters)
-        letters = fill_specks(face(line).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3)))
+        letters = letters_only(line)
         line = Image.new("RGBA", line.size, (255, 255, 255, 0))
         line.putalpha(letters)
     scaled = line.resize((max(round(line.width * scale), 1), max(round(line.height * scale), 1)), Image.LANCZOS)
