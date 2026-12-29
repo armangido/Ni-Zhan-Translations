@@ -91,9 +91,11 @@ def branch(opcode, distance):
 
 
 def setter_prefix(array=ARRAY, labels=None):
-    """var A = A.slice(); var t = {source: label, ...}; for each i: if t[A[i]] is a string, A[i] = it."""
+    """var t = {source: label, ...}; for each i: if t[A[i]] is a string, A[i] = it.
+
+    A is changed in place.  Do not translate a copy made with A.slice(): in the game that left the in-room lists
+    showing the renderers' placeholder "textField" for every entry (owner screenshots 2026-12-29)."""
     labels = LABELS if labels is None else labels
-    copy = (push(array, 0, array) + GET_VARIABLE + push("slice") + CALL_METHOD + DEFINE_LOCAL)
     pairs = [value for item in labels.items() for value in item]
     table = push(TABLE)
     for i in range(0, len(pairs), PAIRS_PER_PUSH * 2):
@@ -110,7 +112,7 @@ def setter_prefix(array=ARRAY, labels=None):
     body = lookup + test + replace + advance
     # Exit into the original setter, whose relative branch offsets stay intact.
     loop = check + branch(0x9D, len(body) + 5) + body
-    return copy + table + loop + branch(0x99, -len(loop) - 5)
+    return table + loop + branch(0x99, -len(loop) - 5)
 
 
 def movies(raw):

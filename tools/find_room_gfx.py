@@ -9,7 +9,7 @@ The game's script fills the window's combo boxes through globals that these sett
     OnSetDrop_TargetValue()    cbTargetValue.dataProvider = Drop_TargetValue
 
 The choice goes back to the game by selectedIndex, so, as for the New Room dialog
-(create_room_gfx.py), each setter works on a translated local copy of its array. The names script
+(create_room_gfx.py), each setter translates the window's array in place. The names script
 looks things up by stay Chinese. Labels: translations/v155/maps-modes.json short labels, plus
 overrides/find-room-captions.json.
 """
