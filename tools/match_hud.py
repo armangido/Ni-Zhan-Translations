@@ -176,6 +176,12 @@ def paint(image, caption):
     """Apply one caption to the RGBA image; returns the boxes that changed."""
     from PIL import Image, ImageDraw, ImageFilter
 
+    if caption.get("mirror"):  # stored back to front because the game draws it flipped: paint it the right way round
+        width = image.width
+        flipped = image.transpose(Image.FLIP_LEFT_RIGHT)
+        boxes = paint(flipped, {k: v for k, v in caption.items() if k != "mirror"})
+        image.paste(flipped.transpose(Image.FLIP_LEFT_RIGHT))
+        return [(width - r, t, width - l, b) for l, t, r, b in boxes]
     if "title" in caption:
         return _title(image, caption)
     w, h = image.size

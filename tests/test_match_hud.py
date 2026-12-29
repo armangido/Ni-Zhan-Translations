@@ -56,6 +56,20 @@ class MatchHudPaintTests(unittest.TestCase):
                 for l, t, r, b in boxes:
                     self.assertTrue(0 <= l < r <= w and 0 <= t < b <= h)
 
+    def test_a_mirrored_caption_is_the_same_picture_back_to_front(self):
+        spec = match_hud.table()["CookedPC/PVE/IFHUD.upk"]["Textures.T_VFX_HUD_Store"]
+        caption, (w, h) = spec["captions"][0], spec["size"]
+        self.assertTrue(caption["mirror"])  # the original Chinese in this picture is stored back to front
+        plain = {k: v for k, v in caption.items() if k != "mirror"}
+        # lettering off centre, so that a box left unmirrored would miss it
+        old = Image.new("RGBA", (w, h))
+        old.paste((255, 255, 255, 255), (20, 16, 80, 48))
+        upright, _ = match_hud.repaint(old.transpose(Image.FLIP_LEFT_RIGHT).tobytes(), w, h, [plain])
+        mirrored, boxes = match_hud.repaint(old.tobytes(), w, h, [caption])
+        self.assertEqual(mirrored.tobytes(), upright.transpose(Image.FLIP_LEFT_RIGHT).tobytes())
+        ink = mirrored.getbbox()
+        self.assertTrue(any(l <= ink[0] and t <= ink[1] and r >= ink[2] and b >= ink[3] for l, t, r, b in boxes))
+
     def test_a_caption_that_cannot_fit_is_refused(self):
         with self.assertRaises(ValueError):
             match_hud.fit([["far too long for this box " * 4, "#fff"]], 20, 40)
