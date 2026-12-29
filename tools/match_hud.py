@@ -125,6 +125,33 @@ def _plate(image, spec):
                 new[x, y] = tuple(pixel)
 
 
+def _soften(image, spec):
+    """Even out the colour of a triangle's face, so no box shows behind the words.  Over "rows", from the
+    frame on the left ("edge" is how far in it starts, moving "slope" per row below row "bend", where the
+    slanting frame gets close) to the same on the right, each colour becomes the smooth blend of the pixels around that area.  Alpha is left alone.
+    -> the box holding the area."""
+    w = image.width
+    top, bottom = spec["rows"]
+    px = image.load()
+    area = []
+    for y in range(top, bottom):
+        inset = round(spec["edge"] + spec["slope"] * max(0, y - spec.get("bend", top)))
+        area += [(x, y) for x in range(inset + 1, w - 1 - inset)]
+    around = {p: ((p[0] - 1, p[1]), (p[0] + 1, p[1]), (p[0], p[1] - 1), (p[0], p[1] + 1)) for p in area}
+    for c in range(3):
+        value = {q: px[q][c] for p in area for q in around[p]}
+        value.update((p, px[p][c]) for p in area)
+        for _ in range(300):
+            for p in area:
+                value[p] += 1.8 * (sum(value[q] for q in around[p]) / 4 - value[p])
+        for p in area:
+            pixel = list(px[p])
+            pixel[c] = max(0, min(255, round(value[p])))
+            px[p] = tuple(pixel)
+    left = min(x for x, _ in area)
+    return left, top, w - left, bottom
+
+
 def fit(spans, size, width, bold=False):
     """Largest font, from `size` down to 10 px, at which the coloured spans fit `width`."""
     for s in range(size, 9, -1):
@@ -232,6 +259,8 @@ def paint(image, caption):
     if "plate" in caption:
         _plate(image, caption["plate"])
         boxes.append(tuple(caption["plate"]["box"]))
+    if "soften" in caption:
+        boxes.append(_soften(image, caption["soften"]))
     spans = caption["spans"]
     f = fit(spans, caption["size"], caption["max"], caption.get("bold", False))
     length = sum(f.getlength(text) for text, _ in spans)

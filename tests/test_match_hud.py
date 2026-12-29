@@ -84,6 +84,13 @@ class MatchHudPaintTests(unittest.TestCase):
         worst = max(abs(a - b) for a, b in zip(lettered.tobytes(), clean.tobytes()))
         self.assertLessEqual(worst, 3)
 
+    def test_a_box_on_a_sign_face_is_smoothed_away(self):
+        face = Image.new("RGBA", (64, 40), (100, 60, 0, 255))
+        face.paste((160, 100, 0, 200), (20, 10, 44, 30))
+        left, top, right, bottom = match_hud._soften(face, {"rows": [8, 32], "edge": 8, "slope": 0.5})
+        self.assertEqual({p[:3] for p in face.crop((left, top, right, bottom)).getdata()}, {(100, 60, 0)})
+        self.assertEqual(face.getpixel((32, 20))[3], 200)  # the see-through patch stays
+
     def test_a_caption_that_cannot_fit_is_refused(self):
         with self.assertRaises(ValueError):
             match_hud.fit([["far too long for this box " * 4, "#fff"]], 20, 40)
