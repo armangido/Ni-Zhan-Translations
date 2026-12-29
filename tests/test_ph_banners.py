@@ -38,6 +38,13 @@ class PhBannerTests(unittest.TestCase):
         files = tr.load(tr.ROOT / "versions" / "v155" / "scoreboard-manifest.json")["files"]
         self.assertFalse(set(ph_banners.table()["packages"]) - set(files))
 
+    def test_animation_pictures_name_known_sources(self):
+        table = ph_banners.table()
+        for systems in table["animations"].values():
+            for spec in systems.values():
+                for name, key in spec["pictures"].items():
+                    self.assertIn(key, table["sources"], name)
+
     def test_without_ph_nothing_changes(self):
         with mock.patch.object(ph_banners, "folder", return_value=None):
             rel = sorted(ph_banners.table()["packages"])[0]

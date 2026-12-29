@@ -1,5 +1,5 @@
 {
- "about": "Success and fail banners made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it.",
+ "about": "Success and fail banners made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it. animations: particle systems that are played as PH plays them; materials: PH material -> ours with the same blend mode; pictures: our texture -> the PH picture put in it.",
  "sources": {
   "failed": {
    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
@@ -60,242 +60,30 @@
    "package": "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk",
    "name": "Textures.T_HUD_Biochemical_ICON_010",
    "key": "8e4f4a7ce3"
+  },
+  "success-glow": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_GameOver_Win_020",
+   "key": "WKEY"
+  },
+  "success-blur": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_GameOver_Win_021",
+   "key": "803de9f575"
+  },
+  "failed-glow": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_GameOver_Failure_019",
+   "key": "FKEY"
+  },
+  "failed-blur": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_GameOver_Failure_020",
+   "key": "e6d13ae979"
   }
  },
  "packages": {
   "CookedPC/Effects/HudEffect/HUD_Effects.upk": {
-   "Textures.T_GameOver_Failure_001": {
-    "source": "failed",
-    "style": "outline",
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Failure_006": {
-    "source": "failed",
-    "style": "solid",
-    "piece": 0,
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Failure_007": {
-    "source": "failed",
-    "style": "blur",
-    "piece": 0,
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Failure_010": {
-    "source": "failed",
-    "style": "solid",
-    "piece": 1,
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Failure_011": {
-    "source": "failed",
-    "style": "blur",
-    "piece": 1,
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Failure_008": {
-    "source": "failed",
-    "style": "solid",
-    "piece": 2,
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Failure_009": {
-    "source": "failed",
-    "style": "blur",
-    "piece": 2,
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Failure_004": {
-    "source": "failed",
-    "style": "solid",
-    "piece": 3,
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Failure_005": {
-    "source": "failed",
-    "style": "blur",
-    "piece": 3,
-    "centre": [
-     513,
-     120
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_001": {
-    "source": "success",
-    "style": "outline",
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_006": {
-    "source": "success",
-    "style": "solid",
-    "piece": 0,
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_007": {
-    "source": "success",
-    "style": "blur",
-    "piece": 0,
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_010": {
-    "source": "success",
-    "style": "solid",
-    "piece": 1,
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_011": {
-    "source": "success",
-    "style": "blur",
-    "piece": 1,
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_008": {
-    "source": "success",
-    "style": "solid",
-    "piece": 2,
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_009": {
-    "source": "success",
-    "style": "blur",
-    "piece": 2,
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_004": {
-    "source": "success",
-    "style": "solid",
-    "piece": 3,
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
-   "Textures.T_GameOver_Win_005": {
-    "source": "success",
-    "style": "blur",
-    "piece": 3,
-    "centre": [
-     513,
-     167
-    ],
-    "size": [
-     480,
-     70
-    ]
-   },
    "Textures.T_Occupation_Success_005": {
     "source": "occupied",
     "scale": 0.72,
@@ -397,6 +185,35 @@
    "Textures.T_Rwslliudong": {
     "source": "success",
     "style": "white"
+   }
+  }
+ },
+ "animations": {
+  "CookedPC/Effects/HudEffect/HUD_Effects.upk": {
+   "P_GameOver_Win_001": {
+    "materials": {
+     "MI_GameOver_Win_019": "MI_GameOver_Win_002",
+     "MI_GameOver_Win_002": "MI_GameOver_Win_004",
+     "MI_GameOver_Win_003": "MI_GameOver_Win_007"
+    },
+    "pictures": {
+     "Textures.T_GameOver_Win_001": "success",
+     "Textures.T_GameOver_Win_004": "success-glow",
+     "Textures.T_GameOver_Win_006": "success-blur"
+    }
+   },
+   "P_GameOver_Failure_001": {
+    "materials": {
+     "MI_GameOver_Failure_019": "MI_GameOver_Failure_003",
+     "MI_GameOver_Failure_018": "MI_GameOver_Failure_002",
+     "MI_GameOver_Failure_002": "MI_GameOver_Failure_004",
+     "MI_GameOver_Failure_003": "MI_GameOver_Failure_005"
+    },
+    "pictures": {
+     "Textures.T_GameOver_Failure_001": "failed",
+     "Textures.T_GameOver_Failure_004": "failed-glow",
+     "Textures.T_GameOver_Failure_005": "failed-blur"
+    }
    }
   }
  }

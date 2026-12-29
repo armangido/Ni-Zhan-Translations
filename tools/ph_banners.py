@@ -1,6 +1,9 @@
 """Mission success and fail banners made from Assault Fire PH's own pictures, read from the player's copy of
 that game when update.bat runs.  Nothing from Assault Fire PH is kept in this repo.
 
+The result screen is an animation, so its pictures and its particle systems are copied together
+("animations", see ph_effects.py).  Everything else is a single picture.
+
 overrides/ph-banners.json lists the PH pictures used ("sources", each pinned by its hash) and, per Ni Zhan
 package, what goes into which texture:
   "copy"                    PH has the same picture in English: taken as it is
@@ -16,6 +19,7 @@ import hashlib
 import description_cards
 import match_banners
 import nzqq_tr as tr
+import ph_effects
 import ph_folder
 import ue3_texture as texture
 import ue3_texture_write as writer
@@ -43,7 +47,7 @@ def fingerprint():
     if base is None:
         return b""
     h = hashlib.sha256(b"ph-banners\0")
-    for rel in sorted({s["package"] for s in table()["sources"].values()}):
+    for rel in sorted({s["package"] for s in table()["sources"].values()} | set(table().get("animations", {}))):
         if (base / rel).is_file():
             stat = (base / rel).stat()
             h.update(("%s %d %d\n" % (rel, stat.st_size, stat.st_mtime_ns)).encode())
@@ -216,17 +220,13 @@ def placed(art, spec, size):
     return out
 
 
-def apply(data, rel, report=None, base=None):
-    """-> the package with its listed banners taken from PH (the same bytes when there is nothing to do)."""
+def _draw(data, wanted, base, report=None):
+    """-> (the package with each {texture name: spec} drawn from PH, how many were done)."""
     from PIL import Image, ImageChops
 
-    wanted = table()["packages"].get(rel)
-    base = base or folder()
-    if not wanted or base is None:
-        return data
     sources = table()["sources"]
     pkg = upk_protected.parse(data)
-    replaced, written, end = {}, {}, pkg.data_end
+    replaced, written, end, done = {}, {}, pkg.data_end, 0
     for name, e in sorted(_texture_exports(data, pkg), key=lambda item: item[1]["index"]):
         spec = wanted.get(name)
         if spec is None:
@@ -242,10 +242,12 @@ def apply(data, rel, report=None, base=None):
             if fmt not in ("PF_DXT5", "PF_DXT1"):
                 raise ValueError("unexpected picture format")
             before = Image.frombytes("RGBA", (w, h), bytes(texture.decode_dxt(raw, w, h, fmt)))
-            if spec.get("copy") and ph["fmt"] == fmt and ph["image"].size == (w, h):
+            if (spec.get("copy") or spec.get("stretch")) and ph["fmt"] == fmt and ph["image"].size == (w, h):
                 changed = ph["raw"]                  # as it is, so nothing is lost
             else:
-                if spec.get("copy"):
+                if spec.get("stretch"):              # the game stretches the picture over its quad anyway
+                    after = ph["image"].resize((w, h), Image.LANCZOS)
+                elif spec.get("copy"):
                     if ph["image"].size != (w, h):
                         raise ValueError("Assault Fire PH's picture has another size")
                     after = ph["image"]
@@ -255,6 +257,7 @@ def apply(data, rel, report=None, base=None):
                     after = placed(ph["image"], spec, (w, h))
                 box = ImageChops.difference(before, after).getbbox(alpha_only=False)
                 if not box:
+                    done += 1
                     continue
                 changed = captions._blocks(raw, w, h, fmt, after.tobytes(), box)
             lower = texture.decode_dxt(changed, w, h, fmt) if len(original["mips"]) > 1 else None
@@ -266,13 +269,45 @@ def apply(data, rel, report=None, base=None):
             if report is not None:
                 report.append("%s: %s" % (name, str(error)[:60]))
             continue
+        done += 1
         replaced[e["index"]] = blob
         written[e["index"]] = (w, h, changed)
     if not replaced:
-        return data
+        return data, done
     new = upk_protected.rebuild(data, replaced)
     parsed = upk_protected.parse(new)
     for e in parsed.exports:
         if e["index"] in written and texture.read_texture(new, parsed, e)["mips"][0] != written[e["index"]]:
             raise ValueError(e["name"] + ": texture read-back failed")
+    return new, done
+
+
+def animate(data, ph_data, system, spec, base):
+    """-> the package with `system` playing as PH's does: PH's art in the named textures, PH's emitters."""
+    pictures = {name: {"source": key, "stretch": True} for name, key in spec["pictures"].items()}
+    problems = []
+    new, done = _draw(data, pictures, base, problems)
+    if problems or done != len(pictures):
+        raise ValueError(problems[0] if problems else "a picture of it is missing")
+    new = ph_effects.copy_systems(new, ph_data, {system: spec["materials"]})
+    if ph_effects.describe(new, system) != ph_effects.describe(ph_data, system, spec["materials"]):
+        raise ValueError("it did not read back as Assault Fire PH's")
     return new
+
+
+def apply(data, rel, report=None, base=None):
+    """-> the package with its listed banners taken from PH (the same bytes when there is nothing to do)."""
+    wanted = table()["packages"].get(rel, {})
+    animations = table().get("animations", {}).get(rel, {})
+    base = base or folder()
+    if not (wanted or animations) or base is None:
+        return data
+    if wanted:
+        data, _done = _draw(data, wanted, base, report)
+    for system, spec in sorted(animations.items()):
+        try:
+            data = animate(data, (base / rel).read_bytes(), system, spec, base)
+        except Exception as error:  # noqa: BLE001 - this result keeps the drawn English, the rest still installs
+            if report is not None:
+                report.append("%s: %s" % (system, str(error)[:80]))
+    return data
