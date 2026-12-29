@@ -113,7 +113,18 @@
    "Zombie.Dir_YuanQizhan",
    "Zombie.hudunSkill",
    "Zombie.yinshen",
-   "Zombie.unitsslection"
+   "Zombie.unitsslection",
+   "Zombie.ZombieIcon_AntipathyButcher",
+   "Zombie.ZombieIcon_Butcher",
+   "Zombie.ZombieIcon_DarkLiquid",
+   "Zombie.ZombieIcon_DarkStar",
+   "Zombie.ZombieIcon_GhostNinja",
+   "Zombie.ZombieIcon_Hulk",
+   "Zombie.ZombieIcon_Incubator",
+   "Zombie.ZombieIcon_Invisible",
+   "Zombie.ZombieIcon_MirrorShadow",
+   "Zombie.ZombieIcon_NarutoNinja",
+   "Zombie.ZombieIcon_TombProtecter"
   ],
   "CookedPC/PVE/LDHUD.upk": [
    "Textures.TabScore_BronzeReward",
@@ -137,7 +148,10 @@
    "Textures.HumanHeroInfo",
    "Textures.SickleGirlBaseInfo_Head",
    "Textures.SickleGirlLowBaseInfo_Head",
-   "Textures.SpearManBaseInfo_Head"
+   "Textures.SpearManBaseInfo_Head",
+   "Textures.SickleGirl_GunFSkill_Cooldown",
+   "Textures.SickleGirl_SickleFSkill_Cooldown",
+   "Textures.SickleGirlLow_GunFSkill_Cooldown"
   ],
   "CookedPC/PVE/AD21_HUD.upk": [
    "UIScene.GengkiskhanHUD_BaseInfo_1",
@@ -1978,7 +1992,7 @@
       244,
       82
      ],
-     "text": "Berserker",
+     "text": "Rager",
      "fill": "vertical",
      "colour": "auto",
      "bold": true,
@@ -2002,7 +2016,7 @@
       244,
       82
      ],
-     "text": "Hunter",
+     "text": "Bloodseeker",
      "fill": "vertical",
      "colour": "auto",
      "bold": true,
@@ -2098,7 +2112,7 @@
       244,
       83
      ],
-     "text": "Blood Rose",
+     "text": "Bloody Rose",
      "fill": "vertical",
      "colour": "auto",
      "bold": true,
@@ -5354,7 +5368,7 @@
       190,
       131
      ],
-     "text": "Hunter",
+     "text": "Bloodseeker",
      "colour": [
       40,
       210,
@@ -10460,7 +10474,7 @@
   },
   "73944d37ba": {
    "type": "bubble",
-   "body": "Entangle: a human you hit can't shoot for a while."
+   "body": "Coil: a human you hit can't shoot for a while."
   },
   "53a7a52ef3": {
    "type": "bubble",
@@ -10488,11 +10502,78 @@
   },
   "e1cd5c4b29": {
    "type": "bubble",
-   "body": "Stealth: stay invisible so you're hard to spot"
+   "body": "Invisible: stay unseen so you're hard to spot"
   },
   "e80c1923d9": {
    "type": "bubble",
    "body": "Mind Switch: press 1, 2 or 3 to pick a target, then left-click to confirm."
+  },
+  "613c5ad2b6": {
+   "type": "pickcard",
+   "name": "Vile Butcher",
+   "skill": "Flying Sickle"
+  },
+  "d936cb8ccd": {
+   "type": "pickcard",
+   "name": "Zealot",
+   "skill": "Trample"
+  },
+  "e2a4fc09e4": {
+   "type": "pickcard",
+   "name": "Dark Ooze",
+   "skill": "Liquefy"
+  },
+  "1cbd7a7487": {
+   "type": "pickcard",
+   "name": "Dark Star",
+   "skill": "Black Hole"
+  },
+  "5efa7443a9": {
+   "type": "pickcard",
+   "name": "Bloodseeker",
+   "skill": "Coil"
+  },
+  "22362bdf37": {
+   "type": "pickcard",
+   "name": "Rager",
+   "skill": "Rampage"
+  },
+  "75964e49ce": {
+   "type": "pickcard",
+   "name": "Incubator",
+   "skill": "Hatch"
+  },
+  "907244bd48": {
+   "type": "pickcard",
+   "name": "Bloody Rose",
+   "skill": "Invisible"
+  },
+  "642c115a6d": {
+   "type": "pickcard",
+   "name": "Mirror Shade",
+   "skill": "Mirror Wall"
+  },
+  "3884d66fef": {
+   "type": "pickcard",
+   "name": "Ghost Envoy",
+   "skill": "Spirit Form"
+  },
+  "85af57b582": {
+   "type": "pickcard",
+   "name": "Undertaker",
+   "skill": "Demon Box"
+  },
+  "0680ae7806": {
+   "type": "bubble",
+   "body": "Reap: a long-range hit calls down a sickle to reap that spot."
+  },
+  "69dc8d8da8": {
+   "type": "bubble",
+   "body": "Leap Slash: leap forward and damage everything around you."
+  },
+  "d0097330d5": {
+   "type": "bubble",
+   "body": "Combo Snipe: open the scope and enter rapid sniping."
   }
  }
 }

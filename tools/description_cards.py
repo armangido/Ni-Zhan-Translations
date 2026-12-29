@@ -12,7 +12,8 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   caption  an in-match prompt in its own shape, with a gap where the game draws a key
   notice   a two-line prompt behind a "!" mark, which is kept
   badge    a player title or other lettering on an emblem (tools/badges.py)
-  bubble   a mutant skill description on its speech bubble, which is widened to make room for the English
+  bubble   a mutant or hero skill description on its speech bubble, which is widened to make room for the English
+  pickcard the strip under a mutant's picture on the choose-a-mutant screen: its name and its skill
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
 import badges
 import match_hud
@@ -148,6 +149,24 @@ def bubble(image, spec):
     x = words[0]
     rows = fit([(spec["body"], (244, 248, 250, 255), False, 0)], right - x - 9, bottom - top, 13, smallest=10)
     _rows(image, x, top + (bottom - top - sum(row[3] for row in rows)) // 2, rows)
+
+
+def pickcard(image, spec):
+    """Cover the strip under the portrait with a plate of its own dark green and write the name over the skill
+    (side by side, as in Chinese, the English would be too small to read)."""
+    from PIL import ImageDraw
+
+    l, t, r, b = _panel(image)
+    ImageDraw.Draw(image).rectangle((l + 1, b - 30, r - 2, b - 2), fill=(12, 48, 40, 255))
+    for text, size, colour, y in ((spec["name"], 13, (255, 255, 255, 255), b - 22),
+                                  ("Skill: " + spec["skill"], 11, (40, 210, 130, 255), b - 9)):
+        for points in range(size, 7, -1):
+            font = match_hud.font(points, True)
+            if font.getlength(text) <= r - l - 6:
+                break
+        else:
+            raise ValueError("does not fit: " + text)
+        _draw(image, (l + r) // 2, y, text, font, colour, anchor="mm")
 
 
 def line(image, spec):
@@ -475,7 +494,7 @@ def stamp(image, spec):
 
 KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
          "word": word, "stamp": stamp, "caption": caption,
-         "notice": notice, "badge": badges.paint, "bubble": bubble}
+         "notice": notice, "badge": badges.paint, "bubble": bubble, "pickcard": pickcard}
 
 
 def paint(image, spec):
