@@ -157,7 +157,9 @@ def lettering(art, spec, ref, size, current):
     style = spec["style"]
     if style == "solid":
         return whole
-    mask = face(whole)
+    from PIL import ImageFilter
+    # PH's letters are speckled; close the specks so the flashes and the plain lettering are solid
+    mask = face(whole).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
     if style == "white":
         out = Image.new("RGBA", size, (255, 255, 255, 255))
         out.putalpha(mask)
