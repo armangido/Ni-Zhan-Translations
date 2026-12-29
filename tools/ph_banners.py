@@ -132,9 +132,10 @@ def one_line(art, split, cuts):
 
 def lettering(art, spec, ref, size, current):
     """-> the RGBA picture of a "style" entry."""
-    from PIL import Image
+    from PIL import Image, ImageFilter
 
     line, edges = one_line(art, ref["split"], ref["cuts"])
+    style = spec["style"]
     if "centre" in spec:
         (cx, cy), (room_w, room_h) = spec["centre"], spec["size"]
     else:
@@ -144,6 +145,11 @@ def lettering(art, spec, ref, size, current):
         cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
         room_w, room_h = box[2] - box[0], min((box[3] - box[1]) * 1.3, size[1])
     scale = min(room_w / (line.width - 2 * MARGIN), room_h / (line.height - 2 * MARGIN))
+    if style != "solid":
+        # the letters alone, their specks closed at full size (closing them after scaling would shut the letters)
+        letters = face(line).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3))
+        line = Image.new("RGBA", line.size, (255, 255, 255, 0))
+        line.putalpha(letters)
     scaled = line.resize((max(round(line.width * scale), 1), max(round(line.height * scale), 1)), Image.LANCZOS)
     x, y = round(cx - scaled.width / 2), round(cy - scaled.height / 2)
     whole = Image.new("RGBA", size, (0, 0, 0, 0))
@@ -154,12 +160,9 @@ def lettering(art, spec, ref, size, current):
         cut = Image.new("RGBA", size, (0, 0, 0, 0))
         cut.paste(whole.crop((left, 0, right, size[1])), (left, 0))
         whole = cut
-    style = spec["style"]
     if style == "solid":
         return whole
-    from PIL import ImageFilter
-    # PH's letters are speckled; close the specks so the flashes and the plain lettering are solid
-    mask = face(whole).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
+    mask = whole.getchannel("A")
     if style == "white":
         out = Image.new("RGBA", size, (255, 255, 255, 255))
         out.putalpha(mask)
