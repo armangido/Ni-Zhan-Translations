@@ -80,6 +80,16 @@ or run uninstall.bat and then install again with `--no-ui`. Labels that are too 
 put a shorter English text in `overrides/ui-short.json` as `{"中文": "Short"}`; see
 `reports/ui-gfx-wide-labels-v155.json` for the longest ones.
 
+## Dog tags (the name plates under your portrait)
+
+The dog tags stay as the game has them until you press Save in the editor. Run **dogtag-editor.bat**: it opens a page on
+your PC with every plate. For each one you can use Assault Fire PH's English plate (if you have a copy of that
+game), add your own small English under the Chinese title, or leave it in Chinese. Press **Save**, close the game and run update.bat.
+Plates that have the same picture in Assault Fire PH use its English one unless you change them; every other plate
+gets a suggested English name, small under the Chinese. **Left, all plates** at the top moves that English on
+every plate at once (6 unless you change it). If the editor
+does not find Assault Fire PH it asks for the folder. Both games are only read by the editor.
+
 ## Map loading screens (English titles)
 
 install.bat / update.bat also replace the title art on the map loading screens (the "LoadingWord" pictures in

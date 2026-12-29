@@ -1,5 +1,5 @@
 {
- "about": "Mission lines and prompts painted into HUD textures, repainted by tools/match_banners.py with the scoreboard install. banners: first 10 hex digits of the SHA-1 of a picture's base pixels -> English ('|' marks a gap where the game draws a key or a number). named: per package, the pictures to repaint whose name does not say they are a mission line or prompt. words: lettering-only pictures. buttons: lettering on drawn art, with the box (fractions of the art) that is filled over.",
+ "about": "Mission lines and prompts painted into HUD textures, repainted by tools/match_banners.py with the scoreboard install. banners: first 10 hex digits of the SHA-1 of a picture's base pixels -> English ('|' marks a gap where the game draws a key or a number). named: per package, the pictures to repaint whose name does not say they are a mission line or prompt. words: lettering-only pictures. buttons: lettering on drawn art, with the box (fractions of the art) that is filled over. labels: per package, Chinese text stored in the package itself (not a picture), replaced in place with ASCII of at most the same byte size. bare: heavily shadowed lettering with nothing behind it, wiped whole. gaps: where the text left and right of a drawn key ends and starts, when a glow hides it.",
  "packages": [
   "CookedPC/ATD/UI/ATD10GameUIAsset.upk",
   "CookedPC/ATD/UI/ATD10Hud.upk",
@@ -1433,7 +1433,7 @@
   "3fd80bf98f": "Press F to use curse whip",
   "544ffc9832": "Press F to use curse orb",
   "50301a8601": "Press F to use drain",
-  "0b8a0ae723": "Press F to use weaken",
+  "0b8a0ae723": "Press F to use hatch",
   "fd8bfad9f7": "Press F to use mind switch",
   "9f55fb9866": "Press F to use symbiosis",
   "68431317c1": "Press F to use spirit wave",
@@ -1445,12 +1445,12 @@
   "f14b27d99c": "Press F to release mirror wall",
   "e03d22371e": "Press F to use Unyielding",
   "b5c1aee396": "Press F to swap places with your clone",
-  "9fc7e7d8ba": "Stomp: gathers targets",
-  "caaa529ce2": "Press F to use stomp",
-  "174bed4d8f": "Press F to use entangle",
+  "9fc7e7d8ba": "Trample: gathers targets",
+  "caaa529ce2": "Press F to use trample",
+  "174bed4d8f": "Press F to use coil",
   "947a7c5cf5": "Press F to use rampage",
   "c3429a06c4": "Press F to use shield",
-  "14f18c8f09": "Press F to use stealth",
+  "14f18c8f09": "Press F to turn invisible",
   "25658a8d1f": "Press F to channel a void black hole",
   "6eed4727b2": "Press F for group heal",
   "83d5564324": "Shadow Wall: cross it into the shadow world",
@@ -1780,7 +1780,59 @@
   "bf3fd8d50d": "Sides swap next round",
   "d051d0b5cc": "Final Kill",
   "dcb9ea90e9": "Mission failed",
-  "9536cf34f8": "Mission success"
+  "9536cf34f8": "Mission success",
+  "113269dfbe": "Enemies near! Press|to pick traps",
+  "628b96a2a4": "Press|to skip prep time",
+  "3691c7564d": "Enemies arrive in|seconds",
+  "2628646042": "Check the map! Enemies are about to attack!",
+  "c434d6a69a": "An enemy is near the base. Stop it!",
+  "e26112113c": "Careful, enemies are attacking the side door!",
+  "9d7054d89a": "Check the map! Air enemies are about to attack!",
+  "9ddb350500": "An enemy got through. Tighten the defense!",
+  "fa482c636f": "Upgrade traps in the trap panel",
+  "da590f21fb": "Warning! The Boss is coming!",
+  "7beb38b25a": "Careful, enemies are attacking the middle door!",
+  "7e86dda6ce": "Wipe out the remaining enemies now!",
+  "4438c97ed1": "Press C to board",
+  "253d8f5b60": "Careful! Enemies will attack from the back door!",
+  "74d0e9a380": "Check the map! Air enemies are coming from the back door!",
+  "9b1be6c6f7": "You need a blue key to open this",
+  "1baf966db2": "A strong enemy is coming. Add more traps!",
+  "90552b245d": "The trap shop now refreshes faster",
+  "089ec41d17": "The last enemy wave is coming",
+  "bd51933d6b": "Hold|to start the trap ($|)",
+  "131908606d": "Press|to sell the trap (+$|)",
+  "92469a4d64": "Hold|to upgrade the trap (-$|)",
+  "38a1731347": "Enemies arriving soon",
+  "37b30e6bf6": "Hold|to open a random trap",
+  "da8f220c02": "Warning: monsters on the lower side path",
+  "58e50db4be": "Warning: flying monsters attacking above",
+  "4611cbba1d": "Warning: attack on the upper side path",
+  "a6cc911c99": "Warning: flyers on the upper side path",
+  "230144b7a1": "Warning: Boss on the upper middle path",
+  "db577adace": "Warning: Boss on the lower middle path",
+  "9699bfe1a3": "Warning: flying monsters on the upper side path",
+  "d9535aff5e": "Press|to refill ammo",
+  "b4aa096fb6": "Air and ground enemies will attack from the side!",
+  "4f74364b1d": "Air and ground enemies will strike from above!",
+  "ce103655ae": "Leave this train car now!",
+  "2c4fbed4c3": "Leave this train car now!",
+  "7a4833023e": "Press 4, 5, 6, 7 to select or deselect traps",
+  "72c74178c6": "Press Z to refresh the traps in your slots",
+  "8f5006915f": "Pick a trap, then use a device in the marked area",
+  "dde860a46e": "With a trap picked, press E on an active one to swap",
+  "c2b6dc95d7": "Enemies coming! Hold|on a device to get a trap",
+  "f68984f9b6": "Warning! Enemies are past halfway! Use the console!",
+  "0a111c6cd6": "Start devices and use traps to keep enemies out of the core!",
+  "8a2b557ea5": "Careful, fast monsters are coming!",
+  "e3c187bdbf": "Press|to use the skill",
+  "58c63ba8d2": "Press|to board",
+  "788a87bf3c": "Hold|to start the device (needs a device key)",
+  "3c598fac0f": "Hold|to start the device (-$|)",
+  "30dbcfa833": "Base",
+  "6b274ab63f": "Base",
+  "f8320c0f93": "Base",
+  "59e70f0a6d": "[Not enough money]"
  },
  "named": {
   "CookedPC/ATD/UI/ATD10Hud.upk": [
@@ -1912,10 +1964,15 @@
    ".HUD_TrapsFull_Text",
    ".STM_Anti-air_missile_Text",
    ".STM_Anti-airmissile_Text",
-   ".TeamScoreBG"
+   ".TeamScoreBG",
+   ".HUD_NotEnoughMoney"
   ],
   "CookedPC/ATD/UI/ATDHUD.upk": [
-   "Textures.SetupTrapAtFrame"
+   "Textures.SetupTrapAtFrame",
+   "Textures.BaseHealthText_Green",
+   "Textures.BaseHealthText_Red",
+   "Textures.BaseHealthText_Yellow",
+   ".HUD_NotEnoughMoney"
   ],
   "CookedPC/Bio/BioHUD.upk": [
    ".SpearMan_FKey1",
@@ -2241,6 +2298,40 @@
    "Textures.T_Rwslliudong",
    "Textures.T_SXSD_01",
    "Textures.T_ZZSD_01"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effects_ATD.upk": [
+   "Textures.T_ATD_HUD_01",
+   "Textures.T_ATD_HUD_02",
+   "Textures.T_ATD_HUD_03",
+   "Textures.T_ATD_HUD_04",
+   "Textures.T_ATD_HUD_05",
+   "Textures.T_ATD_HUD_06",
+   "Textures.T_ATD_HUD_07",
+   "Textures.T_E_SupplementAmmunition",
+   "Textures.T_HUD_ATD_August_01",
+   "Textures.T_HUD_ATD_August_02",
+   "Textures.T_HUD_ATD_August_03",
+   "Textures.T_HUD_ATD_August_04",
+   "Textures.T_HUD_ATD_August_05",
+   "Textures.T_HUD_ATD_August_06",
+   "Textures.T_HUD_ATD_August_07",
+   "Textures.T_HUD_ATD_August_08",
+   "Textures.T_HUD_ATD_August_09",
+   "Textures.T_HUD_ATD_August_10",
+   "Textures.T_HUD_ATD_August_11",
+   "Textures.T_HUD_ATD_August_12",
+   "Textures.T_HUD_ATD_Capital_99_01",
+   "Textures.T_HUD_ATD_Capital_99_C1",
+   "Textures.T_HUD_ATD_Capital_99_E1",
+   "Textures.T_HUD_EvacuateCarriage_01",
+   "Textures.T_HUD_EvacuateCarriage_02",
+   "Textures.T_VFX_ATD4_Suspension_01",
+   "Textures.T_VFX_ATD4_Suspension_02"
+  ],
+  "CookedPC/PVE/IFHUD.upk": [
+   "Textures.BaseHealthText_Green",
+   "Textures.BaseHealthText_Red",
+   "Textures.BaseHealthText_Yellow"
   ]
  },
  "words": [
@@ -2376,7 +2467,10 @@
   "fb1825be1a",
   "fb70488242",
   "fbce585f72",
-  "fd8bfad9f7"
+  "fd8bfad9f7",
+  "30dbcfa833",
+  "6b274ab63f",
+  "f8320c0f93"
  ],
  "buttons": {
   "03acc888dd": [
@@ -2636,6 +2730,46 @@
    0.12,
    0.92,
    0.88
+  ]
+ },
+ "labels": {
+  "CookedPC/ATD/UI/ATDGameHeroTrapUIAsset.upk": {
+   "按9使用": "Press [9]"
+  }
+ },
+ "bare": [
+  "2628646042",
+  "c434d6a69a",
+  "e26112113c",
+  "9d7054d89a",
+  "9ddb350500",
+  "113269dfbe",
+  "fa482c636f",
+  "7beb38b25a",
+  "253d8f5b60",
+  "74d0e9a380",
+  "da8f220c02",
+  "58e50db4be",
+  "4611cbba1d",
+  "a6cc911c99",
+  "230144b7a1",
+  "db577adace",
+  "9699bfe1a3",
+  "b4aa096fb6",
+  "4f74364b1d",
+  "c2b6dc95d7",
+  "f68984f9b6",
+  "0a111c6cd6",
+  "8a2b557ea5"
+ ],
+ "gaps": {
+  "628b96a2a4": [
+   183,
+   228
+  ],
+  "3691c7564d": [
+   294,
+   349
   ]
  }
 }

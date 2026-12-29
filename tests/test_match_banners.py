@@ -1,3 +1,4 @@
+import struct
 import sys
 import unittest
 from pathlib import Path
@@ -23,6 +24,27 @@ class MatchBannerDataTests(unittest.TestCase):
             self.assertTrue(english and english.isascii(), (key, english))
 
 
+class MatchBannerLabelTests(unittest.TestCase):
+    def package(self, text):
+        head = struct.pack("<II", 0x3E27A900, 125) + bytes(range(117))
+        body = struct.pack("<i", -(len(text) + 1)) + text.encode("utf-16-le") + b"\0\0"
+        return head + body + head[8:] + bytes(11)
+
+    def test_label_is_replaced_in_the_same_bytes(self):
+        data = self.package("\u63099\u4f7f\u7528")
+        report = []
+        new = match_banners.relabel(data, {"\u63099\u4f7f\u7528": "Press [9]"}, report)
+        self.assertEqual(len(new), len(data))
+        self.assertIn(struct.pack("<i", 10) + b"Press [9]\0", new)
+        self.assertEqual(report, [])
+
+    def test_missing_label_is_reported(self):
+        data = self.package("other")
+        report = []
+        self.assertEqual(match_banners.relabel(data, {"\u63099\u4f7f\u7528": "Press [9]"}, report), data)
+        self.assertEqual(len(report), 1)
+
+
 @unittest.skipIf(Image is None, "Pillow and a TrueType font required")
 class MatchBannerPaintTests(unittest.TestCase):
     def picture(self, *boxes, size=(512, 64), background=(0, 0, 0, 0)):
@@ -31,6 +53,11 @@ class MatchBannerPaintTests(unittest.TestCase):
         for box in boxes:
             draw.rectangle(box, fill=(255, 255, 255, 255))
         return image
+
+    def test_a_listed_gap_places_the_two_parts(self):
+        image = self.picture((100, 18, 180, 42), (260, 18, 340, 42))
+        left, right = match_banners.layout(image, "Press|to use", gap=[150, 290])
+        self.assertEqual((left["x"], right["x"]), (150, 290))
 
     def test_old_text_is_wiped_and_the_mark_is_kept(self):
         # a thin "!" mark, then four "characters"

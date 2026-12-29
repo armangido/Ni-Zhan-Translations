@@ -4,6 +4,7 @@ PvE: the ten captions of Textures.TabScoreBG in CookedPC/PVE/SVHUD.upk (override
 PvP: the column headings and side names of every Tab scoreboard background in CookedPC/UI/TG_InGameHud.upk
 (overrides/tab-scoreboard-captions.json, one entry per texture "Group.Name").
 The same install also repaints the buy panel, mission banners and HUD labels (tools/match_hud.py)."""
+import contextlib
 import os
 from pathlib import Path
 
@@ -171,6 +172,11 @@ def build_textures(data, textures):
     return data
 
 
+def lettered_like_the_game(rel):
+    """The mutant mode HUD is lettered in faces that match the game's Chinese ones."""
+    return rel.startswith("CookedPC/Bio/")
+
+
 def make_builder(game):
     """The builder of the in-game pictures; every worker process makes its own."""
     if texture.oodle is None:
@@ -178,10 +184,17 @@ def make_builder(game):
         texture.oodle = oodle.load(game)  # the game's own Oodle library, for the few Oodle-compressed textures
 
     def build(rel, raw):
+        import match_hud
+
+        with match_hud.game_face() if lettered_like_the_game(rel) else contextlib.nullcontext():
+            return paint_package(rel, raw)
+
+    def paint_package(rel, raw):
         import description_cards
         import dialogue_boxes
         import match_banners
         import match_hud
+        import ph_banners
 
         data, names = raw, []
         if rel == REL:
@@ -205,8 +218,16 @@ def make_builder(game):
             named = list(banners.get("named", {}).get(rel, ())) + dialogs["named"].get(rel, [])
             data = match_banners.build_package(data, banners["banners"], skip=hud or (), report=report, named=named,
                                                words=set(banners.get("words", ())), buttons=banners.get("buttons"),
-                                               dialogs=dialogs["boxes"])
+                                               dialogs=dialogs["boxes"],
+                                               labels=banners.get("labels", {}).get(rel),
+                                               bare=set(banners.get("bare", ())), gaps=banners.get("gaps"))
             names += ["mission lines and dialogue"] + report
+        if rel in ph_banners.table()["packages"]:
+            report = []
+            patched = ph_banners.apply(data, rel, report=report)
+            if patched != data:
+                data, names = patched, names + ["Assault Fire PH banners"]
+            names += report
         return data, names
 
     return build

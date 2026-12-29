@@ -203,6 +203,22 @@ def return_unicode(text):
     return b"\x04\x34" + text.encode("utf-16-le") + b"\0\0"
 
 
+class CompressedDefaultTests(unittest.TestCase):
+    NOTICE = "游戏截屏已保存到【我的文档\\逆战\\截屏】里面"
+
+    def test_a_string_default_of_a_compressed_package_keeps_its_byte_size(self):
+        default = struct.pack("<i", -(len(self.NOTICE) + 1)) + self.NOTICE.encode("utf-16-le") + b"\0\0"
+        english = ss.defaults_for("CookedPC/Engine.u")[self.NOTICE]
+        # the English also stands earlier in the body, so the test chunk has no trouble holding it again
+        body = english.encode() + b"\x0b" * 70 + default + bytes(range(256))
+        new, counts = ss.patch(synthetic_package(body), {}, defaults={self.NOTICE: english})
+        self.assertEqual(counts, {self.NOTICE: 1})
+        plain = ss.decompress(new)
+        self.assertEqual(len(plain), len(body))
+        size = len(default) - 4
+        self.assertIn(struct.pack("<i", size) + english.ljust(size - 1).encode() + b"\0", plain)
+
+
 class PlainCodeConstantTests(unittest.TestCase):
     REL = "CookedPC/UTGame.u"
 

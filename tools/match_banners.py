@@ -11,6 +11,7 @@ drawn art (hash -> [left, top, right, bottom] as fractions of the art), where on
 filled over from the art on either side of it."""
 import hashlib
 import re
+import struct
 
 import description_cards
 import dialogue_boxes
@@ -53,11 +54,14 @@ def _runs(columns):
     return out
 
 
-def layout(image, english, words=False):
-    """-> captions for match_hud.paint (they also wipe the old text)."""
+def layout(image, english, words=False, bare=False, gap=None):
+    """-> captions for match_hud.paint (they also wipe the old text). bare: lettering with a heavy shadow and
+    nothing else, which would pass for a backdrop: all of it is wiped. gap: [where the left part ends, where the
+    right part starts] in pixels, for a picture whose glow hides how wide the drawn key's place is."""
     from PIL import Image, ImageChops
 
     w, h = image.size
+    key_gap = gap
     parts = english.split("|")
     alpha = image.getchannel("A")
     value = ImageChops.lighter(ImageChops.lighter(image.getchannel("R"), image.getchannel("G")), image.getchannel("B"))
@@ -74,7 +78,8 @@ def layout(image, english, words=False):
     if not bbox:
         raise ValueError("empty picture")
     area = solid.crop(bbox)
-    backdrop = area.histogram()[255] > 0.8 * area.width * area.height
+    backdrop = not bare and area.histogram()[255] > 0.8 * area.width * area.height
+    words = words or bare
     if backdrop:  # text is what is clearly brighter than the backdrop around it
         inner = lit.crop(bbox)
         counts = inner.histogram()
@@ -109,6 +114,8 @@ def layout(image, english, words=False):
     for gap in gaps + [len(runs) - 1]:
         pieces.append((runs[first][0], runs[gap][1]))
         first = gap + 1
+    if key_gap:
+        pieces = [(pieces[0][0], key_gap[0]), (key_gap[1], pieces[1][1])]
     body = mask.crop((runs[0][0], 0, runs[-1][1], h)).getbbox()
     top, bottom = body[1], body[3]
     y = (top + bottom) // 2
@@ -189,17 +196,19 @@ def button(image, english, box):
                             "max": right - left, "shadow": 140})
 
 
-def paint(image, english, words=False, box=None):
+def paint(image, english, words=False, box=None, bare=False, gap=None):
     """Repaint one picture in place."""
     if box:
         button(image, english, box)
         return
-    for caption in layout(image, english, words):
+    for caption in layout(image, english, words, bare, gap):
         match_hud.paint(image, caption)
 
 
-def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None, dialogs=None):
-    """Repaint every listed picture of one package in one rebuild -> new package bytes."""
+def build_package(data, banners, skip=(), report=None, named=(), words=(), buttons=None, dialogs=None,
+                  labels=None, bare=(), gaps=None):
+    """Repaint every listed picture of one package in one rebuild, then replace its listed text labels
+    -> new package bytes."""
     from PIL import Image, ImageChops
 
     pkg = upk_protected.parse(data)
@@ -226,8 +235,11 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
                 description_cards.paint(after, box)
             elif box:
                 dialogue_boxes.paint(after, *box)
+            elif match_hud.in_game_face() and "|" not in english and description_cards.KEY.match(english):
+                description_cards.keyprompt(after, english)
             else:
-                paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)))
+                paint(after, english, words=key(raw) in words, box=(buttons or {}).get(key(raw)),
+                      bare=key(raw) in bare, gap=(gaps or {}).get(key(raw)))
             box = ImageChops.difference(before, after).getbbox(alpha_only=False)
             rgba = after.tobytes()
             changed = _blocks(raw, w, h, fmt, rgba, box)
@@ -243,10 +255,31 @@ def build_package(data, banners, skip=(), report=None, named=(), words=(), butto
         replaced[e["index"]] = blob
         written[e["index"]] = (w, h, changed)
     if not replaced:
-        return data
+        return relabel(data, labels, report)
     new = upk_protected.rebuild(data, replaced)
     parsed = upk_protected.parse(new)
     for e in parsed.exports:
         if e["index"] in written and texture.read_texture(new, parsed, e)["mips"][0] != written[e["index"]]:
             raise ValueError(e["name"] + ": texture read-back failed")
-    return new
+    return relabel(new, labels, report)
+
+
+def relabel(data, labels, report=None):
+    """Replace {Chinese: English} text stored in a package, in place: each is a serialized UTF-16 string, rewritten
+    as ASCII of the same byte size (padded with spaces). A label that is not there is reported."""
+    if not labels:
+        return data
+    out = bytearray(data)
+    for source, english in labels.items():
+        old = struct.pack("<i", -(len(source) + 1)) + source.encode("utf-16-le") + b"\0\0"
+        size = len(old) - 4
+        if not english.isascii() or len(english) >= size:
+            raise ValueError("label %r must be ASCII, at most %d characters" % (english, size - 1))
+        new = struct.pack("<i", size) + english.ljust(size - 1).encode("ascii") + b"\0"
+        at = out.find(old)
+        if at < 0 and report is not None:
+            report.append("%s: text not found" % source)
+        while at >= 0:
+            out[at:at + len(old)] = new
+            at = out.find(old, at + len(new))
+    return bytes(out)
