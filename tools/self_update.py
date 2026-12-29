@@ -44,17 +44,17 @@ def fetch(url, accept=None, timeout=60):
         args = [str(curl), "-f", "-s", "-S", "-L", "--max-time", str(timeout if timeout < 60 else 600)]
         for k, v in headers.items():
             args += ["-H", "%s: %s" % (k, v)]
-        out = subprocess.run(args + [url], capture_output=True)
+        out = subprocess.run(args + [url], capture_output=True, creationflags=subprocess.CREATE_NO_WINDOW)
         if out.returncode:
             raise UpdateError(out.stderr.decode(errors="replace").strip() or str(e)) from e
         return out.stdout
 
 
-def newest_commit():
+def newest_commit(timeout=20):
     """The newest commit id, or None when GitHub does not say (then the whole ZIP is downloaded)."""
     try:
         text = fetch("https://api.github.com/repos/%s/commits/%s" % (REPO, BRANCH),
-                     "application/vnd.github.sha", 20).decode("ascii", "replace").strip()
+                     "application/vnd.github.sha", timeout).decode("ascii", "replace").strip()
     except UpdateError:
         return None
     return text if SHA.match(text) else None

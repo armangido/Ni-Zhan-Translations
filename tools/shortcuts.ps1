@@ -1,5 +1,5 @@
-# Makes "Ni Zhan" on the desktop and in the Start menu start the game through play.bat, which gets new translations
-# first. Replaces the separate "Ni Zhan English" shortcut. play.bat runs this once.
+# Makes "Ni Zhan" on the desktop and in the Start menu start the game through start.py, which gets new
+# translations first and shows a window only when there are any. Replaces the separate "Ni Zhan English" shortcut. play.bat runs this once.
 $tr = Split-Path $PSScriptRoot
 $game = Split-Path (Split-Path $tr)
 $desktop = if ($env:NZ_DESKTOP) { $env:NZ_DESKTOP } else { [Environment]::GetFolderPath('Desktop') }
@@ -7,7 +7,8 @@ $start = if ($env:NZ_STARTMENU) { $env:NZ_STARTMENU } else { [Environment]::GetF
 try {
     foreach ($place in $desktop, $start) {
         $link = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $place 'Ni Zhan.lnk'))
-        $link.TargetPath = Join-Path $tr 'play.bat'
+        $link.TargetPath = Join-Path (Split-Path $tr) 'python\pythonw.exe'
+        $link.Arguments = '-X utf8 "' + (Join-Path $tr 'tools\start.py') + '"'
         $link.WorkingDirectory = $tr
         $link.IconLocation = "$(Join-Path $game 'TCLS\Client.exe'),0"
         $link.Save()

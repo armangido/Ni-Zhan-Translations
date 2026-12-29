@@ -1,6 +1,6 @@
 @echo off
 rem Starts the game in English: gets new translations, installs them if there are any, then opens the launcher.
-rem The "Ni Zhan" shortcuts (made by the game's Install.bat) run this file.
+rem The "Ni Zhan" shortcuts run tools\start.py, which opens this file only when there is something to install.
 chcp 65001 >nul
 setlocal EnableExtensions
 cd /d "%~dp0"
