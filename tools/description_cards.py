@@ -12,6 +12,7 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   caption  an in-match prompt in its own shape, with a gap where the game draws a key
   notice   a two-line prompt behind a "!" mark, which is kept
   badge    a player title or other lettering on an emblem (tools/badges.py)
+  bubble   a mutant skill description on its speech bubble, which is widened to make room for the English
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
 import badges
 import match_hud
@@ -101,6 +102,39 @@ def monster(image, spec):
     _flatten(image, (l + 92, t + 5, r - 4, b - 4))
     rows = fit([("Monster Trait", TITLE, True, 2), (spec["body"], BODY, False, 0)], r - l - 100, b - t - 12, 13)
     _rows(image, l + 94, t + 8, rows)
+
+
+def bubble(image, spec):
+    """Take the lettering off the bubble (each row becomes the row's own plate colour), stretch a narrow bubble
+    to the whole picture by repeating one clean column near its right end, and wrap the English inside it."""
+    from PIL import Image
+
+    w, h = image.size
+    alpha = image.getchannel("A")
+    plate = alpha.point(lambda a: 255 if a > 8 else 0).getbbox()
+    words = alpha.point(lambda a: 255 if a > 200 else 0).getbbox()
+    if not plate or not words:
+        raise ValueError("empty picture")
+    right = plate[2]
+    top, bottom = 3, h - (14 if h > 40 else 10)        # the tail hangs below the plate
+    end = min(max(right - 9, words[2] + 2), w - 3)     # past the text, short of the slanted corner
+    left = max(words[0] - 3, 1)
+    for y in range(top, bottom):
+        row = [image.getpixel((x, y)) for x in range(left, end)]
+        row.sort(key=lambda p: (p[3], sum(p[:3])))
+        image.paste(row[len(row) // 10], (left, y, end, y + 1))
+    extra = w - 5 - right
+    if extra > 8:
+        cut = right - 30
+        wide = Image.new("RGBA", image.size, (0, 0, 0, 0))
+        wide.paste(image.crop((0, 0, cut, h)), (0, 0))
+        wide.paste(image.crop((cut, 0, cut + 1, h)).resize((extra, h), Image.NEAREST), (cut, 0))
+        wide.paste(image.crop((cut, 0, right, h)), (cut + extra, 0))
+        image.paste(wide, (0, 0))
+        right += extra
+    x = words[0]
+    rows = fit([(spec["body"], (244, 248, 250, 255), False, 0)], right - x - 9, bottom - top, 13, smallest=10)
+    _rows(image, x, top + (bottom - top - sum(row[3] for row in rows)) // 2, rows)
 
 
 def line(image, spec):
@@ -428,7 +462,7 @@ def stamp(image, spec):
 
 KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
          "word": word, "stamp": stamp, "caption": caption,
-         "notice": notice, "badge": badges.paint}
+         "notice": notice, "badge": badges.paint, "bubble": bubble}
 
 
 def paint(image, spec):

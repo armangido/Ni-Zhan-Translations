@@ -35,6 +35,19 @@ class CardPaintTests(unittest.TestCase):
             if spec["type"] in ("trap", "monster"):
                 cards.paint(self.panel((256, 128), (2, 2, 252, 124)), spec)
 
+    def test_every_skill_bubble_text_fits_and_narrow_bubbles_are_widened(self):
+        specs = [s for s in cards.table()["boxes"].values() if s["type"] == "bubble"]
+        self.assertGreater(len(specs), 20)
+        for spec in specs:
+            # the narrowest bubbles in the game: 150 wide for two lines, the whole picture for one
+            size, right = ((256, 32), 250) if len(spec["body"]) <= 46 else ((256, 64), 150)
+            image = Image.new("RGBA", size, (0, 0, 0, 0))
+            draw = ImageDraw.Draw(image)
+            draw.rectangle((0, 0, right - 1, size[1] - 10), fill=(30, 30, 35, 230))
+            draw.rectangle((15, 6, right - 12, size[1] - 16), fill=(255, 255, 255, 255))  # the Chinese
+            cards.paint(image, spec)
+            self.assertGreater(image.getchannel("A").getbbox()[2], 245, spec["body"])
+
     def test_every_badge_text_fits_its_box(self):
         specs = [s for s in cards.table()["boxes"].values() if s["type"] == "badge"]
         self.assertGreater(len(specs), 100)

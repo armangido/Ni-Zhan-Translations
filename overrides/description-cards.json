@@ -88,7 +88,32 @@
    "Zombie.ZombieHUD_BaseInfo_8",
    "Zombie.ZombieHUD_BaseInfo_DarkStar",
    "Zombie.ZombieHUD_BaseInfo_MirrorShadow",
-   "Zombie.ZombieHUD_BaseInfo_Queen"
+   "Zombie.ZombieHUD_BaseInfo_Queen",
+   ".Dir_Feilian6",
+   ".Dir_Feilian6_Skill",
+   ".Dir_Fenshen5",
+   ".Dir_FuHua11",
+   ".Dir_Gongsheng4",
+   ".Dir_Jiqu10",
+   ".Dir_Roudandapao7",
+   ".Dir_Roudandapao7_Skill",
+   ".Dir_Shenghuaqiu2",
+   ".Dir_YiShiQieHuan12",
+   ".Dir_Yisiqiehuan1",
+   ".Dir_Zhenta3",
+   ".Dir_ZuZhouMoBian8",
+   ".Dir_ZuZhouMoQiu9",
+   ".Liquid",
+   ".LiquidClimb",
+   "Zombie.canraoSkill",
+   "Zombie.Dir_BatiTujin12",
+   "Zombie.Dir_Gedang",
+   "Zombie.Dir_SkillReplusion",
+   "Zombie.Dir_YuanqiGuangbo",
+   "Zombie.Dir_YuanQizhan",
+   "Zombie.hudunSkill",
+   "Zombie.yinshen",
+   "Zombie.unitsslection"
   ],
   "CookedPC/PVE/LDHUD.upk": [
    "Textures.TabScore_BronzeReward",
@@ -2025,7 +2050,7 @@
       244,
       82
      ],
-     "text": "Host",
+     "text": "Overload",
      "fill": "vertical",
      "colour": "auto",
      "bold": true,
@@ -10368,6 +10393,106 @@
    ],
    "bare": true,
    "size": 34
+  },
+  "ca911c28ab": {
+   "type": "bubble",
+   "body": "Bouncing Sickle: throw 3 bouncing sickles. Several hits on one target knock their weapon away."
+  },
+  "8ad8d8ac9a": {
+   "type": "bubble",
+   "body": "Flying Sickle: goes through units. Press again to recall it for a second hit and knockback."
+  },
+  "29b1facacc": {
+   "type": "bubble",
+   "body": "Turn invisible and move faster. Radar can't detect you."
+  },
+  "c8861d8a70": {
+   "type": "bubble",
+   "body": "Hatch: place an egg that hatches a clone to chase targets."
+  },
+  "916fe664fb": {
+   "type": "bubble",
+   "body": "Summon mutants to share your damage. Mutants in the area take less damage and heal."
+  },
+  "69d72ae597": {
+   "type": "bubble",
+   "body": "Drain: drain life from all targets in range and turn it into your shield."
+  },
+  "50fb8d8461": {
+   "type": "bubble",
+   "body": "Flesh Cannon: summon a cannon that fires mutants."
+  },
+  "2579fbfce8": {
+   "type": "bubble",
+   "body": "Tap to release the demon box at once, or hold to aim it. The box traps targets."
+  },
+  "b03c7856f9": {
+   "type": "bubble",
+   "body": "Bio Orb: throw it to slow and silence humans in an area."
+  },
+  "f2897283bb": {
+   "type": "bubble",
+   "body": "Mind Switch: move into the chosen egg."
+  },
+  "f006cc41a7": {
+   "type": "bubble",
+   "body": "Mind Switch: move your mind into the chosen egg."
+  },
+  "9b2f6968bc": {
+   "type": "bubble",
+   "body": "Stomp: send a shockwave that launches targets into the air."
+  },
+  "b7b1e01819": {
+   "type": "bubble",
+   "body": "Curse Whip: bind a target and drag them to you."
+  },
+  "cc2d8e540f": {
+   "type": "bubble",
+   "body": "Curse Orb: fire an orb that passes through walls and knocks targets back."
+  },
+  "eb701cc7e4": {
+   "type": "bubble",
+   "body": "Liquefy: pass through units, take less damage"
+  },
+  "108b0ad3c9": {
+   "type": "bubble",
+   "body": "Leap Strike: dash and climb walls"
+  },
+  "73944d37ba": {
+   "type": "bubble",
+   "body": "Entangle: a human you hit can't shoot for a while."
+  },
+  "53a7a52ef3": {
+   "type": "bubble",
+   "body": "First press: speed up. Second press: dash forward and can't be staggered."
+  },
+  "7410ec5dc5": {
+   "type": "bubble",
+   "body": "Block: stop mutant attacks. A good block boosts your next hit."
+  },
+  "e2db5ae889": {
+   "type": "bubble",
+   "body": "Unyielding: push nearby mutants away and become immune to control."
+  },
+  "a4aa8b1ecd": {
+   "type": "bubble",
+   "body": "Spirit Wave: fire a straight beam."
+  },
+  "c5ef3f3f61": {
+   "type": "bubble",
+   "body": "Spirit Slash: fire an X-shaped blade that damages and knocks back."
+  },
+  "6d33839306": {
+   "type": "bubble",
+   "body": "Shield: take less damage and move faster"
+  },
+  "e1cd5c4b29": {
+   "type": "bubble",
+   "body": "Stealth: stay invisible so you're hard to spot"
+  },
+  "e80c1923d9": {
+   "type": "bubble",
+   "body": "Mind Switch: press 1, 2 or 3 to pick a target, then left-click to confirm."
   }
  }
 }

@@ -39,6 +39,9 @@ Those are listed apart, under "code" in overrides/script-strings.json, and repla
 compressed case: token 0x34 + UTF-16 becomes 0x1F + ASCII + zero, padded with 0x0B (EX_Nothing), so
 the bytecode keeps its size and every jump offset.
 
+A compressed package can hold a string default too, e.g. Engine.u's "screenshot saved" notice. Those are
+listed under "defaults" and replaced like the uncompressed ones, by an ANSI FString of the same byte size.
+
 A constant that opens a string join, such as the Depot item cards' kit badge in TGameGfxUI.u
 
     "[背包" $ string(N) $ "]"      (shown as [背包1], centred on the badge)
@@ -204,15 +207,18 @@ def patch_plain(data, table_, code=None):
     return bytes(out), counts
 
 
-def patch(data, table_, code=None, wrapped=None):
+def patch(data, table_, code=None, wrapped=None, defaults=None):
     """table_: {Chinese source: English}.  -> (new bytes, {source: count replaced}).
 
     code: bytecode constants of an uncompressed package (in a compressed one table_ already holds them).
     wrapped: {Chinese source: {"english", "close", "close_english"}}, constants that open a string join
-    in a compressed package (see the module notes)."""
+    in a compressed package (see the module notes).
+    defaults: {Chinese source: English}, serialized string defaults of a compressed package."""
     if not compressed(data):
         if wrapped:
             raise Unsupported("wrapped constants are listed only for compressed packages")
+        if defaults:
+            raise Unsupported("an uncompressed package lists its string defaults with its other strings")
         return patch_plain(data, table_, code)
     if code:
         raise Unsupported("code constants are listed only for uncompressed packages")
@@ -250,6 +256,14 @@ def patch(data, table_, code=None, wrapped=None):
             plain[at:end] = new
             n += 1
             at = plain.find(head, at + len(new))
+        counts[source] = n
+    for source, english in (defaults or {}).items():
+        old, new = encode_fstring(source, english)
+        n, at = 0, plain.find(old)
+        while at >= 0:
+            plain[at:at + len(old)] = new
+            n += 1
+            at = plain.find(old, at + len(new))
         counts[source] = n
     if plain == original:
         return bytes(data), counts
@@ -298,6 +312,11 @@ def wrapped_for(rel, root=None):
     return strings_for(rel, root, "wrapped")
 
 
+def defaults_for(rel, root=None):
+    """String defaults of a compressed package ("defaults" in script-strings.json)."""
+    return strings_for(rel, root, "defaults")
+
+
 def install(game, version, backup_root, apply=True):
     """Patch the script packages listed in versions/<v>/script-manifest.json (backed up, undone by uninstall)."""
     import loading_install
@@ -306,12 +325,12 @@ def install(game, version, backup_root, apply=True):
     manifest = tr.ROOT / "versions" / version / "script-manifest.json"
 
     def build(rel, raw):
-        table, code, wrapped = strings_for(rel), code_for(rel), wrapped_for(rel)
-        new, counts = patch(raw, table, code, wrapped)
+        table, code, wrapped, defaults = strings_for(rel), code_for(rel), wrapped_for(rel), defaults_for(rel)
+        new, counts = patch(raw, table, code, wrapped, defaults)
         missing = [s for s, n in counts.items() if n == 0]
         if missing:
             raise Unsupported("not found in %s: %s" % (rel, ", ".join(missing)))
-        return new, sorted({**table, **code, **{s: r["english"] for s, r in wrapped.items()}})
+        return new, sorted({**table, **code, **defaults, **{s: r["english"] for s, r in wrapped.items()}})
 
     return loading_install.install(game, version, backup_root, apply=apply, builder=build,
                                    check_fonts=False, manifest_file=manifest)

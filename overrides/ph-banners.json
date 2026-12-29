@@ -1,5 +1,5 @@
 {
- "about": "Success and fail banners made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it. animations: particle systems that are played as PH plays them; materials: PH material -> ours with the same blend mode; pictures: our texture -> the PH picture put in it.",
+ "about": "Success and fail banners and mutant mode pictures made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it. animations: particle systems that are played as PH plays them; materials: PH material -> ours with the same blend mode; pictures: our texture -> the PH picture put in it.",
  "sources": {
   "failed": {
    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
@@ -80,6 +80,106 @@
    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
    "name": "Textures.T_GameOver_Failure_020",
    "key": "e6d13ae979"
+  },
+  "dead": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "TabScore.TabScore_Dead",
+   "key": "62902f0412"
+  },
+  "camp-human": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.CampHuman",
+   "key": "52e5b53115"
+  },
+  "camp-hero": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.CampHumanHero",
+   "key": "f6bbe8243f"
+  },
+  "camp-mutant": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.CampZombie",
+   "key": "a07444331b"
+  },
+  "hero-active": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.HeroActive",
+   "key": "7c0c7fe593"
+  },
+  "hero-inactive": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.HeroInActive",
+   "key": "369b1f7421"
+  },
+  "hero-weapons": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.HeroSelectWeaponBEx",
+   "key": "b0d4c9fbe8"
+  },
+  "hero-weapons-2": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.HeroSelectWeaponBEx02",
+   "key": "53b5e50414"
+  },
+  "hero-selected": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.HeroWeapSelected",
+   "key": "2aaeb23361"
+  },
+  "tag-hero": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.HumanHero",
+   "key": "125006451f"
+  },
+  "mark-hero": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.HumanHeroBB",
+   "key": "8a4e47dfc7"
+  },
+  "tag-infected": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.infection",
+   "key": "cbb6c750af"
+  },
+  "tag-overload": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.Terminator",
+   "key": "0c1d806603"
+  },
+  "tag-queen": {
+   "package": "CookedPC/Bio/BioHUD.upk",
+   "name": "Textures.ZombieQueen",
+   "key": "c90f3ed417"
+  },
+  "tip-rampage": {
+   "package": "CookedPC/Bio/BioZombieHUD.upk",
+   "name": "Zombie.baozouSkill",
+   "key": "5216902371"
+  },
+  "tip-blackhole": {
+   "package": "CookedPC/Bio/BioZombieHUD.upk",
+   "name": "Zombie.BlackHole",
+   "key": "6d39d3515c"
+  },
+  "tip-choose": {
+   "package": "CookedPC/Bio/BioZombieHUD.upk",
+   "name": "Zombie.BToSelect",
+   "key": "26d9bad6b3"
+  },
+  "not-bought": {
+   "package": "CookedPC/Bio/BioZombieHUD.upk",
+   "name": "Zombie.InvisibleZombieOwner",
+   "key": "20828336c3"
+  },
+  "mark-overload": {
+   "package": "CookedPC/Bio/BioZombieHUD.upk",
+   "name": "Zombie.ZombieMatrixIcon",
+   "key": "30167d1087"
+  },
+  "mark-queen": {
+   "package": "CookedPC/Bio/BioZombieHUD.upk",
+   "name": "Zombie.ZombieQueenIcon",
+   "key": "431ddea019"
   }
  },
  "packages": {
@@ -185,6 +285,94 @@
    "Textures.T_Rwslliudong": {
     "source": "success",
     "style": "white"
+   }
+  },
+  "CookedPC/Bio/BioHUD.upk": {
+   "TabScore.TabScore_Dead": {
+    "source": "dead",
+    "copy": true
+   },
+   "Textures.CampHuman": {
+    "source": "camp-human",
+    "copy": true
+   },
+   "Textures.CampHumanHero": {
+    "source": "camp-hero",
+    "copy": true
+   },
+   "Textures.CampZombie": {
+    "source": "camp-mutant",
+    "copy": true
+   },
+   "Textures.HeroActive": {
+    "source": "hero-active",
+    "copy": true
+   },
+   "Textures.HeroInActive": {
+    "source": "hero-inactive",
+    "copy": true
+   },
+   "Textures.HeroSelectWeaponBEx": {
+    "source": "hero-weapons",
+    "copy": true
+   },
+   "Textures.HeroSelectWeaponBEx02": {
+    "source": "hero-weapons-2",
+    "copy": true
+   },
+   "Textures.HeroWeapSelected": {
+    "source": "hero-selected",
+    "copy": true
+   },
+   "Textures.HumanHero": {
+    "source": "tag-hero",
+    "copy": true
+   },
+   "Textures.HumanHeroBB": {
+    "source": "mark-hero",
+    "copy": true
+   },
+   "Textures.infection": {
+    "source": "tag-infected",
+    "copy": true
+   },
+   "Textures.Terminator": {
+    "source": "tag-overload",
+    "copy": true
+   },
+   "Textures.ZombieQueen": {
+    "source": "tag-queen",
+    "copy": true
+   }
+  },
+  "CookedPC/Bio/BioZombieHUD.upk": {
+   "Zombie.baozouSkill": {
+    "source": "tip-rampage",
+    "copy": true
+   },
+   "Zombie.BlackHole": {
+    "source": "tip-blackhole",
+    "copy": true
+   },
+   "Zombie.BToSelect": {
+    "source": "tip-choose",
+    "copy": true
+   },
+   "Zombie.InvisibleZombieOwner": {
+    "source": "not-bought",
+    "copy": true
+   },
+   "Zombie.ZombieMatrixIcon": {
+    "source": "mark-overload",
+    "copy": true
+   },
+   "Zombie.ZombieQueenIcon": {
+    "source": "mark-queen",
+    "copy": true
+   },
+   ".baozouSkill": {
+    "source": "tip-rampage",
+    "copy": true
    }
   }
  },
