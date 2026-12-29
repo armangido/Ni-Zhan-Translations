@@ -119,6 +119,8 @@ def bubble(image, spec):
         raise ValueError("empty picture")
     right = plate[2]
     top, bottom = 3, h - (14 if h > 40 else 10)        # the tail hangs below the plate
+    if plate[3] - words[3] <= 2:                       # lettering on nothing: there is no plate to keep
+        bottom = plate[3]
     end = min(max(right - 9, words[2] + 2), w - 3)     # past the text, short of the slanted corner
     left = max(words[0] - 3, 1)
     rows = [[image.getpixel((x, y)) for x in range(left, end)] for y in range(top, bottom)]
