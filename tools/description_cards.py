@@ -105,8 +105,9 @@ def monster(image, spec):
 
 
 def bubble(image, spec):
-    """Take the lettering off the bubble (each row becomes the row's own plate colour), stretch a narrow bubble
-    to the whole picture by repeating one clean column near its right end, and wrap the English inside it."""
+    """Take the lettering off the bubble (rows with lettering are blended from the clean plate rows above and
+    below), stretch a narrow bubble to the whole picture by repeating one clean column near its right end, and
+    wrap the English inside it."""
     from PIL import Image
 
     w, h = image.size
@@ -119,10 +120,22 @@ def bubble(image, spec):
     top, bottom = 3, h - (14 if h > 40 else 10)        # the tail hangs below the plate
     end = min(max(right - 9, words[2] + 2), w - 3)     # past the text, short of the slanted corner
     left = max(words[0] - 3, 1)
-    for y in range(top, bottom):
-        row = [image.getpixel((x, y)) for x in range(left, end)]
-        row.sort(key=lambda p: (p[3], sum(p[:3])))
-        image.paste(row[len(row) // 10], (left, y, end, y + 1))
+    rows = [[image.getpixel((x, y)) for x in range(left, end)] for y in range(top, bottom)]
+    lit = [max(p[3] * sum(p[:3]) for p in row) for row in rows]
+    limit = max(min(lit) * 2, 6000)
+    clean = [i for i, value in enumerate(lit) if value <= limit]
+    plain = {i: sorted(rows[i], key=lambda p: (p[3], sum(p[:3])))[len(rows[i]) // 2] for i in clean}
+    if not clean:                                      # no clean row at all: each row's own darkest pixels
+        plain = {i: sorted(row, key=lambda p: (p[3], sum(p[:3])))[len(row) // 10] for i, row in enumerate(rows)}
+    for i in range(len(rows)):
+        if i in clean:
+            continue
+        above = max((j for j in plain if j <= i), default=None)
+        below = min((j for j in plain if j >= i), default=None)
+        a, b = plain[above if above is not None else below], plain[below if below is not None else above]
+        k = 0 if above is None or below is None or above == below else (i - above) / (below - above)
+        colour = tuple(round(p + (q - p) * k) for p, q in zip(a, b))
+        image.paste(colour, (left, top + i, end, top + i + 1))
     extra = w - 5 - right
     if extra > 8:
         cut = right - 30
