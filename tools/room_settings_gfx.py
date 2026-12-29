@@ -23,6 +23,7 @@ import struct
 
 import channel_list_gfx as cl
 import create_room_gfx as cr
+import gfx_writer as gfx
 import upk_protected
 
 PATHS = ("CookedPC/UI/TGUI_Movies_NewUI.upk",)
@@ -62,6 +63,30 @@ def member_prefix(labels, obj="_Obj", field="BtnLabel"):
 
 
 TALENT_TAB = {"天赋": "Talent"}
+# The tab's four state text fields are 43 px wide, sized for two Chinese characters; "Talent" needs
+# more, so each grows 5 px on both sides (still inside the 66 px tab) and stays centred.
+TAB_RECT = [-40, 820, -40, 374]     # twips
+TAB_GROW = 100
+TAB_TEXTS = ("天赋\0".encode(), b"Talents\0")   # before and after the glossary pass
+TAB_FIELDS = 4
+
+
+def widen_talent_tab(movie, fields=TAB_FIELDS):
+    at = gfx._rect_end(movie, 8) + 4
+    out, found = bytearray(movie[:at]), 0
+    for code, hdr, start, end, long_form in gfx.split_tags(movie, at, len(movie)):
+        payload = movie[start:end]
+        if code == 37 and payload.endswith(TAB_TEXTS) and gfx.read_rect(payload, 2)[0] == TAB_RECT:
+            rect = [TAB_RECT[0] - TAB_GROW, TAB_RECT[1] + TAB_GROW] + TAB_RECT[2:]
+            payload = payload[:2] + gfx.rect_bytes(rect) + payload[gfx.read_rect(payload, 2)[1]:]
+            out += gfx.tag_bytes(code, payload, long_form)
+            found += 1
+        else:
+            out += movie[hdr:end]
+    if found != fields:
+        raise ValueError("expected %d v155 talent tab text fields, found %d" % (fields, found))
+    struct.pack_into("<I", out, 4, len(out))
+    return bytes(out)
 
 
 def labels(kind):
@@ -137,7 +162,7 @@ def patch_package(raw, setters=None):
     if len(candidates) != 1:
         raise ValueError("expected one v155 room settings movie")
     export, payload, length, start, count = candidates[0]
-    updated = patch_movie(payload[start:start + count], setters)
+    updated = widen_talent_tab(patch_movie(payload[start:start + count], setters))
     value = struct.pack("<iii", len(updated) + 4, 0, len(updated))
     data = payload[:length] + value + updated + payload[start + count:]
     output = upk_protected.rebuild(raw, {export: data})

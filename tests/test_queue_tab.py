@@ -168,6 +168,20 @@ class RoomSettingsTests(unittest.TestCase):
         jump = prefix.index(b"\x9d\x02\x00")
         self.assertEqual(struct.unpack_from("<h", prefix, jump + 3)[0], len(prefix) - jump - 5)
 
+    def test_talent_tab_text_fields_grow_evenly(self):
+        writer = rooms.gfx
+        field = struct.pack("<H", 9) + writer.rect_bytes(rooms.TAB_RECT) + b"\x00\x00Talents\0"
+        other = struct.pack("<H", 10) + writer.rect_bytes([-40, 900, -40, 374]) + b"\x00\x00Talents\0"
+        body = b"\x00" + struct.pack("<HH", 0x1800, 1) + tag(37, field) + tag(37, other) + b"\0\0"
+        data = b"GFX\x08" + struct.pack("<I", 8 + len(body)) + body
+        new = rooms.widen_talent_tab(data, fields=1)
+        payloads = [p for _path, c, p in gfx_readonly.nested_tags(new) if c == 37]
+        self.assertEqual(writer.read_rect(payloads[0], 2)[0], [-140, 920, -40, 374])
+        self.assertEqual(payloads[1], other)
+        self.assertEqual(struct.unpack_from("<I", new, 4)[0], len(new))
+        with self.assertRaises(ValueError):
+            rooms.widen_talent_tab(new, fields=1)
+
     def test_argument_prefix_rewrites_register_one(self):
         prefix = rooms.argument_prefix({"躲猫猫": "Hide and Seek"})
         self.assertIn("躲猫猫".encode() + b"\0\0Hide and Seek\0", prefix)
