@@ -182,6 +182,9 @@ def paint(image, caption):
         boxes = paint(flipped, {k: v for k, v in caption.items() if k != "mirror"})
         image.paste(flipped.transpose(Image.FLIP_LEFT_RIGHT))
         return [(width - r, t, width - l, b) for l, t, r, b in boxes]
+    if caption.get("game_face"):  # square, heavy lettering like the Chinese instead of Arial
+        with game_face():
+            return paint(image, {k: v for k, v in caption.items() if k != "game_face"})
     if "title" in caption:
         return _title(image, caption)
     w, h = image.size
