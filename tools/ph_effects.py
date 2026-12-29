@@ -387,3 +387,32 @@ def plays_as_ph(data, ph_data, system_name, spec):
     ours = describe(data, system_name, only={e for e in emitters(new, new.system(system_name))
                                              if "drop" not in spec or material_of(new, e) in drawn})
     return ours == theirs
+
+
+def set_lifetime(data, system_name, materials, seconds):
+    """-> the package with the emitters drawing these materials (brought over, so nothing else shares their
+    modules) gone after `seconds`.  Same size: only numbers change."""
+    source, out = Source(data), bytearray(data)
+    changed = 0
+    for emitter in emitters(source, source.system(system_name)):
+        if material_of(source, emitter) not in materials:
+            continue
+        for module in _reach(source, [emitter], source.system(system_name)):
+            if source.class_of(module) != "ParticleModuleLifetime":
+                continue
+            base = source.pkg.exports[module - 1]["offset"]
+            buf = source.payload(module)
+            _kind, at, _size = properties(source, module)["Lifetime"]
+            _end, found = tags(buf, at, source.pkg.names, lambda offset: None)
+            inner = {key: (value, size) for key, _k, value, size in found}
+            table, size = inner["LookupTable"]
+            for n in range((size - 4) // 4):
+                struct.pack_into("<f", out, base + table + 4 + 4 * n, seconds)
+            curve = struct.unpack_from("<i", buf, inner["Distribution"][0])[0]
+            constant = properties(source, curve).get("Constant")
+            if constant:
+                struct.pack_into("<f", out, source.pkg.exports[curve - 1]["offset"] + constant[1], seconds)
+            changed += 1
+    if not changed:
+        raise ValueError("no lifetime to set")
+    return bytes(out)

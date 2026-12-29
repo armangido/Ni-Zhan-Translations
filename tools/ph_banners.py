@@ -295,6 +295,9 @@ def animate(data, ph_data, system, spec, base):
     new = ph_effects.copy_systems(new, ph_data, {system: spec})
     if not ph_effects.plays_as_ph(new, ph_data, system, spec):
         raise ValueError("it did not read back as Assault Fire PH's")
+    if "lifetime" in spec:          # a screen PH does not have: the words leave when the grade lands, as before
+        drawn = {spec["materials"].get(name, name) for name in spec["bring"]}
+        new = ph_effects.set_lifetime(new, system, drawn, spec["lifetime"])
     return new
 
 
