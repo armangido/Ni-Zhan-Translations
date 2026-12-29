@@ -246,7 +246,8 @@
    "Textures.T_GameOver_Win_005",
    "Textures.T_GameOver_Draw_001",
    "Textures.T_GameOver_Draw_002",
-   "Textures.T_GameOver_Draw_009"
+   "Textures.T_GameOver_Draw_009",
+   "Textures.2"
   ],
   "CookedPC/Effects/HudEffect/HUD_Effects_3.upk": [
    "Textures.T_GameOver_Victory_TaskVictory"
@@ -10995,6 +10996,10 @@
   "5ccd6cf65a": {
    "type": "bubble",
    "body": "Press B to choose mutation races"
+  },
+  "9659773902": {
+   "type": "hint",
+   "text": "Use a Revive Coin to retry this mission!"
   }
  }
 }

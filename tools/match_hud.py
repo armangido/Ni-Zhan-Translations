@@ -98,6 +98,60 @@ def _clear(image, box):
             px[x, y] = tuple(round((p * (span - k) + q * k) / span) for p, q in zip(left, right))
 
 
+def _plate(image, spec):
+    """Rebuild a shaded plate under lettering from the picture itself, when its left and right sides differ
+    from its middle (the repair marker: a see-through patch behind the words).  "across" gives a clean column
+    on each side and one in the middle; "rows" have no lettering and show how the shading runs across.
+    Blending only the two sides, as _clear does, would lose the middle and drag in the frame."""
+    left, right, mid = spec["across"]
+    l, t, r, b = spec["box"]
+    old = image.copy().load()
+    new = image.load()
+
+    def side(x, y, c):
+        k = (x - left) / (right - left)
+        return old[left, y][c] * (1 - k) + old[right, y][c] * k
+
+    for c in range(4):
+        rise = [old[mid, y][c] - side(mid, y, c) for y in spec["rows"]]
+        den = sum(d * d for d in rise)
+        for x in range(l, r):
+            num = sum((old[x, y][c] - side(x, y, c)) * d for y, d in zip(spec["rows"], rise))
+            share = max(0.0, min(1.0, num / den)) if den else 0.0
+            for y in range(t, b):
+                value = side(x, y, c) + share * (old[mid, y][c] - side(mid, y, c))
+                pixel = list(new[x, y])
+                pixel[c] = max(0, min(255, round(value)))
+                new[x, y] = tuple(pixel)
+
+
+def _soften(image, spec):
+    """Even out the colour of a triangle's face, so no box shows behind the words.  Over "rows", from the
+    frame on the left ("edge" is how far in it starts, moving "slope" per row below row "bend", where the
+    slanting frame gets close) to the same on the right, each colour becomes the smooth blend of the pixels around that area.  Alpha is left alone.
+    -> the box holding the area."""
+    w = image.width
+    top, bottom = spec["rows"]
+    px = image.load()
+    area = []
+    for y in range(top, bottom):
+        inset = round(spec["edge"] + spec["slope"] * max(0, y - spec.get("bend", top)))
+        area += [(x, y) for x in range(inset + 1, w - 1 - inset)]
+    around = {p: ((p[0] - 1, p[1]), (p[0] + 1, p[1]), (p[0], p[1] - 1), (p[0], p[1] + 1)) for p in area}
+    for c in range(3):
+        value = {q: px[q][c] for p in area for q in around[p]}
+        value.update((p, px[p][c]) for p in area)
+        for _ in range(300):
+            for p in area:
+                value[p] += 1.8 * (sum(value[q] for q in around[p]) / 4 - value[p])
+        for p in area:
+            pixel = list(px[p])
+            pixel[c] = max(0, min(255, round(value[p])))
+            px[p] = tuple(pixel)
+    left = min(x for x, _ in area)
+    return left, top, w - left, bottom
+
+
 def fit(spans, size, width, bold=False):
     """Largest font, from `size` down to 10 px, at which the coloured spans fit `width`."""
     for s in range(size, 9, -1):
@@ -176,6 +230,15 @@ def paint(image, caption):
     """Apply one caption to the RGBA image; returns the boxes that changed."""
     from PIL import Image, ImageDraw, ImageFilter
 
+    if caption.get("mirror"):  # stored back to front because the game draws it flipped: paint it the right way round
+        width = image.width
+        flipped = image.transpose(Image.FLIP_LEFT_RIGHT)
+        boxes = paint(flipped, {k: v for k, v in caption.items() if k != "mirror"})
+        image.paste(flipped.transpose(Image.FLIP_LEFT_RIGHT))
+        return [(width - r, t, width - l, b) for l, t, r, b in boxes]
+    if caption.get("game_face"):  # square, heavy lettering like the Chinese instead of Arial
+        with game_face():
+            return paint(image, {k: v for k, v in caption.items() if k != "game_face"})
     if "title" in caption:
         return _title(image, caption)
     w, h = image.size
@@ -193,6 +256,11 @@ def paint(image, caption):
             image.paste(tuple(caption["fill"]), (l, t, r, b))
         else:
             _clear(image, (l, t, r, b))
+    if "plate" in caption:
+        _plate(image, caption["plate"])
+        boxes.append(tuple(caption["plate"]["box"]))
+    if "soften" in caption:
+        boxes.append(_soften(image, caption["soften"]))
     spans = caption["spans"]
     f = fit(spans, caption["size"], caption["max"], caption.get("bold", False))
     length = sum(f.getlength(text) for text, _ in spans)

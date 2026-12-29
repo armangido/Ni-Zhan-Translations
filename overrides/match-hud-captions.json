@@ -5604,6 +5604,7 @@
    "captions": [
     {
      "source": "加子弹",
+     "game_face": true,
      "title": "Ammo"
     }
    ]
@@ -5616,6 +5617,7 @@
    "captions": [
     {
      "source": "加血",
+     "game_face": true,
      "title": "Health"
     }
    ]
@@ -5628,6 +5630,7 @@
    "captions": [
     {
      "source": "开机关",
+     "game_face": true,
      "title": "Switch"
     }
    ]
@@ -5640,7 +5643,8 @@
    "captions": [
     {
      "source": "商店",
-     "title": "Shop"
+     "game_face": true,
+     "title": "Shop", "mirror": true
     }
    ]
   },
@@ -6609,15 +6613,20 @@
    ],
    "captions": [
     {
+     "game_face": true,
      "source": "維修",
-     "erase": [
-      [
-       36,
-       19,
-       93,
-       54
-      ]
-     ],
+     "erase": [],
+     "plate": {
+      "box": [37, 24, 91, 51],
+      "across": [36, 91, 64],
+      "rows": [19, 20, 21, 22, 52, 53]
+     },
+     "soften": {
+      "rows": [24, 52],
+      "edge": 29,
+      "slope": 0.57,
+      "bend": 40
+     },
      "spans": [
       [
        "FIX",

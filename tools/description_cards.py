@@ -12,6 +12,7 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   caption  an in-match prompt in its own shape, with a gap where the game draws a key
   notice   a two-line prompt behind a "!" mark, which is kept
   badge    a player title or other lettering on an emblem (tools/badges.py)
+  hint     a line of advice on nothing, in the game-like face
   bubble   a mutant or hero skill description on its speech bubble, which is widened to make room for the English
   pickcard the strip under a mutant's picture on the choose-a-mutant screen: its name and its skill
   tag      a small name tag beside a player: heavy letters with a dark edge, in the old tag's footprint
@@ -640,8 +641,26 @@ def stamp(image, spec):
     image.alpha_composite(part, (cx - part.width // 2, cy - part.height // 2))
 
 
+def hint(image, spec):
+    """One line of advice with no backdrop, in the game-like face, where the Chinese line was."""
+    from PIL import Image, ImageDraw
+    box = image.getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox()
+    if not box:
+        raise ValueError("empty picture")
+    width, height = box[2] - box[0], box[3] - box[1]
+    with match_hud.game_face():
+        for size in range(48, 9, -1):
+            font = match_hud.font(size, True)
+            l, t, r, b = font.getbbox(spec["text"], stroke_width=2)
+            if r - l <= width and b - t <= height:
+                break
+    image.paste(Image.new("RGBA", image.size, (0, 0, 0, 0)))
+    ImageDraw.Draw(image).text(((box[0] + box[2]) // 2, (box[1] + box[3]) // 2), spec["text"], font=font,
+                               fill=(255, 255, 255, 255), anchor="mm", stroke_width=2, stroke_fill=(12, 12, 14, 255))
+
+
 KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
-         "word": word, "stamp": stamp, "caption": caption,
+         "word": word, "hint": hint, "stamp": stamp, "caption": caption,
          "notice": notice, "badge": badges.paint, "bubble": bubble, "pickcard": pickcard, "tag": tag,
          "seal": seal, "sign": sign}
 

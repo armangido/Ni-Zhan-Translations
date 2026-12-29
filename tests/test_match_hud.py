@@ -24,7 +24,8 @@ class MatchHudDataTests(unittest.TestCase):
                         continue
                     text = "".join(t for t, _ in caption["spans"])
                     self.assertTrue(text and text.isascii(), (rel, name, text))
-                    for l, t, r, b in caption["erase"] + ([caption["icon"]] if "icon" in caption else []):
+                    for l, t, r, b in (caption["erase"] + ([caption["icon"]] if "icon" in caption else [])
+                                       + ([caption["plate"]["box"]] if "plate" in caption else [])):
                         self.assertTrue(0 < l < r < w and 0 <= t < b <= h, (rel, name, caption["source"]))
 
     def test_screenshot_panel_is_covered(self):
@@ -55,6 +56,40 @@ class MatchHudPaintTests(unittest.TestCase):
                 _image, boxes = match_hud.repaint(bytes(w * h * 4), w, h, spec["captions"])
                 for l, t, r, b in boxes:
                     self.assertTrue(0 <= l < r <= w and 0 <= t < b <= h)
+
+    def test_a_mirrored_caption_is_the_same_picture_back_to_front(self):
+        spec = match_hud.table()["CookedPC/PVE/IFHUD.upk"]["Textures.T_VFX_HUD_Store"]
+        caption, (w, h) = spec["captions"][0], spec["size"]
+        self.assertTrue(caption["mirror"])  # the original Chinese in this picture is stored back to front
+        plain = {k: v for k, v in caption.items() if k != "mirror"}
+        # lettering off centre, so that a box left unmirrored would miss it
+        old = Image.new("RGBA", (w, h))
+        old.paste((255, 255, 255, 255), (20, 16, 80, 48))
+        upright, _ = match_hud.repaint(old.transpose(Image.FLIP_LEFT_RIGHT).tobytes(), w, h, [plain])
+        mirrored, boxes = match_hud.repaint(old.tobytes(), w, h, [caption])
+        self.assertEqual(mirrored.tobytes(), upright.transpose(Image.FLIP_LEFT_RIGHT).tobytes())
+        ink = mirrored.getbbox()
+        self.assertTrue(any(l <= ink[0] and t <= ink[1] and r >= ink[2] and b >= ink[3] for l, t, r, b in boxes))
+
+    def test_a_plate_is_rebuilt_with_its_shaded_middle(self):
+        def picture(x, y):  # sides shaded by row, a darker see-through patch in the middle of each row
+            dip = max(0, 20 - abs(x - 32)) * (y + 8) / 40
+            return (round(100 + y - dip), 60, 0, round(250 - 3 * dip))
+
+        clean = Image.new("RGBA", (64, 32))
+        clean.putdata([picture(x, y) for y in range(32) for x in range(64)])
+        lettered = clean.copy()
+        lettered.paste((255, 255, 255, 255), (16, 10, 30, 22))
+        match_hud._plate(lettered, {"box": [13, 8, 52, 24], "across": [12, 52, 32], "rows": [4, 5, 26, 27]})
+        worst = max(abs(a - b) for a, b in zip(lettered.tobytes(), clean.tobytes()))
+        self.assertLessEqual(worst, 3)
+
+    def test_a_box_on_a_sign_face_is_smoothed_away(self):
+        face = Image.new("RGBA", (64, 40), (100, 60, 0, 255))
+        face.paste((160, 100, 0, 200), (20, 10, 44, 30))
+        left, top, right, bottom = match_hud._soften(face, {"rows": [8, 32], "edge": 8, "slope": 0.5})
+        self.assertEqual({p[:3] for p in face.crop((left, top, right, bottom)).getdata()}, {(100, 60, 0)})
+        self.assertEqual(face.getpixel((32, 20))[3], 200)  # the see-through patch stays
 
     def test_a_caption_that_cannot_fit_is_refused(self):
         with self.assertRaises(ValueError):
