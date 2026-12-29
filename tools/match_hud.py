@@ -98,6 +98,33 @@ def _clear(image, box):
             px[x, y] = tuple(round((p * (span - k) + q * k) / span) for p, q in zip(left, right))
 
 
+def _plate(image, spec):
+    """Rebuild a shaded plate under lettering from the picture itself, when its left and right sides differ
+    from its middle (the repair marker: a see-through patch behind the words).  "across" gives a clean column
+    on each side and one in the middle; "rows" have no lettering and show how the shading runs across.
+    Blending only the two sides, as _clear does, would lose the middle and drag in the frame."""
+    left, right, mid = spec["across"]
+    l, t, r, b = spec["box"]
+    old = image.copy().load()
+    new = image.load()
+
+    def side(x, y, c):
+        k = (x - left) / (right - left)
+        return old[left, y][c] * (1 - k) + old[right, y][c] * k
+
+    for c in range(4):
+        rise = [old[mid, y][c] - side(mid, y, c) for y in spec["rows"]]
+        den = sum(d * d for d in rise)
+        for x in range(l, r):
+            num = sum((old[x, y][c] - side(x, y, c)) * d for y, d in zip(spec["rows"], rise))
+            share = max(0.0, min(1.0, num / den)) if den else 0.0
+            for y in range(t, b):
+                value = side(x, y, c) + share * (old[mid, y][c] - side(mid, y, c))
+                pixel = list(new[x, y])
+                pixel[c] = max(0, min(255, round(value)))
+                new[x, y] = tuple(pixel)
+
+
 def fit(spans, size, width, bold=False):
     """Largest font, from `size` down to 10 px, at which the coloured spans fit `width`."""
     for s in range(size, 9, -1):
@@ -202,6 +229,9 @@ def paint(image, caption):
             image.paste(tuple(caption["fill"]), (l, t, r, b))
         else:
             _clear(image, (l, t, r, b))
+    if "plate" in caption:
+        _plate(image, caption["plate"])
+        boxes.append(tuple(caption["plate"]["box"]))
     spans = caption["spans"]
     f = fit(spans, caption["size"], caption["max"], caption.get("bold", False))
     length = sum(f.getlength(text) for text, _ in spans)

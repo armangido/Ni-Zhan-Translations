@@ -24,7 +24,8 @@ class MatchHudDataTests(unittest.TestCase):
                         continue
                     text = "".join(t for t, _ in caption["spans"])
                     self.assertTrue(text and text.isascii(), (rel, name, text))
-                    for l, t, r, b in caption["erase"] + ([caption["icon"]] if "icon" in caption else []):
+                    for l, t, r, b in (caption["erase"] + ([caption["icon"]] if "icon" in caption else [])
+                                       + ([caption["plate"]["box"]] if "plate" in caption else [])):
                         self.assertTrue(0 < l < r < w and 0 <= t < b <= h, (rel, name, caption["source"]))
 
     def test_screenshot_panel_is_covered(self):
@@ -69,6 +70,19 @@ class MatchHudPaintTests(unittest.TestCase):
         self.assertEqual(mirrored.tobytes(), upright.transpose(Image.FLIP_LEFT_RIGHT).tobytes())
         ink = mirrored.getbbox()
         self.assertTrue(any(l <= ink[0] and t <= ink[1] and r >= ink[2] and b >= ink[3] for l, t, r, b in boxes))
+
+    def test_a_plate_is_rebuilt_with_its_shaded_middle(self):
+        def picture(x, y):  # sides shaded by row, a darker see-through patch in the middle of each row
+            dip = max(0, 20 - abs(x - 32)) * (y + 8) / 40
+            return (round(100 + y - dip), 60, 0, round(250 - 3 * dip))
+
+        clean = Image.new("RGBA", (64, 32))
+        clean.putdata([picture(x, y) for y in range(32) for x in range(64)])
+        lettered = clean.copy()
+        lettered.paste((255, 255, 255, 255), (16, 10, 30, 22))
+        match_hud._plate(lettered, {"box": [13, 8, 52, 24], "across": [12, 52, 32], "rows": [4, 5, 26, 27]})
+        worst = max(abs(a - b) for a, b in zip(lettered.tobytes(), clean.tobytes()))
+        self.assertLessEqual(worst, 3)
 
     def test_a_caption_that_cannot_fit_is_refused(self):
         with self.assertRaises(ValueError):
