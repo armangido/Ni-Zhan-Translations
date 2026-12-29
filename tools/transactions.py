@@ -142,8 +142,8 @@ def _logs(backup_root,tr):
 
 
 def our_files(root,refs,backup_root,tr):
-    """{rel: (current sha256, backed up original)} for the (rel, original sha256) pairs whose game file
-    holds an earlier install of ours.
+    """{rel: (current sha256, backed up original, remembered)} for the (rel, original sha256) pairs whose
+    game file holds an earlier install of ours. remembered: a batch that uninstall still acts on lists it.
 
     Every batch counts, also one marked uninstalled: a file can keep our text while its batch says it was
     undone (TGameGfxUI.u on a player's PC, 2026-12-29), and the installers then skipped it for ever as
@@ -160,7 +160,9 @@ def our_files(root,refs,backup_root,tr):
             if e["installed_sha256"]!=current or e["original_sha256"]!=original: continue
             saved=tr.safe_path(d/"original",rel)
             if saved.is_file() and tr.filehash(saved)==original:
-                out[rel]=(current,saved)
+                remembered=any(log.get("state") in ("installed","partial-uninstall") and rel in log["files"]
+                               for _stamp,_d,log in logs)
+                out[rel]=(current,saved,remembered)
                 break
     return out
 

@@ -255,10 +255,10 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
             log("  loading screens: %d / %d" % (n, len(todo)))
         result = next(results)
         kind = result[0]
-        current, saved = ours.get(rel, (None, None))
+        current, saved, remembered = ours.get(rel, (None, None, False))
         if saved is not None and kind in ("new", "same"):
             new = result[1] if kind == "new" else saved.read_bytes()
-            if tr.digest(new) == current:
+            if tr.digest(new) == current and remembered:       # else list it again, so uninstall restores it
                 summary["skipped"].append((rel, "already patched"))
                 continue
             items.append({"rel": rel, "state": "ours-previous", "data": new, "original_sha256": ref["sha256"],

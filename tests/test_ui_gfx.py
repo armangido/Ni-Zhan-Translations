@@ -282,9 +282,11 @@ class InstallTests(unittest.TestCase):
             log = self.tr.load(p)
             log['state'] = 'uninstalled'
             self.tr.save(p, log)
-        n, msgs = ui_install.install(self.game, 'vT', self.backup)     # same text: nothing to write
-        self.assertEqual((n, self.path.read_bytes()), (0, patched))
-        self.assertTrue(any('already patched' in m for m in msgs))
+        n, msgs = ui_install.install(self.game, 'vT', self.backup)     # same text, but listed again
+        self.assertEqual((n, self.path.read_bytes()), (1, patched))
+        import transactions
+        transactions.uninstall(self.game, self.backup, self.tr, apply=True)
+        self.assertEqual(self.path.read_bytes(), self.raw)
 
     def test_changed_game_file_is_skipped(self):
         self.path.write_bytes(self.raw + b'x')

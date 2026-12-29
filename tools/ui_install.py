@@ -334,10 +334,10 @@ def plan(game, version, backup_root, translate=None, log=print, progress=None):
             progress(n, len(todo), Path(rel).name)
         result = next(results)
         kind = result[0]
-        current, saved = ours.get(rel, (None, None))
+        current, saved, remembered = ours.get(rel, (None, None, False))
         if saved is not None and kind in ("new", "same"):
             new = result[1] if kind == "new" else saved.read_bytes()
-            if tr.digest(new) == current:
+            if tr.digest(new) == current and remembered:       # else list it again, so uninstall restores it
                 msgs.append("already patched: %s" % rel)
             else:
                 items.append({"rel": rel, "state": "ours-previous", "data": new, "original_sha256": ref["sha256"],
