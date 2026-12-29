@@ -27,7 +27,8 @@ class RawIniLinesTests(unittest.TestCase):
                 self.assertFalse(ini.HAN.search(it["english"]), it)
                 line = "[%s]\r\n%s=%s\r\n" % (it["section"], it["key"], it["source"])
                 # these lines are exactly the ones formats.ini cannot write
-                self.assertEqual([r for r in ini.records(line) if r.key == it["key"]], [], it)
+                self.assertEqual([r for r in ini.records(line)
+                                  if r.key == it["key"] and ini.valid(r.source, it["english"].strip('"'))], [], it)
 
     def test_broken_quote_story_line_is_replaced(self):
         out, n = raw_lines.replace(AD30, raw_lines.entries("Localization/CHT/TGAD30Game.cht", self.data))
@@ -57,6 +58,15 @@ class RawIniLinesTests(unittest.TestCase):
     def test_non_ascii_english_is_refused(self):
         with self.assertRaises(ValueError):
             raw_lines.replace("[S]\r\nK=x\r\n", [{"section": "S", "key": "K", "source": "x", "english": "é"}])
+
+    def test_screenshot_notice_from_the_localization_file_is_replaced(self):
+        # Engine.cht overrides Engine.u's default, so the notice showed Chinese with the package translated.
+        # Its doubled backslashes must survive the simple reader, so the English without them goes here.
+        text = ("[GameViewportClient]\r\n"
+                'ScreenShotTipString="游戏截屏已保存到【我的文档\\\\逆战\\\\截屏】里面"\r\n')
+        out, n = raw_lines.replace(text, raw_lines.entries("Localization/CHT/Engine.cht", self.data))
+        self.assertEqual(n, 1)
+        self.assertEqual(out, '[GameViewportClient]\r\nScreenShotTipString="Screenshot saved to your Documents folder"\r\n')
 
 
 if __name__ == "__main__":

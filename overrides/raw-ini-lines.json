@@ -1,6 +1,9 @@
 {
-  "about": "Whole-value English for localization lines the simple INI reader refuses (broken quotes in the game's own file, or values that start with ( or [). Applied by tools/formats/raw_lines.py only when file, section, key and the exact raw value match. source is the raw value after =, english the full raw value written instead (printable ASCII).",
+  "about": "Whole-value English for localization lines the simple INI reader refuses (broken quotes in the game's own file, values that start with ( or [, or escapes the English cannot keep). Applied by tools/formats/raw_lines.py only when file, section, key and the exact raw value match. source is the raw value after =, english the full raw value written instead (printable ASCII).",
   "files": {
+    "Localization/CHT/Engine.cht": [
+      {"section": "GameViewportClient", "key": "ScreenShotTipString", "source": "\"游戏截屏已保存到【我的文档\\\\逆战\\\\截屏】里面\"", "english": "\"Screenshot saved to your Documents folder\""}
+    ],
     "Localization/CHT/TGAD30Game.cht": [
       {
         "section": "TGAD30HUD_StoryTextTips",

@@ -5,6 +5,7 @@ so English is drawn onto them. overrides/match-hud-captions.json lists, per pack
 the captions: the boxes to clear and the coloured text to draw. Run by scoreboard_texture.install, so the
 packages share its manifest, backups and uninstall."""
 import contextlib
+import math
 import os
 from pathlib import Path
 
@@ -226,6 +227,106 @@ def _title(image, caption):
     return [area, drawn]
 
 
+def _lettering(text, cap, width, top, bottom, outline, shadow):
+    """Heavy condensed letters `cap` pixels high, narrowed when wider than `width`, filled from `top` down to
+    `bottom` inside a dark edge and a soft shadow (the game's own pop-up lettering) -> RGBA picture."""
+    from PIL import Image, ImageColor, ImageDraw, ImageFilter
+
+    scale = 4                                        # drawn large and scaled down, for clean edges
+    l, t, r, b = face("heavy", 100).getbbox("H")
+    f = face("heavy", round(100 * cap * scale / (b - t)))
+    edge, pad = outline * scale, (outline + shadow * 2) * scale
+    l, t, r, b = f.getbbox(text)
+    size = (r - l + 2 * pad, b - t + 2 * pad)
+    body, rim = Image.new("L", size, 0), Image.new("L", size, 0)
+    ImageDraw.Draw(body).text((pad - l, pad - t), text, font=f, fill=255)
+    ImageDraw.Draw(rim).text((pad - l, pad - t), text, font=f, fill=255, stroke_width=edge, stroke_fill=255)
+    out = Image.new("RGBA", size, (0, 0, 0, 0))
+    soft = rim.filter(ImageFilter.GaussianBlur(shadow * scale)).point(lambda v: min(255, v * 220 // 255))
+    out.putalpha(soft)
+    ink = Image.new("RGBA", size, (8, 6, 8, 0))
+    ink.putalpha(rim)
+    out.alpha_composite(ink)
+    first, last = body.getbbox()[1], body.getbbox()[3] - 1
+    ramp = Image.new("RGBA", size)
+    draw = ImageDraw.Draw(ramp)
+    a, z = ImageColor.getrgb(top), ImageColor.getrgb(bottom)
+    for y in range(size[1]):
+        k = min(max((y - first) / max(last - first, 1), 0), 1)
+        draw.line([(0, y), (size[0], y)], fill=tuple(round(p + (q - p) * k) for p, q in zip(a, z)) + (255,))
+    out.paste(ramp, (0, 0), body)
+    # `width` is for the letters; the edge and shadow come on top
+    letters = body.getbbox()
+    squeeze = min(1.0, width * scale / (letters[2] - letters[0]))
+    return out.resize((max(round(size[0] * squeeze / scale), 1), round(size[1] / scale)), Image.LANCZOS)
+
+
+def _place(image, picture, box):
+    """Put `picture` centred on `box`, cut at the texture's edges -> the box it covers."""
+    from PIL import Image
+
+    x = (box[0] + box[2] - picture.width) // 2
+    y = (box[1] + box[3] - picture.height) // 2
+    layer = Image.new("RGBA", image.size, (0, 0, 0, 0))
+    layer.paste(picture, (x, y))
+    image.alpha_composite(layer)
+    drawn = layer.getbbox()
+    if drawn is None:
+        raise ValueError("empty lettering")
+    return drawn
+
+
+def _radial_fill(image, box, centre, feather=4):
+    """Rebuild `box` of a round badge from its sides: each pixel takes what lies the same distance from the
+    centre just above and below the horizontal, left and right, where no lettering is."""
+    from PIL import Image, ImageDraw, ImageFilter
+
+    cx, cy = centre
+    w, h = image.size
+    px = image.copy().load()
+
+    def sample(x, y):
+        x, y = min(max(x, 0), w - 1.001), min(max(y, 0), h - 1.001)
+        x0, y0 = int(x), int(y)
+        fx, fy = x - x0, y - y0
+        a, b, c, d = px[x0, y0], px[x0 + 1, y0], px[x0, y0 + 1], px[x0 + 1, y0 + 1]
+        return [(a[i] * (1 - fx) + b[i] * fx) * (1 - fy) + (c[i] * (1 - fx) + d[i] * fx) * fy for i in range(4)]
+
+    angles = [(math.cos(math.radians(a)), math.sin(math.radians(a))) for a in (-8, -2, 4, 176, 182, 188)]
+    patch = image.copy()
+    new = patch.load()
+    l, t, r, b = box
+    for y in range(t, b):
+        for x in range(l, r):
+            radius = math.hypot(x - cx, y - cy)
+            found = sorted((sample(cx + radius * c, cy + radius * s) for c, s in angles), key=lambda v: sum(v[:3]))
+            middle = found[1:-1]             # the brightest and darkest are left out (glints, lightning)
+            new[x, y] = tuple(round(sum(v[i] for v in middle) / len(middle)) for i in range(4))
+    mask = Image.new("L", image.size, 0)
+    ImageDraw.Draw(mask).rectangle([l + feather, t + feather, r - 1 - feather, b - 1 - feather], fill=255)
+    image.paste(patch, (0, 0), mask.filter(ImageFilter.GaussianBlur(feather)))
+
+
+def _word(image, caption):
+    """A pop-up word on nothing (the "Ammo +1" kind): the old lettering is replaced where it stood."""
+    l, t, r, b = box = caption["box"]
+    image.paste((0, 0, 0, 0), (0, 0) + image.size)
+    _place(image, _lettering(caption["word"], b - t, r - l, caption.get("top", "#f8f8f8"),
+                             caption.get("bottom", "#a8a6a8"), 1, 2), box)
+    return [(0, 0) + image.size]
+
+
+def _badge(image, caption):
+    """A round pickup badge with its name across the lower half: the art under the old name is rebuilt."""
+    l, t, r, b = box = caption["box"]
+    w, h = image.size
+    area = (max(l - 12, 0), max(t - 9, 0), min(r + 12, w), min(b + 14, h))
+    _radial_fill(image, area, caption["centre"])
+    drawn = _place(image, _lettering(caption["badge"], b - t - 16, r - l - 16, caption["top"], caption["bottom"],
+                                     3, 3), box)
+    return [area, drawn]
+
+
 def paint(image, caption):
     """Apply one caption to the RGBA image; returns the boxes that changed."""
     from PIL import Image, ImageDraw, ImageFilter
@@ -241,6 +342,10 @@ def paint(image, caption):
             return paint(image, {k: v for k, v in caption.items() if k != "game_face"})
     if "title" in caption:
         return _title(image, caption)
+    if "word" in caption:
+        return _word(image, caption)
+    if "badge" in caption:
+        return _badge(image, caption)
     w, h = image.size
     boxes = [tuple(b) for b in caption.get("erase", [])]
     icon = None

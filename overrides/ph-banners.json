@@ -1,5 +1,5 @@
 {
- "about": "Success and fail banners and mutant mode pictures made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it. animations: particle systems that are played as PH plays them; materials: PH material -> ours with the same blend mode; pictures: our texture -> the PH picture put in it. An animation in another package names PH's package and system (from); bring/drop: the PH materials whose emitters come and ours whose emitters go. lifetime: seconds the brought words stay, where our screen shows a grade after them.",
+ "about": "Success and fail banners, kill call-outs and mutant mode pictures made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it. animations: particle systems that are played as PH plays them; materials: PH material -> ours with the same blend mode; pictures: our texture -> the PH picture put in it. An animation in another package names PH's package and system (from); bring/drop: the PH materials whose emitters come and ours whose emitters go. lifetime: seconds the brought words stay, where our screen shows a grade after them.",
  "sources": {
   "failed": {
    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
@@ -40,6 +40,21 @@
    "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
    "name": "Textures.T_Occupation_Failure_006",
    "key": "f181c36d79"
+  },
+  "first-blood": {
+   "package": "CookedPC/UI/TG_InGameHud.upk",
+   "name": "Feedback.FirstKill",
+   "key": "b5dfa30c3b"
+  },
+  "last-kill": {
+   "package": "CookedPC/UI/TG_InGameHud.upk",
+   "name": "Feedback.LastKill",
+   "key": "0e61e5a2ca"
+  },
+  "revenge": {
+   "package": "CookedPC/UI/TG_InGameHud.upk",
+   "name": "Feedback.Revenge",
+   "key": "529ff32f28"
   },
   "humans": {
    "package": "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk",
@@ -138,6 +153,23 @@
   }
  },
  "packages": {
+  "CookedPC/UI/TG_InGameHud.upk": {
+   "Feedback.FirstKill": {
+    "source": "first-blood",
+    "copy": true
+   },
+   "Feedback.LastKill": {
+    "source": "last-kill",
+    "copy": true
+   },
+   "Feedback.Revenge": {
+    "source": "revenge",
+    "cut": [
+     156,
+     170
+    ]
+   }
+  },
   "CookedPC/Effects/HudEffect/HUD_Effects.upk": {
    "Textures.T_Occupation_Success_005": {
     "source": "occupied",

@@ -3,6 +3,8 @@
 A few in-match lines cannot go through formats.ini: their quoting is broken in the game's own file
 (a value that opens with " and closes with a full-width ” or not at all), or they look like a struct
 or array to the reader because they start with "(" or "[" (task status tags, chat horn tags).
+Engine.cht's screenshot notice holds "\\\\" folder separators that the English drops, which the reader
+refuses to write.
 overrides/raw-ini-lines.json lists each one by file, section and key with the exact raw value as it
 stands after "=" (surrounding spaces excluded) and the full English raw value that replaces it.
 
