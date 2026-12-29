@@ -55,8 +55,17 @@ def _flatten(image, box):
 
 
 def _draw(image, x, y, text, font, colour, anchor="la"):
-    from PIL import ImageDraw
+    from PIL import Image, ImageDraw, ImageFont
 
+    if match_hud.in_game_face():
+        # drawn four times as large and brought down: small text keeps even letter spacing and soft edges
+        big = ImageFont.truetype(font.path, font.size * 4)
+        layer = Image.new("RGBA", (image.width * 4, image.height * 4), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        draw.text(((x + 1) * 4, (y + 1) * 4), text, font=big, fill=(0, 0, 0, 170), anchor=anchor)
+        draw.text((x * 4, y * 4), text, font=big, fill=colour, anchor=anchor)
+        image.alpha_composite(layer.resize(image.size, Image.LANCZOS))
+        return
     draw = ImageDraw.Draw(image)
     draw.text((x + 1, y + 1), text, font=font, fill=(0, 0, 0, 170), anchor=anchor)
     draw.text((x, y), text, font=font, fill=colour, anchor=anchor)
