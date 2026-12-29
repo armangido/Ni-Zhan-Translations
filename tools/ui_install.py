@@ -21,6 +21,7 @@ import channel_list_gfx  # noqa: E402
 import quick_game_gfx  # noqa: E402
 import gfx_writer  # noqa: E402
 import help_menu_gfx  # noqa: E402
+import profile_gfx  # noqa: E402
 import room_settings_gfx  # noqa: E402
 import ui_package  # noqa: E402
 import dogtags  # noqa: E402
@@ -163,6 +164,8 @@ def patch_ui_package(raw, translate, version, rel):
         new = find_room_gfx.patch_package(new)
     if version == "v155" and rel in room_settings_gfx.PATHS:
         new = room_settings_gfx.patch_package(new)
+    if version == "v155" and rel in profile_gfx.PATHS:
+        new = profile_gfx.patch_package(new, rel)
     if version == "v155" and rel in depot_fit_gfx.PATHS:
         new = depot_fit_gfx.patch_package(new)
     if version == "v155" and rel in ui_texture_captions.paths():
