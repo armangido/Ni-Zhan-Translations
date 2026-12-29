@@ -54,7 +54,8 @@ class Editor:
             chosen = (saved or {"tags": {}})["tags"].get(str(card))
             plates.append({"id": card, "ph": english, "same": matched, "title": titles.get(str(card), ""),
                            "default": default, "choice": chosen or default, "changed": bool(chosen)})
-        return {"plates": plates, "saved": saved is not None, "ph": self.ph_dir}
+        return {"plates": plates, "saved": saved is not None, "ph": self.ph_dir,
+                "left": (saved or {}).get("left", dogtags.LEFT)}
 
     def picture(self, which, card):
         plates = self.game if which == "game" else self.ph
@@ -63,22 +64,26 @@ class Editor:
         p = plates.plate(card)
         return ue3_texture.png_bytes(p["w"], p["h"], p["rgba"])
 
-    def preview(self, card, choice):
+    def preview(self, card, choice, left=dogtags.LEFT):
         if card not in self.game.exports:
             return None
         game = self.game.plate(card)
         english = self.ph.plate(card) if self.ph and card in self.ph.exports else None
         chosen = dogtags.clean({"tags": {str(card): choice}})["tags"].get(str(card), {"mode": "off"})
-        rgba = dogtags.render(card, chosen, game, english)
+        rgba = dogtags.render(card, chosen, game, english, dogtags.clean({"left": left})["left"])
         return ue3_texture.png_bytes(game["w"], game["h"], game["rgba"] if rgba is None else rgba)
 
     def save(self, body):
         """Keep only the choices that differ from the default, so later defaults still reach the other plates."""
-        sent = dogtags.clean({"tags": body.get("tags")})["tags"]
-        kept = {card: choice for card, choice in sent.items()
-                if int(card) in self.game.exports
-                and choice != dogtags.default_choice(int(card), self.matched(int(card)))}
-        return dogtags.save_settings({"ph": self.ph_dir, "tags": kept}, self.settings_file)
+        sent = dogtags.clean({"tags": body.get("tags"), "left": body.get("left")})
+        kept = {}
+        for card, choice in sent["tags"].items():
+            if int(card) not in self.game.exports:
+                continue
+            dogtags.drop_default_left(int(card), choice, sent["left"])
+            if choice != dogtags.default_choice(int(card), self.matched(int(card))):
+                kept[card] = choice
+        return dogtags.save_settings({"ph": self.ph_dir, "left": sent["left"], "tags": kept}, self.settings_file)
 
 
 class Handler(http.server.BaseHTTPRequestHandler):
@@ -118,7 +123,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 elif url.path == "/preview":
                     choice = {k: v for k, v in query.items() if k in ("mode", "text")}
                     choice.update({k: float(query[k]) for k in dogtags.NUMBERS if query.get(k)})
-                    data = self.editor.preview(int(query["id"]), choice)
+                    data = self.editor.preview(int(query["id"]), choice, float(query.get("left") or dogtags.LEFT))
             if data is None:
                 return self.send(b"not found", "text/plain", 404)
             return self.send(data, "image/png")
@@ -162,15 +167,16 @@ button{cursor:pointer}button.go{background:#2d6cdf;border-color:#2d6cdf}
 <select id="f"><option value="all">All plates</option><option value="ph">With an Assault Fire PH plate</option>
 <option value="noph">Without one</option><option value="changed">Changed by me</option></select>
 <button id="prev">Previous</button><span id="where"></span><button id="next">Next</button>
+<label>Left, all plates <input type="number" id="left" class="num" min="0" max="160"></label>
 <button class="go" id="save">Save</button><span id="status"></span>
 </div>
 <div id="list"></div>
 <script>
-var plates=[],page=0,PER=30,hasPh=false,dirty=false;
+var plates=[],page=0,PER=30,hasPh=false,dirty=false,left=6,leftTimer;
 function $(i){return document.getElementById(i)}
 function el(tag,attrs,kids){var e=document.createElement(tag);for(var k in attrs||{})e[k]=attrs[k];
   (kids||[]).forEach(function(c){e.appendChild(c)});return e}
-function src(p){var c=p.choice,q='/preview?id='+p.id+'&mode='+c.mode;
+function src(p){var c=p.choice,q='/preview?id='+p.id+'&mode='+c.mode+'&left='+left;
   ['text','size','x','y'].forEach(function(k){if(c[k]!==undefined&&c[k]!=='')q+='&'+k+'='+encodeURIComponent(c[k])});
   return q}
 function shown(){var q=$('q').value.toLowerCase(),f=$('f').value;
@@ -213,19 +219,22 @@ function render(){
   $('where').textContent=(page+1)+' / '+pages+' ('+list.length+' plates)'}
 $('q').oninput=function(){page=0;render()};$('f').onchange=function(){page=0;render()};
 $('prev').onclick=function(){page--;render();scrollTo(0,0)};$('next').onclick=function(){page++;render();scrollTo(0,0)};
+$('left').oninput=function(){var v=$('left').value;left=v===''?6:Math.min(160,Math.max(0,Number(v)));
+  dirty=true;$('status').textContent='Not saved yet';clearTimeout(leftTimer);leftTimer=setTimeout(render,300)};
 $('save').onclick=function(){
   var tags={};plates.forEach(function(p){if(p.changed)tags[p.id]=p.choice});
   $('status').textContent='Saving ...';
   fetch('/save',{method:'POST',headers:{'X-Dogtags':'1','Content-Type':'application/json'},
-    body:JSON.stringify({tags:tags})}).then(function(r){if(!r.ok)throw new Error();dirty=false;
+    body:JSON.stringify({tags:tags,left:left})}).then(function(r){if(!r.ok)throw new Error();dirty=false;
     $('status').textContent='Saved. Close the game and run update.bat to put them in.'})
   .catch(function(){$('status').textContent='Not saved. Is the editor window still open?'})};
 onbeforeunload=function(e){if(dirty){e.preventDefault();e.returnValue=''}};
 fetch('/state').then(function(r){return r.json()}).then(function(s){
   plates=s.plates;plates.forEach(function(p){p.def=p['default']});hasPh=!!s.ph;
+  left=s.left;$('left').value=left;
   var n=plates.filter(function(p){return p.same}).length;
   $('about').textContent=plates.length+' plates. '+(hasPh?n+' have the same picture in Assault Fire PH and use its English plate unless you change them.'
-    :'Assault Fire PH was not found, so only your own words can be used.')+' Every other plate gets its English name small under the Chinese title, which stays as it is.'+' Nothing reaches the game until you press Save and run update.bat.';
+    :'Assault Fire PH was not found, so only your own words can be used.')+' Every other plate gets its English name small under the Chinese title, which stays as it is.'+' "Left, all plates" moves that English on every plate; a plate with its own Left keeps it.'+' Nothing reaches the game until you press Save and run update.bat.';
   if(!s.saved)$('status').textContent='Press Save to keep these choices';
   render()});
 </script></body></html>

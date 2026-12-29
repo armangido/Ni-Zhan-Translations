@@ -32,7 +32,7 @@ class Choices(unittest.TestCase):
         got = dogtags.clean({"ph": None, "tags": {
             "10000": {"mode": "text", "text": "  Rookie ", "size": 15, "x": -3, "y": "7", "extra": 1},
             "../x": {"mode": "ph"}, "10001": {"mode": "delete"}, "10002": "ph"}})
-        self.assertEqual(got, {"ph": "", "tags": {"10000": {"mode": "text", "text": "Rookie", "size": 15}}})
+        self.assertEqual(got, {"ph": "", "left": 6, "tags": {"10000": {"mode": "text", "text": "Rookie", "size": 15}}})
 
     def test_saved_where_the_installer_keeps_its_data(self):
         self.assertEqual(dogtags.settings_path(), player_install.data_root() / "dog-tags.json")
@@ -55,6 +55,24 @@ class Choices(unittest.TestCase):
     def test_english_goes_beside_a_two_line_title(self):
         lines, _size, left, middle, _room = dogtags.layout(10354, {"mode": "text"}, 256, 64)
         self.assertEqual((lines, left, middle), (["Taurus", "2016"], 106, 24))
+
+    def test_one_setting_moves_the_words(self):
+        self.assertEqual(dogtags.layout(11030, {"mode": "text"}, 256, 64)[2], 6)
+        self.assertEqual(dogtags.layout(11030, {"mode": "text"}, 256, 64, 20)[2], 20)
+        self.assertEqual(dogtags.layout(11030, {"mode": "text", "x": 50}, 256, 64, 20)[2], 50)
+        self.assertEqual(dogtags.layout(10354, {"mode": "text"}, 256, 64, 20)[2], 106)    # beside
+        self.assertEqual(dogtags.layout(10242, {"mode": "text"}, 256, 64)[2], 34)         # icon below
+
+    def test_places_saved_by_hand_before_the_setting_follow_it(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "dog-tags.json"
+            tags = {"11030": {"mode": "text", "x": 6}, "11031": {"mode": "text", "x": 8},
+                    "10354": {"mode": "text", "x": 6}}
+            path.write_text(json.dumps({"ph": "", "tags": tags}), "utf-8")
+            got = dogtags.load_settings(path)
+        self.assertEqual(got["left"], 6)
+        self.assertEqual(got["tags"], {"11030": {"mode": "text"}, "11031": {"mode": "text", "x": 8},
+                                       "10354": {"mode": "text", "x": 6}})
 
     def test_saving_makes_update_redo_the_ui_packages(self):
         with tempfile.TemporaryDirectory() as d:
@@ -84,7 +102,7 @@ class Pictures(unittest.TestCase):
 
     def test_long_words_stay_inside_the_room(self):
         lines, size, left, middle, room = dogtags.layout(10000, {"mode": "text", "text": "One | Two"}, 512, 128)
-        self.assertEqual((lines, size, left, middle), (["One", "Two"], 22, 74, 95))
+        self.assertEqual((lines, size, left, middle), (["One", "Two"], 22, 12, 95))
 
     @unittest.skipUnless(DRAW, "needs Pillow and Times New Roman Bold")
     def test_small_words_go_under_the_title_and_leave_it_alone(self):
@@ -92,7 +110,7 @@ class Pictures(unittest.TestCase):
         for text in ("A very long title that must shrink", "Two | lines"):
             out = dogtags.render(10000, {"mode": "text", "text": text}, game, None)
             box = dogtags.changed_box(game["rgba"], out, 256, 64)
-            self.assertTrue(box[0] >= 30 and box[1] >= 34 and box[2] <= 176 and box[3] <= 62, (text, box))
+            self.assertTrue(box[0] >= 3 and box[1] >= 34 and box[2] <= 176 and box[3] <= 62, (text, box))
 
 
 class EditorPage(unittest.TestCase):
@@ -106,7 +124,7 @@ class EditorPage(unittest.TestCase):
             editor.save({"tags": {"10000": {"mode": "ph"}, "11030": {"mode": "text", "text": "Brass"},
                                   "99999": {"mode": "off"}}})
             saved = json.loads(editor.settings_file.read_text("utf-8"))
-        self.assertEqual(saved, {"ph": "", "tags": {"11030": {"mode": "text", "text": "Brass"}}})
+        self.assertEqual(saved, {"ph": "", "left": 6, "tags": {"11030": {"mode": "text", "text": "Brass"}}})
 
 
 if __name__ == "__main__":

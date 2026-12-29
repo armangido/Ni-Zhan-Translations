@@ -35,6 +35,8 @@ TEXT_COLOUR = (242, 238, 232, 255)
 OUTLINE_COLOUR = (20, 8, 8, 255)
 SIZES = {(256, 64), (512, 128)}
 NUMBERS = ("size", "x", "y")
+LEFT = 6               # where the small English starts, in pixels of a 256x64 plate
+PLAIN_LEFT = 34        # these plates have the icon below the title, so the words start right of it
 
 
 # ---------- the saved choices ----------
@@ -53,7 +55,10 @@ def clean(settings):
             if isinstance(value, (int, float)) and not isinstance(value, bool) and 0 <= value <= 256:
                 kept[key] = value
         tags[str(int(card))] = kept
-    return {"ph": str(settings.get("ph") or ""), "tags": tags}
+    left = settings.get("left")
+    if not (isinstance(left, (int, float)) and not isinstance(left, bool) and 0 <= left <= 160):
+        left = LEFT
+    return {"ph": str(settings.get("ph") or ""), "left": left, "tags": tags}
 
 
 def load_settings(path=None):
@@ -62,7 +67,12 @@ def load_settings(path=None):
     if not path.is_file():
         return None
     try:
-        return clean(json.loads(path.read_text("utf-8-sig")))
+        raw = json.loads(path.read_text("utf-8-sig"))
+        settings = clean(raw)
+        if "left" not in raw:        # saved before there was one setting for all plates
+            for card, choice in settings["tags"].items():
+                drop_default_left(int(card), choice, settings["left"])
+        return settings
     except (ValueError, AttributeError):
         raise ValueError("%s is damaged; open dogtag-editor.bat and press Save again" % path)
 
@@ -170,6 +180,23 @@ def same_art(game, ph):
     return total / count < SAME_ART
 
 
+def default_left(card, left=LEFT):
+    """Where a plate's English starts unless it has its own value: the one setting for all plates, except
+    where that would cover the Chinese or an icon."""
+    beside = name_plates.table()["beside"].get(str(card))
+    if beside:
+        return beside        # the Chinese takes both lines, so the words stay to its right
+    if card in name_plates.table()["plain"]:
+        return max(left, PLAIN_LEFT)
+    return left
+
+
+def drop_default_left(card, choice, left):
+    """A plate set by hand to the usual place follows the setting from then on."""
+    if choice.get("x") == default_left(card, left):
+        del choice["x"]
+
+
 def default_choice(card, matched):
     if card in PH_NOT_ENGLISH:
         return {"mode": "text", "text": PH_NOT_ENGLISH[card]}
@@ -202,26 +229,25 @@ def two_lines(line):
     return [" ".join(words[:cut]), " ".join(words[cut:])]
 
 
-def layout(card, choice, w, h):
+def layout(card, choice, w, h, left=LEFT):
     """-> (lines, font size, left, middle, room) in pixels of this plate.  "|" starts a second line."""
     scale = h / 64
     text = choice.get("text") or name_plates.table()["plates"].get(str(card), "")
     lines = [line.strip() for line in text.split("|") if line.strip()][:2]
-    plain = card in name_plates.table()["plain"]      # the icon sits below the title
     beside = name_plates.table()["beside"].get(str(card))     # the Chinese takes both lines
     if beside and len(lines) == 1 and "|" not in text and " " in lines[0]:
         lines = two_lines(lines[0])
-    left = choice.get("x", beside or (34 if plain else 37))
+    x = choice.get("x", default_left(card, left))
     size = choice.get("size", 12.5 if len(lines) == 1 else 11)
     middle = choice.get("y", 24 if beside else 47.5)
-    room = max(8, 170 - left)
-    return lines, size * scale, left * scale, middle * scale, room * scale
+    room = max(8, 170 - x)
+    return lines, size * scale, x * scale, middle * scale, room * scale
 
 
-def draw_title(rgba, w, h, card, choice):
+def draw_title(rgba, w, h, card, choice, left=LEFT):
     """The words small and light with a dark outline, under the Chinese title; nothing is taken off the plate."""
     from PIL import Image, ImageChops, ImageDraw
-    lines, size, left, middle, room = layout(card, choice, w, h)
+    lines, size, left, middle, room = layout(card, choice, w, h, left)
     if not lines:
         return bytes(rgba)
     over = 4                        # drawn large and scaled down, for smooth edges
@@ -247,7 +273,7 @@ def draw_title(rgba, w, h, card, choice):
     return image.tobytes()
 
 
-def render(card, choice, game, ph):
+def render(card, choice, game, ph, left=LEFT):
     """-> RGBA of the plate as it will look in game, or None to leave it alone.  game/ph: Plates.texture()."""
     w, h = game["w"], game["h"]
     if choice["mode"] == "ph":
@@ -258,7 +284,7 @@ def render(card, choice, game, ph):
         return bytes(out)
     if choice["mode"] != "text" or (w, h) not in SIZES or not layout(card, choice, w, h)[0]:
         return None
-    return draw_title(game["rgba"], w, h, card, choice)
+    return draw_title(game["rgba"], w, h, card, choice, left)
 
 
 def patch_package(raw, settings, report=None, progress=None):
@@ -291,7 +317,9 @@ def patch_package(raw, settings, report=None, progress=None):
         w, h, fmt = picture["w"], picture["h"], picture["fmt"]
         key = (card, picture["blocks"])       # the two groups usually hold the same picture
         if key not in done:
-            rgba = render(card, choice, picture, english) if fmt in ("PF_DXT1", "PF_DXT5") else None
+            rgba = None
+            if fmt in ("PF_DXT1", "PF_DXT5"):
+                rgba = render(card, choice, picture, english, settings.get("left", LEFT))
             if rgba is None:
                 done[key] = None
             elif choice["mode"] == "ph" and english["fmt"] == fmt:
