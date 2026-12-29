@@ -318,6 +318,38 @@
      "Textures.T_GameOver_Failure_004": "failed-glow",
      "Textures.T_GameOver_Failure_005": "failed-blur"
     }
+   },
+   "P_GameOver_Stop_001": {
+    "from": "P_GameOver_Failure_001",
+    "materials": {
+     "MI_GameOver_Failure_019": "MI_GameOver_Failure_003",
+     "MI_GameOver_Failure_018": "MI_GameOver_Failure_002",
+     "MI_GameOver_Failure_002": "MI_GameOver_Failure_004",
+     "MI_GameOver_Failure_003": "MI_GameOver_Failure_005"
+    },
+    "pictures": {
+     "Textures.T_GameOver_Failure_001": "failed",
+     "Textures.T_GameOver_Failure_004": "failed-glow",
+     "Textures.T_GameOver_Failure_005": "failed-blur"
+    },
+    "bring": [
+     "MI_GameOver_Failure_001",
+     "MI_GameOver_Failure_017",
+     "MI_GameOver_Failure_002",
+     "MI_GameOver_Failure_003"
+    ],
+    "drop": [
+     "MI_GameOver_Failure_006",
+     "MI_GameOver_Failure_007",
+     "MI_GameOver_Failure_010",
+     "MI_GameOver_Failure_011",
+     "MI_GameOver_Stop_001",
+     "MI_GameOver_Stop_002",
+     "MI_GameOver_Stop_003",
+     "MI_GameOver_Stop_004",
+     "MI_GameOver_Stop_005",
+     "MI_GameOver_Stop_007"
+    ]
    }
   },
   "CookedPC/Effects/HudEffect/HUD_Effects_3.upk": {
