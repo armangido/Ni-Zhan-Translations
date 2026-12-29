@@ -15,8 +15,8 @@ No game files are included here and **nothing is uploaded anywhere**.
 ## Install
 
 If you got the game with the `Install.bat` from armangido/cookedpc, run that file again and choose
-"Only install the English translation". It needs no Python and makes a "Ni Zhan English" shortcut
-that gets new translations at every start. Otherwise:
+"Play in English". It needs no Python, and the "Ni Zhan" shortcut (on the desktop and in the Start menu) then
+gets new translations at every start. You never need update.bat. Otherwise:
 
 1. Download this repo (green "Code" button, "Download ZIP") and unzip it, or `git clone` it.
 2. Double-click **install.bat**.

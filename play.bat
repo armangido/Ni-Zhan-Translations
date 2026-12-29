@@ -1,6 +1,6 @@
 @echo off
 rem Starts the game in English: gets new translations, installs them if there are any, then opens the launcher.
-rem The desktop shortcut "Ni Zhan English" (made by the game's Install.bat) runs this file.
+rem The "Ni Zhan" shortcuts (made by the game's Install.bat) run this file.
 chcp 65001 >nul
 setlocal EnableExtensions
 cd /d "%~dp0"
@@ -27,6 +27,8 @@ if errorlevel 1 (
   echo The English translation could not be updated ^(see above^). The game starts anyway in 15 seconds.
   if not defined NZTR_NO_START timeout /t 15 >nul
 )
+rem Once: installs from before 29 December 2026 had a separate "Ni Zhan English" shortcut and nothing in the Start menu
+if not exist "%~dp0..\shortcuts-2.txt" powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\shortcuts.ps1"
 :start
 if defined NZTR_NO_START exit /b 0
 start "" /d "%GAME%\TCLS" "%GAME%\TCLS\Client.exe"

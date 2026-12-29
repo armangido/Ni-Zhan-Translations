@@ -630,6 +630,8 @@ def detect_for_update(game, backup_root):
 
 
 def main(argv=None):
+    import console
+    console.no_click_freeze()
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("command", choices=("install", "uninstall", "update"))
     p.add_argument("--game-dir", type=Path, required=True, help="the client's TGame folder")

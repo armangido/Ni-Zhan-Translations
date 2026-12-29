@@ -130,6 +130,11 @@ def update_git(root):
 
 def main(root=ROOT):
     try:
+        import console
+        console.no_click_freeze()
+    except ImportError:      # an old copy without the file
+        pass
+    try:
         if (root / ".git").exists():
             if not shutil.which("git"):
                 raise UpdateError("this is a git clone, but git is not installed")
