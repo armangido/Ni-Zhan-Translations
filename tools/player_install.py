@@ -67,7 +67,8 @@ ONLY = {
 }
 VERSION_ONLY = {"ui": "ui-manifest.json", "pictures": "scoreboard-manifest.json", "script": "script-manifest.json"}
 # previews and checks that the installer never runs
-DEV_TOOLS = ("tools/audit_", "tools/hint_preview.py", "tools/loading_preview.py", "tools/dogtag_editor.py", "tools/label_width.py")
+DEV_TOOLS = ("tools/audit_", "tools/hint_preview.py", "tools/loading_preview.py", "tools/dogtag_editor.py", "tools/label_width.py",
+             "tools/ph_bundle.py")
 
 
 class Stop(Exception):
@@ -229,7 +230,6 @@ def content_digest(version):
             if p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc":
                 h.update(p.relative_to(r).as_posix().encode() + b"\0" + p.read_bytes() + b"\0")
     h.update(dogtags.fingerprint())      # the choices saved by the dog tag editor
-    h.update(ph_banners.fingerprint())   # the Assault Fire PH copy the mission banners come from
     return h.hexdigest()
 
 
@@ -254,8 +254,6 @@ def piece_inputs(version, piece):
                 h.update(rel.encode() + b"\0" + p.read_bytes() + b"\0")
     if piece == "ui":
         h.update(dogtags.fingerprint())
-    if piece == "pictures":
-        h.update(ph_banners.fingerprint())
     return h.hexdigest()
 
 

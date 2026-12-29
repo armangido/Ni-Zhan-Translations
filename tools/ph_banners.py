@@ -1,5 +1,5 @@
-"""Mission success and fail banners made from Assault Fire PH's own pictures, read from the player's copy of
-that game when update.bat runs.  Nothing from Assault Fire PH is kept in this repo.
+"""Mission success and fail banners made from Assault Fire PH's own pictures, which are kept in this repo under
+overrides/ph-art (see ph_folder.py), so the player needs no copy of PH.
 
 The result screen is an animation, so its pictures and its particle systems are copied together
 ("animations", see ph_effects.py).  Everything else is a single picture.
@@ -12,8 +12,8 @@ package, what goes into which texture:
                             "solid" is PH's art, "outline" and "blur" are the flashes the game plays over it,
                             "white" is plain lettering; "piece" 0-3 is one animated frame's share of the line.
                             Without "centre" and "size" it goes where the lettering is now.
-The pictures are applied after the ones drawn by match_banners.  Without PH (or with a PH whose pictures are
-not the expected ones) those stay."""
+The pictures are applied after the ones drawn by match_banners.  If the bundled art is missing or damaged those
+stay."""
 import hashlib
 
 import description_cards
@@ -37,22 +37,8 @@ def table():
 
 
 def folder():
-    """The folder of the player's Assault Fire PH that holds CookedPC, or None."""
+    """The folder of the bundled Assault Fire PH art, or None."""
     return ph_folder.find()
-
-
-def fingerprint():
-    """Changes when the PH copy appears, goes or changes, so update.bat redraws the pictures."""
-    base = folder()
-    if base is None:
-        return b""
-    h = hashlib.sha256(b"ph-banners\0")
-    for rel in sorted({s["package"] for s in table()["sources"].values()} | {spec.get("package", rel) for rel, systems in table().get("animations", {}).items()
-                                                                 for spec in systems.values()}):
-        if (base / rel).is_file():
-            stat = (base / rel).stat()
-            h.update(("%s %d %d\n" % (rel, stat.st_size, stat.st_mtime_ns)).encode())
-    return h.digest()
 
 
 def _texture_exports(data, pkg):
@@ -90,17 +76,17 @@ def summary():
     """What update.bat says about these banners."""
     base = folder()
     if base is None:
-        return ("Mission banners: Assault Fire PH was not found (D:\\AssaultFirePH - Copy), so the translation's "
-                "own English banners were used.")
+        return ("Mission banners: the art in overrides/ph-art is missing, so the translation's own English banners "
+                "were used.")
     try:
         sources = table()["sources"]
         missing = sorted(name for name, spec in sources.items() if source(base, spec) is None)
     except (OSError, ValueError) as e:
-        return "Mission banners: Assault Fire PH could not be read (%s)." % str(e)[:80]
+        return "Mission banners: the art in overrides/ph-art could not be read (%s)." % str(e)[:80]
     if missing:
-        return ("Mission banners: %d of %d pictures in this Assault Fire PH are missing or different, so the "
-                "banners that need them were not taken from it." % (len(missing), len(sources)))
-    return "Mission banners: taken from your Assault Fire PH."
+        return ("Mission banners: %d of %d pictures in overrides/ph-art are missing or damaged, so the banners "
+                "that need them kept the translation's own English." % (len(missing), len(sources)))
+    return "Mission banners: Assault Fire PH's art is in."
 
 
 # ---------- the line ----------

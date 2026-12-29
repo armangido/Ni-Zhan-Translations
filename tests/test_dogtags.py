@@ -32,7 +32,7 @@ class Choices(unittest.TestCase):
         got = dogtags.clean({"ph": None, "tags": {
             "10000": {"mode": "text", "text": "  Rookie ", "size": 15, "x": -3, "y": "7", "extra": 1},
             "../x": {"mode": "ph"}, "10001": {"mode": "delete"}, "10002": "ph"}})
-        self.assertEqual(got, {"ph": "", "left": 6, "tags": {"10000": {"mode": "text", "text": "Rookie", "size": 15}}})
+        self.assertEqual(got, {"left": 6, "tags": {"10000": {"mode": "text", "text": "Rookie", "size": 15}}})
 
     def test_saved_where_the_installer_keeps_its_data(self):
         self.assertEqual(dogtags.settings_path(), player_install.data_root() / "dog-tags.json")
@@ -116,7 +116,6 @@ class Pictures(unittest.TestCase):
 class EditorPage(unittest.TestCase):
     def test_save_keeps_only_what_differs(self):
         editor = dogtag_editor.Editor.__new__(dogtag_editor.Editor)
-        editor.ph_dir = ""
         editor.game = mock.Mock(exports={10000: [], 11030: []})
         editor.matched = lambda card: card == 10000
         with tempfile.TemporaryDirectory() as d:
@@ -124,7 +123,7 @@ class EditorPage(unittest.TestCase):
             editor.save({"tags": {"10000": {"mode": "ph"}, "11030": {"mode": "text", "text": "Brass"},
                                   "99999": {"mode": "off"}}})
             saved = json.loads(editor.settings_file.read_text("utf-8"))
-        self.assertEqual(saved, {"ph": "", "left": 6, "tags": {"11030": {"mode": "text", "text": "Brass"}}})
+        self.assertEqual(saved, {"left": 6, "tags": {"11030": {"mode": "text", "text": "Brass"}}})
 
 
 if __name__ == "__main__":

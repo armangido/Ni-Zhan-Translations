@@ -6,6 +6,7 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import player_install  # noqa: E402
 import ph_banners  # noqa: E402
+import ph_effects  # noqa: E402
 
 try:
     from PIL import Image, ImageChops, ImageDraw
@@ -45,12 +46,33 @@ class PhBannerTests(unittest.TestCase):
                 for name, key in spec.get("pictures", {}).items():
                     self.assertIn(key, table["sources"], name)
 
-    def test_without_ph_nothing_changes(self):
+    def test_every_source_is_in_the_bundled_art(self):
+        base = ph_banners.folder()
+        self.assertIsNotNone(base)
+        table = ph_banners.table()
+        for systems_rel, systems in table["animations"].items():
+            for system, spec in systems.items():
+                path = base / spec.get("package", systems_rel)
+                self.assertTrue(path.is_file(), path)
+                source = ph_effects.Source(path.read_bytes())
+                for emitter in ph_effects.emitters(source, source.system(spec.get("from", system))):
+                    ph_effects.switched_on(source, emitter)
+                    ph_effects.material_of(source, emitter)
+        if Image is not None:
+            missing = [name for name, spec in table["sources"].items() if ph_banners.source(base, spec) is None]
+            self.assertEqual(missing, [])
+            self.assertEqual(ph_banners.summary(), "Mission banners: Assault Fire PH's art is in.")
+
+    def test_the_bundled_plates_are_there(self):
+        import dogtags
+        plates = dogtags.Plates(dogtags.ph_package().read_bytes())
+        self.assertGreater(len(plates.exports), 200)
+
+    def test_without_the_art_nothing_changes(self):
         with mock.patch.object(ph_banners, "folder", return_value=None):
             rel = sorted(ph_banners.table()["packages"])[0]
             self.assertEqual(ph_banners.apply(b"package", rel), b"package")
-            self.assertEqual(ph_banners.fingerprint(), b"")
-            self.assertIn("not found", ph_banners.summary())
+            self.assertIn("missing", ph_banners.summary())
 
     def test_table_change_redoes_only_the_pictures(self):
         self.assertIn("overrides/ph-banners.json", player_install.ONLY["pictures"])

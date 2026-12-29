@@ -2,12 +2,12 @@
 
 Each plate is a picture, AchiCardIcon_<id> in CookedPC/UI/UI_TGAchievement.upk.  For each id the player picks:
 
-  "ph"    Assault Fire PH's own English plate, read from the player's copy of that game
+  "ph"    Assault Fire PH's own English plate, from the copy in overrides/ph-art (see ph_folder.py)
   "text"  their own words, written small under the Chinese title, which stays as it is
   "off"   the game's picture, untouched
 
 dogtag-editor.bat saves the choices to dog-tags.json in the translation's data folder, and update.bat applies
-them.  Without that file nothing is changed.  No art or fonts from either game are kept in this repo."""
+them.  Without that file nothing is changed."""
 import hashlib
 import json
 import os
@@ -58,7 +58,7 @@ def clean(settings):
     left = settings.get("left")
     if not (isinstance(left, (int, float)) and not isinstance(left, bool) and 0 <= left <= 160):
         left = LEFT
-    return {"ph": str(settings.get("ph") or ""), "left": left, "tags": tags}
+    return {"left": left, "tags": tags}
 
 
 def load_settings(path=None):
@@ -86,37 +86,19 @@ def save_settings(settings, path=None):
     return path
 
 
-def ph_package(folder):
-    """The plate package inside an Assault Fire PH folder (the game folder or its TGame folder), or None."""
-    if not folder:
-        return None
-    for base in (Path(folder), Path(folder) / "TGame"):
-        p = base / PACKAGE
-        if p.is_file():
-            return p
-    return None
-
-
-def find_ph(saved=""):
-    for folder in ph_folder.guesses(saved):
-        if ph_package(folder):
-            return str(folder)
-    return ""
+def ph_package():
+    """Assault Fire PH's plate package in the bundled art, or None when it is missing."""
+    base = ph_folder.find()
+    path = base / PACKAGE if base else None
+    return path if path and path.is_file() else None
 
 
 def fingerprint():
-    """Changes whenever the choices (or the PH copy they draw from) change, so update.bat redoes the plates."""
+    """Changes whenever the choices change, so update.bat redoes the plates."""
     path = settings_path()
     if not path.is_file():
         return b""
-    h = hashlib.sha256(b"dog-tags\0" + path.read_bytes())
-    try:
-        package = ph_package(load_settings(path)["ph"])
-    except ValueError:
-        package = None
-    if package:
-        h.update(("%d %d" % (package.stat().st_size, package.stat().st_mtime_ns)).encode())
-    return h.digest()
+    return hashlib.sha256(b"dog-tags\0" + path.read_bytes()).digest()
 
 
 def summary():
@@ -127,9 +109,8 @@ def summary():
         return "Dog tags: %s." % e
     if settings is None:
         return None
-    if settings["ph"] and not ph_package(settings["ph"]):
-        return ("Dog tags: Assault Fire PH was not found at %s, so its plates were left out. Open "
-                "dogtag-editor.bat and press Save again." % settings["ph"])
+    if not ph_package():
+        return "Dog tags: the plates in overrides/ph-art are missing, so Assault Fire PH's were left out."
     return "Dog tags: your choices from the dog tag editor are in."
 
 
@@ -292,12 +273,8 @@ def patch_package(raw, settings, report=None, progress=None):
     if settings is None:
         return raw
     game = Plates(raw)
-    ph, missing = None, False
-    path = ph_package(settings["ph"])
-    if path:
-        ph = Plates(path.read_bytes())
-    elif settings["ph"]:
-        missing = True
+    path = ph_package()
+    ph = Plates(path.read_bytes()) if path else None
     blobs, skipped, counts, done = {}, [], {"ph": 0, "text": 0}, {}
     end = game.pkg.data_end
     todo = sorted((e for card in game.exports for e in game.exports[card]), key=lambda e: e["index"])
@@ -342,8 +319,8 @@ def patch_package(raw, settings, report=None, progress=None):
         counts[choice["mode"]] += 1
     if report is not None:
         report.append("dog tags: %d pictures from Assault Fire PH, %d with your words" % (counts["ph"], counts["text"]))
-        if missing:
-            report.append("dog tags: Assault Fire PH was not found at %s" % settings["ph"])
+        if ph is None:
+            report.append("dog tags: the plates in overrides/ph-art are missing")
         if skipped:
             report.append("dog tags: could not change %s" % sorted(set(skipped)))
     if not blobs:
