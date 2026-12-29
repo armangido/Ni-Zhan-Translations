@@ -10,7 +10,7 @@ Inside a room the game's script fills the room's own combo boxes, not the New Ro
 
 The names are the Chinese MatchTypeName / MapName that script looks things up by, and the movie
 sends the choice back by selectedIndex only, so the lists get the same display-side lookup as the
-New Room dialog (create_room_gfx.py): an array setter shows a translated copy of its array, and a
+New Room dialog (create_room_gfx.py): an array setter translates its array in place, and a
 one-name setter swaps its argument for the English label before the original body runs.
 Labels: translations/v155/maps-modes.json short labels, the same names the New Room lists show.
 """
