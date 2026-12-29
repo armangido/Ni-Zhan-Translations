@@ -239,7 +239,9 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
                 prev.setdefault(rel, []).append(e)
     items, msgs = [], list(summary["warnings"])
     todo = sorted(manifest["files"].items())
-    jobs = [(rel, str(tr.safe_path(game, rel)), ref["sha256"]) for rel, ref in todo]
+    ours = transactions.our_files(game, [(rel, ref["sha256"]) for rel, ref in todo], backup_root, tr)
+    # a file that still holds an older install of ours is built again from its backed up original
+    jobs = [(rel, str(ours[rel][1] if rel in ours else tr.safe_path(game, rel)), ref["sha256"]) for rel, ref in todo]
     if builder is None:
         results = parallel.ordered(_draw_one, jobs, _setup, (str(tr.ROOT), factory))
     else:      # a builder handed in cannot be sent to another process
@@ -253,6 +255,16 @@ def plan(game, version, backup_root, builder=None, check_fonts=True, log=print, 
             log("  loading screens: %d / %d" % (n, len(todo)))
         result = next(results)
         kind = result[0]
+        current, saved = ours.get(rel, (None, None))
+        if saved is not None and kind in ("new", "same"):
+            new = result[1] if kind == "new" else saved.read_bytes()
+            if tr.digest(new) == current:
+                summary["skipped"].append((rel, "already patched"))
+                continue
+            items.append({"rel": rel, "state": "ours-previous", "data": new, "original_sha256": ref["sha256"],
+                          "installed_sha256": tr.digest(new), "size": len(new), "backup": saved})
+            summary["installed"].append(rel)
+            continue
         if kind == "missing":
             summary["skipped"].append((rel, "file not found"))
         elif kind == "other":

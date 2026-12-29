@@ -275,6 +275,17 @@ class InstallTests(unittest.TestCase):
         self.assertEqual([r['state'] for r in res['plan']], ['restore'])
         self.assertEqual(self.path.read_bytes(), self.raw)
 
+    def test_an_undone_batch_still_on_disk_is_recognised(self):
+        ui_install.install(self.game, 'vT', self.backup)
+        patched = self.path.read_bytes()
+        for p in self.backup.glob('*/install-log.json'):
+            log = self.tr.load(p)
+            log['state'] = 'uninstalled'
+            self.tr.save(p, log)
+        n, msgs = ui_install.install(self.game, 'vT', self.backup)     # same text: nothing to write
+        self.assertEqual((n, self.path.read_bytes()), (0, patched))
+        self.assertTrue(any('already patched' in m for m in msgs))
+
     def test_changed_game_file_is_skipped(self):
         self.path.write_bytes(self.raw + b'x')
         n, msgs = ui_install.install(self.game, 'vT', self.backup)

@@ -86,6 +86,26 @@ class LoadingInstallTests(unittest.TestCase):
         self.assertEqual(n, 0)
         self.assertTrue(any("already patched" in r for _, r in summ["skipped"]))
 
+    def test_a_forgotten_install_of_ours_is_rebuilt_from_its_backup(self):
+        root = self.backup / "Loading"
+        quiet = dict(check_fonts=False, log=lambda *a: None)
+        li.install(self.game, V, root, builder=self.builder, **quiet)
+        # the batch says undone, but the game files still hold our text (seen with TGameGfxUI.u)
+        for p in root.glob("*/install-log.json"):
+            log = tr.load(p)
+            log["state"] = "uninstalled"
+            tr.save(p, log)
+
+        def newer(rel, raw):
+            return raw.replace(b"original", b"BETTER__"), ["x"]
+        n, msgs, summ = li.install(self.game, V, root, builder=newer, **quiet)
+        self.assertIn(b"BETTER__", self.read("A"))
+        self.assertNotIn(b"ENGLISH_", self.read("A"))
+        self.assertTrue(self.read("C").endswith(b"updated by the game"))       # not ours: still left alone
+        pi.do_uninstall(self.game, self.backup, False)
+        self.assertEqual(self.read("A"), self.files["A"])
+        self.assertEqual(self.read("D"), self.files["D"])
+
     def test_game_changed_after_install_is_left_alone(self):
         li.install(self.game, V, self.backup / "Loading", builder=self.builder, check_fonts=False, log=lambda *a: None)
         (self.game / MAPS / "HUD_Map_A.upk").write_bytes(b"game patch")

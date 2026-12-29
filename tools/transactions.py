@@ -141,6 +141,30 @@ def _logs(backup_root,tr):
     return out
 
 
+def our_files(root,refs,backup_root,tr):
+    """{rel: (current sha256, backed up original)} for the (rel, original sha256) pairs whose game file
+    holds an earlier install of ours.
+
+    Every batch counts, also one marked uninstalled: a file can keep our text while its batch says it was
+    undone (TGameGfxUI.u on a player's PC, 2026-12-29), and the installers then skipped it for ever as
+    a file they do not know."""
+    logs=_logs(backup_root,tr)
+    out={}
+    for rel,original in refs:
+        entries=[(d,log["files"][rel]) for _stamp,d,log in reversed(logs) if rel in log["files"]]
+        path=tr.safe_path(root,rel)
+        if not entries or not path.is_file(): continue
+        current=tr.filehash(path)
+        if current==original: continue
+        for d,e in entries:
+            if e["installed_sha256"]!=current or e["original_sha256"]!=original: continue
+            saved=tr.safe_path(d/"original",rel)
+            if saved.is_file() and tr.filehash(saved)==original:
+                out[rel]=(current,saved)
+                break
+    return out
+
+
 def plan_install(root,manifest,package,backup_root,tr):
     _check_backup_root(root,backup_root)
     pm=tr.load(package/"private-f4-manifest.json")
