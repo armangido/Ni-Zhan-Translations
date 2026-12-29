@@ -7,7 +7,30 @@ The translations are mostly AI-assisted, so some wording may be inaccurate. Corr
 No game files are included in this repo. The English files are built on your own PC from your own
 installed game, and nothing is uploaded anywhere.
 
-## For players
+## For players: the easy way (recommended)
+
+Use this if you got the game from [armangido/cookedpc](https://github.com/armangido/cookedpc). You don't need
+Python, and new translations install by themselves.
+
+1. Download [Install.bat](https://github.com/armangido/cookedpc/releases/download/v155/Install.bat).
+   If you have an older copy, download it again.
+2. Close the game and its launcher, then double-click `Install.bat`. If Windows warns about an unknown
+   publisher, click **More info > Run anyway**.
+3. Enter your game folder.
+   - **You already have the game:** choose **1**. The game is not downloaded again.
+   - **New install:** type **Y** when it asks about English. It then downloads the whole game (about 59 GB).
+4. Start the game with the **Ni Zhan** shortcut on your desktop, or type `Ni Zhan` in Windows search.
+
+**Updates:** the shortcut looks for new translations each time. A window opens only when there is something to
+install, and the game starts after it. Without internet the game starts as usual. If you open
+`TCLS\Client.exe` yourself, the game works but does not get new translations.
+
+**Back to Chinese:** run `Install.bat` again and choose **2**.
+
+## For players: the manual way
+
+Use this for a game installed with WeGame. Here you run `update.bat` yourself to get new translations.
+The `install.bat` below is the one in this repo, not the `Install.bat` above.
 
 ### What you need
 
@@ -25,8 +48,8 @@ installed game, and nothing is uploaded anywhere.
    path of your `TGame` folder (or put that path in a file named `game-dir.txt` next to install.bat).
 4. Wait a few minutes. It ends with `English installed: N files. To undo run uninstall.bat`.
 
-If your game isn't exactly the supported version, or something else already changed its files, it
-stops and changes nothing.
+A few files changed by a game patch are left as they are and listed. If most files are different (another
+game version), it stops and changes nothing.
 
 ### Update
 
@@ -57,7 +80,8 @@ because uninstall needs it.
 - Map loading screen titles, drawn on your PC in the original style. This needs the Windows fonts
   Times New Roman Bold and Arial Narrow; install.bat installs the Pillow package it uses. If either is
   missing, this part is skipped and the rest still installs.
-- The Tab scoreboards and some labels in the game's compiled scripts.
+- Some in-game pictures, such as the Tab scoreboards, mission banners, and trap and mission hints.
+- Some labels in the game's compiled scripts.
 
 Only text with a reviewed English translation is changed. To leave a part out, add an option when
 running install.bat or update.bat from a command prompt: `--no-ui`, `--no-loading`, `--no-scoreboard`
@@ -72,7 +96,7 @@ Chinese and English screens side by side in your browser and only reads your gam
 
 - Only game version v155 is supported.
 - Some text is still in Chinese, and some English labels may be cut off where the box is small.
-- Pictures with text baked in are not translated, apart from the map loading screen titles.
+- Many pictures with text baked in are still in Chinese.
 
 More detail for players is in [PLAYERS.md](PLAYERS.md).
 

@@ -4,6 +4,16 @@ This installs English text into **your own** game. The English files are built
 on your PC from the translations in this repo and your own installed game.
 No game files are included here and **nothing is uploaded anywhere**.
 
+## The easy way (recommended)
+
+If you got the game from [armangido/cookedpc](https://github.com/armangido/cookedpc), download its
+[Install.bat](https://github.com/armangido/cookedpc/releases/download/v155/Install.bat) again, run it, enter your
+game folder and choose **1** ("Play in English"). It needs no Python. The **Ni Zhan** shortcut, on the desktop and in
+the Start menu, then gets new translations at every start, so you never need update.bat. To go back to Chinese, run
+it again and choose **2**.
+
+The rest of this guide is for the manual way, with a game installed by WeGame.
+
 ## What you need
 
 - Windows with the Chinese 逆战 (WeGame) client installed.
@@ -13,10 +23,6 @@ No game files are included here and **nothing is uploaded anywhere**.
 - Close the game before installing.
 
 ## Install
-
-If you got the game with the `Install.bat` from armangido/cookedpc, run that file again and choose
-"Play in English". It needs no Python, and the "Ni Zhan" shortcut (on the desktop and in the Start menu) then
-gets new translations at every start. You never need update.bat. Otherwise:
 
 1. Download this repo (green "Code" button, "Download ZIP") and unzip it, or `git clone` it.
 2. Double-click **install.bat**.
@@ -60,6 +66,7 @@ version is not supported yet" and changes nothing.
 
 `%LOCALAPPDATA%\NiZhanTranslation\backups` holds your original files (needed
 for uninstall - do not delete it). `...\work` is temporary and cleaned up.
+With the easy way they are in the `_english` folder inside your game folder instead.
 
 ## Button and tab labels (UI packages)
 
