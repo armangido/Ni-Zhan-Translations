@@ -1,0 +1,403 @@
+{
+ "about": "Success and fail banners made from Assault Fire PH's pictures; see tools/ph_banners.py. sources: the PH pictures, by first 10 hex digits of the SHA-1 of their base pixels; split is the row between the two lines, cuts where each line is cut for the animated pieces. packages: Ni Zhan package -> texture -> what goes in it.",
+ "sources": {
+  "failed": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_GameOver_Failure_018",
+   "key": "69d97e1416",
+   "split": 126,
+   "cuts": [
+    239,
+    231
+   ]
+  },
+  "success": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_GameOver_Win_019",
+   "key": "aeb0186563",
+   "split": 126,
+   "cuts": [
+    241,
+    230
+   ]
+  },
+  "occupied": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_Occupation_Success_005",
+   "key": "db19b79501"
+  },
+  "occupied-blur": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_Occupation_Success_006",
+   "key": "724c86c9ac"
+  },
+  "lost": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_Occupation_Failure_005",
+   "key": "caee72fda4"
+  },
+  "lost-blur": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_Occupation_Failure_006",
+   "key": "f181c36d79"
+  },
+  "humans": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk",
+   "name": "Textures.T_HUD_Biochemical_ICON_005",
+   "key": "80b14243c0"
+  },
+  "humans-blur": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk",
+   "name": "Textures.T_HUD_Biochemical_ICON_006",
+   "key": "66be2b2c6d"
+  },
+  "mutants": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk",
+   "name": "Textures.T_HUD_Biochemical_ICON_009",
+   "key": "44ae8d4c31"
+  },
+  "mutants-blur": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk",
+   "name": "Textures.T_HUD_Biochemical_ICON_010",
+   "key": "8e4f4a7ce3"
+  }
+ },
+ "packages": {
+  "CookedPC/Effects/HudEffect/HUD_Effects.upk": {
+   "Textures.T_GameOver_Failure_001": {
+    "source": "failed",
+    "style": "outline",
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Failure_006": {
+    "source": "failed",
+    "style": "solid",
+    "piece": 0,
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Failure_007": {
+    "source": "failed",
+    "style": "blur",
+    "piece": 0,
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Failure_010": {
+    "source": "failed",
+    "style": "solid",
+    "piece": 1,
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Failure_011": {
+    "source": "failed",
+    "style": "blur",
+    "piece": 1,
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Failure_008": {
+    "source": "failed",
+    "style": "solid",
+    "piece": 2,
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Failure_009": {
+    "source": "failed",
+    "style": "blur",
+    "piece": 2,
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Failure_004": {
+    "source": "failed",
+    "style": "solid",
+    "piece": 3,
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Failure_005": {
+    "source": "failed",
+    "style": "blur",
+    "piece": 3,
+    "centre": [
+     513,
+     120
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_001": {
+    "source": "success",
+    "style": "outline",
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_006": {
+    "source": "success",
+    "style": "solid",
+    "piece": 0,
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_007": {
+    "source": "success",
+    "style": "blur",
+    "piece": 0,
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_010": {
+    "source": "success",
+    "style": "solid",
+    "piece": 1,
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_011": {
+    "source": "success",
+    "style": "blur",
+    "piece": 1,
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_008": {
+    "source": "success",
+    "style": "solid",
+    "piece": 2,
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_009": {
+    "source": "success",
+    "style": "blur",
+    "piece": 2,
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_004": {
+    "source": "success",
+    "style": "solid",
+    "piece": 3,
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_GameOver_Win_005": {
+    "source": "success",
+    "style": "blur",
+    "piece": 3,
+    "centre": [
+     513,
+     167
+    ],
+    "size": [
+     480,
+     70
+    ]
+   },
+   "Textures.T_Occupation_Success_005": {
+    "source": "occupied",
+    "scale": 0.72,
+    "anchor": [
+     255,
+     136
+    ],
+    "centre": [
+     128,
+     148
+    ]
+   },
+   "Textures.T_Occupation_Success_006": {
+    "source": "occupied-blur",
+    "scale": 0.72,
+    "anchor": [
+     255,
+     136
+    ],
+    "centre": [
+     128,
+     148
+    ]
+   },
+   "Textures.T_Occupation_Failure_005": {
+    "source": "lost",
+    "scale": 0.72,
+    "anchor": [
+     258,
+     138
+    ],
+    "centre": [
+     128,
+     148
+    ]
+   },
+   "Textures.T_Occupation_Failure_006": {
+    "source": "lost-blur",
+    "scale": 0.72,
+    "anchor": [
+     258,
+     138
+    ],
+    "centre": [
+     128,
+     148
+    ]
+   }
+  },
+  "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk": {
+   "Textures.T_HUD_Biochemical_ICON_005": {
+    "source": "humans",
+    "copy": true
+   },
+   "Textures.T_HUD_Biochemical_ICON_006": {
+    "source": "humans-blur",
+    "copy": true
+   },
+   "Textures.T_HUD_Biochemical_ICON_009": {
+    "source": "mutants",
+    "copy": true
+   },
+   "Textures.T_HUD_Biochemical_ICON_010": {
+    "source": "mutants-blur",
+    "copy": true
+   }
+  },
+  "CookedPC/Effects/HudEffect/HUD_Effects_3.upk": {
+   "Textures.T_GameOver_Victory_TaskVictory": {
+    "source": "success",
+    "style": "solid"
+   }
+  },
+  "CookedPC/Effects/HudEffect/HUD_Effects_4.upk": {
+   "Tex.T_HUD_AD14_TaskFail": {
+    "source": "failed",
+    "style": "solid"
+   },
+   "Tex.T_HUD_AD14_TaskSuccess": {
+    "source": "success",
+    "style": "solid"
+   }
+  },
+  "CookedPC/UI/TGJokerHUD.upk": {
+   "Textrue.T_Fail_02": {
+    "source": "failed",
+    "style": "solid"
+   },
+   "Textrue.T_Fail_03": {
+    "source": "failed",
+    "style": "solid"
+   }
+  },
+  "CookedPC/UI/TG_InGameHud.upk": {
+   "Textures.T_Rwsbliudong": {
+    "source": "failed",
+    "style": "white"
+   },
+   "Textures.T_Rwslliudong": {
+    "source": "success",
+    "style": "white"
+   }
+  }
+ }
+}

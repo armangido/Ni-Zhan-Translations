@@ -1,0 +1,75 @@
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import player_install  # noqa: E402
+import ph_banners  # noqa: E402
+
+try:
+    from PIL import Image, ImageChops, ImageDraw
+except ImportError:
+    Image = None
+
+
+def art():
+    """Two lines of light blocks on a see-through picture, like PH's "MISSION / FAILED!"."""
+    image = Image.new("RGBA", (512, 256), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(image)
+    for top, lefts in ((73, (120, 180, 240, 300)), (133, (135, 195, 260, 320))):
+        for left in lefts:
+            draw.rectangle([left, top, left + 40, top + 45], fill=(250, 240, 220, 255))
+    return image
+
+
+REF = {"split": 126, "cuts": [231, 245]}
+
+
+class PhBannerTests(unittest.TestCase):
+    def test_every_picture_names_a_known_source(self):
+        table = ph_banners.table()
+        for rel, pictures in table["packages"].items():
+            for name, spec in pictures.items():
+                self.assertIn(spec["source"], table["sources"], "%s %s" % (rel, name))
+
+    def test_packages_are_ones_the_pictures_piece_installs(self):
+        import nzqq_tr as tr
+        files = tr.load(tr.ROOT / "versions" / "v155" / "scoreboard-manifest.json")["files"]
+        self.assertFalse(set(ph_banners.table()["packages"]) - set(files))
+
+    def test_without_ph_nothing_changes(self):
+        with mock.patch.object(ph_banners, "folder", return_value=None):
+            rel = sorted(ph_banners.table()["packages"])[0]
+            self.assertEqual(ph_banners.apply(b"package", rel), b"package")
+            self.assertEqual(ph_banners.fingerprint(), b"")
+            self.assertIn("not found", ph_banners.summary())
+
+    def test_table_change_redoes_only_the_pictures(self):
+        self.assertIn("overrides/ph-banners.json", player_install.ONLY["pictures"])
+        self.assertIn("tools/ph_banners.py", player_install.ONLY["pictures"])
+
+    @unittest.skipIf(Image is None, "Pillow is not installed")
+    def test_four_pieces_add_up_to_the_line(self):
+        spec = {"style": "solid", "centre": [513, 120], "size": [480, 70]}
+        whole = ph_banners.lettering(art(), spec, REF, (1024, 256), None)
+        joined = Image.new("RGBA", (1024, 256), (0, 0, 0, 0))
+        for piece in range(4):
+            part = ph_banners.lettering(art(), dict(spec, piece=piece), REF, (1024, 256), None)
+            self.assertIsNotNone(part.getbbox())
+            joined.alpha_composite(part)
+        self.assertIsNone(ImageChops.difference(whole, joined).getbbox(alpha_only=False))
+        left, top, right, bottom = whole.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
+        self.assertLessEqual(right - left, 481)
+        self.assertLessEqual(bottom - top, 71)
+        self.assertAlmostEqual((left + right) / 2, 513, delta=2)
+
+    @unittest.skipIf(Image is None, "Pillow is not installed")
+    def test_every_style_draws_something(self):
+        for style in ("solid", "outline", "blur", "white"):
+            spec = {"style": style, "centre": [513, 120], "size": [480, 70]}
+            self.assertIsNotNone(ph_banners.lettering(art(), spec, REF, (1024, 256), None).getbbox(), style)
+
+
+if __name__ == "__main__":
+    unittest.main()

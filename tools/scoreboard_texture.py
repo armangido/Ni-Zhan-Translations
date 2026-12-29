@@ -182,6 +182,7 @@ def make_builder(game):
         import dialogue_boxes
         import match_banners
         import match_hud
+        import ph_banners
 
         data, names = raw, []
         if rel == REL:
@@ -209,6 +210,12 @@ def make_builder(game):
                                                labels=banners.get("labels", {}).get(rel),
                                                bare=set(banners.get("bare", ())), gaps=banners.get("gaps"))
             names += ["mission lines and dialogue"] + report
+        if rel in ph_banners.table()["packages"]:
+            report = []
+            patched = ph_banners.apply(data, rel, report=report)
+            if patched != data:
+                data, names = patched, names + ["Assault Fire PH banners"]
+            names += report
         return data, names
 
     return build

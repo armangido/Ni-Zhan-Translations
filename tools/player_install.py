@@ -25,6 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nzqq_tr as tr  # noqa: E402
 import dogtags  # noqa: E402
+import ph_banners  # noqa: E402
 import transactions  # noqa: E402
 import incoming as incoming_mod  # noqa: E402
 import export_f4_localizations as exporter  # noqa: E402
@@ -58,8 +59,8 @@ ONLY = {
         "quick_game_gfx", "room_settings_gfx", "ui_install", "ui_package")},
     "pictures": {"overrides/" + n + ".json" for n in (
         "description-cards", "dialogue-boxes", "match-hud-banners", "match-hud-captions", "scoreboard-captions",
-        "tab-scoreboard-captions")} | {"tools/" + n + ".py" for n in (
-        "badges", "description_cards", "dialogue_boxes", "match_banners", "match_hud")},
+        "tab-scoreboard-captions", "ph-banners")} | {"tools/" + n + ".py" for n in (
+        "badges", "description_cards", "dialogue_boxes", "match_banners", "match_hud", "ph_banners")},
     "script": {"overrides/script-strings.json", "tools/script_strings.py"},
 }
 VERSION_ONLY = {"ui": "ui-manifest.json", "pictures": "scoreboard-manifest.json", "script": "script-manifest.json"}
@@ -226,6 +227,7 @@ def content_digest(version):
             if p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc":
                 h.update(p.relative_to(r).as_posix().encode() + b"\0" + p.read_bytes() + b"\0")
     h.update(dogtags.fingerprint())      # the choices saved by the dog tag editor
+    h.update(ph_banners.fingerprint())   # the Assault Fire PH copy the mission banners come from
     return h.hexdigest()
 
 
@@ -250,6 +252,8 @@ def piece_inputs(version, piece):
                 h.update(rel.encode() + b"\0" + p.read_bytes() + b"\0")
     if piece == "ui":
         h.update(dogtags.fingerprint())
+    if piece == "pictures":
+        h.update(ph_banners.fingerprint())
     return h.hexdigest()
 
 
@@ -422,6 +426,7 @@ def do_install(game, backup_root, work_root, verbose, repo_info=None, ui=True, l
             say("In-game pictures: " + message)
         if count:
             say("In-game pictures: translated %d packages." % count)
+        say(ph_banners.summary())
     if script and "script" not in kept and not install_script(game, version, backup_root):
         failed.add("script")
     wanted = {"text": True, "ui": ui, "pictures": scoreboard, "script": script}

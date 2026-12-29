@@ -15,10 +15,12 @@ from pathlib import Path
 
 import name_plates
 import nzqq_tr as tr
+import ph_folder
 import ue3_texture as texture
 import ue3_texture_write as writer
 import ui_texture_captions as captions
 import upk_protected
+from ph_folder import settings_path
 
 PACKAGE = name_plates.table()["package"]
 MODES = ("ph", "text", "off")
@@ -36,15 +38,6 @@ NUMBERS = ("size", "x", "y")
 
 
 # ---------- the saved choices ----------
-
-def settings_path():
-    # player_install.data_root(), repeated because the installers that import this file are imported by it
-    own = tr.ROOT.parent
-    if not (own / "python" / "python.exe").is_file():
-        own = Path(os.environ.get("LOCALAPPDATA")
-                   or os.path.join(os.path.expanduser("~"), ".local", "share")) / "NiZhanTranslation"
-    return own / "dog-tags.json"
-
 
 def clean(settings):
     """-> the settings with only known keys and sensible values (the file and the editor's request are both input)."""
@@ -95,9 +88,7 @@ def ph_package(folder):
 
 
 def find_ph(saved=""):
-    guesses = [saved, os.environ.get("NZQQ_PH_DIR", "")]
-    guesses += ["%s:\\%s" % (drive, name) for drive in "DCE" for name in ("AssaultFirePH - Copy", "AssaultFirePH")]
-    for folder in guesses:
+    for folder in ph_folder.guesses(saved):
         if ph_package(folder):
             return str(folder)
     return ""
