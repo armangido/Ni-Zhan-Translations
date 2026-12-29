@@ -1,9 +1,12 @@
-"""Where the player's copy of Assault Fire PH is.  Both the dog tags and the mission banners read it (only read)."""
-import json
+"""The parts of Assault Fire PH that the translation draws from, kept in this repo under overrides/ph-art, so no
+copy of that game is needed.  The folder is laid out like PH's TGame folder, and its packages hold only the objects
+that are used (tools/ph_bundle.py makes them).  Both the dog tags and the mission banners read it."""
 import os
 from pathlib import Path
 
 import nzqq_tr as tr
+
+ART = tr.ROOT / "overrides" / "ph-art"
 
 
 def settings_path():
@@ -16,24 +19,6 @@ def settings_path():
     return own / "dog-tags.json"
 
 
-def saved_folder():
-    try:
-        return str(json.loads(settings_path().read_text("utf-8-sig")).get("ph") or "")
-    except (OSError, ValueError, AttributeError):
-        return ""
-
-
-def guesses(saved=""):
-    """Folders that may hold PH: the remembered one, NZQQ_PH_DIR, then the usual places."""
-    return [saved, os.environ.get("NZQQ_PH_DIR", "")] + [
-        "%s:\\%s" % (drive, name) for drive in "DCE" for name in ("AssaultFirePH - Copy", "AssaultFirePH")]
-
-
 def find():
-    """-> the folder that holds PH's CookedPC (the game folder or its TGame folder), or None."""
-    for folder in guesses(saved_folder()):
-        if folder:
-            for base in (Path(folder), Path(folder) / "TGame"):
-                if (base / "CookedPC").is_dir():
-                    return base
-    return None
+    """-> the folder that holds the bundled CookedPC, or None when it is missing."""
+    return ART if (ART / "CookedPC").is_dir() else None

@@ -28,11 +28,10 @@ PORT = 8766
 
 
 class Editor:
-    def __init__(self, game_raw, ph_dir, settings_file=None):
+    def __init__(self, game_raw, settings_file=None):
         self.settings_file = settings_file
         self.game = dogtags.Plates(game_raw)
-        package = dogtags.ph_package(ph_dir)
-        self.ph_dir = str(ph_dir) if package else ""
+        package = dogtags.ph_package()
         self.ph = dogtags.Plates(package.read_bytes()) if package else None
         self.lock = threading.Lock()
         self._matched = {}
@@ -54,7 +53,7 @@ class Editor:
             chosen = (saved or {"tags": {}})["tags"].get(str(card))
             plates.append({"id": card, "ph": english, "same": matched, "title": titles.get(str(card), ""),
                            "default": default, "choice": chosen or default, "changed": bool(chosen)})
-        return {"plates": plates, "saved": saved is not None, "ph": self.ph_dir,
+        return {"plates": plates, "saved": saved is not None, "ph": self.ph is not None,
                 "left": (saved or {}).get("left", dogtags.LEFT)}
 
     def picture(self, which, card):
@@ -83,7 +82,7 @@ class Editor:
             dogtags.drop_default_left(int(card), choice, sent["left"])
             if choice != dogtags.default_choice(int(card), self.matched(int(card))):
                 kept[card] = choice
-        return dogtags.save_settings({"ph": self.ph_dir, "left": sent["left"], "tags": kept}, self.settings_file)
+        return dogtags.save_settings({"left": sent["left"], "tags": kept}, self.settings_file)
 
 
 class Handler(http.server.BaseHTTPRequestHandler):
@@ -234,7 +233,7 @@ fetch('/state').then(function(r){return r.json()}).then(function(s){
   left=s.left;$('left').value=left;
   var n=plates.filter(function(p){return p.same}).length;
   $('about').textContent=plates.length+' plates. '+(hasPh?n+' have the same picture in Assault Fire PH and use its English plate unless you change them.'
-    :'Assault Fire PH was not found, so only your own words can be used.')+' Every other plate gets its English name small under the Chinese title, which stays as it is.'+' "Left, all plates" moves that English on every plate; a plate with its own Left keeps it.'+' Nothing reaches the game until you press Save and run update.bat.';
+    :'Assault Fire PH plates are missing, so only your own words can be used.')+' Every other plate gets its English name small under the Chinese title, which stays as it is.'+' "Left, all plates" moves that English on every plate; a plate with its own Left keeps it.'+' Nothing reaches the game until you press Save and run update.bat.';
   if(!s.saved)$('status').textContent='Press Save to keep these choices';
   render()});
 </script></body></html>
@@ -258,7 +257,6 @@ def serve(editor, port=PORT, open_browser=True):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--game-dir", type=Path, required=True, help="the client's TGame folder (only read)")
-    p.add_argument("--ph-dir", default="", help="the Assault Fire PH folder (only read)")
     p.add_argument("--version", default="v155")
     p.add_argument("--port", type=int, default=PORT)
     p.add_argument("--no-browser", action="store_true")
@@ -276,14 +274,10 @@ def main(argv=None):
     if raw is None:
         print("ERROR: the game's name plate file is not the version this translation knows.")
         return 1
-    saved = dogtags.load_settings() or {}
-    ph = a.ph_dir or dogtags.find_ph(saved.get("ph", ""))
-    if not dogtags.ph_package(ph):
-        ph = input("Path of your Assault Fire PH folder (or press Enter to go without it): ").strip().strip('"')
     ui_install.use_oodle(game)
-    editor = Editor(raw, ph)
+    editor = Editor(raw)
     if not editor.ph:
-        print("Assault Fire PH was not found; only your own words can be used.")
+        print("The plates in overrides/ph-art are missing; only your own words can be used.")
     print("Reading %d plates ..." % len(editor.game.exports), flush=True)
     serve(editor, a.port, not a.no_browser)
     return 0
