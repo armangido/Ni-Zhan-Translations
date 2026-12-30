@@ -26,6 +26,7 @@ PACKAGE = name_plates.table()["package"]
 MODES = ("ph", "text", "off")
 PH_STILL_CHINESE = {10237, 10238}          # Assault Fire PH never translated these two
 PH_NOT_ENGLISH = {10019: "Butcher Ender"}  # PH's plate is in Tagalog, so own words are the better start
+PH_OTHER_TITLE = {10245}                   # PH calls this hero title "Elite"; our own name goes beside the Chinese
 # Titles sit in the top left of a 256x64 plate; the rest of the picture tells whether two plates share their art.
 TITLE_BAND = (176, 35)
 SAME_ART = 20          # mean colour difference outside the title band (same art: under 11, other art: over 25)
@@ -188,7 +189,7 @@ def drop_default_left(card, choice, left):
 def default_choice(card, matched):
     if card in PH_NOT_ENGLISH:
         return {"mode": "text", "text": PH_NOT_ENGLISH[card]}
-    if matched and card not in PH_STILL_CHINESE:
+    if matched and card not in PH_STILL_CHINESE | PH_OTHER_TITLE:
         return {"mode": "ph"}
     # every other plate with an English name gets it small beside the Chinese
     return {"mode": "text" if str(card) in name_plates.table()["plates"] else "off"}
