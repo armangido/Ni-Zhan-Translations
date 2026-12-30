@@ -1,4 +1,4 @@
-"""Make the Depot's item names fit their boxes (AvatarRoom, NewLibrary and AvatarEquipDetail movies).
+"""Make the Depot's and the Store's item names fit their boxes (AvatarRoom, NewLibrary, AvatarEquipDetail and ShopRoom movies).
 
 The English names are longer than the Chinese ones and were cut off.  The fields are found by their library
 symbol and instance name (not by text: the game fills them at run time), and get a smaller font; the slot
@@ -7,6 +7,7 @@ name and the tooltip title, which wrap, also get a box tall enough for a second 
   LabelSetName.textField                    item card name        18 -> 15
   ItemTip_Library.WeaponName                tooltip title         24 -> 18, two lines
   AvatarEquipDetailItemRenderer.ItemName    equipment slot name   16 -> 12, two lines
+  LabelName.Name (ShopRoom)                 Store card name       18 -> 14
 
 A field that does not have the size listed here is left alone."""
 import struct
@@ -21,6 +22,8 @@ FITS = {
     "AvatarRoom": [("LabelSetName", "textField", 18, 15, None)],
     "NewLibrary": [("ItemTip_Library", "WeaponName", 24, 18, 50)],
     "AvatarEquipDetail": [("AvatarEquipDetailItemRenderer", "ItemName", 16, 12, 34)],
+    # Store cards (new UI): names like "Standard EXP Bonus Card" were cut at the game's size 18.
+    "ShopRoom": [("LabelName", "Name", 18, 14, None)],
 }
 
 
