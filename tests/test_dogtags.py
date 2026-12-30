@@ -43,6 +43,7 @@ class Choices(unittest.TestCase):
         self.assertEqual(dogtags.default_choice(99999, False), {"mode": "off"})     # no English name
         self.assertEqual(dogtags.default_choice(10237, True), {"mode": "text"})     # still Chinese in PH
         self.assertEqual(dogtags.default_choice(10019, True)["mode"], "text")       # Tagalog in PH
+        self.assertEqual(dogtags.default_choice(10245, True), {"mode": "text"})     # another title in PH
 
     def test_nothing_saved_changes_nothing(self):
         self.assertEqual(dogtags.patch_package(b"package", None), b"package")
