@@ -1,6 +1,102 @@
 {
   "about": "Text painted into textures inside the UI packages, repainted by tools/ui_texture_captions.py during the UI install. Per package and texture export name: source = the Chinese in the picture (read from the owner's screenshot), english = the label drawn instead, size/format = the texture, mip_sha256 = SHA-256 of the original base mip (any other texture is left alone), box = [left, top, right, bottom) painted out and centred in, texture pixels, glyphs = where the Chinese glyphs are (their colour is reused), font_size = largest font size tried, align \"left\" starts the label at the box's left edge (plus margin) instead of centring it. A texture with several labels lists them under captions.",
   "CookedPC/UI/TGUI_Movies_NewUI.upk": {
+    "MultiPlayerRoom_I4F1": {
+      "source": "守卫者",
+      "english": "GSDU",
+      "size": [
+        512,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "15a36a542d0cdeed4e49f1ec7ce5209111145fe4b4a32ef7a48e931954817cc5",
+      "box": [205, 44, 334, 88],
+      "glyphs": [210, 48, 325, 85],
+      "face": "title",
+      "font_size": 31,
+      "shadow": 110,
+      "margin": 4
+    },
+    "MultiPlayerRoom_I4F6": {
+      "source": "守卫者",
+      "english": "GSDU",
+      "size": [
+        512,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "6b4b461fba868db6961ba782db04eab37e8b4e6a77d33139bea263061c55b627",
+      "box": [205, 44, 334, 88],
+      "glyphs": [210, 48, 325, 85],
+      "face": "title",
+      "font_size": 31,
+      "shadow": 110,
+      "margin": 4
+    },
+    "MultiPlayerRoom_I4F8": {
+      "source": "守卫者",
+      "english": "GSDU",
+      "size": [
+        512,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "db3601cb4ddb7a8b1f2e867bc25a9b9ef7d93e098ae512e4f614a347fc928f5a",
+      "box": [205, 44, 334, 88],
+      "glyphs": [210, 48, 325, 85],
+      "face": "title",
+      "font_size": 31,
+      "shadow": 110,
+      "margin": 4
+    },
+    "MultiPlayerRoom_I4FB": {
+      "source": "突击者",
+      "english": "Ranger",
+      "size": [
+        512,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "132754b41f531176b9d4bef038b01772c4ec7e5ea04c043ddd157c93dcda4907",
+      "box": [190, 44, 316, 88],
+      "glyphs": [200, 48, 311, 85],
+      "face": "title",
+      "font_size": 31,
+      "shadow": 110,
+      "margin": 4
+    },
+    "MultiPlayerRoom_I4FE": {
+      "source": "突击者",
+      "english": "Ranger",
+      "size": [
+        512,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "2c7e09cfc6281ee43dd5e6742f1adea57265063b02a19a0d987b429da92a3e7a",
+      "box": [190, 44, 316, 88],
+      "glyphs": [200, 48, 311, 85],
+      "face": "title",
+      "font_size": 31,
+      "shadow": 110,
+      "margin": 4
+    },
+    "MultiPlayerRoom_I500": {
+      "source": "突击者",
+      "english": "Ranger",
+      "size": [
+        512,
+        128
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "1523edd4c6cf9d8be5a97bcd4a93c9b1ad4b6f73a0c013fbaca45e07a75cafa5",
+      "box": [190, 44, 316, 88],
+      "glyphs": [200, 48, 311, 85],
+      "face": "title",
+      "font_size": 31,
+      "shadow": 110,
+      "margin": 4
+    },
     "MultiPlayerRoom_I530": {
       "source": "玩家列表",
       "english": "Player List",

@@ -24,6 +24,7 @@ import ue3_texture_write as writer
 import upk_protected
 
 CAPTIONS = Path(__file__).resolve().parents[1] / "overrides" / "ui-texture-captions.json"
+TITLE_FACE = Path(__file__).resolve().parent / "fonts" / "RussoOne-Regular.ttf"
 
 
 class Unavailable(RuntimeError):
@@ -40,14 +41,17 @@ def paths(root=None):
     return tuple(sorted(table(root)))
 
 
-def _font(size):
+def _font(size, face=None):
     try:
         from PIL import ImageFont
     except ImportError as e:
         raise Unavailable("Pillow is not installed") from e
     import scoreboard_texture
 
-    font = scoreboard_texture.caption_font(size)
+    if face == "title":     # the bundled square face, close to the game's own heavy Chinese one
+        font = ImageFont.truetype(str(TITLE_FACE), size)
+    else:
+        font = scoreboard_texture.caption_font(size)
     if not hasattr(font, "getbbox") or type(font).__name__ != "FreeTypeFont":
         raise Unavailable("no TrueType font for the caption")
     return font
@@ -102,7 +106,7 @@ def repaint(rgba, w, h, spec):
         return image.tobytes()
     room = r - l - 2 * spec.get("margin", 8)
     for size in range(spec["font_size"], 7, -1):
-        font = _font(size)
+        font = _font(size, spec.get("face"))
         x0, y0, x1, y1 = draw.textbbox((0, 0), label, font=font)
         if x1 - x0 <= room and y1 - y0 <= b - t:
             break
@@ -152,7 +156,7 @@ def _place(image, spec, label, colour):
     room_h = b - t - slant * (r - l)
     probe = ImageDraw.Draw(image)
     for size in range(spec["font_size"], 7, -1):
-        font = _font(size)
+        font = _font(size, spec.get("face"))
         x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge, align="center")
         # several lines can measure to fractions of a pixel
         x0, y0, x1, y1 = math.floor(x0), math.floor(y0), math.ceil(x1), math.ceil(y1)

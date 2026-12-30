@@ -73,6 +73,9 @@ class TableTests(unittest.TestCase):
                                                                "158 161 163 16C 170 171 174".split()),
                                                              "MultiPlayerRoom_I530", "MultiPlayerRoom_I533",
                                                              "MultiPlayerRoom_I536", "MultiPlayerRoom_I539",
+                                                             # the team banners over the player slots
+                                                             *("MultiPlayerRoom_I" + n for n in
+                                                               "4F1 4F6 4F8 4FB 4FE 500".split()),
                                                              "Background_New_I1CA",
                                                              "NewLibrary_I2DC", *("ChannelList_I" + n for n in
                                                                                   "21E 221 4BD 509".split()),
