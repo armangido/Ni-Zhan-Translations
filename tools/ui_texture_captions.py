@@ -25,6 +25,7 @@ import upk_protected
 
 CAPTIONS = Path(__file__).resolve().parents[1] / "overrides" / "ui-texture-captions.json"
 TITLE_FACE = Path(__file__).resolve().parent / "fonts" / "RussoOne-Regular.ttf"
+TEXT_FACE = TITLE_FACE.with_name("SairaSemiCondensed-Bold.ttf")
 
 
 class Unavailable(RuntimeError):
@@ -50,6 +51,8 @@ def _font(size, face=None):
 
     if face == "title":     # the bundled square face, close to the game's own heavy Chinese one
         font = ImageFont.truetype(str(TITLE_FACE), size)
+    elif face == "text":    # the bundled narrow bold face, close to the game's small Chinese labels
+        font = ImageFont.truetype(str(TEXT_FACE), size)
     else:
         font = scoreboard_texture.caption_font(size, face)
     if not hasattr(font, "getbbox") or type(font).__name__ != "FreeTypeFont":
@@ -65,7 +68,7 @@ def repaint(rgba, w, h, spec):
         raise Unavailable("Pillow is not installed") from e
     l, t, r, b = spec["box"]
     clear = spec.get("clear", False)
-    inside = 0 <= l < r <= w if clear else 0 < l < r < w
+    inside = 0 <= l < r <= w if clear or spec.get("ribbon") else 0 < l < r < w
     if not (inside and 0 <= t < b <= h):
         raise ValueError("caption box outside the texture")
     source = Image.frombytes("RGBA", (w, h), bytes(rgba))
@@ -76,6 +79,8 @@ def repaint(rgba, w, h, spec):
     rise = slant * (r - l)
     if spec.get("painted"):     # the caller has already taken the old lettering off
         pass
+    elif spec.get("ribbon"):
+        _plain_ribbon(image, spec["box"])
     elif clear:
         image.paste((0, 0, 0, 0), (l, t, r, b))
     elif spec.get("solid"):     # a flat badge: paint the colour round the lettering over the whole box
@@ -99,7 +104,7 @@ def repaint(rgba, w, h, spec):
     if "colour" in spec:
         colour = tuple(spec["colour"])
     label = spec["english"]
-    if clear or slant or "squeeze" in spec:
+    if clear or slant or "squeeze" in spec or "angle" in spec:
         _place(image, spec, label, colour)
         if "reveal" in spec:
             _reveal(image, source, spec)
@@ -127,6 +132,29 @@ def repaint(rgba, w, h, spec):
     return image.tobytes()
 
 
+def _plain_ribbon(image, box):
+    """Take the lettering off a yellow corner ribbon: its stripes run across, so every other pixel of a row
+    gets that row's yellow.  Alpha is kept, and with it the ribbon's shape."""
+    l, t, r, b = box
+    pixels = image.load()
+
+    def yellow(p):
+        return p[3] > 200 and p[0] > 170 and 120 < p[1] < 210 and p[2] < 70
+
+    rows = {}
+    for y in range(t, b):
+        found = sorted(pixels[x, y][:3] for x in range(l, r) if yellow(pixels[x, y]))
+        if found:
+            rows[y] = found[len(found) // 2]
+    if not rows:
+        raise ValueError("no ribbon colour in the caption box")
+    for y in range(t, b):
+        colour = rows[min(rows, key=lambda row: abs(row - y))]
+        for x in range(l, r):
+            if pixels[x, y][3]:
+                pixels[x, y] = colour + (pixels[x, y][3],)
+
+
 def _reveal(image, source, spec):
     """For the frames of an animation that wipes a logo in or out: show each column of the new lettering
     only as strongly as the old lettering showed at the same place.  "reveal" is the old lettering's left
@@ -147,7 +175,8 @@ def _place(image, spec, label, colour):
     """Draw a label that the game stretches or that sits on a slant.
 
     "squeeze" is the width factor applied in texture pixels (the movie scales the texture unevenly, so
-    this keeps the letters' shape on screen), "slant" turns the label, "outline" adds a dark edge."""
+    this keeps the letters' shape on screen), "slant" turns the label, "outline" adds a dark edge.
+    "angle" turns the label that many degrees (negative: reading downwards) about "centre"."""
     from PIL import Image, ImageDraw
 
     l, t, r, b = spec["box"]
@@ -168,12 +197,16 @@ def _place(image, spec, label, colour):
         raise ValueError("caption does not fit: " + label)
     ink = Image.new("RGBA", (x1 - x0, y1 - y0), colour[:3] + (0,))
     ImageDraw.Draw(ink).text((-x0, -y0), label, font=font, fill=colour, stroke_width=edge, align=lines,
-                             spacing=spec.get("spacing", 4), stroke_fill=(25, 22, 45, colour[3]))
+                             spacing=spec.get("spacing", 4), stroke_fill=tuple(spec.get("edge_colour", (25, 22, 45))) + (colour[3],))
     ink = ink.resize((max(1, round(ink.width * squeeze)), ink.height), Image.LANCZOS)
     if slant:
         ink = ink.rotate(math.degrees(math.atan(slant)), Image.BICUBIC, expand=True)
+    if "angle" in spec:
+        ink = ink.rotate(spec["angle"], Image.BICUBIC, expand=True)
     x = l + (spec.get("margin", 2) if spec.get("align") == "left" else (r - l - ink.width) // 2)
     y = t + (b - t - ink.height) // 2
+    if "centre" in spec:
+        x, y = spec["centre"][0] - ink.width // 2, spec["centre"][1] - ink.height // 2
     layer = Image.new("RGBA", image.size, (0, 0, 0, 0))
     layer.paste(ink, (x, y))
     image.alpha_composite(layer.crop((l, t, r, b)), (l, t))

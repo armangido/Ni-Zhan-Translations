@@ -48,7 +48,8 @@ class TableTests(unittest.TestCase):
         table = captions.table(ROOT)
         self.assertEqual(set(captions.paths(ROOT)), {REL, "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
                                                      "CookedPC/UI/TG_LobbyHotUpdate.upk",
-                                                     "CookedPC/UI/TGUI_Movies.upk"})
+                                                     "CookedPC/UI/TGUI_Movies.upk",
+                                                     "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk"})
         spec = table[REL]["MultiPlayerRoom_I530"]
         self.assertEqual((spec["source"], spec["english"]), ("玩家列表", "Player List"))
         l, t, r, b = spec["box"]

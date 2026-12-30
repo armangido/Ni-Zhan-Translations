@@ -1858,5 +1858,178 @@
       "outline": 1,
       "margin": 1
     }
+  },
+  "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk": {
+    "Expression_I65": {
+      "source": "待装配",
+      "english": "Empty",
+      "size": [
+        64,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "d1963dd59a0d2d3e265226c4082734ce9f6f3c510b5c1d9113b4325674b14fe0",
+      "box": [
+        0,
+        43,
+        64,
+        64
+      ],
+      "face": "text",
+      "font_size": 18,
+      "clear": true,
+      "colour": [
+        255,
+        255,
+        255,
+        255
+      ]
+    },
+    "Expression_I2F": {
+      "source": "使用中",
+      "english": "In Use",
+      "size": [
+        64,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "24f6776f3df374834970fe53ca1ecf0dbb2b3c36e7dfa0150485e64482df8784",
+      "box": [
+        3,
+        2,
+        61,
+        30
+      ],
+      "face": "text",
+      "font_size": 19,
+      "solid": true,
+      "colour": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "margin": 2
+    },
+    "Expression_I83": {
+      "source": "装备中",
+      "english": "Equipped",
+      "size": [
+        64,
+        64
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "db68518d3f78e2e937100cf425a10e6e83e5ede1fa4393f34427766c27422902",
+      "box": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "face": "text",
+      "font_size": 13,
+      "ribbon": true,
+      "angle": -45,
+      "centre": [
+        41,
+        23
+      ],
+      "colour": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "outline": 1,
+      "edge_colour": [
+        122,
+        84,
+        8
+      ]
+    },
+    "Expression_I9D": {
+      "source": "前往购买 >",
+      "english": "Buy  >",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "3c930e29820e5b14f6730bbac7630f4b9423d08701019912bb9a3baa0cf9acda",
+      "box": [
+        14,
+        4,
+        122,
+        29
+      ],
+      "face": "text",
+      "font_size": 19,
+      "dark": true,
+      "shadow": 0,
+      "margin": 4
+    },
+    "Expression_I9F": {
+      "source": "前往购买 >",
+      "english": "Buy  >",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "e23a7c6473065b1804f5160e9fa8d82459c5c6d68f57e429fd6b559f8b63458d",
+      "box": [
+        14,
+        4,
+        122,
+        29
+      ],
+      "face": "text",
+      "font_size": 19,
+      "dark": true,
+      "shadow": 0,
+      "margin": 4
+    },
+    "Expression_IA1": {
+      "source": "前往购买 >",
+      "english": "Buy  >",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "424215522c3ea3843e9a473f7542362bbe4f2cd2cd65824e54df152cbc91fe56",
+      "box": [
+        14,
+        4,
+        122,
+        29
+      ],
+      "face": "text",
+      "font_size": 19,
+      "dark": true,
+      "shadow": 0,
+      "margin": 4
+    },
+    "Expression_IA3": {
+      "source": "前往购买 >",
+      "english": "Buy  >",
+      "size": [
+        128,
+        32
+      ],
+      "format": "PF_DXT5",
+      "mip_sha256": "97cb89fdf58aefe0aa58dc9fa284cd2ed0e5ff59330e03ae37c407033012c2fd",
+      "box": [
+        14,
+        4,
+        122,
+        29
+      ],
+      "face": "text",
+      "font_size": 19,
+      "dark": true,
+      "shadow": 0,
+      "margin": 4
+    }
   }
 }
