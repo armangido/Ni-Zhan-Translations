@@ -150,6 +150,26 @@
    "package": "CookedPC/Bio/BioZombieHUD.upk",
    "name": "Zombie.ZombieMatrixIcon",
    "key": "30167d1087"
+  },
+  "attached": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_HUD_Adsorption_Success_05",
+   "key": "00a4d400bb"
+  },
+  "attached-blur": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_HUD_Adsorption_Success_06",
+   "key": "5aba8ec343"
+  },
+  "nailed": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_Killeffect_Singled_Win_007",
+   "key": "56d3416119"
+  },
+  "nailed-blur": {
+   "package": "CookedPC/Effects/HudEffect/HUD_Effects.upk",
+   "name": "Textures.T_Killeffect_Singled_Win_008",
+   "key": "a6337b17ca"
   }
  },
  "packages": {
@@ -201,6 +221,38 @@
      128,
      148
     ]
+   },
+   "Textures.T_HUD_Adsorption_Success_05": {
+    "source": "attached",
+    "scale": 1,
+    "anchor": [
+     260,
+     35
+    ],
+    "centre": [
+     131,
+     177
+    ]
+   },
+   "Textures.T_HUD_Adsorption_Success_06": {
+    "source": "attached-blur",
+    "scale": 1,
+    "anchor": [
+     261,
+     35
+    ],
+    "centre": [
+     131,
+     178
+    ]
+   },
+   "Textures.T_Killeffect_Singled_Win_007": {
+    "source": "nailed",
+    "copy": true
+   },
+   "Textures.T_Killeffect_Singled_Win_008": {
+    "source": "nailed-blur",
+    "copy": true
    }
   },
   "CookedPC/Effects/HudEffect/HUD_Effects_Biochemical.upk": {
