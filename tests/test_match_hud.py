@@ -22,6 +22,12 @@ class MatchHudDataTests(unittest.TestCase):
                     if "title" in caption:
                         self.assertTrue(caption["title"].isascii(), (rel, name, caption["title"]))
                         continue
+                    if "word" in caption or "badge" in caption:
+                        english = caption.get("word") or caption["badge"]
+                        self.assertTrue(english and english.isascii(), (rel, name, english))
+                        l, t, r, b = caption["box"]
+                        self.assertTrue(0 <= l < r <= w and 0 <= t < b <= h, (rel, name, caption["source"]))
+                        continue
                     text = "".join(t for t, _ in caption["spans"])
                     self.assertTrue(text and text.isascii(), (rel, name, text))
                     for l, t, r, b in (caption["erase"] + ([caption["icon"]] if "icon" in caption else [])
@@ -56,6 +62,26 @@ class MatchHudPaintTests(unittest.TestCase):
                 _image, boxes = match_hud.repaint(bytes(w * h * 4), w, h, spec["captions"])
                 for l, t, r, b in boxes:
                     self.assertTrue(0 <= l < r <= w and 0 <= t < b <= h)
+
+    def test_a_popup_word_replaces_the_old_one_where_it_stood(self):
+        spec = match_hud.table()["CookedPC/Effects/HudEffect/HUD_Effects_3.upk"]["Tex.T_HUD_AD8_Bullet01"]
+        caption, (w, h) = spec["captions"][0], spec["size"]
+        old = Image.new("RGBA", (w, h))
+        old.paste((255, 0, 0, 255), (0, 0, w, h))          # nothing of this may be left
+        image, _ = match_hud.repaint(old.tobytes(), w, h, [caption])
+        self.assertEqual(image.getpixel((0, 0))[3], 0)
+        left, top, right, bottom = image.getchannel("A").point(lambda a: 255 if a > 200 else 0).getbbox()
+        box = caption["box"]
+        self.assertLessEqual(abs((left + right) - (box[0] + box[2])), 4)
+        self.assertLessEqual(abs((bottom - top) - (box[3] - box[1])), 6)
+
+    def test_a_badge_keeps_the_art_outside_its_name(self):
+        spec = match_hud.table()["CookedPC/PVE/PVEHUD.upk"]["Textures.T_PVE_HUD_Skills_02A"]
+        caption, (w, h) = spec["captions"][0], spec["size"]
+        old = Image.new("RGBA", (w, h), (90, 40, 160, 255))
+        image, boxes = match_hud.repaint(old.tobytes(), w, h, [caption])
+        self.assertEqual(image.getpixel((128, 60)), (90, 40, 160, 255))
+        self.assertNotEqual(image.tobytes(), old.tobytes())
 
     def test_a_mirrored_caption_is_the_same_picture_back_to_front(self):
         spec = match_hud.table()["CookedPC/PVE/IFHUD.upk"]["Textures.T_VFX_HUD_Store"]

@@ -1,5 +1,19 @@
 {
  "about": "Text painted into the in-match HUD textures, repainted by tools/match_hud.py with the scoreboard install. Per package and \"Group.Name\" texture: size, and captions (boxes to clear, coloured English spans, anchor x/y, largest font size, widest text). source is the Chinese in the picture.",
+ "CookedPC/Effects/HudEffect/HUD_Effects_3.upk": {
+   "Tex.T_HUD_AD8_Arrow01": {"size": [64, 32], "captions": [{"source": "伤害", "word": "DAMAGE", "box": [6, 6, 58, 27]}]},
+   "Tex.T_HUD_AD8_Bullet01": {"size": [64, 32], "captions": [{"source": "子弹", "word": "AMMO", "box": [6, 6, 58, 27]}]},
+   "Tex.T_HUD_AD8_Hurt01": {"size": [64, 32], "captions": [{"source": "箭头", "word": "ARROW", "box": [6, 6, 58, 27]}]}
+  },
+ "CookedPC/PVE/PVEHUD.upk": {
+   "Textures.T_PVE_HUD_Skills_01A": {"size": [256, 256], "captions": [{"source": "磁暴", "badge": "MAG STORM", "box": [62, 170, 172, 224], "centre": [124, 126], "top": "#ffffff", "bottom": "#cdb9b9"}]},
+   "Textures.T_PVE_HUD_Skills_02A": {"size": [256, 256], "captions": [{"source": "弹药全满", "badge": "FULL AMMO", "box": [60, 173, 206, 213], "centre": [131, 128], "top": "#ffffff", "bottom": "#beaae1"}]},
+   "Textures.T_PVE_HUD_Skills_03A": {"size": [256, 256], "captions": [{"source": "怪物缓速", "badge": "SLOW FOES", "box": [60, 169, 208, 210], "centre": [133, 128], "top": "#ebffff", "bottom": "#8cdce6"}]},
+   "Textures.T_PVE_HUD_Skills_04A": {"size": [256, 256], "captions": [{"source": "双倍金钱", "badge": "2x MONEY", "box": [52, 181, 210, 225], "centre": [133, 126], "top": "#fffce1", "bottom": "#f0d778"}]},
+   "Textures.T_PVE_HUD_Skills_05A": {"size": [256, 256], "captions": [{"source": "双倍射速", "badge": "2x FIRE RATE", "box": [50, 181, 214, 225], "centre": [130, 126], "top": "#f5ffff", "bottom": "#96cde1"}]},
+   "Textures.T_PVE_HUD_Skills_06A": {"size": [256, 256], "captions": [{"source": "双倍移动", "badge": "2x SPEED", "box": [50, 168, 212, 212], "centre": [133, 127], "top": "#f5ffe1", "bottom": "#aae18c"}]},
+   "Textures.T_PVE_HUD_Skills_07A": {"size": [256, 256], "captions": [{"source": "血量全满", "badge": "FULL HEALTH", "box": [49, 177, 210, 221], "centre": [131, 128], "top": "#ffebe1", "bottom": "#fa8c78"}]}
+  },
  "CookedPC/PVE/AD43_HUD.upk": {
   "Texture.TaskA_01": {
    "size": [

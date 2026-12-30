@@ -39,6 +39,16 @@ class PhBannerTests(unittest.TestCase):
         files = tr.load(tr.ROOT / "versions" / "v155" / "scoreboard-manifest.json")["files"]
         self.assertFalse(set(ph_banners.table()["packages"]) - set(files))
 
+    def test_no_name_is_listed_twice(self):
+        # JSON keeps only the last of two equal names, so a second block for a package would drop the first
+        def unique(pairs):
+            names = [k for k, _ in pairs]
+            self.assertEqual(sorted(names), sorted(set(names)))
+            return dict(pairs)
+        import json
+        path = player_install.tr.ROOT / "overrides" / "ph-banners.json"
+        json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique)
+
     def test_animation_pictures_name_known_sources(self):
         table = ph_banners.table()
         for systems in table["animations"].values():
