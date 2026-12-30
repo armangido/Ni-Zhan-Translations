@@ -267,6 +267,23 @@ class PlainCodeConstantTests(unittest.TestCase):
         self.assertIn(b"\x04\x1fAdv.\x00\x0b", new)
         self.assertEqual(new.count(b"\x04\x1fEvent\x00"), 2)
 
+    def test_followed_constant_changes_only_in_front_of_its_mark(self):
+        unit = b"\x34" + "秒".encode("utf-16-le") + b"\0\0"
+        room = unit + b"\x16\x16\x1fTGRoomTips\x00"
+        other = unit + b"\x16\x0f" + b"\x0b" * 60
+        code = b"\x0b" * 8 + other + room + b"\x0b" * 8
+        new, counts = ss.patch(synthetic_package(code), {}, followed={"秒": {"english": "s", "by": "TGRoomTips"}})
+        self.assertEqual(counts, {"秒": 1})
+        plain = ss.decompress(new)
+        self.assertEqual(len(plain), len(code))
+        self.assertIn(other, plain)
+        self.assertIn(b"\x1fs  \x00\x16\x16\x1fTGRoomTips", plain)
+
+    def test_listed_respawn_unit_fits(self):
+        rows = ss.followed_for(REL, ROOT)
+        self.assertEqual(rows, {"秒": {"english": "s", "by": "TGRoomTips"}})
+        ss.encode("秒", rows["秒"]["english"], statement_follows=False)
+
 
 if __name__ == "__main__":
     unittest.main()

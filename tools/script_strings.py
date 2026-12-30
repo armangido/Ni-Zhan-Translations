@@ -128,6 +128,7 @@ def decompress(data, table=None):
 # argument (``SetString("PowerLabel", "...")`` is followed by EX_EndFunctionParms 0x16), the VM would run
 # the filler as extra arguments and then loop forever on 0x16, so there the English is padded with spaces.
 STATEMENT_START = frozenset((0x0F, 0x04, 0x06, 0x07, 0x0B, 0x53))
+FOLLOWED_WITHIN = 48
 
 
 def encode(source, english, statement_follows=True):
@@ -207,16 +208,19 @@ def patch_plain(data, table_, code=None):
     return bytes(out), counts
 
 
-def patch(data, table_, code=None, wrapped=None, defaults=None):
+def patch(data, table_, code=None, wrapped=None, defaults=None, followed=None):
     """table_: {Chinese source: English}.  -> (new bytes, {source: count replaced}).
 
     code: bytecode constants of an uncompressed package (in a compressed one table_ already holds them).
     wrapped: {Chinese source: {"english", "close", "close_english"}}, constants that open a string join
     in a compressed package (see the module notes).
-    defaults: {Chinese source: English}, serialized string defaults of a compressed package."""
+    defaults: {Chinese source: English}, serialized string defaults of a compressed package.
+    followed: {Chinese source: {"english", "by"}}, constants of a compressed package replaced only where
+    the ASCII constant "by" comes within FOLLOWED_WITHIN bytes after them, for a word the script uses in
+    other places that must stay as they are (the unit of the room's respawn times)."""
     if not compressed(data):
-        if wrapped:
-            raise Unsupported("wrapped constants are listed only for compressed packages")
+        if wrapped or followed:
+            raise Unsupported("wrapped and followed constants are listed only for compressed packages")
         if defaults:
             raise Unsupported("an uncompressed package lists its string defaults with its other strings")
         return patch_plain(data, table_, code)
@@ -225,6 +229,9 @@ def patch(data, table_, code=None, wrapped=None, defaults=None):
     wrapped = wrapped or {}
     if set(wrapped) & set(table_):
         raise Unsupported("a source is listed both as a plain and as a wrapped constant")
+    followed = followed or {}
+    if set(followed) & (set(table_) | set(wrapped)):
+        raise Unsupported("a source is listed both as a followed and as another constant")
     table = chunks(data)
     plain = bytearray(decompress(data, table))
     original = bytes(plain)
@@ -238,6 +245,18 @@ def patch(data, table_, code=None, wrapped=None, defaults=None):
             plain[at:end] = new
             n += 1
             at = plain.find(old, at + len(new))
+        counts[source] = n
+    for source, row in followed.items():
+        old, _ = encode(source, row["english"])
+        mark = bytes([EX_STRING]) + row["by"].encode("ascii") + b"\0"
+        n, at = 0, plain.find(old)
+        while at >= 0:
+            end = at + len(old)
+            if plain.find(mark, end, end + FOLLOWED_WITHIN) >= 0:
+                _, new = encode(source, row["english"], end < len(plain) and plain[end] in STATEMENT_START)
+                plain[at:end] = new
+                n += 1
+            at = plain.find(old, end)
         counts[source] = n
     for source, row in wrapped.items():
         head = bytes([EX_UNICODE_STRING]) + source.encode("utf-16-le") + b"\0\0"
@@ -312,6 +331,11 @@ def wrapped_for(rel, root=None):
     return strings_for(rel, root, "wrapped")
 
 
+def followed_for(rel, root=None):
+    """Constants replaced only in front of a named ASCII constant ("followed" in script-strings.json)."""
+    return strings_for(rel, root, "followed")
+
+
 def defaults_for(rel, root=None):
     """String defaults of a compressed package ("defaults" in script-strings.json)."""
     return strings_for(rel, root, "defaults")
@@ -326,11 +350,13 @@ def install(game, version, backup_root, apply=True):
 
     def build(rel, raw):
         table, code, wrapped, defaults = strings_for(rel), code_for(rel), wrapped_for(rel), defaults_for(rel)
-        new, counts = patch(raw, table, code, wrapped, defaults)
+        followed = followed_for(rel)
+        new, counts = patch(raw, table, code, wrapped, defaults, followed)
         missing = [s for s, n in counts.items() if n == 0]
         if missing:
             raise Unsupported("not found in %s: %s" % (rel, ", ".join(missing)))
-        return new, sorted({**table, **code, **defaults, **{s: r["english"] for s, r in wrapped.items()}})
+        rows = {**wrapped, **followed}
+        return new, sorted({**table, **code, **defaults, **{s: r["english"] for s, r in rows.items()}})
 
     return loading_install.install(game, version, backup_root, apply=apply, builder=build,
                                    check_fonts=False, manifest_file=manifest)

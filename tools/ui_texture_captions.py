@@ -24,6 +24,7 @@ import ue3_texture_write as writer
 import upk_protected
 
 CAPTIONS = Path(__file__).resolve().parents[1] / "overrides" / "ui-texture-captions.json"
+TITLE_FACE = Path(__file__).resolve().parent / "fonts" / "RussoOne-Regular.ttf"
 
 
 class Unavailable(RuntimeError):
@@ -47,7 +48,10 @@ def _font(size, face=None):
         raise Unavailable("Pillow is not installed") from e
     import scoreboard_texture
 
-    font = scoreboard_texture.caption_font(size, face)
+    if face == "title":     # the bundled square face, close to the game's own heavy Chinese one
+        font = ImageFont.truetype(str(TITLE_FACE), size)
+    else:
+        font = scoreboard_texture.caption_font(size, face)
     if not hasattr(font, "getbbox") or type(font).__name__ != "FreeTypeFont":
         raise Unavailable("no TrueType font for the caption")
     return font
