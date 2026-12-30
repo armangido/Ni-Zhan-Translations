@@ -3,11 +3,11 @@
 Each plate is a picture, AchiCardIcon_<id> in CookedPC/UI/UI_TGAchievement.upk.  For each id the player picks:
 
   "ph"    Assault Fire PH's own English plate, from the copy in overrides/ph-art (see ph_folder.py)
-  "text"  their own words, written small under the Chinese title, which stays as it is
+  "text"  their own words, written small beside the Chinese title, which stays as it is
   "off"   the game's picture, untouched
 
-dogtag-editor.bat saves the choices to dog-tags.json in the translation's data folder, and update.bat applies
-them.  Without that file nothing is changed."""
+update.bat gives every plate its default.  dogtag-editor.bat saves the player's own choices to dog-tags.json
+in the translation's data folder, and update.bat applies those instead."""
 import hashlib
 import json
 import os
@@ -35,8 +35,13 @@ TEXT_COLOUR = (242, 238, 232, 255)
 OUTLINE_COLOUR = (20, 8, 8, 255)
 SIZES = {(256, 64), (512, 128)}
 NUMBERS = ("size", "x", "y")
-LEFT = 6               # where the small English starts, in pixels of a 256x64 plate
-PLAIN_LEFT = 34        # these plates have the icon below the title, so the words start right of it
+# Pixels of a 256x64 plate.  The game draws the player's name row over the lower half, so the English sits
+# beside the Chinese title, level with it.
+BESIDE = 132           # where it starts: no one-line Chinese title reaches this far
+MIDDLE = 20            # the middle of the title's line
+TWO_LINE_MIDDLE = 22   # the middle of a title whose Chinese takes two lines
+RIGHT = 252            # where it has to end
+LAYOUT = 2             # saved files without this are from when the English went under the title
 
 
 # ---------- the saved choices ----------
@@ -56,9 +61,9 @@ def clean(settings):
                 kept[key] = value
         tags[str(int(card))] = kept
     left = settings.get("left")
-    if not (isinstance(left, (int, float)) and not isinstance(left, bool) and 0 <= left <= 160):
-        left = LEFT
-    return {"left": left, "tags": tags}
+    if not (isinstance(left, (int, float)) and not isinstance(left, bool) and 0 <= left <= 200):
+        left = None          # no setting for all plates: each one goes by its own title
+    return {"layout": LAYOUT, "left": left, "tags": tags}
 
 
 def load_settings(path=None):
@@ -69,9 +74,13 @@ def load_settings(path=None):
     try:
         raw = json.loads(path.read_text("utf-8-sig"))
         settings = clean(raw)
-        if "left" not in raw:        # saved before there was one setting for all plates
-            for card, choice in settings["tags"].items():
-                drop_default_left(int(card), choice, settings["left"])
+        if raw.get("layout") != LAYOUT:
+            # places picked for the English under the title would now be hidden or cover the Chinese
+            settings["left"] = None
+            for choice in settings["tags"].values():
+                if choice.get("y", 64) >= 32:
+                    choice.pop("x", None)
+                    choice.pop("y", None)
         return settings
     except (ValueError, AttributeError):
         raise ValueError("%s is damaged; open dogtag-editor.bat and press Save again" % path)
@@ -102,13 +111,13 @@ def fingerprint():
 
 
 def summary():
-    """What update.bat says about the plates, or None when nothing was ever saved."""
+    """What update.bat says about the plates."""
     try:
         settings = load_settings()
     except ValueError as e:
         return "Dog tags: %s." % e
     if settings is None:
-        return None
+        return "Dog tags: English is in. Run dogtag-editor.bat to change any of them."
     if not ph_package():
         return "Dog tags: the plates in overrides/ph-art are missing, so Assault Fire PH's were left out."
     return "Dog tags: your choices from the dog tag editor are in."
@@ -161,15 +170,13 @@ def same_art(game, ph):
     return total / count < SAME_ART
 
 
-def default_left(card, left=LEFT):
-    """Where a plate's English starts unless it has its own value: the one setting for all plates, except
-    where that would cover the Chinese or an icon."""
-    beside = name_plates.table()["beside"].get(str(card))
-    if beside:
-        return beside        # the Chinese takes both lines, so the words stay to its right
-    if card in name_plates.table()["plain"]:
-        return max(left, PLAIN_LEFT)
-    return left
+def default_left(card, left=None):
+    """Where a plate's English starts unless it has its own value: right of its Chinese title, or the one
+    setting for all plates."""
+    beside = name_plates.table()["beside"].get(str(card))     # this title takes two lines and more room
+    if left is None:
+        return beside or BESIDE
+    return max(left, beside or 0)        # never on top of a two-line title
 
 
 def drop_default_left(card, choice, left):
@@ -183,7 +190,7 @@ def default_choice(card, matched):
         return {"mode": "text", "text": PH_NOT_ENGLISH[card]}
     if matched and card not in PH_STILL_CHINESE:
         return {"mode": "ph"}
-    # every other plate with an English name gets it small under the Chinese
+    # every other plate with an English name gets it small beside the Chinese
     return {"mode": "text" if str(card) in name_plates.table()["plates"] else "off"}
 
 
@@ -210,7 +217,19 @@ def two_lines(line):
     return [" ".join(words[:cut]), " ".join(words[cut:])]
 
 
-def layout(card, choice, w, h, left=LEFT):
+def fit(lines, size, room, over):
+    """-> (lines, size, font) that fit the room: smaller first, then on two lines."""
+    full = size
+    face = font(max(1, round(size * over)))
+    while size > full * 0.75 and max(face.getlength(line) for line in lines) > room:
+        size -= 0.5
+        face = font(round(size * over))
+    if len(lines) == 1 and " " in lines[0] and face.getlength(lines[0]) > room:
+        return fit(two_lines(lines[0]), full * 11 / 12.5, room, over)
+    return lines, size, face
+
+
+def layout(card, choice, w, h, left=None):
     """-> (lines, font size, left, middle, room) in pixels of this plate.  "|" starts a second line."""
     scale = h / 64
     text = choice.get("text") or name_plates.table()["plates"].get(str(card), "")
@@ -220,13 +239,13 @@ def layout(card, choice, w, h, left=LEFT):
         lines = two_lines(lines[0])
     x = choice.get("x", default_left(card, left))
     size = choice.get("size", 12.5 if len(lines) == 1 else 11)
-    middle = choice.get("y", 24 if beside else 47.5)
-    room = max(8, 170 - x)
+    middle = choice.get("y", TWO_LINE_MIDDLE if beside else MIDDLE)
+    room = max(8, RIGHT - x)
     return lines, size * scale, x * scale, middle * scale, room * scale
 
 
-def draw_title(rgba, w, h, card, choice, left=LEFT):
-    """The words small and light with a dark outline, under the Chinese title; nothing is taken off the plate."""
+def draw_title(rgba, w, h, card, choice, left=None):
+    """The words small and light with a dark outline, beside the Chinese title; nothing is taken off the plate."""
     from PIL import Image, ImageChops, ImageDraw
     lines, size, left, middle, room = layout(card, choice, w, h, left)
     if not lines:
@@ -235,10 +254,7 @@ def draw_title(rgba, w, h, card, choice, left=LEFT):
     outline = max(1, round(0.9 * h / 64 * over))
     face = font(max(1, round(size * over)))
     if "size" not in choice:        # a chosen size is kept as asked
-        smallest = size * 0.75
-        while size > smallest and max(face.getlength(line) for line in lines) > room * over:
-            size -= 0.5
-            face = font(round(size * over))
+        lines, size, face = fit(lines, size, room * over, over)
     step = size * 0.98 * over
     ink = Image.new("RGBA", (w * over, h * over), OUTLINE_COLOUR[:3] + (0,))
     draw = ImageDraw.Draw(ink)
@@ -254,7 +270,7 @@ def draw_title(rgba, w, h, card, choice, left=LEFT):
     return image.tobytes()
 
 
-def render(card, choice, game, ph, left=LEFT):
+def render(card, choice, game, ph, left=None):
     """-> RGBA of the plate as it will look in game, or None to leave it alone.  game/ph: Plates.texture()."""
     w, h = game["w"], game["h"]
     if choice["mode"] == "ph":
@@ -296,7 +312,7 @@ def patch_package(raw, settings, report=None, progress=None):
         if key not in done:
             rgba = None
             if fmt in ("PF_DXT1", "PF_DXT5"):
-                rgba = render(card, choice, picture, english, settings.get("left", LEFT))
+                rgba = render(card, choice, picture, english, settings.get("left"))
             if rgba is None:
                 done[key] = None
             elif choice["mode"] == "ph" and english["fmt"] == fmt:

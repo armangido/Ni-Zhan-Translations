@@ -185,10 +185,10 @@ def patch_ui_package(raw, translate, version, rel):
         except ui_texture_captions.Unavailable as e:
             notes.append("left alone: %s" % e)
     if version == "v155" and rel == dogtags.PACKAGE:
-        # The name plates the player chose in the dog tag editor; without a saved choice the file stays as it is.
+        # The name plates: the player's choices from the dog tag editor, else every plate's default.
         notes = report.setdefault("textures", []) if isinstance(report, dict) else []
         try:
-            new = dogtags.patch_package(new, dogtags.load_settings(), report=notes)
+            new = dogtags.patch_package(new, dogtags.load_settings() or dogtags.clean({}), report=notes)
         except ui_texture_captions.Unavailable as e:
             notes.append("left alone: %s" % e)
     return new, report

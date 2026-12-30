@@ -54,7 +54,7 @@ class Editor:
             plates.append({"id": card, "ph": english, "same": matched, "title": titles.get(str(card), ""),
                            "default": default, "choice": chosen or default, "changed": bool(chosen)})
         return {"plates": plates, "saved": saved is not None, "ph": self.ph is not None,
-                "left": (saved or {}).get("left", dogtags.LEFT)}
+                "left": (saved or {}).get("left")}
 
     def picture(self, which, card):
         plates = self.game if which == "game" else self.ph
@@ -63,7 +63,7 @@ class Editor:
         p = plates.plate(card)
         return ue3_texture.png_bytes(p["w"], p["h"], p["rgba"])
 
-    def preview(self, card, choice, left=dogtags.LEFT):
+    def preview(self, card, choice, left=None):
         if card not in self.game.exports:
             return None
         game = self.game.plate(card)
@@ -122,7 +122,8 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 elif url.path == "/preview":
                     choice = {k: v for k, v in query.items() if k in ("mode", "text")}
                     choice.update({k: float(query[k]) for k in dogtags.NUMBERS if query.get(k)})
-                    data = self.editor.preview(int(query["id"]), choice, float(query.get("left") or dogtags.LEFT))
+                    data = self.editor.preview(int(query["id"]), choice,
+                                               float(query["left"]) if query.get("left") else None)
             if data is None:
                 return self.send(b"not found", "text/plain", 404)
             return self.send(data, "image/png")
@@ -166,16 +167,16 @@ button{cursor:pointer}button.go{background:#2d6cdf;border-color:#2d6cdf}
 <select id="f"><option value="all">All plates</option><option value="ph">With an Assault Fire PH plate</option>
 <option value="noph">Without one</option><option value="changed">Changed by me</option></select>
 <button id="prev">Previous</button><span id="where"></span><button id="next">Next</button>
-<label>Left, all plates <input type="number" id="left" class="num" min="0" max="160"></label>
+<label>Left, all plates <input type="number" id="left" class="num" min="0" max="200" placeholder="auto"></label>
 <button class="go" id="save">Save</button><span id="status"></span>
 </div>
 <div id="list"></div>
 <script>
-var plates=[],page=0,PER=30,hasPh=false,dirty=false,left=6,leftTimer;
+var plates=[],page=0,PER=30,hasPh=false,dirty=false,left=null,leftTimer;
 function $(i){return document.getElementById(i)}
 function el(tag,attrs,kids){var e=document.createElement(tag);for(var k in attrs||{})e[k]=attrs[k];
   (kids||[]).forEach(function(c){e.appendChild(c)});return e}
-function src(p){var c=p.choice,q='/preview?id='+p.id+'&mode='+c.mode+'&left='+left;
+function src(p){var c=p.choice,q='/preview?id='+p.id+'&mode='+c.mode+(left===null?'':'&left='+left);
   ['text','size','x','y'].forEach(function(k){if(c[k]!==undefined&&c[k]!=='')q+='&'+k+'='+encodeURIComponent(c[k])});
   return q}
 function shown(){var q=$('q').value.toLowerCase(),f=$('f').value;
@@ -189,7 +190,7 @@ function draw(p){
   if(p.ph)pics.push(pic(p.same?'Assault Fire PH':'Assault Fire PH (different picture)','/ph?id='+p.id)[0]);
   pics.push(after[0]);
   var mode=el('select'),timer;
-  [['ph','Use the PH plate'],['text','Add small English under it'],['off','Leave it in Chinese']].forEach(function(o){
+  [['ph','Use the PH plate'],['text','Add small English beside it'],['off','Leave it in Chinese']].forEach(function(o){
     if(o[0]=='ph'&&!p.ph)return;mode.appendChild(el('option',{value:o[0],textContent:o[1]}))});
   mode.value=p.choice.mode;
   var words=el('input',{className:'words',placeholder:'Words ( | starts a second line)',
@@ -218,7 +219,7 @@ function render(){
   $('where').textContent=(page+1)+' / '+pages+' ('+list.length+' plates)'}
 $('q').oninput=function(){page=0;render()};$('f').onchange=function(){page=0;render()};
 $('prev').onclick=function(){page--;render();scrollTo(0,0)};$('next').onclick=function(){page++;render();scrollTo(0,0)};
-$('left').oninput=function(){var v=$('left').value;left=v===''?6:Math.min(160,Math.max(0,Number(v)));
+$('left').oninput=function(){var v=$('left').value;left=v===''?null:Math.min(200,Math.max(0,Number(v)));
   dirty=true;$('status').textContent='Not saved yet';clearTimeout(leftTimer);leftTimer=setTimeout(render,300)};
 $('save').onclick=function(){
   var tags={};plates.forEach(function(p){if(p.changed)tags[p.id]=p.choice});
@@ -230,10 +231,10 @@ $('save').onclick=function(){
 onbeforeunload=function(e){if(dirty){e.preventDefault();e.returnValue=''}};
 fetch('/state').then(function(r){return r.json()}).then(function(s){
   plates=s.plates;plates.forEach(function(p){p.def=p['default']});hasPh=!!s.ph;
-  left=s.left;$('left').value=left;
+  left=s.left;$('left').value=left===null?'':left;
   var n=plates.filter(function(p){return p.same}).length;
   $('about').textContent=plates.length+' plates. '+(hasPh?n+' have the same picture in Assault Fire PH and use its English plate unless you change them.'
-    :'Assault Fire PH plates are missing, so only your own words can be used.')+' Every other plate gets its English name small under the Chinese title, which stays as it is.'+' "Left, all plates" moves that English on every plate; a plate with its own Left keeps it.'+' Nothing reaches the game until you press Save and run update.bat.';
+    :'Assault Fire PH plates are missing, so only your own words can be used.')+' Every other plate gets its English name small beside the Chinese title, which stays as it is.'+' "Left, all plates" moves that English on every plate (two-line Chinese titles stay clear of it); a plate with its own Left keeps it.'+' update.bat uses these as they are; press Save and run update.bat only to put your own changes in.';
   if(!s.saved)$('status').textContent='Press Save to keep these choices';
   render()});
 </script></body></html>
