@@ -227,7 +227,7 @@ def _title(image, caption):
     return [area, drawn]
 
 
-def _lettering(text, cap, width, top, bottom, outline, shadow):
+def _lettering(text, cap, width, top, bottom, outline, shadow, ink=(8, 6, 8)):
     """Heavy condensed letters `cap` pixels high, narrowed when wider than `width`, filled from `top` down to
     `bottom` inside a dark edge and a soft shadow (the game's own pop-up lettering) -> RGBA picture."""
     from PIL import Image, ImageColor, ImageDraw, ImageFilter
@@ -244,9 +244,9 @@ def _lettering(text, cap, width, top, bottom, outline, shadow):
     out = Image.new("RGBA", size, (0, 0, 0, 0))
     soft = rim.filter(ImageFilter.GaussianBlur(shadow * scale)).point(lambda v: min(255, v * 220 // 255))
     out.putalpha(soft)
-    ink = Image.new("RGBA", size, (8, 6, 8, 0))
-    ink.putalpha(rim)
-    out.alpha_composite(ink)
+    dark = Image.new("RGBA", size, tuple(ink) + (0,))
+    dark.putalpha(rim)
+    out.alpha_composite(dark)
     first, last = body.getbbox()[1], body.getbbox()[3] - 1
     ramp = Image.new("RGBA", size)
     draw = ImageDraw.Draw(ramp)
@@ -327,6 +327,29 @@ def _badge(image, caption):
     return [area, drawn]
 
 
+def _crest(image, caption):
+    """A word across crossed weapons (the Revenge emblem): the old lettering is cleared back to the soft glow
+    around the art and the new word drawn over the gap."""
+    from PIL import Image, ImageDraw, ImageFilter
+
+    l, t, r, b = area = caption["clear"]
+    glow = tuple(caption["glow"])
+    mask = Image.new("L", image.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle(area, radius=12, fill=255)
+    image.paste(Image.new("RGBA", image.size, glow), (0, 0), mask.filter(ImageFilter.GaussianBlur(3)))
+    # the dark edge of the old letters reaches a little further than the letters themselves
+    px = image.load()
+    reach = (l, max(t - 12, 0), r, min(b + 12, image.height))
+    for y in range(reach[1], reach[3]):
+        for x in range(reach[0], reach[2]):
+            red, green, blue, alpha = px[x, y]
+            if alpha > glow[3] and red < 140:
+                px[x, y] = glow
+    drawn = _place(image, _lettering(caption["crest"], caption["cap"], caption["width"], caption["top"],
+                                     caption["bottom"], 5, 5, (58, 16, 16)), caption["box"])
+    return [(reach[0] - 8, max(reach[1] - 2, 0), reach[2] + 8, min(reach[3] + 2, image.height)), drawn]
+
+
 def paint(image, caption):
     """Apply one caption to the RGBA image; returns the boxes that changed."""
     from PIL import Image, ImageDraw, ImageFilter
@@ -346,6 +369,8 @@ def paint(image, caption):
         return _word(image, caption)
     if "badge" in caption:
         return _badge(image, caption)
+    if "crest" in caption:
+        return _crest(image, caption)
     w, h = image.size
     boxes = [tuple(b) for b in caption.get("erase", [])]
     icon = None

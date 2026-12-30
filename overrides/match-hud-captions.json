@@ -4708,6 +4708,16 @@
   }
  },
  "CookedPC/UI/TG_InGameHud.upk": {
+  "Textures.T_fuchou_01": {
+   "size": [
+    560,
+    352
+   ],
+   "captions": [
+    {"source": "复仇", "crest": "REVENGE", "clear": [112, 110, 450, 242], "glow": [34, 10, 10, 90],
+     "box": [94, 114, 466, 236], "cap": 104, "width": 372, "top": "#ff7472", "bottom": "#ffeeea"}
+   ]
+  },
   "Avatar.Avatar_Gov": {
    "size": [
     256,

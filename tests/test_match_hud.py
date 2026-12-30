@@ -22,8 +22,8 @@ class MatchHudDataTests(unittest.TestCase):
                     if "title" in caption:
                         self.assertTrue(caption["title"].isascii(), (rel, name, caption["title"]))
                         continue
-                    if "word" in caption or "badge" in caption:
-                        english = caption.get("word") or caption["badge"]
+                    if "word" in caption or "badge" in caption or "crest" in caption:
+                        english = caption.get("word") or caption.get("badge") or caption["crest"]
                         self.assertTrue(english and english.isascii(), (rel, name, english))
                         l, t, r, b = caption["box"]
                         self.assertTrue(0 <= l < r <= w and 0 <= t < b <= h, (rel, name, caption["source"]))
@@ -42,7 +42,7 @@ class MatchHudDataTests(unittest.TestCase):
 
     def test_the_portrait_names_are_covered(self):
         textures = match_hud.table()["CookedPC/UI/TG_InGameHud.upk"]
-        self.assertEqual({n: s["captions"][0]["spans"][0][0] for n, s in textures.items()},
+        self.assertEqual({n: s["captions"][0]["spans"][0][0] for n, s in textures.items() if n.startswith("Avatar.")},
                          {"Avatar.Avatar_Gov": "GSDU", "Avatar.Avatar_Reb": "Ranger"})
 
     def test_a_top_level_texture_is_found(self):
@@ -74,6 +74,16 @@ class MatchHudPaintTests(unittest.TestCase):
         box = caption["box"]
         self.assertLessEqual(abs((left + right) - (box[0] + box[2])), 4)
         self.assertLessEqual(abs((bottom - top) - (box[3] - box[1])), 6)
+
+    def test_a_crest_clears_the_old_word_and_keeps_the_blades(self):
+        spec = match_hud.table()["CookedPC/UI/TG_InGameHud.upk"]["Textures.T_fuchou_01"]
+        caption, (w, h) = spec["captions"][0], spec["size"]
+        old = Image.new("RGBA", (w, h))
+        old.paste((0, 0, 255, 255), (115, 112, 448, 240))       # the old word: nothing this blue may be left
+        old.paste((255, 100, 100, 255), (40, 40, 100, 60))      # a blade well away from it
+        image, _ = match_hud.repaint(old.tobytes(), w, h, [caption])
+        self.assertEqual(image.getpixel((60, 50)), (255, 100, 100, 255))
+        self.assertFalse([1 for r, g, b, a in image.getdata() if b > 200 and r < 60 and a > 120])
 
     def test_a_badge_keeps_the_art_outside_its_name(self):
         spec = match_hud.table()["CookedPC/PVE/PVEHUD.upk"]["Textures.T_PVE_HUD_Skills_02A"]
