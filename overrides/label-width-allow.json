@@ -342,5 +342,13 @@
   "）次": {
     "english": ") times",
     "reason": "Runtime counter suffix closes a parenthesis and supplies the English count unit times."
+  },
+  "“爆头模式”": {
+    "english": "Headshots Only",
+    "reason": "Orange word of the room's Headshots Only tip; tools/room_settings_gfx.py widens its field and box."
+  },
+  "“爆头”": {
+    "english": "headshots",
+    "reason": "Orange word of the room's Headshots Only tip; tools/room_settings_gfx.py widens its field and box."
   }
 }
