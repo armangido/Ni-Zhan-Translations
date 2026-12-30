@@ -3,7 +3,8 @@
 Changes ONLY text: DefineEditText initial text, AS1/AS2 constant-pool and
 push strings, AVM2 (ABC) string constants.  Two opt-in layout helpers, both
 driven by per-movie override files: a right-aligned label may grow to the
-left (ui-field-width.json), and a static text listed by its glyphs becomes a
+left (ui-field-width.json), a field may get a new box and alignment
+(ui-field-box.json), and a static text listed by its glyphs becomes a
 same-ID text field with English (ui-static-text.json).  Never touches shapes,
 fonts or bitmaps.  Every length (tag, sprite, movie) is recomputed; anything that is
 not understood raises ``Refused`` so the caller can skip the movie.
@@ -135,6 +136,30 @@ def _widen(p, at_rect, rect_end, flags, layout_at, text, translate, ed):
     return p[:at_rect] + rect_bytes(vals) + p[rect_end:]
 
 
+ALIGN = {"left": 0, "right": 1, "center": 2}
+
+
+def _box(p, rect_end, flags, layout_at, source, translate, ed):
+    """Give one field a new box (movie pixels) and alignment (ui-field-box.json)."""
+    row = (getattr(translate, "boxes", None) or {}).get(source.strip())
+    if not row:
+        return p
+    vals, _ = read_rect(p, 2)
+    old = vals[1] - vals[0]
+    if abs(old - row["measured"] * 20) > 2:     # another field with the same placeholder
+        return p
+    out = bytearray(p)
+    if "align" in row:
+        if not flags & 0x0020:
+            raise Refused("field without layout cannot be realigned")
+        out[layout_at] = ALIGN[row["align"]]
+    box = [int(round(v * 20)) for v in row["box"]]
+    if not (box[0] < box[1] and box[2] < box[3]):
+        raise Refused("empty field box")
+    ed.resized.append((source.strip(), old / 20, (box[1] - box[0]) / 20))
+    return bytes(out[:2]) + rect_bytes(box) + bytes(out[rect_end:])
+
+
 def _wrap(p, rect_end, flags, height_at, source, translate, ed):
     """Turn a one-line name field into a taller, wrapped one with a smaller font (ui-field-wrap.json)."""
     row = (getattr(translate, "wraps", None) or {}).get(source.strip())
@@ -196,6 +221,9 @@ def edit_text_payload(p, translate, ed, utf8_ok):
         px = (getattr(translate, "fonts", None) or {}).get(source.decode("utf-8").strip())
         if px and height_at is not None and struct.unpack_from("<H", out, height_at)[0] > px * 20:
             out = out[:height_at] + struct.pack("<H", px * 20) + out[height_at + 2:]
+        boxed = _box(out, rect_end, flags, layout_at, source.decode("utf-8"), translate, ed)
+        if boxed is not out:
+            return boxed
         out = _widen(out, 2, rect_end, flags, layout_at, source.decode("utf-8"), translate, ed)
         out = _wrap(out, rect_end, flags, height_at, source.decode("utf-8"), translate, ed)
     return out

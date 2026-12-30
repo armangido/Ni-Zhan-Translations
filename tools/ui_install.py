@@ -71,6 +71,12 @@ def field_wrap_overrides():
     return tr.load(p)["movies"] if p.is_file() else {}
 
 
+def field_box_overrides():
+    """Fields of one movie that get a new box and alignment, keyed by the field's Chinese placeholder."""
+    p = tr.ROOT / "overrides" / "ui-field-box.json"
+    return tr.load(p)["movies"] if p.is_file() else {}
+
+
 def static_text_overrides():
     """Static texts (drawn glyphs) to replace by an English text field, per movie, keyed by glyph indices."""
     p = tr.ROOT / "overrides" / "ui-static-text.json"
@@ -94,6 +100,7 @@ def make_translate(glossary=None):
     statics = static_text_overrides()
     fonts = field_font_overrides()
     wraps = field_wrap_overrides()
+    boxes = field_box_overrides()
 
     def one(text, table=None, movie=None):
         core = text.strip()
@@ -105,7 +112,7 @@ def make_translate(glossary=None):
             return None
         return text[:len(text) - len(text.lstrip())] + eng + text[len(text.rstrip()):]
 
-    def build(movie=None, width=None, static=None, font=None, wrap=None):
+    def build(movie=None, width=None, static=None, font=None, wrap=None, box=None):
         def label(text):
             """PlaceObject component properties (Scaleform labelID): short button wording first."""
             return one(text, labels, movie)
@@ -134,9 +141,10 @@ def make_translate(glossary=None):
         translate.static = static or {}
         translate.fonts = font or {}
         translate.wraps = wrap or {}
+        translate.boxes = box or {}
+        tables = (movies, widths, statics, fonts, wraps, boxes)
         translate.for_movie = lambda name: (
-            build(*(table.get(name) for table in (movies, widths, statics, fonts, wraps)))
-            if any(table.get(name) for table in (movies, widths, statics, fonts, wraps)) else translate)
+            build(*(table.get(name) for table in tables)) if any(table.get(name) for table in tables) else translate)
         return translate
 
     return build()
