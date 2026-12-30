@@ -102,6 +102,14 @@ class StoreButtonTests(unittest.TestCase):
         self.assertNotEqual(self.translate("比较"), "Cmp")
 
 
+class StoreCartPopupTests(unittest.TestCase):
+    def test_cart_popup_buttons_fit(self):
+        # "Purchase all items in the cart?" shows these two buttons; "Shopping cart" ran past its button.
+        glossary = tr.dictionary()[0]
+        self.assertEqual(glossary["购物车"], "Cart")
+        self.assertLessEqual(label_width.width_units(glossary["退出商城"]), label_width.width_units("Exit the store"))
+
+
 class StorePriceTests(unittest.TestCase):
     def test_price_units_are_short(self):
         bindings = tr.dictionary()[1]

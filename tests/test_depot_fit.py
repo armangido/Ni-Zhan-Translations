@@ -48,6 +48,16 @@ class DepotFitTests(unittest.TestCase):
         source = movie(field(1, 14, b"x"), sprite(2, 1, b"textField"), gfx.tag_bytes(56, export, False))
         self.assertEqual(fit.fit_movie(source, fit.FITS["AvatarRoom"]), (source, []))
 
+    def test_store_card_names_get_smaller(self):
+        export = struct.pack("<HH", 1, 2) + b"LabelName\0"
+        source = movie(field(1, 18, b'<font size="18">x</font>'), sprite(2, 1, b"Name"), gfx.tag_bytes(56, export, False))
+        out, done = fit.fit_movie(source, fit.FITS["ShopRoom"])
+        self.assertEqual(done, ["LabelName.Name"])
+        self.assertIn(b'size="14"', out)
+        # The old UI's Store keeps its own size.
+        old_ui = movie(field(1, 16, b"x"), sprite(2, 1, b"Name"), gfx.tag_bytes(56, export, False))
+        self.assertEqual(fit.fit_movie(old_ui, fit.FITS["ShopRoom"]), (old_ui, []))
+
     def test_card_buttons_are_short(self):
         depot = ui_install.make_translate().for_movie("AvatarRoom")
         for source, english in (("部署", "Set"), ("镶嵌", "Gem"), ("魂匣", "Soul")):
