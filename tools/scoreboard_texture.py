@@ -174,14 +174,6 @@ def build_textures(data, textures):
     return data
 
 
-def emote_table():
-    """Package -> textures of the emote drawings whose lettering is repainted."""
-    path = tr.ROOT / "overrides" / "emote-captions.json"
-    if not path.is_file():
-        return {}
-    return {k: v for k, v in tr.load(path).items() if k.startswith("CookedPC/")}
-
-
 def lettered_like_the_game(rel):
     """The mutant mode HUD is lettered in faces that match the game's Chinese ones."""
     return rel.startswith("CookedPC/Bio/")
@@ -232,15 +224,6 @@ def make_builder(game):
                                                labels=banners.get("labels", {}).get(rel),
                                                bare=set(banners.get("bare", ())), gaps=banners.get("gaps"))
             names += ["mission lines and dialogue"] + report
-        emotes = emote_table().get(rel)
-        if emotes:
-            import ui_texture_captions
-
-            report = []
-            patched = ui_texture_captions.patch_package(data, rel, specs=emotes, report=report)
-            if patched != data:
-                data, names = patched, names + ["emote lettering"]
-            names += report
         if rel in ph_banners.table()["packages"]:
             report = []
             patched = ph_banners.apply(data, rel, report=report)

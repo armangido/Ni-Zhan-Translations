@@ -42,30 +42,6 @@ class EmotesWindowTests(unittest.TestCase):
         self.assertEqual(out[3::4], bytes(ribbon[3::4]))
         self.assertEqual(tuple(out[(8 * 64 + 54) * 4:(8 * 64 + 54) * 4 + 3]), (225, 170, 10))
 
-    def test_emote_art_is_part_of_the_picture_install(self):
-        rel = "CookedPC/Effects/BubbleEffects.upk"
-        specs = ui_install.tr.load(ROOT / "overrides" / "emote-captions.json")[rel]
-        self.assertEqual(len(specs), 7)
-        self.assertIn(rel, ui_install.tr.load(ROOT / "versions/v155/scoreboard-manifest.json")["files"])
-        for name, spec in specs.items():
-            with self.subTest(name):
-                l, t, r, b = spec["box"]
-                self.assertTrue(0 <= l < r <= 100 and 0 <= t < b <= 100)
-                self.assertTrue(l <= spec["centre"][0] <= r and t <= spec["centre"][1] <= b)
-
-    @unittest.skipUnless(PILLOW, "Pillow is required to draw captions")
-    def test_every_emote_label_draws_and_leaves_the_drawing_alone(self):
-        specs = ui_install.tr.load(ROOT / "overrides" / "emote-captions.json")["CookedPC/Effects/BubbleEffects.upk"]
-        rgba = bytes((200, 100, 50, 255)) * (100 * 100)
-        for name, spec in specs.items():
-            with self.subTest(name):
-                out = captions.repaint(rgba, 100, 100, spec)
-                l, t, r, b = spec["box"]
-                for x, y in ((50, 80), (20, 70), (0, 99)):
-                    if not (l <= x <= r and t <= y <= b):
-                        self.assertEqual(out[(y * 100 + x) * 4:(y * 100 + x) * 4 + 4], rgba[:4])
-                self.assertNotEqual(out, rgba)
-
 
 if __name__ == "__main__":
     unittest.main()
