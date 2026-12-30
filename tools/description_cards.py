@@ -543,16 +543,20 @@ def _lettering(spec, size):
 
     text = spec["text"]
     l, t, r, b = spec["box"]
-    font = match_hud.font(96, True)
+    font = match_hud.face(spec["face"], 96) if "face" in spec else match_hud.font(96, True)
     left, top, right, bottom = font.getbbox(text)
     whole = Image.new("L", (right - left, bottom - top))
     ImageDraw.Draw(whole).text((-left, -top), text, font=font, fill=255)
-    whole = whole.resize((r - l, b - t), Image.LANCZOS)
+    slant = spec.get("slant", 0)
+    width = r - l - round(slant * (b - t))     # the lean takes its room from the box
+    whole = whole.resize((width, b - t), Image.LANCZOS)
     if "part" in spec:
-        first, last = (round((font.getlength(text[:i]) - left) * (r - l) / (right - left)) for i in spec["part"])
+        first, last = (round((font.getlength(text[:i]) - left) * width / (right - left)) for i in spec["part"])
         cut = Image.new("L", whole.size)
         cut.paste(whole.crop((first, 0, last, b - t)), (first, 0))
         whole = cut
+    if slant:
+        whole = whole.transform((r - l, b - t), Image.AFFINE, (1, slant, -slant * (b - t), 0, 1, 0), Image.BICUBIC)
     mask = Image.new("L", size)
     mask.paste(whole, (l, t))
     return mask
@@ -561,8 +565,13 @@ def _lettering(spec, size):
 def word(image, spec):
     """A big result word.  Some are animated as one picture per character, all on the same canvas, so each frame
     gets its share of the letters at the place they have in the whole word.  style: solid lettering, the white
-    motion blur the game flashes over it, or the hollow outline it starts with."""
+    motion blur the game flashes over it, or the hollow outline it starts with.  "wipe" takes old lettering off art
+    that stays, "over" writes on top of that art, "then" lists further words of the same picture."""
+    for box, how in spec.get("wipe", ()):
+        _fill(image, tuple(box), {"fill": how})
     _finish(image, spec, _lettering(spec, image.size), spec.get("box"))
+    for more in spec.get("then", ()):
+        word(image, more)
 
 
 def _finish(image, spec, mask, box):
@@ -597,9 +606,16 @@ def _finish(image, spec, mask, box):
             shade.paste(tuple(round(p + (q - p) * k) for p, q in zip(upper, lower)) + (255,), (0, y, image.width, y + 1))
         shade.putalpha(mask)
         edge = mask.filter(ImageFilter.MaxFilter(spec.get("thick", 5)))
+        if "drop" in spec:     # [right, down, r, g, b]: the letters' own shadow
+            fallen = Image.new("L", image.size)
+            fallen.paste(edge, tuple(spec["drop"][:2]))
+            clear.alpha_composite(layer(spec["drop"][2:], fallen))
         clear.alpha_composite(layer(spec.get("edge", (12, 14, 16)), edge))
         clear.alpha_composite(shade)
-    image.paste(clear, (0, 0))
+    if spec.get("over"):
+        image.alpha_composite(clear)
+    else:
+        image.paste(clear, (0, 0))
 
 
 def _words(text, box, size):

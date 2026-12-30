@@ -29,7 +29,10 @@
   "CookedPC/UI/CATHUD.upk",
   "CookedPC/UI/TGJokerHUD.upk",
   "CookedPC/UI/TGSquidHUD.upk",
-  "CookedPC/UI/TG_InGameHud.upk"
+  "CookedPC/UI/TG_InGameHud.upk",
+  "CookedPC/UI/TGDeadspaceHUD.upk",
+  "CookedPC/Effects/HudEffect/HUD_Effects_2.upk",
+  "CookedPC/Effects/HudEffect/HUD_Effect_Slaughter.upk"
  ],
  "named": {
   "CookedPC/ATD/UI/ATDGameUIAssert.upk": [
@@ -283,7 +286,9 @@
    "Textures.2"
   ],
   "CookedPC/Effects/HudEffect/HUD_Effects_3.upk": [
-   "Textures.T_GameOver_Victory_TaskVictory"
+   "Textures.T_GameOver_Victory_TaskVictory",
+   "Textures.T_HUD_GameOver_GoldCard_01",
+   "Textures.T_HUD_GameOver_GoldCard_01A"
   ],
   "CookedPC/Effects/HudEffect/HUD_Effects_4.upk": [
    "Tex.T_HUD_AD14_TaskFail",
@@ -293,7 +298,8 @@
    "Tex.T_HUD_CCM_Fail_02",
    "Tex.T_HUD_CCM_Fail_02-A",
    "Tex.T_HUD_CCM_Victory_02",
-   "Tex.T_HUD_CCM_Victory_02-A"
+   "Tex.T_HUD_CCM_Victory_02-A",
+   "Tex.T_HUD_CCM_RescueSuccess"
   ],
   "CookedPC/PVE/ADHUD.upk": [
    "HellMode.HellModeTask_Failed",
@@ -490,6 +496,21 @@
    "Textures.T_ZYCZ_02",
    "Textures.T_ZZSN_01",
    "Textures.T_ZZSN_02"
+  ],
+  "CookedPC/UI/TGDeadspaceHUD.upk": [
+   "Texture.T_NWO_UI_12",
+   "Texture.T_NWO_UI_13",
+   "Texture.T_NWO_UI_16",
+   "Texture.T_NWO_UI_17",
+   "Texture.T_NWO_UI_18",
+   "Texture.T_NWO_UI_19"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effects_2.upk": [
+   "Textures.T_GameOver_Star_003"
+  ],
+  "CookedPC/Effects/HudEffect/HUD_Effect_Slaughter.upk": [
+   "Textures.T_HUD_ReincarnationSuccess_02",
+   "Textures.T_HUD_ReincarnationSuccess_02-1"
   ]
  },
  "boxes": {
@@ -11627,6 +11648,680 @@
     "Buy",
     "unlock"
    ]
+  },
+  "f50b83010e": {
+   "type": "word",
+   "face": "heavy",
+   "text": "SEEKERS",
+   "box": [
+    316,
+    317,
+    570,
+    373
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     208,
+     216,
+     232
+    ]
+   ],
+   "edge": [
+    38,
+    50,
+    96
+   ],
+   "thick": 5,
+   "drop": [
+    3,
+    3,
+    20,
+    28,
+    64
+   ],
+   "then": [
+    {
+     "type": "word",
+     "face": "heavy",
+     "text": "WIN",
+     "box": [
+      588,
+      317,
+      712,
+      373
+     ],
+     "colours": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       208,
+       216,
+       232
+      ]
+     ],
+     "edge": [
+      38,
+      50,
+      96
+     ],
+     "thick": 5,
+     "drop": [
+      3,
+      3,
+      20,
+      28,
+      64
+     ],
+     "over": true
+    }
+   ]
+  },
+  "42d7d9bbd5": {
+   "type": "word",
+   "face": "heavy",
+   "text": "HUNTERS",
+   "box": [
+    304,
+    317,
+    570,
+    373
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     208,
+     216,
+     232
+    ]
+   ],
+   "edge": [
+    38,
+    50,
+    96
+   ],
+   "thick": 5,
+   "drop": [
+    3,
+    3,
+    20,
+    28,
+    64
+   ],
+   "then": [
+    {
+     "type": "word",
+     "face": "heavy",
+     "text": "WIN",
+     "box": [
+      588,
+      317,
+      712,
+      373
+     ],
+     "colours": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       208,
+       216,
+       232
+      ]
+     ],
+     "edge": [
+      38,
+      50,
+      96
+     ],
+     "thick": 5,
+     "drop": [
+      3,
+      3,
+      20,
+      28,
+      64
+     ],
+     "over": true
+    }
+   ]
+  },
+  "688b5e393e": {
+   "type": "word",
+   "face": "heavy",
+   "text": "SEEKERS",
+   "box": [
+    316,
+    317,
+    570,
+    373
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     208,
+     216,
+     232
+    ]
+   ],
+   "edge": [
+    38,
+    50,
+    96
+   ],
+   "thick": 5,
+   "drop": [
+    3,
+    3,
+    20,
+    28,
+    64
+   ],
+   "part": [
+    0,
+    3
+   ]
+  },
+  "e7b245c4c7": {
+   "type": "word",
+   "face": "heavy",
+   "text": "SEEKERS",
+   "box": [
+    316,
+    317,
+    570,
+    373
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     208,
+     216,
+     232
+    ]
+   ],
+   "edge": [
+    38,
+    50,
+    96
+   ],
+   "thick": 5,
+   "drop": [
+    3,
+    3,
+    20,
+    28,
+    64
+   ],
+   "part": [
+    3,
+    7
+   ]
+  },
+  "4828f4baca": {
+   "type": "word",
+   "face": "heavy",
+   "text": "HUNTERS",
+   "box": [
+    304,
+    317,
+    570,
+    373
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     208,
+     216,
+     232
+    ]
+   ],
+   "edge": [
+    38,
+    50,
+    96
+   ],
+   "thick": 5,
+   "drop": [
+    3,
+    3,
+    20,
+    28,
+    64
+   ],
+   "part": [
+    0,
+    3
+   ]
+  },
+  "765c21460a": {
+   "type": "word",
+   "face": "heavy",
+   "text": "HUNTERS",
+   "box": [
+    304,
+    317,
+    570,
+    373
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     208,
+     216,
+     232
+    ]
+   ],
+   "edge": [
+    38,
+    50,
+    96
+   ],
+   "thick": 5,
+   "drop": [
+    3,
+    3,
+    20,
+    28,
+    64
+   ],
+   "part": [
+    3,
+    7
+   ]
+  },
+  "5e509739de": {
+   "type": "word",
+   "face": "heavy",
+   "text": "WIN",
+   "box": [
+    588,
+    317,
+    712,
+    373
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     208,
+     216,
+     232
+    ]
+   ],
+   "edge": [
+    38,
+    50,
+    96
+   ],
+   "thick": 5,
+   "drop": [
+    3,
+    3,
+    20,
+    28,
+    64
+   ],
+   "part": [
+    0,
+    1
+   ]
+  },
+  "241588abd7": {
+   "type": "word",
+   "face": "heavy",
+   "text": "WIN",
+   "box": [
+    588,
+    317,
+    712,
+    373
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     208,
+     216,
+     232
+    ]
+   ],
+   "edge": [
+    38,
+    50,
+    96
+   ],
+   "thick": 5,
+   "drop": [
+    3,
+    3,
+    20,
+    28,
+    64
+   ],
+   "part": [
+    1,
+    3
+   ]
+  },
+  "944088fd0f": {
+   "type": "word",
+   "face": "heavy",
+   "text": "STAR GOAL MET!",
+   "box": [
+    9,
+    11,
+    247,
+    51
+   ],
+   "colours": [
+    [
+     255,
+     240,
+     128
+    ],
+    [
+     238,
+     150,
+     14
+    ]
+   ],
+   "edge": [
+    86,
+    46,
+    6
+   ],
+   "thick": 5,
+   "drop": [
+    0,
+    3,
+    50,
+    25,
+    0
+   ]
+  },
+  "d972886ff4": {
+   "type": "word",
+   "face": "heavy",
+   "text": "EXTRA CASH",
+   "box": [
+    180,
+    57,
+    372,
+    86
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     255,
+     222,
+     112
+    ]
+   ],
+   "edge": [
+    150,
+    95,
+    10
+   ],
+   "thick": 3,
+   "drop": [
+    1,
+    2,
+    60,
+    35,
+    0
+   ],
+   "slant": 0.18,
+   "over": true,
+   "wipe": [
+    [
+     [
+      176,
+      50,
+      376,
+      93
+     ],
+     "sides"
+    ]
+   ],
+   "then": [
+    {
+     "type": "word",
+     "face": "heavy",
+     "text": "PRO",
+     "box": [
+      142,
+      58,
+      164,
+      69
+     ],
+     "colours": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     "edge": [
+      20,
+      60,
+      120
+     ],
+     "thick": 3,
+     "over": true,
+     "wipe": [
+      [
+       [
+        141,
+        57,
+        166,
+        70
+       ],
+       "sides"
+      ]
+     ]
+    }
+   ]
+  },
+  "cf8faae5b2": {
+   "type": "word",
+   "face": "heavy",
+   "text": "EXTRA CASH",
+   "box": [
+    180,
+    57,
+    372,
+    86
+   ],
+   "colours": [
+    [
+     228,
+     228,
+     228
+    ],
+    [
+     228,
+     228,
+     228
+    ]
+   ],
+   "edge": [
+    228,
+    228,
+    228
+   ],
+   "thick": 3,
+   "slant": 0.18,
+   "over": true,
+   "wipe": [
+    [
+     [
+      176,
+      50,
+      376,
+      93
+     ],
+     "sides"
+    ]
+   ]
+  },
+  "809b389a0b": {
+   "type": "word",
+   "face": "heavy",
+   "text": "RESCUED!",
+   "box": [
+    40,
+    176,
+    224,
+    214
+   ],
+   "colours": [
+    [
+     240,
+     80,
+     12
+    ],
+    [
+     196,
+     92,
+     0
+    ]
+   ],
+   "edge": [
+    255,
+    226,
+    150
+   ],
+   "thick": 7,
+   "drop": [
+    2,
+    4,
+    110,
+    30,
+    0
+   ],
+   "slant": 0.18,
+   "over": true,
+   "wipe": [
+    [
+     [
+      30,
+      174,
+      234,
+      224
+     ],
+     "clear"
+    ]
+   ]
+  },
+  "ee4894eda0": {
+   "type": "word",
+   "face": "heavy",
+   "text": "REBORN!",
+   "box": [
+    96,
+    62,
+    416,
+    134
+   ],
+   "colours": [
+    [
+     250,
+     250,
+     250
+    ],
+    [
+     200,
+     152,
+     74
+    ]
+   ],
+   "edge": [
+    52,
+    40,
+    26
+   ],
+   "thick": 7,
+   "drop": [
+    0,
+    5,
+    30,
+    22,
+    12
+   ]
+  },
+  "39decee29a": {
+   "type": "word",
+   "face": "heavy",
+   "text": "REBORN!",
+   "box": [
+    96,
+    62,
+    416,
+    134
+   ],
+   "colours": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "edge": [
+    255,
+    255,
+    255
+   ],
+   "thick": 3
   }
  }
 }
