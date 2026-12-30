@@ -18,6 +18,9 @@ overrides/description-cards.json maps a picture's hash (match_banners.key) to wh
   tag      a small name tag beside a player: heavy letters with a dark edge, in the old tag's footprint
   seal     the big tilted word over a choose-a-hero card (heavy slanted serif with a glow, like the Chinese)
   sign     a short word on a small plate, which may be widened to hold the English
+  lock     the two words on the small tag of a locked trap
+  redstamp a tilted red stamp on nothing, frame and word both drawn again
+  keyrow   a line of advice with drawn mouse and key pictures in it
 The pictures are repainted by match_banners.build_package in the same rebuild as the mission lines."""
 import re
 
@@ -53,6 +56,20 @@ def _flatten(image, box):
         row = image.crop((l, y, r, y + 1)).convert("RGBA")
         pixels = sorted((row.getpixel((x, 0)) for x in range(r - l)), key=lambda p: sum(p[:3]))
         image.paste(pixels[len(pixels) // 12], (l, y, r, y + 1))
+
+
+def _scanlines(image, box, every=4):
+    """The newer trap cards repeat their background every four rows, so each row is copied from the darkest row
+    of its kind.  _flatten would keep the glow around the Chinese as pale bands."""
+    l, t, r, b = box
+    clean = {}
+    for y in range(t, b):
+        row = image.crop((l, y, r, y + 1))
+        light = sum(sum(p[:3]) for p in row.convert("RGBA").getdata())
+        if y % every not in clean or light < clean[y % every][0]:
+            clean[y % every] = (light, row)
+    for y in range(t, b):
+        image.paste(clean[y % every][1], (l, y))
 
 
 def _draw(image, x, y, text, font, colour, anchor="la"):
@@ -92,25 +109,26 @@ def _rows(image, x, y, rows):
 
 def trap(image, spec):
     l, t, r, b = _panel(image)
-    _flatten(image, (l + 5, t + 5, r - 4, b - 4))
+    (_scanlines if spec.get("scanlines") else _flatten)(image, (l + 5, t + 5, r - 4, b - 4))
     width, height = r - l - 13, b - t - 9
     title = spec["title"]
     tag = spec.get("tag", "")
-    head = match_hud.font(13, True)
-    _draw(image, l + 7, t + 6, title, head, TITLE)
-    if tag:
-        for size in range(11, 7, -1):
-            small = match_hud.font(size)
-            if head.getlength(title) + small.getlength(tag) + 8 <= width:
-                break
-        else:
+    for size in range(15, 10, -1):  # as large as the Chinese title, smaller only to leave room for the tag
+        head = match_hud.font(size, True)
+        small = match_hud.font(size - 3)
+        if head.getlength(title) + (small.getlength(tag) + 8 if tag else 0) <= width:
+            break
+    else:
+        small = match_hud.font(8)
+        if head.getlength(title) + small.getlength(tag) + 8 > width:
             small = None
-        if small:
-            _draw(image, r - 6, t + 7, tag, small, BODY, anchor="ra")
+    _draw(image, l + 7, t + 6, title, head, TITLE)
+    if tag and small:
+        _draw(image, r - 6, t + 8, tag, small, BODY, anchor="ra")
     blocks = [("Place: " + spec["place"], BODY, False, 0), (spec["body"], BODY, False, 0)]
     if spec.get("awaken"):
         blocks.append((spec["awaken"], GOLD, False, 0))
-    _rows(image, l + 7, t + 23, fit(blocks, width, height - 17, 12))
+    _rows(image, l + 7, t + 26, fit(blocks, width, height - 20, 14))
 
 
 def monster(image, spec):
@@ -659,12 +677,94 @@ def hint(image, spec):
                                fill=(255, 255, 255, 255), anchor="mm", stroke_width=2, stroke_fill=(12, 12, 14, 255))
 
 
+def lock(image, spec):
+    """The small tag on a locked trap: two short words inside its frame."""
+    from PIL import Image, ImageDraw
+
+    ground = image.getpixel((16, 15))
+    colour = max(image.getdata(), key=lambda p: sum(p[:3]) * p[3])[:3] + (255,)
+    image.paste(ground, (4, 4, 28, 29))
+    layer = Image.new("RGBA", (image.width * 4, image.height * 4), colour[:3] + (0,))
+    draw = ImageDraw.Draw(layer)
+    for text, y in zip(spec["lines"], (10, 21)):
+        for size in range(11, 6, -1):
+            font = match_hud.face("text", size * 4)
+            if font.getlength(text) <= 24 * 4:
+                break
+        draw.text((64, y * 4), text, font=font, fill=colour, anchor="mm")
+    image.alpha_composite(layer.resize(image.size, Image.LANCZOS))
+
+
+def redstamp(image, spec):
+    """A tilted red stamp on nothing (frame and word), drawn again around the English."""
+    from PIL import Image, ImageDraw
+
+    reds = sorted((p for p in image.getdata() if p[3] > 200 and p[0] > 2 * p[1]), key=lambda p: p[0])
+    colour = reds[len(reds) // 2][:3] + (255,)
+    long, short = 66 * 4, 17 * 4
+    part = Image.new("RGBA", (long, short), colour[:3] + (0,))
+    draw = ImageDraw.Draw(part)
+    draw.rectangle((2, 2, long - 3, short - 3), outline=colour, width=6)
+    for size in range(14 * 4, 6 * 4, -1):
+        font = match_hud.face("heavy", size)
+        if font.getlength(spec["text"]) <= long - 22:
+            break
+    draw.text((long // 2, short // 2), spec["text"], font=font, fill=colour, anchor="mm")
+    part = part.rotate(spec["angle"], Image.BICUBIC, expand=True)
+    part = part.resize((round(part.width / 4), round(part.height / 4)), Image.LANCZOS)
+    image.paste((0, 0, 0, 0), (0, 0) + image.size)
+    image.alpha_composite(part, ((image.width - part.width) // 2, (image.height - part.height) // 2))
+
+
+def keyrow(image, spec):
+    """A line of advice with the game's drawn mouse and key pictures in it: the pictures are cut out and set into
+    the English sentence, lettered white with a red edge on a soft shadow like the Chinese."""
+    from PIL import Image, ImageDraw, ImageFilter
+
+    width, height = image.size
+    parts = [part if isinstance(part, str) else image.crop(tuple(part)) for part in spec["parts"]]
+    middle = next((p[1] + p[3]) // 2 for p in spec["parts"] if not isinstance(p, str))
+    gap = 3
+    for size in range(18, 9, -1):
+        font = match_hud.face("heavy", size)
+        widths = [font.getlength(p) if isinstance(p, str) else p.width for p in parts]
+        total = sum(widths) + gap * (len(parts) - 1)
+        if total <= width - 6:
+            break
+    else:
+        raise ValueError("line does not fit")
+    shade = Image.new("L", image.size)
+    words = Image.new("RGBA", image.size, (120, 24, 24, 0))
+    under, over = ImageDraw.Draw(shade), ImageDraw.Draw(words)
+    x = (width - total) / 2
+    icons = []
+    for part, wide in zip(parts, widths):
+        if isinstance(part, str):
+            under.text((x, middle), part, font=font, fill=150, anchor="lm", stroke_width=5, stroke_fill=150)
+            over.text((x, middle), part, font=font, fill=(248, 240, 240, 255), anchor="lm", stroke_width=1,
+                      stroke_fill=(150, 30, 30, 255))
+        else:
+            icons.append((part, (round(x), middle - part.height // 2)))
+        x += wide + gap
+    canvas = Image.new("RGBA", image.size, (0, 0, 0, 0))
+    canvas.putalpha(shade.filter(ImageFilter.GaussianBlur(4)))
+    canvas.alpha_composite(words)
+    for icon, at in icons:
+        canvas.alpha_composite(icon, at)
+    image.paste(canvas, (0, 0))
+
+
 KINDS = {"trap": trap, "monster": monster, "line": line, "tip": tip, "columns": columns, "patches": patches,
          "word": word, "hint": hint, "stamp": stamp, "caption": caption,
          "notice": notice, "badge": badges.paint, "bubble": bubble, "pickcard": pickcard, "tag": tag,
-         "seal": seal, "sign": sign}
+         "seal": seal, "sign": sign, "lock": lock, "redstamp": redstamp, "keyrow": keyrow}
 
 
 def paint(image, spec):
-    """Repaint one picture in place."""
-    KINDS[spec["type"]](image, spec)
+    """Repaint one picture in place.  The trap cards, and any picture marked "game_face", are lettered in the faces
+    that match the game's Chinese ones."""
+    if spec["type"] == "trap" or spec.get("game_face"):
+        with match_hud.game_face():
+            KINDS[spec["type"]](image, spec)
+    else:
+        KINDS[spec["type"]](image, spec)

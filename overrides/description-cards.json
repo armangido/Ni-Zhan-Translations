@@ -60,7 +60,40 @@
    "Textures.T_GameOver1_Win_008",
    "Textures.T_GameOver1_Win_009",
    "Textures.T_GameOver1_Win_004",
-   "Textures.T_GameOver1_Win_005"
+   "Textures.T_GameOver1_Win_005",
+   ".Amplifier",
+   ".Crucible",
+   ".FlameThrower",
+   ".FlameThrower_2",
+   ".FlameThrower_FZ",
+   ".FlameThrower_FZ_2",
+   ".FlameTower",
+   ".IQFBox",
+   ".jiguang",
+   ".MagneticForce",
+   ".PoisonTower",
+   ".ThunderTower",
+   ".TrapSelBG",
+   ".TrapSelBG_20260902",
+   ".NextPageButton_up",
+   ".NextPageButton_over",
+   ".NextPageButton_down",
+   ".yes_up",
+   ".yes_over",
+   ".yes_dis",
+   ".no_up",
+   ".no_over",
+   ".no_dis",
+   ".PopBg",
+   ".SelectTrapCoverImage",
+   ".HUD_TransferTrapTipTex",
+   ".NotHaveLimit",
+   ".NotOpenNow",
+   ".TrapNumIcon",
+   ".Expertlock",
+   ".HardLock",
+   ".NormalLock",
+   ".ShoppingLock"
   ],
   "CookedPC/ATD/UI/ATDHUD.upk": [
    "Textures.TabScore_BronzeReward",
@@ -11000,6 +11033,600 @@
   "9659773902": {
    "type": "hint",
    "text": "Use a Revive Coin to retry this mission!"
+  },
+  "01246dd02c": {
+   "type": "trap",
+   "title": "Amplifier",
+   "place": "Wall",
+   "body": "Boosts every trap that shares an edge with it. Place it at a chokepoint to defend better.",
+   "scanlines": true
+  },
+  "8e5404923d": {
+   "type": "trap",
+   "title": "Flame Thrower",
+   "place": "Wall",
+   "body": "Deadly damage to flesh monsters in a straight line.",
+   "scanlines": true
+  },
+  "5bb7375680": {
+   "type": "trap",
+   "title": "Flame Thrower",
+   "place": "Wall",
+   "body": "Deadly damage to flesh monsters in a straight line.",
+   "scanlines": true
+  },
+  "3503bb5677": {
+   "type": "trap",
+   "title": "Flame Thrower",
+   "place": "Wall",
+   "body": "Deadly damage to flesh monsters in a straight line.",
+   "scanlines": true
+  },
+  "ac3069df07": {
+   "type": "trap",
+   "title": "Flame Thrower",
+   "place": "Wall",
+   "body": "Deals fire damage to monsters in a straight line.",
+   "scanlines": true
+  },
+  "ab9a0eb72b": {
+   "type": "trap",
+   "title": "Leaping Flame Candlestick",
+   "place": "Ground",
+   "body": "Its fireballs bounce between targets, hitting several times and burning them over time.",
+   "scanlines": true
+  },
+  "6ef1e96d43": {
+   "type": "trap",
+   "title": "Leaping Flame Candlestick",
+   "place": "Wall",
+   "body": "Its fireballs bounce between targets, hitting several times and burning them over time.",
+   "scanlines": true
+  },
+  "4aa0d9f595": {
+   "type": "trap",
+   "title": "Flame Tower",
+   "place": "Ground",
+   "body": "Attacks enemies automatically. Deadly against flesh monsters.",
+   "tag": "Hero unlock",
+   "scanlines": true
+  },
+  "14d241c72f": {
+   "type": "trap",
+   "title": "Flash-Freezing Box",
+   "place": "Wall",
+   "body": "Freezes and slows enemies. Enemies hit by fire take extra damage.",
+   "scanlines": true
+  },
+  "3d851059aa": {
+   "type": "trap",
+   "title": "Laser Storm",
+   "place": "Wall",
+   "body": "Deadly damage to armored monsters in a straight line.",
+   "scanlines": true
+  },
+  "6157375017": {
+   "type": "trap",
+   "title": "Bio Cannon",
+   "place": "Wall",
+   "body": "Toxic shells damage a wide area and greatly slow enemies.",
+   "tag": "Expert unlock",
+   "scanlines": true
+  },
+  "5c1abdc908": {
+   "type": "trap",
+   "title": "Electromagnetic Storm",
+   "place": "Ground",
+   "body": "Huge range and very high damage. Devastates groups of enemies.",
+   "tag": "Expert unlock",
+   "scanlines": true
+  },
+  "76ac4bcfeb": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      100,
+      44,
+      300,
+      72
+     ],
+     "text": "Trap Selection",
+     "size": 22,
+     "align": "left",
+     "colour": "auto",
+     "fill": "sides"
+    },
+    {
+     "box": [
+      111,
+      584,
+      252,
+      604
+     ],
+     "text": "Upgradeable to Lv.4",
+     "size": 14,
+     "align": "left",
+     "colour": "auto",
+     "fill": "sides"
+    },
+    {
+     "box": [
+      270,
+      584,
+      486,
+      604
+     ],
+     "text": "With enough money, press",
+     "size": 14,
+     "align": "right",
+     "colour": "auto",
+     "fill": "sides"
+    },
+    {
+     "box": [
+      513,
+      584,
+      612,
+      604
+     ],
+     "text": "to upgrade",
+     "size": 14,
+     "align": "left",
+     "colour": "auto",
+     "fill": "sides"
+    }
+   ]
+  },
+  "bb573089f1": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      100,
+      44,
+      300,
+      72
+     ],
+     "text": "Trap Selection",
+     "size": 22,
+     "align": "left",
+     "colour": "auto",
+     "fill": "sides"
+    },
+    {
+     "box": [
+      111,
+      584,
+      252,
+      604
+     ],
+     "text": "Upgradeable to Lv.4",
+     "size": 14,
+     "align": "left",
+     "colour": "auto",
+     "fill": "sides"
+    },
+    {
+     "box": [
+      270,
+      584,
+      486,
+      604
+     ],
+     "text": "With enough money, press",
+     "size": 14,
+     "align": "right",
+     "colour": "auto",
+     "fill": "sides"
+    },
+    {
+     "box": [
+      513,
+      584,
+      612,
+      604
+     ],
+     "text": "to upgrade",
+     "size": 14,
+     "align": "left",
+     "colour": "auto",
+     "fill": "sides"
+    }
+   ]
+  },
+  "896316f327": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      14,
+      44,
+      321,
+      66
+     ],
+     "text": "This trap is in use. Sell all of them for:",
+     "size": 15,
+     "align": "center",
+     "colour": "auto",
+     "fill": "sides"
+    },
+    {
+     "box": [
+      80,
+      103,
+      252,
+      125
+     ],
+     "text": "Sell?",
+     "size": 16,
+     "align": "center",
+     "colour": "auto",
+     "fill": "sides"
+    }
+   ]
+  },
+  "f19c5ca301": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      48,
+      343,
+      388,
+      374
+     ],
+     "text": "You can only view team traps for now",
+     "size": 18,
+     "align": "center",
+     "colour": "auto",
+     "fill": "sides",
+     "bold": true
+    }
+   ]
+  },
+  "9335f5d2a3": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      23,
+      39,
+      109,
+      63
+     ],
+     "text": "Next page",
+     "size": 15,
+     "align": "center",
+     "colour": "auto",
+     "fill": "sides"
+    }
+   ]
+  },
+  "7444d589ce": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      23,
+      39,
+      109,
+      63
+     ],
+     "text": "Next page",
+     "size": 15,
+     "align": "center",
+     "colour": "auto",
+     "fill": "sides"
+    }
+   ]
+  },
+  "3045c097c3": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      23,
+      39,
+      109,
+      63
+     ],
+     "text": "Next page",
+     "size": 15,
+     "align": "center",
+     "colour": "auto",
+     "fill": "sides"
+    }
+   ]
+  },
+  "8a53f5381b": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      12,
+      0,
+      52,
+      19
+     ],
+     "text": "Yes",
+     "size": 14,
+     "align": "center",
+     "colour": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "fill": "sides",
+     "stroke": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "thick": 0
+    }
+   ]
+  },
+  "fb59a34bf7": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      12,
+      0,
+      52,
+      19
+     ],
+     "text": "Yes",
+     "size": 14,
+     "align": "center",
+     "colour": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "fill": "sides",
+     "stroke": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "thick": 0
+    }
+   ]
+  },
+  "1c272747ab": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      12,
+      0,
+      52,
+      19
+     ],
+     "text": "Yes",
+     "size": 14,
+     "align": "center",
+     "colour": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "fill": "sides",
+     "stroke": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "thick": 0
+    }
+   ]
+  },
+  "b2ac43495b": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      12,
+      0,
+      52,
+      19
+     ],
+     "text": "No",
+     "size": 14,
+     "align": "center",
+     "colour": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "fill": "sides",
+     "stroke": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "thick": 0
+    }
+   ]
+  },
+  "5851cedd49": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      12,
+      0,
+      52,
+      19
+     ],
+     "text": "No",
+     "size": 14,
+     "align": "center",
+     "colour": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "fill": "sides",
+     "stroke": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "thick": 0
+    }
+   ]
+  },
+  "b84fc08056": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      12,
+      0,
+      52,
+      19
+     ],
+     "text": "No",
+     "size": 14,
+     "align": "center",
+     "colour": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "fill": "sides",
+     "stroke": [
+      10,
+      34,
+      46,
+      255
+     ],
+     "thick": 0
+    }
+   ]
+  },
+  "19a1bcfa3f": {
+   "type": "patches",
+   "game_face": true,
+   "patches": [
+    {
+     "box": [
+      29,
+      17,
+      55,
+      31
+     ],
+     "text": "TRAP",
+     "size": 10,
+     "align": "center",
+     "colour": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "fill": "flat",
+     "stroke": [
+      14,
+      30,
+      40,
+      255
+     ],
+     "thick": 1
+    }
+   ]
+  },
+  "73d2b7068c": {
+   "type": "redstamp",
+   "text": "NOT UPGRADED",
+   "angle": 35
+  },
+  "9a7c6e994c": {
+   "type": "redstamp",
+   "text": "COMING SOON",
+   "angle": 35
+  },
+  "0fd9212229": {
+   "type": "keyrow",
+   "parts": [
+    "Press",
+    [
+     37,
+     15,
+     65,
+     48
+    ],
+    "to place,",
+    [
+     173,
+     15,
+     201,
+     48
+    ],
+    "or",
+    [
+     235,
+     17,
+     264,
+     46
+    ],
+    "to cancel"
+   ]
+  },
+  "885b79ca56": {
+   "type": "lock",
+   "lines": [
+    "Expert",
+    "unlock"
+   ]
+  },
+  "35215952f5": {
+   "type": "lock",
+   "lines": [
+    "Hero",
+    "unlock"
+   ]
+  },
+  "64e11c15f8": {
+   "type": "lock",
+   "lines": [
+    "Hard",
+    "unlock"
+   ]
+  },
+  "f15646ee15": {
+   "type": "lock",
+   "lines": [
+    "Buy",
+    "unlock"
+   ]
   }
  }
 }
