@@ -198,11 +198,12 @@ def patch_tip(movie):
             continue
         sprite = movie[start:end]
         inner = gfx_writer.split_tags(sprite, 4, len(sprite))
-        places = {}    # tag index -> (payload, character id, scale, translation)
-        for i, (c, _h, s, e, _l) in enumerate(inner):
-            p = sprite[s:e]
-            if c == 26 and p[:1] == b"\x06":      # character and matrix only
-                places[i] = (p, struct.unpack_from("<H", p, 3)[0]) + _read_matrix(p[5:])
+        plain = {i: sprite[s:e] for i, (c, _h, s, e, _l) in enumerate(inner)
+                 if c == 26 and sprite[s:s + 1] == b"\x06"}      # character and matrix only
+        if body not in (struct.unpack_from("<H", p, 3)[0] for p in plain.values()):
+            continue    # other sprites have rotated items, which are not read at all
+        places = {i: (p, struct.unpack_from("<H", p, 3)[0]) + _read_matrix(p[5:])
+                  for i, p in plain.items()}    # tag index -> (payload, character id, scale, translation)
         by_cid = {}
         for i, (_p, cid, _s, _m) in places.items():
             by_cid.setdefault(cid, []).append(i)

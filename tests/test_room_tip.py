@@ -30,8 +30,12 @@ def movie(body=rooms.TIP_BODY):
     short = (round(6.001 * 65536), box[1])
     inside = (place(3, 2208, (27.05, 90.5)) + place(4, 2211, (62, 112), box) + place(6, 2211, (342, 112), short)
               + place(8, 2212, (37, 114.4)) + place(9, 2213, (326.95, 113.8)) + struct.pack("<H", 0))
+    # elsewhere in the movie: a rotated item (matrix with a rotate part), which must not be read
+    rotated = gfx_writer.tag_bytes(26, b"\x06" + struct.pack("<HH", 1, 5) + b"\x40\x00", False)
     tags = (field(2208, 400, 117, body) + field(2212, 165, 25, "Headshots Only") + field(2213, 100, 25, "headshots")
-            + gfx_writer.tag_bytes(39, struct.pack("<HH", 2214, 1) + inside, True) + struct.pack("<H", 0))
+            + gfx_writer.tag_bytes(39, struct.pack("<HH", 2214, 1) + inside, True)
+            + gfx_writer.tag_bytes(39, struct.pack("<HH", 90, 1) + rotated + struct.pack("<H", 0), True)
+            + struct.pack("<H", 0))
     head = b"GFX\x0a" + bytes(4) + gfx_writer.rect_bytes([0, 100, 0, 100]) + bytes(4)
     out = bytearray(head + tags)
     struct.pack_into("<I", out, 4, len(out))
