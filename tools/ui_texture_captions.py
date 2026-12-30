@@ -26,6 +26,7 @@ import upk_protected
 CAPTIONS = Path(__file__).resolve().parents[1] / "overrides" / "ui-texture-captions.json"
 TITLE_FACE = Path(__file__).resolve().parent / "fonts" / "RussoOne-Regular.ttf"
 TEXT_FACE = TITLE_FACE.with_name("SairaSemiCondensed-Bold.ttf")
+COMIC_FACE = TITLE_FACE.with_name("Bangers-Regular.ttf")
 
 
 class Unavailable(RuntimeError):
@@ -53,6 +54,8 @@ def _font(size, face=None):
         font = ImageFont.truetype(str(TITLE_FACE), size)
     elif face == "text":    # the bundled narrow bold face, close to the game's small Chinese labels
         font = ImageFont.truetype(str(TEXT_FACE), size)
+    elif face == "comic":   # hand-lettered capitals for the cartoon emotes
+        font = ImageFont.truetype(str(COMIC_FACE), size)
     else:
         font = scoreboard_texture.caption_font(size, face)
     if not hasattr(font, "getbbox") or type(font).__name__ != "FreeTypeFont":
@@ -81,6 +84,8 @@ def repaint(rgba, w, h, spec):
         pass
     elif spec.get("ribbon"):
         _plain_ribbon(image, spec["box"])
+    elif "erase" in spec:       # lettering beside a drawing: clear only the shape round it
+        draw.polygon([tuple(p) for p in spec["erase"]], fill=(0, 0, 0, 0))
     elif clear:
         image.paste((0, 0, 0, 0), (l, t, r, b))
     elif spec.get("solid"):     # a flat badge: paint the colour round the lettering over the whole box
@@ -231,6 +236,17 @@ def _blocks(raw, w, h, fmt, rgba, box):
     return bytes(out)
 
 
+def _changed_blocks(raw, w, h, fmt, before, after):
+    """Encode only the 4x4 blocks whose pixels differ."""
+    out = raw
+    for y in range(0, h, 4):
+        for x in range(0, w, 4):
+            rows = (((y + j) * w + x) * 4 for j in range(4))
+            if any(before[o:o + 16] != after[o:o + 16] for o in rows):
+                out = _blocks(out, w, h, fmt, after, (x, y, x + 4, y + 4))
+    return out
+
+
 def _export(pkg, name):
     found = [e for e in pkg.exports if e["name"] == name and e["class_index"] < 0
              and pkg.imports[-e["class_index"] - 1]["name"] == "Texture2D"]
@@ -265,8 +281,12 @@ def patch_package(raw, rel, specs=None, report=None):
         _, _, rgba = texture.decode(original)
         changed = mip
         for caption in spec.get("captions", [spec]):
+            before = bytes(rgba)
             rgba = repaint(rgba, w, h, caption)
-            changed = _blocks(changed, w, h, fmt, rgba, caption["box"])
+            if "erase" in caption:      # a drawing shares the box: re-encode nothing that stayed the same
+                changed = _changed_blocks(changed, w, h, fmt, before, rgba)
+            else:
+                changed = _blocks(changed, w, h, fmt, rgba, caption["box"])
         blob = writer.build_export(data, pkg, export, None, w, h, export["offset"], base_dxt5=changed, fmt=fmt)
         if len(blob) > export["size"]:
             blob = writer.build_export(data, pkg, export, None, w, h, pkg.data_end, base_dxt5=changed, fmt=fmt)

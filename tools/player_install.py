@@ -59,10 +59,11 @@ ONLY = {
         "profile_gfx", "quick_game_gfx", "room_settings_gfx", "ui_install", "ui_package")},
     "pictures": {"overrides/" + n + ".json" for n in (
         "description-cards", "dialogue-boxes", "match-hud-banners", "match-hud-captions", "scoreboard-captions",
-        "tab-scoreboard-captions", "ph-banners")} | {"tools/" + n + ".py" for n in (
+        "tab-scoreboard-captions", "ph-banners", "emote-captions")} | {"tools/" + n + ".py" for n in (
         "badges", "description_cards", "dialogue_boxes", "match_banners", "match_hud", "ph_banners", "ph_effects")}
     | {"tools/fonts/" + n for n in ("RussoOne-Regular.ttf", "SairaSemiCondensed-Bold.ttf",
-                                    "SairaSemiCondensed-Black.ttf", "OFL-RussoOne.txt", "OFL-SairaSemiCondensed.txt")},
+                                    "SairaSemiCondensed-Black.ttf", "OFL-RussoOne.txt", "OFL-SairaSemiCondensed.txt",
+                                    "Bangers-Regular.ttf", "OFL-Bangers.txt")},
     "script": {"overrides/script-strings.json", "tools/script_strings.py"},
 }
 VERSION_ONLY = {"ui": "ui-manifest.json", "pictures": "scoreboard-manifest.json", "script": "script-manifest.json"}

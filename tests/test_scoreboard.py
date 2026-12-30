@@ -271,7 +271,7 @@ class TabCaptionDataTests(unittest.TestCase):
 
         self.assertEqual(set(manifest["files"]),
                          {score.REL} | set(self.packages()) | set(match_hud.table()) | set(match_banners.table()["packages"])
-                         | set(description_cards.table()["packages"]))
+                         | set(description_cards.table()["packages"]) | set(score.emote_table()))
 
     @unittest.skipUnless((GAME / score.TAB_REL).is_file(), "v155 game required")
     @patch.object(texture, "oodle", oodle.load(GAME))
