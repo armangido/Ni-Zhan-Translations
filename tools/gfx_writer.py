@@ -330,6 +330,11 @@ def static_text_payload(p, tag, translate, ed):
         x0 = x1 - int(round(hit["width"] * 20))
         rect = rect_bytes([x0, x1 + 40, y0 - 20, y1 + 60])
         layout = bytes([1]) + bytes(6) + (40).to_bytes(2, "little")   # right-aligned, leading 2 px
+        if hit.get("align") == "center":    # a heading centred over the drawn text stays centred
+            middle = (st["rect"][0] + st["rect"][1]) // 2 + st["tx"]
+            half = int(round(hit["width"] * 10))
+            rect = rect_bytes([middle - half - 40, middle + half + 40, y0 - 20, y1 + 60])
+            layout = bytes([2]) + bytes(6) + (40).to_bytes(2, "little")
     body = (st["id"].to_bytes(2, "little") + rect + flags.to_bytes(2, "big") + st["font"].to_bytes(2, "little")
             + st["height"].to_bytes(2, "little") + (st["color"] or b"\xff\xff\xff\xff") + layout + b"\0"
             + english + b"\0")

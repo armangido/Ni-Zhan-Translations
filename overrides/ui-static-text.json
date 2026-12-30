@@ -1,6 +1,44 @@
 {
   "about": "Static texts (drawn glyphs with no characters, so the text pass cannot see them) replaced by a read-only text field with the same character ID, font, size and colour, right-aligned where the drawn text ended. Keyed per movie by the glyph indices of the $simhei_bold font in gfxfontlib, in drawing order; source is the Chinese the glyphs draw (read from the owner's screenshots), width is the new field's width in movie pixels.",
   "movies": {
+    "Expression": {
+      "12945 17164 17129 10835": {
+        "source": "编辑轮盘",
+        "english": "Edit Wheel",
+        "width": 230,
+        "align": "center"
+      },
+      "9268 1398 17129 10835 6821 17238 15303 15331 5184 15424 1779": {
+        "source": "点击轮盘未进行表情装卸",
+        "english": "Click a slot to add or remove",
+        "width": 240,
+        "align": "center"
+      },
+      "1280 3892 13033 5853": {
+        "source": "内容置换",
+        "english": "Swap",
+        "width": 230,
+        "align": "center"
+      },
+      "9268 1398 1889 379 7544 712 543 5853 1280 3892": {
+        "source": "点击另一槽位交换内容",
+        "english": "Click another slot to swap",
+        "width": 240,
+        "align": "center"
+      },
+      "15424 17608 15331 5184": {
+        "source": "装配表情",
+        "english": "Add Emote",
+        "width": 230,
+        "align": "center"
+      },
+      "9268 1398 4449 802 1868 1220 15331 5184 15424 3202": {
+        "source": "点击左侧发光表情装备",
+        "english": "Click a glowing emote to equip",
+        "width": 240,
+        "align": "center"
+      }
+    },
     "SystemSettings": {
       "4966 5874 18601 16254 6383": {
         "source": "快捷键调整",
