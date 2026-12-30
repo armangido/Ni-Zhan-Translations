@@ -12,7 +12,6 @@ package, what goes into which texture:
                             "solid" is PH's art, "outline" and "blur" are the flashes the game plays over it,
                             "white" is plain lettering; "piece" 0-3 is one animated frame's share of the line.
                             Without "centre" and "size" it goes where the lettering is now.
-  "cut"                     PH's picture without the columns [left, right): its "Revenage" reads "Revenge"
 The pictures are applied after the ones drawn by match_banners.  If the bundled art is missing or damaged those
 stay."""
 import hashlib
@@ -209,18 +208,6 @@ def placed(art, spec, size):
     return out
 
 
-def cut_out(art, left, right):
-    """PH's picture without its columns left..right, centred again: takes a stray letter out of a word."""
-    from PIL import Image
-
-    joined = Image.new("RGBA", art.size, (0, 0, 0, 0))
-    joined.paste(art.crop((0, 0, left, art.height)), (0, 0))
-    joined.paste(art.crop((right, 0, art.width, art.height)), (left, 0))
-    out = Image.new("RGBA", art.size, (0, 0, 0, 0))
-    out.paste(joined, ((right - left) // 2, 0))
-    return out
-
-
 def _draw(data, wanted, base, report=None):
     """-> (the package with each {texture name: spec} drawn from PH, how many were done)."""
     from PIL import Image, ImageChops
@@ -252,8 +239,6 @@ def _draw(data, wanted, base, report=None):
                     if ph["image"].size != (w, h):
                         raise ValueError("Assault Fire PH's picture has another size")
                     after = ph["image"]
-                elif "cut" in spec:
-                    after = cut_out(ph["image"], *spec["cut"])
                 elif "style" in spec:
                     after = lettering(ph["image"], spec, ref, (w, h), before)
                 else:

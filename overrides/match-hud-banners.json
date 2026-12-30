@@ -1702,6 +1702,7 @@
   "0f9c41cdd5": "Element weakness left:",
   "13d3c1729d": "First Blood",
   "5c18cb8e83": "Final Kill",
+  "07bb8d3743": "Revenge",
   "ec8c53a702": "Net gun: shocks humans still",
   "4e82853921": "X-ray radar: finds humans, adds damage",
   "b674855c25": "Energy shield: blocks damage",
@@ -2256,6 +2257,7 @@
   "CookedPC/UI/TG_InGameHud.upk": [
    "Feedback.FirstKill",
    "Feedback.LastKill",
+   "Feedback.Revenge",
    "Mecha.T_HumanDestroyRepairSuccess",
    "Mecha.T_MechaGetRepairSuccess",
    "Mecha.T_ZHUYIHUOQU",
