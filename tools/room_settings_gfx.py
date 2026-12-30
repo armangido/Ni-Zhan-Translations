@@ -19,6 +19,7 @@ import struct
 
 import channel_list_gfx as cl
 import create_room_gfx as cr
+import gfx_writer
 import upk_protected
 
 PATHS = ("CookedPC/UI/TGUI_Movies_NewUI.upk",)
@@ -109,12 +110,152 @@ def patch_movie(movie, setters=None):
     return cl.replace_actions(movie, path, patch_actions(movie[path[-1][2]:path[-1][3]], setters))
 
 
+# The Headshots Only tip (the box over "Headshots On") is one centred text with two words drawn again on top of
+# it, black on orange boxes placed where the Chinese words sat.  The English leaves lines 2 and 4 of the text
+# empty, and here each box and its word move to the middle of one of them.
+TIP_BODY = "In Room Settings, duels can turn on\r\rWith it on, the only damage is from\r"
+# word -> (line of the text, box width px, word field width px)
+TIP_WORDS = {"Headshots Only": (1, 156, 200), "headshots": (3, 104, 130)}
+
+
+def _start(movie):
+    return gfx_writer._rect_end(movie, 8) + 4
+
+
+def _field(payload):
+    """DefineEditText payload -> (character id, rect in twips, initial text or None)."""
+    rect, at = gfx_writer.read_rect(payload, 2)
+    text = None
+    if payload[at] & 0x80 and payload.endswith(b"\0"):
+        text = payload[payload.rfind(b"\0", 0, -1) + 1:-1].decode("utf-8", "replace")
+    return struct.unpack_from("<H", payload)[0], rect, text
+
+
+def _read_matrix(data):
+    """MATRIX -> (scale or None, translation), in 16.16 and twips.  Rotation is not expected here."""
+    bits, pos = int.from_bytes(data, "big"), [len(data) * 8]
+
+    def take(n, signed=True):
+        pos[0] -= n
+        value = (bits >> pos[0]) & ((1 << n) - 1)
+        return value - (1 << n) if signed and n and value >> (n - 1) else value
+
+    scale = None
+    if take(1, False):
+        n = take(5, False)
+        scale = (take(n), take(n))
+    if take(1, False):
+        raise ValueError("rotated placement in the room tip")
+    n = take(5, False)
+    return scale, (take(n), take(n))
+
+
+def _matrix_bytes(scale, move):
+    out = []
+
+    def put(value, n):
+        out.append(format(value & ((1 << n) - 1), "0%db" % n))
+
+    def pair(values):
+        n = max(v.bit_length() + 1 for v in values)
+        put(n, 5)
+        for v in values:
+            put(v, n)
+
+    put(1 if scale else 0, 1)
+    if scale:
+        pair(scale)
+    put(0, 1)
+    pair(move)
+    bits = "".join(out)
+    bits += "0" * (-len(bits) % 8)
+    return int(bits, 2).to_bytes(len(bits) // 8, "big")
+
+
+def _place(payload, scale, move):
+    return payload[:5] + _matrix_bytes(scale, move)
+
+
+def patch_tip(movie):
+    """Move the orange words of the Headshots Only tip; a movie without that English text is returned as is."""
+    if movie[:3] not in (b"GFX", b"FWS"):
+        return movie
+    tags = gfx_writer.split_tags(movie, _start(movie), len(movie))
+    fields = {}
+    for code, _hdr, start, end, _long in tags:
+        if code == 37:
+            cid, rect, text = _field(movie[start:end])
+            fields[cid] = (rect, text)
+    body = [c for c, (_r, text) in fields.items() if text == TIP_BODY]
+    words = {word: [c for c, (_r, text) in fields.items() if text == word] for word in TIP_WORDS}
+    if len(body) != 1 or any(len(found) != 1 for found in words.values()):
+        return movie
+    body, words = body[0], {word: found[0] for word, found in words.items()}
+
+    sprites = {}       # header offset of the tip's sprite -> its new payload
+    for code, hdr, start, end, _long in tags:
+        if code != 39:
+            continue
+        sprite = movie[start:end]
+        inner = gfx_writer.split_tags(sprite, 4, len(sprite))
+        places = {}    # tag index -> (payload, character id, scale, translation)
+        for i, (c, _h, s, e, _l) in enumerate(inner):
+            p = sprite[s:e]
+            if c == 26 and p[:1] == b"\x06":      # character and matrix only
+                places[i] = (p, struct.unpack_from("<H", p, 3)[0]) + _read_matrix(p[5:])
+        by_cid = {}
+        for i, (_p, cid, _s, _m) in places.items():
+            by_cid.setdefault(cid, []).append(i)
+        if len(by_cid.get(body, ())) != 1 or any(len(by_cid.get(c, ())) != 1 for c in words.values()):
+            continue
+        boxes = [v for v in by_cid.values() if len(v) == 2 and all(places[i][2] for i in v)]
+        if len(boxes) != 1:
+            raise ValueError("unexpected layout of the v155 room tip")
+        boxes = sorted(boxes[0], key=lambda i: places[i][3][0])
+        rect, (body_x, body_y) = fields[body][0], places[by_cid[body][0]][3]
+        centre = body_x + (rect[0] + rect[1]) // 2
+        first = places[by_cid[words["Headshots Only"]][0]][3][1]
+        pitch = first - body_y                        # the first word sat on the second line
+        lift = first - places[boxes[0]][3][1]         # how far the box starts above its word
+        new = {}
+        for box, (word, (line, box_px, field_px)) in zip(boxes, TIP_WORDS.items()):
+            text = by_cid[words[word]][0]
+            y = body_y + pitch * line
+            p, _cid, scale, _move = places[box]
+            # the box shape is 11 px wide
+            new[box] = _place(p, (box_px * 65536 // 11, scale[1]), (centre - box_px * 10, y - lift))
+            r = fields[words[word]][0]
+            half = field_px * 10
+            new[text] = _place(places[text][0], None, (centre - half - r[0], y))
+        out = bytearray(sprite[:4])
+        for i, (c, h, s, e, long_form) in enumerate(inner):
+            out += gfx_writer.tag_bytes(c, new[i], long_form) if i in new else sprite[h:e]
+        sprites[hdr] = bytes(out)
+    if not sprites:
+        return movie
+
+    widths = {words[word]: width for word, (_line, _box, width) in TIP_WORDS.items()}
+    out = bytearray(movie[:_start(movie)])
+    for code, hdr, start, end, long_form in tags:
+        p = movie[start:end]
+        if hdr in sprites:
+            out += gfx_writer.tag_bytes(code, sprites[hdr], long_form)
+        elif code == 37 and struct.unpack_from("<H", p)[0] in widths:
+            rect, at = gfx_writer.read_rect(p, 2)
+            rect[1] = rect[0] + widths[struct.unpack_from("<H", p)[0]] * 20
+            out += gfx_writer.tag_bytes(code, p[:2] + gfx_writer.rect_bytes(rect) + p[at:], long_form)
+        else:
+            out += movie[hdr:end]
+    struct.pack_into("<I", out, 4, len(out))
+    return bytes(out)
+
+
 def patch_package(raw, setters=None):
     candidates = list(cl.movies(raw, EXPORT))
     if len(candidates) != 1:
         raise ValueError("expected one v155 room settings movie")
     export, payload, length, start, count = candidates[0]
-    updated = patch_movie(payload[start:start + count], setters)
+    updated = patch_tip(patch_movie(payload[start:start + count], setters))
     value = struct.pack("<iii", len(updated) + 4, 0, len(updated))
     data = payload[:length] + value + updated + payload[start + count:]
     output = upk_protected.rebuild(raw, {export: data})
