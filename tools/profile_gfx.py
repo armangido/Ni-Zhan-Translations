@@ -6,10 +6,11 @@ The game's script hands these names to the movie at run time, so they are not te
     UpdateMapBtnState()  PVE_Data.PVEMap_txt.text = the shown map      map name under the tabs
     ProcessBPShow()      PVE_Data.PVEMap_txt.text = BPTitleString
     InitPVZModeButton(), ChangeButtonArray()  button.label = PVZModeArray[i].PVZModeName
+    UpdateADDataUIWithIndex()  PVZMap_txt.text = CurrentADData.MapName   map name of the five zombie panels
 
 The names stay Chinese in the game's data. As for the other run-time lists (create_room_gfx.py), only
 what is shown is swapped, through the table in translations/v155/maps-modes.json: the tab setters
-translate before they run, the two map name setters translate the field after they have filled it.
+translate before they run, the map name setters translate the field after they have filled it.
 """
 import hashlib
 import json
@@ -25,7 +26,8 @@ OLD_UI = "CookedPC/UI/TGUI_Movies.upk"
 PATHS = (OLD_UI, "CookedPC/UI/TGUI_Movies_NewUI.upk", "CookedPC/UI/TGUI_Movies_roleInformation.upk")
 TAB_MAX = 15  # a longer mode name takes its short label on a tab (190 px)
 MAP_MAX = 19  # and a longer map name in the map name box (200 px at a 20 px font)
-FIELD = "nzTranslationName"
+# The season tab of the zombie page is not a mode in the table.
+PVZ_EXTRA = {"赛季": "Season"}
 
 # name -> (DefineFunction opcode, body length, accepted body sha256s)
 PVE = {
@@ -40,6 +42,16 @@ PVZ = {
     "ChangeButtonArray": (0x9B, None, {"c1d9e0bdee667de57931e09f44bb748cd61146831e2311154f5079dbcc14c74a",
                                        "c8384db4613af0b7f4c0eefe36cf84385dec18aa1460bcb48f11eede63d0a268"}),
 }
+# The zombie panels' map name setters (all DefineFunction); two panels differ by movie copy.
+ZOMBIE_MAP = "UpdateADDataUIWithIndex"
+ZOMBIE_MAP_PANELS = 5
+ZOMBIE_MAP_SPEC = (0x9B, None, {"f30ca4707f18b9adb68c1e10a0c8ac8e9ca34682293feb77d97c7e4f8c2278ca",
+                                "5ff36f7b1b695a4bb6dac1179aa0401b4b9d1ff19e92a4dd7adf9baeae1b13a4",
+                                "f775f54d692b354525dbbff9def029a3b311b1b309106b35e7b6585ba6cd4461",
+                                "41e74a0e31221e534a3ac3652b79f79a7329b8cc8977e4ec8fe10e7c6f17e181",
+                                "9827ae76678517b36e0490ed4c20e9b6187880be94ce0f3fcbc17f50c17ed7be",
+                                "98487aef16f1cdc8c7562fb4f073e37348e553b0617594e9ed13dc65bc3cfa82",
+                                "d2a7d9f5e9595099a42a59211b031097d16fb2cae5de295f28020ca19ba8b4c0"})
 
 
 def _labels(kind, limit):
@@ -80,9 +92,12 @@ def _swap(target, field):
     return lookup + test + replace
 
 
-def map_suffix(labels):
+PVE_BOX = cr.push("PVE_Data") + cr.GET_VARIABLE + cr.push("PVEMap_txt") + cr.GET_MEMBER
+ZOMBIE_BOX = cr.push("PVZMap_txt") + cr.GET_VARIABLE
+
+
+def map_suffix(labels, box=PVE_BOX):
     """Run after the original body: swap what it put in the map name box."""
-    box = cr.push("PVE_Data") + cr.GET_VARIABLE + cr.push("PVEMap_txt") + cr.GET_MEMBER
     return _table(labels) + _swap(box, "text")
 
 
@@ -124,16 +139,34 @@ def patch_pve(code, rel):
 def patch_pvz(code, rel):
     labels = dict(cr.map_labels())
     labels.update(tab_labels(rel))
+    labels.update(PVZ_EXTRA)
     for name, spec in PVZ.items():
         code = _replace_body(code, name, spec, before=pvz_prefix(labels))
     cr.top_level_functions(code)
     return code
 
 
+def patch_zombie_map(code, rel):
+    code = _replace_body(code, ZOMBIE_MAP, ZOMBIE_MAP_SPEC, after=map_suffix(map_labels(rel), ZOMBIE_BOX))
+    cr.top_level_functions(code)
+    return code
+
+
+def _zombie_panels(movie):
+    """The action tags of the panels that fill the zombie pages' map name box."""
+    paths = list(cl._find(movie, cl.gfx._rect_end(movie, 8) + 4, len(movie), (ZOMBIE_MAP, "PVZMap_txt")))
+    if len(paths) != ZOMBIE_MAP_PANELS:
+        raise ValueError("expected %d v155 zombie map panels, found %d" % (ZOMBIE_MAP_PANELS, len(paths)))
+    return paths
+
+
 def patch_movie(movie, rel):
     for names, patch in ((PVE, patch_pve), (PVZ, patch_pvz)):
         path = cl.action_tag(movie, names)
         movie = cl.replace_actions(movie, path, patch(movie[path[-1][2]:path[-1][3]], rel))
+    for n in range(ZOMBIE_MAP_PANELS):
+        path = _zombie_panels(movie)[n]     # offsets move with every panel rewritten
+        movie = cl.replace_actions(movie, path, patch_zombie_map(movie[path[-1][2]:path[-1][3]], rel))
     return movie
 
 

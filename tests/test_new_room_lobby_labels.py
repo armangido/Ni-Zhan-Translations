@@ -85,6 +85,12 @@ class MovieShortLabelTests(unittest.TestCase):
                     self.assertTrue(ini.valid(source, english.replace("\r", " ")))
                     if friends and source == "禁止陌生人邀请":  # box measured in test_friends_window
                         continue
+                    # Profile window: boxes of 180 px (path column heads), a half-width season button, and the
+                    # side tab given a taller box by ui-field-box (owner screenshots 2026-12-30).
+                    wide = {"僵尸射击": 11, "深渊秘境": 11, "隐狼的宝藏": 15, "法老的宝藏": 14}
+                    if movie == "roleInformation" and source in wide:
+                        self.assertLessEqual(len(english), wide[source])
+                        continue
                     self.assertLessEqual(len(english), len(source) * 2 + 1)
 
     def test_rank_counter_reads_as_a_number(self):
@@ -174,7 +180,9 @@ class ProfileWindowTests(unittest.TestCase):
         self.assertEqual(ui_install.make_translate({"军衔总览": "Rank Overview"})("军衔总览"), "Rank Overview")
 
     def test_vertical_tabs_stack_one_short_chunk_per_line(self):
-        for source, lines in (("经典射击", 4), ("僵尸射击", 4), ("通用", 2)):
+        # the side tab field is made tall enough for the six letters of Zombie (ui-field-box, ui-field-font)
+        self.assertIn("经典射击", ui_install.field_box_overrides()["roleInformation"])
+        for source, lines in (("经典射击", 4), ("僵尸射击", 6), ("通用", 2)):
             with self.subTest(source=source):
                 label = self.movie(source)
                 self.assertLessEqual(len(label.split("\r")), lines)

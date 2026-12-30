@@ -52,6 +52,21 @@ class ProfileWindowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unexpected"):
             profile.patch_pve(code, rel)
 
+    def test_zombie_pages_map_season_tab_and_difficulty_head(self):
+        rel = "CookedPC/UI/TGUI_Movies_NewUI.upk"
+        body = b"\x17"
+        code = function(profile.ZOMBIE_MAP, body) + b"\0"
+        spec = (0x9B, None, {hashlib.sha256(body).hexdigest()})
+        after = profile.map_suffix(profile.map_labels(rel), profile.ZOMBIE_BOX)
+        with patch.object(profile, "ZOMBIE_MAP_SPEC", spec):
+            self.assertEqual(profile.patch_zombie_map(code, rel), function(profile.ZOMBIE_MAP, body + after) + b"\0")
+        self.assertEqual(profile.PVZ_EXTRA["赛季"], "Season")
+        strings = json.loads((ROOT / "overrides" / "script-strings.json").read_text("utf-8"))
+        # written into LevelName_1.text over the second difficulty column on event maps
+        self.assertEqual(strings["files"]["CookedPC/TGameGfxUI.u"]["活动"], "Event")
+        short = json.loads((ROOT / "overrides" / "ui-movie-short.json").read_text("utf-8"))["movies"]["roleInformation"]
+        self.assertEqual(short["僵尸射击"].split("\r"), list("Zombie"))
+
 
 if __name__ == "__main__":
     unittest.main()
