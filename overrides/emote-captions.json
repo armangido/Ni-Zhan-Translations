@@ -52,10 +52,10 @@
       ],
       "clear": true,
       "face": "comic",
-      "font_size": 18,
+      "font_size": 17,
       "centre": [
-        24,
-        28
+        27,
+        26
       ],
       "colour": [
         18,
@@ -212,8 +212,8 @@
       "face": "comic",
       "font_size": 18,
       "centre": [
-        84,
-        39
+        82,
+        38
       ],
       "colour": [
         18,
@@ -240,7 +240,7 @@
       "format": "PF_DXT5",
       "mip_sha256": "07bcc5c5a6d021389d7c8e3db56d6fb1172b5c2b307f9b81473ec44ac15aeb1a",
       "box": [
-        59,
+        57,
         7,
         100,
         68
@@ -283,8 +283,16 @@
           27
         ],
         [
-          59,
+          57,
+          23
+        ],
+        [
+          57,
           18
+        ],
+        [
+          60,
+          14
         ]
       ],
       "clear": true,
@@ -412,7 +420,7 @@
       "face": "comic",
       "font_size": 20,
       "centre": [
-        73,
+        72,
         20
       ],
       "colour": [
