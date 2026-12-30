@@ -40,14 +40,14 @@ def paths(root=None):
     return tuple(sorted(table(root)))
 
 
-def _font(size):
+def _font(size, face=None):
     try:
         from PIL import ImageFont
     except ImportError as e:
         raise Unavailable("Pillow is not installed") from e
     import scoreboard_texture
 
-    font = scoreboard_texture.caption_font(size)
+    font = scoreboard_texture.caption_font(size, face)
     if not hasattr(font, "getbbox") or type(font).__name__ != "FreeTypeFont":
         raise Unavailable("no TrueType font for the caption")
     return font
@@ -102,7 +102,7 @@ def repaint(rgba, w, h, spec):
         return image.tobytes()
     room = r - l - 2 * spec.get("margin", 8)
     for size in range(spec["font_size"], 7, -1):
-        font = _font(size)
+        font = _font(size, spec.get("face"))
         x0, y0, x1, y1 = draw.textbbox((0, 0), label, font=font)
         if x1 - x0 <= room and y1 - y0 <= b - t:
             break
@@ -151,9 +151,11 @@ def _place(image, spec, label, colour):
     room_w = r - l - 2 * spec.get("margin", 2)
     room_h = b - t - slant * (r - l)
     probe = ImageDraw.Draw(image)
+    lines = spec.get("align", "center")     # a left aligned label of several lines keeps one left edge
     for size in range(spec["font_size"], 7, -1):
-        font = _font(size)
-        x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge, align="center")
+        font = _font(size, spec.get("face"))
+        x0, y0, x1, y1 = probe.textbbox((0, 0), label, font=font, stroke_width=edge, align=lines,
+                                             spacing=spec.get("spacing", 4))
         # several lines can measure to fractions of a pixel
         x0, y0, x1, y1 = math.floor(x0), math.floor(y0), math.ceil(x1), math.ceil(y1)
         if (x1 - x0) * squeeze <= room_w and y1 - y0 <= room_h:
@@ -161,8 +163,8 @@ def _place(image, spec, label, colour):
     else:
         raise ValueError("caption does not fit: " + label)
     ink = Image.new("RGBA", (x1 - x0, y1 - y0), colour[:3] + (0,))
-    ImageDraw.Draw(ink).text((-x0, -y0), label, font=font, fill=colour, stroke_width=edge, align="center",
-                             stroke_fill=(25, 22, 45, colour[3]))
+    ImageDraw.Draw(ink).text((-x0, -y0), label, font=font, fill=colour, stroke_width=edge, align=lines,
+                             spacing=spec.get("spacing", 4), stroke_fill=(25, 22, 45, colour[3]))
     ink = ink.resize((max(1, round(ink.width * squeeze)), ink.height), Image.LANCZOS)
     if slant:
         ink = ink.rotate(math.degrees(math.atan(slant)), Image.BICUBIC, expand=True)

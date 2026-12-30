@@ -47,12 +47,14 @@ def find_texture(pkg, path):
     return found[0]
 
 
-def caption_font(size):
+def caption_font(size, face=None):
+    """Arial Bold, or with face="regular" the thin Arial that suits light Chinese lettering."""
     from PIL import ImageFont
 
-    for path in (Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts" / "arialbd.ttf",
-                 Path("/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf"),
-                 Path("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf")):
+    windows, linux = ("arial.ttf", "Regular") if face == "regular" else ("arialbd.ttf", "Bold")
+    for path in (Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts" / windows,
+                 Path("/usr/share/fonts/truetype/liberation2/LiberationSans-%s.ttf" % linux),
+                 Path("/usr/share/fonts/truetype/liberation/LiberationSans-%s.ttf" % linux)):
         if path.is_file():
             return ImageFont.truetype(str(path), size)
     return ImageFont.load_default(size=size)
