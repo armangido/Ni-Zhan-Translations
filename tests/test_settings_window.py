@@ -203,3 +203,35 @@ class PinPageTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FieldBoxTests(unittest.TestCase):
+    """ui-field-box.json: the Depot cards' red not-tradable label moves off the time-left line."""
+
+    def test_untradable_label_gets_its_new_box_and_right_alignment(self):
+        import struct as _s
+        import gfx_writer
+        # DefineEditText 139 as in v155 AvatarRoom: 104 px wide, left-aligned, red, initial text 不可交易
+        rect = gfx_writer.rect_bytes([-40, 2040, -40, 374])
+        body = (_s.pack("<H", 139) + rect + bytes.fromhex("ed214e004001ff0000ff00000000000000280000")
+                + "不可交易".encode() + b"\0")
+        translate = ui_install.make_translate({}).for_movie("AvatarRoom")
+        ed = gfx_writer.Edits()
+        out = gfx_writer.edit_text_payload(body, translate, ed, True)
+        vals, at = gfx_writer.read_rect(out, 2)
+        row = ui_install.field_box_overrides()["AvatarRoom"]["不可交易"]
+        self.assertEqual(vals, [int(round(v * 20)) for v in row["box"]])
+        self.assertEqual(out[at + 2 + 2 + 2 + 4], 1)            # layout align: right
+        self.assertTrue(out.endswith(b"No Trade\0"))
+        self.assertLessEqual(len("No Trade") * 8, row["box"][1] - row["box"][0])   # 16 px font, half-width Latin
+
+    def test_other_widths_are_left_alone(self):
+        import struct as _s
+        import gfx_writer
+        rect = gfx_writer.rect_bytes([-40, 3000, -40, 374])
+        body = (_s.pack("<H", 9) + rect + bytes.fromhex("ed214e004001ff0000ff00000000000000280000")
+                + "不可交易".encode() + b"\0")
+        translate = ui_install.make_translate({}).for_movie("AvatarRoom")
+        ed = gfx_writer.Edits()
+        out = gfx_writer.edit_text_payload(body, translate, ed, True)
+        self.assertEqual(gfx_writer.read_rect(out, 2)[0], [-40, 3000, -40, 374])
