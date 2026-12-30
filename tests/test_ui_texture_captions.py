@@ -84,6 +84,8 @@ class TableTests(unittest.TestCase):
                                                              # top-left logo stay as the original (keep-original.json)
                                                              *("AvatarRoom_I" + n for n in "8D 91C".split()),
                                                              "AvatarRoom_ICC",
+                                                             # the new talent points pop-up
+                                                             "MessageBox_I86",
                                                              # the results screen side panel
                                                              "EndGameScoreBoard_I1E3",
                                                              # the kit tags on Depot item cards
