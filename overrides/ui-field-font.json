@@ -1,11 +1,8 @@
 {
-  "about": "Smaller font, in movie pixels, for labels of one movie whose English does not fit the box at the game's size; keyed by the label's Chinese text. Room search window: the filter labels share one size so they match. Room lobby: the header's channel and room name gets a slightly smaller font. Profile window: the side tabs, so that Zombie fits. Lobby chat: the channel tabs, so that a province name such as Heilongjiang fits.",
+  "about": "Smaller font, in movie pixels, for labels of one movie whose English does not fit the box at the game's size; keyed by the label's Chinese text. Room search window: the filter labels share one size so they match. Room lobby: the header's channel and room name gets a slightly smaller font. Profile window: the side tabs, so that Zombie fits.",
   "movies": {
     "roleInformation": {
       "经典射击": 18
-    },
-    "Chat": {
-      "战队(99)": 12
     },
     "findRoomList": {
       "分类": 16,
