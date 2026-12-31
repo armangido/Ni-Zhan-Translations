@@ -2,12 +2,12 @@
 
 The English names are longer than the Chinese ones and were cut off.  The fields are found by their library
 symbol and instance name (not by text: the game fills them at run time), and get a smaller font; the slot
-name and the tooltip title, which wrap, also get a box tall enough for a second line:
+name, the tooltip title and the Store card name also wrap, in a box tall enough for a second line:
 
   LabelSetName.textField                    item card name        18 -> 15
   ItemTip_Library.WeaponName                tooltip title         24 -> 18, two lines
   AvatarEquipDetailItemRenderer.ItemName    equipment slot name   16 -> 12, two lines
-  LabelName.Name (ShopRoom)                 Store card name       18 -> 14
+  LabelName.Name (ShopRoom)                 Store card name       18 -> 14, two lines
 
 A field that does not have the size listed here is left alone."""
 import struct
@@ -23,7 +23,8 @@ FITS = {
     "NewLibrary": [("ItemTip_Library", "WeaponName", 24, 18, 50)],
     "AvatarEquipDetail": [("AvatarEquipDetailItemRenderer", "ItemName", 16, 12, 34)],
     # Store cards (new UI): names like "Standard EXP Bonus Card" were cut at the game's size 18.
-    "ShopRoom": [("LabelName", "Name", 18, 14, None)],
+    # The longest ones ("Sacred King's Punishment - Glock") still ran past it at 14, so they wrap.
+    "ShopRoom": [("LabelName", "Name", 18, 14, 34)],
 }
 
 
@@ -122,6 +123,7 @@ def fit_field(payload, old, new, height):
     tail = bytes(out[p:]).replace(b'size="%d"' % old, b'size="%d"' % new)
     out = bytes(out[:p]) + tail
     if height:
+        out = out[:at] + struct.pack(">H", flags | 0x6000) + out[at + 2:]      # WordWrap, Multiline
         grow = height * 20 - (rect[3] - rect[2])
         if grow > 0:
             rect = [rect[0], rect[1], rect[2] - grow // 2, rect[3] + grow - grow // 2]
