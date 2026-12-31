@@ -23,6 +23,7 @@ import quick_game_gfx  # noqa: E402
 import gfx_writer  # noqa: E402
 import help_menu_gfx  # noqa: E402
 import profile_gfx  # noqa: E402
+import room_list_gfx  # noqa: E402
 import room_settings_gfx  # noqa: E402
 import ui_package  # noqa: E402
 import dogtags  # noqa: E402
@@ -171,6 +172,8 @@ def patch_ui_package(raw, translate, version, rel):
         new = quick_game_gfx.patch_package(new)
     if version == "v155" and rel in find_room_gfx.PATHS:
         new = find_room_gfx.patch_package(new)
+    if version == "v155" and rel in room_list_gfx.PATHS:
+        new = room_list_gfx.patch_package(new)
     if version == "v155" and rel in room_settings_gfx.PATHS:
         new = room_settings_gfx.patch_package(new)
     if version == "v155" and rel in end_score_gfx.PATHS:

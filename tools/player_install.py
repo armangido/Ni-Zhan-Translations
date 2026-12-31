@@ -56,7 +56,7 @@ ONLY = {
         "ui-static-text", "ui-texture-captions")} | {"tools/" + n + ".py" for n in (
         "channel_list_gfx", "create_room_gfx", "find_room_gfx", "gfx_writer", "help_menu_gfx", "name_plates",
         "dogtags",
-        "end_score_gfx", "profile_gfx", "quick_game_gfx", "room_settings_gfx", "ui_install", "ui_package")},
+        "end_score_gfx", "profile_gfx", "quick_game_gfx", "room_list_gfx", "room_settings_gfx", "ui_install", "ui_package")},
     "pictures": {"overrides/" + n + ".json" for n in (
         "description-cards", "dialogue-boxes", "match-hud-banners", "match-hud-captions", "scoreboard-captions",
         "tab-scoreboard-captions", "ph-banners")} | {"tools/" + n + ".py" for n in (
