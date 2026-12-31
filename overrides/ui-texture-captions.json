@@ -1,6 +1,7 @@
 {
   "about": "Text painted into textures inside the UI packages, repainted by tools/ui_texture_captions.py during the UI install. Per package and texture export name: source = the Chinese in the picture (read from the owner's screenshot), english = the label drawn instead, size/format = the texture, mip_sha256 = SHA-256 of the original base mip (any other texture is left alone), box = [left, top, right, bottom) painted out and centred in, texture pixels, glyphs = where the Chinese glyphs are (their colour is reused), font_size = largest font size tried, align \"left\" starts the label at the box's left edge (plus margin) instead of centring it. A texture with several labels lists them under captions.",
   "CookedPC/UI/TGUI_Movies_NewUI.upk": {
+    "EndGameScoreBoard_I1E3": {"source": "本局排名", "english": "MATCH RANK", "size": [128, 1024], "format": "PF_DXT5", "mip_sha256": "72f9fff5e237361f90d499a13544b2691fe7b4e8e8014693b3dc2f8d4477aeae", "painter": "stacked_gold", "box": [9, 438, 121, 592], "reference": 119, "grid_end": 496, "period": 158, "face": "title", "font_size": 30, "lines": [["MATCH", [8, 450, 120, 510], [450, 510]], ["RANK", [20, 520, 120, 582], [520, 582]]]},
     "MessageBox_I86": {
       "source": "您已经获得新的天赋点数， 请到天赋界面配置天赋技能",
       "english": "You have new talent points.\nSet up your talent skills\non the Talent screen.",
@@ -923,6 +924,7 @@
     }
   },
   "CookedPC/UI/TGUI_Movies_NewUI_Two.upk": {
+    "EndGameScoreBoard_I1E6": {"source": "本局排名", "english": "MATCH RANK", "size": [128, 1024], "format": "PF_DXT5", "mip_sha256": "72f9fff5e237361f90d499a13544b2691fe7b4e8e8014693b3dc2f8d4477aeae", "painter": "stacked_gold", "box": [9, 438, 121, 592], "reference": 119, "grid_end": 496, "period": 158, "face": "title", "font_size": 30, "lines": [["MATCH", [8, 450, 120, 510], [450, 510]], ["RANK", [20, 520, 120, 582], [520, 582]]]},
     "Background_IA": {
       "source": "免费领",
       "english": "FREE",

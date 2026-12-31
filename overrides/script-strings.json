@@ -21,7 +21,9 @@
       "技能": "Skill",
       "天赋": "Perk",
       "天赋技能": "Talents",
-      "活动": "Event"
+      "活动": "Event",
+      "当前经验加成": "EXP Bonus",
+      "当前经验加成上限": "EXP Bonus Cap"
     },
     "CookedPC/UTGame.u": {
       "队长": "Chief",

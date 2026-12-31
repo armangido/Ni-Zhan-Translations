@@ -1,6 +1,18 @@
 {
-  "about": "Fields of one movie that get a new box (movie pixels, in the field's own space: left, right, top, bottom) and alignment, keyed per movie by the field's Chinese placeholder. measured is the original width; a field of any other width is left alone. Depot item cards: the red not-tradable label sat on the time-left line (both start near the card's right edge), so it moves up into the empty row between the kit badge and the time, right-aligned to the time's right edge. Profile window: the three side tabs get a taller and slightly wider field so Zombie stacks in full and All stays on one line, and the Purgatory column head gets room for the whole word, centred where the Chinese sat.",
+  "about": "Fields of one movie that get a new box (movie pixels, in the field's own space: left, right, top, bottom) and alignment, keyed per movie by the field's Chinese placeholder. measured is the original width; a field of any other width is left alone. Depot item cards: the red not-tradable label sat on the time-left line (both start near the card's right edge), so it moves up into the empty row between the kit badge and the time, right-aligned to the time's right edge. Profile window: the three side tabs get a taller and slightly wider field so Zombie stacks in full and All stays on one line, and the Purgatory column head gets room for the whole word, centred where the Chinese sat. Results screen: the Clan column head and the Total EXP heading get a wider field about the same centre.",
   "movies": {
+    "EndGameScoreBoard": {
+      "战队": {
+        "measured": 46,
+        "box": [34.8, 94.8, -2, 22.95],
+        "align": "center"
+      },
+      "总经验值": {
+        "measured": 104,
+        "box": [-10, 110, -2, 22.95],
+        "align": "center"
+      }
+    },
     "roleInformation": {
       "经典射击": {
         "measured": 26.05,
