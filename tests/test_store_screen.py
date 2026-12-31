@@ -110,6 +110,14 @@ class StoreCartPopupTests(unittest.TestCase):
         self.assertLessEqual(label_width.width_units(glossary["退出商城"]), label_width.width_units("Exit the store"))
 
 
+class StoreConsumptionTests(unittest.TestCase):
+    def test_consumption_window_words_are_short(self):
+        # The three tabs and the How to Obtain cell were cut ("GP Transac", "Purchase ItemC").
+        glossary = tr.dictionary()[0]
+        self.assertEqual([glossary[k] for k in ("GP清单", "月券清单", "NZ点清单")], ["GP", "Vouchers", "NZ Pts"])
+        self.assertEqual(glossary["购买商品"], "Purchase")
+
+
 class StorePriceTests(unittest.TestCase):
     def test_price_units_are_short(self):
         bindings = tr.dictionary()[1]

@@ -54,6 +54,11 @@ class DepotFitTests(unittest.TestCase):
         out, done = fit.fit_movie(source, fit.FITS["ShopRoom"])
         self.assertEqual(done, ["LabelName.Name"])
         self.assertIn(b'size="14"', out)
+        first = gfx.split_tags(out, gfx._rect_end(out, 8) + 4, len(out))[0]
+        payload = out[first[2]:first[3]]
+        rect, at = gfx.read_rect(payload, 2)
+        self.assertEqual(rect[3] - rect[2], 34 * 20)
+        self.assertEqual(int.from_bytes(payload[at:at + 2], "big") & 0x6000, 0x6000)   # wraps
         # The old UI's Store keeps its own size.
         old_ui = movie(field(1, 16, b"x"), sprite(2, 1, b"Name"), gfx.tag_bytes(56, export, False))
         self.assertEqual(fit.fit_movie(old_ui, fit.FITS["ShopRoom"]), (old_ui, []))
