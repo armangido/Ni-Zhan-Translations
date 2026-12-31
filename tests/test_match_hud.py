@@ -75,6 +75,19 @@ class MatchHudPaintTests(unittest.TestCase):
         self.assertLessEqual(abs((left + right) - (box[0] + box[2])), 4)
         self.assertLessEqual(abs((bottom - top) - (box[3] - box[1])), 6)
 
+    def test_the_big_monster_popups_are_english_and_their_flashes_stay_white(self):
+        textures = match_hud.table()["CookedPC/Effects/HudEffect/HUD_Effects_BigMonster.upk"]
+        self.assertEqual(textures["Tex.T_HUD_Cartridge_1"]["captions"][0]["word"], "AMMO")
+        for name in ("Tex.T_HUD_Hit_02", "Tex.T_VFX_ROT_MechaHit_06"):
+            spec = textures[name]
+            w, h = spec["size"]
+            old = bytes((200, 40, 40, 255)) * (w * h)
+            image, _ = match_hud.repaint(old, w, h, spec["captions"])
+            corner = image.getpixel((0, 0))
+            self.assertEqual(corner, (0, 0, 0, 255) if "backing" in spec["captions"][0] else (255, 255, 255, 0))
+            box = image.convert("L").getbbox() if "backing" in spec["captions"][0] else image.getchannel("A").getbbox()
+            self.assertTrue(box and box[2] > box[0])
+
     def test_a_crest_clears_the_old_word_and_keeps_the_blades(self):
         spec = match_hud.table()["CookedPC/UI/TG_InGameHud.upk"]["Textures.T_fuchou_01"]
         caption, (w, h) = spec["captions"][0], spec["size"]

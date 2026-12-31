@@ -308,11 +308,28 @@ def _radial_fill(image, box, centre, feather=4):
 
 
 def _word(image, caption):
-    """A pop-up word on nothing (the "Ammo +1" kind): the old lettering is replaced where it stood."""
+    """A pop-up word on nothing (the "Ammo +1" kind): the old lettering is replaced where it stood.
+    "blur" draws the flash that plays over such a word: the letters' shape only, softened. "backing" is the
+    colour behind it where the picture is not see-through."""
+    from PIL import Image, ImageFilter
+
     l, t, r, b = box = caption["box"]
-    image.paste((0, 0, 0, 0), (0, 0) + image.size)
+    image.paste(tuple(caption.get("backing", (0, 0, 0, 0))), (0, 0) + image.size)
+    flash = "blur" in caption
+    if "drop" in caption:  # the thick coloured edge under the letters
+        colour = "#%02x%02x%02x" % tuple(caption["drop"])
+        _place(image, _lettering(caption["word"], b - t, r - l, colour, colour, 1, 1, tuple(caption["drop"])),
+               [l, t + 4, r, b + 4])
     _place(image, _lettering(caption["word"], b - t, r - l, caption.get("top", "#f8f8f8"),
-                             caption.get("bottom", "#a8a6a8"), 1, 2), box)
+                             caption.get("bottom", "#a8a6a8"), 0 if flash else 1, 0 if flash else 2,
+                             caption.get("ink", (8, 6, 8))), box)
+    if flash:
+        soft = image.filter(ImageFilter.GaussianBlur(caption["blur"]))
+        if "backing" not in caption:  # see-through: stays white, only its strength is softened
+            white = Image.new("RGBA", image.size, (255, 255, 255, 0))
+            white.putalpha(soft.getchannel("A"))
+            soft = white
+        image.paste(soft)
     return [(0, 0) + image.size]
 
 
