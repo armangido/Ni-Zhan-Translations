@@ -150,6 +150,7 @@ class HelpMenuInstallTests(unittest.TestCase):
                 patch.object(ui_install.room_settings_gfx, "patch_package", lambda raw: raw), \
                 patch.object(ui_install.profile_gfx, "patch_package", lambda raw, rel: raw), \
                 patch.object(ui_install.find_room_gfx, "patch_package", lambda raw: raw), \
+                patch.object(ui_install.end_score_gfx, "patch_package", lambda raw: raw), \
                 patch.object(ui_install.depot_fit_gfx, "patch_package", lambda raw, report=None: raw), \
                 patch.object(ui_install.ui_texture_captions, "patch_package", lambda raw, rel, report=None: raw):
             for rel in h.PATHS:

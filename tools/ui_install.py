@@ -16,6 +16,7 @@ import parallel  # noqa: E402
 import transactions  # noqa: E402
 import create_room_gfx  # noqa: E402
 import depot_fit_gfx  # noqa: E402
+import end_score_gfx  # noqa: E402
 import find_room_gfx  # noqa: E402
 import channel_list_gfx  # noqa: E402
 import quick_game_gfx  # noqa: E402
@@ -172,6 +173,8 @@ def patch_ui_package(raw, translate, version, rel):
         new = find_room_gfx.patch_package(new)
     if version == "v155" and rel in room_settings_gfx.PATHS:
         new = room_settings_gfx.patch_package(new)
+    if version == "v155" and rel in end_score_gfx.PATHS:
+        new = end_score_gfx.patch_package(new)
     if version == "v155" and rel in profile_gfx.PATHS:
         new = profile_gfx.patch_package(new, rel)
     if version == "v155" and rel in depot_fit_gfx.PATHS:

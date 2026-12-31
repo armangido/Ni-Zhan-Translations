@@ -60,6 +60,62 @@ def _font(size, face=None):
     return font
 
 
+def _stacked_gold(image, spec):
+    """The results screen's side panel: two staggered lines of tall, slanted gold lettering (本局 / 排名) painted
+    over a gridded panel.  The box is rebuilt first: rows that had grid lines are copied from "period" rows
+    higher up (a whole number of grid squares), shaded by how the clean "reference" column differs between
+    the two rows; the plain rows below take the reference column's colour.  Each English line is then drawn
+    in its own box with the row by row colours of the Chinese line it replaces."""
+    from PIL import Image, ImageDraw, ImageFilter
+
+    l, t, r, b = spec["box"]
+    ref, grid_end, period = spec["reference"], spec["grid_end"], spec["period"]
+    source = image.copy()
+    old, pixels = source.load(), image.load()
+    for y in range(t, b):
+        for x in range(l, r):
+            if y < grid_end:
+                shade = [p - q for p, q in zip(old[ref, y], old[ref, y - period])]
+                pixels[x, y] = tuple(max(0, min(255, v + d)) for v, d in zip(old[x, y - period], shade))
+            else:
+                pixels[x, y] = old[ref, y]
+    for label, box, source_rows in spec["lines"]:
+        colours = []
+        for y in range(*source_rows):
+            gold = [p for p in (old[x, y] for x in range(l, r)) if p[3] > 200 and p[0] > 150 and p[0] - p[2] > 15]
+            if len(gold) > 4:
+                colours.append(tuple(sum(p[i] for p in gold) // len(gold) for i in range(3)))
+        if not colours:
+            raise ValueError("no lettering colour for " + label)
+        # the painted strokes leave stripes from row to row; average a few rows for a clean gradient
+        colours = [tuple(sum(c[i] for c in colours[max(0, n - 4):n + 5]) // len(colours[max(0, n - 4):n + 5])
+                         for i in range(3)) for n in range(len(colours))]
+        x0, y0, x1, y1 = box
+        width, height = x1 - x0, y1 - y0
+        lean = round(height * spec.get("lean", 0.12))
+        for size in range(spec["font_size"], 7, -1):
+            font = _font(size, spec.get("face"))
+            a, c, d, e = ImageDraw.Draw(image).textbbox((0, 0), label, font=font)
+            if d - a + lean <= width:
+                break
+        else:
+            raise ValueError("caption does not fit: " + label)
+        ink = Image.new("L", (d - a, e - c), 0)
+        ImageDraw.Draw(ink).text((-a, -c), label, font=font, fill=255)
+        ink = ink.resize((ink.width, height), Image.LANCZOS)     # the movie squashes this texture's height
+        ink = ink.transform((ink.width + lean, height), Image.AFFINE,
+                            (1, lean / height, -lean, 0, 1, 0), Image.BICUBIC)
+        fill = Image.new("RGBA", ink.size)
+        for y in range(height):
+            fill.paste(colours[y * len(colours) // height] + (255,), (0, y, ink.width, y + 1))
+        fill.putalpha(ink)
+        left = x0 if spec["lines"].index([label, box, source_rows]) == 0 else x1 - ink.width
+        shadow = Image.new("RGBA", image.size, (0, 0, 0, 0))
+        shadow.paste((10, 14, 35, spec.get("shadow", 140)), (left + 2, y0 + 3), ink)
+        image.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(1.5)))
+        image.alpha_composite(fill, (left, y0))
+
+
 def repaint(rgba, w, h, spec):
     """-> RGBA bytes of the whole image with the caption box repainted."""
     try:
@@ -72,6 +128,9 @@ def repaint(rgba, w, h, spec):
     if not (inside and 0 <= t < b <= h):
         raise ValueError("caption box outside the texture")
     source = Image.frombytes("RGBA", (w, h), bytes(rgba))
+    if spec.get("painter") == "stacked_gold":
+        _stacked_gold(source, spec)
+        return source.tobytes()
     image = source.copy()
     pixels = source.load()
     draw = ImageDraw.Draw(image)
