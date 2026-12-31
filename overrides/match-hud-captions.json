@@ -1,5 +1,14 @@
 {
  "about": "Text painted into the in-match HUD textures, repainted by tools/match_hud.py with the scoreboard install. Per package and \"Group.Name\" texture: size, and captions (boxes to clear, coloured English spans, anchor x/y, largest font size, widest text). source is the Chinese in the picture.",
+ "CookedPC/Effects/HudEffect/HUD_Effects_BigMonster.upk": {
+   "Tex.T_HUD_Cartridge_1": {"size": [64, 32], "captions": [{"source": "子弹", "word": "AMMO", "box": [6, 6, 58, 27]}]},
+   "Tex.T_HUD_Hit_01": {"size": [128, 64], "captions": [{"source": "重创", "word": "HEAVY HIT", "box": [5, 9, 123, 49], "top": "#f6eed6", "bottom": "#dcb87a", "ink": [120, 20, 12], "drop": [200, 24, 16]}]},
+   "Tex.T_HUD_Hit_02": {"size": [128, 64], "captions": [{"source": "重创", "word": "HEAVY HIT", "box": [5, 10, 123, 50], "top": "#ffffff", "bottom": "#ffffff", "backing": [0, 0, 0, 255], "blur": 1.5}]},
+   "Tex.T_VFX_ROT_MechaHit_05": {"size": [512, 512], "captions": [{"source": "重创", "word": "HEAVY HIT", "box": [172, 340, 340, 388], "top": "#f2e2ca", "bottom": "#d9874a", "ink": [110, 40, 14]}]},
+   "Tex.T_VFX_ROT_MechaHit_06": {"size": [512, 512], "captions": [{"source": "重创", "word": "HEAVY HIT", "box": [172, 340, 340, 388], "top": "#ffffff", "bottom": "#ffffff", "blur": 3}]},
+   "Tex.T_VFX_ROT_MissileHit_05": {"size": [512, 512], "captions": [{"source": "命中", "word": "HIT", "box": [196, 340, 316, 396], "top": "#f0dcc4", "bottom": "#daa670", "ink": [60, 30, 14]}]},
+   "Tex.T_VFX_ROT_MissileHit_06": {"size": [512, 512], "captions": [{"source": "命中", "word": "HIT", "box": [196, 340, 316, 396], "top": "#ffffff", "bottom": "#ffffff", "blur": 4}]}
+  },
  "CookedPC/Effects/HudEffect/HUD_Effects_3.upk": {
    "Tex.T_HUD_AD8_Arrow01": {"size": [64, 32], "captions": [{"source": "伤害", "word": "DAMAGE", "box": [6, 6, 58, 27]}]},
    "Tex.T_HUD_AD8_Bullet01": {"size": [64, 32], "captions": [{"source": "子弹", "word": "AMMO", "box": [6, 6, 58, 27]}]},
