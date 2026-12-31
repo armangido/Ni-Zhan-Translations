@@ -1,0 +1,13 @@
+{
+  "about": "Status words of the lobby's Custom Room list (RoomList movie, tools/room_list_gfx.py). The column is about 84 units wide, so the labels are short. Keys are the Chinese the game may send and the English an installed text translation makes of it. Mode and map names come from translations/v155/maps-modes.json.",
+  "status": {
+    "可加入": "Join",
+    "Can be added": "Join",
+    "游戏中": "In game",
+    "In the game": "In game",
+    "等待中": "Waiting",
+    "即将结束": "Ending",
+    "观战": "Watch",
+    "Viewing matches": "Watch"
+  }
+}
