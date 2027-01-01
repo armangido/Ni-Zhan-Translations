@@ -44,5 +44,17 @@ class RoomScreenTests(unittest.TestCase):
         self.assertEqual(len(badges), 15)
 
 
+class RoomListTests(unittest.TestCase):
+    """The Custom Room list header button and its map column (owner screenshot 2027-01-01)."""
+
+    def test_close_button_and_columns_fit(self):
+        translate = ui_install.make_translate().for_movie("RoomList")
+        self.assertEqual(translate.label("关闭房间"), "Close")
+        fonts = ui_install.field_font_overrides()["RoomList"]
+        for placeholder, size in fonts.items():
+            self.assertLess(size, 18)
+            self.assertIsNotNone(translate(placeholder))    # a font only applies to a translated field
+
+
 if __name__ == "__main__":
     unittest.main()
