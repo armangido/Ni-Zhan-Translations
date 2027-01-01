@@ -1,0 +1,48 @@
+"""Room screen, friend card, Photo Mode pop-up and 新 badges (owner screenshots 2027-01-01)."""
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import script_strings  # noqa: E402
+import ui_install  # noqa: E402
+import ui_texture_captions as captions  # noqa: E402
+
+GAME_UI = "CookedPC/TGameGfxUI.u"
+BUBBLE = "您现在是房主，可以开始新一局游戏"
+NAME_FIELD = ('<p align="left"><font face="$simhei_bold" size="16" color="#ffffff" letterSpacing="0.000000" '
+              'kerning="1"><b>新手频道</b></font></p>')
+
+
+class RoomScreenTests(unittest.TestCase):
+    def test_friend_card_and_photo_mode_are_english(self):
+        table = script_strings.strings_for(GAME_UI, ROOT)
+        self.assertEqual(table["对方已离线"], "Offline")
+        self.assertEqual(table["战队：无"], "No clan")
+        self.assertEqual(table["拍照模式"], "Photos")
+        body = [k for k in table if k.startswith("欢迎来到大厅拍照功能")]
+        self.assertEqual(len(body), 1)
+        for source in ("对方已离线", "战队：无", "拍照模式", body[0]):
+            old, new = script_strings.encode(source, table[source], statement_follows=False)
+            self.assertEqual(len(old), len(new))
+
+    def test_room_texts_fit(self):
+        translate = ui_install.make_translate()
+        room = translate.for_movie("MultiPlayerRoom")
+        self.assertEqual(room(BUBBLE), "You're room owner. Start anytime!")
+        self.assertEqual(translate.for_movie("Chat").label("黑龙江-99"), "All")
+        box = ui_install.field_box_overrides()["MultiPlayerRoom"][NAME_FIELD]
+        self.assertGreater(box["box"][0], -2)
+        self.assertIsNotNone(room(NAME_FIELD))      # the box is only applied to a translated field
+
+    def test_new_badges(self):
+        table = captions.table(ROOT)
+        badges = [(rel, name) for rel in captions.paths(ROOT) for name, spec in table[rel].items()
+                  if not name.startswith("_") and spec.get("source") == "新"]
+        self.assertEqual(len(badges), 15)
+
+
+if __name__ == "__main__":
+    unittest.main()

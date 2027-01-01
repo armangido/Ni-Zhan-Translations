@@ -26,8 +26,10 @@ class EmotesWindowTests(unittest.TestCase):
         self.assertEqual({h["align"] for h in hints.values()}, {"center"})
 
     def test_pictures_are_listed(self):
+        # the same package also holds two 新 badges (test_ui_texture_captions)
         self.assertEqual(sorted(captions.table(ROOT)[REL]),
-                         ["Expression_I" + n for n in "2F 65 83 9D 9F A1 A3".split()])
+                         sorted(["EpicList_I258", "LegendWeaponHandbook_I35",
+                                 *("Expression_I" + n for n in "2F 65 83 9D 9F A1 A3".split())]))
 
     @unittest.skipUnless(PILLOW, "Pillow is required to draw captions")
     def test_ribbon_keeps_its_shape_and_loses_the_old_lettering(self):

@@ -23,7 +23,20 @@
       "天赋技能": "Talents",
       "活动": "Event",
       "当前经验加成": "EXP Bonus",
-      "当前经验加成上限": "EXP Bonus Cap"
+      "当前经验加成上限": "EXP Bonus Cap",
+      "对方已离线": "Offline",
+      "战队：无": "No clan",
+      "战队：": "Clan: ",
+      "地图：": "Map: ",
+      "房间": "Room ",
+      "正在获取地址信息": "Getting location",
+      "对方在个人天梯赛游戏中": "In solo ladder match",
+      "对方在全区匹配游戏中": "In region-wide match",
+      "对方在猎魔挑战中": "In Demon Hunt",
+      "对方已隐藏位置信息": "Location hidden",
+      "拍照模式": "Photos",
+      "匹配中不能进入拍照模式，请先取消匹配。": "Cancel matchmaking to use Photo Mode.",
+      "欢迎来到大厅拍照功能1.0版本，您可以按ESC键退出此功能。\n拍照功能1.0包含：点击人物播放大厅动作，拖拽人物可实现旋转，使用鼠标滚轮实现缩放，右键拖拽可移动人物。": "Welcome to Photo Mode 1.0. Press ESC to exit. Click your character to play a lobby animation, drag to rotate, scroll to zoom, right-drag to move."
     },
     "CookedPC/UTGame.u": {
       "队长": "Chief",

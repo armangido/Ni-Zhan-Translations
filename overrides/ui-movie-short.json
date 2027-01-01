@@ -16,6 +16,12 @@
     },
     "GeneralPlayerList": {
       "军衔": "Lvl",
+      "对方已离线": "Offline",
+      "对方已隐藏位置信息": "Location hidden",
+      "对方在个人天梯赛游戏中": "In solo ladder match",
+      "对方在全区匹配游戏中": "In region-wide match",
+      "对方在猎魔挑战中": "In Demon Hunt",
+      "正在获取地址信息": "Getting location",
       "操作": "Menu",
       "添加好友": "+ Friend",
       "添加分组": "+ Group",
@@ -37,7 +43,8 @@
       "全民排位": "Open"
     },
     "Chat": {
-      "招募": "Recr."
+      "招募": "Recr.",
+      "黑龙江-99": "All"
     },
     "QuitOption": {
       "选择好友密语": "Whisper",
@@ -64,6 +71,7 @@
     },
     "MultiPlayerRoom": {
       "踢出玩家": "Kick",
+      "您现在是房主，可以开始新一局游戏": "You're room owner. Start anytime!",
       "邀请玩家": "Invite",
       "观看模式": "Spectate",
       "准备战斗": "Ready",

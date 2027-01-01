@@ -78,6 +78,10 @@ class MovieShortLabelTests(unittest.TestCase):
                     if english == " ":  # drops a word English does not need
                         self.assertEqual(len(source), 1)
                         continue
+                    # The all-chat tab's design-time label (a province and "-99") is too wide for the tab.
+                    if movie == "Chat" and source == "黑龙江-99":
+                        self.assertEqual(english, "All")
+                        continue
                     friends = movie in ("GeneralPlayerList", "FriendPanel_New")
                     if friends and source == "状态":  # leading space nudges a centred header clear of "Tag"
                         english = english.lstrip()
