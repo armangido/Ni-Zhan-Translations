@@ -1,5 +1,5 @@
 {
-  "about": "Shorter trap names for the Prep screen's research list only (DefaultUI.ini TGATDGrowSystemDataArray ToolName). Its cards hold two lines of about nine letters; the usual names were cut off or broke mid-word there. Item, mission and in-battle names keep the usual wording.",
+  "about": "Trap names for the Prep screen's research list and side panel only (DefaultUI.ini TGATDGrowSystemDataArray and ...Ex ToolName). The list cards hold two lines of about nine letters, so long names get shorter ones here (they were cut off or broke mid-word); item, mission and in-battle names keep the usual wording. The last six are names the reviewed trap list did not cover, which stayed in Chinese.",
   "traps": {
     "岗哨机枪": "Sentry Gun",
     "电磁风暴": "Electro Storm",
@@ -14,6 +14,12 @@
     "觉醒能量收集器": "Energy Collector",
     "电磁频谱器": "EM Spectrum",
     "预言龙蛋": "Dragon Egg",
-    "脉冲屏蔽塔": "Pulse Shield"
+    "脉冲屏蔽塔": "Pulse Shield",
+    "履带陷阱": "Tracked Trap",
+    "收割者": "Reaper",
+    "毒煞": "Venom Fiend",
+    "天极": "Celestial",
+    "湮灭之核": "Annihilation Core",
+    "黑沼": "Black Marsh"
   }
 }
