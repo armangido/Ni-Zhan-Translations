@@ -439,6 +439,13 @@ def paint(image, caption):
         glow.putalpha(alpha.point(lambda a: a * caption["shadow"] // 255))
         image.alpha_composite(glow)
         drawn = (max(drawn[0] - 5, 0), max(drawn[1] - 5, 0), min(drawn[2] + 5, w), min(drawn[3] + 5, h))
+    if caption.get("halo"):  # the soft coloured glow the game's own lettering has, [red, green, blue, strength]
+        red, green, blue, strength = caption["halo"]
+        alpha = layer.getchannel("A").filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1.5))
+        glow = Image.new("RGBA", image.size, (red, green, blue, 0))
+        glow.putalpha(alpha.point(lambda a: a * strength // 255))
+        image.alpha_composite(glow)
+        drawn = (max(drawn[0] - 5, 0), max(drawn[1] - 5, 0), min(drawn[2] + 5, w), min(drawn[3] + 5, h))
     image.alpha_composite(layer)
     return boxes + [drawn]
 
