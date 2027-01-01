@@ -430,5 +430,173 @@
     "occurrence": 1,
     "section": "TGMatchTypeIntructions",
     "source": "为爱逆战，与世不同"
+  },
+  {
+    "english": "0[Friend]",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart1",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatBase",
+    "source": "0您的好友"
+  },
+  {
+    "english": "0 is online",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart2",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatBase",
+    "source": "0上线了"
+  },
+  {
+    "english": "0 went offline",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart3",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatBase",
+    "source": "0下线了"
+  },
+  {
+    "english": "0[Teammate]",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart1",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatBase",
+    "source": "0您的队友"
+  },
+  {
+    "english": "0 is online",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart2",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatBase",
+    "source": "0上线了"
+  },
+  {
+    "english": "0 went offline",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart3",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatBase",
+    "source": "0下线了"
+  },
+  {
+    "english": "0[Friend]",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart1",
+    "occurrence": 1,
+    "section": "GfxMovie_Chat",
+    "source": "0您的好友"
+  },
+  {
+    "english": "0 is online",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart2",
+    "occurrence": 1,
+    "section": "GfxMovie_Chat",
+    "source": "0上线了"
+  },
+  {
+    "english": "0 went offline",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart3",
+    "occurrence": 1,
+    "section": "GfxMovie_Chat",
+    "source": "0下线了"
+  },
+  {
+    "english": "0[Teammate]",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart1",
+    "occurrence": 1,
+    "section": "GfxMovie_Chat",
+    "source": "0您的队友"
+  },
+  {
+    "english": "0 is online",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart2",
+    "occurrence": 1,
+    "section": "GfxMovie_Chat",
+    "source": "0上线了"
+  },
+  {
+    "english": "0 went offline",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart3",
+    "occurrence": 1,
+    "section": "GfxMovie_Chat",
+    "source": "0下线了"
+  },
+  {
+    "english": "0[Friend]",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart1",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMainCity",
+    "source": "0您的好友"
+  },
+  {
+    "english": "0 is online",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart2",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMainCity",
+    "source": "0上线了"
+  },
+  {
+    "english": "0 went offline",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageStringPart3",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMainCity",
+    "source": "0下线了"
+  },
+  {
+    "english": "0[Teammate]",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart1",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMainCity",
+    "source": "0您的队友"
+  },
+  {
+    "english": "0 is online",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart2",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMainCity",
+    "source": "0上线了"
+  },
+  {
+    "english": "0 went offline",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "TeammateOnlineMessageStringPart3",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMainCity",
+    "source": "0下线了"
+  },
+  {
+    "english": "[Friend]",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendStatusMessageString",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMatch",
+    "source": "您的好友"
+  },
+  {
+    "english": ": online",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOnlineMessageRightString",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMatch",
+    "source": "上线了"
+  },
+  {
+    "english": ": offline",
+    "file": "Localization/CHT/TGameGfxUI.cht",
+    "key": "FriendOfflineMessageRightString",
+    "occurrence": 1,
+    "section": "GfxMovie_ChatInMatch",
+    "source": "下线了"
   }
 ]

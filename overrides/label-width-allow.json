@@ -350,5 +350,25 @@
   "“爆头”": {
     "english": "headshots",
     "reason": "Orange word of the room's Headshots Only tip; tools/room_settings_gfx.py widens its field and box."
+  },
+  "0上线了": {
+    "english": "0 is online",
+    "reason": "Piece of the chat line about a friend or teammate going online or offline, joined around the player's name in the chat box; not a fixed caption."
+  },
+  "0下线了": {
+    "english": "0 went offline",
+    "reason": "Piece of the chat line about a friend or teammate going online or offline, joined around the player's name in the chat box; not a fixed caption."
+  },
+  "0您的队友": {
+    "english": "0[Teammate]",
+    "reason": "Piece of the chat line about a friend or teammate going online or offline, joined around the player's name in the chat box; not a fixed caption."
+  },
+  "上线了": {
+    "english": ": online",
+    "reason": "Piece of the chat line about a friend or teammate going online or offline, joined around the player's name in the chat box; not a fixed caption."
+  },
+  "下线了": {
+    "english": ": offline",
+    "reason": "Piece of the chat line about a friend or teammate going online or offline, joined around the player's name in the chat box; not a fixed caption."
   }
 }

@@ -1,0 +1,13 @@
+{
+  "about": "Text inside a named button symbol of one movie that is too wide for the button: font size in movie pixels and a sideways shift (negative = left). Applied only to fields that symbol alone shows and that still have the measured width and from_font. My Friends: the row's Menu button (ButtonMore) draws an arrow over the end of its label.",
+  "movies": {
+    "GeneralPlayerList": {
+      "ButtonMore": {
+        "width": 40,
+        "from_font": 14,
+        "font": 12,
+        "shift": -6
+      }
+    }
+  }
+}

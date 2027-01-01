@@ -53,7 +53,7 @@ ONLY = {
     "ui": {"overrides/" + n + ".json" for n in (
         "channel-list-captions", "find-room-captions", "help-menu-lines", "name-plates", "quick-game-captions",
         "ui-field-font", "ui-field-width", "ui-field-wrap", "ui-gfx", "ui-labelid", "ui-movie-short", "ui-short",
-        "ui-static-text", "ui-texture-captions")} | {"tools/" + n + ".py" for n in (
+        "ui-static-text", "ui-symbol-text", "ui-texture-captions")} | {"tools/" + n + ".py" for n in (
         "channel_list_gfx", "create_room_gfx", "find_room_gfx", "gfx_writer", "help_menu_gfx", "name_plates",
         "dogtags",
         "end_score_gfx", "profile_gfx", "quick_game_gfx", "room_list_gfx", "room_settings_gfx", "ui_install", "ui_package")},

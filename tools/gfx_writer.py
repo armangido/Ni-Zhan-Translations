@@ -67,6 +67,7 @@ class Edits:
         self.skipped = []    # (kind, old, reason)
         self.seen = []       # every decodable string met (for verification)
         self.resized = []    # (source text, old width px, new width px)
+        self.symbol_fields = {}   # character id -> ui-symbol-text.json row
 
 
 def _tr(translate, raw, kind, ed, utf8_ok=True):
@@ -227,6 +228,65 @@ def edit_text_payload(p, translate, ed, utf8_ok):
         out = _widen(out, 2, rect_end, flags, layout_at, source.decode("utf-8"), translate, ed)
         out = _wrap(out, rect_end, flags, height_at, source.decode("utf-8"), translate, ed)
     return out
+
+
+# --------------------------------------------------------------- text inside a named button symbol
+def _placed_id(code, p):
+    """Character id placed by a PlaceObject2 (26) / PlaceObject3 (70) tag, else None."""
+    f1, f2, at = p[0], 0, 1
+    if code == 70:
+        f2, at = p[1], 2
+    if not f1 & 0x02:
+        return None
+    at += 2                                     # depth
+    if code == 70 and (f2 & 0x08 or (f2 & 0x10 and f1 & 0x02)):
+        at = p.index(b"\0", at) + 1             # class name
+    return int.from_bytes(p[at:at + 2], "little")
+
+
+def symbol_fields(data, at, end, specs):
+    """specs: {exported symbol name: row}.  -> {text field id: row} for the fields placed by that symbol
+    and by nothing else (a field another symbol also shows is left as it is)."""
+    names, placed = {}, {}
+    for code, _hdr, ps, pe, _long in split_tags(data, at, end):
+        p = bytes(data[ps:pe])
+        if code == 56:                          # ExportAssets
+            q = 2
+            for _ in range(int.from_bytes(p[:2], "little")):
+                e = p.index(b"\0", q + 2)
+                names[p[q + 2:e].decode("utf-8", "replace")] = int.from_bytes(p[q:q + 2], "little")
+                q = e + 1
+        elif code == 39:
+            ids = placed.setdefault(int.from_bytes(p[:2], "little"), set())
+            for c2, _h, s2, e2, _l in split_tags(p, 4, len(p)):
+                if c2 in (26, 70):
+                    ids.add(_placed_id(c2, p[s2:e2]))
+    out = {}
+    for name, row in specs.items():
+        sid = names.get(name)
+        for cid in placed.get(sid, ()):
+            if not any(cid in ids for other, ids in placed.items() if other != sid):
+                out[cid] = row
+    return out
+
+
+def reshape_field(p, row, ed):
+    """Smaller font and a sideways shift for one text field whose width is the measured one."""
+    vals, rect_end = read_rect(p, 2)
+    if abs((vals[1] - vals[0]) - row["width"] * 20) > 20:
+        return p
+    flags = int.from_bytes(p[rect_end:rect_end + 2], "big")
+    if not flags & 0x0180 or not flags & 0x0100:
+        return p
+    height_at = rect_end + 2 + 2 + ((p.index(b"\0", rect_end + 4) + 1 - (rect_end + 4)) if flags & 0x0080 else 0)
+    if struct.unpack_from("<H", p, height_at)[0] != row["from_font"] * 20:
+        return p
+    shift = int(round(row["shift"] * 20))
+    rect = rect_bytes([vals[0] + shift, vals[1] + shift, vals[2], vals[3]])
+    rest = bytearray(p[rect_end:])
+    struct.pack_into("<H", rest, height_at - rect_end, row["font"] * 20)
+    ed.resized.append(("#%d" % int.from_bytes(p[:2], "little"), row["from_font"], row["font"]))
+    return p[:2] + rect + bytes(rest)
 
 
 # --------------------------------------------------------------- DefineText (static text)
@@ -576,6 +636,9 @@ def rewrite_tags(data, at, end, translate, ed, utf8_ok):
         out_code = code
         if code == 37:
             np_ = edit_text_payload(p, translate, ed, utf8_ok)
+            row = ed.symbol_fields.get(int.from_bytes(p[:2], "little"))
+            if row:
+                np_ = reshape_field(np_, row, ed)
         elif code in (11, 33):
             out_code, np_ = static_text_payload(p, code, translate, ed)
         elif code == 12:
@@ -637,6 +700,8 @@ def edit_movie(data, translate):
     version = plain[3]
     ed = Edits()
     at = _rect_end(plain, 8) + 4
+    if getattr(translate, "symbols", None):
+        ed.symbol_fields = symbol_fields(plain, at, len(plain), translate.symbols)
     tags = rewrite_tags(plain, at, len(plain), translate, ed, version >= UTF8_MIN_VERSION)
     if tags == plain[at:]:
         return data, ed
