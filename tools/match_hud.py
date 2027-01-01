@@ -394,8 +394,9 @@ def paint(image, caption):
     if "icon" in caption:  # the "!" mark in front of a centred banner text moves with the text
         icon = image.crop(tuple(caption["icon"]))
         boxes.append(tuple(caption["icon"]))
-    for box in caption.get("wipe", []):  # nothing behind the text: just make it transparent
-        image.paste((0, 0, 0, 0), tuple(box))
+    wiped = [tuple(b) for b in caption.get("wipe", [])]
+    for box in wiped:  # nothing behind the text: just make it transparent
+        image.paste((0, 0, 0, 0), box)
     for l, t, r, b in boxes:
         if not (0 < l < r < w and 0 <= t < b <= h):
             raise ValueError("caption box outside the texture")
@@ -447,7 +448,7 @@ def paint(image, caption):
         image.alpha_composite(glow)
         drawn = (max(drawn[0] - 5, 0), max(drawn[1] - 5, 0), min(drawn[2] + 5, w), min(drawn[3] + 5, h))
     image.alpha_composite(layer)
-    return boxes + [drawn]
+    return boxes + wiped + [drawn]  # only these boxes are written back into the game's picture
 
 
 def repaint(rgba, w, h, captions):
