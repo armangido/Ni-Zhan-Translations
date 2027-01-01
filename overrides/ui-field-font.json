@@ -2,6 +2,7 @@
   "about": "Smaller font, in movie pixels, for labels of one movie whose English does not fit the box at the game's size; keyed by the label's Chinese text. Room search window: the filter labels share one size so they match. Room lobby: the header's channel and room name gets a slightly smaller font. Profile window: the side tabs, so that Zombie fits. Custom Room list: the mode and map columns, so that Space Station fits.",
   "movies": {
     "AvatarRoom": {
+      "科技点数": 18,
       "陷阱名称xxx": 16,
       "英雄名称xxx": 16
     },
