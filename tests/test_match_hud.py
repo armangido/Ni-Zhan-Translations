@@ -40,6 +40,11 @@ class MatchHudDataTests(unittest.TestCase):
         self.assertIn("Texture.TaskA_02", textures)
 
 
+    def test_the_revive_coin_popup_is_covered(self):
+        textures = match_hud.table()["CookedPC/PVE/PVEHUD.upk"]
+        for name in ("ReviveCoinTipBG", "MissionFailed", "MKeyToRetry", "UseForReinitMoneyAndProcess", "ReviveCoin"):
+            self.assertIn("ReviveCoin." + name, textures)
+
     def test_the_portrait_names_are_covered(self):
         textures = match_hud.table()["CookedPC/UI/TG_InGameHud.upk"]
         self.assertEqual({n: s["captions"][0]["spans"][0][0] for n, s in textures.items() if n.startswith("Avatar.")},
