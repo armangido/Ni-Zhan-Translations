@@ -1,7 +1,7 @@
 {
   "about": "Text painted into textures inside the UI packages, repainted by tools/ui_texture_captions.py during the UI install. Per package and texture export name: source = the Chinese in the picture (read from the owner's screenshot), english = the label drawn instead, size/format = the texture, mip_sha256 = SHA-256 of the original base mip (any other texture is left alone), box = [left, top, right, bottom) painted out and centred in, texture pixels, glyphs = where the Chinese glyphs are (their colour is reused), font_size = largest font size tried, align \"left\" starts the label at the box's left edge (plus margin) instead of centring it. A texture with several labels lists them under captions.",
   "CookedPC/UI/TGUI_Movies_NewUI.upk": {
-    "LotteryUI_ID7": {"size": [32, 32], "format": "PF_DXT5", "mip_sha256": "8e930974a32a5347fd795877bc1507dec31c86b02bb58a4fc6b82f5b2a4d0866", "source": "新", "english": "NEW", "box": [2, 2, 30, 30], "glyphs": [5, 5, 27, 27], "font_size": 18, "squeeze": 0.7, "margin": 0, "solid": true},
+    "LotteryUI_ID7": {"size": [32, 32], "format": "PF_DXT5", "mip_sha256": "8e930974a32a5347fd795877bc1507dec31c86b02bb58a4fc6b82f5b2a4d0866", "source": "新", "english": "NEW", "box": [3, 3, 28, 29], "glyphs": [6, 5, 27, 27], "font_size": 18, "squeeze": 0.7, "margin": 0, "solid": true},
     "TaskSystem_I46E": {"size": [32, 32], "format": "PF_DXT1", "mip_sha256": "aeeecd6a45a3f87cfa3bcd39d5a2f540b6eaf6c00ac5067e27c6a377184b1c97", "source": "新", "english": "NEW", "box": [2, 2, 30, 30], "glyphs": [5, 5, 27, 27], "font_size": 18, "squeeze": 0.7, "margin": 0, "solid": true},
     "EndGameScoreBoard_I1E3": {"source": "本局排名", "english": "MATCH RANK", "size": [128, 1024], "format": "PF_DXT5", "mip_sha256": "72f9fff5e237361f90d499a13544b2691fe7b4e8e8014693b3dc2f8d4477aeae", "painter": "stacked_gold", "box": [9, 438, 121, 592], "reference": 119, "grid_end": 496, "period": 158, "face": "title", "font_size": 30, "lines": [["MATCH", [8, 450, 120, 510], [450, 510]], ["RANK", [20, 520, 120, 582], [520, 582]]]},
     "MessageBox_I86": {
@@ -1868,7 +1868,7 @@
     }
   },
   "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk": {
-    "EpicList_I258": {"size": [32, 32], "format": "PF_DXT5", "mip_sha256": "8e930974a32a5347fd795877bc1507dec31c86b02bb58a4fc6b82f5b2a4d0866", "source": "新", "english": "NEW", "box": [2, 2, 30, 30], "glyphs": [5, 5, 27, 27], "font_size": 18, "squeeze": 0.7, "margin": 0, "solid": true},
+    "EpicList_I258": {"size": [32, 32], "format": "PF_DXT5", "mip_sha256": "8e930974a32a5347fd795877bc1507dec31c86b02bb58a4fc6b82f5b2a4d0866", "source": "新", "english": "NEW", "box": [3, 3, 28, 29], "glyphs": [6, 5, 27, 27], "font_size": 18, "squeeze": 0.7, "margin": 0, "solid": true},
     "LegendWeaponHandbook_I35": {"size": [32, 32], "format": "PF_DXT5", "mip_sha256": "58d5806d2bb8b78644b8bcdcf8d0ae3edbe6eec7081b9284bc61540a131229ae", "source": "新", "english": "NEW", "box": [2, 2, 30, 30], "glyphs": [5, 5, 27, 27], "font_size": 18, "squeeze": 0.7, "margin": 0, "solid": true},
     "Expression_I65": {
       "source": "待装配",
