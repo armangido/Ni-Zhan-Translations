@@ -49,7 +49,9 @@ class TableTests(unittest.TestCase):
         self.assertEqual(set(captions.paths(ROOT)), {REL, "CookedPC/UI/TGUI_Movies_NewUI_Two.upk",
                                                      "CookedPC/UI/TG_LobbyHotUpdate.upk",
                                                      "CookedPC/UI/TGUI_Movies.upk",
-                                                     "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk"})
+                                                     "CookedPC/UI/TGUI_Movies_NewUI_Armor.upk",
+                                                     "CookedPC/UI/TGUI_Movies_NewUI_TCenter.upk",
+                                                     "CookedPC/UI/Library.upk", "CookedPC/UI/Library_New.upk"})
         spec = table[REL]["MultiPlayerRoom_I530"]
         self.assertEqual((spec["source"], spec["english"]), ("玩家列表", "Player List"))
         l, t, r, b = spec["box"]
@@ -78,7 +80,8 @@ class TableTests(unittest.TestCase):
                                                              *("MultiPlayerRoom_I" + n for n in
                                                                "4F1 4F6 4F8 4FB 4FE 500".split()),
                                                              "Background_New_I1CA",
-                                                             "NewLibrary_I2DC", *("ChannelList_I" + n for n in
+                                                             "NewLibrary_I2DC", "LotteryUI_ID7", "TaskSystem_I46E",
+                                                             *("ChannelList_I" + n for n in
                                                                                   "21E 221 4BD 509".split()),
                                                              # card badges; the currency headers and the
                                                              # top-left logo stay as the original (keep-original.json)

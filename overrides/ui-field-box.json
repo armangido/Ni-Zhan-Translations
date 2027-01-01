@@ -1,6 +1,12 @@
 {
-  "about": "Fields of one movie that get a new box (movie pixels, in the field's own space: left, right, top, bottom) and alignment, keyed per movie by the field's Chinese placeholder. measured is the original width; a field of any other width is left alone. Depot item cards: the red not-tradable label sat on the time-left line (both start near the card's right edge), so it moves up into the empty row between the kit badge and the time, right-aligned to the time's right edge. Profile window: the three side tabs get a taller and slightly wider field so Zombie stacks in full and All stays on one line, and the Purgatory column head gets room for the whole word, centred where the Chinese sat. Results screen: the Clan column head and the Total EXP heading get a wider field about the same centre.",
+  "about": "Fields of one movie that get a new box (movie pixels, in the field's own space: left, right, top, bottom) and alignment, keyed per movie by the field's Chinese placeholder. measured is the original width; a field of any other width is left alone. Depot item cards: the red not-tradable label sat on the time-left line (both start near the card's right edge), so it moves up into the empty row between the kit badge and the time, right-aligned to the time's right edge. Profile window: the three side tabs get a taller and slightly wider field so Zombie stacks in full and All stays on one line, and the Purgatory column head gets room for the whole word, centred where the Chinese sat. Room lobby: the channel and room name starts further right, so the Room heading does not run into it. Results screen: the Clan column head and the Total EXP heading get a wider field about the same centre.",
   "movies": {
+    "MultiPlayerRoom": {
+      "<p align=\"left\"><font face=\"$simhei_bold\" size=\"16\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\"><b>新手频道</b></font></p>": {
+        "measured": 379.15,
+        "box": [15, 388, -2, 19.9]
+      }
+    },
     "EndGameScoreBoard": {
       "战队": {
         "measured": 46,

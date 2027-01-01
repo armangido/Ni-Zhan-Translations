@@ -84,14 +84,14 @@
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "<font color='#FF2D2D'>Tip: Right-click a player name to block or report harmful messages. Officials will not send messages to players through chat.</font>",
+    "english": "<font color='#FF2D2D'>Tip: Right-click a name to block or report. Staff never message you in chat.</font>",
     "method": "manual_exact_phrase",
     "priority": "localization",
     "source": "<font color='#FF2D2D'>温馨提示：点击玩家名右键可屏蔽和举报不良信息；官方不会通过聊天向玩家发送任何信息。</font>",
     "source_occurrences_in_v155": 1
   },
   {
-    "english": "<font color='#FF7200'>Tip: Right-click a player name to block or report harmful messages. Officials will not send messages to players through chat.</font>",
+    "english": "<font color='#FF7200'>Tip: Right-click a name to block or report. Staff never message you in chat.</font>",
     "method": "manual_exact_phrase",
     "priority": "localization",
     "source": "<font color='#FF7200'>温馨提示：点击玩家名右键可屏蔽和举报不良信息；官方不会通过聊天向玩家发送任何信息。</font>",
