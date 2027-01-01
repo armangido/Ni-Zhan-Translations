@@ -68,6 +68,13 @@ class MatchHudPaintTests(unittest.TestCase):
                 for l, t, r, b in boxes:
                     self.assertTrue(0 <= l < r <= w and 0 <= t < b <= h)
 
+    def test_wiped_lettering_is_reported_so_it_is_written_back(self):
+        spec = match_hud.table()["CookedPC/PVE/PVEHUD.upk"]["ReviveCoin.MKeyToRevive"]
+        (w, h), caption = spec["size"], spec["captions"][0]
+        _image, boxes = match_hud.repaint(bytes(w * h * 4), w, h, spec["captions"])
+        for box in caption["wipe"]:
+            self.assertIn(tuple(box), boxes)
+
     def test_a_popup_word_replaces_the_old_one_where_it_stood(self):
         spec = match_hud.table()["CookedPC/Effects/HudEffect/HUD_Effects_3.upk"]["Tex.T_HUD_AD8_Bullet01"]
         caption, (w, h) = spec["captions"][0], spec["size"]
