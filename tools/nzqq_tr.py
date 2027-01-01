@@ -208,6 +208,11 @@ def trap_name_mappings(glossary,extra=False):
         raise ValueError("stale or invalid reviewed trap name mapping")
     return approved
 
+def research_trap_names(names):
+    """The research list's cards are narrow: its own shorter names win over the usual ones."""
+    path=ROOT/"overrides/research-names.json"
+    return {**names,**load(path)["traps"]} if path.is_file() else names
+
 def season_field_mappings(glossary,more=False):
     approved=load(ROOT/"overrides/v155_ui_manual_batch54.json")
     if more:
@@ -1246,6 +1251,7 @@ def staged_translation(rel,text,glossary,bindings,mission_mappings=None,rank_map
         structured+=n
     if trap_mappings is not None and rel=="Config/DefaultUI.ini":
         from formats import structured_skills
+        if trap_names is not None: trap_names=research_trap_names(trap_names)
         changed,n=structured_skills.replace_trap(changed,trap_mappings,name_approved=trap_names)
         structured+=n
     if season_mappings is not None and rel=="Config/DefaultUI.ini":

@@ -1,0 +1,19 @@
+{
+  "about": "Shorter trap names for the Prep screen's research list only (DefaultUI.ini TGATDGrowSystemDataArray ToolName). Its cards hold two lines of about nine letters; the usual names were cut off or broke mid-word there. Item, mission and in-battle names keep the usual wording.",
+  "traps": {
+    "岗哨机枪": "Sentry Gun",
+    "电磁风暴": "Electro Storm",
+    "自修复磁暴塔": "Self-Fix Tesla",
+    "速冻箱": "Freeze Box",
+    "高能激光": "Power Laser",
+    "天启陷阱": "Doom Trap",
+    "量子防御塔": "Quantum Tower",
+    "聚能高射炮": "Charged AA Gun",
+    "塌缩灾球": "Collapse Orb",
+    "火焰发射器": "Flamer",
+    "觉醒能量收集器": "Energy Collector",
+    "电磁频谱器": "EM Spectrum",
+    "预言龙蛋": "Dragon Egg",
+    "脉冲屏蔽塔": "Pulse Shield"
+  }
+}
