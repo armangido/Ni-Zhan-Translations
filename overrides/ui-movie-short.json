@@ -106,7 +106,27 @@
       "显示已装备": "Show Equip",
       "剩余点数": "Points",
       "天赋技能仅限于僵尸猎场模式使用；在僵尸猎场可以获取进化点来提升天赋等级": "Zombie Hunt only. Earn Evolution Points there to level up talents.",
-      "不可交易": "No Trade"
+      "不可交易": "No Trade",
+      "研发4级": "Level 4",
+      "研发4级分支": "Lv. 4 Branch",
+      "科技点数": "Tech Pts",
+      "科技点": "Points",
+      "所需在线时间": "Online time",
+      "小时": "hr",
+      "分钟": "min",
+      "秒": "sec",
+      "立即完成需花费": "Finish now:",
+      "确认升级需花费": "Upgrade cost:",
+      "升级该陷阱需要": "Upgrade needs:",
+      "需要科技点数": "Tech Pts cost",
+      "升级陷阱": "Upgrade",
+      "升级成功！": "Upgraded!",
+      "所需空间:": "Space:"
+    },
+    "Popup_ATDUpgrade": {
+      "NZ点即刻完成": "Finish with NZ",
+      "需要科技点数": "Tech Pts",
+      "升级陷阱": "Upgrade"
     },
     "AvatarEquipDetail": {
       "隐藏全部详情": "Hide",
