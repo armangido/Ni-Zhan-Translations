@@ -1,5 +1,5 @@
 {
-  "about": "English for the Hero Gallery, a Tencent Pandora page (gamelet NewHero), not a game UI package. page: text in app/index.html. messages: pop-up messages compiled into app/*.js. Flow names and log lines in the scripts stay Chinese on purpose. Not installed by update.bat yet.",
+  "about": "English for the Hero Gallery, a Tencent Pandora page (gamelet NewHero), not a game UI package. page: text in app/index.html. messages: pop-up messages compiled into app/*.js. art: text painted into its pictures. The three tab names are the short forms because the full ones do not fit the tabs. Flow names and log lines in the scripts stay Chinese on purpose. Not installed by update.bat yet.",
   "page": {
     "关闭": "Close",
     "规则说明": "Rules",
@@ -66,8 +66,25 @@
     "个绯镰-源初碎片": " Crimson Scythe shards",
     "获取皓幽，并给全服玩家派送": " got Luminous Shadow and sent the server ",
     "获取绯镰-源初，并给全服玩家派送": " got Crimson Scythe and sent the server ",
-    "皓幽": "Luminous Shadow",
-    "绯镰-源初": "Crimson Scythe"
+    "皓幽": "Luminous",
+    "绯镰-源初": "Crimson",
+    "按F可为机枪射击的子弹附加火焰灼烧效果，击杀变异体后获得持续一定时间的减伤": "Press F to set machine gun bullets on fire. Mutant kills give damage reduction for a time.",
+    "装备机枪F键：": "Machine gun, F key:",
+    "按F可为爆破锤的挥击附加爆炸伤害，击杀变异体后获得持续一定时间的减伤": "Press F to add blast damage to hammer swings. Mutant kills give damage reduction for a time.",
+    "装备爆破锤F键：": "Hammer, F key:",
+    "点按或长按可进行重击，攻击角度较小可攻击多个目标对变异体造成伤害可为技能充能": "Tap or hold for a heavy attack: a narrow arc that hits several targets. Damage to mutants charges the skill.",
+    "动力锤右键：": "Hammer, right click:",
+    "点按或长按进行持续性射击，可穿透一个敌方目标；对变异体造成伤害可为技能充能": "Tap or hold for sustained fire that pierces one enemy. Damage to mutants charges the skill.",
+    "机枪左键：": "Machine gun, left click:",
+    "点按或长按可进行轻击，攻击角度较大可攻击多个目标；对变异体造成伤害可为技能充能": "Tap or hold for a light attack: a wide arc that hits several targets. Damage to mutants charges the skill.",
+    "动力锤左键：": "Hammer, left click:",
+    "购买克莱托斯碎片*1": "Buy 1 shard",
+    "全服克莱托斯碎片*": "Server shards*",
+    "消耗克莱托斯碎片*50": "Costs 50 shards",
+    "兑换克莱托斯(": "Redeem hero (",
+    "个克莱托斯碎片": " Kratos shards",
+    "获取克莱托斯，并给全服玩家派送": " got Kratos and sent the server ",
+    "克莱托斯": "Kratos"
   },
   "messages": {
     "很抱歉，系统繁忙，请稍后重试！": "Sorry, the system is busy. Try again later!",
@@ -78,6 +95,11 @@
     "碎片池暂无碎片": "The shard pool is empty",
     "已拥有皓幽": "You own Luminous Shadow",
     "已拥有绯镰-源初": "You own Crimson Scythe",
-    "已完成": "Done"
+    "已完成": "Done",
+    "已拥有克莱托斯": "You own Kratos"
+  },
+  "art": {
+    "heading": "HERO GALLERY",
+    "shard_label": "Shadow shard"
   }
 }

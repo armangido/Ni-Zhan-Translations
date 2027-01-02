@@ -51,6 +51,19 @@ class PandoraGalleryTest(unittest.TestCase):
         self.assertEqual(out.read("app/__cp/images/a.png"), b"png")
         self.assertEqual(read(out.read("app/index.html"), 0), "Close")
 
+    def test_paint_touches_only_pictures_with_words(self):
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("needs Pillow")
+        png = io.BytesIO()
+        Image.new("RGBA", (300, 220), (0, 0, 0, 0)).save(png, "PNG")
+        art = {"heading": "HERO GALLERY", "shard_label": "Shadow shard"}
+        self.assertIsNone(pg.paint("app/__cp/images/pop.png", png.getvalue(), art))
+        new = Image.open(io.BytesIO(pg.paint("app/__cp/images/mian2.png", png.getvalue(), art)))
+        self.assertIsNotNone(new.crop(pg.HEADING_BOX).getbbox())
+        self.assertIsNone(new.crop((0, 54, 300, 220)).getbbox())
+
 
 if __name__ == "__main__":
     unittest.main()
