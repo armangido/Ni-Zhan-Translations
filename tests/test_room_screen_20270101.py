@@ -56,5 +56,19 @@ class RoomListTests(unittest.TestCase):
             self.assertIsNotNone(translate(placeholder))    # a font only applies to a translated field
 
 
+class BigButtonTests(unittest.TestCase):
+    """The room's big button and the default room names (owner screenshot 2027-01-02)."""
+
+    def test_big_button_words_are_no_longer_than_start_battle(self):
+        room = ui_install.make_translate().for_movie("MultiPlayerRoom")
+        for source in ("开始战斗", "开始观看", "准备战斗", "准备观看", "取消准备", "取消观看", "加入战斗"):
+            self.assertLessEqual(len(room(source)), len("Start Battle"), source)
+
+    def test_default_room_names_fit_the_header(self):
+        glossary = ui_install.tr.dictionary()[0]
+        for source in ("战出逆态度", "逆流而战！不做命运配角！", "兄弟们！一起来战斗吧！", "生命不息，战斗不止！"):
+            self.assertLessEqual(len(glossary[source]), 12, source)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -74,6 +74,9 @@
     },
     "MultiPlayerRoom": {
       "踢出玩家": "Kick",
+      "开始观看": "Watch",
+      "取消观看": "Unwatch",
+      "加入战斗": "Join",
       "您现在是房主，可以开始新一局游戏": "You're room owner. Start anytime!",
       "邀请玩家": "Invite",
       "观看模式": "Spectate",
