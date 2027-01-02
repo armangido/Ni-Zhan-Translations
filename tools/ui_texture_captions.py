@@ -122,11 +122,16 @@ def repaint(rgba, w, h, spec):
         from PIL import Image, ImageDraw, ImageFilter
     except ImportError as e:
         raise Unavailable("Pillow is not installed") from e
-    l, t, r, b = spec["box"]
+    # "wipe": the old lettering sits in a smaller rectangle than the room the new label may use (a badge)
+    l, t, r, b = spec.get("wipe", spec["box"])
+    bl, bt, br, bb = spec["box"]
     clear = spec.get("clear", False)
-    inside = 0 <= l < r <= w if clear or spec.get("ribbon") else 0 < l < r < w
-    if not (inside and 0 <= t < b <= h):
+    polygon = spec.get("erase_polygon")    # lettering inside a tilted frame that stays
+    inside = 0 <= l < r <= w if clear or polygon or spec.get("ribbon") else 0 < l < r < w
+    if not (inside and 0 <= t < b <= h and 0 <= bl <= l and r <= br <= w and 0 <= bt <= t and b <= bb <= h):
         raise ValueError("caption box outside the texture")
+    if spec.get("smooth") and not 0 < t < b < h:
+        raise ValueError("no rows above and below the caption box to blend")
     source = Image.frombytes("RGBA", (w, h), bytes(rgba))
     if spec.get("painter") == "stacked_gold":
         _stacked_gold(source, spec)
@@ -140,8 +145,12 @@ def repaint(rgba, w, h, spec):
         pass
     elif spec.get("ribbon"):
         _plain_ribbon(image, spec["box"])
+    elif polygon:
+        draw.polygon([tuple(point) for point in polygon], fill=(0, 0, 0, 0))
     elif clear:
         image.paste((0, 0, 0, 0), (l, t, r, b))
+    elif spec.get("smooth"):    # a plate shaded both ways: fill the box smoothly from all four sides
+        _smooth(image, (l, t, r, b))
     elif spec.get("solid"):     # a flat badge: paint the colour round the lettering over the whole box
         ring = [pixels[x, y] for x in range(l, r) for y in (t, b - 1)]
         ring += [pixels[x, y] for x in (l, r - 1) for y in range(t, b)]
@@ -163,7 +172,7 @@ def repaint(rgba, w, h, spec):
     if "colour" in spec:
         colour = tuple(spec["colour"])
     label = spec["english"]
-    if clear or slant or "squeeze" in spec or "angle" in spec:
+    if clear or polygon or slant or "squeeze" in spec or "angle" in spec:
         _place(image, spec, label, colour)
         if "reveal" in spec:
             _reveal(image, source, spec)
@@ -189,6 +198,25 @@ def repaint(rgba, w, h, spec):
     ImageDraw.Draw(text).text((x, y), label, font=font, fill=colour)
     image.alpha_composite(text.crop((l, t, r, b)), (l, t))
     return image.tobytes()
+
+
+def _smooth(image, box, rounds=300):
+    """Fill the box from the pixels around it: every pixel ends up the average of its four neighbours."""
+    l, t, r, b = box
+    pixels = image.load()
+    w, h = r - l + 2, b - t + 2
+    grid = [[[float(v) for v in pixels[l - 1 + x, t - 1 + y]] for x in range(w)] for y in range(h)]
+    for y in range(1, h - 1):      # start from the row blend, which is already close
+        for x in range(1, w - 1):
+            grid[y][x] = [p + (q - p) * x / (w - 1) for p, q in zip(grid[y][0], grid[y][w - 1])]
+    for _ in range(rounds):
+        for y in range(1, h - 1):
+            for x in range(1, w - 1):
+                grid[y][x] = [(a + c + d + e) / 4 for a, c, d, e in
+                              zip(grid[y - 1][x], grid[y + 1][x], grid[y][x - 1], grid[y][x + 1])]
+    for y in range(1, h - 1):
+        for x in range(1, w - 1):
+            pixels[l - 1 + x, t - 1 + y] = tuple(round(v) for v in grid[y][x])
 
 
 def _plain_ribbon(image, box):
@@ -235,7 +263,8 @@ def _place(image, spec, label, colour):
 
     "squeeze" is the width factor applied in texture pixels (the movie scales the texture unevenly, so
     this keeps the letters' shape on screen), "slant" turns the label, "outline" adds a dark edge.
-    "angle" turns the label that many degrees (negative: reading downwards) about "centre"."""
+    "angle" turns the label that many degrees (negative: reading downwards) about "centre"; "stretch" then
+    scales the turned label, for a texture the movie draws at another height than it is painted."""
     from PIL import Image, ImageDraw
 
     l, t, r, b = spec["box"]
@@ -262,6 +291,9 @@ def _place(image, spec, label, colour):
         ink = ink.rotate(math.degrees(math.atan(slant)), Image.BICUBIC, expand=True)
     if "angle" in spec:
         ink = ink.rotate(spec["angle"], Image.BICUBIC, expand=True)
+    if "stretch" in spec:
+        fx, fy = spec["stretch"]
+        ink = ink.resize((max(1, round(ink.width * fx)), max(1, round(ink.height * fy))), Image.LANCZOS)
     x = l + (spec.get("margin", 2) if spec.get("align") == "left" else (r - l - ink.width) // 2)
     y = t + (b - t - ink.height) // 2
     if "centre" in spec:

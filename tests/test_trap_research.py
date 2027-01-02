@@ -25,6 +25,16 @@ class TrapResearchTests(unittest.TestCase):
         head = '<p align="center"><font size="22"><b>研发4级分支</b></font></p>'
         self.assertEqual(translate(head), head.replace("研发4级分支", "Lv. 4 Branch"))
 
+    def test_upgrade_popup_labels(self):
+        translate = ui_install.make_translate({}).for_movie("AvatarRoom")
+        self.assertEqual(translate("NZ点即刻完成"), "NZ to finish")
+        # asks for the bold font without <b>: English would show as empty boxes without the tag
+        cost = '<p align="left"><font face="$simhei_bold" size="20">需要科技点数</font></p>'
+        self.assertEqual(translate(cost), cost.replace("需要科技点数", "<b>Tech Pts cost</b>"))
+        bold = '<p align="left"><font face="$simhei_bold"><b>需要科技点数</b></font></p>'
+        self.assertEqual(translate(bold), bold.replace("需要科技点数", "Tech Pts cost"))
+        self.assertEqual(translate("需要科技点数"), "Tech Pts cost")
+
 
 if __name__ == "__main__":
     unittest.main()
