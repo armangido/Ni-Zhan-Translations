@@ -79,6 +79,13 @@ def field_box_overrides():
     return tr.load(p)["movies"] if p.is_file() else {}
 
 
+def field_bold_overrides():
+    """Labels of one movie whose English needs <b>: their HTML asks for the bold Chinese font without it,
+    so the game finds no Latin letters and draws empty boxes. Listed by the label's Chinese text."""
+    p = tr.ROOT / "overrides" / "ui-field-bold.json"
+    return tr.load(p)["movies"] if p.is_file() else {}
+
+
 def symbol_text_overrides():
     """Font size and sideways shift for the text inside a named button symbol of one movie."""
     p = tr.ROOT / "overrides" / "ui-symbol-text.json"
@@ -110,6 +117,7 @@ def make_translate(glossary=None):
     wraps = field_wrap_overrides()
     boxes = field_box_overrides()
     symbols = symbol_text_overrides()
+    bolds = field_bold_overrides()
 
     def one(text, table=None, movie=None):
         core = text.strip()
@@ -121,7 +129,7 @@ def make_translate(glossary=None):
             return None
         return text[:len(text) - len(text.lstrip())] + eng + text[len(text.rstrip()):]
 
-    def build(movie=None, width=None, static=None, font=None, wrap=None, box=None, symbol=None):
+    def build(movie=None, width=None, static=None, font=None, wrap=None, box=None, symbol=None, bold=None):
         def label(text):
             """PlaceObject component properties (Scaleform labelID): short button wording first."""
             return one(text, labels, movie)
@@ -129,9 +137,12 @@ def make_translate(glossary=None):
         def nodes(text):
             # Scaleform HTML text: translate only the text nodes, keep every tag byte for byte
             parts, changed = re.split(r"(<[^>]*>)", text), False
+            wrap_bold = () if "<b>" in text.lower() else (bold or ())
             for i in range(0, len(parts), 2):
                 n = one(parts[i], None, movie)
                 if n is not None:
+                    if parts[i].strip() in wrap_bold:
+                        n = "<b>%s</b>" % n
                     parts[i], changed = n, True
             return "".join(parts) if changed else None
 
@@ -152,7 +163,7 @@ def make_translate(glossary=None):
         translate.wraps = wrap or {}
         translate.boxes = box or {}
         translate.symbols = symbol or {}
-        tables = (movies, widths, statics, fonts, wraps, boxes, symbols)
+        tables = (movies, widths, statics, fonts, wraps, boxes, symbols, bolds)
         translate.for_movie = lambda name: (
             build(*(table.get(name) for table in tables)) if any(table.get(name) for table in tables) else translate)
         return translate

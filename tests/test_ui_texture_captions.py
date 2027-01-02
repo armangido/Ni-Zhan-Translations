@@ -67,7 +67,8 @@ class TableTests(unittest.TestCase):
                     l, t, r, b = c["box"]
                     gl, gt, gr, gb = c.get("glyphs", c["box"])
                     self.assertTrue(l <= gl < gr <= r and t <= gt < gb <= b)
-                    if c.get("clear"):  # a see-through picture that is nothing but lettering
+                    # a see-through picture that is nothing but lettering, or a stamp cleared inside its frame
+                    if c.get("clear") or c.get("erase_polygon"):
                         self.assertTrue(0 <= l and r <= spec["size"][0] and 0 <= t and b <= spec["size"][1])
                     else:
                         self.assertTrue(0 < l and r < spec["size"][0] and 0 <= t and b <= spec["size"][1])
@@ -87,6 +88,9 @@ class TableTests(unittest.TestCase):
                                                              # top-left logo stay as the original (keep-original.json)
                                                              *("AvatarRoom_I" + n for n in "8D 91C".split()),
                                                              "AvatarRoom_ICC",
+                                                             # the Prep trap and hero research screen
+                                                             *("AvatarRoom_I" + n for n in
+                                                               "932 646 62A 962 614 618 61B 61E".split()),
                                                              # the new talent points pop-up
                                                              "MessageBox_I86",
                                                              # the results screen side panel
@@ -154,6 +158,23 @@ class RepaintTests(unittest.TestCase):
                 if not (8 <= x < 56 and 1 <= y < 15):
                     o = (y * 64 + x) * 4
                     self.assertEqual(out[o:o + 4], rgba[o:o + 4], (x, y))
+
+    def test_stamp_keeps_everything_outside_the_cleared_shape(self):
+        spec = {"english": "Hi", "box": [0, 0, 64, 16], "font_size": 9, "squeeze": 1, "margin": 2,
+                "erase_polygon": [[4, 2], [58, 2], [58, 13], [4, 13]], "stretch": [1, 1.2]}
+        rgba = banner()
+        out = captions.repaint(rgba, 64, 16, spec)
+        for x in range(64):     # the rows above and below the shape
+            for y in (0, 1, 14, 15):
+                o = (y * 64 + x) * 4
+                self.assertEqual(out[o:o + 4], rgba[o:o + 4], (x, y))
+        self.assertEqual(out[(3 * 64 + 5) * 4 + 3], 0)
+
+    def test_badge_wipe_leaves_no_old_lettering(self):
+        spec = {"english": "I", "box": [14, 1, 50, 15], "wipe": [20, 2, 44, 14], "smooth": True,
+                "font_size": 8, "squeeze": 1, "margin": 1, "colour": [255, 0, 0, 255]}
+        out = captions.repaint(banner(), 64, 16, spec)
+        self.assertFalse([o for o in range(0, len(out), 4) if min(out[o:o + 3]) > 200])
 
     def test_too_long_label_is_refused(self):
         with self.assertRaises(ValueError):
